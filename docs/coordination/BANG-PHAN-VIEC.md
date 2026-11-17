@@ -22,6 +22,13 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
 
+### 2026-11-17 · Claude (trình bày STAMP thống nhất: bìa gasket + dây tết chèn)
+- Theo yêu cầu chủ dự án: bỏ toàn bộ huy hiệu chữ STAMP (S/T/A/M/P) ở cột tiêu chí và hộp chi tiết; trình bày bằng nhóm có tiêu đề (`.criteria-group-title` trong `app/styles.css`).
+- **Bìa gasket** (`app/index.template` **và** phần thân `Material-Finder.html`, sửa giống hệt nhau — build không tự đồng bộ phần thân HTML): nhóm "Điều kiện làm việc · STAMP" = Độ dày tấm → Nhiệt độ làm việc → Ứng dụng thiết bị → Môi chất vận hành → Áp suất làm việc; nhóm "Yêu cầu bổ sung" = Hiệu suất làm kín, Chứng chỉ; nhóm "Hãng và tồn kho" = Phân khúc hãng, Hãng sản xuất, Tồn kho (đã chuyển `segment-field`, `brand-field` vào trong `#filterForm`). Id các ô không đổi; đã thử lọc hãng / nhiệt độ / tồn kho (11 mã) / phân khúc / đặt lại.
+- **Dây tết chèn**: nhóm "Điều kiện làm việc · STAMP + tốc độ trục", rồi "Hãng và tồn kho". Hộp chi tiết bỏ tiền tố "T ·", "P ·"…
+- Phụ đề cột tiêu chí bìa gasket: "Lọc theo STAMP (độ dày, nhiệt độ, ứng dụng, môi chất, áp suất) và chứng chỉ".
+- Còn sót: CSS `.stamp-letter` (dòng ~478) và `renderContext` trong `app/app.js` vẫn tạo huy hiệu cho `#contextValues` — phần tử này không còn trong giao diện nên không hiện ra; để nguyên.
+
 ### 2026-11-17 · Claude (dây tết chèn: hộp chi tiết như bìa gasket)
 - Hộp chi tiết dây tết chèn dùng chung khung với bìa gasket: `dialog.detail-dialog`, `detail-top` (nhóm hàng / tên / phụ đề), cột trái `detail-sidebar` (ảnh, nút "Datasheet kỹ thuật", "Xem trên <hãng>", "Sao chép tên sản phẩm"), cột phải 7 mục `profile-section-card` đánh số: Nhận dạng · Thành phần và cấu trúc · Giới hạn vận hành (STAMP + tốc độ trục) · Môi chất và ứng dụng · Quy cách sản phẩm · Tiêu chuẩn và chứng nhận · Nguồn dữ liệu.
 - Đã xóa CSS cũ `.gland-dialog*`; thêm `.gland-source-list`.

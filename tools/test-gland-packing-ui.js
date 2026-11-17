@@ -66,6 +66,11 @@ async function run() {
         await wait(300);
         const gasketGrid = [...document.querySelectorAll('.material-grid')].find(el => el.offsetParent && el.querySelector('.material-card'));
         const gasketColumns = gasketGrid ? getComputedStyle(gasketGrid).gridTemplateColumns.split(' ').length : 0;
+        const panelOutline = () => [...document.querySelectorAll('.filter-panel .criteria-group-title, .filter-panel label[for], .filter-panel .gland-field > span')]
+          .filter(el => el.offsetParent && !(el.matches('label') && el.closest('.gland-field')))
+          .map(el => (el.matches('.criteria-group-title') ? '# ' : '') + el.textContent.replace(/\\s+/g, ' ').trim());
+        const gasketOutline = panelOutline();
+        const gasketBadges = document.querySelectorAll('.filter-panel .stamp-letter').length;
         document.querySelector('[data-line-id="gland_packing"]').click();
         await wait(300);
         const results = document.querySelector('#glandPackingResults');
@@ -98,7 +103,9 @@ async function run() {
           cardsWithVisual: cards.filter(c => c.querySelector('.material-image svg')).length,
           cardsWithPhoto: cards.filter(c => c.querySelector('.material-image img.gland-photo[src^="https://"], .material-image img.gland-photo[src^="data:image/webp"]') || c.querySelector('.material-image [data-photo-failed]')).length,
           cardsEmptyImage: cards.filter(c => c.querySelector('.material-image .gland-photo-empty') && !c.querySelector('[data-photo-failed]')).length,
-          filterOrder: [...document.querySelectorAll('#glandFilterForm .gland-field > span')].map(span => span.textContent.replace(/\\s+/g, ' ').trim()),
+          filterOrder: panelOutline(),
+          gasketOutline,
+          badges: gasketBadges + document.querySelectorAll('.filter-panel .stamp-letter').length,
           hasApplicationFilter: !!document.querySelector('#glandApplication'),
           photoFallback: await (async () => {
             const img = results.querySelector('.material-image img.gland-photo');
@@ -165,7 +172,9 @@ async function run() {
   assert.equal(desktop.cardsWithVisual, 0, 'no drawn illustrations: a card without a photo stays empty');
   assert.equal(desktop.cardsEmptyImage, 1, 'the one product without a photo has an empty image area');
   assert.notEqual(desktop.photoFallback, false, 'a photo that fails to load leaves the image area empty');
-  assert.deepEqual(desktop.filterOrder, ['S Tiết diện dây (mm)', 'T Nhiệt độ làm việc (°C)', 'A Ứng dụng (loại thiết bị)', 'M Môi chất', 'M Độ pH môi chất', 'P Áp suất yêu cầu (bar)', 'Sp Tốc độ trục (m/s)', 'Hãng sản xuất', 'Tình trạng tồn kho'], 'STAMP + Speed first, brand and stock last');
+  assert.deepEqual(desktop.filterOrder, ['# Điều kiện làm việc · STAMP + tốc độ trục', 'Tiết diện dây (mm)', 'Nhiệt độ làm việc (°C)', 'Ứng dụng (loại thiết bị)', 'Môi chất', 'Độ pH môi chất', 'Áp suất làm việc (bar)', 'Tốc độ trục (m/s)', '# Hãng và tồn kho', 'Hãng sản xuất', 'Tình trạng tồn kho'], 'gland packing: STAMP + speed group first, brand and stock last');
+  assert.deepEqual(desktop.gasketOutline, ['# Điều kiện làm việc · STAMP', 'Độ dày tấm', 'Nhiệt độ làm việc (°C)', 'Ứng dụng thiết bị', 'Môi chất vận hành', 'Áp suất làm việc (bar)', '# Yêu cầu bổ sung', 'Hiệu suất làm kín', 'Chứng chỉ yêu cầu', '# Hãng và tồn kho', 'Phân khúc hãng', 'Hãng sản xuất', 'Tình trạng tồn kho'], 'gasket sheet: STAMP group in S-T-A-M-P order, brand and stock last');
+  assert.equal(desktop.badges, 0, 'no STAMP letter badges');
   assert.equal(desktop.hasApplicationFilter, false, 'the free-text application filter is replaced by STAMP A (equipment type)');
   assert.deepEqual(desktop.detailFrame, {
     sameDialogClass: true,

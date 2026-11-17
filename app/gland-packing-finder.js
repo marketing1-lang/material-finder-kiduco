@@ -80,13 +80,11 @@ function create({data,filters,results,announce}){
     return rows.length?rows.map(([label,value])=>`${label} ${format(value)} m/s`).join(' · '):'Chưa xác minh';
   };
 
-  // Nhãn tiêu chí: [chữ STAMP, tên] → huy hiệu chữ như bìa gasket; chuỗi thường → không có huy hiệu.
-  const fieldLabel=label=>Array.isArray(label)?`<span class="stamp-letter gland-stamp-${esc(label[0].toLowerCase())}">${esc(label[0])}</span> ${esc(label[1])}`:esc(label);
   function select(id,label,options,value,empty='Tất cả'){
-    return `<label class="gland-field" for="${id}"><span>${fieldLabel(label)}</span><select id="${id}"><option value="">${esc(empty)}</option>${options.map(option=>`<option value="${esc(option.value??option)}"${String(value)===String(option.value??option)?' selected':''}>${esc(option.label??option)}</option>`).join('')}</select></label>`;
+    return `<label class="gland-field" for="${id}"><span>${esc(label)}</span><select id="${id}"><option value="">${esc(empty)}</option>${options.map(option=>`<option value="${esc(option.value??option)}"${String(value)===String(option.value??option)?' selected':''}>${esc(option.label??option)}</option>`).join('')}</select></label>`;
   }
   function input(id,label,type,value,placeholder,extra=''){
-    return `<label class="gland-field" for="${id}"><span>${fieldLabel(label)}</span><input id="${id}" type="${type}" value="${esc(value)}" placeholder="${esc(placeholder)}" ${extra}></label>`;
+    return `<label class="gland-field" for="${id}"><span>${esc(label)}</span><input id="${id}" type="${type}" value="${esc(value)}" placeholder="${esc(placeholder)}" ${extra}></label>`;
   }
 
   function renderFilters(){
@@ -99,14 +97,15 @@ function create({data,filters,results,announce}){
       <summary><span><strong>Bộ lọc kỹ thuật</strong><small>STAMP + tốc độ trục, theo giới hạn hãng công bố cho từng loại thiết bị</small></span><span class="gland-filter-chevron" aria-hidden="true"></span></summary>
       <div class="gland-filter-body">
         <form id="glandFilterForm" class="gland-filter-grid" autocomplete="off">
-          ${select('glandCrossSection',['S','Tiết diện dây (mm)'],crossSections,state.cross_section,'Tất cả cỡ đã công bố')}
-          ${input('glandTemperature',['T','Nhiệt độ làm việc (°C)'],'number',state.temperature,'Ví dụ: 150')}
-          ${select('glandEquipment',['A','Ứng dụng (loại thiết bị)'],[{value:'valve',label:'Van / ứng dụng tĩnh'},{value:'pump',label:'Bơm quay'},{value:'reciprocating',label:'Thiết bị tịnh tiến'},{value:'rotating',label:'Máy quay khác'}],state.equipment,'Chọn để lọc áp suất, tốc độ')}
-          ${select('glandMedium',['M','Môi chất'],media,state.medium,'Tất cả môi chất')}
-          ${input('glandPh',['M','Độ pH môi chất'],'number',state.ph,'0–14','min="0" max="14" step="0.5"')}
-          ${input('glandPressure',['P','Áp suất yêu cầu (bar)'],'number',state.pressure,state.equipment?'Ví dụ: 25':'Chọn ứng dụng (A) trước',state.equipment?'':'disabled')}
-          ${input('glandSpeed',['Sp','Tốc độ trục (m/s)'],'number',state.speed,canUseSpeed?'Ví dụ: 10':'Chỉ áp dụng cho bơm / máy quay',canUseSpeed?'':'disabled')}
-          <p class="gland-filter-divider">Hãng và tồn kho</p>
+          <p class="criteria-group-title">Điều kiện làm việc · STAMP + tốc độ trục</p>
+          ${select('glandCrossSection','Tiết diện dây (mm)',crossSections,state.cross_section,'Tất cả cỡ đã công bố')}
+          ${input('glandTemperature','Nhiệt độ làm việc (°C)','number',state.temperature,'Ví dụ: 150')}
+          ${select('glandEquipment','Ứng dụng (loại thiết bị)',[{value:'valve',label:'Van / ứng dụng tĩnh'},{value:'pump',label:'Bơm quay'},{value:'reciprocating',label:'Thiết bị tịnh tiến'},{value:'rotating',label:'Máy quay khác'}],state.equipment,'Chọn để lọc áp suất, tốc độ')}
+          ${select('glandMedium','Môi chất',media,state.medium,'Tất cả môi chất')}
+          ${input('glandPh','Độ pH môi chất','number',state.ph,'0–14','min="0" max="14" step="0.5"')}
+          ${input('glandPressure','Áp suất làm việc (bar)','number',state.pressure,state.equipment?'Ví dụ: 25':'Chọn ứng dụng thiết bị trước',state.equipment?'':'disabled')}
+          ${input('glandSpeed','Tốc độ trục (m/s)','number',state.speed,canUseSpeed?'Ví dụ: 10':'Chỉ áp dụng cho bơm / máy quay',canUseSpeed?'':'disabled')}
+          <p class="criteria-group-title">Hãng và tồn kho</p>
           ${select('glandBrand','Hãng sản xuất',brands,state.brand,`Tất cả hãng (${data.products.length})`)}
           ${select('glandStock','Tình trạng tồn kho',[{value:'Chưa xác nhận tồn kho',label:'Chưa xác nhận tồn kho'}],state.stock,'Tất cả tình trạng')}
         </form>
@@ -172,12 +171,12 @@ function create({data,filters,results,announce}){
       (product.image_page_url&&!/\.pdf$/i.test(product.image_page_url)&&!sources.some(source=>source.url===product.image_page_url)?`<a class="sidebar-link" href="${esc(product.image_page_url)}" target="_blank" rel="noopener noreferrer">Xem trên ${esc(product.brand)} ↗</a>`:'');
     const pressure=pressureRows(product);
     const limits=[
-      ['T · Nhiệt độ làm việc',tempLabel(product)],
-      ...(pressure.length?pressure.map(([label,value])=>[`P · Áp suất — ${label}`,`${format(value)} bar`]):[['P · Áp suất','Chưa xác minh']]),
-      ['Sp · Tốc độ trục',speedLabel(product)],
-      ['M · pH môi chất',phLabel(product)]
+      ['Nhiệt độ làm việc',tempLabel(product)],
+      ...(pressure.length?pressure.map(([label,value])=>[`Áp suất — ${label}`,`${format(value)} bar`]):[['Áp suất','Chưa xác minh']]),
+      ['Tốc độ trục',speedLabel(product)],
+      ['pH môi chất',phLabel(product)]
     ];
-    const notes=[`<p class="detail-note">Giới hạn cực đại về nhiệt độ, áp suất và tốc độ không áp dụng đồng thời. Áp suất phụ thuộc loại thiết bị (A).</p>`,...product.notes.map(note=>`<p class="detail-note">${esc(note)}</p>`)].join('');
+    const notes=[`<p class="detail-note">Giới hạn cực đại về nhiệt độ, áp suất và tốc độ không áp dụng đồng thời. Áp suất phụ thuộc loại thiết bị.</p>`,...product.notes.map(note=>`<p class="detail-note">${esc(note)}</p>`)].join('');
     const sourceItems=sources.map(source=>`<li><a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${docLabel(source)}</a></li>`).join('')+
       (product.image_page_url?`<li><a href="${esc(product.image_page_url)}" target="_blank" rel="noopener noreferrer" data-gland-photo-page>${product.image_page?`Tài liệu hãng có ảnh sản phẩm — trang ${esc(product.image_page)}`:'Trang hãng có ảnh sản phẩm'} ↗</a></li>`:'');
     return `<div class="detail-top">
@@ -195,8 +194,8 @@ function create({data,filters,results,announce}){
           ${section(1,'Nhận dạng',table([['Hãng sản xuất',product.brand],['Khu vực xuất xứ',product.country],['Mã sản phẩm',product.style.split(' — ')[0]],['Dòng / nhóm',product.family],['Loại sản phẩm','Dây tết chèn (Gland packing)'],['Tình trạng tồn kho',product.stock_status],['Trạng thái xác minh',product.status==='reviewed'||product.status==='published'?'Đã đối chiếu nguồn hãng':'Cần xác minh thêm']]),true)}
           ${section(2,'Thành phần và cấu trúc',table([['Vật liệu',product.material_structure],['Chất bôi trơn',product.lubricant],['Đặc điểm',listOr(product.features,'Chưa công bố')],['Mô tả',product.style.split(' — ').slice(1).join(' — ')||'Chưa công bố']]),false)}
           ${section(3,'Giới hạn vận hành (STAMP + tốc độ trục)',table(limits)+notes,true)}
-          ${section(4,'Môi chất và ứng dụng',table([['M · Môi chất',listOr(product.mediums,'Chưa công bố')],['A · Ứng dụng',listOr(product.applications,'Chưa công bố')]]),true)}
-          ${section(5,'Quy cách sản phẩm',table([['S · Tiết diện dây',product.cross_sections_mm.length?product.cross_sections_mm.join(' · ')+' mm':'Chưa xác minh'],['Quy cách',product.spec_mode]]),false)}
+          ${section(4,'Môi chất và ứng dụng',table([['Môi chất',listOr(product.mediums,'Chưa công bố')],['Ứng dụng',listOr(product.applications,'Chưa công bố')]]),true)}
+          ${section(5,'Quy cách sản phẩm',table([['Tiết diện dây',product.cross_sections_mm.length?product.cross_sections_mm.join(' · ')+' mm':'Chưa xác minh'],['Quy cách',product.spec_mode]]),false)}
           ${section(6,'Tiêu chuẩn và chứng nhận',table([['Tiêu chuẩn / chứng nhận',listOr(product.standards,'Chưa công bố trong nguồn đã đối chiếu')]]),false)}
           ${section(7,'Nguồn dữ liệu',`<ul class="gland-source-list">${sourceItems}</ul>`,false)}
         </section>

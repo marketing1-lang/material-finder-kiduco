@@ -44,14 +44,108 @@
         <div class="filter-heading">
           <div>
             <h2 id="filterTitle">Tiêu chí xác định</h2>
-            <span class="criteria-subtitle">Lọc theo môi chất, áp suất, nhiệt độ, độ dày & chứng chỉ</span>
+            <span class="criteria-subtitle">Lọc theo STAMP (độ dày, nhiệt độ, ứng dụng, môi chất, áp suất) và chứng chỉ</span>
           </div>
           <button type="button" id="resetBtn" class="icon-button" title="Đặt lại toàn bộ tiêu chí" aria-label="Đặt lại toàn bộ tiêu chí">
             <svg viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/></svg>
           </button>
         </div>
 
-                <div class="field segment-field">
+                
+
+        
+
+        <div id="nozzleFilters" hidden></div>
+        <div id="couplingInsertFilters" hidden></div>
+        <div id="cinchSealFilters" hidden></div>
+        <div id="bearingIsolatorFilters" hidden></div>
+        <div id="gearMotorFilters" hidden></div>
+        <div id="shaftCouplingFilters" hidden></div>
+        <div id="glandPackingFilters" hidden></div>
+        <div id="spiralWoundFilters" hidden></div>
+        <div id="plannedFilters" hidden></div>
+        <form id="filterForm" autocomplete="off">
+          <p class="criteria-group-title">Điều kiện làm việc · STAMP</p>
+
+<div class="field">
+              <label for="garlockThickness"><span class="criterion-tag">Độ dày tấm</span></label>
+              <select id="garlockThickness">
+                <option value="">Chưa xác định</option>
+                <option value="0.8">0,8 mm (1/32")</option>
+                <option value="1.0">1,0 mm</option>
+                <option value="1.6">1,6 mm (1/16")</option>
+                <option value="2.0">2,0 mm (chuẩn)</option>
+                <option value="3.2">3,2 mm (1/8")</option>
+                <option value="other">Độ dày khác</option>
+              </select>
+            </div>
+
+<div class="field">
+              <label for="temperature"><span class="criterion-tag">Nhiệt độ làm việc (°C)</span></label>
+              <select id="temperature" name="temperature">
+                <option value="">Chưa xác định</option>
+              </select>
+            </div>
+
+<div class="field">
+            <label for="stampApplication"><span class="criterion-tag">Ứng dụng thiết bị</span></label>
+            <select id="stampApplication" name="application">
+              <option value="">Chưa xác định</option>
+              <option>Mặt bích đường ống (Pipe flange)</option>
+              <option>Mặt bích bơm / van (Pump / Valve)</option>
+              <option>Thiết bị trao đổi nhiệt (Heat exchanger)</option>
+              <option>Nắp bình áp lực / cửa kiểm tra (Vessel)</option>
+              <option>Ứng dụng khác</option>
+            </select>
+          </div>
+
+<div class="field medium-field">
+            <label for="mediumInput"><span class="criterion-tag">Môi chất vận hành</span></label>
+            <div class="medium-autocomplete-wrap">
+              <input type="text" id="mediumInput" class="medium-autocomplete-input" placeholder="Gõ tên môi chất (Nước, Hơi nước, Axit, Khí, Water...)" autocomplete="off">
+              <button type="button" id="clearMediumBtn" class="clear-medium-btn" title="Bỏ chọn môi chất" style="display:none" aria-label="Bỏ chọn môi chất">×</button>
+              <div id="mediumDropdown" class="medium-dropdown" style="display:none;" role="listbox"></div>
+            </div>
+            <select id="mediumSearch" name="medium" style="display:none">
+              <option value="">Chưa xác định (tất cả môi chất)</option>
+            </select>
+          </div>
+
+<div class="field">
+              <label for="pressure"><span class="criterion-tag">Áp suất làm việc (bar)</span></label>
+              <select id="pressure" name="pressure">
+                <option value="">Chưa xác định</option>
+              </select>
+            </div>
+
+          <p class="criteria-group-title">Yêu cầu bổ sung</p>
+
+<div class="field">
+              <label for="performance"><span class="criterion-tag">Hiệu suất làm kín</span></label>
+              <select id="performance" name="performance">
+                <option value="">Tất cả mức</option>
+                <option value="1">Mức 1 — Tối ưu</option>
+                <option value="2">Mức 2 — Tốt</option>
+                <option value="3">Mức 3 — Chuẩn</option>
+              </select>
+            </div>
+
+<div class="field">
+            <label for="certificate"><span class="criterion-tag">Chứng chỉ yêu cầu</span></label>
+            <select id="certificate" name="certificate">
+              <option value="">Không yêu cầu chứng chỉ</option>
+              <option value="fda">FDA 21 CFR 177 (Thực phẩm &amp; Dược phẩm)</option>
+              <option value="9">TA-Luft / VDI 2440 (Kiểm soát rò rỉ khí)</option>
+              <option value="12">Fire Safe — API 607 / ISO 10497</option>
+              <option value="5">BAM / Oxygen-tested (Môi trường oxy cao)</option>
+              <option value="4">WRAS (Nước uống — Anh Quốc)</option>
+              <option value="16">DVGW DIN 3535-6 (Khí gas tự nhiên)</option>
+            </select>
+          </div>
+
+          <p class="criteria-group-title">Hãng và tồn kho</p>
+
+<div class="field segment-field">
           <label for="segmentSelect"><span class="criterion-tag">Phân khúc hãng</span></label>
           <select id="segmentSelect">
             <option value="all">Tất cả phân khúc (231 vật liệu)</option>
@@ -61,7 +155,7 @@
           </select>
         </div>
 
-        <div class="field brand-field">
+<div class="field brand-field">
           <label for="brandSelect"><span class="criterion-tag">Hãng sản xuất</span></label>
           <select id="brandSelect">
             <option value="all">Tất cả hãng (231 vật liệu)</option>
@@ -86,100 +180,12 @@
           </select>
         </div>
 
-        <div id="nozzleFilters" hidden></div>
-        <div id="couplingInsertFilters" hidden></div>
-        <div id="cinchSealFilters" hidden></div>
-        <div id="bearingIsolatorFilters" hidden></div>
-        <div id="gearMotorFilters" hidden></div>
-        <div id="shaftCouplingFilters" hidden></div>
-        <div id="glandPackingFilters" hidden></div>
-        <div id="spiralWoundFilters" hidden></div>
-        <div id="plannedFilters" hidden></div>
-        <form id="filterForm" autocomplete="off">
-          <div class="field medium-field">
-            <label for="mediumInput"><span class="criterion-tag">Môi chất vận hành</span></label>
-            <div class="medium-autocomplete-wrap">
-              <input type="text" id="mediumInput" class="medium-autocomplete-input" placeholder="Gõ tên môi chất (Nước, Hơi nước, Axit, Khí, Water...)" autocomplete="off">
-              <button type="button" id="clearMediumBtn" class="clear-medium-btn" title="Bỏ chọn môi chất" style="display:none" aria-label="Bỏ chọn môi chất">×</button>
-              <div id="mediumDropdown" class="medium-dropdown" style="display:none;" role="listbox"></div>
-            </div>
-            <select id="mediumSearch" name="medium" style="display:none">
-              <option value="">Chưa xác định (tất cả môi chất)</option>
-            </select>
-          </div>
-
-          <div class="field stock-field">
+<div class="field stock-field">
             <label for="stockStatusSelect"><span class="criterion-tag">Tình trạng tồn kho</span></label>
             <select id="stockStatusSelect">
               <option value="all">Tất cả</option>
               <option value="in_stock">Tồn kho</option>
               <option value="order">Không</option>
-            </select>
-          </div>
-
-          <div class="field-row">
-            <div class="field">
-              <label for="temperature"><span class="criterion-tag">Nhiệt độ (°C)</span></label>
-              <select id="temperature" name="temperature">
-                <option value="">Chưa xác định</option>
-              </select>
-            </div>
-
-            <div class="field">
-              <label for="pressure"><span class="criterion-tag">Áp suất (bar)</span></label>
-              <select id="pressure" name="pressure">
-                <option value="">Chưa xác định</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="field-row">
-            <div class="field">
-              <label for="garlockThickness"><span class="criterion-tag">Độ dày</span></label>
-              <select id="garlockThickness">
-                <option value="">Chưa xác định</option>
-                <option value="0.8">0,8 mm (1/32")</option>
-                <option value="1.0">1,0 mm</option>
-                <option value="1.6">1,6 mm (1/16")</option>
-                <option value="2.0">2,0 mm (chuẩn)</option>
-                <option value="3.2">3,2 mm (1/8")</option>
-                <option value="other">Độ dày khác</option>
-              </select>
-            </div>
-
-            <div class="field">
-              <label for="performance"><span class="criterion-tag">Hiệu suất</span></label>
-              <select id="performance" name="performance">
-                <option value="">Tất cả mức</option>
-                <option value="1">Mức 1 — Tối ưu</option>
-                <option value="2">Mức 2 — Tốt</option>
-                <option value="3">Mức 3 — Chuẩn</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="field">
-            <label for="certificate"><span class="criterion-tag">Chứng chỉ yêu cầu</span></label>
-            <select id="certificate" name="certificate">
-              <option value="">Không yêu cầu chứng chỉ</option>
-              <option value="fda">FDA 21 CFR 177 (Thực phẩm &amp; Dược phẩm)</option>
-              <option value="9">TA-Luft / VDI 2440 (Kiểm soát rò rỉ khí)</option>
-              <option value="12">Fire Safe — API 607 / ISO 10497</option>
-              <option value="5">BAM / Oxygen-tested (Môi trường oxy cao)</option>
-              <option value="4">WRAS (Nước uống — Anh Quốc)</option>
-              <option value="16">DVGW DIN 3535-6 (Khí gas tự nhiên)</option>
-            </select>
-          </div>
-
-          <div class="field">
-            <label for="stampApplication"><span class="criterion-tag">Ứng dụng thiết bị</span></label>
-            <select id="stampApplication" name="application">
-              <option value="">Chưa xác định</option>
-              <option>Mặt bích đường ống (Pipe flange)</option>
-              <option>Mặt bích bơm / van (Pump / Valve)</option>
-              <option>Thiết bị trao đổi nhiệt (Heat exchanger)</option>
-              <option>Nắp bình áp lực / cửa kiểm tra (Vessel)</option>
-              <option>Ứng dụng khác</option>
             </select>
           </div>
         </form>
