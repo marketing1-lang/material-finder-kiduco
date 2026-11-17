@@ -58,6 +58,17 @@
         "KUKIL INNOT": "kukil-innot",
         "Ningbo Sunwell": "ningbo-sunwell"
       }
+    },
+    "SHAFT_COUPLING_DATA": {
+      "categoryId": "shaft-coupling",
+      "runtimeProducts": 17,
+      "migrated": 17,
+      "held": [],
+      "brands": {
+        "JAC": "jac",
+        "KTR": "ktr",
+        "Kyushu Hasec": "kyushu-hasec"
+      }
     }
   }
 }

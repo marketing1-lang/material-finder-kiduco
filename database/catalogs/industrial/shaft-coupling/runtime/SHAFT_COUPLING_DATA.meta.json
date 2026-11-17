@@ -1,0 +1,152 @@
+{
+  "global": "SHAFT_COUPLING_DATA",
+  "keyOrder": [
+    "version",
+    "sources",
+    "products"
+  ],
+  "derived": [],
+  "value": {
+    "version": "2026-10-30-tech-specs",
+    "sources": [
+      {
+        "id": "jac-profile",
+        "brand": "JAC",
+        "title": "JAC Coupling · Company profile & main products",
+        "url": "https://cdn.komachine.com/media/company-catalog/jac-coupling-2793_jzykbl.pdf"
+      },
+      {
+        "id": "jac-flex",
+        "brand": "JAC",
+        "title": "JAC-Flex Elastomeric Coupling · catalogue hãng",
+        "url": "https://cdn.komachine.com/media/product-catalog/jacoup_54762_ndnewp.pdf"
+      },
+      {
+        "id": "jac-gear",
+        "brand": "JAC",
+        "title": "JAC Gear Coupling · hồ sơ nhà sản xuất",
+        "url": "https://www.gobizkorea.com/user/goods/frontGoodsDetail.do?goods_no=GS20180317110654"
+      },
+      {
+        "id": "ktr-rotex",
+        "brand": "KTR",
+        "title": "ROTEX Standard · KTR Systems",
+        "url": "https://www.ktr.com/uk/en/products/rotex-torsionally-flexible-jaw-couplings/rotex-standard/"
+      },
+      {
+        "id": "ktr-bowex",
+        "brand": "KTR",
+        "title": "BoWex M · KTR Systems",
+        "url": "https://www.ktr.com/uk/en/products/bowex-curved-tooth-gear-couplings/bowex-m/"
+      },
+      {
+        "id": "ktr-gearex",
+        "brand": "KTR",
+        "title": "GEARex all-steel gear couplings · KTR Systems",
+        "url": "https://www.ktr.com/uk/en/products/gearex-all-steel-gear-couplings/"
+      },
+      {
+        "id": "ktr-laminae",
+        "brand": "KTR",
+        "title": "RADEX-N / RIGIFLEX-N steel laminae couplings · KTR Systems",
+        "url": "https://www.ktr.com/us/en/products/steel-laminae-couplings-laminae-couplings/"
+      },
+      {
+        "id": "ktr-polynorm",
+        "brand": "KTR",
+        "title": "POLY-NORM shaft couplings · KTR Systems",
+        "url": "https://www.ktr.com/uk/en/products/poly-norm-torsionally-flexible-fail-safe-shaft-couplings/"
+      },
+      {
+        "id": "kyushu-ns",
+        "brand": "Kyushu Hasec",
+        "title": "NS series gear coupling · Kyushu Hasec",
+        "url": "https://www.kyushu-hasec.co.jp/en/products/gear_coupling/ns_series"
+      },
+      {
+        "id": "kyushu-cbs",
+        "brand": "Kyushu Hasec",
+        "title": "CBS coupling · Kyushu Hasec",
+        "url": "https://www.kyushu-hasec.co.jp/en/products/gear_coupling/cbs_series"
+      },
+      {
+        "id": "kyushu-bs",
+        "brand": "Kyushu Hasec",
+        "title": "BS coupling · Kyushu Hasec",
+        "url": "https://www.kyushu-hasec.co.jp/en/products/bs_coupling"
+      },
+      {
+        "id": "kyushu-fm",
+        "brand": "Kyushu Hasec",
+        "title": "FM series disc coupling · Kyushu Hasec",
+        "url": "https://www.kyushu-hasec.co.jp/en/products/disc_coupling/fm_series"
+      },
+      {
+        "id": "kyushu-hr",
+        "brand": "Kyushu Hasec",
+        "title": "HR coupling · Kyushu Hasec",
+        "url": "https://www.kyushu-hasec.co.jp/en/products/hr_coupling"
+      },
+      {
+        "id": "jac-gear-spec",
+        "brand": "JAC",
+        "title": "JAC Gear Coupling · catalogue thông số",
+        "url": "https://cdn.komachine.com/media/product-catalog/jacoup_54750_lcdrjx.pdf"
+      },
+      {
+        "id": "jac-grid-spec",
+        "brand": "JAC",
+        "title": "JAC Grid Coupling · catalogue thông số",
+        "url": "https://file.hstatic.net/1000288684/file/khop_noi_truc_jac_grid_coupling.pdf"
+      },
+      {
+        "id": "jac-disc-spec",
+        "brand": "JAC",
+        "title": "JAC Disc Coupling · catalogue thông số",
+        "url": "https://cdn.komachine.com/media/product-catalog/jacoup_54751_raerpb.pdf"
+      },
+      {
+        "id": "jac-composite-spec",
+        "brand": "JAC",
+        "title": "JAC Composite Coupling · catalogue thông số",
+        "url": "https://cdn.komachine.com/media/product-catalog/jacoup_54761_spoalh.pdf"
+      },
+      {
+        "id": "jac-tire-spec",
+        "brand": "JAC",
+        "title": "JAC Tire Coupling · catalogue thông số",
+        "url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-95656192-f88e-47f0-9bec-6c4149c64658/73f755fb-540b-4b62-953b-833387ae409e.pdf"
+      },
+      {
+        "id": "ktr-drive-catalogue",
+        "brand": "KTR",
+        "title": "KTR Drive Technology · catalogue thông số",
+        "url": "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/Drive_technology_en.pdf"
+      },
+      {
+        "id": "ktr-rotex-manual",
+        "brand": "KTR",
+        "title": "ROTEX · hướng dẫn lắp ráp và vận hành",
+        "url": "https://www.ktr.com/fileadmin/ktr/media/Manuals/40212es000000.pdf"
+      },
+      {
+        "id": "kyushu-ns-spec",
+        "brand": "Kyushu Hasec",
+        "title": "NS Series · thông số và cách chọn",
+        "url": "https://www.kyushu-hasec.co.jp/en/products/gear_coupling/ns_series/spec"
+      },
+      {
+        "id": "kyushu-bs-spec",
+        "brand": "Kyushu Hasec",
+        "title": "BS Coupling · thông số kỹ thuật",
+        "url": "https://www.kyushu-hasec.co.jp/en/products/bs_coupling/spec"
+      },
+      {
+        "id": "kyushu-fm-spec",
+        "brand": "Kyushu Hasec",
+        "title": "FM Series · thông số kỹ thuật",
+        "url": "https://www.kyushu-hasec.co.jp/en/products/disc_coupling/fm_series/spec"
+      }
+    ]
+  }
+}

@@ -138,7 +138,7 @@
     "label": "Khớp nối trục",
     "sourcePath": "khop-noi-truc",
     "currentAppStatus": "active",
-    "migrationStatus": "pending",
+    "migrationStatus": "complete",
     "displayWhenEmpty": true,
     "order": 2,
     "path": "catalogs/industrial/shaft-coupling"

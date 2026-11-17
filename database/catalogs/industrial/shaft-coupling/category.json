@@ -4,6 +4,5 @@
   "legacyId": "shaft_coupling",
   "groupId": "industrial",
   "label": "Khớp nối trục",
-  "migrationStatus": "pending"
+  "migrationStatus": "complete"
 }
-
