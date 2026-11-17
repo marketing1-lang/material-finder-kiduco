@@ -16,6 +16,7 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 | Dựng git, bảng phân việc, luật phối hợp | Claude | xong | `.gitignore`, `AGENTS.md`, `docs/coordination/`, `tools/tests/workspace-layout.test.js` | |
 | Kế hoạch giai đoạn 1 — chuyển dữ liệu | Claude | xong, đã duyệt | `docs/superpowers/plans/2026-11-17-giai-doan-1-chuyen-du-lieu.md` | |
 | Giai đoạn 1 — chuyển dữ liệu (thực hiện) | Claude | xong | `database/`, `tools/`, `app/*-data.*`, `app/app.js` (khối INVENTORY_DB) | Đã review, đã gộp vào `main` (2026-11-17) |
+| Ảnh thực tế cho dây tết chèn (link ảnh từ web hãng) | Claude | đang làm | `database/catalogs/sealing/gland-packing/products.json`, `tools/build-gland-packing-data.js`, `app/gland-packing-*.js`, `Material-Finder.html`, `tools/test-gland-packing*.js` | |
 
 ## Nhật ký bàn giao
 
