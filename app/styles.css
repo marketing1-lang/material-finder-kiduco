@@ -1102,6 +1102,8 @@ label[for="pressure"] .stamp-letter {
   font-weight: 500;
   backdrop-filter: blur(4px);
 }
+/* Chủ dự án 2026-11-17: bỏ nhãn tên ở góc trái ảnh sản phẩm trên mọi dòng (tên hãng/loại đã có ngay dưới ảnh). */
+.material-image .material-category { display: none; }
 .performance-badge {
   position: absolute;
   top: 8px;

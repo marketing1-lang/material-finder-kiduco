@@ -71,6 +71,9 @@ async function run() {
           .map(el => (el.matches('.criteria-group-title') ? '# ' : '') + el.textContent.replace(/\\s+/g, ' ').trim());
         const gasketOutline = panelOutline();
         const gasketBadges = document.querySelectorAll('.filter-panel .stamp-letter').length;
+        const visibleCornerLabels = () => [...document.querySelectorAll('.material-image .material-category')].filter(el => el.offsetParent && getComputedStyle(el).display !== 'none').length;
+        const gasketCornerLabels = visibleCornerLabels();
+        const gasketPerformanceBadges = [...document.querySelectorAll('.material-image .performance-badge')].filter(el => el.offsetParent).length;
         document.querySelector('[data-line-id="gland_packing"]').click();
         await wait(300);
         const results = document.querySelector('#glandPackingResults');
@@ -105,6 +108,8 @@ async function run() {
           cardsEmptyImage: cards.filter(c => c.querySelector('.material-image .gland-photo-empty') && !c.querySelector('[data-photo-failed]')).length,
           filterOrder: panelOutline(),
           gasketOutline,
+          cornerLabels: gasketCornerLabels + visibleCornerLabels(),
+          gasketPerformanceBadges,
           badges: gasketBadges + document.querySelectorAll('.filter-panel .stamp-letter').length,
           hasApplicationFilter: !!document.querySelector('#glandApplication'),
           photoFallback: await (async () => {
@@ -175,6 +180,8 @@ async function run() {
   assert.deepEqual(desktop.filterOrder, ['# Điều kiện làm việc · STAMP + tốc độ trục', 'Tiết diện dây (mm)', 'Nhiệt độ làm việc (°C)', 'Ứng dụng (loại thiết bị)', 'Môi chất', 'Độ pH môi chất', 'Áp suất làm việc (bar)', 'Tốc độ trục (m/s)', '# Hãng và tồn kho', 'Hãng sản xuất', 'Tình trạng tồn kho'], 'gland packing: STAMP + speed group first, brand and stock last');
   assert.deepEqual(desktop.gasketOutline, ['# Điều kiện làm việc · STAMP', 'Độ dày tấm', 'Nhiệt độ làm việc (°C)', 'Ứng dụng thiết bị', 'Môi chất vận hành', 'Áp suất làm việc (bar)', '# Yêu cầu bổ sung', 'Hiệu suất làm kín', 'Chứng chỉ yêu cầu', '# Hãng và tồn kho', 'Phân khúc hãng', 'Hãng sản xuất', 'Tình trạng tồn kho'], 'gasket sheet: STAMP group in S-T-A-M-P order, brand and stock last');
   assert.equal(desktop.badges, 0, 'no STAMP letter badges');
+  assert.equal(desktop.cornerLabels, 0, 'no name label in the top-left corner of product images');
+  assert.ok(desktop.gasketPerformanceBadges > 0, 'the performance badge on the right stays');
   assert.equal(desktop.hasApplicationFilter, false, 'the free-text application filter is replaced by STAMP A (equipment type)');
   assert.deepEqual(desktop.detailFrame, {
     sameDialogClass: true,

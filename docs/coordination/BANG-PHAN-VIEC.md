@@ -22,6 +22,10 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
 
+### 2026-11-17 · Claude (bỏ nhãn tên góc trái ảnh sản phẩm)
+- Theo yêu cầu chủ dự án: ẩn nhãn `.material-category` (tên hãng / loại ở góc trái trên ảnh) trên mọi dòng bằng một quy tắc CSS trong `app/styles.css`: `.material-image .material-category { display: none; }`. Nhãn "Mức …" ở góc phải (bìa gasket) giữ nguyên.
+- Đã kiểm tra cả 37 dòng: 0 nhãn còn hiện. Code các finder không đổi (vẫn sinh thẻ span, chỉ bị ẩn) — nếu sau này muốn xóa hẳn khỏi markup thì sửa từng finder.
+
 ### 2026-11-17 · Claude (trình bày STAMP thống nhất: bìa gasket + dây tết chèn)
 - Theo yêu cầu chủ dự án: bỏ toàn bộ huy hiệu chữ STAMP (S/T/A/M/P) ở cột tiêu chí và hộp chi tiết; trình bày bằng nhóm có tiêu đề (`.criteria-group-title` trong `app/styles.css`).
 - **Bìa gasket** (`app/index.template` **và** phần thân `Material-Finder.html`, sửa giống hệt nhau — build không tự đồng bộ phần thân HTML): nhóm "Điều kiện làm việc · STAMP" = Độ dày tấm → Nhiệt độ làm việc → Ứng dụng thiết bị → Môi chất vận hành → Áp suất làm việc; nhóm "Yêu cầu bổ sung" = Hiệu suất làm kín, Chứng chỉ; nhóm "Hãng và tồn kho" = Phân khúc hãng, Hãng sản xuất, Tồn kho (đã chuyển `segment-field`, `brand-field` vào trong `#filterForm`). Id các ô không đổi; đã thử lọc hãng / nhiệt độ / tồn kho (11 mã) / phân khúc / đặt lại.
