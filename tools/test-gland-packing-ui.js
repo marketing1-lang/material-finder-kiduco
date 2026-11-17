@@ -74,6 +74,9 @@ async function run() {
         const visibleCornerLabels = () => [...document.querySelectorAll('.material-image .material-category')].filter(el => el.offsetParent && getComputedStyle(el).display !== 'none').length;
         const gasketCornerLabels = visibleCornerLabels();
         const gasketCardBadges = document.querySelectorAll('.material-card .performance-badge, .material-card .brand-segment-badge').length;
+        const visibleStockBadges = () => [...document.querySelectorAll('.material-card .stock-badge')].filter(el => el.offsetParent && getComputedStyle(el).display !== 'none' && !el.classList.contains('review-badge')).length;
+        const gasketStockBadges = visibleStockBadges();
+        const gasketInStockBorders = [...document.querySelectorAll('.material-card.is-in-stock')].filter(el => el.offsetParent && getComputedStyle(el).borderTopColor !== getComputedStyle(document.querySelector('.material-card:not(.is-in-stock)')).borderTopColor).length;
         document.querySelector('[data-line-id="gland_packing"]').click();
         await wait(300);
         const results = document.querySelector('#glandPackingResults');
@@ -110,6 +113,8 @@ async function run() {
           gasketOutline,
           cornerLabels: gasketCornerLabels + visibleCornerLabels(),
           gasketCardBadges,
+          stockBadges: gasketStockBadges + visibleStockBadges(),
+          gasketInStockBorders,
           badges: gasketBadges + document.querySelectorAll('.filter-panel .stamp-letter').length,
           hasApplicationFilter: !!document.querySelector('#glandApplication'),
           photoFallback: await (async () => {
@@ -182,6 +187,8 @@ async function run() {
   assert.equal(desktop.badges, 0, 'no STAMP letter badges');
   assert.equal(desktop.cornerLabels, 0, 'no name label in the top-left corner of product images');
   assert.equal(desktop.gasketCardBadges, 0, 'gasket cards show no "Mức" or "EU/G7" badges');
+  assert.equal(desktop.stockBadges, 0, 'no stock badge on product cards');
+  assert.ok(desktop.gasketInStockBorders > 0, 'in-stock cards keep their blue border');
   assert.equal(desktop.hasApplicationFilter, false, 'the free-text application filter is replaced by STAMP A (equipment type)');
   assert.deepEqual(desktop.detailFrame, {
     sameDialogClass: true,

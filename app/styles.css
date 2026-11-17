@@ -1104,6 +1104,9 @@ label[for="pressure"] .stamp-letter {
 }
 /* Chủ dự án 2026-11-17: bỏ nhãn tên ở góc trái ảnh sản phẩm trên mọi dòng (tên hãng/loại đã có ngay dưới ảnh). */
 .material-image .material-category { display: none; }
+/* Chủ dự án 2026-11-17: thẻ sản phẩm không hiện nhãn tồn kho — hàng tồn kho nhận biết bằng viền xanh (.is-in-stock) và lọc ở cột trái.
+   Nhãn "Đã duyệt" (review-badge) không phải tồn kho nên vẫn hiện. */
+.material-card .stock-badge:not(.review-badge) { display: none; }
 .performance-badge {
   position: absolute;
   top: 8px;

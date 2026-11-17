@@ -124,7 +124,7 @@ function create({data,filters,results,announce}){
     return `<article class="material-card nozzle-card gland-packing-card" data-product-id="${esc(product.id)}">
       <button type="button" class="material-image" data-gland-detail="${esc(product.id)}" aria-label="Xem chi tiết ${esc(product.name)}"><span class="material-category">${esc(product.brand)}</span>${photo(product)}</button>
       <div class="card-content">
-        <div class="product-brand-row"><div class="product-brand">${esc(product.brand)} · ${esc(product.country)}</div><span class="stock-badge stock-unknown">${esc(product.stock_status)}</span>${reviewed?'<span class="stock-badge stock-instock">Đã duyệt</span>':''}</div>
+        <div class="product-brand-row"><div class="product-brand">${esc(product.brand)} · ${esc(product.country)}</div><span class="stock-badge stock-unknown">${esc(product.stock_status)}</span>${reviewed?'<span class="stock-badge stock-instock review-badge">Đã duyệt</span>':''}</div>
         <h3><button type="button" data-gland-detail="${esc(product.id)}">${esc(product.name)}</button></h3>
         <div class="structure-tags">${tags.map(value=>`<span class="structure-tag">${esc(value)}</span>`).join('')}</div>
         <div class="garlock-limits nozzle-limits">${limit('Nhiệt độ',tempLabel(product))}${limit('Áp suất',pressureLabel(product))}${limit('Tốc độ',speedLabel(product))}${limit('Hóa chất',phLabel(product))}</div>

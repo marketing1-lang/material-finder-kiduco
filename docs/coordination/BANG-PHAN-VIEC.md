@@ -22,6 +22,11 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
 
+### 2026-11-17 · Claude (bỏ nhãn tồn kho trên thẻ, giữ viền xanh)
+- Theo yêu cầu chủ dự án: thẻ sản phẩm mọi dòng không hiện nhãn tồn kho; hàng tồn kho nhận biết bằng viền xanh `.material-card.is-in-stock` và bộ lọc tồn kho ở cột trái. Một quy tắc CSS: `.material-card .stock-badge:not(.review-badge) { display: none; }`.
+- Nhãn "Đã duyệt" của dây tết chèn thêm class `review-badge` để vẫn hiện.
+- Giữ nguyên cột "Tồn kho" ở dạng bảng (bìa gasket) và trong bảng so sánh / hộp chi tiết.
+
 ### 2026-11-17 · Claude (bìa gasket: bỏ nhãn "Mức" và "EU/G7" trên thẻ)
 - Theo yêu cầu chủ dự án: bỏ `.performance-badge` ("Mức 1/2/3") và `brandSegmentBadge` ("EU/G7 cao"…) khỏi 3 kiểu thẻ bìa gasket trong `app/app.js` (thẻ KLINGER, Garlock, vật liệu bổ sung). Thẻ chỉ còn nhãn tồn kho.
 - Giữ nguyên: dòng "Phân khúc hãng" trong bảng so sánh, mức hiệu suất trong hộp chi tiết, bộ lọc Phân khúc hãng / Hiệu suất làm kín.
