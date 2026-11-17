@@ -12,7 +12,7 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 | Việc | Ai làm | Trạng thái | File / thư mục sẽ sửa | Ghi chú |
 |---|---|---|---|---|
 | Chuyển dữ liệu dây tết chèn sang `database/` | ChatGPT | xong | `database/catalogs/sealing/gland-packing/`, `tools/tests/database-foundation.test.js` | 17 sản phẩm; đã đưa hết về `needs-review` theo quyết định chủ dự án (Claude, Task 1) |
-| Chặn ổ trục (bearing isolator) trong `app/` | ChatGPT | tạm dừng | `app/bearing-isolator-*.js` | Chủ dự án giao toàn bộ việc chuyển dữ liệu cho Claude (2026-11-17). ChatGPT không sửa `database/`, `tools/`, `app/*-data.*` cho tới khi có phân công mới |
+| Chặn ổ trục (bearing isolator) trong `app/` | ChatGPT | tạm dừng | `app/bearing-isolator-*.js` | Chủ dự án giao toàn bộ việc chuyển dữ liệu cho Claude (2026-11-17). ChatGPT không sửa `database/`, `tools/`, `app/*-data.*` cho tới khi có phân công mới. **2026-11-17: chủ dự án quyết định việc này vẫn do ChatGPT làm tiếp** — xem mục nhật ký "Chặn ổ trục: việc cần làm khi tiếp tục" |
 | Dựng git, bảng phân việc, luật phối hợp | Claude | xong | `.gitignore`, `AGENTS.md`, `docs/coordination/`, `tools/tests/workspace-layout.test.js` | |
 | Kế hoạch giai đoạn 1 — chuyển dữ liệu | Claude | xong, đã duyệt | `docs/superpowers/plans/2026-11-17-giai-doan-1-chuyen-du-lieu.md` | |
 | Giai đoạn 1 — chuyển dữ liệu (thực hiện) | Claude | xong | `database/`, `tools/`, `app/*-data.*`, `app/app.js` (khối INVENTORY_DB) | Đã review, đã gộp vào `main` (2026-11-17) |
@@ -24,6 +24,15 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-17 · Claude (chặn ổ trục: việc cần làm khi tiếp tục — dành cho ChatGPT)
+- Chủ dự án quyết định: chặn ổ trục (bearing isolator) **vẫn do ChatGPT làm tiếp**. Claude không sửa `app/bearing-isolator-*.js`.
+- Hiện trạng Claude thấy: dữ liệu `window.BEARING_ISOLATOR_DATA` (5 dòng Garlock KLOZURE) và `window.BearingIsolatorFinder` đều nạp, nhưng `app/app.js` chưa tạo finder (khác với CinchSeal / động cơ hộp số / khớp nối trục ở `app.js` ~dòng 2314–2316), nên dòng "Phớt cách li ổ trục" chưa hiện sản phẩm nào.
+- Để đồng bộ với các dòng khác (các thay đổi Claude đã làm hôm nay), khi hoàn thiện nên:
+  1. Thẻ: khung `material-card`; không hiện nhãn tên góc trái ảnh, không hiện nhãn tồn kho trên thẻ (CSS chung đã ẩn); ảnh thật của hãng, không có thì để trống.
+  2. So sánh: gọi `root.UniversalProductCompare.attach({ key, root: results, cards: '#<id lưới thẻ>', products, title: 'So sánh phớt cách li ổ trục', brand, name, image, sections, announce })` một lần khi activate, `compareApi.enhance()` cuối `render()`, `compareApi.close()` khi deactivate — mẫu xem `app/shaft-coupling-finder.js`. Nhóm 1 phải là "Nhận dạng" bắt đầu bằng "Hãng sản xuất" và có "Tình trạng tồn kho". Nút "Xuất PDF" tự gắn.
+  3. Hộp chi tiết: khung `detail-dialog` như bìa gasket / dây tết chèn.
+  4. Thêm `bearing_isolator` vào danh sách dòng trong `tools/test-compare-uniform-ui.js`.
 
 ### 2026-11-17 · Claude (so sánh cho 3 dòng còn thiếu)
 - Thêm "+ So sánh" + bảng so sánh theo khuôn chung (`UniversalProductCompare.attach` + `CompareTable`) cho: phớt trục quay CinchSeal (`app/cinchseal-data.js`, chỉ phần code sau dòng dữ liệu — `build-runtime-data.js --global CINCHSEAL_DATA` giữ nguyên, đã thử), động cơ hộp số (`app/nara-samyang-finder.js`), khớp nối trục (`app/shaft-coupling-finder.js`). Mỗi finder: `attachCompare()` một lần khi activate, `compareApi.enhance()` cuối `render()`, `compareApi.close()` khi deactivate.
