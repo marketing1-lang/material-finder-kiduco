@@ -1,2 +1,438 @@
-[]
-
+[
+  {
+    "schemaVersion": 1,
+    "id": "garlock-flood-gard",
+    "categoryId": "bearing-isolator",
+    "brandId": "garlock",
+    "name": "KLOZURE® FLOOD-GARD®",
+    "status": "needs-review",
+    "specifications": {
+      "id": "garlock-flood-gard",
+      "name": "KLOZURE® FLOOD-GARD®",
+      "series": "FLOOD-GARD",
+      "brand": "Garlock",
+      "origin": "Hoa Kỳ",
+      "summary": "Phớt mê cung không tiếp xúc cho thiết bị có mức dầu bôi trơn ngập cao hơn đáy trục.",
+      "applications": [
+        "Bơm",
+        "Động cơ",
+        "Hộp số",
+        "Thiết bị quay"
+      ],
+      "conditions": [
+        "Bôi trơn ngập",
+        "Môi trường ướt"
+      ],
+      "lubrication": [
+        "Dầu ngập"
+      ],
+      "split_solid": [
+        "Nguyên khối"
+      ],
+      "configurations": [
+        "Có bích",
+        "Mặt cắt tiêu chuẩn",
+        "Mặt cắt nhỏ"
+      ],
+      "materials": [],
+      "temp_min_c": -30,
+      "temp_max_c": 204,
+      "max_surface_speed_m_s": 15.24,
+      "misalignment_mm": 0.38,
+      "axial_motion_mm": 0.25,
+      "pressure_max_bar": 0.48,
+      "ip_rating": "IP66 ở phần lớn cấu hình phổ biến",
+      "standards": [
+        "IP66"
+      ],
+      "features": [
+        "Không cần máy ép",
+        "Không tiếp xúc kim loại–kim loại",
+        "Thiết kế unitized cho môi trường ngập"
+      ],
+      "official_url": "https://legacy.garlock.com/en/downloads/flood-gard-garlock-klozure-bearing-isolator",
+      "kiduco_url": "https://www.kiduco.com.vn/vong-lam-kin-bom-garlock-klozure-bearing-isolators-flood-gard",
+      "source_ids": [
+        "kiduco-flood",
+        "garlock-flood"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Garlock — KLOZURE® FLOOD-GARD®",
+        "url": "https://legacy.garlock.com/en/downloads/flood-gard-garlock-klozure-bearing-isolator"
+      },
+      {
+        "title": "KLOZURE Bearing Isolators FLOOD-GARD",
+        "url": "https://www.kiduco.com.vn/vong-lam-kin-bom-garlock-klozure-bearing-isolators-flood-gard"
+      }
+    ],
+    "legacy": {
+      "global": "BEARING_ISOLATOR_DATA",
+      "id": "garlock-flood-gard",
+      "order": 0
+    },
+    "notes": [],
+    "updatedAt": "2026-11-17"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-guardian",
+    "categoryId": "bearing-isolator",
+    "brandId": "garlock",
+    "name": "KLOZURE® GUARDIAN™",
+    "status": "needs-review",
+    "specifications": {
+      "id": "garlock-guardian",
+      "name": "KLOZURE® GUARDIAN™",
+      "series": "GUARDIAN",
+      "brand": "Garlock",
+      "origin": "Hoa Kỳ",
+      "summary": "Dòng đa dụng dùng Cam-Lock và unitizing ring cho bơm, động cơ, hộp số và thiết bị đỡ ổ trục.",
+      "applications": [
+        "Bơm",
+        "Động cơ",
+        "Hộp số",
+        "Gối đỡ",
+        "Tuabin hơi",
+        "Thiết bị quay"
+      ],
+      "conditions": [
+        "Dịch vụ tổng quát",
+        "Bụi bẩn",
+        "Ẩm ướt"
+      ],
+      "lubrication": [
+        "Dầu",
+        "Mỡ"
+      ],
+      "split_solid": [
+        "Nguyên khối"
+      ],
+      "configurations": [
+        "Có bích",
+        "Không bích",
+        "Mặt cắt nhỏ",
+        "Bề rộng hẹp",
+        "Trục bậc",
+        "Lắp đứng",
+        "Gắn bề mặt",
+        "Gối đỡ tách",
+        "GUARDIAN XL"
+      ],
+      "materials": [
+        "Đồng / Bronze",
+        "Inox 316 theo yêu cầu"
+      ],
+      "temp_min_c": -30,
+      "temp_max_c": 204,
+      "max_surface_speed_m_s": 60.9,
+      "misalignment_mm": 0.51,
+      "axial_motion_mm": 0.64,
+      "pressure_max_bar": 0,
+      "ip_rating": "IP65–IP66 tùy cấu hình",
+      "standards": [
+        "API 610",
+        "IEEE 841",
+        "NEMA MG 1",
+        "IP65",
+        "IP66"
+      ],
+      "features": [
+        "Cam-Lock lắp bằng tay",
+        "Unitizing ring",
+        "Không tiếp xúc stator–rotor"
+      ],
+      "official_url": "https://legacy.garlock.com/en/products/guardian",
+      "kiduco_url": "https://www.kiduco.com.vn/vong-lam-kin-bom-garlock-klozure-bearing-isolators-guardian",
+      "source_ids": [
+        "kiduco-guardian",
+        "garlock-guardian"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Garlock — KLOZURE® GUARDIAN™",
+        "url": "https://legacy.garlock.com/en/products/guardian"
+      },
+      {
+        "title": "KLOZURE Bearing Isolators GUARDIAN",
+        "url": "https://www.kiduco.com.vn/vong-lam-kin-bom-garlock-klozure-bearing-isolators-guardian"
+      }
+    ],
+    "legacy": {
+      "global": "BEARING_ISOLATOR_DATA",
+      "id": "garlock-guardian",
+      "order": 1
+    },
+    "notes": [],
+    "updatedAt": "2026-11-17"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-split-guardian",
+    "categoryId": "bearing-isolator",
+    "brandId": "garlock",
+    "name": "KLOZURE® Split GUARDIAN®",
+    "status": "needs-review",
+    "specifications": {
+      "id": "garlock-split-guardian",
+      "name": "KLOZURE® Split GUARDIAN®",
+      "series": "Split GUARDIAN",
+      "brand": "Garlock",
+      "origin": "Hoa Kỳ",
+      "summary": "Kết cấu tách đôi rút ngắn MTTR, lắp quanh trục mà không cần tháo dỡ thiết bị lớn.",
+      "applications": [
+        "Bơm",
+        "Động cơ",
+        "Hộp số",
+        "Gối đỡ",
+        "Quạt",
+        "Thiết bị quay"
+      ],
+      "conditions": [
+        "Dịch vụ tổng quát",
+        "Bụi bẩn",
+        "Ẩm ướt",
+        "Ưu tiên bảo trì nhanh"
+      ],
+      "lubrication": [
+        "Dầu",
+        "Mỡ"
+      ],
+      "split_solid": [
+        "Dạng tách"
+      ],
+      "configurations": [
+        "Có bích",
+        "Gắn bề mặt",
+        "Gối đỡ tách"
+      ],
+      "materials": [
+        "Đồng / Bronze",
+        "Inox 316 theo yêu cầu"
+      ],
+      "temp_min_c": -30,
+      "temp_max_c": 204,
+      "max_surface_speed_m_s": 60.9,
+      "misalignment_mm": 0.51,
+      "axial_motion_mm": 0.64,
+      "pressure_max_bar": 0,
+      "ip_rating": "IP65",
+      "standards": [
+        "API 610",
+        "IEEE 841",
+        "NEMA MG 1",
+        "IP65"
+      ],
+      "features": [
+        "Lắp trong vài phút",
+        "Không cần tháo trục",
+        "Giảm MTTR",
+        "Unitizing ring"
+      ],
+      "official_url": "https://legacy.garlock.com/en/products/split-guardian-isolators",
+      "kiduco_url": "https://www.kiduco.com.vn/san-pham-vat-lieu-lam-kin-garlock-trong-day-chuyen-san-xuat-thep",
+      "source_ids": [
+        "kiduco-steel",
+        "garlock-split"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Garlock — KLOZURE® Split GUARDIAN®",
+        "url": "https://legacy.garlock.com/en/products/split-guardian-isolators"
+      },
+      {
+        "title": "Sản phẩm Garlock trong dây chuyền sản xuất thép",
+        "url": "https://www.kiduco.com.vn/san-pham-vat-lieu-lam-kin-garlock-trong-day-chuyen-san-xuat-thep"
+      }
+    ],
+    "legacy": {
+      "global": "BEARING_ISOLATOR_DATA",
+      "id": "garlock-split-guardian",
+      "order": 2
+    },
+    "notes": [],
+    "updatedAt": "2026-11-17"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-iso-gard",
+    "categoryId": "bearing-isolator",
+    "brandId": "garlock",
+    "name": "KLOZURE® ISO-GARD®",
+    "status": "needs-review",
+    "specifications": {
+      "id": "garlock-iso-gard",
+      "name": "KLOZURE® ISO-GARD®",
+      "series": "ISO-GARD",
+      "brand": "Garlock",
+      "origin": "Hoa Kỳ",
+      "summary": "Phớt cách li composite PTFE gia cường cho môi trường hóa chất và yêu cầu vật liệu tuân thủ FDA.",
+      "applications": [
+        "Bơm",
+        "Động cơ",
+        "Gối đỡ",
+        "Thiết bị hóa chất",
+        "Thiết bị thực phẩm"
+      ],
+      "conditions": [
+        "Hóa chất ăn mòn",
+        "Thực phẩm / dược phẩm",
+        "Dịch vụ tổng quát"
+      ],
+      "lubrication": [
+        "Dầu",
+        "Mỡ",
+        "Purge mỡ"
+      ],
+      "split_solid": [
+        "Nguyên khối"
+      ],
+      "configurations": [
+        "Có bích",
+        "Không bích",
+        "Mặt cắt nhỏ",
+        "Purge mỡ",
+        "Trục bậc",
+        "Lắp đứng",
+        "Gối đỡ tách"
+      ],
+      "materials": [
+        "PTFE gia cường sợi thủy tinh",
+        "O-ring FKM đạt FDA"
+      ],
+      "temp_min_c": -30,
+      "temp_max_c": 204,
+      "max_surface_speed_m_s": 22.9,
+      "misalignment_mm": 0.51,
+      "axial_motion_mm": 0.38,
+      "pressure_max_bar": 0,
+      "ip_rating": "IP55",
+      "standards": [
+        "FDA",
+        "IEEE 841",
+        "NEMA MG 1",
+        "IP55"
+      ],
+      "features": [
+        "Kháng hóa chất",
+        "Rotor và stator PTFE gia cường",
+        "Không cần máy ép"
+      ],
+      "official_url": "https://legacy.garlock.com/en/products/iso-gard-bearing-isolators",
+      "kiduco_url": "https://www.kiduco.com.vn/san-pham-vat-lieu-lam-kin-garlock-trong-day-chuyen-san-xuat-thep",
+      "source_ids": [
+        "kiduco-steel",
+        "garlock-iso"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Garlock — KLOZURE® ISO-GARD®",
+        "url": "https://legacy.garlock.com/en/products/iso-gard-bearing-isolators"
+      },
+      {
+        "title": "Sản phẩm Garlock trong dây chuyền sản xuất thép",
+        "url": "https://www.kiduco.com.vn/san-pham-vat-lieu-lam-kin-garlock-trong-day-chuyen-san-xuat-thep"
+      }
+    ],
+    "legacy": {
+      "global": "BEARING_ISOLATOR_DATA",
+      "id": "garlock-iso-gard",
+      "order": 3
+    },
+    "notes": [],
+    "updatedAt": "2026-11-17"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-sgi",
+    "categoryId": "bearing-isolator",
+    "brandId": "garlock",
+    "name": "KLOZURE® SGi®",
+    "status": "needs-review",
+    "specifications": {
+      "id": "garlock-sgi",
+      "name": "KLOZURE® SGi®",
+      "series": "SGi",
+      "brand": "Garlock",
+      "origin": "Hoa Kỳ",
+      "summary": "Kết hợp phớt mê cung GUARDIAN với công nghệ nối đất trục AEGIS cho động cơ điều khiển bằng biến tần VFD.",
+      "applications": [
+        "Động cơ điện"
+      ],
+      "conditions": [
+        "Động cơ dùng biến tần VFD",
+        "Dịch vụ tổng quát",
+        "Bụi bẩn",
+        "Ẩm ướt"
+      ],
+      "lubrication": [
+        "Dầu",
+        "Mỡ"
+      ],
+      "split_solid": [
+        "Nguyên khối",
+        "Dạng tách"
+      ],
+      "configurations": [
+        "Có bích",
+        "Không bích",
+        "Gắn bề mặt"
+      ],
+      "materials": [
+        "Đồng / Bronze"
+      ],
+      "temp_min_c": -30,
+      "temp_max_c": 204,
+      "max_surface_speed_m_s": 60.9,
+      "misalignment_mm": 0.51,
+      "axial_motion_mm": 0.64,
+      "pressure_max_bar": 0,
+      "ip_rating": "IP65–IP66 tùy cấu hình",
+      "standards": [
+        "AEGIS / VFD",
+        "API 610",
+        "IEEE 841",
+        "NEMA MG 1",
+        "IP65",
+        "IP66"
+      ],
+      "features": [
+        "Nối đất trục AEGIS",
+        "Bảo vệ khỏi dòng điện trục do VFD",
+        "Unitizing ring"
+      ],
+      "official_url": "https://legacy.garlock.com/en/products/sgi-bearing-isolators",
+      "kiduco_url": "https://www.kiduco.com.vn/san-pham-vat-lieu-lam-kin-garlock-trong-day-chuyen-san-xuat-thep",
+      "source_ids": [
+        "kiduco-steel",
+        "garlock-sgi"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Garlock — KLOZURE® SGi®",
+        "url": "https://legacy.garlock.com/en/products/sgi-bearing-isolators"
+      },
+      {
+        "title": "Sản phẩm Garlock trong dây chuyền sản xuất thép",
+        "url": "https://www.kiduco.com.vn/san-pham-vat-lieu-lam-kin-garlock-trong-day-chuyen-san-xuat-thep"
+      }
+    ],
+    "legacy": {
+      "global": "BEARING_ISOLATOR_DATA",
+      "id": "garlock-sgi",
+      "order": 4
+    },
+    "notes": [],
+    "updatedAt": "2026-11-17"
+  }
+]

@@ -87,6 +87,15 @@
       "brands": {
         "Nara Samyang": "nara-samyang"
       }
+    },
+    "BEARING_ISOLATOR_DATA": {
+      "categoryId": "bearing-isolator",
+      "runtimeProducts": 5,
+      "migrated": 5,
+      "held": [],
+      "brands": {
+        "Garlock": "garlock"
+      }
     }
   }
 }

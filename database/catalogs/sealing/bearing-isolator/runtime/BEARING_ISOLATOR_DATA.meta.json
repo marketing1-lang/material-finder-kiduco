@@ -1,0 +1,111 @@
+{
+  "global": "BEARING_ISOLATOR_DATA",
+  "keyOrder": [
+    "schema_version",
+    "retrieved_date",
+    "brand",
+    "product_brand",
+    "country",
+    "scope",
+    "sources",
+    "exclusions",
+    "products"
+  ],
+  "derived": [],
+  "value": {
+    "schema_version": 1,
+    "retrieved_date": "2026-11-13",
+    "brand": "Garlock",
+    "product_brand": "KLOZURE®",
+    "country": "Hoa Kỳ",
+    "scope": "Năm dòng phớt cách li ổ trục Garlock KLOZURE được xác định từ danh mục KIDUCO và còn có hồ sơ kỹ thuật hiện hành trên website Garlock. Dữ liệu ở cấp dòng sản phẩm; mã đặt hàng và kích thước chính xác phải đối chiếu Garlock Product Selector.",
+    "sources": [
+      {
+        "id": "kiduco-category",
+        "owner": "KIDUCO",
+        "title": "Giải pháp làm kín – Phớt cách li ổ trục",
+        "url": "https://www.kiduco.com.vn/giai-phap-lam-kin"
+      },
+      {
+        "id": "kiduco-garlock",
+        "owner": "KIDUCO",
+        "title": "KIDUCO – thương hiệu đại diện Garlock tại Việt Nam",
+        "url": "https://www.kiduco.com.vn/kiduco-kien-dung-thuong-hieu-dai-dien-garlock-tai-viet-nam"
+      },
+      {
+        "id": "kiduco-flood",
+        "owner": "KIDUCO",
+        "title": "KLOZURE Bearing Isolators FLOOD-GARD",
+        "url": "https://www.kiduco.com.vn/vong-lam-kin-bom-garlock-klozure-bearing-isolators-flood-gard"
+      },
+      {
+        "id": "kiduco-guardian",
+        "owner": "KIDUCO",
+        "title": "KLOZURE Bearing Isolators GUARDIAN",
+        "url": "https://www.kiduco.com.vn/vong-lam-kin-bom-garlock-klozure-bearing-isolators-guardian"
+      },
+      {
+        "id": "kiduco-steel",
+        "owner": "KIDUCO",
+        "title": "Sản phẩm Garlock trong dây chuyền sản xuất thép",
+        "url": "https://www.kiduco.com.vn/san-pham-vat-lieu-lam-kin-garlock-trong-day-chuyen-san-xuat-thep"
+      },
+      {
+        "id": "garlock-family",
+        "owner": "Garlock",
+        "title": "KLOZURE Bearing Isolators",
+        "url": "https://legacy.garlock.com/en/products/klozure-bearing-isolators"
+      },
+      {
+        "id": "garlock-flood",
+        "owner": "Garlock",
+        "title": "FLOOD-GARD Bearing Isolator",
+        "url": "https://legacy.garlock.com/en/downloads/flood-gard-garlock-klozure-bearing-isolator"
+      },
+      {
+        "id": "garlock-guardian",
+        "owner": "Garlock",
+        "title": "GUARDIAN Bearing Isolator",
+        "url": "https://legacy.garlock.com/en/products/guardian"
+      },
+      {
+        "id": "garlock-split",
+        "owner": "Garlock",
+        "title": "Split GUARDIAN Isolators",
+        "url": "https://legacy.garlock.com/en/products/split-guardian-isolators"
+      },
+      {
+        "id": "garlock-iso",
+        "owner": "Garlock",
+        "title": "ISO-GARD Bearing Isolators",
+        "url": "https://legacy.garlock.com/en/products/iso-gard-bearing-isolators"
+      },
+      {
+        "id": "garlock-sgi",
+        "owner": "Garlock",
+        "title": "SGi Bearing Isolators",
+        "url": "https://legacy.garlock.com/en/products/sgi-bearing-isolators"
+      },
+      {
+        "id": "garlock-discontinued",
+        "owner": "Garlock",
+        "title": "Discontinued Bearing Isolators",
+        "url": "https://legacy.garlock.com/en/products/discontinued-bearing-isolators"
+      }
+    ],
+    "exclusions": [
+      {
+        "name": "EnDuro™",
+        "reason": "Có trong bài KIDUCO cũ nhưng không còn trong danh mục Bearing Isolators hiện hành của Garlock; không đưa vào kết quả chọn hàng."
+      },
+      {
+        "name": "GMP-I & GMP-II",
+        "reason": "Là mechanical seals trong tài liệu Garlock, không phải bearing isolators; loại để tránh sai nhóm."
+      },
+      {
+        "name": "Split GUARDIAN for Split Pillow Block",
+        "reason": "Được quản lý như một cấu hình của Split GUARDIAN, không tạo dòng sản phẩm trùng."
+      }
+    ]
+  }
+}
