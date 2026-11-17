@@ -1,0 +1,126 @@
+{
+  "global": "NOZZLE_DATA",
+  "keyOrder": [
+    "schema_version",
+    "retrieved_date",
+    "scope",
+    "brands",
+    "sources",
+    "products",
+    "counts",
+    "data_rules"
+  ],
+  "derived": [],
+  "value": {
+    "schema_version": 1,
+    "retrieved_date": "2026-10-29",
+    "scope": "Các mã/biến thể catalogue đã nhập từ 8 tài liệu của 3 hãng; chưa phải toàn bộ catalogue hoặc danh sách tồn kho.",
+    "brands": [
+      {
+        "id": "Lechler",
+        "label": "Lechler",
+        "country": "Đức"
+      },
+      {
+        "id": "CYCO",
+        "label": "CYCO / Changyuan",
+        "country": "Trung Quốc"
+      },
+      {
+        "id": "PNR Italia",
+        "label": "PNR Italia",
+        "country": "Ý"
+      }
+    ],
+    "sources": [
+      {
+        "id": "lechler-490-491",
+        "title": "Lechler 490/491 – Axial-flow full cone nozzles",
+        "short_title": "Lechler 490/491",
+        "url": "https://www.lechler.com/fileadmin/media/kataloge/pdfs/industrie/katalog/EN/03_vollkegel/lechler_full_cone_nozzles_series_490_491.pdf",
+        "local_file": "sources/nozzles/lechler-490-491.pdf",
+        "retrieved_date": "2026-10-29",
+        "sha256": "d29cc5e9e6dbcd600e38c96e9d2b0fd01db8d83193a8acf34d04df4f91934667"
+      },
+      {
+        "id": "lechler-460-461",
+        "title": "Lechler 460/461 – Axial-flow full cone nozzles",
+        "short_title": "Lechler 460/461",
+        "url": "https://www.lechler.com/fileadmin/media/kataloge/pdfs/industrie/katalog/EN/03_vollkegel/lechler_full_cone_nozzles_series_460_461.pdf",
+        "local_file": "sources/nozzles/lechler-460-461.pdf",
+        "retrieved_date": "2026-10-29",
+        "sha256": "a4c5895c870b5ec66f6e493b5ba61edb60784b2c9c4b0df72145c358d4801f54"
+      },
+      {
+        "id": "lechler-468-494",
+        "title": "Lechler 468/494 – Axial-flow full cone nozzles",
+        "short_title": "Lechler 468/494",
+        "url": "https://www.lechler.com/fileadmin/media/kataloge/pdfs/industrie/katalog/EN/03_vollkegel/lechler_full_cone_nozzles_series_468_494.pdf",
+        "local_file": "sources/nozzles/lechler-468-494.pdf",
+        "retrieved_date": "2026-10-29",
+        "sha256": "2a71328f17d81ae2221a20bcabd0cb8bd2872fef403e42dc657aea424f7ef062"
+      },
+      {
+        "id": "pnr-nozzles-accessories",
+        "title": "PNR Italia – Spray nozzles & assembly fittings",
+        "short_title": "PNR Italia",
+        "url": "https://www.pnr.eu/wp-content/uploads/2024/06/PNR-ITALIA-catalogue-nozzles-accessories.pdf",
+        "local_file": "sources/nozzles/pnr-nozzles-accessories.pdf",
+        "retrieved_date": "2026-10-29",
+        "sha256": "a6eed5704197f0414ef97a8f8877417a986d1557d90fda249f08baf3848a8b26"
+      },
+      {
+        "id": "cyco-bb",
+        "title": "CYCO / CCNOZZLE – BB Series Full Cone Spray Nozzle",
+        "short_title": "CYCO / CCNOZZLE",
+        "url": "https://drive.google.com/file/d/1yq09ixFzl-Jog0oEoRvKrjPd-E2qhVUY/view",
+        "local_file": "sources/nozzles/cyco-bb.pdf",
+        "retrieved_date": "2026-10-29",
+        "sha256": "9d214c2ae78f2065f1579668bdcb689d51385d743b4b9c12690793f12fe77bb0",
+        "publisher_index_url": "https://www.cycospraynozzle.com/document-download/"
+      },
+      {
+        "id": "cyco-af",
+        "title": "CYCO – AF Series Hollow Cone Spray Nozzle",
+        "short_title": "CYCO",
+        "url": "https://drive.google.com/file/d/1acx75hj9EnrR8_MgtaQZqSDbhhGMU_XS/view",
+        "local_file": "sources/nozzles/cyco-af.pdf",
+        "retrieved_date": "2026-10-29",
+        "sha256": "b3647631e87b5cf8a45b3ad7914e16037982fb7f9c1658039e21e9de3f524f71",
+        "publisher_index_url": "https://www.cycospraynozzle.com/document-download/"
+      },
+      {
+        "id": "cyco-flat-fan",
+        "title": "CYCO / CCNOZZLE – Flat Fan Nozzle Performance Data 1",
+        "short_title": "CYCO / CCNOZZLE",
+        "url": "https://drive.google.com/file/d/1TngUcu5MjrE0bYZmVSZBLOZL6a5TSsfB/view",
+        "local_file": "sources/nozzles/cyco-flat-fan.pdf",
+        "retrieved_date": "2026-10-29",
+        "sha256": "7ff196c549393a771f56a022770fb02a15e717eeb9e7574313b6469fe735e83a",
+        "publisher_index_url": "https://www.cycospraynozzle.com/document-download/"
+      },
+      {
+        "id": "cyco-spiral",
+        "title": "CYCO / CCNOZZLE - Hollow Cone, Full Cone Spiral Nozzle",
+        "short_title": "CYCO SPJT Spiral",
+        "url": "https://drive.google.com/file/d/1o6cpzBgOjDZhckGaRtT0M4YZG1NkgLbE/view?usp=drive_link",
+        "local_file": "sources/nozzles/cyco-spiral.pdf",
+        "retrieved_date": "2026-10-29",
+        "sha256": "03179b7dc53ca3c5f43adb7c2b18fa7a6b77ebbfd5147811f6c93dd6adda1d19",
+        "publisher_index_url": "https://www.cycospraynozzle.com/document-download/"
+      }
+    ],
+    "counts": {
+      "Lechler": 114,
+      "PNR Italia": 82,
+      "CYCO": 54
+    },
+    "data_rules": [
+      "Không gán giới hạn áp suất thiết kế từ dải áp suất tra lưu lượng.",
+      "Không giả định tiêu chuẩn ren, vật liệu hay mức tồn kho nếu tài liệu không ghi rõ.",
+      "Chỉ quy đổi lưu lượng bằng công thức hãng trong dải cho phép; các dòng sai khác giữ điểm gốc.",
+      "Không tự kết luận sản phẩm các hãng thay thế trực tiếp cho nhau.",
+      "Kích thước dài × rộng là kích thước bao theo bảng hãng; chiều rộng dùng đường kính ngoài hoặc bề rộng qua hai mặt phẳng lớn nhất được công bố, không suy đoán khi tài liệu không ghi."
+    ]
+  }
+}

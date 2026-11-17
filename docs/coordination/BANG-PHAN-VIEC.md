@@ -15,11 +15,17 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 | Chặn ổ trục (bearing isolator) trong `app/` | ChatGPT | tạm dừng | `app/bearing-isolator-*.js` | Chủ dự án giao toàn bộ việc chuyển dữ liệu cho Claude (2026-11-17). ChatGPT không sửa `database/`, `tools/`, `app/*-data.*` cho tới khi có phân công mới |
 | Dựng git, bảng phân việc, luật phối hợp | Claude | xong | `.gitignore`, `AGENTS.md`, `docs/coordination/`, `tools/tests/workspace-layout.test.js` | |
 | Kế hoạch giai đoạn 1 — chuyển dữ liệu | Claude | xong, đã duyệt | `docs/superpowers/plans/2026-11-17-giai-doan-1-chuyen-du-lieu.md` | |
-| Giai đoạn 1 — chuyển dữ liệu (thực hiện) | Claude | đang làm | `database/`, `tools/`, `app/*-data.*`, `app/app.js` (khối INVENTORY_DB) | Nhánh git `claude/giai-doan-1`. Tiến độ: Task 4/9 xong (233 gioăng tấm) |
+| Giai đoạn 1 — chuyển dữ liệu (thực hiện) | Claude | đang làm | `database/`, `tools/`, `app/*-data.*`, `app/app.js` (khối INVENTORY_DB) | Nhánh git `claude/giai-doan-1`. Tiến độ: Task 5/9 xong (638 sản phẩm đã ở database) |
 
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-17 · Claude (giai đoạn 1 · Task 2–5)
+- Toàn bộ 638 sản phẩm của 12 biến dữ liệu runtime đã ở `database/catalogs/` (status `needs-review`).
+- File `app/*-data.*` giờ **sinh từ database**: `node tools/build/build-runtime-data.js --all`. Không sửa tay; không chạy `tools/build-nozzle-data.py` để ghi đè.
+- Test `tools/tests/runtime-parity.test.js` bắt buộc dữ liệu sinh lại khớp baseline `database/reports/migration/runtime-baseline.json`.
+- `tools/build-single-file.js` đang lỗi với `Material-Finder.html` hiện tại (lỗi có từ trước) — Claude xem ở Task 9.
 
 ### 2026-11-17 · Claude (giai đoạn 1 · Task 1)
 - Làm trên nhánh `claude/giai-doan-1`.

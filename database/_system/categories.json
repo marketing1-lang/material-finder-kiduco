@@ -198,7 +198,7 @@
     "label": "Béc phun công nghiệp (Nozzle)",
     "sourcePath": "bec-phun-lam-mat",
     "currentAppStatus": "active",
-    "migrationStatus": "pending",
+    "migrationStatus": "complete",
     "displayWhenEmpty": true,
     "order": 7,
     "path": "catalogs/industrial/nozzle"

@@ -4,6 +4,5 @@
   "legacyId": "nozzle",
   "groupId": "industrial",
   "label": "Béc phun công nghiệp (Nozzle)",
-  "migrationStatus": "pending"
+  "migrationStatus": "complete"
 }
-

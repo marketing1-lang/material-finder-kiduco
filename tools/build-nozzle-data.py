@@ -1,4 +1,8 @@
-"""Build auditable nozzle records from saved manufacturer PDFs and checked table transcriptions.
+"""LƯU Ý (2026-11-17): Dữ liệu béc phun nay lấy từ database/catalogs/industrial/nozzle/products.json.
+app/nozzle-data.json và app/nozzle-data.js được sinh bằng `node tools/build/build-runtime-data.js --global NOZZLE_DATA`.
+KHÔNG chạy script này để ghi đè app/nozzle-data.*; nếu cần nhập lại từ PDF, đưa kết quả vào database/_incoming để kiểm duyệt.
+
+Build auditable nozzle records from saved manufacturer PDFs and checked table transcriptions.
 
 Run inspect-nozzle-pdfs.py first. PDF word coordinates preserve material columns,
 connection restrictions and table row boundaries. No operating limits are inferred.

@@ -106,6 +106,17 @@
         "KTR": "ktr",
         "JAC": "jac"
       }
+    },
+    "NOZZLE_DATA": {
+      "categoryId": "nozzle",
+      "runtimeProducts": 250,
+      "migrated": 250,
+      "held": [],
+      "brands": {
+        "Lechler": "lechler",
+        "PNR Italia": "pnr-italia",
+        "CYCO": "cyco"
+      }
     }
   }
 }
