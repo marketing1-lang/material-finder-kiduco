@@ -33,7 +33,13 @@ node tools/validators/check-links.js
 
 Kết quả ở `reports/verification/link-check.json`. Công cụ chỉ báo cáo, không chặn build.
 
+## Nguồn tài liệu cho web (giai đoạn 2)
+
+Web mới phải hiển thị **`sources` của bản ghi database** (đã thay link ổ đĩa bằng link web). **Không** hiển thị `specifications.sources` hay các link trong `specifications`: đó là dữ liệu runtime cũ, còn 246 đường dẫn `C:/Users/...` (TOMBO, Valqua, TAEHWA, JEIL) chỉ mở được trên máy chủ dự án và lộ đường dẫn thư mục máy tính.
+
 ## Không dùng
+
+- `tools/migration/migrate-runtime.js` cho danh mục đã `complete`: công cụ sẽ từ chối; `--force` chỉ dùng khi thật sự cần dựng lại từ baseline (giữ lại `status`, `applications`, `notes` và bản ghi thêm tay).
 
 - `tools/rebuild-catalog-bundles.js`: chép ngược HTML → `app/`, sẽ ghi đè dữ liệu sinh từ database.
 - `tools/build-single-file.js`: không còn khớp cấu trúc `Material-Finder.html` hiện tại.

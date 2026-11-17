@@ -110,6 +110,30 @@ function validateProduct(product, category, brands, productIds, productIndex, er
   }
 }
 
+/* legacy: liên kết bản ghi với biến dữ liệu runtime trong app/ (xem tools/migration/line-config.js). */
+function validateLegacy(rows, errors) {
+  const { LINES } = require('../migration/line-config.js');
+  const globals = new Set(LINES.map((line) => line.global));
+  const ids = new Map();
+  const orders = new Map();
+  for (const [row, label] of rows) {
+    const { global, id, order } = row.legacy;
+    const prefix = `${label} product ${row.id}`;
+    if (!globals.has(global)) {
+      errors.push(`${prefix} has unknown legacy.global ${global}`);
+      continue;
+    }
+    if (typeof id !== 'string' || !id) errors.push(`${prefix} legacy.id must be a non-empty string`);
+    if (!Number.isInteger(order) || order < 0) errors.push(`${prefix} legacy.order must be an integer >= 0`);
+    const idKey = `${global}:${id}`;
+    const orderKey = `${global}:${order}`;
+    if (ids.has(idKey)) errors.push(`${prefix} duplicate legacy id ${idKey} (also ${ids.get(idKey)})`);
+    if (orders.has(orderKey)) errors.push(`${prefix} duplicate legacy order ${orderKey} (also ${orders.get(orderKey)})`);
+    ids.set(idKey, row.id);
+    orders.set(orderKey, row.id);
+  }
+}
+
 const STOCK_LABELS = new Set(['ton-kho', 'uu-tien']);
 
 function validateStockPolicy(databaseRoot, productIds, errors) {
@@ -206,6 +230,20 @@ function validateDatabase(root) {
     products.forEach((product, index) => validateProduct(product, category, brandIds, productIds, index, errors));
   }
 
+  const legacyRows = [];
+  for (const category of categories) {
+    if (!category || !category.path) continue;
+    const files = [
+      [path.join(databaseRoot, ...category.path.split('/'), 'products.json'), `${category.path}/products.json`],
+      [path.join(databaseRoot, '_incoming', category.id, 'products.json'), `_incoming/${category.id}/products.json`]
+    ];
+    for (const [file, label] of files) {
+      if (!fs.existsSync(file)) continue;
+      const rows = readJson(file, errors);
+      if (Array.isArray(rows)) rows.forEach((row) => row && row.legacy && legacyRows.push([row, label]));
+    }
+  }
+  validateLegacy(legacyRows, errors);
   validateStockPolicy(databaseRoot, productIds, errors);
 
   return {

@@ -174,3 +174,23 @@ test('validator rejects sources that point to a local drive', (t) => {
     assert.match(`${result.stdout}\n${result.stderr}`, /must not point to a local drive/);
   }
 });
+
+test('validator checks legacy runtime references', (t) => {
+  const base = {
+    schemaVersion: 1, categoryId: 'gasket-sheet', brandId: 'klinger', name: 'X', status: 'needs-review',
+    specifications: {}, applications: [], sources: [{ title: 'S', url: 'https://s' }]
+  };
+  const cases = [
+    [[{ ...base, id: 'klinger-a', legacy: { global: 'KLINGER_DATA', id: '1', order: 0 } }, { ...base, id: 'klinger-b', legacy: { global: 'KLINGER_DATA', id: '1', order: 1 } }], /duplicate legacy id KLINGER_DATA:1/],
+    [[{ ...base, id: 'klinger-a', legacy: { global: 'KLINGER_DATA', id: '1', order: 0 } }, { ...base, id: 'klinger-b', legacy: { global: 'KLINGER_DATA', id: '2', order: 0 } }], /duplicate legacy order KLINGER_DATA:0/],
+    [[{ ...base, id: 'klinger-a', legacy: { global: 'NOT_A_GLOBAL', id: '1', order: 0 } }], /unknown legacy.global NOT_A_GLOBAL/],
+    [[{ ...base, id: 'klinger-a', legacy: { global: 'KLINGER_DATA', id: '1', order: -1 } }], /legacy.order/]
+  ];
+  for (const [products, pattern] of cases) {
+    const root = createMinimalDatabase(products);
+    t.after(() => fs.rmSync(root, { recursive: true, force: true }));
+    const result = runValidator(root);
+    assert.notEqual(result.status, 0, String(pattern));
+    assert.match(`${result.stdout}\n${result.stderr}`, pattern);
+  }
+});

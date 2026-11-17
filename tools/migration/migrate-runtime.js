@@ -184,11 +184,43 @@ function writeCategory(categoryId, results, { databaseRoot = DATABASE } = {}) {
     if (ids.has(record.id)) throw new Error(`Duplicate id ${record.id} (${ids.get(record.id)} and ${record.legacy.global}:${record.legacy.id})`);
     ids.set(record.id, `${record.legacy.global}:${record.legacy.id}`);
   }
-  writeJson(path.join(dir, 'products.json'), records);
-  for (const result of results) writeJson(path.join(dir, 'runtime', `${result.meta.global}.meta.json`), result.meta);
+  const productsFile = path.join(dir, 'products.json');
   const incoming = path.join(databaseRoot, '_incoming', categoryId, 'products.json');
-  if (held.length || fs.existsSync(incoming)) writeJson(incoming, held);
-  return { records: records.length, held: held.length };
+  const readRows = (file) => (fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : []);
+  const previousProducts = readRows(productsFile);
+  const previousIncoming = readRows(incoming);
+  const previous = new Map([...previousProducts, ...previousIncoming].map((record) => [record.id, record]));
+  const mergedProducts = keepEdits(records, previous, previousProducts, ids);
+  const mergedHeld = keepEdits(held, previous, previousIncoming, ids);
+  writeJson(productsFile, mergedProducts);
+  for (const result of results) writeJson(path.join(dir, 'runtime', `${result.meta.global}.meta.json`), result.meta);
+  if (mergedHeld.length || fs.existsSync(incoming)) writeJson(incoming, mergedHeld);
+  return { records: mergedProducts.length, held: mergedHeld.length };
+}
+
+/* Trường do người duyệt sửa trong database — chạy lại migration không được ghi đè. */
+const REVIEWER_FIELDS = ['status', 'applications', 'notes'];
+const sameData = (a, b) => JSON.stringify({ ...a, ...Object.fromEntries([...REVIEWER_FIELDS, 'updatedAt'].map((k) => [k, null])) })
+  === JSON.stringify({ ...b, ...Object.fromEntries([...REVIEWER_FIELDS, 'updatedAt'].map((k) => [k, null])) });
+
+function keepEdits(fresh, previous, previousInFile, freshIds) {
+  const merged = fresh.map((record) => {
+    const old = previous.get(record.id);
+    if (!old) return record;
+    const next = { ...record };
+    for (const key of REVIEWER_FIELDS) if (old[key] !== undefined) next[key] = old[key];
+    if (sameData(old, record) && old.updatedAt) next.updatedAt = old.updatedAt;
+    return next;
+  });
+  // Bản ghi thêm tay (không có trong lần chuyển này) được giữ nguyên ở cuối file.
+  for (const record of previousInFile) if (!freshIds.has(record.id)) merged.push(record);
+  return merged;
+}
+
+function assertCanMigrate(categoryMeta, force) {
+  if (categoryMeta.migrationStatus === 'complete' && !force) {
+    throw new Error('Danh mục đã migrate xong; database là nguồn dữ liệu. Chạy lại sẽ dựng lại bản ghi từ baseline — thêm --force nếu thật sự cần.');
+  }
 }
 
 function updateReport(results, brandLabels) {
@@ -215,6 +247,7 @@ function main() {
   }
   const lines = LINES.filter((line) => line.categoryId === categoryId && line.migrated !== false);
   if (!lines.length) throw new Error(`No migratable runtime globals for ${categoryId}`);
+  assertCanMigrate(JSON.parse(fs.readFileSync(path.join(categoryPath(DATABASE, categoryId), 'category.json'), 'utf8')), process.argv.includes('--force'));
   const baseline = JSON.parse(fs.readFileSync(BASELINE_PATH, 'utf8'));
   const today = new Date().toISOString().slice(0, 10);
   // Bản ghi không chạy trong app (RUNTIME_EXCLUDED) không có trong baseline; lấy bản gốc đã lưu riêng.
@@ -245,4 +278,4 @@ function main() {
 
 if (require.main === module) main();
 
-module.exports = { resolveBrand, makeId, collectSources, migrateLine, writeCategory, slug };
+module.exports = { resolveBrand, makeId, collectSources, migrateLine, writeCategory, assertCanMigrate, slug };

@@ -15,11 +15,15 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 | Chặn ổ trục (bearing isolator) trong `app/` | ChatGPT | tạm dừng | `app/bearing-isolator-*.js` | Chủ dự án giao toàn bộ việc chuyển dữ liệu cho Claude (2026-11-17). ChatGPT không sửa `database/`, `tools/`, `app/*-data.*` cho tới khi có phân công mới |
 | Dựng git, bảng phân việc, luật phối hợp | Claude | xong | `.gitignore`, `AGENTS.md`, `docs/coordination/`, `tools/tests/workspace-layout.test.js` | |
 | Kế hoạch giai đoạn 1 — chuyển dữ liệu | Claude | xong, đã duyệt | `docs/superpowers/plans/2026-11-17-giai-doan-1-chuyen-du-lieu.md` | |
-| Giai đoạn 1 — chuyển dữ liệu (thực hiện) | Claude | xong, chờ review cuối | `database/`, `tools/`, `app/*-data.*`, `app/app.js` (khối INVENTORY_DB) | Nhánh git `claude/giai-doan-1`, chưa gộp vào `main` |
+| Giai đoạn 1 — chuyển dữ liệu (thực hiện) | Claude | xong | `database/`, `tools/`, `app/*-data.*`, `app/app.js` (khối INVENTORY_DB) | Nhánh git `claude/giai-doan-1`, đã review, chưa gộp vào `main` |
 
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-17 · Claude (review cuối giai đoạn 1)
+- Review độc lập: không có lỗi nghiêm trọng; đã sửa 2 lỗi quan trọng: (1) `migrate-runtime.js` từ chối chạy lại danh mục đã xong trừ khi `--force`, và khi chạy thì giữ `status`/`applications`/`notes`/ngày sửa và bản ghi thêm tay; (2) validator kiểm tra `legacy` (trùng id/thứ tự, biến không tồn tại).
+- Ghi chú cho giai đoạn 2: web chỉ hiển thị `sources` của bản ghi database, không hiển thị link trong `specifications` (còn đường dẫn ổ C).
 
 ### 2026-11-17 · Claude (giai đoạn 1 · Task 9)
 - Đổi so với kế hoạch: `materials-data.json` có 174 sp nhưng app thực chạy 172. Hai bản ghi KLINGER C-4243, C-4433 làm vỡ giao diện (app.js coi mọi sp hãng KLINGER là bản ghi KLINGER_DATA) nên được giữ ở `database/_incoming/gasket-sheet/` (`legacy.runtime: false`), không lên app. Baseline gioăng tấm = đúng những gì app chạy (172).

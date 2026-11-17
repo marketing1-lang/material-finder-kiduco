@@ -113,6 +113,7 @@ Chọn **A** vì giữ được logic kỹ thuật, nhẹ, và có thể nâng l
 ### 7.6 Tài liệu gốc
 - Mỗi sản phẩm có link tới trang/datasheet của nhà sản xuất trong trường `sources` (`url`, kèm trang nếu có).
 - Ô tìm kiếm tài liệu theo hãng / mã / tên tài liệu, tìm trên danh sách link (không tìm trong nội dung PDF).
+- Chỉ dùng `sources` của bản ghi database; **không** hiển thị link trong `specifications` (dữ liệu runtime cũ còn đường dẫn ổ đĩa `C:/Users/...`). Bổ sung sau giai đoạn 1.
 - Tài liệu nằm sau lớp đăng nhập chung của web, không có phân quyền riêng.
 
 ### 7.7 Xuất PDF so sánh kỹ thuật

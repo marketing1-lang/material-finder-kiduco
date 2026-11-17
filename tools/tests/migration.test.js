@@ -9,7 +9,7 @@ const test = require('node:test');
 const { DATABASE } = require('../lib/workspace-paths.js');
 const { validateDatabase } = require('../validators/validate-database.js');
 const {
-  resolveBrand, makeId, collectSources, migrateLine, writeCategory
+  resolveBrand, makeId, collectSources, migrateLine, writeCategory, assertCanMigrate
 } = require('../migration/migrate-runtime.js');
 
 const LINE = { global: 'X_DATA', categoryId: 'gasket-sheet' };
@@ -95,4 +95,34 @@ test('migration is idempotent and produces records the validator accepts', (t) =
   assert.ok(fs.existsSync(path.join(root, 'catalogs', 'sealing', 'gasket-sheet', 'runtime', 'KLINGER_DATA.meta.json')));
   const result = validateDatabase(root);
   assert.equal(result.ok, true, result.errors.join('\n'));
+});
+
+test('re-running migration keeps reviewer edits, extra records and unchanged dates', (t) => {
+  const root = tempDatabase(t);
+  const value = { products: [{ id: '36', name: 'C-4300', source_url: 'https://k' }, { id: '33', name: 'C-4400', source_url: 'https://k2' }] };
+  const line = { ...LINE, global: 'KLINGER_DATA', defaultBrand: 'klinger' };
+  const file = path.join(root, 'catalogs', 'sealing', 'gasket-sheet', 'products.json');
+  writeCategory('gasket-sheet', [migrateLine(line, value, { today: TODAY })], { databaseRoot: root });
+  const edited = JSON.parse(fs.readFileSync(file, 'utf8'));
+  Object.assign(edited[0], { status: 'reviewed', applications: ['Hơi nước'], notes: ['Đã duyệt'] });
+  edited.push({ schemaVersion: 1, id: 'klinger-new', categoryId: 'gasket-sheet', brandId: 'klinger', name: 'New', status: 'needs-review', specifications: {}, applications: [], sources: [{ title: 'x', url: 'https://x' }], notes: [], updatedAt: TODAY });
+  fs.writeFileSync(file, JSON.stringify(edited, null, 2));
+
+  const later = { products: [value.products[0], { ...value.products[1], name: 'C-4400 v2' }] };
+  writeCategory('gasket-sheet', [migrateLine(line, later, { today: '2026-12-01' })], { databaseRoot: root });
+  const after = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const byId = Object.fromEntries(after.map((record) => [record.id, record]));
+  assert.equal(byId['klinger-36'].status, 'reviewed');
+  assert.deepEqual(byId['klinger-36'].applications, ['Hơi nước']);
+  assert.deepEqual(byId['klinger-36'].notes, ['Đã duyệt']);
+  assert.equal(byId['klinger-36'].updatedAt, TODAY, 'unchanged record keeps its date');
+  assert.equal(byId['klinger-33'].updatedAt, '2026-12-01', 'changed record gets the new date');
+  assert.equal(byId['klinger-33'].name, 'C-4400 v2');
+  assert.ok(byId['klinger-new'], 'record without legacy block is kept');
+});
+
+test('migration refuses a completed category unless forced', () => {
+  assert.throws(() => assertCanMigrate({ migrationStatus: 'complete' }, false), /--force/);
+  assert.doesNotThrow(() => assertCanMigrate({ migrationStatus: 'complete' }, true));
+  assert.doesNotThrow(() => assertCanMigrate({ migrationStatus: 'pending' }, false));
 });
