@@ -18,6 +18,7 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 | Giai đoạn 1 — chuyển dữ liệu (thực hiện) | Claude | xong | `database/`, `tools/`, `app/*-data.*`, `app/app.js` (khối INVENTORY_DB) | Đã review, đã gộp vào `main` (2026-11-17) |
 | Ảnh thực tế cho dây tết chèn (link ảnh từ web hãng) | Claude | xong | `database/catalogs/sealing/gland-packing/products.json`, `tools/build-gland-packing-data.js`, `app/gland-packing-*.js`, `Material-Finder.html`, `tools/test-gland-packing*.js` | |
 | Xuất PDF bảng so sánh (mọi dòng) | Claude | xong | `app/compare-pdf.js` (mới), `app/index.template`, `Material-Finder.html`, `app/styles.css`, `tools/test-compare-pdf-ui.js` (mới) | |
+| Thống nhất khuôn bảng so sánh các dòng | Claude | đang làm | `app/compare-table.js` (mới), `app/product-compare.js`, `app/nozzle-ui.js`, `app/ktr-spider-ui-extended.js`, `app/spiral-wound-finder.js`, `app/gland-packing-finder.js`, `app/app.js` (openComparison), `app/index.template`, `Material-Finder.html`, `tools/test-compare-uniform-ui.js` (mới) | |
 
 ## Nhật ký bàn giao
 
