@@ -2,6 +2,7 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
+const { APP } = require('../lib/workspace-paths.js'); // ảnh trong images[].file luôn nằm ở app/ của workspace
 
 const ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const PRODUCT_STATUSES = new Set(['draft', 'needs-review', 'reviewed', 'published', 'deprecated']);
@@ -74,7 +75,7 @@ function validateSource(source, productLabel, sourceIndex, errors) {
   }
 }
 
-function validateProduct(product, category, brands, productIds, productIndex, errors) {
+function validateProduct(product, category, brands, productIds, productIndex, errors, appRoot) {
   const prefix = `${category.path}/products.json product ${productIndex + 1}`;
   if (!product || typeof product !== 'object' || Array.isArray(product)) {
     errors.push(`${prefix} must be an object`);
@@ -108,15 +109,24 @@ function validateProduct(product, category, brands, productIds, productIndex, er
   } else {
     product.sources.forEach((source, index) => validateSource(source, prefix, index, errors));
   }
-  /* images: ảnh thực tế lấy từ web hãng — chỉ lưu link ảnh và trang chứa ảnh, không lưu file. */
+  /* images: ảnh thực tế của hãng. Hoặc url (link ảnh trên web hãng), hoặc file (ảnh cắt từ PDF của hãng,
+     lưu trong app/assets/ và nhúng vào HTML khi build). pageUrl luôn là trang/PDF gốc chứa ảnh. */
   if (product.images !== undefined) {
     if (!Array.isArray(product.images)) {
       errors.push(`${prefix} images must be an array`);
     } else {
       product.images.forEach((image, index) => {
-        for (const key of ['url', 'pageUrl']) {
+        const keys = image?.file !== undefined ? ['pageUrl'] : ['url', 'pageUrl'];
+        for (const key of keys) {
           if (typeof image?.[key] !== 'string' || !/^https:\/\//i.test(image[key])) {
             errors.push(`${prefix} images[${index}].${key} must be an https URL`);
+          }
+        }
+        if (image?.file !== undefined) {
+          if (typeof image.file !== 'string' || !/^assets\/[A-Za-z0-9_-]+\/[A-Za-z0-9._-]+\.(webp|jpe?g|png)$/.test(image.file)) {
+            errors.push(`${prefix} images[${index}].file must be an image under assets/ (${image.file})`);
+          } else if (!fs.existsSync(path.join(appRoot, ...image.file.split('/')))) {
+            errors.push(`${prefix} images[${index}].file not found in app/ (${image.file})`);
           }
         }
       });
@@ -241,7 +251,7 @@ function validateDatabase(root) {
     }
 
     productCount += products.length;
-    products.forEach((product, index) => validateProduct(product, category, brandIds, productIds, index, errors));
+    products.forEach((product, index) => validateProduct(product, category, brandIds, productIds, index, errors, APP));
   }
 
   const legacyRows = [];

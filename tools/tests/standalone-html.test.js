@@ -34,3 +34,11 @@ test('syncStandalone refuses a missing app file or an unsafe script body', (t) =
 test('Material-Finder.html is in sync with app/', { skip: !fs.existsSync(SINGLE_HTML) }, () => {
   assert.deepEqual(staleBlocks(fs.readFileSync(SINGLE_HTML, 'utf8'), APP), []);
 });
+
+test('syncStandalone inlines gland packing images taken from manufacturer PDFs', (t) => {
+  const dir = fixture(t, { 'gland-packing-data.js': 'x={"image_url":"assets/gland-packing/a.webp"};' });
+  fs.mkdirSync(path.join(dir, 'assets', 'gland-packing'), { recursive: true });
+  fs.writeFileSync(path.join(dir, 'assets', 'gland-packing', 'a.webp'), Buffer.from('RIFF'));
+  const out = syncStandalone('<script data-inline-source="gland-packing-data.js">\n</script>', dir);
+  assert.match(out, /"image_url":"data:image\/webp;base64,UklGRg=="/);
+});

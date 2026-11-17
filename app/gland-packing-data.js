@@ -179,6 +179,7 @@ root.GLAND_PACKING_DATA={
       "spec_mode": "Cuộn tiêu chuẩn",
       "image_url": "https://www.klinger.co.uk/wp-content/uploads/2024/10/k10v2.jpg",
       "image_page_url": "https://www.klinger.co.uk/product/synthetic-fibre-packings/",
+      "image_page": null,
       "status": "needs-review",
       "notes": [
         "Không sử dụng đồng thời các giới hạn cực đại nhiệt độ, áp suất và tốc độ."
@@ -241,8 +242,9 @@ root.GLAND_PACKING_DATA={
         "klinger-k25-tds"
       ],
       "spec_mode": "Cuộn tiêu chuẩn",
-      "image_url": null,
-      "image_page_url": null,
+      "image_url": "assets/gland-packing/klinger-topline-k25.webp",
+      "image_page_url": "https://www.klinger.co.uk/wp-content/uploads/2025/01/k25.pdf",
+      "image_page": 1,
       "status": "needs-review",
       "notes": [
         "Không sử dụng đồng thời các giới hạn cực đại nhiệt độ, áp suất và tốc độ."
@@ -304,8 +306,9 @@ root.GLAND_PACKING_DATA={
         "klinger-k4322-tds"
       ],
       "spec_mode": "Cuộn tiêu chuẩn",
-      "image_url": null,
-      "image_page_url": null,
+      "image_url": "assets/gland-packing/klinger-topline-k4322.webp",
+      "image_page_url": "https://www.klinger.co.uk/wp-content/uploads/2025/01/k4322.pdf",
+      "image_page": 1,
       "status": "needs-review",
       "notes": [
         "Không sử dụng đồng thời các giới hạn cực đại nhiệt độ, áp suất và tốc độ."
@@ -368,8 +371,9 @@ root.GLAND_PACKING_DATA={
         "klinger-k54s-official"
       ],
       "spec_mode": "Cuộn tiêu chuẩn",
-      "image_url": null,
-      "image_page_url": null,
+      "image_url": "assets/gland-packing/klinger-topline-k54s.webp",
+      "image_page_url": "https://www.klinger.co.uk/wp-content/uploads/2025/01/klinger-catalogue-2014.pdf",
+      "image_page": 212,
       "status": "needs-review",
       "notes": [
         "Nguồn công bố áp suất tĩnh; không suy diễn áp suất bơm."
@@ -413,6 +417,7 @@ root.GLAND_PACKING_DATA={
       "spec_mode": "Chưa xác minh",
       "image_url": null,
       "image_page_url": null,
+      "image_page": null,
       "status": "needs-review",
       "notes": [
         "Không sử dụng bản ghi này để chọn kỹ thuật cho đến khi xác minh mã."
@@ -479,6 +484,7 @@ root.GLAND_PACKING_DATA={
       "spec_mode": "Cuộn tiêu chuẩn",
       "image_url": "https://www.klinger.co.uk/wp-content/uploads/2024/10/k4313-image-1.png",
       "image_page_url": "https://www.klinger.co.uk/product/hybrid-packings/",
+      "image_page": null,
       "status": "needs-review",
       "notes": [
         "Không sử dụng đồng thời các giới hạn cực đại nhiệt độ, áp suất và tốc độ."
@@ -543,8 +549,9 @@ root.GLAND_PACKING_DATA={
         "klinger-k3222-tds"
       ],
       "spec_mode": "Cuộn tiêu chuẩn",
-      "image_url": null,
-      "image_page_url": null,
+      "image_url": "assets/gland-packing/klinger-topline-k3222.webp",
+      "image_page_url": "https://www.klinger.co.uk/wp-content/uploads/2025/01/k3222.pdf",
+      "image_page": 1,
       "status": "needs-review",
       "notes": [
         "Không sử dụng đồng thời các giới hạn cực đại nhiệt độ, áp suất và tốc độ."
@@ -615,6 +622,7 @@ root.GLAND_PACKING_DATA={
       "spec_mode": "Cuộn tiêu chuẩn",
       "image_url": "https://chesterton.com/Admin/Public/GetImage.ashx?image=%2fFiles%2fImages%2fProducts%2f1724_1.webp&width=480",
       "image_page_url": "https://chesterton.com/packing-and-gaskets/valve-packing/1724",
+      "image_page": null,
       "status": "needs-review",
       "notes": [],
       "updated_at": "2026-11-17"
@@ -680,6 +688,7 @@ root.GLAND_PACKING_DATA={
       "spec_mode": "Cuộn hoặc bộ vòng",
       "image_url": "https://chesterton.com/Admin/Public/GetImage.ashx?image=%2fFiles%2fImages%2fProducts%2f1400R_1.webp&width=480",
       "image_page_url": "https://chesterton.com/packing-and-gaskets/valve-packing/1400r",
+      "image_page": null,
       "status": "needs-review",
       "notes": [
         "pH 0–14 ngoại trừ oleum, axit nitric bốc khói và nước cường toan."
@@ -748,6 +757,7 @@ root.GLAND_PACKING_DATA={
       "spec_mode": "Cuộn tiêu chuẩn",
       "image_url": "https://chesterton.com/Admin/Public/GetImage.ashx?image=%2fFiles%2fImages%2fProducts%2f1730_1.webp&width=480",
       "image_page_url": "https://chesterton.com/packing-and-gaskets/pump-mixer-and-agitator-packing/1730-mill-pack",
+      "image_page": null,
       "status": "needs-review",
       "notes": [],
       "updated_at": "2026-11-17"
@@ -820,6 +830,7 @@ root.GLAND_PACKING_DATA={
       "spec_mode": "Cuộn tiêu chuẩn",
       "image_url": "https://chesterton.com/Admin/Public/GetImage.ashx?image=%2fFiles%2fImages%2fProducts%2f412-W_1.webp&width=480",
       "image_page_url": "https://chesterton.com/packing-and-gaskets/pump-mixer-and-agitator-packing/412-w",
+      "image_page": null,
       "status": "needs-review",
       "notes": [],
       "updated_at": "2026-11-17"
@@ -885,6 +896,7 @@ root.GLAND_PACKING_DATA={
       "spec_mode": "Cuộn tiêu chuẩn",
       "image_url": "https://chesterton.com/Admin/Public/GetImage.ashx?image=%2fFiles%2fImages%2fProducts%2f1760_1.webp&width=480",
       "image_page_url": "https://chesterton.com/packing-and-gaskets/pump-mixer-and-agitator-packing/1760",
+      "image_page": null,
       "status": "needs-review",
       "notes": [],
       "updated_at": "2026-11-17"
@@ -947,6 +959,7 @@ root.GLAND_PACKING_DATA={
       "spec_mode": "Cuộn tiêu chuẩn",
       "image_url": "https://chesterton.com/Admin/Public/GetImage.ashx?image=%2fFiles%2fImages%2fProducts%2fDualPac_2211_1.webp&width=480",
       "image_page_url": "https://chesterton.com/packing-and-gaskets/pump-mixer-and-agitator-packing/dualpac-2211",
+      "image_page": null,
       "status": "needs-review",
       "notes": [],
       "updated_at": "2026-11-17"
@@ -1011,6 +1024,7 @@ root.GLAND_PACKING_DATA={
       "spec_mode": "Cuộn theo quy cách hãng",
       "image_url": "https://teadit.com/wp-content/uploads/2021/08/XCTIjb63TjatRv84RxjsnTiE0chP5H7ZqxNTjNRj.jpeg",
       "image_page_url": "https://teadit.com/us/produto/style-2000/",
+      "image_page": null,
       "status": "needs-review",
       "notes": [],
       "updated_at": "2026-11-17"
@@ -1074,6 +1088,7 @@ root.GLAND_PACKING_DATA={
       "spec_mode": "Cuộn theo quy cách hãng",
       "image_url": "https://teadit.com/wp-content/uploads/2021/08/1569440090_2200_lado.jpg",
       "image_page_url": "https://teadit.com/us/produto/style-2202/",
+      "image_page": null,
       "status": "needs-review",
       "notes": [],
       "updated_at": "2026-11-17"
@@ -1125,6 +1140,7 @@ root.GLAND_PACKING_DATA={
       "spec_mode": "Theo bảng kích thước VALQUA",
       "image_url": "https://www.valqua.co.jp/products/assets/b41ad48d-3dd9-4ef1-8b49-e3dbd5ff3989.webp",
       "image_page_url": "https://www.valqua.co.jp/products/product-number/7202/",
+      "image_page": null,
       "status": "needs-review",
       "notes": [
         "Áp suất đã đổi từ MPa sang bar theo hệ số 1 MPa = 10 bar."
@@ -1169,8 +1185,9 @@ root.GLAND_PACKING_DATA={
         "valqua-gland-catalogue"
       ],
       "spec_mode": "Theo bảng kích thước VALQUA",
-      "image_url": null,
-      "image_page_url": null,
+      "image_url": "assets/gland-packing/valqua-no-6232.webp",
+      "image_page_url": "https://www.valqua.co.jp/wp-content/uploads/pdf/products/zy03_0611.pdf",
+      "image_page": 22,
       "status": "needs-review",
       "notes": [
         "Catalogue không công bố giới hạn bơm quay cho No.6232; không được suy diễn."

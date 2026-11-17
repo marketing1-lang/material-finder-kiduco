@@ -17,7 +17,11 @@ assert.match(result.javascript, /root\.GLAND_PACKING_DATA/);
 const k10 = result.data.products.find(product => product.id === 'klinger-topline-k10');
 assert.equal(k10.image_url, 'https://www.klinger.co.uk/wp-content/uploads/2024/10/k10v2.jpg');
 assert.equal(k10.image_page_url, 'https://www.klinger.co.uk/product/synthetic-fibre-packings/');
-assert.equal(result.data.products.find(product => product.id === 'valqua-no-6232').image_url, null);
-assert.equal(result.data.products.filter(product => product.image_url).length, 11);
+const v6232 = result.data.products.find(product => product.id === 'valqua-no-6232');
+assert.equal(v6232.image_url, 'assets/gland-packing/valqua-no-6232.webp');
+assert.equal(v6232.image_page_url, 'https://www.valqua.co.jp/wp-content/uploads/pdf/products/zy03_0611.pdf');
+assert.equal(v6232.image_page, 22);
+assert.equal(result.data.products.find(product => product.id === 'klinger-topline-k54g').image_url, null, 'K54G has no verified code, no photo');
+assert.equal(result.data.products.filter(product => product.image_url).length, 16);
 
 console.log('PASS gland packing database-to-runtime build');

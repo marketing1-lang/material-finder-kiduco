@@ -96,7 +96,7 @@ async function run() {
           cardsWithFrame: cards.filter(c => c.querySelector('.material-image') && c.querySelector('.product-brand-row') && c.querySelector('.garlock-limits') && c.querySelector('.card-actions')).length,
           gasketColumns,
           cardsWithVisual: cards.filter(c => c.querySelector('.material-image svg')).length,
-          cardsWithPhoto: cards.filter(c => c.querySelector('.material-image img.gland-photo[src^="https://"]') || c.querySelector('.material-image [data-photo-fallback]')).length,
+          cardsWithPhoto: cards.filter(c => c.querySelector('.material-image img.gland-photo[src^="https://"], .material-image img.gland-photo[src^="data:image/webp"]') || c.querySelector('.material-image [data-photo-fallback]')).length,
           cardsIllustrationOnly: cards.filter(c => c.querySelector('.material-image svg') && !c.querySelector('[data-photo-fallback]')).length,
           photoFallback: await (async () => {
             const img = results.querySelector('.material-image img.gland-photo');
@@ -141,8 +141,8 @@ async function run() {
   assert.equal(desktop.headerInResults, true, 'search sits in the results header like gasket sheet');
   assert.equal(desktop.countBadge, '17');
   assert.equal(desktop.cardsWithFrame, 17, 'every card uses the shared card frame');
-  assert.equal(desktop.cardsWithPhoto, 11, 'cards with a manufacturer photo show it');
-  assert.equal(desktop.cardsIllustrationOnly, 6, 'cards without a photo keep the illustration');
+  assert.equal(desktop.cardsWithPhoto, 16, 'cards with a manufacturer photo show it');
+  assert.equal(desktop.cardsIllustrationOnly, 1, 'cards without a photo keep the illustration');
   assert.notEqual(desktop.photoFallback, false, 'a photo that fails to load falls back to the illustration');
   assert.equal(desktop.detailPhotoLink, 'https://chesterton.com/packing-and-gaskets/valve-packing/1724', 'detail links to the page the photo came from');
   assert.deepEqual(desktop.compare, { buttons: 17, dialogOpen: true, columns: 2, rows: 11 }, 'gland packing compare works like gasket sheet');

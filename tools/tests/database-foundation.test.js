@@ -203,7 +203,9 @@ test('validator checks product images', (t) => {
   const cases = [
     [{ url: 'http://x/a.jpg', pageUrl: 'https://x/p' }, /images\[0\]\.url must be an https URL/],
     [{ url: 'https://x/a.jpg' }, /images\[0\]\.pageUrl must be an https URL/],
-    [{ url: 'C:/a.jpg', pageUrl: 'https://x/p' }, /images\[0\]\.url must be an https URL/]
+    [{ url: 'C:/a.jpg', pageUrl: 'https://x/p' }, /images\[0\]\.url must be an https URL/],
+    [{ file: 'assets/gland-packing/missing.webp', pageUrl: 'https://x/p.pdf', page: 1 }, /images\[0\]\.file not found/],
+    [{ file: '../secret.png', pageUrl: 'https://x/p.pdf', page: 1 }, /images\[0\]\.file must be an image under assets\//]
   ];
   for (const [image, pattern] of cases) {
     const root = createMinimalDatabase([{ ...base, images: [image] }]);

@@ -170,7 +170,7 @@ function create({data,filters,results,announce}){
     return `<div class="gland-dialog-top"><div><span>${esc(product.brand)}</span><h2 id="glandDetailTitle">${esc(product.name)}</h2><p>${esc(product.style)}</p></div><div><button type="button" class="secondary-button" data-gland-copy="${esc(product.name)}">Sao chép tên</button> <button type="button" class="icon-button" data-gland-close aria-label="Đóng">×</button></div></div>
       <div class="gland-dialog-body"><table><tbody>${rows.map(([label,value])=>`<tr><th>${esc(label)}</th><td>${esc(value)}</td></tr>`).join('')}</tbody></table>
       ${product.notes.length?`<section><h3>Lưu ý kỹ thuật</h3><ul>${product.notes.map(note=>`<li>${esc(note)}</li>`).join('')}</ul></section>`:''}
-      <section><h3>Nguồn đối chiếu</h3><ul>${sourceLinks}${product.image_page_url?`<li><a href="${esc(product.image_page_url)}" target="_blank" rel="noopener noreferrer" data-gland-photo-page>Trang hãng có ảnh sản phẩm ↗</a></li>`:''}</ul></section></div>`;
+      <section><h3>Nguồn đối chiếu</h3><ul>${sourceLinks}${product.image_page_url?`<li><a href="${esc(product.image_page_url)}" target="_blank" rel="noopener noreferrer" data-gland-photo-page>${product.image_page?`Tài liệu hãng có ảnh sản phẩm — trang ${esc(product.image_page)}`:'Trang hãng có ảnh sản phẩm'} ↗</a></li>`:''}</ul></section></div>`;
   }
 
   function openDetail(id){

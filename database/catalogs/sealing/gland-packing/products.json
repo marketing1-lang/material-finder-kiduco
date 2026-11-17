@@ -138,7 +138,16 @@
     "notes": [
       "Không sử dụng đồng thời các giới hạn cực đại nhiệt độ, áp suất và tốc độ."
     ],
-    "updatedAt": "2026-11-17"
+    "updatedAt": "2026-11-17",
+    "images": [
+      {
+        "file": "assets/gland-packing/klinger-topline-k25.webp",
+        "pageUrl": "https://www.klinger.co.uk/wp-content/uploads/2025/01/k25.pdf",
+        "page": 1,
+        "title": "Ảnh cắt từ datasheet KLINGER TopLine K25 (trang 1)",
+        "retrievedAt": "2026-11-17"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -201,7 +210,16 @@
     "notes": [
       "Không sử dụng đồng thời các giới hạn cực đại nhiệt độ, áp suất và tốc độ."
     ],
-    "updatedAt": "2026-11-17"
+    "updatedAt": "2026-11-17",
+    "images": [
+      {
+        "file": "assets/gland-packing/klinger-topline-k4322.webp",
+        "pageUrl": "https://www.klinger.co.uk/wp-content/uploads/2025/01/k4322.pdf",
+        "page": 1,
+        "title": "Ảnh cắt từ datasheet KLINGER TopLine K4322 (trang 1)",
+        "retrievedAt": "2026-11-17"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -264,7 +282,16 @@
     "notes": [
       "Nguồn công bố áp suất tĩnh; không suy diễn áp suất bơm."
     ],
-    "updatedAt": "2026-11-17"
+    "updatedAt": "2026-11-17",
+    "images": [
+      {
+        "file": "assets/gland-packing/klinger-topline-k54s.webp",
+        "pageUrl": "https://www.klinger.co.uk/wp-content/uploads/2025/01/klinger-catalogue-2014.pdf",
+        "page": 212,
+        "title": "Ảnh cắt từ catalogue KLINGER 2014, trang KLINGER TopLine K54S (trang 212)",
+        "retrievedAt": "2026-11-17"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -449,7 +476,16 @@
     "notes": [
       "Không sử dụng đồng thời các giới hạn cực đại nhiệt độ, áp suất và tốc độ."
     ],
-    "updatedAt": "2026-11-17"
+    "updatedAt": "2026-11-17",
+    "images": [
+      {
+        "file": "assets/gland-packing/klinger-topline-k3222.webp",
+        "pageUrl": "https://www.klinger.co.uk/wp-content/uploads/2025/01/k3222.pdf",
+        "page": 1,
+        "title": "Ảnh cắt từ datasheet KLINGER TopLine K3222 (trang 1)",
+        "retrievedAt": "2026-11-17"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -1152,6 +1188,15 @@
     "notes": [
       "Catalogue không công bố giới hạn bơm quay cho No.6232; không được suy diễn."
     ],
-    "updatedAt": "2026-11-17"
+    "updatedAt": "2026-11-17",
+    "images": [
+      {
+        "file": "assets/gland-packing/valqua-no-6232.webp",
+        "pageUrl": "https://www.valqua.co.jp/wp-content/uploads/pdf/products/zy03_0611.pdf",
+        "page": 22,
+        "title": "Ảnh cắt từ catalogue VALQUA ZY03, ảnh có chú thích \"No.6232\" (trang PDF 22, trang in 39)",
+        "retrievedAt": "2026-11-17"
+      }
+    ]
   }
 ]
