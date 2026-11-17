@@ -105,6 +105,38 @@ function validateProduct(product, category, brands, productIds, productIndex, er
   }
 }
 
+const STOCK_LABELS = new Set(['ton-kho', 'uu-tien']);
+
+function validateStockPolicy(databaseRoot, productIds, errors) {
+  const file = path.join(databaseRoot, 'kiduco', 'stock-policy.json');
+  if (!fs.existsSync(file)) return;
+  const policy = readJson(file, errors);
+  if (!policy) return;
+  if (policy.schemaVersion !== 1) errors.push('kiduco/stock-policy.json schemaVersion must be 1');
+  const seen = new Set();
+  requireArray(policy.entries, 'kiduco/stock-policy.json entries', errors).forEach((entry, index) => {
+    const prefix = `kiduco/stock-policy.json entry ${index + 1}`;
+    if (!entry || typeof entry !== 'object') {
+      errors.push(`${prefix} must be an object`);
+      return;
+    }
+    if (!productIds.has(entry.productId)) errors.push(`${prefix} references unknown product ${entry.productId}`);
+    if (seen.has(entry.productId)) errors.push(`${prefix} duplicates product ${entry.productId}`);
+    seen.add(entry.productId);
+    if (!Array.isArray(entry.labels) || entry.labels.length === 0) {
+      errors.push(`${prefix} labels must be a non-empty array`);
+    } else {
+      for (const label of entry.labels) if (!STOCK_LABELS.has(label)) errors.push(`${prefix} has unknown label ${label}`);
+    }
+    if (!Array.isArray(entry.thicknessesMm) || entry.thicknessesMm.some((value) => typeof value !== 'number' || !(value > 0))) {
+      errors.push(`${prefix} thicknessesMm must be an array of positive numbers (mm thickness)`);
+    }
+    if (typeof entry.effectiveFrom !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(entry.effectiveFrom)) {
+      errors.push(`${prefix} effectiveFrom must be YYYY-MM-DD`);
+    }
+  });
+}
+
 function validateDatabase(root) {
   const databaseRoot = path.resolve(root);
   const errors = [];
@@ -168,6 +200,8 @@ function validateDatabase(root) {
     productCount += products.length;
     products.forEach((product, index) => validateProduct(product, category, brandIds, productIds, index, errors));
   }
+
+  validateStockPolicy(databaseRoot, productIds, errors);
 
   return {
     ok: errors.length === 0,

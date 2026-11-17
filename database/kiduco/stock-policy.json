@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "productId": "klinger-8",
+      "labels": [
+        "ton-kho"
+      ],
+      "thicknessesMm": [
+        0.5,
+        1,
+        1.5,
+        2,
+        3,
+        5
+      ],
+      "effectiveFrom": "2026-11-17",
+      "notes": "Chuyển từ INVENTORY_DB trong app/app.js (giai đoạn 1)."
+    },
+    {
+      "productId": "klinger-9",
+      "labels": [
+        "ton-kho"
+      ],
+      "thicknessesMm": [
+        0.5,
+        0.8,
+        1,
+        1.5,
+        2,
+        3,
+        5
+      ],
+      "effectiveFrom": "2026-11-17",
+      "notes": "Chuyển từ INVENTORY_DB trong app/app.js (giai đoạn 1)."
+    },
+    {
+      "productId": "klinger-33",
+      "labels": [
+        "ton-kho"
+      ],
+      "thicknessesMm": [
+        0.5,
+        1,
+        1.5,
+        2,
+        3,
+        5
+      ],
+      "effectiveFrom": "2026-11-17",
+      "notes": "Chuyển từ INVENTORY_DB trong app/app.js (giai đoạn 1)."
+    },
+    {
+      "productId": "klinger-36",
+      "labels": [
+        "ton-kho"
+      ],
+      "thicknessesMm": [
+        0.5,
+        1,
+        1.5,
+        2,
+        3,
+        5
+      ],
+      "effectiveFrom": "2026-11-17",
+      "notes": "Chuyển từ INVENTORY_DB trong app/app.js (giai đoạn 1)."
+    },
+    {
+      "productId": "garlock-g-3500",
+      "labels": [
+        "ton-kho"
+      ],
+      "thicknessesMm": [
+        0.8,
+        1.2,
+        1.6,
+        3.2
+      ],
+      "effectiveFrom": "2026-11-17",
+      "notes": "Chuyển từ INVENTORY_DB trong app/app.js (giai đoạn 1)."
+    },
+    {
+      "productId": "garlock-g-9800",
+      "labels": [
+        "ton-kho"
+      ],
+      "thicknessesMm": [
+        0.8,
+        1.2,
+        1.6,
+        3.2
+      ],
+      "effectiveFrom": "2026-11-17",
+      "notes": "Chuyển từ INVENTORY_DB trong app/app.js (giai đoạn 1)."
+    },
+    {
+      "productId": "garlock-g-5500",
+      "labels": [
+        "ton-kho"
+      ],
+      "thicknessesMm": [
+        0.8,
+        1.2,
+        1.6,
+        3.2
+      ],
+      "effectiveFrom": "2026-11-17",
+      "notes": "Chuyển từ INVENTORY_DB trong app/app.js (giai đoạn 1)."
+    },
+    {
+      "productId": "garlock-g-3000",
+      "labels": [
+        "ton-kho"
+      ],
+      "thicknessesMm": [
+        0.8,
+        1.2,
+        1.6,
+        3.2
+      ],
+      "effectiveFrom": "2026-11-17",
+      "notes": "Chuyển từ INVENTORY_DB trong app/app.js (giai đoạn 1)."
+    },
+    {
+      "productId": "garlock-g-3500-epx",
+      "labels": [
+        "ton-kho"
+      ],
+      "thicknessesMm": [
+        0.8,
+        1.2,
+        1.6,
+        3.2
+      ],
+      "effectiveFrom": "2026-11-17",
+      "notes": "Chuyển từ INVENTORY_DB trong app/app.js (giai đoạn 1)."
+    },
+    {
+      "productId": "champion-c-af120",
+      "labels": [
+        "ton-kho"
+      ],
+      "thicknessesMm": [
+        0.5,
+        1,
+        1.5,
+        2,
+        3,
+        3.2,
+        5
+      ],
+      "effectiveFrom": "2026-11-17",
+      "notes": "Chuyển từ INVENTORY_DB trong app/app.js (giai đoạn 1)."
+    },
+    {
+      "productId": "champion-c-af154",
+      "labels": [
+        "ton-kho"
+      ],
+      "thicknessesMm": [
+        0.5,
+        1,
+        1.5,
+        2
+      ],
+      "effectiveFrom": "2026-11-17",
+      "notes": "Chuyển từ INVENTORY_DB trong app/app.js (giai đoạn 1)."
+    }
+  ]
+}
