@@ -21,6 +21,10 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
 
+### 2026-11-17 · Claude (phạm vi)
+- Chủ dự án chốt: phạm vi workspace này là **chỉnh `Material-Finder.html` và bổ sung dữ liệu vào `database/`**. Deploy lên web thực tế là phần việc khác.
+- 3 việc trước khi deploy (bỏ admin mật khẩu cứng, thay 246 đường dẫn `C:/Users/...`, đổi tên `index.html`) được ghi trong bản thiết kế, mục 8, để phần deploy làm.
+
 ### 2026-11-17 · Claude (dây tết chèn: so sánh)
 - Dây tết chèn có nút "+ So sánh" (dùng `app/product-compare.js`), bảng so sánh 11 thông số. Như bìa gasket: chi tiết mở bằng cách bấm ảnh hoặc tên sản phẩm.
 - `tools/test-gland-packing-ui.js` kiểm tra luôn luồng so sánh.

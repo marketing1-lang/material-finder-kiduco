@@ -138,6 +138,11 @@ Chọn **A** vì giữ được logic kỹ thuật, nhẹ, và có thể nâng l
 
 Giai đoạn 3–5 sẽ được thiết kế chi tiết khi tới lượt. Bản này chỉ đi sâu giai đoạn 1 và nền của giai đoạn 2.
 
+**Phạm vi của workspace này (chủ dự án chốt 2026-11-17):** chỉnh sửa `Material-Finder.html` (qua `app/` và công cụ build) và bổ sung dữ liệu liên quan vào `database/`. **Đưa web lên hosting thực tế (deploy, đăng nhập) là phần việc khác**, không làm ở đây. Việc cần làm trước khi deploy, giao cho phần deploy:
+- Bỏ màn hình admin mật khẩu cứng `KIDUCO` trong `app/app.js` (mục 7.9).
+- Thay 246 đường dẫn ổ đĩa `C:/Users/...` còn trong dữ liệu runtime (TOMBO, Valqua, TAEHWA, JEIL) bằng link web — link thay thế đã có trong `sources` của bản ghi database.
+- Đổi tên file thành `index.html` khi đưa lên.
+
 ### Giai đoạn 1 — chi tiết
 
 - Đây chính là việc "migration" mà `AGENTS.md` yêu cầu phải có chỉ thị rõ; tài liệu này (khi được duyệt) là chỉ thị đó.
