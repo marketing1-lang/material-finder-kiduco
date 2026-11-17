@@ -1,0 +1,98 @@
+{
+  "global": "NARA_SAMYANG_DATA",
+  "keyOrder": [
+    "schema_version",
+    "retrieved_date",
+    "brand",
+    "scope",
+    "sources",
+    "products"
+  ],
+  "derived": [],
+  "value": {
+    "schema_version": 1,
+    "retrieved_date": "2026-10-30",
+    "brand": "Nara Samyang",
+    "scope": "Dữ liệu ở cấp dòng sản phẩm, đối chiếu theo catalogue Nara Samyang và trang giới thiệu sản phẩm. Dải công suất và tỉ số truyền không thay thế bảng chọn model theo tải, hệ số phục vụ và vị trí lắp.",
+    "sources": [
+      {
+        "id": "official_library",
+        "title": "Samyang Motor – thư viện tài liệu kỹ thuật",
+        "url": "https://www.samyangmotor.co.kr/PDS/boardlist.php",
+        "type": "official"
+      },
+      {
+        "id": "max_catalog",
+        "title": "Nara Samyang MAX Geared Motor catalogue",
+        "url": "https://www.samyangmotor.co.kr/PDS/download.php?board_id=45",
+        "type": "official_catalogue"
+      },
+      {
+        "id": "max2_catalog",
+        "title": "Nara Samyang MAX II Geared Motor catalogue",
+        "url": "https://www.samyangmotor.co.kr/PDS/download.php?board_id=46",
+        "type": "official_catalogue"
+      },
+      {
+        "id": "super_catalog",
+        "title": "Nara Samyang Super Max Geared Motor catalogue",
+        "url": "https://www.samyangmotor.co.kr/PDS/download.php?board_id=47",
+        "type": "official_catalogue"
+      },
+      {
+        "id": "hypo_catalog",
+        "title": "Nara Samyang HYPO MAX catalogue",
+        "url": "https://www.samyangmotor.co.kr/PDS/download.php?board_id=54",
+        "type": "official_catalogue"
+      },
+      {
+        "id": "bevel_catalog",
+        "title": "Nara Samyang Helical Bevel Geared Motor catalogue",
+        "url": "https://www.samyangmotor.co.kr/PDS/download.php?board_id=63",
+        "type": "official_catalogue"
+      },
+      {
+        "id": "worm_catalog",
+        "title": "Nara Samyang Helical Worm Reducer catalogue",
+        "url": "https://www.samyangmotor.co.kr/PDS/download.php?board_id=52",
+        "type": "official_catalogue"
+      },
+      {
+        "id": "max_ref",
+        "title": "Max Gear Motor – thông tin dòng và bảng model",
+        "url": "https://narasamyang.vn/dong-co-giam-toc-max-gear-motor-nara-samyang/",
+        "type": "reference"
+      },
+      {
+        "id": "max2_ref",
+        "title": "Max2 Gear Motor – thông tin dòng và bảng model",
+        "url": "https://narasamyang.vn/dong-co-giam-toc-max2-gear-motor-nara-samyang/",
+        "type": "reference"
+      },
+      {
+        "id": "super_ref",
+        "title": "Super Max Gear Motor – thông tin dòng và bảng model",
+        "url": "https://narasamyang.vn/dong-co-giam-toc-tai-nang-super-max-gear-motor-samyang/",
+        "type": "reference"
+      },
+      {
+        "id": "hypo_ref",
+        "title": "Hypo Max Gear Motor – thông tin dòng và bảng model",
+        "url": "https://narasamyang.vn/hypo-max-gear-motor-nara-samyang/",
+        "type": "reference"
+      },
+      {
+        "id": "bevel_ref",
+        "title": "Helical Bevel Gear Motor – thông tin dòng",
+        "url": "https://narasamyang.vn/dong-co-giam-toc-helical-bevel-gear-motor-nara-samyang/",
+        "type": "reference"
+      },
+      {
+        "id": "worm_ref",
+        "title": "Helical Worm Gear Motor – thông tin dòng",
+        "url": "https://narasamyang.vn/dong-co-giam-toc-helical-worm-gear-motor-nara-samyang/",
+        "type": "reference"
+      }
+    ]
+  }
+}

@@ -78,6 +78,15 @@
       "brands": {
         "CinchSeal": "cinchseal"
       }
+    },
+    "NARA_SAMYANG_DATA": {
+      "categoryId": "gear-motor",
+      "runtimeProducts": 6,
+      "migrated": 6,
+      "held": [],
+      "brands": {
+        "Nara Samyang": "nara-samyang"
+      }
     }
   }
 }

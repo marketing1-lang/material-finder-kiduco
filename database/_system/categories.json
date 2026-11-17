@@ -210,7 +210,7 @@
     "label": "Động cơ hộp số (Gear Motor)",
     "sourcePath": "dong-co-va-hop-so-giam-toc",
     "currentAppStatus": "active",
-    "migrationStatus": "pending",
+    "migrationStatus": "complete",
     "displayWhenEmpty": true,
     "order": 8,
     "path": "catalogs/industrial/gear-motor"

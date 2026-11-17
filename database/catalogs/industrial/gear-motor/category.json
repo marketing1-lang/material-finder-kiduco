@@ -4,6 +4,5 @@
   "legacyId": "gear_motor",
   "groupId": "industrial",
   "label": "Động cơ hộp số (Gear Motor)",
-  "migrationStatus": "pending"
+  "migrationStatus": "complete"
 }
-
