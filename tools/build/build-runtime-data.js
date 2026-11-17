@@ -34,7 +34,7 @@ function recordsOf(global, { databaseRoot = DATABASE } = {}) {
     path.join(databaseRoot, '_incoming', line.categoryId, 'products.json')
   ];
   return files.filter((file) => fs.existsSync(file)).flatMap(readJson)
-    .filter((record) => record.legacy && record.legacy.global === global)
+    .filter((record) => record.legacy && record.legacy.global === global && record.legacy.runtime !== false)
     .sort((a, b) => a.legacy.order - b.legacy.order);
 }
 
@@ -58,6 +58,36 @@ function assembleGlobal(global, options = {}) {
 
 const pretty = (value) => JSON.stringify(value, null, 2);
 
+/*
+ * Biểu thức JS cho `value`; chuỗi dài lặp lại (vd. ảnh base64 dùng chung) chỉ viết một lần trong mảng __S.
+ * Trả về { prelude, expression }: prelude rỗng khi không có chuỗi lặp.
+ */
+function jsLiteral(value, { minLength = 1000 } = {}) {
+  const counts = new Map();
+  const walk = (node) => {
+    if (typeof node === 'string') {
+      if (node.includes('\u0001')) throw new Error('value contains the reserved \\u0001 character');
+      if (node.length >= minLength) counts.set(node, (counts.get(node) || 0) + 1);
+    } else if (node && typeof node === 'object') {
+      Object.values(node).forEach(walk);
+    }
+  };
+  walk(value);
+  const shared = [...counts].filter(([, count]) => count > 1).map(([text]) => text);
+  if (!shared.length) return { prelude: '', expression: pretty(value) };
+  const index = new Map(shared.map((text, i) => [text, i]));
+  const json = JSON.stringify(value, (_key, node) => (typeof node === 'string' && index.has(node) ? `\u0001S${index.get(node)}\u0001` : node), 2);
+  return {
+    prelude: `const __S = ${JSON.stringify(shared)};\n`,
+    expression: json.replace(/"\\u0001S(\d+)\\u0001"/g, '__S[$1]')
+  };
+}
+
+function assignment(target, value) {
+  const { prelude, expression } = jsLiteral(value);
+  return prelude ? `(function () {\n${prelude}${target} = ${expression};\n})();\n` : `${target} = ${expression};\n`;
+}
+
 function writeRuntime(global, { appDir = APP } = {}) {
   const line = lineOf(global);
   const value = assembleGlobal(global);
@@ -73,8 +103,9 @@ function writeRuntime(global, { appDir = APP } = {}) {
     const jac = value.jac_products;
     const { jac_products: _omit, ...rest } = value;
     const ktrOnly = { ...rest, products: value.products.filter((product) => product.brand !== 'JAC') };
-    write(line.outputs.js, `/* Sinh tự động từ database — không sửa tay. */\nwindow.KTR_SPIDER_DATA = ${pretty(ktrOnly)};\n`);
-    write(line.outputs.jacJs, `/* Sinh tự động từ database — không sửa tay. */\n(function (root) {\n  'use strict';\n  const data = root.KTR_SPIDER_DATA;\n  if (!data || !Array.isArray(data.products)) return;\n  const jacProducts = ${pretty(jac)};\n  data.products.push(...jacProducts);\n  data.jac_products = jacProducts;\n})(typeof window !== 'undefined' ? window : globalThis);\n`);
+    write(line.outputs.js, `/* Sinh tự động từ database — không sửa tay. */\n${assignment('window.KTR_SPIDER_DATA', ktrOnly)}`);
+    const jacLiteral = jsLiteral(jac);
+    write(line.outputs.jacJs, `/* Sinh tự động từ database — không sửa tay. */\n(function (root) {\n  'use strict';\n  const data = root.KTR_SPIDER_DATA;\n  if (!data || !Array.isArray(data.products)) return;\n${jacLiteral.prelude}  const jacProducts = ${jacLiteral.expression};\n  data.products.push(...jacProducts);\n  data.jac_products = jacProducts;\n})(typeof window !== 'undefined' ? window : globalThis);\n`);
   } else if (line.outputs.keepCodeAfterFirstLine) {
     // Dòng 1 là dữ liệu; phần sau là mã (vd. CinchSealFinder) — giữ nguyên.
     const existing = fs.readFileSync(path.join(appDir, line.outputs.js), 'utf8');
@@ -84,7 +115,7 @@ function writeRuntime(global, { appDir = APP } = {}) {
     const code = existing.slice(existing.indexOf('\n') + 1);
     write(line.outputs.js, `window.${global}=${JSON.stringify(value)};\n${code}`);
   } else if (line.outputs.js) {
-    write(line.outputs.js, `window.${global} = ${pretty(value)};\n`);
+    write(line.outputs.js, assignment(`window.${global}`, value));
   }
   return written;
 }
@@ -106,4 +137,4 @@ if (require.main === module) {
   for (const global of globals) console.log(`${global}: ${writeRuntime(global).join(', ')}`);
 }
 
-module.exports = { assembleGlobal, writeRuntime, recordsOf };
+module.exports = { assembleGlobal, writeRuntime, recordsOf, jsLiteral };

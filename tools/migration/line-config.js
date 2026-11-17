@@ -97,4 +97,16 @@ const LOCAL_CATALOGUE_LINKS = Object.freeze({
   }
 });
 
-module.exports = { LINES, BRAND_ALIASES, LOCAL_CATALOGUE_LINKS };
+/*
+ * Bản ghi có trong file nguồn nhưng KHÔNG chạy trong app hiện tại → giữ ở _incoming, không phát ra runtime.
+ * k-c-4243, k-c-4433: có trong materials-data.json nhưng không có trong materials-data.js/HTML đang chạy;
+ * app.js coi mọi sản phẩm hãng KLINGER là bản ghi KLINGER_DATA (cần `structures`, `chemicals`, p–T) nên sẽ lỗi khi hiển thị.
+ */
+const RUNTIME_EXCLUDED = Object.freeze({
+  ADDITIONAL_MATERIALS: {
+    'k-c-4243': 'Có trong materials-data.json nhưng chưa từng chạy trong app; app.js chưa hiển thị được sản phẩm KLINGER ngoài KLINGER_DATA.',
+    'k-c-4433': 'Có trong materials-data.json nhưng chưa từng chạy trong app; app.js chưa hiển thị được sản phẩm KLINGER ngoài KLINGER_DATA.'
+  }
+});
+
+module.exports = { LINES, BRAND_ALIASES, LOCAL_CATALOGUE_LINKS, RUNTIME_EXCLUDED };

@@ -22,7 +22,7 @@ test('baseline has the expected product counts', () => {
   assert.deepEqual(counts, {
     KLINGER_DATA: 25,
     GARLOCK_DATA: 23,
-    ADDITIONAL_MATERIALS: 174,
+    ADDITIONAL_MATERIALS: 172,
     CHESTERTON_DATA: 11,
     NOZZLE_DATA: 250,
     KTR_SPIDER_DATA: 64,
@@ -69,8 +69,17 @@ test('json-backed runtime scripts agree with their JSON files', () => {
     const fromScript = JSON.parse(JSON.stringify(runScripts(APP, line.scripts)[line.global]));
     assert.deepEqual(fromScript, readJson(path.join(APP, line.jsonFile)), line.global);
   }
+});
+
+test('two supplementary KLINGER records stay in _incoming and out of the app runtime', () => {
   const ids = readJson(path.join(APP, 'materials-data.json')).products.map((product) => product.id);
-  for (const id of ['k-c-4243', 'k-c-4433']) assert.ok(ids.includes(id), id);
+  const incoming = readJson(path.join(DATABASE, '_incoming', 'gasket-sheet', 'products.json'));
+  for (const id of ['k-c-4243', 'k-c-4433']) {
+    assert.ok(!ids.includes(id), `${id} must not reach the app runtime`);
+    const record = incoming.find((entry) => entry.legacy.id === id);
+    assert.ok(record, `${id} kept in _incoming`);
+    assert.equal(record.legacy.runtime, false);
+  }
 });
 
 test('cinchseal-data.js keeps the CinchSealFinder code', () => {

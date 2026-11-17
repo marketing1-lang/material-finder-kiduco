@@ -12,7 +12,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const { DATABASE } = require('../lib/workspace-paths.js');
-const { LINES, BRAND_ALIASES, LOCAL_CATALOGUE_LINKS } = require('./line-config.js');
+const { LINES, BRAND_ALIASES, LOCAL_CATALOGUE_LINKS, RUNTIME_EXCLUDED } = require('./line-config.js');
 const { BASELINE_PATH } = require('./runtime-snapshot.js');
 
 const DERIVED_KEYS = { KTR_SPIDER_DATA: ['jac_products'] };
@@ -149,7 +149,14 @@ function migrateLine(line, runtimeValue, { today }) {
       notes: [],
       updatedAt: today
     };
-    (record.sources.length ? records : held).push(record);
+    const excluded = (RUNTIME_EXCLUDED[line.global] || {})[legacyId];
+    if (excluded) {
+      record.legacy.runtime = false;
+      record.notes.push(excluded);
+      held.push(record);
+    } else {
+      (record.sources.length ? records : held).push(record);
+    }
   });
   return { line, meta, records, held };
 }
@@ -191,7 +198,7 @@ function updateReport(results, brandLabels) {
       categoryId: result.line.categoryId,
       runtimeProducts: result.records.length + result.held.length,
       migrated: result.records.length,
-      held: result.held.map((record) => ({ legacyId: record.legacy.id, id: record.id, reason: 'Không truy được nguồn nào (url/document)' })),
+      held: result.held.map((record) => ({ legacyId: record.legacy.id, id: record.id, runtime: record.legacy.runtime !== false, reason: record.notes[0] || 'Không truy được nguồn nào (url/document)' })),
       brands: brandLabels[result.line.global]
     };
   }
@@ -210,7 +217,18 @@ function main() {
   if (!lines.length) throw new Error(`No migratable runtime globals for ${categoryId}`);
   const baseline = JSON.parse(fs.readFileSync(BASELINE_PATH, 'utf8'));
   const today = new Date().toISOString().slice(0, 10);
-  const results = lines.map((line) => migrateLine(line, baseline[line.global], { today }));
+  // Bản ghi không chạy trong app (RUNTIME_EXCLUDED) không có trong baseline; lấy bản gốc đã lưu riêng.
+  const excludedFile = path.join(path.dirname(BASELINE_PATH), 'runtime-excluded.json');
+  const excluded = fs.existsSync(excludedFile) ? JSON.parse(fs.readFileSync(excludedFile, 'utf8')) : {};
+  const inputOf = (line) => {
+    const value = baseline[line.global];
+    const extra = excluded[line.global] || [];
+    if (!extra.length) return value;
+    const products = value.products.slice();
+    for (const { index, product } of extra.slice().sort((a, b) => a.index - b.index)) products.splice(index, 0, product);
+    return { ...value, products };
+  };
+  const results = lines.map((line) => migrateLine(line, inputOf(line), { today }));
   const brandLabels = {};
   for (const line of lines) {
     const map = {};

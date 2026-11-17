@@ -88,12 +88,26 @@ node --test tools/tests/database-foundation.test.js
 Kết quả hợp lệ có dạng:
 
 ```text
-OK: 4 groups, 37 categories, 20 brands, 0 products validated.
+OK: 4 groups, 37 categories, 23 brands, 636 products validated.
 ```
 
-Số sản phẩm sẽ tăng khi dữ liệu được nhập chính thức.
+## 8. Trạng thái hiện tại (sau giai đoạn 1, 2026-11-17)
 
-## 8. Trạng thái hiện tại
+- Toàn bộ 636 sản phẩm đang chạy trong app đã nằm trong `database/catalogs/`, đều ở trạng thái `needs-review` (chưa kiểm duyệt kỹ thuật).
+- 2 bản ghi KLINGER bổ sung (C-4243, C-4433) nằm ở `database/_incoming/gasket-sheet/` vì app hiện tại chưa hiển thị được.
+- Dữ liệu trong `app/` và `Material-Finder.html` giờ được **sinh từ database**. Sửa ở database rồi chạy các lệnh trong `database/README.md`, không sửa thẳng file trong `app/`.
 
-Khung database mới đã được dựng nhưng chưa thay thế toàn bộ dữ liệu runtime đang nằm trong `app/`. Việc migration dữ liệu sản phẩm sẽ được thực hiện ở một giai đoạn riêng để có thể đối chiếu số lượng, ID, nguồn và kết quả hiển thị.
+## 9. Sửa danh mục tồn kho
+
+Mở `database/kiduco/stock-policy.json`. Mỗi mục là một sản phẩm:
+
+```json
+{ "productId": "klinger-36", "labels": ["ton-kho"], "thicknessesMm": [0.5, 1, 1.5, 2, 3, 5], "effectiveFrom": "2026-11-17", "notes": "" }
+```
+
+- `productId`: lấy `id` của sản phẩm trong `products.json`.
+- `labels`: `ton-kho` (tồn kho) và/hoặc `uu-tien` (ưu tiên).
+- `thicknessesMm`: các chiều dày đang tồn kho (mm).
+
+Sau đó chạy `node tools/build/build-stock-policy.js`, rồi `node tools/build/build-standalone-html.js`, rồi kiểm tra như mục 7.
 

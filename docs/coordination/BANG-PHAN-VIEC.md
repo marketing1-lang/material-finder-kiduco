@@ -15,11 +15,18 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 | Chặn ổ trục (bearing isolator) trong `app/` | ChatGPT | tạm dừng | `app/bearing-isolator-*.js` | Chủ dự án giao toàn bộ việc chuyển dữ liệu cho Claude (2026-11-17). ChatGPT không sửa `database/`, `tools/`, `app/*-data.*` cho tới khi có phân công mới |
 | Dựng git, bảng phân việc, luật phối hợp | Claude | xong | `.gitignore`, `AGENTS.md`, `docs/coordination/`, `tools/tests/workspace-layout.test.js` | |
 | Kế hoạch giai đoạn 1 — chuyển dữ liệu | Claude | xong, đã duyệt | `docs/superpowers/plans/2026-11-17-giai-doan-1-chuyen-du-lieu.md` | |
-| Giai đoạn 1 — chuyển dữ liệu (thực hiện) | Claude | đang làm | `database/`, `tools/`, `app/*-data.*`, `app/app.js` (khối INVENTORY_DB) | Nhánh git `claude/giai-doan-1`. Tiến độ: Task 8/9 xong |
+| Giai đoạn 1 — chuyển dữ liệu (thực hiện) | Claude | xong, chờ review cuối | `database/`, `tools/`, `app/*-data.*`, `app/app.js` (khối INVENTORY_DB) | Nhánh git `claude/giai-doan-1`, chưa gộp vào `main` |
 
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-17 · Claude (giai đoạn 1 · Task 9)
+- Đổi so với kế hoạch: `materials-data.json` có 174 sp nhưng app thực chạy 172. Hai bản ghi KLINGER C-4243, C-4433 làm vỡ giao diện (app.js coi mọi sp hãng KLINGER là bản ghi KLINGER_DATA) nên được giữ ở `database/_incoming/gasket-sheet/` (`legacy.runtime: false`), không lên app. Baseline gioăng tấm = đúng những gì app chạy (172).
+- Thêm `tools/build/build-standalone-html.js`: đồng bộ **một chiều** app/ → `Material-Finder.html`. **Không dùng** `tools/rebuild-catalog-bundles.js` (chép ngược HTML → app/, sẽ ghi đè dữ liệu sinh từ database).
+- Bộ sinh dữ liệu viết ảnh base64 lặp lại một lần (KTR/JAC từ 14 MB về 1 MB).
+- Kiểm tra trên trình duyệt: không lỗi console; gioăng tấm 231, béc phun 250, đệm khớp nối 64, khớp nối trục 17, tết chèn 17, gioăng xoắn 36, CinchSeal 10, motor 6; 11 mã tồn kho hiện nhãn và lên đầu.
+- Việc dở của ChatGPT: chặn ổ trục có dữ liệu (5 sp) nhưng `app/app.js` chưa gọi `BearingIsolatorFinder`, nên dòng này chưa hiện kết quả.
 
 ### 2026-11-17 · Claude (giai đoạn 1 · Task 8)
 - Công cụ `node tools/validators/check-links.js` (chỉ báo cáo, không chặn build) → `database/reports/verification/link-check.json`.

@@ -21,8 +21,21 @@
     "ADDITIONAL_MATERIALS": {
       "categoryId": "gasket-sheet",
       "runtimeProducts": 174,
-      "migrated": 174,
-      "held": [],
+      "migrated": 172,
+      "held": [
+        {
+          "legacyId": "k-c-4243",
+          "id": "klinger-k-c-4243",
+          "runtime": false,
+          "reason": "Có trong materials-data.json nhưng chưa từng chạy trong app; app.js chưa hiển thị được sản phẩm KLINGER ngoài KLINGER_DATA."
+        },
+        {
+          "legacyId": "k-c-4433",
+          "id": "klinger-k-c-4433",
+          "runtime": false,
+          "reason": "Có trong materials-data.json nhưng chưa từng chạy trong app; app.js chưa hiển thị được sản phẩm KLINGER ngoài KLINGER_DATA."
+        }
+      ],
       "brands": {
         "Champion": "champion",
         "Flexitallic": "flexitallic",
@@ -32,8 +45,7 @@
         "TOMBO": "tombo",
         "TAEHWA": "taehwa",
         "JEIL": "jeil",
-        "FRENZELIT": "frenzelit",
-        "KLINGER": "klinger"
+        "FRENZELIT": "frenzelit"
       }
     },
     "CHESTERTON_DATA": {
