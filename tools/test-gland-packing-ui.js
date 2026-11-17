@@ -60,16 +60,32 @@ async function run() {
     await send('Page.reload', { ignoreCache: true });
     await delay(1200);
     const evaluated = await send('Runtime.evaluate', {
-      expression: `(() => {
+      expression: `(async () => {
+        const wait = ms => new Promise(r => setTimeout(r, ms));
+        document.querySelector('[data-line-id="gasket_sheet"]').click();
+        await wait(300);
+        const gasketGrid = [...document.querySelectorAll('.material-grid')].find(el => el.offsetParent && el.querySelector('.material-card'));
+        const gasketColumns = gasketGrid ? getComputedStyle(gasketGrid).gridTemplateColumns.split(' ').length : 0;
         document.querySelector('[data-line-id="gland_packing"]').click();
+        await wait(300);
+        const results = document.querySelector('#glandPackingResults');
         const grid = document.querySelector('#glandCards');
-        const card = grid?.querySelector('.gland-card');
+        const cards = [...(grid?.querySelectorAll('.material-card') || [])];
+        const card = cards[0];
         const disclosure = document.querySelector('#glandPackingFilters .gland-filter-disclosure');
         const disclosureSummary = disclosure?.querySelector('summary');
         const gridCss = grid && getComputedStyle(grid);
         const cardCss = card && getComputedStyle(card);
         return {
-          cardCount: grid?.querySelectorAll('.gland-card').length || 0,
+          cardCount: cards.length,
+          legacyCards: results.querySelectorAll('.gland-card').length,
+          gridIsMaterialGrid: !!grid?.classList.contains('material-grid'),
+          headerInResults: !!results.querySelector('.results-header-container #glandSearch'),
+          countBadge: results.querySelector('.matched-badge-count')?.textContent,
+          cardsWithFrame: cards.filter(c => c.querySelector('.material-image') && c.querySelector('.product-brand-row') && c.querySelector('.garlock-limits') && c.querySelector('.card-actions')).length,
+          gasketColumns,
+          cardsWithVisual: cards.filter(c => c.querySelector('.material-image svg')).length,
+          searchIconPosition: (() => { const icon = results.querySelector('.search-input-wrap svg'); return icon && getComputedStyle(icon).position; })(),
           gridDisplay: gridCss?.display,
           gridColumns: gridCss?.gridTemplateColumns,
           cardBorderStyle: cardCss?.borderTopStyle,
@@ -79,6 +95,7 @@ async function run() {
           overflowX: document.documentElement.scrollWidth > document.documentElement.clientWidth
         };
       })()`,
+      awaitPromise: true,
       returnByValue: true
     });
     const image = await send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: false });
@@ -89,6 +106,14 @@ async function run() {
 
   const desktop = await inspect(1440, 1000, 'desktop');
   assert.equal(desktop.cardCount, 17);
+  assert.equal(desktop.legacyCards, 0, 'no legacy gland-card markup');
+  assert.equal(desktop.gridIsMaterialGrid, true);
+  assert.equal(desktop.headerInResults, true, 'search sits in the results header like gasket sheet');
+  assert.equal(desktop.countBadge, '17');
+  assert.equal(desktop.cardsWithFrame, 17, 'every card uses the shared card frame');
+  assert.equal(desktop.cardsWithVisual, 17, 'every card shows an illustration');
+  assert.equal(desktop.searchIconPosition, 'absolute', 'search icon sits inside the box like gasket sheet');
+  assert.equal(desktop.gridColumns.split(' ').length, desktop.gasketColumns, 'same column count as gasket sheet');
   assert.equal(desktop.gridDisplay, 'grid');
   assert.ok(desktop.gridColumns.split(' ').length >= 2, `Expected desktop columns, got ${desktop.gridColumns}`);
   assert.equal(desktop.cardBorderStyle, 'solid');

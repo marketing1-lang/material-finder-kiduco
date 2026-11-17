@@ -83,9 +83,9 @@ test('GlandPackingFinder factory and lifecycle', () => {
 
   finder.activate();
   assert.ok(announcement.includes('17'), 'Activation announcement should mention 17 products');
-  assert.ok(mockResults.innerHTML.includes('Kết quả tra cứu dây tết chèn'));
+  assert.ok(mockResults.innerHTML.includes('results-header-container'), 'Finder must use the shared results header');
   assert.ok(mockFilters.innerHTML.includes('gland-filter-grid'), 'Finder must render its dedicated filter layout');
-  assert.ok(mockResults.innerHTML.includes('gland-card-grid'), 'Finder must render its dedicated card grid');
+  assert.ok(mockResults.innerHTML.includes('material-grid') && mockResults.innerHTML.includes('material-card'), 'Finder must render the shared card grid used by gasket sheet');
   assert.ok(!mockResults.innerHTML.includes('nozzle-cards-grid'), 'Gland cards must not rely on missing nozzle presentation selectors');
 
   finder.deactivate();

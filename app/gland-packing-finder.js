@@ -96,7 +96,6 @@ function create({data,filters,results,announce}){
     filters.innerHTML=`<details class="gland-filter-disclosure"${mobile?'':' open'}>
       <summary><span><strong>Bộ lọc kỹ thuật</strong><small>Lọc theo đúng chế độ thiết bị và giới hạn đã xác minh</small></span><span class="gland-filter-chevron" aria-hidden="true"></span></summary>
       <div class="gland-filter-body">
-        <label class="gland-search" for="glandSearchInput"><span class="sr-only">Tìm dây tết chèn</span><input type="search" id="glandSearchInput" placeholder="Tìm K10, 1724, PTFE, graphite..." value="${esc(state.query)}"></label>
         <form id="glandFilterForm" class="gland-filter-grid" autocomplete="off">
           ${select('glandBrand','Hãng sản xuất',brands,state.brand,`Tất cả hãng (${data.products.length})`)}
           ${select('glandEquipment','Loại thiết bị',[{value:'valve',label:'Van / ứng dụng tĩnh'},{value:'pump',label:'Bơm quay'},{value:'reciprocating',label:'Thiết bị tịnh tiến'},{value:'rotating',label:'Máy quay khác'}],state.equipment,'Chọn để lọc áp suất')}
@@ -114,45 +113,57 @@ function create({data,filters,results,announce}){
     </details>`;
   }
 
-  function tag(value){return `<span class="gland-tag">${esc(value)}</span>`;}
+  const ACCENT={KLINGER:'#1261d6',Chesterton:'#c2410c',TEADIT:'#0f766e',VALQUA:'#0e7490'};
+  const modelOf=product=>String(product.style||product.name).split(' — ')[0];
+  // Chưa có ảnh sản phẩm: vẽ vòng dây tết bện theo màu hãng, giống cách gioăng xoắn vẽ minh họa.
+  function visual(product){
+    const accent=ACCENT[product.brand]||'#475569';const id=`gp-${esc(product.id)}`;
+    return `<div class="shaft-coupling-visual spiral-wound-visual" aria-hidden="true"><svg viewBox="0 0 320 220"><defs><pattern id="${id}" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="${accent}"/><rect width="5" height="12" fill="#ffffff" fill-opacity=".35"/></pattern></defs><ellipse cx="160" cy="110" rx="112" ry="72" fill="none" stroke="url(#${id})" stroke-width="34"/><ellipse cx="160" cy="110" rx="129" ry="89" fill="none" stroke="#1f2937" stroke-width="3"/><ellipse cx="160" cy="110" rx="95" ry="55" fill="none" stroke="#1f2937" stroke-width="3"/><text x="160" y="118" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">${esc(modelOf(product))}</text></svg></div>`;
+  }
+  const limit=(label,value)=>`<span class="limit-row"><span class="limit-lbl">${esc(label)}:</span><strong>${esc(value)}</strong></span>`;
   function renderCard(product){
-    const review=product.status==='needs-review';
-    return `<article class="gland-card${review?' is-review':''}" data-product-id="${esc(product.id)}">
-      <header class="gland-card-header">
-        <div class="gland-badges"><span class="gland-brand">${esc(product.brand)}</span><span>${esc(product.country)}</span><span class="gland-stock">${esc(product.stock_status)}</span>${review?'<span class="gland-review">Cần xác minh</span>':''}</div>
-        <h3>${esc(product.name)}</h3><p>${esc(product.style)}</p>
-      </header>
-      <div class="gland-card-body">
-        <dl class="gland-spec-grid">
-          <div><dt>Nhiệt độ</dt><dd>${esc(tempLabel(product))}</dd></div>
-          <div><dt>Áp suất theo thiết bị</dt><dd>${esc(pressureLabel(product))}</dd></div>
-          <div><dt>Tốc độ</dt><dd>${esc(speedLabel(product))}</dd></div>
-          <div><dt>Kháng hóa chất</dt><dd>${esc(phLabel(product))}</dd></div>
-        </dl>
-        <div class="gland-material"><strong>Vật liệu & cấu trúc</strong><p>${esc(product.material_structure)}</p></div>
-        <div class="gland-tags">${product.features.slice(0,4).map(tag).join('')||tag('Chưa có mô tả đã xác minh')}</div>
+    const reviewed=product.status==='reviewed'||product.status==='published';
+    const tags=[product.family,...product.features.slice(0,2)].filter(Boolean);
+    return `<article class="material-card nozzle-card gland-packing-card" data-product-id="${esc(product.id)}">
+      <button type="button" class="material-image" data-gland-detail="${esc(product.id)}" aria-label="Xem chi tiết ${esc(product.name)}"><span class="material-category">${esc(product.brand)}</span>${visual(product)}</button>
+      <div class="card-content">
+        <div class="product-brand-row"><div class="product-brand">${esc(product.brand)} · ${esc(product.country)}</div><span class="stock-badge stock-unknown">${esc(product.stock_status)}</span>${reviewed?'<span class="stock-badge stock-instock">Đã duyệt</span>':''}</div>
+        <h3><button type="button" data-gland-detail="${esc(product.id)}">${esc(product.name)}</button></h3>
+        <div class="structure-tags">${tags.map(value=>`<span class="structure-tag">${esc(value)}</span>`).join('')}</div>
+        <div class="garlock-limits nozzle-limits">${limit('Nhiệt độ',tempLabel(product))}${limit('Áp suất',pressureLabel(product))}${limit('Tốc độ',speedLabel(product))}${limit('Hóa chất',phLabel(product))}</div>
       </div>
-      <footer class="gland-card-footer"><button type="button" class="primary-button" data-gland-detail="${esc(product.id)}">Xem thông số & nguồn</button><button type="button" class="secondary-button" data-gland-copy="${esc(product.name)}">Sao chép tên</button></footer>
+      <div class="card-actions"><button type="button" class="compare-button" data-gland-detail="${esc(product.id)}">Xem thông số & nguồn</button></div>
     </article>`;
+  }
+
+  function renderShell(cardsHtml,count){
+    results.innerHTML=`<div class="results-header-container nozzle-tools"><div class="catalog-tools"><label for="glandSearch">Tìm dây tết chèn</label><div class="search-input-wrap"><svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg><input id="glandSearch" type="search" placeholder="Tìm K10, 1724, PTFE, graphite..." value="${esc(state.query)}"></div><div class="matched-criteria-badge"><span class="matched-badge-text">Dòng phù hợp:</span><strong class="matched-badge-count" id="glandResultCount">${count}</strong></div></div></div>
+      <div class="materials-scroll-pane">
+        <div class="gland-safety-note"><strong>Lưu ý:</strong> giới hạn cực đại không mặc nhiên được dùng đồng thời. Dữ liệu chưa được kiểm duyệt kỹ thuật, trừ sản phẩm có nhãn "Đã duyệt". Luôn kiểm tra tài liệu hãng trước khi chọn.</div>
+        <div id="glandCards" class="material-grid nozzle-grid">${cardsHtml}</div>
+        <div id="glandEmpty" class="empty-state"${count?' hidden':''}><h3>Không có sản phẩm phù hợp</h3><p>Hãy giảm yêu cầu hoặc kiểm tra lại loại thiết bị. Giá trị chưa xác minh không được dùng để vượt qua bộ lọc.</p><button type="button" class="primary-button" data-gland-reset>Đặt lại bộ lọc</button></div>
+      </div>
+      <dialog id="glandDetailDialog" class="gland-dialog"><div id="glandDetailContent"></div></dialog>`;
   }
 
   function render(){
     const matched=data.products.filter(product=>matchesProduct(product,state));
-    const activeCount=Object.values(state).filter(Boolean).length;
-    results.innerHTML=`<section class="gland-results" aria-labelledby="glandResultsTitle">
-      <div class="gland-results-heading"><div><h2 id="glandResultsTitle">Kết quả tra cứu dây tết chèn</h2><p>Tìm thấy <strong>${matched.length}</strong> / ${data.products.length} sản phẩm theo dữ liệu đã đối chiếu.</p></div>${activeCount?`<button type="button" class="secondary-button" data-gland-reset>Xóa bộ lọc (${activeCount})</button>`:''}</div>
-      <div class="gland-safety-note"><strong>Lưu ý:</strong> giới hạn cực đại không mặc nhiên được dùng đồng thời. Luôn kiểm tra tài liệu hãng và điều kiện vận hành thực tế trước khi chọn.</div>
-      <div class="gland-card-grid" id="glandCards">${matched.map(renderCard).join('')}</div>
-      ${matched.length?'':`<div class="gland-empty"><h3>Không có sản phẩm phù hợp</h3><p>Hãy giảm yêu cầu hoặc kiểm tra lại loại thiết bị. Giá trị chưa xác minh không được dùng để vượt qua bộ lọc.</p><button type="button" class="primary-button" data-gland-reset>Đặt lại bộ lọc</button></div>`}
-      <dialog id="glandDetailDialog" class="gland-dialog"><div id="glandDetailContent"></div></dialog>
-    </section>`;
+    const cardsHtml=matched.map(renderCard).join('');
+    const cards=results.querySelector?.('#glandCards');
+    if(!cards){renderShell(cardsHtml,matched.length);}
+    else{
+      // Chỉ thay lưới thẻ để ô tìm kiếm ở đầu trang giữ con trỏ khi gõ.
+      cards.innerHTML=cardsHtml;
+      results.querySelector('#glandResultCount').textContent=matched.length;
+      results.querySelector('#glandEmpty').hidden=!!matched.length;
+    }
     announce?.(`${matched.length} / ${data.products.length} dòng dây tết chèn phù hợp.`);
   }
 
   function renderDetail(product){
     const sourceLinks=product.source_ids.map(id=>sourceById.get(id)).filter(Boolean).map(source=>`<li><a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${esc(source.title)}${source.page?` — trang ${source.page}`:''} ↗</a></li>`).join('');
     const rows=[['Hãng',product.brand],['Dòng / loại',product.family],['Vật liệu',product.material_structure],['Nhiệt độ',tempLabel(product)],['Áp suất',pressureLabel(product)],['Tốc độ',speedLabel(product)],['pH',phLabel(product)],['Tiết diện',product.cross_sections_mm.length?product.cross_sections_mm.join(' · ')+' mm':'Chưa xác minh'],['Tồn kho',product.stock_status],['Trạng thái dữ liệu',product.status==='reviewed'?'Đã đối chiếu nguồn hãng':'Cần xác minh thêm']];
-    return `<div class="gland-dialog-top"><div><span>${esc(product.brand)}</span><h2 id="glandDetailTitle">${esc(product.name)}</h2><p>${esc(product.style)}</p></div><button type="button" class="icon-button" data-gland-close aria-label="Đóng">×</button></div>
+    return `<div class="gland-dialog-top"><div><span>${esc(product.brand)}</span><h2 id="glandDetailTitle">${esc(product.name)}</h2><p>${esc(product.style)}</p></div><div><button type="button" class="secondary-button" data-gland-copy="${esc(product.name)}">Sao chép tên</button> <button type="button" class="icon-button" data-gland-close aria-label="Đóng">×</button></div></div>
       <div class="gland-dialog-body"><table><tbody>${rows.map(([label,value])=>`<tr><th>${esc(label)}</th><td>${esc(value)}</td></tr>`).join('')}</tbody></table>
       ${product.notes.length?`<section><h3>Lưu ý kỹ thuật</h3><ul>${product.notes.map(note=>`<li>${esc(note)}</li>`).join('')}</ul></section>`:''}
       <section><h3>Nguồn đối chiếu</h3><ul>${sourceLinks}</ul></section></div>`;
@@ -167,9 +178,9 @@ function create({data,filters,results,announce}){
     dialog.showModal();
   }
 
-  function reset(){Object.keys(state).forEach(key=>state[key]='');renderFilters();render();}
+  function reset(){Object.keys(state).forEach(key=>state[key]='');const search=results.querySelector?.('#glandSearch');if(search)search.value='';renderFilters();render();}
   function updateFromControl(target){
-    const map={glandSearchInput:'query',glandBrand:'brand',glandEquipment:'equipment',glandMedium:'medium',glandApplication:'application',glandTemperature:'temperature',glandPressure:'pressure',glandSpeed:'speed',glandPh:'ph',glandCrossSection:'cross_section',glandStock:'stock'};
+    const map={glandSearch:'query',glandBrand:'brand',glandEquipment:'equipment',glandMedium:'medium',glandApplication:'application',glandTemperature:'temperature',glandPressure:'pressure',glandSpeed:'speed',glandPh:'ph',glandCrossSection:'cross_section',glandStock:'stock'};
     const key=map[target.id];if(!key)return;
     state[key]=target.value;
     if(key==='equipment'){state.pressure='';state.speed='';renderFilters();}
@@ -178,7 +189,7 @@ function create({data,filters,results,announce}){
 
   function initialize(){
     if(initialized)return;initialized=true;
-    filters.addEventListener?.('input',event=>{if(event.target.id==='glandSearchInput')updateFromControl(event.target);});
+    results.addEventListener?.('input',event=>{if(event.target.id==='glandSearch')updateFromControl(event.target);});
     filters.addEventListener?.('change',event=>updateFromControl(event.target));
     filters.addEventListener?.('click',event=>{if(event.target.closest?.('[data-gland-reset]'))reset();});
     results.addEventListener?.('click',async event=>{
