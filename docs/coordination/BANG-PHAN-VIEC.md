@@ -22,6 +22,10 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
 
+### 2026-11-17 · Claude (bìa gasket: bỏ nhãn "Mức" và "EU/G7" trên thẻ)
+- Theo yêu cầu chủ dự án: bỏ `.performance-badge` ("Mức 1/2/3") và `brandSegmentBadge` ("EU/G7 cao"…) khỏi 3 kiểu thẻ bìa gasket trong `app/app.js` (thẻ KLINGER, Garlock, vật liệu bổ sung). Thẻ chỉ còn nhãn tồn kho.
+- Giữ nguyên: dòng "Phân khúc hãng" trong bảng so sánh, mức hiệu suất trong hộp chi tiết, bộ lọc Phân khúc hãng / Hiệu suất làm kín.
+
 ### 2026-11-17 · Claude (bỏ nhãn tên góc trái ảnh sản phẩm)
 - Theo yêu cầu chủ dự án: ẩn nhãn `.material-category` (tên hãng / loại ở góc trái trên ảnh) trên mọi dòng bằng một quy tắc CSS trong `app/styles.css`: `.material-image .material-category { display: none; }`. Nhãn "Mức …" ở góc phải (bìa gasket) giữ nguyên.
 - Đã kiểm tra cả 37 dòng: 0 nhãn còn hiện. Code các finder không đổi (vẫn sinh thẻ span, chỉ bị ẩn) — nếu sau này muốn xóa hẳn khỏi markup thì sửa từng finder.
