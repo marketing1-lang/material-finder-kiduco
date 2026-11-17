@@ -96,6 +96,24 @@ async function run() {
           cardsWithFrame: cards.filter(c => c.querySelector('.material-image') && c.querySelector('.product-brand-row') && c.querySelector('.garlock-limits') && c.querySelector('.card-actions')).length,
           gasketColumns,
           cardsWithVisual: cards.filter(c => c.querySelector('.material-image svg')).length,
+          cardsWithPhoto: cards.filter(c => c.querySelector('.material-image img.gland-photo[src^="https://"]') || c.querySelector('.material-image [data-photo-fallback]')).length,
+          cardsIllustrationOnly: cards.filter(c => c.querySelector('.material-image svg') && !c.querySelector('[data-photo-fallback]')).length,
+          photoFallback: await (async () => {
+            const img = results.querySelector('.material-image img.gland-photo');
+            if (!img) return 'already-fallback';
+            const card = img.closest('.material-card');
+            img.dispatchEvent(new Event('error'));
+            await new Promise(r => setTimeout(r, 50));
+            return !!card.querySelector('.material-image svg') && !card.querySelector('img.gland-photo');
+          })(),
+          detailPhotoLink: await (async () => {
+            results.querySelector('[data-product-id="chesterton-1724"] [data-gland-detail]').click();
+            await new Promise(r => setTimeout(r, 50));
+            const dialog = results.querySelector('#glandDetailDialog');
+            const href = dialog.querySelector('a[data-gland-photo-page]')?.href;
+            dialog.close();
+            return href;
+          })(),
           searchIconPosition: (() => { const icon = results.querySelector('.search-input-wrap svg'); return icon && getComputedStyle(icon).position; })(),
           gridDisplay: gridCss?.display,
           gridColumns: gridCss?.gridTemplateColumns,
@@ -123,7 +141,10 @@ async function run() {
   assert.equal(desktop.headerInResults, true, 'search sits in the results header like gasket sheet');
   assert.equal(desktop.countBadge, '17');
   assert.equal(desktop.cardsWithFrame, 17, 'every card uses the shared card frame');
-  assert.equal(desktop.cardsWithVisual, 17, 'every card shows an illustration');
+  assert.equal(desktop.cardsWithPhoto, 11, 'cards with a manufacturer photo show it');
+  assert.equal(desktop.cardsIllustrationOnly, 6, 'cards without a photo keep the illustration');
+  assert.notEqual(desktop.photoFallback, false, 'a photo that fails to load falls back to the illustration');
+  assert.equal(desktop.detailPhotoLink, 'https://chesterton.com/packing-and-gaskets/valve-packing/1724', 'detail links to the page the photo came from');
   assert.deepEqual(desktop.compare, { buttons: 17, dialogOpen: true, columns: 2, rows: 11 }, 'gland packing compare works like gasket sheet');
   assert.equal(desktop.searchIconPosition, 'absolute', 'search icon sits inside the box like gasket sheet');
   assert.equal(desktop.gridColumns.split(' ').length, desktop.gasketColumns, 'same column count as gasket sheet');

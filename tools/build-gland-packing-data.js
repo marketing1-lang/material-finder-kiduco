@@ -64,6 +64,8 @@ function buildGlandPackingData({ write = true } = {}) {
       stock_status: 'Chưa xác nhận tồn kho',
       source_ids: record.sources.map(source => source.id),
       spec_mode: spec.specMode || 'Chưa xác minh',
+      image_url: record.images?.[0]?.url || null,
+      image_page_url: record.images?.[0]?.pageUrl || null,
       status: record.status,
       notes: record.notes || [],
       updated_at: record.updatedAt

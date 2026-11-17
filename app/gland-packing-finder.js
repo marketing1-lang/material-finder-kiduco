@@ -116,17 +116,19 @@ function create({data,filters,results,announce}){
 
   const ACCENT={KLINGER:'#1261d6',Chesterton:'#c2410c',TEADIT:'#0f766e',VALQUA:'#0e7490'};
   const modelOf=product=>String(product.style||product.name).split(' — ')[0];
-  // Chưa có ảnh sản phẩm: vẽ vòng dây tết bện theo màu hãng, giống cách gioăng xoắn vẽ minh họa.
-  function visual(product){
+  // Mã chưa có ảnh trên web hãng (hoặc ảnh không tải được): vẽ vòng dây tết bện theo màu hãng kèm mã.
+  function visual(product,fallback){
     const accent=ACCENT[product.brand]||'#475569';const id=`gp-${esc(product.id)}`;
-    return `<div class="shaft-coupling-visual spiral-wound-visual" aria-hidden="true"><svg viewBox="0 0 320 220"><defs><pattern id="${id}" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="${accent}"/><rect width="5" height="12" fill="#ffffff" fill-opacity=".35"/></pattern></defs><ellipse cx="160" cy="110" rx="112" ry="72" fill="none" stroke="url(#${id})" stroke-width="34"/><ellipse cx="160" cy="110" rx="129" ry="89" fill="none" stroke="#1f2937" stroke-width="3"/><ellipse cx="160" cy="110" rx="95" ry="55" fill="none" stroke="#1f2937" stroke-width="3"/><text x="160" y="118" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">${esc(modelOf(product))}</text></svg></div>`;
+    return `<div class="shaft-coupling-visual spiral-wound-visual" aria-hidden="true"${fallback?' data-photo-fallback="true"':''}><svg viewBox="0 0 320 220"><defs><pattern id="${id}" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="${accent}"/><rect width="5" height="12" fill="#ffffff" fill-opacity=".35"/></pattern></defs><ellipse cx="160" cy="110" rx="112" ry="72" fill="none" stroke="url(#${id})" stroke-width="34"/><ellipse cx="160" cy="110" rx="129" ry="89" fill="none" stroke="#1f2937" stroke-width="3"/><ellipse cx="160" cy="110" rx="95" ry="55" fill="none" stroke="#1f2937" stroke-width="3"/><text x="160" y="118" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">${esc(modelOf(product))}</text></svg></div>`;
   }
+  // Ảnh thực tế: link thẳng tới ảnh trên web hãng (database: images[0]); lỗi tải thì quay về hình minh họa.
+  const photo=product=>product.image_url?`<img class="gland-photo" src="${esc(product.image_url)}" alt="Ảnh ${esc(product.name)} từ web hãng" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-gland-photo="${esc(product.id)}">`:visual(product);
   const limit=(label,value)=>`<span class="limit-row"><span class="limit-lbl">${esc(label)}:</span><strong>${esc(value)}</strong></span>`;
   function renderCard(product){
     const reviewed=product.status==='reviewed'||product.status==='published';
     const tags=[product.family,...product.features.slice(0,2)].filter(Boolean);
     return `<article class="material-card nozzle-card gland-packing-card" data-product-id="${esc(product.id)}">
-      <button type="button" class="material-image" data-gland-detail="${esc(product.id)}" aria-label="Xem chi tiết ${esc(product.name)}"><span class="material-category">${esc(product.brand)}</span>${visual(product)}</button>
+      <button type="button" class="material-image" data-gland-detail="${esc(product.id)}" aria-label="Xem chi tiết ${esc(product.name)}"><span class="material-category">${esc(product.brand)}</span>${photo(product)}</button>
       <div class="card-content">
         <div class="product-brand-row"><div class="product-brand">${esc(product.brand)} · ${esc(product.country)}</div><span class="stock-badge stock-unknown">${esc(product.stock_status)}</span>${reviewed?'<span class="stock-badge stock-instock">Đã duyệt</span>':''}</div>
         <h3><button type="button" data-gland-detail="${esc(product.id)}">${esc(product.name)}</button></h3>
@@ -168,7 +170,7 @@ function create({data,filters,results,announce}){
     return `<div class="gland-dialog-top"><div><span>${esc(product.brand)}</span><h2 id="glandDetailTitle">${esc(product.name)}</h2><p>${esc(product.style)}</p></div><div><button type="button" class="secondary-button" data-gland-copy="${esc(product.name)}">Sao chép tên</button> <button type="button" class="icon-button" data-gland-close aria-label="Đóng">×</button></div></div>
       <div class="gland-dialog-body"><table><tbody>${rows.map(([label,value])=>`<tr><th>${esc(label)}</th><td>${esc(value)}</td></tr>`).join('')}</tbody></table>
       ${product.notes.length?`<section><h3>Lưu ý kỹ thuật</h3><ul>${product.notes.map(note=>`<li>${esc(note)}</li>`).join('')}</ul></section>`:''}
-      <section><h3>Nguồn đối chiếu</h3><ul>${sourceLinks}</ul></section></div>`;
+      <section><h3>Nguồn đối chiếu</h3><ul>${sourceLinks}${product.image_page_url?`<li><a href="${esc(product.image_page_url)}" target="_blank" rel="noopener noreferrer" data-gland-photo-page>Trang hãng có ảnh sản phẩm ↗</a></li>`:''}</ul></section></div>`;
   }
 
   function openDetail(id){
@@ -191,6 +193,7 @@ function create({data,filters,results,announce}){
 
   function initialize(){
     if(initialized)return;initialized=true;
+    results.addEventListener?.('error',event=>{const img=event.target;if(!img?.matches?.('img.gland-photo'))return;const product=data.products.find(item=>item.id===img.dataset.glandPhoto);if(product)img.outerHTML=visual(product,true);},true);
     results.addEventListener?.('input',event=>{if(event.target.id==='glandSearch')updateFromControl(event.target);});
     filters.addEventListener?.('change',event=>updateFromControl(event.target));
     filters.addEventListener?.('click',event=>{if(event.target.closest?.('[data-gland-reset]'))reset();});

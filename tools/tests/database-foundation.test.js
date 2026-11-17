@@ -194,3 +194,25 @@ test('validator checks legacy runtime references', (t) => {
     assert.match(`${result.stdout}\n${result.stderr}`, pattern);
   }
 });
+
+test('validator checks product images', (t) => {
+  const base = {
+    schemaVersion: 1, id: 'klinger-x', categoryId: 'gasket-sheet', brandId: 'klinger', name: 'X',
+    status: 'needs-review', specifications: {}, applications: [], sources: [{ title: 'S', url: 'https://s' }]
+  };
+  const cases = [
+    [{ url: 'http://x/a.jpg', pageUrl: 'https://x/p' }, /images\[0\]\.url must be an https URL/],
+    [{ url: 'https://x/a.jpg' }, /images\[0\]\.pageUrl must be an https URL/],
+    [{ url: 'C:/a.jpg', pageUrl: 'https://x/p' }, /images\[0\]\.url must be an https URL/]
+  ];
+  for (const [image, pattern] of cases) {
+    const root = createMinimalDatabase([{ ...base, images: [image] }]);
+    t.after(() => fs.rmSync(root, { recursive: true, force: true }));
+    const result = runValidator(root);
+    assert.notEqual(result.status, 0, JSON.stringify(image));
+    assert.match(`${result.stdout}\n${result.stderr}`, pattern);
+  }
+  const ok = createMinimalDatabase([{ ...base, images: [{ url: 'https://x/a.jpg', pageUrl: 'https://x/p', title: 'Ảnh hãng' }] }]);
+  t.after(() => fs.rmSync(ok, { recursive: true, force: true }));
+  assert.equal(runValidator(ok).status, 0);
+});

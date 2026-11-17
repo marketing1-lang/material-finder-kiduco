@@ -108,6 +108,20 @@ function validateProduct(product, category, brands, productIds, productIndex, er
   } else {
     product.sources.forEach((source, index) => validateSource(source, prefix, index, errors));
   }
+  /* images: ảnh thực tế lấy từ web hãng — chỉ lưu link ảnh và trang chứa ảnh, không lưu file. */
+  if (product.images !== undefined) {
+    if (!Array.isArray(product.images)) {
+      errors.push(`${prefix} images must be an array`);
+    } else {
+      product.images.forEach((image, index) => {
+        for (const key of ['url', 'pageUrl']) {
+          if (typeof image?.[key] !== 'string' || !/^https:\/\//i.test(image[key])) {
+            errors.push(`${prefix} images[${index}].${key} must be an https URL`);
+          }
+        }
+      });
+    }
+  }
 }
 
 /* legacy: liên kết bản ghi với biến dữ liệu runtime trong app/ (xem tools/migration/line-config.js). */

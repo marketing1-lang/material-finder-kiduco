@@ -16,11 +16,19 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 | Dựng git, bảng phân việc, luật phối hợp | Claude | xong | `.gitignore`, `AGENTS.md`, `docs/coordination/`, `tools/tests/workspace-layout.test.js` | |
 | Kế hoạch giai đoạn 1 — chuyển dữ liệu | Claude | xong, đã duyệt | `docs/superpowers/plans/2026-11-17-giai-doan-1-chuyen-du-lieu.md` | |
 | Giai đoạn 1 — chuyển dữ liệu (thực hiện) | Claude | xong | `database/`, `tools/`, `app/*-data.*`, `app/app.js` (khối INVENTORY_DB) | Đã review, đã gộp vào `main` (2026-11-17) |
-| Ảnh thực tế cho dây tết chèn (link ảnh từ web hãng) | Claude | đang làm | `database/catalogs/sealing/gland-packing/products.json`, `tools/build-gland-packing-data.js`, `app/gland-packing-*.js`, `Material-Finder.html`, `tools/test-gland-packing*.js` | |
+| Ảnh thực tế cho dây tết chèn (link ảnh từ web hãng) | Claude | xong | `database/catalogs/sealing/gland-packing/products.json`, `tools/build-gland-packing-data.js`, `app/gland-packing-*.js`, `Material-Finder.html`, `tools/test-gland-packing*.js` | |
 
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-17 · Claude (ảnh thực tế dây tết chèn)
+- Thêm trường  vào bản ghi database (chỉ lưu link ảnh trên web hãng, không lưu file). Validator bắt  và  phải là https.
+- 11/17 mã có ảnh thật: KLINGER K10, K4313; Chesterton 1724, 1400R, 1730, 412-W, 1760, DualPac 2211; TEADIT 2000, 2202; VALQUA 7202. Đã xem từng ảnh, đúng sản phẩm.
+- 6 mã chưa có ảnh riêng trên web hãng (KLINGER K25, K4322, K54S, K54G, K3222; VALQUA 6232 — trang VALQUA không còn mã này) → giữ hình minh họa.
+- Thẻ hiện ảnh hãng; ảnh lỗi tải thì tự quay về hình minh họa. Hộp chi tiết có link "Trang hãng có ảnh sản phẩm".
+-  cập nhật: chỉ  đổi, thêm /.
+- Ảnh tải trực tiếp từ web hãng → cần mạng; nếu hãng đổi đường dẫn ảnh, thẻ tự về hình minh họa.
 
 ### 2026-11-17 · Claude (phạm vi)
 - Chủ dự án chốt: phạm vi workspace này là **chỉnh `Material-Finder.html` và bổ sung dữ liệu vào `database/`**. Deploy lên web thực tế là phần việc khác.

@@ -14,4 +14,10 @@ assert.equal(result.output, path.resolve(__dirname, '../app/gland-packing-data.j
 assert.match(result.javascript, /^\(function\(root\)/);
 assert.match(result.javascript, /root\.GLAND_PACKING_DATA/);
 
+const k10 = result.data.products.find(product => product.id === 'klinger-topline-k10');
+assert.equal(k10.image_url, 'https://www.klinger.co.uk/wp-content/uploads/2024/10/k10v2.jpg');
+assert.equal(k10.image_page_url, 'https://www.klinger.co.uk/product/synthetic-fibre-packings/');
+assert.equal(result.data.products.find(product => product.id === 'valqua-no-6232').image_url, null);
+assert.equal(result.data.products.filter(product => product.image_url).length, 11);
+
 console.log('PASS gland packing database-to-runtime build');
