@@ -12,13 +12,19 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 | Việc | Ai làm | Trạng thái | File / thư mục sẽ sửa | Ghi chú |
 |---|---|---|---|---|
 | Chuyển dữ liệu dây tết chèn sang `database/` | ChatGPT | xong | `database/catalogs/sealing/gland-packing/`, `tools/tests/database-foundation.test.js` | 17 sản phẩm; 16 `reviewed`, 1 `needs-review` — chủ dự án chưa chốt có đổi về `needs-review` không |
-| Chặn ổ trục (bearing isolator) trong `app/` | ChatGPT | cần xác nhận | `app/bearing-isolator-*.js` | Claude thấy file mới lúc ~11:15 ngày 2026-11-17, chưa rõ phạm vi |
+| Chặn ổ trục (bearing isolator) trong `app/` | ChatGPT | tạm dừng | `app/bearing-isolator-*.js` | Chủ dự án giao toàn bộ việc chuyển dữ liệu cho Claude (2026-11-17). ChatGPT không sửa `database/`, `tools/`, `app/*-data.*` cho tới khi có phân công mới |
 | Dựng git, bảng phân việc, luật phối hợp | Claude | xong | `.gitignore`, `AGENTS.md`, `docs/coordination/`, `tools/tests/workspace-layout.test.js` | |
-| Kế hoạch giai đoạn 1 (web tra cứu online) | Claude | tạm dừng | `docs/superpowers/plans/` | Chờ chủ dự án chốt ai làm phần chuyển dữ liệu còn lại |
+| Kế hoạch giai đoạn 1 — chuyển dữ liệu | Claude | xong, chờ chủ dự án duyệt | `docs/superpowers/plans/2026-11-17-giai-doan-1-chuyen-du-lieu.md` | |
+| Giai đoạn 1 — chuyển dữ liệu (thực hiện) | Claude | chờ | `database/`, `tools/`, `app/*-data.*`, `app/app.js` (khối INVENTORY_DB) | Bắt đầu sau khi kế hoạch được duyệt |
 
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-17 · Claude (kế hoạch giai đoạn 1)
+- Chủ dự án giao Claude làm toàn bộ việc chuyển dữ liệu.
+- Viết kế hoạch `docs/superpowers/plans/2026-11-17-giai-doan-1-chuyen-du-lieu.md`, đang chờ duyệt.
+- Phát hiện: `app/materials-data.json` có 174 sản phẩm nhưng `app/materials-data.js` chỉ có 172 (thiếu `k-c-4243`, `k-c-4433`). Kế hoạch lấy JSON làm chuẩn.
 
 ### 2026-11-17 · Claude
 - Khởi tạo git cho thư mục `outputs`, commit đầu tiên chụp lại toàn bộ trạng thái hiện có (kể cả phần ChatGPT đã làm tới ~11:17).
