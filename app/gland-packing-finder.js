@@ -80,32 +80,32 @@ function create({data,filters,results,announce}){
     return rows.length?rows.map(([label,value])=>`${label} ${format(value)} m/s`).join(' · '):'Chưa xác minh';
   };
 
+  // Nhãn tiêu chí: [chữ STAMP, tên] → huy hiệu chữ như bìa gasket; chuỗi thường → không có huy hiệu.
+  const fieldLabel=label=>Array.isArray(label)?`<span class="stamp-letter gland-stamp-${esc(label[0].toLowerCase())}">${esc(label[0])}</span> ${esc(label[1])}`:esc(label);
   function select(id,label,options,value,empty='Tất cả'){
-    return `<label class="gland-field" for="${id}"><span>${esc(label)}</span><select id="${id}"><option value="">${esc(empty)}</option>${options.map(option=>`<option value="${esc(option.value??option)}"${String(value)===String(option.value??option)?' selected':''}>${esc(option.label??option)}</option>`).join('')}</select></label>`;
+    return `<label class="gland-field" for="${id}"><span>${fieldLabel(label)}</span><select id="${id}"><option value="">${esc(empty)}</option>${options.map(option=>`<option value="${esc(option.value??option)}"${String(value)===String(option.value??option)?' selected':''}>${esc(option.label??option)}</option>`).join('')}</select></label>`;
   }
   function input(id,label,type,value,placeholder,extra=''){
-    return `<label class="gland-field" for="${id}"><span>${esc(label)}</span><input id="${id}" type="${type}" value="${esc(value)}" placeholder="${esc(placeholder)}" ${extra}></label>`;
+    return `<label class="gland-field" for="${id}"><span>${fieldLabel(label)}</span><input id="${id}" type="${type}" value="${esc(value)}" placeholder="${esc(placeholder)}" ${extra}></label>`;
   }
 
   function renderFilters(){
     const mobile=typeof root.matchMedia==='function'&&root.matchMedia('(max-width: 700px)').matches;
     const brands=values('brand').map(value=>({value,label:value}));
     const media=values('mediums').map(value=>({value,label:value}));
-    const applications=values('applications').map(value=>({value,label:value}));
     const crossSections=values('cross_sections_mm').map(value=>({value,label:`${value} mm`}));
     const canUseSpeed=state.equipment&&state.equipment!=='valve';
     filters.innerHTML=`<details class="gland-filter-disclosure"${mobile?'':' open'}>
-      <summary><span><strong>Bộ lọc kỹ thuật</strong><small>Lọc theo đúng chế độ thiết bị và giới hạn đã xác minh</small></span><span class="gland-filter-chevron" aria-hidden="true"></span></summary>
+      <summary><span><strong>Bộ lọc kỹ thuật</strong><small>STAMP + tốc độ trục, theo giới hạn hãng công bố cho từng loại thiết bị</small></span><span class="gland-filter-chevron" aria-hidden="true"></span></summary>
       <div class="gland-filter-body">
         <form id="glandFilterForm" class="gland-filter-grid" autocomplete="off">
-          ${select('glandEquipment','Loại thiết bị',[{value:'valve',label:'Van / ứng dụng tĩnh'},{value:'pump',label:'Bơm quay'},{value:'reciprocating',label:'Thiết bị tịnh tiến'},{value:'rotating',label:'Máy quay khác'}],state.equipment,'Chọn để lọc áp suất')}
-          ${select('glandMedium','Môi chất',media,state.medium,'Tất cả môi chất')}
-          ${input('glandTemperature','Nhiệt độ làm việc (°C)','number',state.temperature,'Ví dụ: 150')}
-          ${input('glandPressure','Áp suất yêu cầu (bar)','number',state.pressure,state.equipment?'Ví dụ: 25':'Chọn loại thiết bị trước',state.equipment?'':'disabled')}
-          ${input('glandSpeed','Tốc độ trục (m/s)','number',state.speed,canUseSpeed?'Ví dụ: 10':'Không áp dụng khi chưa chọn thiết bị',canUseSpeed?'':'disabled')}
-          ${input('glandPh','Độ pH môi chất','number',state.ph,'0–14','min="0" max="14" step="0.5"')}
-          ${select('glandCrossSection','Tiết diện dây',crossSections,state.cross_section,'Tất cả cỡ đã công bố')}
-          ${select('glandApplication','Ứng dụng',applications,state.application,'Tất cả ứng dụng')}
+          ${select('glandCrossSection',['S','Tiết diện dây (mm)'],crossSections,state.cross_section,'Tất cả cỡ đã công bố')}
+          ${input('glandTemperature',['T','Nhiệt độ làm việc (°C)'],'number',state.temperature,'Ví dụ: 150')}
+          ${select('glandEquipment',['A','Ứng dụng (loại thiết bị)'],[{value:'valve',label:'Van / ứng dụng tĩnh'},{value:'pump',label:'Bơm quay'},{value:'reciprocating',label:'Thiết bị tịnh tiến'},{value:'rotating',label:'Máy quay khác'}],state.equipment,'Chọn để lọc áp suất, tốc độ')}
+          ${select('glandMedium',['M','Môi chất'],media,state.medium,'Tất cả môi chất')}
+          ${input('glandPh',['M','Độ pH môi chất'],'number',state.ph,'0–14','min="0" max="14" step="0.5"')}
+          ${input('glandPressure',['P','Áp suất yêu cầu (bar)'],'number',state.pressure,state.equipment?'Ví dụ: 25':'Chọn ứng dụng (A) trước',state.equipment?'':'disabled')}
+          ${input('glandSpeed',['Sp','Tốc độ trục (m/s)'],'number',state.speed,canUseSpeed?'Ví dụ: 10':'Chỉ áp dụng cho bơm / máy quay',canUseSpeed?'':'disabled')}
           <p class="gland-filter-divider">Hãng và tồn kho</p>
           ${select('glandBrand','Hãng sản xuất',brands,state.brand,`Tất cả hãng (${data.products.length})`)}
           ${select('glandStock','Tình trạng tồn kho',[{value:'Chưa xác nhận tồn kho',label:'Chưa xác nhận tồn kho'}],state.stock,'Tất cả tình trạng')}

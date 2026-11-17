@@ -22,6 +22,12 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
 
+### 2026-11-17 · Claude (dây tết chèn: tiêu chí STAMP + Speed)
+- Chủ dự án xác nhận với kỹ thuật: dây tết chèn lọc theo **STAMP + tốc độ trục** là đủ.
+- Cột tiêu chí theo thứ tự: S Tiết diện dây → T Nhiệt độ → A Ứng dụng (loại thiết bị: van / bơm quay / tịnh tiến / máy quay khác) → M Môi chất, M pH → P Áp suất → Sp Tốc độ trục; dưới cùng là Hãng và Tồn kho. Huy hiệu chữ cùng màu với STAMP của bìa gasket (`.gland-stamp-*` trong `app/styles.css`).
+- Bỏ ô lọc "Ứng dụng" dạng chữ tự do (32 giá trị trùng ý). Ứng dụng vẫn tìm được qua ô tìm kiếm và vẫn hiện trong chi tiết sản phẩm.
+- `app/app.js` dòng 1651: phụ đề cột tiêu chí của dây tết chèn đổi sang "theo STAMP … và tốc độ trục".
+
 ### 2026-11-17 · Claude (dây tết chèn: bỏ hình vẽ, sắp lại tiêu chí)
 - Theo yêu cầu chủ dự án: mã chưa có ảnh (hiện là K54G) hoặc ảnh lỗi tải → ô ảnh để trống (`.gland-photo-empty`), không vẽ minh họa nữa. Đã xóa hàm vẽ SVG khỏi `app/gland-packing-finder.js`.
 - Cột "Tiêu chí xác định": tiêu chí kỹ thuật lên trước (Loại thiết bị → Môi chất → Nhiệt độ → Áp suất → Tốc độ → pH → Tiết diện → Ứng dụng), sau dòng ngăn "Hãng và tồn kho" mới đến Hãng sản xuất, Tình trạng tồn kho. CSS: `.gland-filter-divider` trong `app/styles.css`.

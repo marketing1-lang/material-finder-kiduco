@@ -98,7 +98,8 @@ async function run() {
           cardsWithVisual: cards.filter(c => c.querySelector('.material-image svg')).length,
           cardsWithPhoto: cards.filter(c => c.querySelector('.material-image img.gland-photo[src^="https://"], .material-image img.gland-photo[src^="data:image/webp"]') || c.querySelector('.material-image [data-photo-failed]')).length,
           cardsEmptyImage: cards.filter(c => c.querySelector('.material-image .gland-photo-empty') && !c.querySelector('[data-photo-failed]')).length,
-          filterOrder: [...document.querySelectorAll('#glandFilterForm .gland-field > span')].map(span => span.textContent.trim()),
+          filterOrder: [...document.querySelectorAll('#glandFilterForm .gland-field > span')].map(span => span.textContent.replace(/\\s+/g, ' ').trim()),
+          hasApplicationFilter: !!document.querySelector('#glandApplication'),
           photoFallback: await (async () => {
             const img = results.querySelector('.material-image img.gland-photo');
             if (!img) return 'already-fallback';
@@ -146,7 +147,8 @@ async function run() {
   assert.equal(desktop.cardsWithVisual, 0, 'no drawn illustrations: a card without a photo stays empty');
   assert.equal(desktop.cardsEmptyImage, 1, 'the one product without a photo has an empty image area');
   assert.notEqual(desktop.photoFallback, false, 'a photo that fails to load leaves the image area empty');
-  assert.deepEqual(desktop.filterOrder, ['Loại thiết bị', 'Môi chất', 'Nhiệt độ làm việc (°C)', 'Áp suất yêu cầu (bar)', 'Tốc độ trục (m/s)', 'Độ pH môi chất', 'Tiết diện dây', 'Ứng dụng', 'Hãng sản xuất', 'Tình trạng tồn kho'], 'technical criteria first, brand and stock last');
+  assert.deepEqual(desktop.filterOrder, ['S Tiết diện dây (mm)', 'T Nhiệt độ làm việc (°C)', 'A Ứng dụng (loại thiết bị)', 'M Môi chất', 'M Độ pH môi chất', 'P Áp suất yêu cầu (bar)', 'Sp Tốc độ trục (m/s)', 'Hãng sản xuất', 'Tình trạng tồn kho'], 'STAMP + Speed first, brand and stock last');
+  assert.equal(desktop.hasApplicationFilter, false, 'the free-text application filter is replaced by STAMP A (equipment type)');
   assert.equal(desktop.detailPhotoLink, 'https://chesterton.com/packing-and-gaskets/valve-packing/1724', 'detail links to the page the photo came from');
   assert.deepEqual(desktop.compare, { buttons: 17, dialogOpen: true, columns: 2, rows: 11 }, 'gland packing compare works like gasket sheet');
   assert.equal(desktop.searchIconPosition, 'absolute', 'search icon sits inside the box like gasket sheet');
