@@ -22,6 +22,13 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
 
+### 2026-11-17 · Claude (ảnh dây tết chèn từ PDF hãng)
+- Chủ dự án duyệt lấy ảnh từ PDF cho các mã chưa có ảnh trên web. Đã cắt ảnh từ: datasheet KLINGER K25, K4322, K3222 (trang 1); catalogue KLINGER 2014 trang 212 (K54S); catalogue VALQUA ZY03 trang PDF 22, ảnh có chú thích "No.6232" (đối chiếu vị trí chú thích với ảnh).
+- Ảnh lưu dạng webp ở `app/assets/gland-packing/<id>.webp` (~60 KB tổng), được `tools/build/build-standalone-html.js` nhúng base64 vào HTML (như gioăng xoắn). Database: `images[].file` + `pageUrl` (PDF gốc) + `page`. Validator bắt file phải nằm trong `app/assets/` và tồn tại.
+- 16/17 mã có ảnh. **K54G không gán ảnh**: catalogue KLINGER 2014 không có mã này và bản ghi đang ghi chú "chưa xác minh mã".
+- Ghi chú phụ: nguồn kỹ thuật của VALQUA 6232 đang ghi `page: 33`, trong khi mô tả 6232 nằm ở trang PDF 22 — nên kiểm tra lại khi review dữ liệu.
+- `tools/test-spiral-images.js` lỗi từ trước (thiếu `tmp/nozzle-validation/node_modules/jsdom`), không liên quan.
+
 ### 2026-11-17 · Claude (ảnh thực tế dây tết chèn)
 - Thêm trường `images: [{ url, pageUrl, title, retrievedAt }]` vào bản ghi database (chỉ lưu link ảnh trên web hãng, không lưu file). Validator bắt `url` và `pageUrl` phải là https.
 - 11/17 mã có ảnh thật: KLINGER K10, K4313; Chesterton 1724, 1400R, 1730, 412-W, 1760, DualPac 2211; TEADIT 2000, 2202; VALQUA 7202. Đã xem từng ảnh, đúng sản phẩm.
