@@ -1,0 +1,128 @@
+{
+  "global": "SPIRAL_WOUND_DATA",
+  "keyOrder": [
+    "version",
+    "sources",
+    "products"
+  ],
+  "derived": [],
+  "value": {
+    "version": "2026-11-10-complete-spiral-wound-images",
+    "sources": [
+      {
+        "id": "kiduco-swg",
+        "title": "KIDUCO — Spiral Wound Gasket",
+        "url": "https://www.kiduco.com.vn/spiral-wound-gasket",
+        "scope": "Xác nhận các hãng gioăng xoắn KIDUCO phân phối chính hãng: KLINGER, Garlock, VALQUA, TaeHwa, KUKIL INNOT và Ningbo Sunwell."
+      },
+      {
+        "id": "klinger-maxiflex",
+        "title": "KLINGER — MAXIFLEX Spiral Wound Gaskets",
+        "url": "https://www.klinger.com.au/products/gaskets/metallic-gaskets/spiral-wound-gasket/",
+        "scope": "Kiểu kết cấu, tiêu chuẩn mặt bích, vật liệu chèn và ứng dụng."
+      },
+      {
+        "id": "klinger-maxiflex-pdf",
+        "title": "KLINGER — MAXIFLEX Product Document",
+        "url": "https://www.klinger.com.au/wp-content/uploads/2021/05/Maxiflex-Spiral-Wound-Gaskets-Product-Document.pdf",
+        "scope": "Cấu tạo, ASME B16.20 và API 6FB."
+      },
+      {
+        "id": "klinger-maxiflex-se",
+        "title": "KLINGER — MAXIFLEX Technical Data",
+        "url": "https://www.klinger.se/en/products/gasket/metallic-gaskets/klinger-maxiflex/",
+        "scope": "Giới hạn nhiệt độ, áp suất và vật liệu tiêu chuẩn."
+      },
+      {
+        "id": "klinger-maxiflex-ptfe",
+        "title": "KLINGER — MAXIFLEX PTFE Filled & Special Chem Series",
+        "url": "https://www.klinger-international.com/en/products/gaskets/metallic-gaskets/",
+        "scope": "Thông số dòng PTFE nguyên chất chịu hóa chất ăn mòn mạnh, tiêu chuẩn FDA."
+      },
+      {
+        "id": "klinger-maxiflex-rj",
+        "title": "KLINGER — MAXIFLEX Type RJ for RTJ Flanges",
+        "url": "https://www.klinger.co.at/en/products/gaskets/metallic-gaskets/",
+        "scope": "Thiết kế gioăng xoắn thay thế và chuyển đổi rãnh bích RTJ API 6A / ASME B16.5."
+      },
+      {
+        "id": "garlock-flexseal",
+        "title": "Garlock — FLEXSEAL Spiral Wound Gaskets",
+        "url": "https://legacy.garlock.com/en/products/flexseal-spiral-wound-gaskets",
+        "scope": "Danh mục RW, RWI, SW, SWI, EDGE, Heat Shield và ULE."
+      },
+      {
+        "id": "garlock-spec",
+        "title": "Garlock — FLEXSEAL Spiral Wound Gaskets Spec Sheet",
+        "url": "https://www.garlock.com/userfiles/documents/products/fl/ex/se/al/_s/pi/ra/l_/wo/un/flexseal_spiral_wound_gaskets_specsheet_na_2017-03_en.pdf",
+        "scope": "ASME B16.20, vật liệu, dải kích thước và dung sai."
+      },
+      {
+        "id": "garlock-edge",
+        "title": "Garlock — EDGE Gaskets",
+        "url": "https://legacy.garlock.com/en/products/edge-gaskets",
+        "scope": "STABL-LOCK inner wrap và vòng ngoài có lỗ thoát."
+      },
+      {
+        "id": "garlock-ule",
+        "title": "Garlock — FLEXSEAL ULE",
+        "url": "https://legacy.garlock.com/en/products/flexseal-ule-ultra-low-emissions-spiral-wound-gaskets",
+        "scope": "Kết quả API 6FB, CFET và cấu hình kiểm soát phát thải."
+      },
+      {
+        "id": "garlock-low-load",
+        "title": "Garlock — Metallic Gaskets Engineering Guide",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_GMG%201-1_12.2018_LR_EN-NA.pdf",
+        "scope": "FLEXSEAL Low Load, cấp áp suất và giới hạn nhiệt độ."
+      },
+      {
+        "id": "garlock-thermapur",
+        "title": "Garlock — THERMa-PUR Spiral Wound Gaskets (up to 1000°C)",
+        "url": "https://www.garlock.com/en/products/therma-pur-spiral-wound-gaskets",
+        "scope": "Thông số vật liệu THERMa-PUR chịu nhiệt cực hạn 1000°C chống oxy hóa."
+      },
+      {
+        "id": "garlock-heat-shield",
+        "title": "Garlock — Heat Shield Spiral Wound Gaskets",
+        "url": "https://www.garlock.com/en/products/heat-shield-gaskets",
+        "scope": "Kết cấu bọc Mica tản nhiệt và chống oxy hóa lõi than chì đến 815°C."
+      },
+      {
+        "id": "valqua-category",
+        "title": "VALQUA — Spiral Wound Gasket",
+        "url": "https://www.valqua.co.jp/products/category/seal/metal_gasket/spiral_wound/",
+        "scope": "Danh mục chính thức các dòng BLACKTIGHT, WHITETIGHT, CLEANTIGHT và mica."
+      },
+      {
+        "id": "valqua-series",
+        "title": "VALQUA — No. 8590 / 6590 / 7590 / M590 Series",
+        "url": "https://www.valqua.co.jp/wp-content/uploads/pdf/products/zy03_1103.pdf",
+        "scope": "Mã kết cấu và chiều dày danh nghĩa."
+      },
+      {
+        "id": "valqua-limits",
+        "title": "VALQUA — Spiral Wound Gasket Technical Data",
+        "url": "https://www.valqua.co.jp/wp-content/uploads/pdf/products/zy03_0611.pdf",
+        "scope": "Giới hạn nhiệt độ, áp suất, tiêu chuẩn mặt bích và vật liệu."
+      },
+      {
+        "id": "taehwa-catalog-swg",
+        "title": "TaeHwa Kalpa Seal — TH4060 Series Spiral Wound Gasket Catalogue",
+        "url": "https://taehwa.onplusweb.com/Semi-MetallicMetallicGasket",
+        "scope": "Dữ liệu kỹ thuật chính hãng dòng TH4060 (Basic), TH4061 (Inner), TH4062 (Outer), TH4063 (IR/OR) và TH4064 (FSG Fire Safe 700°C)."
+      },
+      {
+        "id": "kukil-innot-swg",
+        "title": "KUKIL INNOT (Kukil Innotech Co., Ltd.) — KIG Series Technical Data",
+        "url": "http://www.kukil.com/product/spiral.php",
+        "scope": "Dữ liệu kỹ thuật KIG-100, KIG-200, KIG-300, KIG-400 và KIG-500 HE theo ASME B16.20, KS B 1538, JIS B 2404."
+      },
+      {
+        "id": "sunwel-sw600-catalog",
+        "title": "Ningbo Sunwell Sealing Materials Co., Ltd. — SW600 Series Technical Catalogue",
+        "url": "https://www.sunwellseals.com/spiral-wound-gasket/standard-spiral-wound-gasket.html",
+        "scope": "Catalogue kỹ thuật dòng SW600-R, SW600-IR, SW600-CG, SW600-CGI và SW600-HE theo ASME B16.20, EN 1514-2, API 6A."
+      }
+    ]
+  }
+}

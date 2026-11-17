@@ -30,7 +30,7 @@
     "label": "Gioăng xoắn kim loại (Spiral Wound Gasket)",
     "sourcePath": "gioang-xoan-kim-loai-spiral-wound-gasket",
     "currentAppStatus": "active",
-    "migrationStatus": "pending",
+    "migrationStatus": "complete",
     "displayWhenEmpty": true,
     "order": 3,
     "path": "catalogs/sealing/spiral-wound-gasket"

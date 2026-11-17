@@ -44,6 +44,20 @@
       "brands": {
         "Chesterton": "chesterton"
       }
+    },
+    "SPIRAL_WOUND_DATA": {
+      "categoryId": "spiral-wound-gasket",
+      "runtimeProducts": 36,
+      "migrated": 36,
+      "held": [],
+      "brands": {
+        "KLINGER": "klinger",
+        "Garlock": "garlock",
+        "VALQUA": "valqua",
+        "TAEHWA": "taehwa",
+        "KUKIL INNOT": "kukil-innot",
+        "Ningbo Sunwell": "ningbo-sunwell"
+      }
     }
   }
 }
