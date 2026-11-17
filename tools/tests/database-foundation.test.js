@@ -145,3 +145,15 @@ test('validator rejects a product placed in the wrong category', (t) => {
   assert.match(`${result.stdout}\n${result.stderr}`, /categoryId must be gasket-sheet/i);
 });
 
+
+test('registry contains the three approved new brands', () => {
+  const brands = readJson(path.join(databaseRoot, '_system', 'brands.json'));
+  const ids = brands.map((brand) => brand.id);
+  assert.equal(brands.length, 23);
+  for (const id of ['champion', 'kukil-innot', 'ningbo-sunwell']) assert.ok(ids.includes(id), id);
+});
+
+test('every gland packing record is needs-review', () => {
+  const products = readJson(path.join(databaseRoot, 'catalogs', 'sealing', 'gland-packing', 'products.json'));
+  assert.deepEqual([...new Set(products.map((product) => product.status))], ['needs-review']);
+});

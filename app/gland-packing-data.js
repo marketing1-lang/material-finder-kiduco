@@ -177,7 +177,7 @@ root.GLAND_PACKING_DATA={
         "klinger-k10-tds"
       ],
       "spec_mode": "Cuộn tiêu chuẩn",
-      "status": "reviewed",
+      "status": "needs-review",
       "notes": [
         "Không sử dụng đồng thời các giới hạn cực đại nhiệt độ, áp suất và tốc độ."
       ],
@@ -239,7 +239,7 @@ root.GLAND_PACKING_DATA={
         "klinger-k25-tds"
       ],
       "spec_mode": "Cuộn tiêu chuẩn",
-      "status": "reviewed",
+      "status": "needs-review",
       "notes": [
         "Không sử dụng đồng thời các giới hạn cực đại nhiệt độ, áp suất và tốc độ."
       ],
@@ -300,7 +300,7 @@ root.GLAND_PACKING_DATA={
         "klinger-k4322-tds"
       ],
       "spec_mode": "Cuộn tiêu chuẩn",
-      "status": "reviewed",
+      "status": "needs-review",
       "notes": [
         "Không sử dụng đồng thời các giới hạn cực đại nhiệt độ, áp suất và tốc độ."
       ],
@@ -362,7 +362,7 @@ root.GLAND_PACKING_DATA={
         "klinger-k54s-official"
       ],
       "spec_mode": "Cuộn tiêu chuẩn",
-      "status": "reviewed",
+      "status": "needs-review",
       "notes": [
         "Nguồn công bố áp suất tĩnh; không suy diễn áp suất bơm."
       ],
@@ -467,7 +467,7 @@ root.GLAND_PACKING_DATA={
         "klinger-k4313-tds"
       ],
       "spec_mode": "Cuộn tiêu chuẩn",
-      "status": "reviewed",
+      "status": "needs-review",
       "notes": [
         "Không sử dụng đồng thời các giới hạn cực đại nhiệt độ, áp suất và tốc độ."
       ],
@@ -531,7 +531,7 @@ root.GLAND_PACKING_DATA={
         "klinger-k3222-tds"
       ],
       "spec_mode": "Cuộn tiêu chuẩn",
-      "status": "reviewed",
+      "status": "needs-review",
       "notes": [
         "Không sử dụng đồng thời các giới hạn cực đại nhiệt độ, áp suất và tốc độ."
       ],
@@ -599,7 +599,7 @@ root.GLAND_PACKING_DATA={
         "chesterton-1724-official"
       ],
       "spec_mode": "Cuộn tiêu chuẩn",
-      "status": "reviewed",
+      "status": "needs-review",
       "notes": [],
       "updated_at": "2026-11-17"
     },
@@ -662,7 +662,7 @@ root.GLAND_PACKING_DATA={
         "chesterton-1400r-official"
       ],
       "spec_mode": "Cuộn hoặc bộ vòng",
-      "status": "reviewed",
+      "status": "needs-review",
       "notes": [
         "pH 0–14 ngoại trừ oleum, axit nitric bốc khói và nước cường toan."
       ],
@@ -728,7 +728,7 @@ root.GLAND_PACKING_DATA={
         "chesterton-1730-official"
       ],
       "spec_mode": "Cuộn tiêu chuẩn",
-      "status": "reviewed",
+      "status": "needs-review",
       "notes": [],
       "updated_at": "2026-11-17"
     },
@@ -798,7 +798,7 @@ root.GLAND_PACKING_DATA={
         "chesterton-412w-official"
       ],
       "spec_mode": "Cuộn tiêu chuẩn",
-      "status": "reviewed",
+      "status": "needs-review",
       "notes": [],
       "updated_at": "2026-11-17"
     },
@@ -861,7 +861,7 @@ root.GLAND_PACKING_DATA={
         "chesterton-1760-official"
       ],
       "spec_mode": "Cuộn tiêu chuẩn",
-      "status": "reviewed",
+      "status": "needs-review",
       "notes": [],
       "updated_at": "2026-11-17"
     },
@@ -921,7 +921,7 @@ root.GLAND_PACKING_DATA={
         "chesterton-2211-official"
       ],
       "spec_mode": "Cuộn tiêu chuẩn",
-      "status": "reviewed",
+      "status": "needs-review",
       "notes": [],
       "updated_at": "2026-11-17"
     },
@@ -983,7 +983,7 @@ root.GLAND_PACKING_DATA={
         "teadit-2000-official"
       ],
       "spec_mode": "Cuộn theo quy cách hãng",
-      "status": "reviewed",
+      "status": "needs-review",
       "notes": [],
       "updated_at": "2026-11-17"
     },
@@ -1044,7 +1044,7 @@ root.GLAND_PACKING_DATA={
         "teadit-2202-official"
       ],
       "spec_mode": "Cuộn theo quy cách hãng",
-      "status": "reviewed",
+      "status": "needs-review",
       "notes": [],
       "updated_at": "2026-11-17"
     },
@@ -1093,7 +1093,7 @@ root.GLAND_PACKING_DATA={
         "valqua-gland-catalogue"
       ],
       "spec_mode": "Theo bảng kích thước VALQUA",
-      "status": "reviewed",
+      "status": "needs-review",
       "notes": [
         "Áp suất đã đổi từ MPa sang bar theo hệ số 1 MPa = 10 bar."
       ],
@@ -1137,7 +1137,7 @@ root.GLAND_PACKING_DATA={
         "valqua-gland-catalogue"
       ],
       "spec_mode": "Theo bảng kích thước VALQUA",
-      "status": "reviewed",
+      "status": "needs-review",
       "notes": [
         "Catalogue không công bố giới hạn bơm quay cho No.6232; không được suy diễn."
       ],

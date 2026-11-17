@@ -14,12 +14,18 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 | Chuyển dữ liệu dây tết chèn sang `database/` | ChatGPT | xong | `database/catalogs/sealing/gland-packing/`, `tools/tests/database-foundation.test.js` | 17 sản phẩm; 16 `reviewed`, 1 `needs-review` — chủ dự án chưa chốt có đổi về `needs-review` không |
 | Chặn ổ trục (bearing isolator) trong `app/` | ChatGPT | tạm dừng | `app/bearing-isolator-*.js` | Chủ dự án giao toàn bộ việc chuyển dữ liệu cho Claude (2026-11-17). ChatGPT không sửa `database/`, `tools/`, `app/*-data.*` cho tới khi có phân công mới |
 | Dựng git, bảng phân việc, luật phối hợp | Claude | xong | `.gitignore`, `AGENTS.md`, `docs/coordination/`, `tools/tests/workspace-layout.test.js` | |
-| Kế hoạch giai đoạn 1 — chuyển dữ liệu | Claude | xong, chờ chủ dự án duyệt | `docs/superpowers/plans/2026-11-17-giai-doan-1-chuyen-du-lieu.md` | |
-| Giai đoạn 1 — chuyển dữ liệu (thực hiện) | Claude | chờ | `database/`, `tools/`, `app/*-data.*`, `app/app.js` (khối INVENTORY_DB) | Bắt đầu sau khi kế hoạch được duyệt |
+| Kế hoạch giai đoạn 1 — chuyển dữ liệu | Claude | xong, đã duyệt | `docs/superpowers/plans/2026-11-17-giai-doan-1-chuyen-du-lieu.md` | |
+| Giai đoạn 1 — chuyển dữ liệu (thực hiện) | Claude | đang làm | `database/`, `tools/`, `app/*-data.*`, `app/app.js` (khối INVENTORY_DB) | Nhánh git `claude/giai-doan-1`. Tiến độ: Task 1/9 xong |
 
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-17 · Claude (giai đoạn 1 · Task 1)
+- Làm trên nhánh `claude/giai-doan-1`.
+- Thêm hãng `champion`, `kukil-innot`, `ningbo-sunwell` (chủ dự án duyệt).
+- 17 sản phẩm tết chèn đều về `needs-review`; sinh lại `app/gland-packing-data.js`.
+- `workspace-layout.test.js` cho phép thư mục `.superpowers` (sổ theo dõi tiến độ, không vào git).
 
 ### 2026-11-17 · Claude (kế hoạch giai đoạn 1)
 - Chủ dự án giao Claude làm toàn bộ việc chuyển dữ liệu.

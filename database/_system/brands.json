@@ -98,6 +98,20 @@
     "id": "cyco",
     "label": "CYCO",
     "status": "known"
+  },
+  {
+    "id": "champion",
+    "label": "Champion",
+    "status": "known"
+  },
+  {
+    "id": "kukil-innot",
+    "label": "KUKIL INNOT",
+    "status": "known"
+  },
+  {
+    "id": "ningbo-sunwell",
+    "label": "Ningbo Sunwell",
+    "status": "known"
   }
 ]
-

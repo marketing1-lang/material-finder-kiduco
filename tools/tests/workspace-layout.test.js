@@ -40,7 +40,7 @@ const expectedLocations = [
 ];
 
 test('workspace root contains only the approved entry points and main folders', () => {
-  const gitEntries = new Set(['.git', '.gitignore']);
+  const gitEntries = new Set(['.git', '.gitignore', '.superpowers']);
   const actual = fs.readdirSync(root).filter((entry) => !gitEntries.has(entry)).sort();
   assert.deepEqual(actual, expectedRootEntries.slice().sort());
 });
