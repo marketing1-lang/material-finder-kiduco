@@ -17,11 +17,17 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 | Kế hoạch giai đoạn 1 — chuyển dữ liệu | Claude | xong, đã duyệt | `docs/superpowers/plans/2026-11-17-giai-doan-1-chuyen-du-lieu.md` | |
 | Giai đoạn 1 — chuyển dữ liệu (thực hiện) | Claude | xong | `database/`, `tools/`, `app/*-data.*`, `app/app.js` (khối INVENTORY_DB) | Đã review, đã gộp vào `main` (2026-11-17) |
 | Ảnh thực tế cho dây tết chèn (link ảnh từ web hãng) | Claude | xong | `database/catalogs/sealing/gland-packing/products.json`, `tools/build-gland-packing-data.js`, `app/gland-packing-*.js`, `Material-Finder.html`, `tools/test-gland-packing*.js` | |
-| Xuất PDF bảng so sánh (mọi dòng) | Claude | đang làm | `app/compare-pdf.js` (mới), `app/index.template`, `Material-Finder.html`, `app/styles.css`, `tools/test-compare-pdf-ui.js` (mới) | |
+| Xuất PDF bảng so sánh (mọi dòng) | Claude | xong | `app/compare-pdf.js` (mới), `app/index.template`, `Material-Finder.html`, `app/styles.css`, `tools/test-compare-pdf-ui.js` (mới) | |
 
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-17 · Claude (xuất PDF bảng so sánh)
+- Module mới `app/compare-pdf.js` (`window.ComparePdf`): tự gắn nút "Xuất PDF" vào `.modal-heading` của mọi `dialog.comparison-dialog` khi hộp mở (MutationObserver theo thuộc tính `open`), trừ `#requestedDialog`. Không cần sửa từng dòng sản phẩm.
+- Bấm nút: dựng trang in A4 ngang (logo KIDUCO, "Bảng so sánh kỹ thuật", dòng sản phẩm, ngày xuất, số sản phẩm, ghi chú của hộp, bảng — bỏ mọi nút/ô nhập, chân trang "dữ liệu tham khảo"), in qua iframe ẩn → hộp thoại in của trình duyệt, chọn "Lưu dưới dạng PDF". Tên file đề xuất: `KIDUCO-So-sanh-<dòng>-<yyyy-mm-dd>`. Không dùng thư viện ngoài; chạy offline.
+- Đã thêm vào `app/index.template` và khối inline trong `Material-Finder.html` (sau `product-compare.js`). CSS nút: `.modal-heading .compare-pdf-button`.
+- Test mới `tools/test-compare-pdf-ui.js` (Chrome headless, cổng 9336): bìa gasket, gioăng xoắn, dây tết chèn, béc phun; in thật ra PDF bằng `Page.printToPDF` và kiểm tra khổ ngang.
 
 ### 2026-11-17 · Claude (bỏ nhãn tồn kho trên thẻ, giữ viền xanh)
 - Theo yêu cầu chủ dự án: thẻ sản phẩm mọi dòng không hiện nhãn tồn kho; hàng tồn kho nhận biết bằng viền xanh `.material-card.is-in-stock` và bộ lọc tồn kho ở cột trái. Một quy tắc CSS: `.material-card .stock-badge:not(.review-badge) { display: none; }`.
