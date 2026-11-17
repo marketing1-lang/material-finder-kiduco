@@ -126,7 +126,7 @@
     "label": "Giảm chấn, đệm hoa mai và đệm cao su",
     "sourcePath": "giam-chan-dem-hoa-mai-dem-cao-su-cho-khop-noi",
     "currentAppStatus": "active",
-    "migrationStatus": "pending",
+    "migrationStatus": "complete",
     "displayWhenEmpty": true,
     "order": 1,
     "path": "catalogs/industrial/coupling-insert"

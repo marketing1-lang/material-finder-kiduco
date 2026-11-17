@@ -4,6 +4,5 @@
   "legacyId": "coupling_insert",
   "groupId": "industrial",
   "label": "Giảm chấn, đệm hoa mai và đệm cao su",
-  "migrationStatus": "pending"
+  "migrationStatus": "complete"
 }
-

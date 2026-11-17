@@ -96,6 +96,16 @@
       "brands": {
         "Garlock": "garlock"
       }
+    },
+    "KTR_SPIDER_DATA": {
+      "categoryId": "coupling-insert",
+      "runtimeProducts": 64,
+      "migrated": 64,
+      "held": [],
+      "brands": {
+        "KTR": "ktr",
+        "JAC": "jac"
+      }
     }
   }
 }
