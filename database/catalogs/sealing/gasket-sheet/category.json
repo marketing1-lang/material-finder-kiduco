@@ -4,6 +4,5 @@
   "legacyId": "gasket_sheet",
   "groupId": "sealing",
   "label": "Gioăng tấm (Gasket Sheet)",
-  "migrationStatus": "pending"
+  "migrationStatus": "complete"
 }
-

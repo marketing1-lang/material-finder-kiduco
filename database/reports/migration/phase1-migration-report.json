@@ -1,0 +1,49 @@
+{
+  "globals": {
+    "KLINGER_DATA": {
+      "categoryId": "gasket-sheet",
+      "runtimeProducts": 25,
+      "migrated": 25,
+      "held": [],
+      "brands": {
+        "(mặc định) klinger": "klinger"
+      }
+    },
+    "GARLOCK_DATA": {
+      "categoryId": "gasket-sheet",
+      "runtimeProducts": 23,
+      "migrated": 23,
+      "held": [],
+      "brands": {
+        "Garlock": "garlock"
+      }
+    },
+    "ADDITIONAL_MATERIALS": {
+      "categoryId": "gasket-sheet",
+      "runtimeProducts": 174,
+      "migrated": 174,
+      "held": [],
+      "brands": {
+        "Champion": "champion",
+        "Flexitallic": "flexitallic",
+        "TEADIT": "teadit",
+        "DONIT TESNIT": "donit-tesnit",
+        "Valqua": "valqua",
+        "TOMBO": "tombo",
+        "TAEHWA": "taehwa",
+        "JEIL": "jeil",
+        "FRENZELIT": "frenzelit",
+        "KLINGER": "klinger"
+      }
+    },
+    "CHESTERTON_DATA": {
+      "categoryId": "gasket-sheet",
+      "runtimeProducts": 11,
+      "migrated": 11,
+      "held": [],
+      "brands": {
+        "Chesterton": "chesterton"
+      }
+    }
+  }
+}

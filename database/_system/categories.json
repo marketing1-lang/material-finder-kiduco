@@ -6,7 +6,7 @@
     "label": "Gioăng tấm (Gasket Sheet)",
     "sourcePath": "ron-lam-kin-gaskets",
     "currentAppStatus": "active",
-    "migrationStatus": "pending",
+    "migrationStatus": "complete",
     "displayWhenEmpty": true,
     "order": 1,
     "path": "catalogs/sealing/gasket-sheet"
@@ -444,4 +444,3 @@
     "path": "catalogs/steel/steel-equipment"
   }
 ]
-

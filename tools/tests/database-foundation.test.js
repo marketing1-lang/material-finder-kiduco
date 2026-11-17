@@ -102,7 +102,7 @@ test('validator accepts the checked-in database and migrated gland packing catal
   const result = runValidator(databaseRoot);
   assert.equal(result.status, 0, `${result.stdout}\n${result.stderr}`);
   assert.match(result.stdout, /37 categories/);
-  assert.match(result.stdout, /17 products/);
+  assert.match(result.stdout, / 250 products/);
 });
 
 test('validator rejects a product without a source', (t) => {

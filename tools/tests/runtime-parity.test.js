@@ -44,3 +44,31 @@ test('snapshot rejects function values', (t) => {
     /function value at X_DATA\.f/
   );
 });
+
+const { LINES } = require('../migration/line-config.js');
+const { runScripts } = require('../migration/runtime-snapshot.js');
+
+function migratedGlobals() {
+  const categories = readJson(path.join(DATABASE, '_system', 'categories.json'));
+  return LINES.filter((line) => line.migrated !== false && line.outputs).filter((line) => {
+    const category = categories.find((entry) => entry.id === line.categoryId);
+    return readJson(path.join(DATABASE, ...category.path.split('/'), 'category.json')).migrationStatus === 'complete';
+  });
+}
+
+test('assembled globals equal the baseline', () => {
+  const { assembleGlobal } = require('../build/build-runtime-data.js');
+  const baseline = readJson(BASELINE);
+  const lines = migratedGlobals();
+  assert.ok(lines.length > 0, 'at least one runtime global is migrated');
+  for (const line of lines) assert.deepEqual(JSON.parse(JSON.stringify(assembleGlobal(line.global))), baseline[line.global], line.global);
+});
+
+test('json-backed runtime scripts agree with their JSON files', () => {
+  for (const line of LINES.filter((entry) => entry.baselineFrom === 'json')) {
+    const fromScript = JSON.parse(JSON.stringify(runScripts(APP, line.scripts)[line.global]));
+    assert.deepEqual(fromScript, readJson(path.join(APP, line.jsonFile)), line.global);
+  }
+  const ids = readJson(path.join(APP, 'materials-data.json')).products.map((product) => product.id);
+  for (const id of ['k-c-4243', 'k-c-4433']) assert.ok(ids.includes(id), id);
+});

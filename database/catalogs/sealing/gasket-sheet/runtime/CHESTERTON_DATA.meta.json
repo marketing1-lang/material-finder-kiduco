@@ -1,0 +1,19 @@
+{
+  "global": "CHESTERTON_DATA",
+  "keyOrder": [
+    "brand",
+    "collected_at",
+    "source_url",
+    "scope",
+    "product_count",
+    "products"
+  ],
+  "derived": [],
+  "value": {
+    "brand": "Chesterton",
+    "collected_at": "2026-10-16",
+    "source_url": "https://chesterton.com/packing-and-gaskets/sheet-gaskets",
+    "scope": "12 sheet gasket products currently listed on official Chesterton catalog with verified specifications, limits, applications and assets.",
+    "product_count": 12
+  }
+}
