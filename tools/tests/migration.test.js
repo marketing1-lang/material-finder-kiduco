@@ -55,7 +55,19 @@ test('collectSources resolves source ids and converts local drive paths', () => 
   const meta = { sources: [{ id: 's1', title: 'T', url: 'https://x' }] };
   assert.deepEqual(collectSources({ source_ids: ['s1'] }, meta), [{ title: 'T', url: 'https://x' }]);
   const local = collectSources({ name: 'JIC 6000', brand: 'JEIL', sources: [{ title: 'JEIL catalogue', url: 'C:/Users/u/outputs/database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf' }] }, {});
-  assert.deepEqual(local, [{ title: 'JEIL catalogue', document: 'database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf' }]);
+  assert.equal(local.length, 1);
+  assert.equal(local[0].document, 'database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf');
+  assert.equal(local[0].url, undefined);
+  assert.match(local[0].notes, /cung cấp trực tiếp/);
+  const tombo = collectSources({ sources: [{ title: 'TOMBO', url: 'C:\\x\\outputs\\database\\sources\\tombo\\catalogue\\source\\TOMBO-Gaskets-English.pdf', pdf_page: 12 }] }, {});
+  assert.deepEqual(tombo, [{
+    title: 'TOMBO',
+    document: 'database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf',
+    url: 'https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf',
+    revision: 'E03 (NICHIAS, phát hành 3/2025)',
+    notes: 'Link chính thức của NICHIAS, phiên bản khác bản đã trích (bản đã trích mang mã bìa sau E03-1803-005-LT-BU-改-1608).',
+    page: 12
+  }]);
   const paged = collectSources({ sources: [{ url: 'https://p', title: 'P', pdf_page: 17, revision: 'R1' }, { url: 'https://p', title: 'P', pdf_page: 17 }] }, {});
   assert.deepEqual(paged, [{ title: 'P', url: 'https://p', page: 17, revision: 'R1' }]);
 });

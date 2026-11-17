@@ -63,6 +63,11 @@ function validateSource(source, productLabel, sourceIndex, errors) {
       !(typeof source.url === 'string' && source.url.trim())) {
     errors.push(`${label} must have a document or url`);
   }
+  for (const key of ['url', 'document']) {
+    if (typeof source[key] === 'string' && (/^[A-Za-z]:[\\/]/.test(source[key]) || /^file:/i.test(source[key]))) {
+      errors.push(`${label} ${key} must not point to a local drive (${source[key]})`);
+    }
+  }
   if (source.page !== undefined && source.page !== null &&
       (!Number.isInteger(source.page) || source.page < 1)) {
     errors.push(`${label} page must be a positive integer or null`);

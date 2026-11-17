@@ -142630,5 +142630,4 @@ window.ADDITIONAL_MATERIALS = {
       "Nhiều ký tự Hàn và một số tiêu đề tiếng Anh thiếu ánh xạ Unicode, giữ nguyên dạng (cid:…), chưa OCR."
     ]
   }
-}
-;
+};

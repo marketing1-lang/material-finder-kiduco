@@ -15,11 +15,19 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 | Chặn ổ trục (bearing isolator) trong `app/` | ChatGPT | tạm dừng | `app/bearing-isolator-*.js` | Chủ dự án giao toàn bộ việc chuyển dữ liệu cho Claude (2026-11-17). ChatGPT không sửa `database/`, `tools/`, `app/*-data.*` cho tới khi có phân công mới |
 | Dựng git, bảng phân việc, luật phối hợp | Claude | xong | `.gitignore`, `AGENTS.md`, `docs/coordination/`, `tools/tests/workspace-layout.test.js` | |
 | Kế hoạch giai đoạn 1 — chuyển dữ liệu | Claude | xong, đã duyệt | `docs/superpowers/plans/2026-11-17-giai-doan-1-chuyen-du-lieu.md` | |
-| Giai đoạn 1 — chuyển dữ liệu (thực hiện) | Claude | đang làm | `database/`, `tools/`, `app/*-data.*`, `app/app.js` (khối INVENTORY_DB) | Nhánh git `claude/giai-doan-1`. Tiến độ: Task 6/9 xong |
+| Giai đoạn 1 — chuyển dữ liệu (thực hiện) | Claude | đang làm | `database/`, `tools/`, `app/*-data.*`, `app/app.js` (khối INVENTORY_DB) | Nhánh git `claude/giai-doan-1`. Tiến độ: Task 7/9 xong |
 
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-17 · Claude (giai đoạn 1 · Task 7)
+Link thay cho 4 catalogue trên ổ C (trong `sources` của bản ghi database; dữ liệu runtime cũ giữ nguyên):
+- TOMBO → PDF chính thức NICHIAS E03 (3/2025) — **khác phiên bản** bản đã trích.
+- Valqua → bản nhà phân phối justin.jp — **trùng byte** bản đã trích.
+- TAEHWA → trang tải tài liệu trên Komachine — web hãng không truy cập được, chưa xác nhận phiên bản.
+- JEIL → không có link; ghi chú "catalogue do hãng cung cấp trực tiếp" (20 mã).
+- Validator nay chặn mọi nguồn trỏ tới ổ đĩa (`C:/…`, `file:`).
 
 ### 2026-11-17 · Claude (giai đoạn 1 · Task 6)
 - Danh mục tồn kho nay ở `database/kiduco/stock-policy.json` (11 mã bìa, kèm chiều dày).

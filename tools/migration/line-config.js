@@ -68,7 +68,33 @@ const BRAND_ALIASES = Object.freeze({
   'ningbo sunwell': 'ningbo-sunwell'
 });
 
-/* Link web thay cho 4 catalogue PDF trên ổ đĩa (Task 7). Khóa = đường dẫn document. */
-const LOCAL_CATALOGUE_LINKS = Object.freeze({});
+/*
+ * Link web thay cho 4 catalogue PDF trên ổ đĩa (Task 7, tra ngày 2026-11-17). Khóa = đường dẫn document.
+ * Thứ tự ưu tiên theo spec: trang hãng → trang hãng đăng trên sàn → bản nhà phân phối → không có link.
+ * sameEdition: link có đúng bản đã dùng để trích dữ liệu hay không. Không sửa thông số theo bản khác.
+ */
+const LOCAL_CATALOGUE_LINKS = Object.freeze({
+  'database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf': {
+    url: 'https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf',
+    revision: 'E03 (NICHIAS, phát hành 3/2025)',
+    sameEdition: false,
+    notes: 'Link chính thức của NICHIAS, phiên bản khác bản đã trích (bản đã trích mang mã bìa sau E03-1803-005-LT-BU-改-1608).'
+  },
+  'database/sources/valqua/catalogue/source/Valwa.pdf': {
+    url: 'https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf',
+    revision: 'ZY03 2016.1',
+    sameEdition: true,
+    notes: 'Bản của nhà phân phối (justin.jp); trùng byte với bản đã trích (SHA-256 66ca0914…).'
+  },
+  'database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf': {
+    url: 'https://www.komachine.com/en/companies/taehwa-kalpa-seal/files',
+    sameEdition: false,
+    notes: 'Trang tải tài liệu TaeHwa Kalpa Seal trên Komachine; web chính thức taehwa1.com không truy cập được khi kiểm tra; chưa xác nhận phiên bản (bản đã trích: Rev. 201805).'
+  },
+  'database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf': {
+    sameEdition: true,
+    notes: 'Catalogue do hãng cung cấp trực tiếp; chưa tìm thấy bản online của JES-SEAL (DirectIndustry chỉ có trích đoạn theo từng mã).'
+  }
+});
 
 module.exports = { LINES, BRAND_ALIASES, LOCAL_CATALOGUE_LINKS };

@@ -157,3 +157,20 @@ test('every gland packing record is needs-review', () => {
   const products = readJson(path.join(databaseRoot, 'catalogs', 'sealing', 'gland-packing', 'products.json'));
   assert.deepEqual([...new Set(products.map((product) => product.status))], ['needs-review']);
 });
+
+test('validator rejects sources that point to a local drive', (t) => {
+  for (const source of [
+    { title: 'Local', url: 'C:/Users/u/outputs/database/sources/x.pdf' },
+    { title: 'Local', document: String.raw`D:\catalogues\x.pdf` },
+    { title: 'Local', url: 'file:///C:/x.pdf' }
+  ]) {
+    const root = createMinimalDatabase([{
+      schemaVersion: 1, id: 'klinger-x', categoryId: 'gasket-sheet', brandId: 'klinger', name: 'X',
+      status: 'needs-review', specifications: {}, applications: [], sources: [source]
+    }]);
+    t.after(() => fs.rmSync(root, { recursive: true, force: true }));
+    const result = runValidator(root);
+    assert.notEqual(result.status, 0, JSON.stringify(source));
+    assert.match(`${result.stdout}\n${result.stderr}`, /must not point to a local drive/);
+  }
+});
