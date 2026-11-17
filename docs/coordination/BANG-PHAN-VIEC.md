@@ -22,6 +22,11 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
 
+### 2026-11-17 · Claude (dây tết chèn: hộp chi tiết như bìa gasket)
+- Hộp chi tiết dây tết chèn dùng chung khung với bìa gasket: `dialog.detail-dialog`, `detail-top` (nhóm hàng / tên / phụ đề), cột trái `detail-sidebar` (ảnh, nút "Datasheet kỹ thuật", "Xem trên <hãng>", "Sao chép tên sản phẩm"), cột phải 7 mục `profile-section-card` đánh số: Nhận dạng · Thành phần và cấu trúc · Giới hạn vận hành (STAMP + tốc độ trục) · Môi chất và ứng dụng · Quy cách sản phẩm · Tiêu chuẩn và chứng nhận · Nguồn dữ liệu.
+- Đã xóa CSS cũ `.gland-dialog*`; thêm `.gland-source-list`.
+- `tools/test-gland-packing-ui.js` kiểm tra khung chi tiết (cùng class với `#detailDialog` của bìa gasket, có ảnh, nút tài liệu chính, 7 mục, đóng được).
+
 ### 2026-11-17 · Claude (dây tết chèn: tiêu chí STAMP + Speed)
 - Chủ dự án xác nhận với kỹ thuật: dây tết chèn lọc theo **STAMP + tốc độ trục** là đủ.
 - Cột tiêu chí theo thứ tự: S Tiết diện dây → T Nhiệt độ → A Ứng dụng (loại thiết bị: van / bơm quay / tịnh tiến / máy quay khác) → M Môi chất, M pH → P Áp suất → Sp Tốc độ trục; dưới cùng là Hãng và Tồn kho. Huy hiệu chữ cùng màu với STAMP của bìa gasket (`.gland-stamp-*` trong `app/styles.css`).

@@ -116,6 +116,24 @@ async function run() {
             dialog.close();
             return href;
           })(),
+          detailFrame: await (async () => {
+            results.querySelector('[data-product-id="chesterton-1724"] [data-gland-detail]').click();
+            await new Promise(r => setTimeout(r, 50));
+            const dialog = results.querySelector('#glandDetailDialog');
+            const gasket = document.querySelector('#detailDialog');
+            const frame = {
+              sameDialogClass: dialog.classList.contains('detail-dialog') && !!gasket?.classList.contains('detail-dialog'),
+              eyebrow: dialog.querySelector('.detail-top .modal-heading .eyebrow')?.textContent.trim(),
+              title: dialog.querySelector('.detail-top h2')?.textContent.trim(),
+              sidebarImage: !!dialog.querySelector('.detail-layout .detail-sidebar .detail-sidebar-image img'),
+              primaryDoc: dialog.querySelector('.detail-sidebar a.primary-button')?.href,
+              sections: [...dialog.querySelectorAll('.detail-main-content details.profile-section-card > summary')].map(s => s.querySelector('.ps-number').textContent + ' ' + s.textContent.slice(s.querySelector('.ps-number').textContent.length).replace(/\\s+/g, ' ').trim()),
+              openSections: [...dialog.querySelectorAll('.detail-main-content details.profile-section-card')].filter(d => d.open).length
+            };
+            dialog.querySelector('[data-gland-close]').click();
+            frame.closed = !dialog.open;
+            return frame;
+          })(),
           searchIconPosition: (() => { const icon = results.querySelector('.search-input-wrap svg'); return icon && getComputedStyle(icon).position; })(),
           gridDisplay: gridCss?.display,
           gridColumns: gridCss?.gridTemplateColumns,
@@ -149,6 +167,16 @@ async function run() {
   assert.notEqual(desktop.photoFallback, false, 'a photo that fails to load leaves the image area empty');
   assert.deepEqual(desktop.filterOrder, ['S Tiết diện dây (mm)', 'T Nhiệt độ làm việc (°C)', 'A Ứng dụng (loại thiết bị)', 'M Môi chất', 'M Độ pH môi chất', 'P Áp suất yêu cầu (bar)', 'Sp Tốc độ trục (m/s)', 'Hãng sản xuất', 'Tình trạng tồn kho'], 'STAMP + Speed first, brand and stock last');
   assert.equal(desktop.hasApplicationFilter, false, 'the free-text application filter is replaced by STAMP A (equipment type)');
+  assert.deepEqual(desktop.detailFrame, {
+    sameDialogClass: true,
+    eyebrow: 'DÂY TẾT CHÈN / CHESTERTON',
+    title: 'Chesterton 1724',
+    sidebarImage: true,
+    primaryDoc: 'https://chesterton.com/packing-and-gaskets/valve-packing/1724',
+    sections: ['1 Nhận dạng', '2 Thành phần và cấu trúc', '3 Giới hạn vận hành (STAMP + tốc độ trục)', '4 Môi chất và ứng dụng', '5 Quy cách sản phẩm', '6 Tiêu chuẩn và chứng nhận', '7 Nguồn dữ liệu'],
+    openSections: 3,
+    closed: true
+  }, 'gland packing detail uses the gasket sheet detail frame');
   assert.equal(desktop.detailPhotoLink, 'https://chesterton.com/packing-and-gaskets/valve-packing/1724', 'detail links to the page the photo came from');
   assert.deepEqual(desktop.compare, { buttons: 17, dialogOpen: true, columns: 2, rows: 11 }, 'gland packing compare works like gasket sheet');
   assert.equal(desktop.searchIconPosition, 'absolute', 'search icon sits inside the box like gasket sheet');

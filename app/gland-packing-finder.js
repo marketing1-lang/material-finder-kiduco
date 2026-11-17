@@ -141,7 +141,7 @@ function create({data,filters,results,announce}){
         <div id="glandCards" class="material-grid nozzle-grid">${cardsHtml}</div>
         <div id="glandEmpty" class="empty-state"${count?' hidden':''}><h3>Không có sản phẩm phù hợp</h3><p>Hãy giảm yêu cầu hoặc kiểm tra lại loại thiết bị. Giá trị chưa xác minh không được dùng để vượt qua bộ lọc.</p><button type="button" class="primary-button" data-gland-reset>Đặt lại bộ lọc</button></div>
       </div>
-      <dialog id="glandDetailDialog" class="gland-dialog"><div id="glandDetailContent"></div></dialog>`;
+      <dialog id="glandDetailDialog" class="detail-dialog gland-detail-dialog" aria-labelledby="glandDetailTitle"><div id="glandDetailContent"></div></dialog>`;
   }
 
   function render(){
@@ -159,13 +159,48 @@ function create({data,filters,results,announce}){
     announce?.(`${matched.length} / ${data.products.length} dòng dây tết chèn phù hợp.`);
   }
 
+  // Hộp chi tiết dùng chung khung với bìa gasket: detail-top, cột trái (ảnh + tài liệu hãng), các mục đánh số bên phải.
+  const listOr=(items,empty)=>items.length?items.join(' · '):empty;
+  const table=rows=>`<table><tbody>${rows.map(([label,value])=>`<tr><th>${esc(label)}</th><td>${esc(value)}</td></tr>`).join('')}</tbody></table>`;
+  const section=(number,title,body,open)=>`<details class="profile-section-card"${open?' open':''}><summary><span class="ps-number">${number}</span>${esc(title)}</summary><div class="ps-body">${body}</div></details>`;
   function renderDetail(product){
-    const sourceLinks=product.source_ids.map(id=>sourceById.get(id)).filter(Boolean).map(source=>`<li><a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${esc(source.title)}${source.page?` — trang ${source.page}`:''} ↗</a></li>`).join('');
-    const rows=[['Hãng',product.brand],['Dòng / loại',product.family],['Vật liệu',product.material_structure],['Nhiệt độ',tempLabel(product)],['Áp suất',pressureLabel(product)],['Tốc độ',speedLabel(product)],['pH',phLabel(product)],['Tiết diện',product.cross_sections_mm.length?product.cross_sections_mm.join(' · ')+' mm':'Chưa xác minh'],['Tồn kho',product.stock_status],['Trạng thái dữ liệu',product.status==='reviewed'?'Đã đối chiếu nguồn hãng':'Cần xác minh thêm']];
-    return `<div class="gland-dialog-top"><div><span>${esc(product.brand)}</span><h2 id="glandDetailTitle">${esc(product.name)}</h2><p>${esc(product.style)}</p></div><div><button type="button" class="secondary-button" data-gland-copy="${esc(product.name)}">Sao chép tên</button> <button type="button" class="icon-button" data-gland-close aria-label="Đóng">×</button></div></div>
-      <div class="gland-dialog-body"><table><tbody>${rows.map(([label,value])=>`<tr><th>${esc(label)}</th><td>${esc(value)}</td></tr>`).join('')}</tbody></table>
-      ${product.notes.length?`<section><h3>Lưu ý kỹ thuật</h3><ul>${product.notes.map(note=>`<li>${esc(note)}</li>`).join('')}</ul></section>`:''}
-      <section><h3>Nguồn đối chiếu</h3><ul>${sourceLinks}${product.image_page_url?`<li><a href="${esc(product.image_page_url)}" target="_blank" rel="noopener noreferrer" data-gland-photo-page>${product.image_page?`Tài liệu hãng có ảnh sản phẩm — trang ${esc(product.image_page)}`:'Trang hãng có ảnh sản phẩm'} ↗</a></li>`:''}</ul></section></div>`;
+    const sources=product.source_ids.map(id=>sourceById.get(id)).filter(Boolean);
+    const docLabel=source=>`${esc(source.title)}${source.page?` — trang ${esc(source.page)}`:''} ↗`;
+    // Nút gọn như bìa gasket; tên đầy đủ của tài liệu nằm ở tooltip và ở mục "Nguồn dữ liệu".
+    const shortDoc=(source,index)=>index>0?'Tài liệu bổ sung':/datasheet|data sheet|\.pdf$/i.test(`${source.title} ${source.url}`)?'Datasheet kỹ thuật':'Trang sản phẩm của hãng';
+    const docs=sources.map((source,index)=>`<a class="${index===0?'primary-button':'secondary-button'}" href="${esc(source.url)}" target="_blank" rel="noopener noreferrer" title="${esc(source.title)}${source.page?` — trang ${esc(source.page)}`:''}">${shortDoc(source,index)}${source.page?` · tr.${esc(source.page)}`:''} ↗</a>`).join('')+
+      (product.image_page_url&&!/\.pdf$/i.test(product.image_page_url)&&!sources.some(source=>source.url===product.image_page_url)?`<a class="sidebar-link" href="${esc(product.image_page_url)}" target="_blank" rel="noopener noreferrer">Xem trên ${esc(product.brand)} ↗</a>`:'');
+    const pressure=pressureRows(product);
+    const limits=[
+      ['T · Nhiệt độ làm việc',tempLabel(product)],
+      ...(pressure.length?pressure.map(([label,value])=>[`P · Áp suất — ${label}`,`${format(value)} bar`]):[['P · Áp suất','Chưa xác minh']]),
+      ['Sp · Tốc độ trục',speedLabel(product)],
+      ['M · pH môi chất',phLabel(product)]
+    ];
+    const notes=[`<p class="detail-note">Giới hạn cực đại về nhiệt độ, áp suất và tốc độ không áp dụng đồng thời. Áp suất phụ thuộc loại thiết bị (A).</p>`,...product.notes.map(note=>`<p class="detail-note">${esc(note)}</p>`)].join('');
+    const sourceItems=sources.map(source=>`<li><a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${docLabel(source)}</a></li>`).join('')+
+      (product.image_page_url?`<li><a href="${esc(product.image_page_url)}" target="_blank" rel="noopener noreferrer" data-gland-photo-page>${product.image_page?`Tài liệu hãng có ảnh sản phẩm — trang ${esc(product.image_page)}`:'Trang hãng có ảnh sản phẩm'} ↗</a></li>`:'');
+    return `<div class="detail-top">
+        <div class="modal-heading"><div><div class="eyebrow">${esc(`Dây tết chèn / ${product.brand}`.toUpperCase())}</div><h2 id="glandDetailTitle">${esc(product.name)}</h2></div><button type="button" class="icon-button" data-gland-close aria-label="Đóng">×</button></div>
+        <div class="detail-subtitle">${esc(product.family)} <span class="footer-divider">/</span> ${esc(product.country)} <span class="footer-divider">/</span> ${esc(product.stock_status)}</div>
+      </div>
+      <div class="detail-layout">
+        <aside class="detail-sidebar">
+          <div class="detail-sidebar-image">${photo(product)}</div>
+          ${docs}
+          <button type="button" class="sidebar-link" data-gland-copy="${esc(product.name)}">Sao chép tên sản phẩm</button>
+          <small>Tài liệu mở từ website ${esc(product.brand)}. Cần kết nối mạng để xem PDF.</small>
+        </aside>
+        <section class="detail-main-content">
+          ${section(1,'Nhận dạng',table([['Hãng sản xuất',product.brand],['Khu vực xuất xứ',product.country],['Mã sản phẩm',product.style.split(' — ')[0]],['Dòng / nhóm',product.family],['Loại sản phẩm','Dây tết chèn (Gland packing)'],['Tình trạng tồn kho',product.stock_status],['Trạng thái xác minh',product.status==='reviewed'||product.status==='published'?'Đã đối chiếu nguồn hãng':'Cần xác minh thêm']]),true)}
+          ${section(2,'Thành phần và cấu trúc',table([['Vật liệu',product.material_structure],['Chất bôi trơn',product.lubricant],['Đặc điểm',listOr(product.features,'Chưa công bố')],['Mô tả',product.style.split(' — ').slice(1).join(' — ')||'Chưa công bố']]),false)}
+          ${section(3,'Giới hạn vận hành (STAMP + tốc độ trục)',table(limits)+notes,true)}
+          ${section(4,'Môi chất và ứng dụng',table([['M · Môi chất',listOr(product.mediums,'Chưa công bố')],['A · Ứng dụng',listOr(product.applications,'Chưa công bố')]]),true)}
+          ${section(5,'Quy cách sản phẩm',table([['S · Tiết diện dây',product.cross_sections_mm.length?product.cross_sections_mm.join(' · ')+' mm':'Chưa xác minh'],['Quy cách',product.spec_mode]]),false)}
+          ${section(6,'Tiêu chuẩn và chứng nhận',table([['Tiêu chuẩn / chứng nhận',listOr(product.standards,'Chưa công bố trong nguồn đã đối chiếu')]]),false)}
+          ${section(7,'Nguồn dữ liệu',`<ul class="gland-source-list">${sourceItems}</ul>`,false)}
+        </section>
+      </div>`;
   }
 
   function openDetail(id){

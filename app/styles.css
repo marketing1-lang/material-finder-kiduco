@@ -3900,30 +3900,9 @@ dialog::backdrop {
 .gland-empty { padding: 48px 20px; text-align: center; }
 .gland-empty h3 { margin: 0 0 8px; }
 .gland-empty p { max-width: 560px; margin: 0 auto 18px; color: var(--text-secondary); }
-.gland-dialog {
-  width: min(760px,calc(100vw - 32px));
-  max-height: min(820px,calc(100vh - 32px));
-  padding: 0;
-  overflow: auto;
-  border: 0;
-  border-radius: 16px;
-  color: var(--text-primary);
-  background: var(--surface);
-  box-shadow: var(--shadow-3);
-}
-.gland-dialog::backdrop { background: rgba(15,23,42,.48); }
-.gland-dialog-top { display: flex; justify-content: space-between; gap: 20px; padding: 22px 24px 18px; border-bottom: 1px solid var(--line); }
-.gland-dialog-top span { color: var(--g-blue-text); font-size: 11px; font-weight: 700; text-transform: uppercase; }
-.gland-dialog-top h2 { margin: 4px 0 6px; font-size: 22px; }
-.gland-dialog-top p { margin: 0; color: var(--text-secondary); }
-.gland-dialog-body { display: grid; gap: 18px; padding: 20px 24px 26px; }
-.gland-dialog-body table { width: 100%; border-collapse: collapse; }
-.gland-dialog-body th,.gland-dialog-body td { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; font-size: 12.5px; line-height: 1.45; }
-.gland-dialog-body th { width: 31%; color: var(--text-secondary); font-weight: 500; }
-.gland-dialog-body h3 { margin: 0 0 8px; font-size: 15px; }
-.gland-dialog-body ul { margin: 0; padding-left: 20px; }
-.gland-dialog-body li { margin: 5px 0; line-height: 1.5; }
-.gland-dialog-body a { color: var(--g-blue-text); }
+.gland-source-list { margin: 0; padding-left: 20px; }
+.gland-source-list li { margin: 5px 0; line-height: 1.5; }
+.gland-source-list a { color: var(--g-blue-text); }
 
 @media (max-width: 700px) {
   .gland-filter-disclosure > summary { display: flex; padding: 2px 0; }
@@ -3933,6 +3912,4 @@ dialog::backdrop {
   .gland-spec-grid { grid-template-columns: minmax(0,1fr); }
   .gland-card-footer { flex-direction: column; }
   .gland-card-footer button { width: 100%; }
-  .gland-dialog-top,.gland-dialog-body { padding-left: 16px; padding-right: 16px; }
-  .gland-dialog-body th { width: 38%; }
 }
