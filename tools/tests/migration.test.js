@@ -1,0 +1,86 @@
+'use strict';
+
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
+const test = require('node:test');
+
+const { DATABASE } = require('../lib/workspace-paths.js');
+const { validateDatabase } = require('../validators/validate-database.js');
+const {
+  resolveBrand, makeId, collectSources, migrateLine, writeCategory
+} = require('../migration/migrate-runtime.js');
+
+const LINE = { global: 'X_DATA', categoryId: 'gasket-sheet' };
+const TODAY = '2026-11-17';
+
+function tempDatabase(t) {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'migration-db-'));
+  t.after(() => fs.rmSync(root, { recursive: true, force: true }));
+  fs.cpSync(path.join(DATABASE, '_system'), path.join(root, '_system'), { recursive: true });
+  for (const category of JSON.parse(fs.readFileSync(path.join(DATABASE, '_system', 'categories.json'), 'utf8'))) {
+    const dir = path.join(root, ...category.path.split('/'));
+    fs.mkdirSync(dir, { recursive: true });
+    fs.copyFileSync(path.join(DATABASE, ...category.path.split('/'), 'category.json'), path.join(dir, 'category.json'));
+    fs.writeFileSync(path.join(dir, 'products.json'), '[]\n');
+  }
+  return root;
+}
+
+test('resolveBrand normalizes labels from product or dataset level', () => {
+  assert.equal(resolveBrand({ brand: 'VALQUA' }, {}, LINE), 'valqua');
+  assert.equal(resolveBrand({ brand: 'Valqua ' }, {}, LINE), 'valqua');
+  assert.equal(resolveBrand({}, { brand: 'Nara Samyang' }, LINE), 'nara-samyang');
+  assert.equal(resolveBrand({}, { brand: { id: 'KTR', label: 'KTR Systems' } }, LINE), 'ktr');
+  assert.equal(resolveBrand({ manufacturer: 'Garlock' }, {}, LINE), 'garlock');
+  assert.equal(resolveBrand({}, {}, { ...LINE, defaultBrand: 'klinger' }), 'klinger');
+  assert.throws(() => resolveBrand({ id: 'p1', brand: 'Acme' }, {}, LINE), /Unknown brand label "Acme" in X_DATA product p1/);
+});
+
+test('makeId builds stable lowercase ids without repeating the brand', () => {
+  assert.equal(makeId('klinger', '36'), 'klinger-36');
+  assert.equal(makeId('champion', 'c-af120'), 'champion-c-af120');
+  assert.equal(makeId('klinger', 'k-c-4243'), 'klinger-k-c-4243');
+  assert.equal(makeId('klinger', 'klinger-topline-k10'), 'klinger-topline-k10');
+  assert.equal(makeId('jeil', 'JIC 6000/Ü'), 'jeil-jic-6000-u');
+});
+
+test('makeId rejects collisions', () => {
+  const value = { products: [{ id: 'A 1', brand: 'KLINGER', sources: [{ url: 'https://a' }] }, { id: 'a-1', brand: 'KLINGER', sources: [{ url: 'https://b' }] }] };
+  assert.throws(() => migrateLine(LINE, value, { today: TODAY }), (error) => /A 1/.test(error.message) && /a-1/.test(error.message));
+});
+
+test('collectSources resolves source ids and converts local drive paths', () => {
+  const meta = { sources: [{ id: 's1', title: 'T', url: 'https://x' }] };
+  assert.deepEqual(collectSources({ source_ids: ['s1'] }, meta), [{ title: 'T', url: 'https://x' }]);
+  const local = collectSources({ name: 'JIC 6000', brand: 'JEIL', sources: [{ title: 'JEIL catalogue', url: 'C:/Users/u/outputs/database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf' }] }, {});
+  assert.deepEqual(local, [{ title: 'JEIL catalogue', document: 'database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf' }]);
+  const paged = collectSources({ sources: [{ url: 'https://p', title: 'P', pdf_page: 17, revision: 'R1' }, { url: 'https://p', title: 'P', pdf_page: 17 }] }, {});
+  assert.deepEqual(paged, [{ title: 'P', url: 'https://p', page: 17, revision: 'R1' }]);
+});
+
+test('products without any source are held for review', () => {
+  const value = { products: [{ id: 'p1', brand: 'KLINGER', name: 'No source' }, { id: 'p2', brand: 'KLINGER', name: 'Ok', source_url: 'https://ok' }] };
+  const result = migrateLine(LINE, value, { today: TODAY });
+  assert.deepEqual(result.records.map((record) => record.legacy.id), ['p2']);
+  assert.deepEqual(result.held.map((record) => record.legacy.id), ['p1']);
+  assert.equal(result.records[0].status, 'needs-review');
+  assert.deepEqual(result.records[0].specifications, value.products[1]);
+  assert.deepEqual(result.meta.value, {});
+});
+
+test('migration is idempotent and produces records the validator accepts', (t) => {
+  const root = tempDatabase(t);
+  const value = { note: 'x', products: [{ id: '36', name: 'C-4300', source_url: 'https://k' }, { id: 'c-af120', brand: 'Champion', title: 'AF120', sources: [{ url: 'https://c', title: 'C' }] }] };
+  const line = { ...LINE, global: 'KLINGER_DATA', defaultBrand: 'klinger' };
+  writeCategory('gasket-sheet', [migrateLine(line, value, { today: TODAY })], { databaseRoot: root });
+  const productsFile = path.join(root, 'catalogs', 'sealing', 'gasket-sheet', 'products.json');
+  const first = fs.readFileSync(productsFile, 'utf8');
+  writeCategory('gasket-sheet', [migrateLine(line, value, { today: TODAY })], { databaseRoot: root });
+  assert.equal(fs.readFileSync(productsFile, 'utf8'), first);
+  assert.deepEqual(JSON.parse(first).map((record) => record.id), ['klinger-36', 'champion-c-af120']);
+  assert.ok(fs.existsSync(path.join(root, 'catalogs', 'sealing', 'gasket-sheet', 'runtime', 'KLINGER_DATA.meta.json')));
+  const result = validateDatabase(root);
+  assert.equal(result.ok, true, result.errors.join('\n'));
+});
