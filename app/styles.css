@@ -3735,7 +3735,7 @@ dialog::backdrop {
 .criteria-select-dropdown .medium-item-vn { font-size: 10.5px; }
 .criteria-select-option.is-focused { background: var(--g-blue-light); }
 .cinchseal-card-image { background: #fff; }
-.cinchseal-card-image img { width: 100%; height: 100%; object-fit: contain; padding: 18px; }
+.cinchseal-card-image img { width: 100%; height: 100%; object-fit: contain; padding: 8px; }
 .cinchseal-card .stock-unknown { white-space: nowrap; }
 .cinchseal-detail-image { background: #fff; }
 .cinchseal-detail-image img { width: 100%; height: 100%; object-fit: contain; }
