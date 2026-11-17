@@ -52,6 +52,7 @@ function create({data,filters,results,announce}){
     results.querySelector('#gearCards').innerHTML=rows.map(card).join('');
     results.querySelector('#gearEmpty').hidden=!!rows.length;
     announce?.(`${rows.length} / ${data.products.length} dòng động cơ hộp số Nara Samyang theo tiêu chí.`);
+    compareApi?.enhance();
   }
   function reset(){
     state={query:'',family:'',gear_type:'',power:'',ratio:'',mounting:'',application:'',stock:''};
@@ -70,7 +71,11 @@ function create({data,filters,results,announce}){
     results.addEventListener('click',event=>{const detail=event.target.closest('[data-gear-detail]');if(detail){showDetail(detail.dataset.gearDetail);return;}if(event.target.closest('[data-gear-reset]'))reset();if(event.target.closest('[data-gear-close]'))results.querySelector('#gearDetailDialog').close();});
     const dialog=results.querySelector('#gearDetailDialog');dialog.addEventListener('click',event=>{if(event.target!==dialog)return;const rect=dialog.getBoundingClientRect();if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)dialog.close();});
   }
-  return {activate(){initialize();render();},deactivate(){const dialog=initialized&&results.querySelector('#gearDetailDialog');if(dialog?.open)dialog.close();},reset,catalog:{products:data.products}};
+  // So sánh theo khuôn chung (app/product-compare.js + app/compare-table.js)
+  let compareApi=null;
+  const list=values=>(Array.isArray(values)&&values.length?values.join(' · '):'Chưa công bố');
+  function attachCompare(){compareApi=root.UniversalProductCompare?.attach({key:'gearMotor',root:results,cards:'#gearCards',products:data.products,title:'So sánh động cơ hộp số',brand:()=> 'Nara Samyang',name:product=>product.name,image:product=>product.image?`<img src="${product.image}" alt="${esc(product.name)}" decoding="async">`:'',sections:[{title:'Nhận dạng',rows:[['Hãng sản xuất',()=>'Nara Samyang'],['Dòng sản phẩm',product=>product.family],['Dải model',product=>product.model_range],['Tình trạng tồn kho',product=>({in_stock:'Tồn kho',out_of_stock:'Không tồn kho'})[product.stock_status]||'Chưa xác nhận tồn kho']]},{title:'Truyền động',rows:[['Kiểu truyền động',product=>product.gear_type],['Dải công suất',powerRange],['Dải tỉ số truyền',ratioRange]]},{title:'Lắp đặt và cấu hình',rows:[['Kiểu lắp / đầu ra',product=>list(product.mounting)],['Cấu hình động cơ',product=>list(product.motor_options)]]},{title:'Ứng dụng và đặc điểm',rows:[['Ứng dụng',product=>list(product.applications)],['Đặc điểm',product=>list(product.features)]]}],announce})||null;}
+  return {activate(){initialize();if(!compareApi)attachCompare();render();},deactivate(){compareApi?.close();const dialog=initialized&&results.querySelector('#gearDetailDialog');if(dialog?.open)dialog.close();},reset,catalog:{products:data.products}};
 }
 root.NaraSamyangFinder={create};
 })(window);

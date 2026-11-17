@@ -19,11 +19,17 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 | Ảnh thực tế cho dây tết chèn (link ảnh từ web hãng) | Claude | xong | `database/catalogs/sealing/gland-packing/products.json`, `tools/build-gland-packing-data.js`, `app/gland-packing-*.js`, `Material-Finder.html`, `tools/test-gland-packing*.js` | |
 | Xuất PDF bảng so sánh (mọi dòng) | Claude | xong | `app/compare-pdf.js` (mới), `app/index.template`, `Material-Finder.html`, `app/styles.css`, `tools/test-compare-pdf-ui.js` (mới) | |
 | Thống nhất khuôn bảng so sánh các dòng | Claude | xong | `app/compare-table.js` (mới), `app/product-compare.js`, `app/nozzle-ui.js`, `app/ktr-spider-ui-extended.js`, `app/spiral-wound-finder.js`, `app/gland-packing-finder.js`, `app/app.js` (openComparison), `app/index.template`, `Material-Finder.html`, `tools/test-compare-uniform-ui.js` (mới) | |
-| So sánh cho phớt trục quay, động cơ hộp số, khớp nối trục | Claude | đang làm | `app/cinchseal-data.js` (chỉ phần code finder sau dòng dữ liệu), `app/nara-samyang-finder.js`, `app/shaft-coupling-finder.js`, `Material-Finder.html`, `tools/test-compare-uniform-ui.js` | Không đụng chặn ổ trục (việc ChatGPT đang tạm dừng) |
+| So sánh cho phớt trục quay, động cơ hộp số, khớp nối trục | Claude | xong | `app/cinchseal-data.js` (chỉ phần code finder sau dòng dữ liệu), `app/nara-samyang-finder.js`, `app/shaft-coupling-finder.js`, `Material-Finder.html`, `tools/test-compare-uniform-ui.js` | Không đụng chặn ổ trục (việc ChatGPT đang tạm dừng) |
 
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-17 · Claude (so sánh cho 3 dòng còn thiếu)
+- Thêm "+ So sánh" + bảng so sánh theo khuôn chung (`UniversalProductCompare.attach` + `CompareTable`) cho: phớt trục quay CinchSeal (`app/cinchseal-data.js`, chỉ phần code sau dòng dữ liệu — `build-runtime-data.js --global CINCHSEAL_DATA` giữ nguyên, đã thử), động cơ hộp số (`app/nara-samyang-finder.js`), khớp nối trục (`app/shaft-coupling-finder.js`). Mỗi finder: `attachCompare()` một lần khi activate, `compareApi.enhance()` cuối `render()`, `compareApi.close()` khi deactivate.
+- Nhóm: Nhận dạng → giới hạn vận hành / truyền động → kết cấu, lắp đặt → ứng dụng (chi tiết trong từng finder). Nút "Xuất PDF" tự có.
+- `tools/test-compare-uniform-ui.js` giờ kiểm tra 8 dòng.
+- **Chưa làm: chặn ổ trục (bearing isolator)** — dòng này chưa được `app.js` khởi tạo (việc ChatGPT đang "tạm dừng"); cần chủ dự án quyết định ai làm.
 
 ### 2026-11-17 · Claude (thống nhất khuôn bảng so sánh)
 - Khuôn chung mới `app/compare-table.js` (`window.CompareTable.render/table/NOTE`), cùng markup với bảng so sánh bìa gasket: tiêu đề "So sánh <dòng>" · ghi chú chuẩn (`CompareTable.NOTE`) + ghi chú riêng của dòng · cột đầu "Thông số" · tên cột = hãng (`.cmp-brand`) + tên sản phẩm · hàng "Ảnh sản phẩm" · nhóm đánh số `.compare-section-header`, nhóm 1 luôn "Nhận dạng" (Hãng sản xuất … Tình trạng tồn kho).

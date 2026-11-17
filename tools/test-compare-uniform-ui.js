@@ -68,7 +68,7 @@ async function run() {
     expression: `(async () => {
       const wait = ms => new Promise(r => setTimeout(r, ms));
       const out = {};
-      for (const line of ['gasket_sheet', 'spiral_wound_gasket', 'gland_packing', 'nozzle', 'coupling_insert']) {
+      for (const line of ['gasket_sheet', 'spiral_wound_gasket', 'gland_packing', 'nozzle', 'coupling_insert', 'cinchseal', 'gear_motor', 'shaft_coupling']) {
         document.querySelector('[data-line-id="' + line + '"]').click(); await wait(500);
         const isCompare = el => el.offsetParent && el.closest('.material-card') && /So sánh/.test(el.textContent) && el.getAttribute('aria-pressed') !== 'true' && !el.classList.contains('selected');
         for (let k = 0; k < 2; k += 1) { const b = [...document.querySelectorAll('.material-card button')].filter(isCompare)[0]; if (!b) break; b.click(); await wait(200); }
@@ -109,7 +109,7 @@ async function run() {
   });
   const r = evaluated.result.value;
   assert.ok(r, JSON.stringify(evaluated.exceptionDetails || evaluated.result));
-  const titles = { gasket_sheet: 'So sánh gioăng tấm', spiral_wound_gasket: 'So sánh gioăng xoắn kim loại', gland_packing: 'So sánh dây tết chèn', nozzle: 'So sánh béc phun', coupling_insert: 'So sánh đệm khớp nối' };
+  const titles = { gasket_sheet: 'So sánh gioăng tấm', spiral_wound_gasket: 'So sánh gioăng xoắn kim loại', gland_packing: 'So sánh dây tết chèn', nozzle: 'So sánh béc phun', coupling_insert: 'So sánh đệm khớp nối', cinchseal: 'So sánh phớt trục quay', gear_motor: 'So sánh động cơ hộp số', shaft_coupling: 'So sánh khớp nối trục' };
   const notes = new Set();
   for (const [line, title] of Object.entries(titles)) {
     const x = r[line];
@@ -132,7 +132,7 @@ async function run() {
   }
   assert.equal(notes.size, 1, 'every comparison starts with the same note');
   socket.close();
-  console.log('PASS every comparison table uses the same layout (gasket, spiral wound, gland packing, nozzle, coupling insert)');
+  console.log('PASS every comparison table uses the same layout (gasket, spiral wound, gland packing, nozzle, coupling insert, rotary shaft seal, gear motor, shaft coupling)');
 }
 
 run()
