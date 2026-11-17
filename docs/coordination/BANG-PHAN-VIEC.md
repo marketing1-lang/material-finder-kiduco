@@ -15,11 +15,15 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 | Chặn ổ trục (bearing isolator) trong `app/` | ChatGPT | tạm dừng | `app/bearing-isolator-*.js` | Chủ dự án giao toàn bộ việc chuyển dữ liệu cho Claude (2026-11-17). ChatGPT không sửa `database/`, `tools/`, `app/*-data.*` cho tới khi có phân công mới |
 | Dựng git, bảng phân việc, luật phối hợp | Claude | xong | `.gitignore`, `AGENTS.md`, `docs/coordination/`, `tools/tests/workspace-layout.test.js` | |
 | Kế hoạch giai đoạn 1 — chuyển dữ liệu | Claude | xong, đã duyệt | `docs/superpowers/plans/2026-11-17-giai-doan-1-chuyen-du-lieu.md` | |
-| Giai đoạn 1 — chuyển dữ liệu (thực hiện) | Claude | đang làm | `database/`, `tools/`, `app/*-data.*`, `app/app.js` (khối INVENTORY_DB) | Nhánh git `claude/giai-doan-1`. Tiến độ: Task 7/9 xong |
+| Giai đoạn 1 — chuyển dữ liệu (thực hiện) | Claude | đang làm | `database/`, `tools/`, `app/*-data.*`, `app/app.js` (khối INVENTORY_DB) | Nhánh git `claude/giai-doan-1`. Tiến độ: Task 8/9 xong |
 
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-17 · Claude (giai đoạn 1 · Task 8)
+- Công cụ `node tools/validators/check-links.js` (chỉ báo cáo, không chặn build) → `database/reports/verification/link-check.json`.
+- Lần chạy đầu: 360 link, 246 mở được, 114 không mở được. **103 link KLINGER Áo (klinger.co.at) trả 404** — trang Material Selector và PDF datasheet cũ đã đổi địa chỉ. Còn lại: Garlock 2, KIDUCO 2, Flexitallic 3 (chặn kiểm tra tự động, 405), TaeHwa 1, Kukil 1, KLINGER khác 2 (quá thời gian).
 
 ### 2026-11-17 · Claude (giai đoạn 1 · Task 7)
 Link thay cho 4 catalogue trên ổ C (trong `sources` của bản ghi database; dữ liệu runtime cũ giữ nguyên):
