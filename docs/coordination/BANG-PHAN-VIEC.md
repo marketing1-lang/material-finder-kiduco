@@ -11,6 +11,7 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 | Việc | Ai làm | Trạng thái | File / thư mục sẽ sửa | Ghi chú |
 |---|---|---|---|---|
+| Tăng kích thước ảnh minh họa phớt trục quay CinchSeal cho cân đối với khung thẻ | Codex | đang làm | `app/styles.css`, `tools/test-cinchseal-image-ui.js`, `Material-Finder.html` | Chỉ chỉnh trình bày ảnh trên thẻ; không sửa dữ liệu sản phẩm |
 | Chuyển dữ liệu dây tết chèn sang `database/` | ChatGPT | xong | `database/catalogs/sealing/gland-packing/`, `tools/tests/database-foundation.test.js` | 17 sản phẩm; đã đưa hết về `needs-review` theo quyết định chủ dự án (Claude, Task 1) |
 | Chặn ổ trục (bearing isolator) trong `app/` | ChatGPT | tạm dừng | `app/bearing-isolator-*.js` | Chủ dự án giao toàn bộ việc chuyển dữ liệu cho Claude (2026-11-17). ChatGPT không sửa `database/`, `tools/`, `app/*-data.*` cho tới khi có phân công mới. **2026-11-17: chủ dự án quyết định việc này vẫn do ChatGPT làm tiếp** — xem mục nhật ký "Chặn ổ trục: việc cần làm khi tiếp tục" |
 | Dựng git, bảng phân việc, luật phối hợp | Claude | xong | `.gitignore`, `AGENTS.md`, `docs/coordination/`, `tools/tests/workspace-layout.test.js` | |
