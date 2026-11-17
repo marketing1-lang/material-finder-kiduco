@@ -1,0 +1,27 @@
+[
+  {
+    "id": "sealing",
+    "label": "Giải pháp làm kín",
+    "sourcePath": "giai-phap-lam-kin",
+    "order": 1
+  },
+  {
+    "id": "industrial",
+    "label": "Thiết bị công nghiệp",
+    "sourcePath": "thiet-bi-cong-nghiep",
+    "order": 2
+  },
+  {
+    "id": "insulation",
+    "label": "Vật liệu cách nhiệt",
+    "sourcePath": "vat-lieu-cach-nhiet",
+    "order": 3
+  },
+  {
+    "id": "steel",
+    "label": "Thiết bị ngành thép",
+    "sourcePath": "thiet-bi-nganh-thep",
+    "order": 4
+  }
+]
+

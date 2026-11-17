@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "steel-lifting-clamping",
+  "legacyId": "steel_lifting_clamping",
+  "groupId": "steel",
+  "label": "Thiết bị nâng hạ và kẹp phôi ngành thép",
+  "migrationStatus": "pending"
+}
+

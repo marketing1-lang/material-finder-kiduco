@@ -1,0 +1,237 @@
+{
+  "id": "jeil-jic-3850-c",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 3850-C",
+  "model_key": "3850-C",
+  "title": "JEIL JIC 3850-C — Octagonal Ring Joint Gasket",
+  "name_en": "Octagonal Ring Joint Gasket",
+  "aliases": [
+    "JIC 3850-C",
+    "JIC3850-C",
+    "JEIL 3850-C"
+  ],
+  "is_series": true,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "ring_joint_gasket",
+  "import_scope": "separate_product_type",
+  "composition": "Solid metal ring, alloy to be specified",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "pressure_as_printed": null,
+    "basis": "not_stated_or_not_normalized",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": null,
+    "simultaneous_tp_verified": false
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": null,
+    "rating_column": null,
+    "scope": "not_assigned",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "notes": []
+  },
+  "standards_claims": [
+    {
+      "standard_as_printed": "ASME B16.20",
+      "scope": "Design / dimension references as printed",
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 41,
+        "printed_page": 43,
+        "section": null,
+        "page_text": "source-pages/page-041.md",
+        "page_image": "assets/pages/page-041.jpg"
+      }
+    },
+    {
+      "standard_as_printed": "API 6A",
+      "scope": "Design / dimension references as printed",
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 41,
+        "printed_page": 43,
+        "section": null,
+        "page_text": "source-pages/page-041.md",
+        "page_image": "assets/pages/page-041.jpg"
+      }
+    },
+    {
+      "standard_as_printed": "JIS F 7102 510SR",
+      "scope": "Design / dimension references as printed",
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 41,
+        "printed_page": 43,
+        "section": null,
+        "page_text": "source-pages/page-041.md",
+        "page_image": "assets/pages/page-041.jpg"
+      }
+    },
+    {
+      "standard_as_printed": "JPI-7S-23",
+      "scope": "Design / dimension references as printed",
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 41,
+        "printed_page": 43,
+        "section": null,
+        "page_text": "source-pages/page-041.md",
+        "page_image": "assets/pages/page-041.jpg"
+      }
+    }
+  ],
+  "application_guidance": [
+    {
+      "text": "Ring hardness must be less than mating flange hardness. Material/hardness table is on PDF 43.",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 41,
+        "printed_page": 43,
+        "section": null,
+        "page_text": "source-pages/page-041.md",
+        "page_image": "assets/pages/page-041.jpg"
+      }
+    }
+  ],
+  "notes": [],
+  "source_pages_pdf": [
+    41,
+    43
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 41,
+      "printed_page": 43,
+      "section": null,
+      "page_text": "source-pages/page-041.md",
+      "page_image": "assets/pages/page-041.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 43,
+      "printed_page": 45,
+      "section": null,
+      "page_text": "source-pages/page-043.md",
+      "page_image": "assets/pages/page-043.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p041-t01",
+    "jeil-p041-t02",
+    "jeil-p041-t03",
+    "jeil-p041-t04",
+    "jeil-p041-t05",
+    "jeil-p041-t06",
+    "jeil-p041-t07",
+    "jeil-p041-t08",
+    "jeil-p041-t09",
+    "jeil-p041-t10",
+    "jeil-p041-t11",
+    "jeil-p041-t12",
+    "jeil-p041-t13",
+    "jeil-p041-t14",
+    "jeil-p043-t01",
+    "jeil-p043-t02"
+  ],
+  "source_page_images": [
+    "assets/pages/page-041.jpg",
+    "assets/pages/page-043.jpg"
+  ],
+  "product_images": [
+    {
+      "id": "jeil-image-031",
+      "file": "assets/products/jeil-p041-031.jpg",
+      "product_keys": [
+        "3850-V",
+        "3850-C",
+        "3850-BX",
+        "3850-RX"
+      ],
+      "kind": "product_photo",
+      "scope": "mixed_metal_gasket_group_not_individual_type",
+      "label": null,
+      "bbox_page_fraction": [
+        0.1,
+        0.045,
+        0.65,
+        0.29
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 41,
+        "printed_page": 43,
+        "section": null,
+        "page_text": "source-pages/page-041.md",
+        "page_image": "assets/pages/page-041.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    }
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 41,
+      "printed_page": 43,
+      "section": null,
+      "page_text": "source-pages/page-041.md",
+      "page_image": "assets/pages/page-041.jpg"
+    },
+    "fields": {
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 41,
+          "printed_page": 43,
+          "section": "Description / heading",
+          "page_text": "source-pages/page-041.md",
+          "page_image": "assets/pages/page-041.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "unconditional_temperature_limit",
+      "unconditional_pressure_limit"
+    ]
+  },
+  "engineering_review_required": true,
+  "known_issue_indices": []
+}

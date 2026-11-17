@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "insulation-sleeve",
+  "legacyId": "insulation_sleeve",
+  "groupId": "insulation",
+  "label": "Ống bảo ôn chịu nhiệt và chống cháy",
+  "migrationStatus": "pending"
+}
+

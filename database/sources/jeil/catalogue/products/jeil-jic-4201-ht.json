@@ -1,0 +1,315 @@
+{
+  "id": "jeil-jic-4201-ht",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 4201-HT",
+  "model_key": "4201-HT",
+  "title": "JEIL JIC 4201-HT — STARPITE Stainless Steel Reinforced Mica Sheet",
+  "name_en": "STARPITE Stainless Steel Reinforced Mica Sheet",
+  "aliases": [
+    "JIC 4201-HT",
+    "JIC4201-HT",
+    "JEIL 4201-HT"
+  ],
+  "is_series": false,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "mica_sheet",
+  "import_scope": "gasket_material",
+  "composition": "Mica / mineral material with stainless steel tanged reinforcement",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": 1000,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "pressure_as_printed": null,
+    "basis": "temperature_claim_with_separate_test_pressure",
+    "peak_limits": [],
+    "conditional_limits": [
+      {
+        "condition": "Inner Jacketed Type; maximum TESTED pressure, not general operating rating",
+        "temperature_min_c": null,
+        "temperature_max_c": null,
+        "pressure_kgf_cm2": 30,
+        "pressure_max_mpa": 2.941995,
+        "basis": "test_pressure_only",
+        "simultaneous_tp_verified": false,
+        "source_ref": {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 22,
+          "printed_page": 24,
+          "section": null,
+          "page_text": "source-pages/page-022.md",
+          "page_image": "assets/pages/page-022.jpg"
+        }
+      }
+    ],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": null,
+    "simultaneous_tp_verified": false
+  },
+  "properties": [
+    {
+      "name": "density",
+      "value": 1.9,
+      "unit": "g/cm3",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM D792",
+      "conditions": {
+        "base_thickness_mm": 3.0
+      },
+      "value_as_printed": "1.9",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 22,
+        "printed_page": 24,
+        "section": null,
+        "page_text": "source-pages/page-022.md",
+        "page_image": "assets/pages/page-022.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    },
+    {
+      "name": "tensile_strength_across_grain",
+      "value": 32.5,
+      "unit": "MPa",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F152",
+      "conditions": {
+        "base_thickness_mm": 3.0
+      },
+      "value_as_printed": "32.5",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 22,
+        "printed_page": 24,
+        "section": null,
+        "page_text": "source-pages/page-022.md",
+        "page_image": "assets/pages/page-022.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    },
+    {
+      "name": "compressibility",
+      "value": 22,
+      "unit": "%",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F36J",
+      "conditions": {
+        "base_thickness_mm": 3.0
+      },
+      "value_as_printed": "22",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 22,
+        "printed_page": 24,
+        "section": null,
+        "page_text": "source-pages/page-022.md",
+        "page_image": "assets/pages/page-022.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    },
+    {
+      "name": "recovery",
+      "value": 36,
+      "unit": "%",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F36J",
+      "conditions": {
+        "base_thickness_mm": 3.0
+      },
+      "value_as_printed": "36",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 22,
+        "printed_page": 24,
+        "section": null,
+        "page_text": "source-pages/page-022.md",
+        "page_image": "assets/pages/page-022.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    },
+    {
+      "name": "ignition_loss",
+      "value": 3,
+      "unit": "%",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F495",
+      "conditions": {
+        "base_thickness_mm": 3.0
+      },
+      "value_as_printed": "3",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 22,
+        "printed_page": 24,
+        "section": null,
+        "page_text": "source-pages/page-022.md",
+        "page_image": "assets/pages/page-022.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    },
+    {
+      "name": "gas_permeability",
+      "value": 0.2,
+      "unit": "cc/min",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 3535-6",
+      "conditions": {
+        "base_thickness_mm": 3.0,
+        "specimen": "Inner Jacketed Type"
+      },
+      "value_as_printed": "0.2",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 22,
+        "printed_page": 24,
+        "section": null,
+        "page_text": "source-pages/page-022.md",
+        "page_image": "assets/pages/page-022.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    },
+    {
+      "name": "dielectric_strength",
+      "value": 20,
+      "unit": "kV/mm",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "IEC 243-23℃",
+      "conditions": {
+        "base_thickness_mm": 3.0
+      },
+      "value_as_printed": "20",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 22,
+        "printed_page": 24,
+        "section": null,
+        "page_text": "source-pages/page-022.md",
+        "page_image": "assets/pages/page-022.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    }
+  ],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": null,
+    "rating_column": null,
+    "scope": "not_assigned",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "notes": []
+  },
+  "standards_claims": [],
+  "application_guidance": [],
+  "notes": [],
+  "source_pages_pdf": [
+    22
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 22,
+      "printed_page": 24,
+      "section": null,
+      "page_text": "source-pages/page-022.md",
+      "page_image": "assets/pages/page-022.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p022-t01"
+  ],
+  "source_page_images": [
+    "assets/pages/page-022.jpg"
+  ],
+  "product_images": [
+    {
+      "id": "jeil-image-023",
+      "file": "assets/products/jeil-p022-023.jpg",
+      "product_keys": [
+        "4201-HT"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.49,
+        0.17,
+        0.96,
+        0.38
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 22,
+        "printed_page": 24,
+        "section": null,
+        "page_text": "source-pages/page-022.md",
+        "page_image": "assets/pages/page-022.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    }
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 22,
+      "printed_page": 24,
+      "section": null,
+      "page_text": "source-pages/page-022.md",
+      "page_image": "assets/pages/page-022.jpg"
+    },
+    "fields": {
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 22,
+          "printed_page": 24,
+          "section": "Description / heading",
+          "page_text": "source-pages/page-022.md",
+          "page_image": "assets/pages/page-022.jpg"
+        }
+      ],
+      "limits": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 22,
+          "printed_page": 24,
+          "section": "Application / service limits",
+          "page_text": "source-pages/page-022.md",
+          "page_image": "assets/pages/page-022.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "unconditional_pressure_limit"
+    ]
+  },
+  "engineering_review_required": true,
+  "known_issue_indices": [
+    8
+  ]
+}

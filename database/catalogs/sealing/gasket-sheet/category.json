@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "gasket-sheet",
+  "legacyId": "gasket_sheet",
+  "groupId": "sealing",
+  "label": "Gioăng tấm (Gasket Sheet)",
+  "migrationStatus": "pending"
+}
+

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "oxygen-burning-equipment",
+  "legacyId": "oxygen_burning_equipment",
+  "groupId": "steel",
+  "label": "Thiết bị đốt oxy và an toàn oxy",
+  "migrationStatus": "pending"
+}
+

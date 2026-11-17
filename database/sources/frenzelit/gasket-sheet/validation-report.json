@@ -1,0 +1,99 @@
+{
+  "status": "passed_with_preserved_source_limitations",
+  "scope": "cuttable_gasket_sheets_only",
+  "counts": {
+    "product_records": 22,
+    "families": 7,
+    "source_pdfs": 33,
+    "source_pdf_pages": 97,
+    "raw_table_regions": 262,
+    "normalized_property_cells": 856,
+    "chemical_media": 1196,
+    "media_with_saved_response": 1195,
+    "pending_medium_responses": 1,
+    "native_grade_records": 21,
+    "native_pt_profiles": 125,
+    "native_grade_medium_links": 22343,
+    "documented_products_mapped_to_novadisc": 21,
+    "mapped_product_images": 18,
+    "records_with_image": 20
+  },
+  "checks": [
+    {
+      "check": "Exactly22 distinct stock sheet products",
+      "passed": true
+    },
+    {
+      "check": "All stock records explicitly have sheet formats and sheet-only supply scope",
+      "passed": true
+    },
+    {
+      "check": "Excluded M/facing/filler REEL records absent from product catalogue",
+      "passed": true
+    },
+    {
+      "check": "No roll/reel stock options exposed in product dimensions",
+      "passed": true
+    },
+    {
+      "check": "TRD401 imported as2mm sheet rather than4/6mm finished gaskets",
+      "passed": true
+    },
+    {
+      "check": "125 profiles belong only to21 in-scope mapped sheet grades",
+      "passed": true
+    },
+    {
+      "check": "Native grade reference allowlist has21 grades",
+      "passed": true
+    },
+    {
+      "check": "22343 grade-medium links equal original responses filtered by sheet allowlist",
+      "passed": true
+    },
+    {
+      "check": "Missing medium68 preserved, not inferred",
+      "passed": true
+    },
+    {
+      "check": "All image mappings point only to in-scope sheet records",
+      "passed": true
+    },
+    {
+      "check": "Individual JSON files match22 catalogue records",
+      "passed": true
+    },
+    {
+      "check": "All local structured source references resolve",
+      "passed": true
+    },
+    {
+      "check": "Retained33 original PDFs match source hashes",
+      "passed": true
+    },
+    {
+      "check": "No application acceptance enabled by the filter",
+      "passed": true
+    }
+  ],
+  "excluded_records": [
+    {
+      "model_code": "novaphit M",
+      "reason": "Facing/filler material for composite or semi-metallic gaskets, or dedicated REEL form; not in the requested stock-sheet catalogue."
+    },
+    {
+      "model_code": "novaphit M REEL",
+      "reason": "Facing/filler material for composite or semi-metallic gaskets, or dedicated REEL form; not in the requested stock-sheet catalogue."
+    },
+    {
+      "model_code": "novamica 100 REEL",
+      "reason": "Facing/filler material for composite or semi-metallic gaskets, or dedicated REEL form; not in the requested stock-sheet catalogue."
+    }
+  ],
+  "notes": [
+    "Original brochures/raw responses can contain other products as source evidence. Only products[] and filtered mappings may be imported.",
+    "Source snapshot2026-10-15; medium68 missing; no current certificate verification."
+  ],
+  "html_files_modified": false,
+  "website_deployed": false
+}

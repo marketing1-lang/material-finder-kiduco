@@ -1,0 +1,333 @@
+{
+  "id": "jeil-jic-9000",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 9000",
+  "model_key": "9000",
+  "title": "JEIL JIC 9000 — Normal Rubber Sheet & Gasket",
+  "name_en": "Normal Rubber Sheet & Gasket",
+  "aliases": [
+    "JIC 9000",
+    "JIC9000",
+    "JEIL 9000"
+  ],
+  "is_series": true,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "rubber_sheet_gasket",
+  "import_scope": "gasket_material",
+  "composition": "Elastomer selected by material code",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": 0.980665,
+    "pressure_max_bar": 9.80665,
+    "pressure_as_printed": "10 kgf/cm2",
+    "basis": "temperature_depends_on_selected_elastomer",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": null,
+    "simultaneous_tp_verified": false
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [
+    {
+      "variant_key": "NR",
+      "composition": "Natural Rubber",
+      "code_pattern": "JIC 9000-NR",
+      "temperature_min_c": -20,
+      "temperature_max_c": 100,
+      "hardness_shore_a": 70,
+      "hardness_tolerance": 5,
+      "tensile_strength_min_kgf_cm2": 70,
+      "elongation_min_percent": 150,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      }
+    },
+    {
+      "variant_key": "NBR",
+      "composition": "Nitrile Butadiene Rubber",
+      "code_pattern": "JIC 9000-NBR",
+      "temperature_min_c": -30,
+      "temperature_max_c": 120,
+      "hardness_shore_a": 60,
+      "hardness_tolerance": 5,
+      "tensile_strength_min_kgf_cm2": 80,
+      "elongation_min_percent": 300,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      }
+    },
+    {
+      "variant_key": "CR",
+      "composition": "Chloroprene Rubber (Neoprene)",
+      "code_pattern": "JIC 9000-CR",
+      "temperature_min_c": -30,
+      "temperature_max_c": 120,
+      "hardness_shore_a": 60,
+      "hardness_tolerance": 5,
+      "tensile_strength_min_kgf_cm2": 60,
+      "elongation_min_percent": 350,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      }
+    },
+    {
+      "variant_key": "EPDM",
+      "composition": "Ethylene Propylene Diene Monomer",
+      "code_pattern": "JIC 9000-EPDM",
+      "temperature_min_c": -40,
+      "temperature_max_c": 150,
+      "hardness_shore_a": 75,
+      "hardness_tolerance": 5,
+      "tensile_strength_min_kgf_cm2": 152,
+      "elongation_min_percent": 240,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      }
+    },
+    {
+      "variant_key": "SL",
+      "composition": "Silicone Rubber",
+      "code_pattern": "JIC 9000-SL",
+      "temperature_min_c": -60,
+      "temperature_max_c": 200,
+      "hardness_shore_a": 65,
+      "hardness_tolerance": 5,
+      "tensile_strength_min_kgf_cm2": 80,
+      "elongation_min_percent": 100,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      }
+    },
+    {
+      "variant_key": "SBR",
+      "composition": "Styrene Butadiene Rubber",
+      "code_pattern": "JIC 9000-SBR",
+      "temperature_min_c": -20,
+      "temperature_max_c": 100,
+      "hardness_shore_a": 60,
+      "hardness_tolerance": 5,
+      "tensile_strength_min_kgf_cm2": 30,
+      "elongation_min_percent": 150,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      }
+    },
+    {
+      "variant_key": "FKM",
+      "composition": "Fluoroelastomer (Viton)",
+      "code_pattern": "JIC 9000-FKM",
+      "temperature_min_c": -20,
+      "temperature_max_c": 200,
+      "hardness_shore_a": 75,
+      "hardness_tolerance": 5,
+      "tensile_strength_min_kgf_cm2": 93,
+      "elongation_min_percent": 220,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      }
+    },
+    {
+      "variant_key": "IIR",
+      "composition": "Isobutylene Isoprene Rubber (Butyl)",
+      "code_pattern": "JIC 9000-IIR",
+      "temperature_min_c": -40,
+      "temperature_max_c": 120,
+      "hardness_shore_a": 60,
+      "hardness_tolerance": 5,
+      "tensile_strength_min_kgf_cm2": 70,
+      "elongation_min_percent": 350,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      }
+    }
+  ],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": "rubber-properties-compatibility.json",
+    "rating_column": "selected_elastomer",
+    "scope": "material_specific_not_whole_series",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "notes": []
+  },
+  "standards_claims": [],
+  "application_guidance": [],
+  "notes": [],
+  "source_pages_pdf": [
+    4,
+    52,
+    53
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 4,
+      "printed_page": null,
+      "section": null,
+      "page_text": "source-pages/page-004.md",
+      "page_image": "assets/pages/page-004.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 52,
+      "printed_page": 54,
+      "section": null,
+      "page_text": "source-pages/page-052.md",
+      "page_image": "assets/pages/page-052.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 53,
+      "printed_page": 55,
+      "section": null,
+      "page_text": "source-pages/page-053.md",
+      "page_image": "assets/pages/page-053.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p004-t01",
+    "jeil-p004-t02",
+    "jeil-p052-t01",
+    "jeil-p053-t01"
+  ],
+  "source_page_images": [
+    "assets/pages/page-004.jpg",
+    "assets/pages/page-052.jpg",
+    "assets/pages/page-053.jpg"
+  ],
+  "product_images": [
+    {
+      "id": "jeil-image-053",
+      "file": "assets/products/jeil-p052-053.jpg",
+      "product_keys": [
+        "9000",
+        "9001",
+        "9010-EPDM"
+      ],
+      "kind": "product_photo",
+      "scope": "rubber_gasket_family_representation",
+      "label": null,
+      "bbox_page_fraction": [
+        0.43,
+        0.15,
+        0.97,
+        0.325
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 52,
+        "printed_page": 54,
+        "section": null,
+        "page_text": "source-pages/page-052.md",
+        "page_image": "assets/pages/page-052.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    }
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 4,
+      "printed_page": null,
+      "section": null,
+      "page_text": "source-pages/page-004.md",
+      "page_image": "assets/pages/page-004.jpg"
+    },
+    "fields": {
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 4,
+          "printed_page": null,
+          "section": "Description / heading",
+          "page_text": "source-pages/page-004.md",
+          "page_image": "assets/pages/page-004.jpg"
+        }
+      ],
+      "limits": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 52,
+          "printed_page": 54,
+          "section": "Application / service limits",
+          "page_text": "source-pages/page-052.md",
+          "page_image": "assets/pages/page-052.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "unconditional_temperature_limit"
+    ]
+  },
+  "engineering_review_required": true,
+  "known_issue_indices": [
+    15
+  ]
+}

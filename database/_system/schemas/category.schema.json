@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kiduco.local/schemas/category.schema.json",
+  "title": "Loại sản phẩm Material Finder",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "legacyId",
+    "groupId",
+    "label",
+    "migrationStatus"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "legacyId": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$"
+    },
+    "groupId": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "migrationStatus": {
+      "enum": [
+        "pending",
+        "partial",
+        "complete"
+      ]
+    }
+  }
+}
+

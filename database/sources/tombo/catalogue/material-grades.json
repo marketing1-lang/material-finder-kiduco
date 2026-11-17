@@ -1,0 +1,918 @@
+[
+  {
+    "id": "tombo-cut-gasket-nbr",
+    "brand": "TOMBO",
+    "material_symbol": "NBR",
+    "material": "Nitrile elastomer",
+    "application_scope": "rubber_cut_gasket",
+    "temperature_min_c": -30,
+    "temperature_max_c": 120,
+    "basis": "rough_service_guide",
+    "properties": [],
+    "source_ref": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 61,
+      "printed_page": 60,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-061.md",
+      "page_image": "assets/pages/page-061.jpg"
+    },
+    "automatic_acceptance_enabled": false
+  },
+  {
+    "id": "tombo-cut-gasket-cr",
+    "brand": "TOMBO",
+    "material_symbol": "CR",
+    "material": "Chloroprene elastomer",
+    "application_scope": "rubber_cut_gasket",
+    "temperature_min_c": -30,
+    "temperature_max_c": 120,
+    "basis": "rough_service_guide",
+    "properties": [],
+    "source_ref": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 61,
+      "printed_page": 60,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-061.md",
+      "page_image": "assets/pages/page-061.jpg"
+    },
+    "automatic_acceptance_enabled": false
+  },
+  {
+    "id": "tombo-cut-gasket-ep",
+    "brand": "TOMBO",
+    "material_symbol": "EP",
+    "material": "Ethylene-propylene elastomer",
+    "application_scope": "rubber_cut_gasket",
+    "temperature_min_c": -40,
+    "temperature_max_c": 150,
+    "basis": "rough_service_guide",
+    "properties": [],
+    "source_ref": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 61,
+      "printed_page": 60,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-061.md",
+      "page_image": "assets/pages/page-061.jpg"
+    },
+    "automatic_acceptance_enabled": false
+  },
+  {
+    "id": "tombo-cut-gasket-iir",
+    "brand": "TOMBO",
+    "material_symbol": "IIR",
+    "material": "Butyl elastomer",
+    "application_scope": "rubber_cut_gasket",
+    "temperature_min_c": -30,
+    "temperature_max_c": 150,
+    "basis": "rough_service_guide",
+    "properties": [],
+    "source_ref": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 61,
+      "printed_page": 60,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-061.md",
+      "page_image": "assets/pages/page-061.jpg"
+    },
+    "automatic_acceptance_enabled": false
+  },
+  {
+    "id": "tombo-cut-gasket-si",
+    "brand": "TOMBO",
+    "material_symbol": "SI",
+    "material": "Silicone elastomer",
+    "application_scope": "rubber_cut_gasket",
+    "temperature_min_c": -60,
+    "temperature_max_c": 230,
+    "basis": "rough_service_guide",
+    "properties": [],
+    "source_ref": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 61,
+      "printed_page": 60,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-061.md",
+      "page_image": "assets/pages/page-061.jpg"
+    },
+    "automatic_acceptance_enabled": false
+  },
+  {
+    "id": "tombo-cut-gasket-fa",
+    "brand": "TOMBO",
+    "material_symbol": "FA",
+    "material": "Fluoro elastomer - heat resistance",
+    "application_scope": "rubber_cut_gasket",
+    "temperature_min_c": -15,
+    "temperature_max_c": 200,
+    "basis": "rough_service_guide",
+    "properties": [],
+    "source_ref": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 61,
+      "printed_page": 60,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-061.md",
+      "page_image": "assets/pages/page-061.jpg"
+    },
+    "automatic_acceptance_enabled": false
+  },
+  {
+    "id": "tombo-cut-gasket-fs",
+    "brand": "TOMBO",
+    "material_symbol": "FS",
+    "material": "Fluoro elastomer - corrosion resistance",
+    "application_scope": "rubber_cut_gasket",
+    "temperature_min_c": 0,
+    "temperature_max_c": 200,
+    "basis": "rough_service_guide",
+    "properties": [],
+    "source_ref": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 61,
+      "printed_page": 60,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-061.md",
+      "page_image": "assets/pages/page-061.jpg"
+    },
+    "automatic_acceptance_enabled": false
+  },
+  {
+    "id": "tombo-cut-gasket-nr",
+    "brand": "TOMBO",
+    "material_symbol": "NR",
+    "material": "Natural elastomer",
+    "application_scope": "rubber_cut_gasket",
+    "temperature_min_c": -20,
+    "temperature_max_c": 100,
+    "basis": "rough_service_guide",
+    "properties": [],
+    "source_ref": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 61,
+      "printed_page": 60,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-061.md",
+      "page_image": "assets/pages/page-061.jpg"
+    },
+    "automatic_acceptance_enabled": false
+  },
+  {
+    "id": "tombo-o-ring-bnx",
+    "brand": "TOMBO",
+    "material_symbol": "BNX",
+    "material": "FFKM / BLAZER next",
+    "application_scope": "elastomer_o_ring",
+    "temperature_min_c": 0,
+    "temperature_max_c": 335,
+    "basis": "rough_service_guide",
+    "properties": [
+      {
+        "name": "hardness_type_a",
+        "value": 76,
+        "unit": "Type A durometer",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      },
+      {
+        "name": "tensile_strength",
+        "value": 11.1,
+        "unit": "MPa",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      },
+      {
+        "name": "elongation",
+        "value": 140,
+        "unit": "%",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      }
+    ],
+    "source_ref": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 62,
+      "printed_page": 61,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-062.md",
+      "page_image": "assets/pages/page-062.jpg"
+    },
+    "automatic_acceptance_enabled": false,
+    "series_assignment": "Shared 2670 / 2675 table; exact orderable series / compound combination must be confirmed."
+  },
+  {
+    "id": "tombo-o-ring-a",
+    "brand": "TOMBO",
+    "material_symbol": "A",
+    "material": "FFKM / BLAZER A",
+    "application_scope": "elastomer_o_ring",
+    "temperature_min_c": 0,
+    "temperature_max_c": 210,
+    "basis": "rough_service_guide",
+    "properties": [
+      {
+        "name": "hardness_type_a",
+        "value": 75,
+        "unit": "Type A durometer",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      },
+      {
+        "name": "tensile_strength",
+        "value": 13.1,
+        "unit": "MPa",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      },
+      {
+        "name": "elongation",
+        "value": 150,
+        "unit": "%",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      }
+    ],
+    "source_ref": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 62,
+      "printed_page": 61,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-062.md",
+      "page_image": "assets/pages/page-062.jpg"
+    },
+    "automatic_acceptance_enabled": false,
+    "series_assignment": "Shared 2670 / 2675 table; exact orderable series / compound combination must be confirmed."
+  },
+  {
+    "id": "tombo-o-ring-s2",
+    "brand": "TOMBO",
+    "material_symbol": "S2",
+    "material": "FFKM / BLAZER S2",
+    "application_scope": "elastomer_o_ring",
+    "temperature_min_c": 0,
+    "temperature_max_c": 320,
+    "basis": "rough_service_guide",
+    "properties": [
+      {
+        "name": "hardness_type_a",
+        "value": 80,
+        "unit": "Type A durometer",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      },
+      {
+        "name": "tensile_strength",
+        "value": 15.3,
+        "unit": "MPa",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      },
+      {
+        "name": "elongation",
+        "value": 198,
+        "unit": "%",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      }
+    ],
+    "source_ref": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 62,
+      "printed_page": 61,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-062.md",
+      "page_image": "assets/pages/page-062.jpg"
+    },
+    "automatic_acceptance_enabled": false,
+    "series_assignment": "Shared 2670 / 2675 table; exact orderable series / compound combination must be confirmed."
+  },
+  {
+    "id": "tombo-o-ring-fc",
+    "brand": "TOMBO",
+    "material_symbol": "FC",
+    "material": "Special FKM / BLAZER FC",
+    "application_scope": "elastomer_o_ring",
+    "temperature_min_c": 0,
+    "temperature_max_c": 200,
+    "basis": "rough_service_guide",
+    "properties": [
+      {
+        "name": "hardness_type_a",
+        "value": 60,
+        "unit": "Type A durometer",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      },
+      {
+        "name": "tensile_strength",
+        "value": 18.8,
+        "unit": "MPa",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      },
+      {
+        "name": "elongation",
+        "value": 210,
+        "unit": "%",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      }
+    ],
+    "source_ref": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 62,
+      "printed_page": 61,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-062.md",
+      "page_image": "assets/pages/page-062.jpg"
+    },
+    "automatic_acceptance_enabled": false,
+    "series_assignment": "Shared 2670 / 2675 table; exact orderable series / compound combination must be confirmed."
+  },
+  {
+    "id": "tombo-o-ring-fe",
+    "brand": "TOMBO",
+    "material_symbol": "FE",
+    "material": "Special FKM / BLAZER FE",
+    "application_scope": "elastomer_o_ring",
+    "temperature_min_c": 0,
+    "temperature_max_c": 200,
+    "basis": "rough_service_guide",
+    "properties": [
+      {
+        "name": "hardness_type_a",
+        "value": 60,
+        "unit": "Type A durometer",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      },
+      {
+        "name": "tensile_strength",
+        "value": 11.4,
+        "unit": "MPa",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      },
+      {
+        "name": "elongation",
+        "value": 230,
+        "unit": "%",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      }
+    ],
+    "source_ref": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 62,
+      "printed_page": 61,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-062.md",
+      "page_image": "assets/pages/page-062.jpg"
+    },
+    "automatic_acceptance_enabled": false,
+    "series_assignment": "Shared 2670 / 2675 table; exact orderable series / compound combination must be confirmed."
+  },
+  {
+    "id": "tombo-o-ring-fb",
+    "brand": "TOMBO",
+    "material_symbol": "FB",
+    "material": "FKM / FB",
+    "application_scope": "elastomer_o_ring",
+    "temperature_min_c": 0,
+    "temperature_max_c": 200,
+    "basis": "rough_service_guide",
+    "properties": [
+      {
+        "name": "hardness_type_a",
+        "value": 70,
+        "unit": "Type A durometer",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      },
+      {
+        "name": "tensile_strength",
+        "value": 15.7,
+        "unit": "MPa",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      },
+      {
+        "name": "elongation",
+        "value": 460,
+        "unit": "%",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      }
+    ],
+    "source_ref": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 62,
+      "printed_page": 61,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-062.md",
+      "page_image": "assets/pages/page-062.jpg"
+    },
+    "automatic_acceptance_enabled": false,
+    "series_assignment": "Shared 2670 / 2675 table; exact orderable series / compound combination must be confirmed."
+  },
+  {
+    "id": "tombo-o-ring-fa",
+    "brand": "TOMBO",
+    "material_symbol": "FA",
+    "material": "FKM / FA",
+    "application_scope": "elastomer_o_ring",
+    "temperature_min_c": -15,
+    "temperature_max_c": 200,
+    "basis": "rough_service_guide",
+    "properties": [
+      {
+        "name": "hardness_type_a",
+        "value": 69,
+        "unit": "Type A durometer",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      },
+      {
+        "name": "tensile_strength",
+        "value": 15.3,
+        "unit": "MPa",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      },
+      {
+        "name": "elongation",
+        "value": 300,
+        "unit": "%",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      }
+    ],
+    "source_ref": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 62,
+      "printed_page": 61,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-062.md",
+      "page_image": "assets/pages/page-062.jpg"
+    },
+    "automatic_acceptance_enabled": false,
+    "series_assignment": "Shared 2670 / 2675 table; exact orderable series / compound combination must be confirmed."
+  },
+  {
+    "id": "tombo-o-ring-si",
+    "brand": "TOMBO",
+    "material_symbol": "SI",
+    "material": "Q / Silicone",
+    "application_scope": "elastomer_o_ring",
+    "temperature_min_c": -50,
+    "temperature_max_c": 200,
+    "basis": "rough_service_guide",
+    "properties": [
+      {
+        "name": "hardness_type_a",
+        "value": 70,
+        "unit": "Type A durometer",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      },
+      {
+        "name": "tensile_strength",
+        "value": 6.3,
+        "unit": "MPa",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      },
+      {
+        "name": "elongation",
+        "value": 260,
+        "unit": "%",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      }
+    ],
+    "source_ref": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 62,
+      "printed_page": 61,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-062.md",
+      "page_image": "assets/pages/page-062.jpg"
+    },
+    "automatic_acceptance_enabled": false,
+    "series_assignment": "Shared 2670 / 2675 table; exact orderable series / compound combination must be confirmed."
+  },
+  {
+    "id": "tombo-o-ring-ep",
+    "brand": "TOMBO",
+    "material_symbol": "EP",
+    "material": "EPDM",
+    "application_scope": "elastomer_o_ring",
+    "temperature_min_c": -40,
+    "temperature_max_c": 150,
+    "basis": "rough_service_guide",
+    "properties": [
+      {
+        "name": "hardness_type_a",
+        "value": 70,
+        "unit": "Type A durometer",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      },
+      {
+        "name": "tensile_strength",
+        "value": 15.3,
+        "unit": "MPa",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      },
+      {
+        "name": "elongation",
+        "value": 280,
+        "unit": "%",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      }
+    ],
+    "source_ref": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 62,
+      "printed_page": 61,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-062.md",
+      "page_image": "assets/pages/page-062.jpg"
+    },
+    "automatic_acceptance_enabled": false,
+    "series_assignment": "Shared 2670 / 2675 table; exact orderable series / compound combination must be confirmed."
+  },
+  {
+    "id": "tombo-o-ring-cr",
+    "brand": "TOMBO",
+    "material_symbol": "CR",
+    "material": "CR",
+    "application_scope": "elastomer_o_ring",
+    "temperature_min_c": -30,
+    "temperature_max_c": 120,
+    "basis": "rough_service_guide",
+    "properties": [
+      {
+        "name": "hardness_type_a",
+        "value": 67,
+        "unit": "Type A durometer",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      },
+      {
+        "name": "tensile_strength",
+        "value": 12.8,
+        "unit": "MPa",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      },
+      {
+        "name": "elongation",
+        "value": 260,
+        "unit": "%",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      }
+    ],
+    "source_ref": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 62,
+      "printed_page": 61,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-062.md",
+      "page_image": "assets/pages/page-062.jpg"
+    },
+    "automatic_acceptance_enabled": false,
+    "series_assignment": "Shared 2670 / 2675 table; exact orderable series / compound combination must be confirmed."
+  },
+  {
+    "id": "tombo-o-ring-nbr",
+    "brand": "TOMBO",
+    "material_symbol": "NBR",
+    "material": "NBR",
+    "application_scope": "elastomer_o_ring",
+    "temperature_min_c": -30,
+    "temperature_max_c": 120,
+    "basis": "rough_service_guide",
+    "properties": [
+      {
+        "name": "hardness_type_a",
+        "value": 68,
+        "unit": "Type A durometer",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      },
+      {
+        "name": "tensile_strength",
+        "value": 16.4,
+        "unit": "MPa",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      },
+      {
+        "name": "elongation",
+        "value": 300,
+        "unit": "%",
+        "basis": "general_measured_property_not_guaranteed",
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 62,
+          "printed_page": 61,
+          "section": "Service temperature and basic physical properties",
+          "table_id": "pdf-062-table-02",
+          "page_text": "source-pages/page-062.md",
+          "page_image": "assets/pages/page-062.jpg"
+        }
+      }
+    ],
+    "source_ref": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 62,
+      "printed_page": 61,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-062.md",
+      "page_image": "assets/pages/page-062.jpg"
+    },
+    "automatic_acceptance_enabled": false,
+    "series_assignment": "Shared 2670 / 2675 table; exact orderable series / compound combination must be confirmed."
+  }
+]

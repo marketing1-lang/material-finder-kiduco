@@ -1,0 +1,146 @@
+{
+  "id": "valqua-3640",
+  "brand": "VALQUA",
+  "manufacturer_as_printed": "NIPPON VALQUA INDUSTRIES",
+  "model_code": "3640",
+  "variant_key": null,
+  "is_series": false,
+  "catalogue_code_raw": "3640",
+  "name_en": "Metal Hollow Gasket",
+  "title": "VALQUA 3640",
+  "aliases": [
+    "3640",
+    "Metal Hollow Gasket"
+  ],
+  "category": "metallic_gasket",
+  "family": "Metal Hollow O-ring",
+  "product_type": "metal_hollow_o_ring",
+  "import_scope": "separate_product_type",
+  "composition": "Thin metal tube formed and welded; optional coating/plating",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_system": null,
+    "notes": []
+  },
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": 7,
+    "pressure_max_bar": 70,
+    "pressure_reference": "not_stated",
+    "basis": "component_dependent_temperature",
+    "simultaneous_tp_verified": false,
+    "pressure_by_fluid": [],
+    "conditional_limits": [],
+    "source_refs": [
+      {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 44,
+        "printed_page": 41,
+        "table_id": null,
+        "section": null,
+        "page_text": "source-pages/page-44.md",
+        "page_image": "assets/pages/page-44.jpg"
+      }
+    ]
+  },
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [],
+  "certifications": [],
+  "claims": [],
+  "notes": [
+    "Nhiệt độ phụ thuộc vật liệu ống và lớp phủ; dùng giới hạn thấp hơn của hai thành phần. Xem bảng PDF 44. Đây là O-ring kim loại rỗng, không phải O-ring cao su."
+  ],
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en"
+    ],
+    "pt_status": "not_identified",
+    "requires_engineering_review": true
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 51,
+      "printed_page": 48,
+      "table_id": "pdf-51-table-01",
+      "section": null,
+      "page_text": "source-pages/page-51.md",
+      "page_image": "assets/pages/page-51.jpg",
+      "row_1_based": 22,
+      "side": "left"
+    },
+    "fields": {}
+  },
+  "source_pages_printed": [
+    41,
+    42
+  ],
+  "source_pages_pdf": [
+    44,
+    45
+  ],
+  "source_refs": [
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 44,
+      "printed_page": 41,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-44.md",
+      "page_image": "assets/pages/page-44.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 45,
+      "printed_page": 42,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-45.md",
+      "page_image": "assets/pages/page-45.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-44-table-01",
+    "pdf-44-table-02",
+    "pdf-44-table-03",
+    "pdf-44-table-04",
+    "pdf-45-table-01",
+    "pdf-45-table-02",
+    "pdf-45-table-03",
+    "pdf-45-table-04",
+    "pdf-45-table-05",
+    "pdf-45-table-06",
+    "pdf-45-table-07",
+    "pdf-45-table-08",
+    "pdf-45-table-09",
+    "pdf-45-table-10"
+  ],
+  "product_images": [],
+  "source_page_images": [
+    "assets/pages/page-44.jpg",
+    "assets/pages/page-45.jpg"
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "source_raster_image_ids": [
+    "pdf-44-image-01"
+  ]
+}

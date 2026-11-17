@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "industrial-gauge",
+  "legacyId": "industrial_gauge",
+  "groupId": "industrial",
+  "label": "Thước đo và thiết bị đo công nghiệp",
+  "migrationStatus": "pending"
+}
+

@@ -1,0 +1,69 @@
+{
+  "generated_at": "2026-10-29",
+  "requested": [
+    "jeil-jic-8305g",
+    "jeil-jic-6000w"
+  ],
+  "reason": "Người dùng yêu cầu bỏ khỏi danh mục (29/10/2026).",
+  "removed": [
+    {
+      "file": "materials-data.json",
+      "id": "jeil-jic-6000w",
+      "brand": "JEIL",
+      "style": "JIC 6000W",
+      "title": "JEIL JIC 6000W — Compressed Non-Asbestos Sheet & Gasket",
+      "assets": []
+    },
+    {
+      "file": "materials-data.json",
+      "id": "jeil-jic-8305g",
+      "brand": "JEIL",
+      "style": "JIC 8305G",
+      "title": "JEIL JIC 8305G — STARFLON Reinforced PTFE Gasket",
+      "assets": []
+    }
+  ],
+  "not_found": [],
+  "assets_deleted": [],
+  "assets_kept_shared": [],
+  "files_written": [
+    "klinger-material-finder/klinger-data.json",
+    "klinger-material-finder/garlock-data.json",
+    "klinger-material-finder/chesterton-data.json",
+    "klinger-material-finder/materials-data.json"
+  ],
+  "build": {
+    "files": [
+      "klinger-material-finder/data.js",
+      "klinger-material-finder/garlock-data.js",
+      "klinger-material-finder/materials-data.js",
+      "klinger-material-finder/chesterton-data.js",
+      "index.html",
+      "Material-Finder.html",
+      "klinger-material-finder/index.html"
+    ],
+    "embedded_unique": 224,
+    "embed_missing": 0,
+    "counts": {
+      "KLINGER": 25,
+      "Garlock": 23,
+      "Champion": 8,
+      "Flexitallic": 14,
+      "TEADIT": 14,
+      "DONIT TESNIT": 21,
+      "Valqua": 24,
+      "TOMBO": 27,
+      "TAEHWA": 22,
+      "JEIL": 20,
+      "FRENZELIT": 22,
+      "Chesterton": 11
+    },
+    "segCounts": {
+      "eu_g7_high": 95,
+      "asian": 101,
+      "eu_mid": 35
+    },
+    "total": 231,
+    "unknownSegment": []
+  }
+}

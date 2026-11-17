@@ -1,0 +1,152 @@
+{
+  "id": "jeil-jic-6066",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 6066",
+  "model_key": "6066",
+  "title": "JEIL JIC 6066 — STARFLON Expanded PTFE Joint Sealant",
+  "name_en": "STARFLON Expanded PTFE Joint Sealant",
+  "aliases": [
+    "JIC 6066",
+    "JIC6066",
+    "JEIL 6066"
+  ],
+  "is_series": false,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "ptfe_joint_sealant",
+  "import_scope": "separate_product_type",
+  "composition": "Expanded PTFE joint sealant",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": 260,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": 1.96133,
+    "pressure_max_bar": 19.6133,
+    "pressure_as_printed": "20 kgf/cm2",
+    "basis": "maximum_service_as_printed",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": null,
+    "simultaneous_tp_verified": false
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": null,
+    "rating_column": null,
+    "scope": "not_assigned",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "notes": []
+  },
+  "standards_claims": [],
+  "application_guidance": [],
+  "notes": [],
+  "source_pages_pdf": [
+    21
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 21,
+      "printed_page": 23,
+      "section": null,
+      "page_text": "source-pages/page-021.md",
+      "page_image": "assets/pages/page-021.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p021-t01"
+  ],
+  "source_page_images": [
+    "assets/pages/page-021.jpg"
+  ],
+  "product_images": [
+    {
+      "id": "jeil-image-022",
+      "file": "assets/products/jeil-p021-022.jpg",
+      "product_keys": [
+        "6066"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.66,
+        0.17,
+        0.94,
+        0.49
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 21,
+        "printed_page": 23,
+        "section": null,
+        "page_text": "source-pages/page-021.md",
+        "page_image": "assets/pages/page-021.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    }
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 21,
+      "printed_page": 23,
+      "section": null,
+      "page_text": "source-pages/page-021.md",
+      "page_image": "assets/pages/page-021.jpg"
+    },
+    "fields": {
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 21,
+          "printed_page": 23,
+          "section": "Description / heading",
+          "page_text": "source-pages/page-021.md",
+          "page_image": "assets/pages/page-021.jpg"
+        }
+      ],
+      "limits": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 21,
+          "printed_page": 23,
+          "section": "Application / service limits",
+          "page_text": "source-pages/page-021.md",
+          "page_image": "assets/pages/page-021.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color"
+    ]
+  },
+  "engineering_review_required": true,
+  "known_issue_indices": []
+}

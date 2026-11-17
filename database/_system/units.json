@@ -1,0 +1,59 @@
+{
+  "temperature": [
+    {
+      "id": "celsius",
+      "symbol": "°C"
+    }
+  ],
+  "pressure": [
+    {
+      "id": "bar",
+      "symbol": "bar"
+    },
+    {
+      "id": "mpa",
+      "symbol": "MPa"
+    },
+    {
+      "id": "psi",
+      "symbol": "psi"
+    }
+  ],
+  "length": [
+    {
+      "id": "millimetre",
+      "symbol": "mm"
+    },
+    {
+      "id": "inch",
+      "symbol": "in"
+    }
+  ],
+  "flow": [
+    {
+      "id": "litre-per-minute",
+      "symbol": "l/min"
+    },
+    {
+      "id": "cubic-metre-per-hour",
+      "symbol": "m³/h"
+    }
+  ],
+  "speed": [
+    {
+      "id": "revolution-per-minute",
+      "symbol": "rpm"
+    },
+    {
+      "id": "metre-per-second",
+      "symbol": "m/s"
+    }
+  ],
+  "torque": [
+    {
+      "id": "newton-metre",
+      "symbol": "N·m"
+    }
+  ]
+}
+

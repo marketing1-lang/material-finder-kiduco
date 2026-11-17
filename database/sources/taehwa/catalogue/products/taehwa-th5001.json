@@ -1,0 +1,218 @@
+{
+  "id": "taehwa-th5001",
+  "brand": "TAEHWA",
+  "brand_display": "TaeHwa Kalpa Seal",
+  "manufacturer": "TaeHwa Kalpa Seal Co., Ltd.",
+  "model_code": "TH5001",
+  "name_en": "PTFE Fiber Packing",
+  "title": "TaeHwa TH5001 - PTFE Fiber Packing",
+  "aliases": [
+    "TH5001",
+    "TH 5001",
+    "TaeHwa TH5001"
+  ],
+  "identity_basis": "catalogue_index",
+  "is_series": false,
+  "category": "gland_packing",
+  "family": "Braided / molded packing",
+  "product_type": "gland_or_cover_packing",
+  "import_scope": "separate_product_type",
+  "composition": "Nonlubricated pure PTFE fiber yarn, square-braided.",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": 260,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": 9.80665,
+    "pressure_max_bar": 98.06649999999999,
+    "basis": "independent_explicit_catalogue_limits",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "simultaneous_tp_verified": false,
+    "source_refs": [
+      {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 35,
+        "printed_page": 35,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-35.md",
+        "page_image": "assets/pages/page-35.jpg"
+      }
+    ]
+  },
+  "properties": [
+    {
+      "name": "ph_range",
+      "value": [
+        0,
+        14
+      ],
+      "unit": "pH",
+      "conditions": {},
+      "test_method_as_printed": null,
+      "qualifier": "catalogue_range_not_universal_chemical_approval",
+      "value_as_printed": "[0, 14]",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 35,
+        "printed_page": 35,
+        "section": "ph_range",
+        "table_id": null,
+        "page_text": "source-pages/page-35.md",
+        "page_image": "assets/pages/page-35.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    }
+  ],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_column": null,
+    "rating_scope": null,
+    "matrix_file": "chemical-compatibility.json",
+    "notes": [],
+    "source_refs": []
+  },
+  "application_guidance": [
+    {
+      "application": "valve",
+      "catalogue_mark": "circle",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 35,
+        "printed_page": 35,
+        "section": "Packing properties",
+        "table_id": null,
+        "page_text": "source-pages/page-35.md",
+        "page_image": "assets/pages/page-35.jpg"
+      }
+    },
+    {
+      "application": "piston",
+      "catalogue_mark": "circle",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 35,
+        "printed_page": 35,
+        "section": "Packing properties",
+        "table_id": null,
+        "page_text": "source-pages/page-35.md",
+        "page_image": "assets/pages/page-35.jpg"
+      }
+    },
+    {
+      "application": "chemicals",
+      "catalogue_mark": "circle",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 35,
+        "printed_page": 35,
+        "section": "Packing properties",
+        "table_id": null,
+        "page_text": "source-pages/page-35.md",
+        "page_image": "assets/pages/page-35.jpg"
+      }
+    }
+  ],
+  "standards_claims": [],
+  "notes": [
+    "Pressure unit printed Kg/cm2 is interpreted as kgf/cm2; temperature/pressure/speed limits are independent. Application marks are historical catalogue guidance."
+  ],
+  "product_images": [
+    {
+      "image_id": "photo-32-34",
+      "file": "assets/products/photo-32-34.jpg",
+      "caption": "TH5001 packing",
+      "scope": "identified_model",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 32,
+        "printed_page": 32,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-32.md",
+        "page_image": "assets/pages/page-32.jpg"
+      }
+    }
+  ],
+  "source_pages_pdf": [
+    32,
+    35
+  ],
+  "source_refs": [
+    {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 32,
+      "printed_page": 32,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-32.md",
+      "page_image": "assets/pages/page-32.jpg"
+    },
+    {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 35,
+      "printed_page": 35,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-35.md",
+      "page_image": "assets/pages/page-35.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-35-table-01"
+  ],
+  "source_page_images": [
+    "assets/pages/page-32.jpg",
+    "assets/pages/page-35.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 5,
+      "printed_page": 5,
+      "section": "Product index",
+      "table_id": null,
+      "page_text": "source-pages/page-05.md",
+      "page_image": "assets/pages/page-05.jpg"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 32,
+        "printed_page": 32,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-32.md",
+        "page_image": "assets/pages/page-32.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "limits.temperature_min_c"
+    ]
+  },
+  "engineering_review_required": true
+}

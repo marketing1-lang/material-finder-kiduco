@@ -1,0 +1,195 @@
+{
+  "id": "jeil-jic-9020-cp",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 9020-CP",
+  "model_key": "9020-CP",
+  "title": "JEIL JIC 9020-CP — Neoprene Faced Phenolic Gasket",
+  "name_en": "Neoprene Faced Phenolic Gasket",
+  "aliases": [
+    "JIC 9020-CP",
+    "JIC9020-CP",
+    "JEIL 9020-CP"
+  ],
+  "is_series": true,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "insulating_gasket",
+  "import_scope": "separate_product_type",
+  "composition": "Neoprene Faced Phenolic Gasket",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": -30,
+    "temperature_max_c": 120,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "pressure_as_printed": null,
+    "basis": "temperature_and_nominal_class_separate",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": "150 lb (nominal Class)",
+    "simultaneous_tp_verified": false
+  },
+  "properties": [
+    {
+      "name": "insulation_resistance",
+      "value": 16000000.0,
+      "unit": "ohm",
+      "qualifier": "as_printed",
+      "test_method_as_printed": "ASTM D257-07",
+      "conditions": {
+        "test_voltage_v": 1000,
+        "tester_capacity_ohm": 20000000000000.0
+      },
+      "value_as_printed": "16000000.0",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 55,
+        "printed_page": 57,
+        "section": null,
+        "page_text": "source-pages/page-055.md",
+        "page_image": "assets/pages/page-055.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    }
+  ],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": null,
+    "rating_column": null,
+    "scope": "not_assigned",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "notes": []
+  },
+  "standards_claims": [],
+  "application_guidance": [],
+  "notes": [],
+  "source_pages_pdf": [
+    4,
+    55
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 4,
+      "printed_page": null,
+      "section": null,
+      "page_text": "source-pages/page-004.md",
+      "page_image": "assets/pages/page-004.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 55,
+      "printed_page": 57,
+      "section": null,
+      "page_text": "source-pages/page-055.md",
+      "page_image": "assets/pages/page-055.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p004-t01",
+    "jeil-p004-t02",
+    "jeil-p055-t01",
+    "jeil-p055-t02"
+  ],
+  "source_page_images": [
+    "assets/pages/page-004.jpg",
+    "assets/pages/page-055.jpg"
+  ],
+  "product_images": [
+    {
+      "id": "jeil-image-055",
+      "file": "assets/products/jeil-p055-055.jpg",
+      "product_keys": [
+        "9020-CP",
+        "9210-ER",
+        "9220-PR",
+        "9230-ES",
+        "9310-OS",
+        "9320-OS"
+      ],
+      "kind": "product_photo",
+      "scope": "mixed_insulating_gasket_group_not_individual_model",
+      "label": null,
+      "bbox_page_fraction": [
+        0.515,
+        0.255,
+        0.9,
+        0.697
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 55,
+        "printed_page": 57,
+        "section": null,
+        "page_text": "source-pages/page-055.md",
+        "page_image": "assets/pages/page-055.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    }
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 4,
+      "printed_page": null,
+      "section": null,
+      "page_text": "source-pages/page-004.md",
+      "page_image": "assets/pages/page-004.jpg"
+    },
+    "fields": {
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 4,
+          "printed_page": null,
+          "section": "Description / heading",
+          "page_text": "source-pages/page-004.md",
+          "page_image": "assets/pages/page-004.jpg"
+        }
+      ],
+      "limits": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 55,
+          "printed_page": 57,
+          "section": "Application / service limits",
+          "page_text": "source-pages/page-055.md",
+          "page_image": "assets/pages/page-055.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "unconditional_pressure_limit"
+    ]
+  },
+  "engineering_review_required": true,
+  "known_issue_indices": [
+    15
+  ]
+}

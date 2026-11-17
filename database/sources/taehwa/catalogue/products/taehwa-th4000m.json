@@ -1,0 +1,300 @@
+{
+  "id": "taehwa-th4000m",
+  "brand": "TAEHWA",
+  "brand_display": "TaeHwa Kalpa Seal",
+  "manufacturer": "TaeHwa Kalpa Seal Co., Ltd.",
+  "model_code": "TH4000M",
+  "name_en": "Graphite Reinforced with Steel wire-mesh Sheet",
+  "title": "TaeHwa TH4000M - Graphite Reinforced with Steel wire-mesh Sheet",
+  "aliases": [
+    "TH4000M",
+    "TH 4000M"
+  ],
+  "identity_basis": "explicit_detailed_table",
+  "is_series": false,
+  "category": "graphite_gasket",
+  "family": "Graphite sheet",
+  "product_type": "graphite_sheet_gasket",
+  "import_scope": "gasket_material",
+  "composition": "Expanded graphite reinforced with steel wire mesh",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "basis": "not_normalized",
+    "peak_limits": [],
+    "conditional_limits": [
+      {
+        "condition": "Atmosphere",
+        "temperature_min_c": -200,
+        "temperature_max_c": 450,
+        "source_ref": {
+          "source_id": "taehwa-rev201805",
+          "pdf_page": 15,
+          "printed_page": 15,
+          "section": "Service Range",
+          "table_id": null,
+          "page_text": "source-pages/page-15.md",
+          "page_image": "assets/pages/page-15.jpg"
+        }
+      },
+      {
+        "condition": "Steam",
+        "temperature_min_c": -200,
+        "temperature_max_c": 650,
+        "source_ref": {
+          "source_id": "taehwa-rev201805",
+          "pdf_page": 15,
+          "printed_page": 15,
+          "section": "Service Range",
+          "table_id": null,
+          "page_text": "source-pages/page-15.md",
+          "page_image": "assets/pages/page-15.jpg"
+        }
+      }
+    ],
+    "pressure_by_application": [],
+    "simultaneous_tp_verified": false,
+    "source_refs": []
+  },
+  "properties": [
+    {
+      "name": "compressibility",
+      "value": [
+        30,
+        40
+      ],
+      "unit": "%",
+      "conditions": {},
+      "test_method_as_printed": "ASTM F36",
+      "qualifier": "typical_range",
+      "value_as_printed": "[30, 40]",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 15,
+        "printed_page": 15,
+        "section": "compressibility",
+        "table_id": null,
+        "page_text": "source-pages/page-15.md",
+        "page_image": "assets/pages/page-15.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    },
+    {
+      "name": "recovery",
+      "value": [
+        15,
+        20
+      ],
+      "unit": "%",
+      "conditions": {},
+      "test_method_as_printed": "ASTM F36",
+      "qualifier": "typical_range",
+      "value_as_printed": "[15, 20]",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 15,
+        "printed_page": 15,
+        "section": "recovery",
+        "table_id": null,
+        "page_text": "source-pages/page-15.md",
+        "page_image": "assets/pages/page-15.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    },
+    {
+      "name": "gas_permeability",
+      "value": 0.5,
+      "unit": "cc/min",
+      "conditions": {},
+      "test_method_as_printed": "DN3535 Part4 (1) - as printed",
+      "qualifier": "less_than",
+      "value_as_printed": "0.5",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 15,
+        "printed_page": 15,
+        "section": "gas_permeability",
+        "table_id": null,
+        "page_text": "source-pages/page-15.md",
+        "page_image": "assets/pages/page-15.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    },
+    {
+      "name": "creep_relaxation",
+      "value": 5,
+      "unit": "%",
+      "conditions": {},
+      "test_method_as_printed": "ASTM F38",
+      "qualifier": "less_than",
+      "value_as_printed": "5",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 15,
+        "printed_page": 15,
+        "section": "creep_relaxation",
+        "table_id": null,
+        "page_text": "source-pages/page-15.md",
+        "page_image": "assets/pages/page-15.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    }
+  ],
+  "design_criteria": [
+    {
+      "name": "gasket_factor_m",
+      "value": 2,
+      "unit": "1",
+      "conditions": {},
+      "test_method_as_printed": null,
+      "qualifier": "design_criterion",
+      "value_as_printed": "2",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 15,
+        "printed_page": 15,
+        "section": "gasket_factor_m",
+        "table_id": null,
+        "page_text": "source-pages/page-15.md",
+        "page_image": "assets/pages/page-15.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    },
+    {
+      "name": "minimum_design_seating_stress_y",
+      "value": 900,
+      "unit": "psi",
+      "conditions": {},
+      "test_method_as_printed": null,
+      "qualifier": "design_criterion",
+      "value_as_printed": "900",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 15,
+        "printed_page": 15,
+        "section": "minimum_design_seating_stress_y",
+        "table_id": null,
+        "page_text": "source-pages/page-15.md",
+        "page_image": "assets/pages/page-15.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    }
+  ],
+  "variants": [],
+  "dimensions": {
+    "options": [
+      {
+        "sheet_mm": [
+          [
+            1000,
+            1000
+          ],
+          [
+            1500,
+            1500
+          ]
+        ],
+        "thickness_mm": [
+          1,
+          1.5,
+          3
+        ]
+      }
+    ],
+    "source_refs": [
+      {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 15,
+        "printed_page": 15,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-15.md",
+        "page_image": "assets/pages/page-15.jpg"
+      }
+    ]
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_column": null,
+    "rating_scope": null,
+    "matrix_file": "chemical-compatibility.json",
+    "notes": [],
+    "source_refs": []
+  },
+  "application_guidance": [],
+  "standards_claims": [],
+  "notes": [
+    "Index page 4 calls wire-mesh graphite TH4000W; detailed page 15 calls it TH4000M. Both source identities retained, with no alias/equivalence asserted. Do not create both as saleable SKUs without confirmation."
+  ],
+  "product_images": [],
+  "source_pages_pdf": [
+    15
+  ],
+  "source_refs": [
+    {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 15,
+      "printed_page": 15,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-15.md",
+      "page_image": "assets/pages/page-15.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-15-table-01",
+    "pdf-15-table-02"
+  ],
+  "source_page_images": [
+    "assets/pages/page-15.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 15,
+      "printed_page": 15,
+      "section": "Service Range",
+      "table_id": "pdf-15-table-02",
+      "page_text": "source-pages/page-15.md",
+      "page_image": "assets/pages/page-15.jpg"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 15,
+        "printed_page": 15,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-15.md",
+        "page_image": "assets/pages/page-15.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "catalogue_code_conflict_requires_confirmation",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "limits.temperature_min_c",
+      "limits.temperature_max_c",
+      "limits.pressure_max_mpa"
+    ]
+  },
+  "engineering_review_required": true,
+  "related_conflicting_product_id": "taehwa-th4000w"
+}

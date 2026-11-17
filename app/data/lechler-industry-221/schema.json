@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kiduco.com.vn/schemas/lechler-catalogue-page.schema.json",
+  "title": "Lechler catalogue physical PDF page",
+  "type": "object",
+  "required": [
+    "document_id",
+    "pdf_page_number",
+    "section_id",
+    "section_title",
+    "text",
+    "positioned_text_blocks",
+    "quality_flags"
+  ],
+  "properties": {
+    "document_id": {
+      "const": "lechler-industry-221"
+    },
+    "pdf_page_number": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 308
+    },
+    "section_id": {
+      "type": "string"
+    },
+    "section_title": {
+      "type": "string"
+    },
+    "page_width_pt": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "page_height_pt": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "rotation_deg": {
+      "type": "integer"
+    },
+    "text": {
+      "type": "string"
+    },
+    "headings": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "positioned_text_blocks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "bbox",
+          "text"
+        ],
+        "properties": {
+          "bbox": {
+            "type": "array",
+            "prefixItems": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ],
+            "minItems": 4,
+            "maxItems": 4
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "external_links": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "detected_series_candidates": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "detected_ordering_number_candidates": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "quality_flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

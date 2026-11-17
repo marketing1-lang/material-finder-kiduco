@@ -1,0 +1,191 @@
+{
+  "id": "taehwa-th4063",
+  "brand": "TAEHWA",
+  "brand_display": "TaeHwa Kalpa Seal",
+  "manufacturer": "TaeHwa Kalpa Seal Co., Ltd.",
+  "model_code": "TH4063",
+  "name_en": "Inner/Outer Ring Type Spiral Wound Gasket",
+  "title": "TaeHwa TH4063 - Inner/Outer Ring Type Spiral Wound Gasket",
+  "aliases": [
+    "TH4063",
+    "TH 4063",
+    "TaeHwa TH4063"
+  ],
+  "identity_basis": "catalogue_index",
+  "is_series": false,
+  "category": "semi_metallic_gasket",
+  "family": "Spiral wound",
+  "product_type": "spiral_wound_gasket",
+  "import_scope": "separate_product_type",
+  "composition": "Spiral-wound V-shaped metal strip with selectable non-metal filler.",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "basis": "not_normalized",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "simultaneous_tp_verified": false,
+    "source_refs": []
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_column": null,
+    "rating_scope": null,
+    "matrix_file": "chemical-compatibility.json",
+    "notes": [],
+    "source_refs": []
+  },
+  "application_guidance": [],
+  "standards_claims": [
+    {
+      "name": "JIS B2404",
+      "scope": "Construction / dimension reference",
+      "status": "historical_catalogue_reference_not_current_certificate",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 24,
+        "printed_page": 24,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-24.md",
+        "page_image": "assets/pages/page-24.jpg"
+      }
+    },
+    {
+      "name": "JPI 7S-41",
+      "scope": "Construction / dimension reference",
+      "status": "historical_catalogue_reference_not_current_certificate",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 24,
+        "printed_page": 24,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-24.md",
+        "page_image": "assets/pages/page-24.jpg"
+      }
+    },
+    {
+      "name": "ASME B16.20",
+      "scope": "Construction / dimension reference",
+      "status": "historical_catalogue_reference_not_current_certificate",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 24,
+        "printed_page": 24,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-24.md",
+        "page_image": "assets/pages/page-24.jpg"
+      }
+    },
+    {
+      "name": "EN 1514-2",
+      "scope": "Construction / dimension reference",
+      "status": "historical_catalogue_reference_not_current_certificate",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 24,
+        "printed_page": 24,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-24.md",
+        "page_image": "assets/pages/page-24.jpg"
+      }
+    }
+  ],
+  "notes": [],
+  "product_images": [
+    {
+      "image_id": "photo-24-26",
+      "file": "assets/products/photo-24-26.jpg",
+      "caption": "TH4063 construction photo",
+      "scope": "identified_model",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 24,
+        "printed_page": 24,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-24.md",
+        "page_image": "assets/pages/page-24.jpg"
+      }
+    }
+  ],
+  "source_pages_pdf": [
+    24
+  ],
+  "source_refs": [
+    {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 24,
+      "printed_page": 24,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-24.md",
+      "page_image": "assets/pages/page-24.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-24-table-01"
+  ],
+  "source_page_images": [
+    "assets/pages/page-24.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 5,
+      "printed_page": 5,
+      "section": "Product index",
+      "table_id": null,
+      "page_text": "source-pages/page-05.md",
+      "page_image": "assets/pages/page-05.jpg"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 24,
+        "printed_page": 24,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-24.md",
+        "page_image": "assets/pages/page-24.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "limits.temperature_min_c",
+      "limits.temperature_max_c",
+      "limits.pressure_max_mpa"
+    ]
+  },
+  "engineering_review_required": true
+}

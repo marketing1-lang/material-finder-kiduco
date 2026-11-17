@@ -1,0 +1,139 @@
+{
+  "id": "jeil-jic-3850-b",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 3850-B",
+  "model_key": "3850-B",
+  "title": "JEIL JIC 3850-B — Bridgeman Gasket",
+  "name_en": "Bridgeman Gasket",
+  "aliases": [
+    "JIC 3850-B",
+    "JIC3850-B",
+    "JEIL 3850-B"
+  ],
+  "is_series": true,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "metal_gasket",
+  "import_scope": "separate_product_type",
+  "composition": null,
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "pressure_as_printed": null,
+    "basis": "not_stated_or_not_normalized",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": null,
+    "simultaneous_tp_verified": false
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": null,
+    "rating_column": null,
+    "scope": "not_assigned",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "notes": []
+  },
+  "standards_claims": [],
+  "application_guidance": [],
+  "notes": [],
+  "source_pages_pdf": [
+    4,
+    42,
+    43
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 4,
+      "printed_page": null,
+      "section": null,
+      "page_text": "source-pages/page-004.md",
+      "page_image": "assets/pages/page-004.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 42,
+      "printed_page": 44,
+      "section": null,
+      "page_text": "source-pages/page-042.md",
+      "page_image": "assets/pages/page-042.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 43,
+      "printed_page": 45,
+      "section": null,
+      "page_text": "source-pages/page-043.md",
+      "page_image": "assets/pages/page-043.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p004-t01",
+    "jeil-p004-t02",
+    "jeil-p042-t01",
+    "jeil-p042-t02",
+    "jeil-p042-t03",
+    "jeil-p042-t04",
+    "jeil-p042-t05",
+    "jeil-p043-t01",
+    "jeil-p043-t02"
+  ],
+  "source_page_images": [
+    "assets/pages/page-004.jpg",
+    "assets/pages/page-042.jpg",
+    "assets/pages/page-043.jpg"
+  ],
+  "product_images": [],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 4,
+      "printed_page": null,
+      "section": null,
+      "page_text": "source-pages/page-004.md",
+      "page_image": "assets/pages/page-004.jpg"
+    },
+    "fields": {}
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "composition",
+      "features_en",
+      "applications_en",
+      "color",
+      "unconditional_temperature_limit",
+      "unconditional_pressure_limit",
+      "individual_product_image"
+    ]
+  },
+  "engineering_review_required": true,
+  "known_issue_indices": [
+    11,
+    12,
+    15
+  ]
+}

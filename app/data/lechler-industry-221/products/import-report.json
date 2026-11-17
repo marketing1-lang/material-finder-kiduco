@@ -1,0 +1,121 @@
+{
+  "source": {
+    "id": "lechler-industry-221",
+    "title": "Lechler Precision Spray Nozzles and Accessories - General Industry, Edition 221",
+    "short_title": "Lechler Industry 221",
+    "local_file": "sources/nozzles/lechler-catalogue-industry-221.pdf",
+    "retrieved_date": "2026-10-29",
+    "sha256": "49896f47b80ad9747d9d8e2f47dbbb566f9e14961345c40c5e7f11247d20a751",
+    "page_count": 308
+  },
+  "counts": {
+    "products": 1944,
+    "by_pattern": {
+      "compressed_air": 60,
+      "flat_fan": 1092,
+      "full_cone": 255,
+      "hollow_cone": 106,
+      "nozzle_valve_combination": 4,
+      "pneumatic_atomizing": 84,
+      "solid_stream": 115,
+      "tank_cleaning": 228
+    },
+    "with_flow_points": 1116,
+    "flow_points": 6624,
+    "with_materials": 1679,
+    "with_connections": 400,
+    "templates": 107,
+    "confidence": {
+      "high": 1116,
+      "low": 91,
+      "medium": 737
+    }
+  },
+  "merge": {
+    "existing_products_preserved": 227,
+    "lechler_catalogue_products": 1944,
+    "exact_code_duplicates_skipped": 114,
+    "new_products_added": 1830,
+    "merged_total": 2057
+  },
+  "validation": {
+    "unique_product_codes": true,
+    "unique_product_ids": true,
+    "positive_ordered_pressures": true,
+    "excluded_accessory_prefixes_absent": true,
+    "existing_lechler_overlap": 114,
+    "overlap_flow_exact_matches": 113,
+    "overlap_flow_differences": [
+      "460.724"
+    ],
+    "nonmonotonic_source_rows_preserved": [
+      "525.109"
+    ]
+  },
+  "excluded_prefixes": [
+    "013",
+    "014",
+    "017",
+    "067",
+    "090",
+    "092",
+    "095"
+  ],
+  "product_page_ranges": [
+    {
+      "start_page": 30,
+      "end_page": 50,
+      "pattern": "pneumatic_atomizing"
+    },
+    {
+      "start_page": 53,
+      "end_page": 53,
+      "pattern": "pneumatic_atomizing"
+    },
+    {
+      "start_page": 55,
+      "end_page": 58,
+      "pattern": "pneumatic_atomizing"
+    },
+    {
+      "start_page": 66,
+      "end_page": 77,
+      "pattern": "hollow_cone"
+    },
+    {
+      "start_page": 84,
+      "end_page": 101,
+      "pattern": "full_cone"
+    },
+    {
+      "start_page": 110,
+      "end_page": 149,
+      "pattern": "flat_fan"
+    },
+    {
+      "start_page": 156,
+      "end_page": 159,
+      "pattern": "solid_stream"
+    },
+    {
+      "start_page": 172,
+      "end_page": 195,
+      "pattern": "compressed_air"
+    },
+    {
+      "start_page": 206,
+      "end_page": 253,
+      "pattern": "tank_cleaning"
+    },
+    {
+      "start_page": 260,
+      "end_page": 260,
+      "pattern": "nozzle_valve_combination"
+    },
+    {
+      "start_page": 262,
+      "end_page": 263,
+      "pattern": "nozzle_valve_combination"
+    }
+  ]
+}

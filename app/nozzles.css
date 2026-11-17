@@ -1,0 +1,97 @@
+/* Nozzle-specific content only; catalogue controls, cards and tables use styles.css. */
+.nozzle-results { min-width: 0; }
+.nozzle-search-select::after { content: ''; position: absolute; right: 10px; top: 50%; width: 7px; height: 7px; border-right: 2px solid var(--text-secondary); border-bottom: 2px solid var(--text-secondary); transform: translateY(-70%) rotate(45deg); pointer-events: none; z-index: 1; }
+.nozzle-search-select .medium-autocomplete-input { min-height: 36px; height: 36px; padding: 0 54px 0 10px; font-size: 12.5px; text-overflow: ellipsis; }
+.nozzle-search-select .medium-autocomplete-input:disabled { color: var(--text-secondary); background: var(--surface-variant); cursor: not-allowed; }
+.nozzle-search-select.has-value .medium-autocomplete-input { color: var(--g-blue-text); font-weight: 500; background: var(--g-blue-light); border-color: var(--g-blue-border); }
+.nozzle-search-select .clear-medium-btn { right: 27px; width: 22px; height: 22px; }
+.nozzle-select-dropdown { max-height: 320px; min-width: 100%; }
+.nozzle-select-dropdown .medium-dropdown-header { padding: 7px 10px; }
+.nozzle-select-dropdown .medium-dropdown-item { min-height: 38px; padding: 7px 10px; }
+.nozzle-select-dropdown .medium-item-title { font-size: 12.5px; }
+.nozzle-select-dropdown .medium-item-vn { font-size: 10.5px; }
+.nozzle-error { margin-top: 10px; padding: 12px 14px; color: var(--g-red-text); background: var(--g-red-light); border: 1px solid var(--g-red-border); border-radius: var(--radius-sm); font-size: 13px; }
+.nozzle-card h3 button { padding: 0; font: inherit; font-weight: inherit; line-height: inherit; text-align: left; color: inherit; overflow-wrap: anywhere; }
+.nozzle-card-image { color: var(--text-secondary); }
+.nozzle-image-caption { position: absolute; bottom: 4px; left: 0; right: 0; font-size: 9px; font-weight: 400; text-align: center; }
+.nozzle-image-placeholder { display: flex; flex-direction: column; align-items: center; gap: 6px; padding-top: 16px; }
+.nozzle-image-placeholder strong { font-size: 16px; font-weight: 500; color: var(--text-secondary); }
+.nozzle-image-placeholder small { font-size: 11px; font-weight: 400; color: var(--muted); }
+.nozzle-limits .limit-row { gap: 8px; align-items: flex-start; white-space: normal; }
+.nozzle-limits strong { text-align: right; overflow-wrap: anywhere; }
+.nozzle-source a, .nozzle-detail-sources a, .nozzle-comparison a { color: var(--g-blue-text); }
+.nozzle-source a:hover, .nozzle-detail-sources a:hover { text-decoration: underline; }
+.nozzle-table-code { display: block; padding: 0; text-align: left; color: var(--text-primary); font: inherit; }
+.nozzle-table-code:hover { color: var(--g-blue-text); }
+.nozzle-table .assessment-badge { margin-bottom: 0; }
+.nozzle-dialog-body { padding: 24px 36px 36px; font-size: 13px; line-height: 1.6; }
+.nozzle-dialog-body h3 { margin: 24px 0 10px; font-size: 16px; font-weight: 500; }
+.nozzle-detail-sidebar-image .nozzle-image-placeholder { padding-top: 0; }
+.detail-sidebar-image.nozzle-no-image { cursor: default; }
+.detail-sidebar-image.nozzle-no-image::after { display: none; }
+.nozzle-detail-main .detail-note { margin: 0 0 12px; }
+.nozzle-detail-main .profile-section-card .ps-body > p:first-child { margin-top: 0; }
+.nozzle-detail-main .profile-section-card .ps-body > p:last-child,
+.nozzle-detail-main .profile-section-card .ps-body > ul:last-child { margin-bottom: 0; }
+.nozzle-configurations { display: flex; flex-direction: column; gap: 5px; font-size: 12px; }
+.nozzle-comparison { min-width: 650px; }
+.nozzle-comparison td { min-width: 180px; max-width: 260px; }
+
+/* KTR ROTEX coupling spiders use the same catalogue language as the nozzle line. */
+.ktr-spider-swatch {
+  width: 112px;
+  height: 112px;
+  display: grid;
+  place-items: center;
+  border-radius: 24px;
+  border: 1px solid color-mix(in srgb, var(--spider-color) 54%, var(--line));
+  background: color-mix(in srgb, var(--spider-color) 18%, var(--surface));
+  color: var(--text-primary);
+  box-shadow: inset 0 0 0 10px color-mix(in srgb, var(--spider-color) 10%, transparent);
+}
+.ktr-spider-swatch strong { font-size: 20px; line-height: 1; color: var(--spider-color); }
+.ktr-spider-swatch small { margin-top: 5px; font-size: 10px; color: var(--text-secondary); }
+.ktr-spider-swatch > span { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.ktr-spider-photo { width: 100%; height: 100%; display: grid; place-items: center; overflow: hidden; background: #f4f1ea; }
+.ktr-spider-photo img { width: 100%; height: 100%; display: block; object-fit: contain; }
+.ktr-spider-card .material-image { cursor: pointer; }
+.ktr-spider-card .material-image .ktr-spider-swatch { margin: 12px auto 0; }
+.ktr-spider-card .material-image .ktr-spider-photo { position: absolute; inset: 0; }
+.ktr-spider-card .nozzle-image-caption,
+.ktr-spider-detail-swatch ~ small { display: none; }
+.ktr-spider-detail-swatch {
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  max-height: 280px;
+  aspect-ratio: 1 / 1;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+  background: var(--surface-variant);
+  cursor: default;
+}
+.ktr-spider-detail-swatch .ktr-spider-swatch { width: 150px; height: 150px; border-radius: 32px; }
+.ktr-spider-detail-swatch .ktr-spider-swatch strong { font-size: 26px; }
+.ktr-spider-detail-swatch .ktr-spider-photo { width: 100%; height: 100%; min-height: 0; max-width: 100%; overflow: hidden; }
+.ktr-spider-detail-swatch .ktr-spider-photo img {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: center;
+  transform: none;
+}
+.ktr-spider-detail-swatch:hover .ktr-spider-photo img { transform: none; }
+.ktr-spider-detail-swatch::after { display: none; }
+.ktr-source-note { color: var(--text-secondary); font-size: 11px; line-height: 1.5; }
+.ktr-input-summary { display: none; }
+.ktr-table-code { padding: 0; color: var(--text-primary); text-align: left; font: inherit; font-weight: 600; }
+.ktr-table-code:hover { color: var(--g-blue-text); }
+
+@media (max-width:768px) {
+  .nozzle-dialog-body { padding: 16px 20px 24px; }
+}

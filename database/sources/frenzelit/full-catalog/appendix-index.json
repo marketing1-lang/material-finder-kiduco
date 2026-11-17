@@ -1,0 +1,190 @@
+{
+  "role": "reference_only",
+  "source_collected_on": "2026-10-15",
+  "local_documents": [
+    {
+      "source_id": "novapress-880-brochure-de-en",
+      "page_count": 12,
+      "file": "source/pdf/novapress_880_brochure_de-en.pdf"
+    },
+    {
+      "source_id": "novapress-880-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novapress_880_tdb-tds_de-en.pdf"
+    },
+    {
+      "source_id": "novapress-850-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novapress_850_tdb-tds_de-en.pdf"
+    },
+    {
+      "source_id": "novapress-850-prospect-en-de-01",
+      "page_count": 7,
+      "file": "source/pdf/novapress_850_Prospect_en_de_01.pdf"
+    },
+    {
+      "source_id": "brochure-novapress-en",
+      "page_count": 6,
+      "file": "source/pdf/Brochure_novapress_en.pdf"
+    },
+    {
+      "source_id": "novapress-universal-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novapress_UNIVERSAL_TDB-TDS_de-en.pdf"
+    },
+    {
+      "source_id": "novapress-basic-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novapress_basic_tdb-tds_de-en.pdf"
+    },
+    {
+      "source_id": "novapress-multi-ii-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novapress_multi_ii_tdb-tds_de-en.pdf"
+    },
+    {
+      "source_id": "novapress-260-brochure-en",
+      "page_count": 2,
+      "file": "source/pdf/novapress_260_brochure_en.pdf"
+    },
+    {
+      "source_id": "novapress-260-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novapress_260_TDB-TDS_de-en.pdf"
+    },
+    {
+      "source_id": "brochure-novaone-blue-en",
+      "page_count": 4,
+      "file": "source/pdf/Brochure_novaone_BLUE_EN.pdf"
+    },
+    {
+      "source_id": "novaone-blue-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novaone-BLUE_tdb-tds_de-en.pdf"
+    },
+    {
+      "source_id": "novatec-premium-xp-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf"
+    },
+    {
+      "source_id": "novatec-premium-xp-brochure-en",
+      "page_count": 6,
+      "file": "source/pdf/novatec_PREMIUM_XP_brochure_en.pdf"
+    },
+    {
+      "source_id": "novaphit-mst-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novaphit_MST_TDB-TDS_de-en.pdf"
+    },
+    {
+      "source_id": "brochure-novaphit-en",
+      "page_count": 12,
+      "file": "source/pdf/Brochure_novaphit_en.pdf"
+    },
+    {
+      "source_id": "novaphit-sstc-ta-l-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novaphit_SSTC_TA-L_TDB-TDS_de-en.pdf"
+    },
+    {
+      "source_id": "novaphit-sstc-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novaphit_SSTC_TDB-TDS_de-en.pdf"
+    },
+    {
+      "source_id": "novaphit-sstc-trd401-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novaphit_SSTC_TRD401_TDB-TDS_de-en.pdf"
+    },
+    {
+      "source_id": "novaphit-400-brochure-de-en",
+      "page_count": 8,
+      "file": "source/pdf/novaphit_400_Brochure_de-en.pdf"
+    },
+    {
+      "source_id": "novaphit-400-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novaphit_400_TDB-TDS_de-en.pdf"
+    },
+    {
+      "source_id": "novaphit-vs-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf"
+    },
+    {
+      "source_id": "novaphit-m-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novaphit_M_TDB-TDS_de-en.pdf"
+    },
+    {
+      "source_id": "novaphit-m-reel-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novaphit_M_REEL_TDB-TDS_de-en.pdf"
+    },
+    {
+      "source_id": "brochure-novaflon-en",
+      "page_count": 8,
+      "file": "source/pdf/Brochure_novaflon_en.pdf"
+    },
+    {
+      "source_id": "novaflon-500-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novaflon_500_TDB-TDS_de-en.pdf"
+    },
+    {
+      "source_id": "novaflon-300-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novaflon_300_TDB-TDS_de-en.pdf"
+    },
+    {
+      "source_id": "novaflon-200-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novaflon_200_TDB-TDS_de-en.pdf"
+    },
+    {
+      "source_id": "novaflon-100-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novaflon_100_TDB-TDS_de-en.pdf"
+    },
+    {
+      "source_id": "novamica-thermex-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf"
+    },
+    {
+      "source_id": "brochure-novamica-de-en",
+      "page_count": 8,
+      "file": "source/pdf/Brochure_novamica_de-en.pdf"
+    },
+    {
+      "source_id": "novamica-200-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novamica_200_tdb-tds_de-en.pdf"
+    },
+    {
+      "source_id": "novamica-100-reel-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novamica_100_REEL_TDB-TDS_de-en.pdf"
+    },
+    {
+      "source_id": "novaform-sk-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novaform_SK_TDB-TDS_de-en.pdf"
+    },
+    {
+      "source_id": "novaform-sk-brochure-en",
+      "page_count": 2,
+      "file": "source/pdf/novaform_SK_brochure_en.pdf"
+    },
+    {
+      "source_id": "novaform-stf-tdb-tds-de-en",
+      "page_count": 1,
+      "file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf"
+    }
+  ],
+  "notes": [
+    "Stock sizes and test-thickness columns are not additional products. Do not restore Size inputs or size tables in the UI.",
+    "Original selector program/HTML snapshots are inert reference evidence; do not automatically execute their scripts."
+  ]
+}

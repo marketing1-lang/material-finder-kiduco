@@ -1,0 +1,275 @@
+{
+  "id": "jeil-jic-8310",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 8310",
+  "model_key": "8310",
+  "title": "JEIL JIC 8310 — STARFLON PTFE Enveloped Gasket",
+  "name_en": "STARFLON PTFE Enveloped Gasket",
+  "aliases": [
+    "JIC 8310",
+    "JIC8310",
+    "JEIL 8310"
+  ],
+  "is_series": false,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "ptfe_envelope_gasket",
+  "import_scope": "separate_product_type",
+  "composition": "PTFE envelope over compressed non-asbestos or rubber cushion",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": 150,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": 1.96133,
+    "pressure_max_bar": 19.6133,
+    "pressure_as_printed": "20 kgf/cm2",
+    "basis": "maximum_service_as_printed",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": null,
+    "simultaneous_tp_verified": false
+  },
+  "properties": [],
+  "design_criteria": [
+    {
+      "thickness_mm": null,
+      "gasket_factor_m": 3.5,
+      "minimum_seating_stress_y": 150,
+      "y_unit": "kgf/cm2",
+      "y_mpa": 14.709975,
+      "conditions": {
+        "gasket_type": "A"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 19,
+        "printed_page": 21,
+        "section": null,
+        "page_text": "source-pages/page-019.md",
+        "page_image": "assets/pages/page-019.jpg"
+      },
+      "is_fluid_pressure_rating": false
+    },
+    {
+      "thickness_mm": null,
+      "gasket_factor_m": 4,
+      "minimum_seating_stress_y": 200,
+      "y_unit": "kgf/cm2",
+      "y_mpa": 19.6133,
+      "conditions": {
+        "gasket_type": "B"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 19,
+        "printed_page": 21,
+        "section": null,
+        "page_text": "source-pages/page-019.md",
+        "page_image": "assets/pages/page-019.jpg"
+      },
+      "is_fluid_pressure_rating": false
+    },
+    {
+      "thickness_mm": null,
+      "gasket_factor_m": 3.5,
+      "minimum_seating_stress_y": 150,
+      "y_unit": "kgf/cm2",
+      "y_mpa": 14.709975,
+      "conditions": {
+        "gasket_type": "C"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 19,
+        "printed_page": 21,
+        "section": null,
+        "page_text": "source-pages/page-019.md",
+        "page_image": "assets/pages/page-019.jpg"
+      },
+      "is_fluid_pressure_rating": false
+    }
+  ],
+  "variants": [
+    {
+      "variant_key": "A",
+      "description": "Envelope cross-section type A",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 19,
+        "printed_page": 21,
+        "section": null,
+        "page_text": "source-pages/page-019.md",
+        "page_image": "assets/pages/page-019.jpg"
+      }
+    },
+    {
+      "variant_key": "B",
+      "description": "Envelope cross-section type B",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 19,
+        "printed_page": 21,
+        "section": null,
+        "page_text": "source-pages/page-019.md",
+        "page_image": "assets/pages/page-019.jpg"
+      }
+    },
+    {
+      "variant_key": "C",
+      "description": "Envelope cross-section type C",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 19,
+        "printed_page": 21,
+        "section": null,
+        "page_text": "source-pages/page-019.md",
+        "page_image": "assets/pages/page-019.jpg"
+      }
+    }
+  ],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": "chemical-compatibility.json",
+    "rating_column": "JIC 8310",
+    "scope": "exact_printed_product_column_only",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "notes": []
+  },
+  "standards_claims": [
+    {
+      "standard_as_printed": "KS 5K / 10K flange",
+      "scope": "Nominal flange size / pressure-class reference; not 150 psi",
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 19,
+        "printed_page": 21,
+        "section": null,
+        "page_text": "source-pages/page-019.md",
+        "page_image": "assets/pages/page-019.jpg"
+      }
+    },
+    {
+      "standard_as_printed": "ANSI 150LB flange",
+      "scope": "Nominal flange size / pressure-class reference; not 150 psi",
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 19,
+        "printed_page": 21,
+        "section": null,
+        "page_text": "source-pages/page-019.md",
+        "page_image": "assets/pages/page-019.jpg"
+      }
+    }
+  ],
+  "application_guidance": [],
+  "notes": [],
+  "source_pages_pdf": [
+    19
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 19,
+      "printed_page": 21,
+      "section": null,
+      "page_text": "source-pages/page-019.md",
+      "page_image": "assets/pages/page-019.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p019-t01",
+    "jeil-p019-t02"
+  ],
+  "source_page_images": [
+    "assets/pages/page-019.jpg"
+  ],
+  "product_images": [
+    {
+      "id": "jeil-image-019",
+      "file": "assets/products/jeil-p019-019.jpg",
+      "product_keys": [
+        "8310"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.12,
+        0.31,
+        0.48,
+        0.47
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 19,
+        "printed_page": 21,
+        "section": null,
+        "page_text": "source-pages/page-019.md",
+        "page_image": "assets/pages/page-019.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    }
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 19,
+      "printed_page": 21,
+      "section": null,
+      "page_text": "source-pages/page-019.md",
+      "page_image": "assets/pages/page-019.jpg"
+    },
+    "fields": {
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 19,
+          "printed_page": 21,
+          "section": "Description / heading",
+          "page_text": "source-pages/page-019.md",
+          "page_image": "assets/pages/page-019.jpg"
+        }
+      ],
+      "limits": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 19,
+          "printed_page": 21,
+          "section": "Application / service limits",
+          "page_text": "source-pages/page-019.md",
+          "page_image": "assets/pages/page-019.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color"
+    ]
+  },
+  "engineering_review_required": true,
+  "known_issue_indices": []
+}

@@ -1,0 +1,188 @@
+{
+  "id": "tombo-1200",
+  "brand": "TOMBO",
+  "manufacturer": "NICHIAS Corporation",
+  "model_code": "1200",
+  "name_en": "GRASEAL™ Gasket",
+  "title": "TOMBO 1200 - GRASEAL™ Gasket",
+  "is_series": false,
+  "identity_basis": "product_number_index",
+  "aliases": [
+    "1200",
+    "TOMBO 1200",
+    "GRASEAL™ Gasket"
+  ],
+  "category": "graphite_gasket",
+  "family": "GRASEAL / CMGC",
+  "product_type": "reinforced_or_unreinforced_graphite_gasket",
+  "import_scope": "gasket_material",
+  "composition": "Expanded graphite sheet without reinforcing metal",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "basis": "not_normalized",
+    "simultaneous_tp_verified": false,
+    "conditional_limits": [
+      {
+        "condition": "Oxidizing atmosphere",
+        "temperature_min_c": -240,
+        "temperature_max_c": 400,
+        "pressure_max_mpa": 3,
+        "pressure_max_bar": 30,
+        "simultaneous_tp_verified": false,
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 34,
+          "printed_page": 33,
+          "section": null,
+          "table_id": null,
+          "page_text": "source-pages/page-034.md",
+          "page_image": "assets/pages/page-034.jpg"
+        }
+      },
+      {
+        "condition": "Non-oxidizing atmosphere",
+        "temperature_min_c": -240,
+        "temperature_max_c": 800,
+        "pressure_max_mpa": 3,
+        "pressure_max_bar": 30,
+        "simultaneous_tp_verified": false,
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 34,
+          "printed_page": 33,
+          "section": null,
+          "table_id": null,
+          "page_text": "source-pages/page-034.md",
+          "page_image": "assets/pages/page-034.jpg"
+        }
+      }
+    ],
+    "pressure_by_fluid": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": "Oxidizing acids (nitric, concentrated/hot sulfuric, chromic and mixed acids); oxidizing salts; halogen compounds; pure oxygen.",
+    "test_results": [],
+    "notes": [
+      "Also verify metal reinforcement compatibility with the fluid."
+    ],
+    "source_refs": [
+      {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 35,
+        "printed_page": 34,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-035.md",
+        "page_image": "assets/pages/page-035.jpg"
+      }
+    ]
+  },
+  "properties": [],
+  "design_criteria": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "variants": [],
+  "related_product_ids": [],
+  "material_grade_ids": [],
+  "standards_claims": [],
+  "notes": [
+    "Catalogue recommends nominal diameter 4 inches or less because of low strength and poor handling."
+  ],
+  "source_pages_pdf": [
+    34,
+    35
+  ],
+  "source_refs": [
+    {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 34,
+      "printed_page": 33,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-034.md",
+      "page_image": "assets/pages/page-034.jpg"
+    },
+    {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 35,
+      "printed_page": 34,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-035.md",
+      "page_image": "assets/pages/page-035.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-034-table-01",
+    "pdf-035-table-01",
+    "pdf-035-table-02",
+    "pdf-035-table-03",
+    "pdf-035-table-04",
+    "pdf-035-table-05"
+  ],
+  "product_images": [],
+  "source_page_images": [
+    "assets/pages/page-034.jpg",
+    "assets/pages/page-035.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 7,
+      "printed_page": 6,
+      "section": "Product-number index",
+      "table_id": null,
+      "page_text": "source-pages/page-007.md",
+      "page_image": "assets/pages/page-007.jpg",
+      "column": "left",
+      "row_1_based": 5,
+      "raw_line": "1200 GRASEALTM Gasket 33",
+      "crop_bbox_pdf_points": [
+        56,
+        153,
+        284,
+        786
+      ]
+    },
+    "fields": {
+      "composition": {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 34,
+        "printed_page": 33,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-034.md",
+        "page_image": "assets/pages/page-034.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "limits.temperature_min_c",
+      "limits.temperature_max_c",
+      "limits.pressure_max_mpa"
+    ]
+  },
+  "engineering_review_required": true
+}

@@ -1,0 +1,199 @@
+{
+  "id": "jeil-jic-4205",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 4205",
+  "model_key": "4205",
+  "title": "JEIL JIC 4205 — STARFOIL Crinkled Graphite Tape",
+  "name_en": "STARFOIL Crinkled Graphite Tape",
+  "aliases": [
+    "JIC 4205",
+    "JIC4205",
+    "JEIL 4205"
+  ],
+  "is_series": false,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "graphite_tape",
+  "import_scope": "separate_product_type",
+  "composition": "One-side adhesive flexible graphite tape",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "pressure_as_printed": null,
+    "basis": "not_stated_or_not_normalized",
+    "peak_limits": [],
+    "conditional_limits": [
+      {
+        "condition": "Non-Oxidizing Atmosphere, as printed on tape page",
+        "temperature_min_c": -200,
+        "temperature_max_c": 450,
+        "pressure_kgf_cm2": null,
+        "pressure_max_mpa": null,
+        "basis": "conditional_service_limit",
+        "simultaneous_tp_verified": false,
+        "source_ref": {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 17,
+          "printed_page": 19,
+          "section": null,
+          "page_text": "source-pages/page-017.md",
+          "page_image": "assets/pages/page-017.jpg"
+        }
+      },
+      {
+        "condition": "Steam service",
+        "temperature_min_c": null,
+        "temperature_max_c": 650,
+        "pressure_kgf_cm2": null,
+        "pressure_max_mpa": null,
+        "basis": "conditional_service_limit",
+        "simultaneous_tp_verified": false,
+        "source_ref": {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 17,
+          "printed_page": 19,
+          "section": null,
+          "page_text": "source-pages/page-017.md",
+          "page_image": "assets/pages/page-017.jpg"
+        }
+      }
+    ],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": null,
+    "simultaneous_tp_verified": false
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [
+      {
+        "thickness_mm_as_printed": "0.4 (0.38)",
+        "widths_mm": [
+          6.4,
+          12.7,
+          19.1,
+          25.4
+        ],
+        "length_m": 15,
+        "source_ref": {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 17,
+          "printed_page": 19,
+          "section": null,
+          "page_text": "source-pages/page-017.md",
+          "page_image": "assets/pages/page-017.jpg"
+        }
+      }
+    ],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": null,
+    "rating_column": null,
+    "scope": "not_assigned",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": "Strong acid fluids; high-temperature oxygen lines (not recommended).",
+    "notes": []
+  },
+  "standards_claims": [],
+  "application_guidance": [],
+  "notes": [],
+  "source_pages_pdf": [
+    17
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 17,
+      "printed_page": 19,
+      "section": null,
+      "page_text": "source-pages/page-017.md",
+      "page_image": "assets/pages/page-017.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p017-t01"
+  ],
+  "source_page_images": [
+    "assets/pages/page-017.jpg"
+  ],
+  "product_images": [
+    {
+      "id": "jeil-image-017",
+      "file": "assets/products/jeil-p017-017.jpg",
+      "product_keys": [
+        "4204",
+        "4205"
+      ],
+      "kind": "product_photo",
+      "scope": "family_representation",
+      "label": "Shared graphite tape photograph; plain/crinkled not individually identified",
+      "bbox_page_fraction": [
+        0.5,
+        0.18,
+        0.98,
+        0.4
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 17,
+        "printed_page": 19,
+        "section": null,
+        "page_text": "source-pages/page-017.md",
+        "page_image": "assets/pages/page-017.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    }
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 17,
+      "printed_page": 19,
+      "section": null,
+      "page_text": "source-pages/page-017.md",
+      "page_image": "assets/pages/page-017.jpg"
+    },
+    "fields": {
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 17,
+          "printed_page": 19,
+          "section": "Description / heading",
+          "page_text": "source-pages/page-017.md",
+          "page_image": "assets/pages/page-017.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "unconditional_temperature_limit",
+      "unconditional_pressure_limit"
+    ]
+  },
+  "engineering_review_required": true,
+  "known_issue_indices": []
+}

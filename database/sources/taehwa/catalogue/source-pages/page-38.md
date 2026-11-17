@@ -1,0 +1,51 @@
+# TaeHwa - PDF page 38 / printed page 38
+
+> 80 unmapped CID tokens retained. Korean and some English headings need visual reading from page image.
+
+Technical information
+(cid:36)(cid:73)(cid:70)(cid:78)(cid:74)(cid:68)(cid:66)(cid:77)(cid:1)(cid:51)(cid:70)(cid:84)(cid:74)(cid:84)(cid:85)(cid:66)(cid:79)(cid:68)(cid:70)(cid:1)(cid:80)(cid:71)(cid:1)(cid:53)(cid:66)(cid:70)(cid:41)(cid:88)(cid:66)(cid:1)(cid:36)(cid:80)(cid:78)(cid:81)(cid:83)(cid:70)(cid:84)(cid:84)(cid:69)(cid:1)(cid:84)(cid:73)(cid:70)(cid:70)(cid:85)(cid:1)(cid:66)(cid:79)(cid:69)(cid:1)(cid:40)(cid:66)(cid:84)(cid:76)(cid:70)(cid:85)(cid:15)(cid:1)(cid:36)(cid:73)(cid:66)(cid:83)(cid:85)(cid:1)(cid:1)(cid:66)(cid:6811)(cid:12132)(cid:15983)(cid:11032)(cid:3)(cid:9718)(cid:3)(cid:5607)(cid:11403)(cid:14586)(cid:12607)(cid:3)(cid:11015)(cid:12796)
+MEDIUM MOLECULAR FORMULA TH3000 TH3000W TH3200 TH3200W TH3600W TH4027 TH 4000 Series
+NITRIC ACID 96% HNO3 C C C C C A C
+NITROBENZENE C6H5NO2 C C C C C A A
+OCTANE C8H18 A A A A A A A
+OLEIC ACID C17H33COOH B B B B B A A
+OLEUM C C C C C A C
+PALMITIC ACID C15H31COOH A A A A A A A
+PERCHLOROETHYLENE C2Cl4 B B B B B A A
+PETROLEUM ETHER A A A A A A A
+PHENOL C6H5OH C C C C C A A
+PHOSPHORIC ACID H3PO4 C C C C C A A
+POTASSIUM CARBONATE K2COD3 A A A A A A A
+POTASSIUM CHLORIDE KCl A A A A A A A
+POTASSIUM CHLORATE KClO3 B B B B B A A
+POTASSIUM HYDROXIDE KOH B B B B B A A
+POTASSIUM IODIDE Kl A A A A A A A
+POTASSIUM NITRATE KNO3 A A A A A A A
+PROPANE C3H8 A A A A A A A
+PROPYLENE GLYCOL CH3CH(OH)CH2OH B B B B B A A
+PYRIDINE C5H5N C C C C C A A
+SEA WATER A A A A A A A
+SOAP A A A A A A A
+SODIUM CARBONATE (SODA) Na2CO3 C C C C C A A
+SODIUM ALUMINATE Na3AlO3 A A A A A A A
+SODIUM BISULPHITE NaHSO3 A B A A A A A
+SODIUM HYDROXIDE NaOH C C C C C A A
+SODIUM SILICATE (WATER GLASS) A A A A A A A
+SODIUM SULPHATE Na2SO4 A A A A A A A
+SODIUM SULPHIDE Na2S A A A A A A A
+STARCH (C6H10)5)X A A A A A A A
+STEAM H2O B B B B B A A
+SULPHUR DIOXIDE SO2 C C C C C A A
+SULPHURIC ACID (50%) H2SO4 C C C C C A B
+SULPHUROUS ACID H2SO3 C C C C C A A
+TANNIC ACID C76H52O46 A B B B B A A
+TAR (ASPHALT) B B B B B A A
+TARTARIC ACID (CHOH COOH)2 A A A A A A A
+TETRACHLORETHANE C2H2Cl4 C C C C C A A
+TOLUENE C6H5CH3 B B B B B A A
+TRANSFORMER OIL A A A A A A A
+VINYL ACETATE CH3COOC2H3 A A A A A A A
+WATER H2O A A A A A A A
+XYLENE C6H4(CH3)2 B B B B B A B
+The symbols used as folows : A: Suitable for application B: Suitability depends on operating conditions C: Not suitable
+38 | TaeHwa Kalpa Seal Co., Ltd.

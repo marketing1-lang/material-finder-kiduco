@@ -1,0 +1,214 @@
+{
+  "id": "jeil-jic-3020-i",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 3020-I",
+  "model_key": "3020-I",
+  "title": "JEIL JIC 3020-I — Inconel Wire Inserted Expanded Graphite Packing",
+  "name_en": "Inconel Wire Inserted Expanded Graphite Packing",
+  "aliases": [
+    "JIC 3020-I",
+    "JIC3020-I",
+    "JEIL 3020-I"
+  ],
+  "is_series": false,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "gland_packing",
+  "import_scope": "separate_product_type",
+  "composition": "Braided expanded graphite yarn reinforced with Inconel wire",
+  "features_en": "JIC 3020-I\n인코넬선입 팽창 흑연 패킹\nInconel wire inserted expanded Graphite yarns are braided into a square\ntype of packing with It shows superior heat resistant and thermal\nconductivity. Excellent thermal scattering and long life by self-lubricating. pH 0~14\nSuitable for high temperature/pressure valves, etc. Service Temp.\n",
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": -200,
+    "temperature_max_c": 600,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": 25.49729,
+    "pressure_max_bar": 254.9729,
+    "pressure_as_printed": "260 kgf/cm2",
+    "basis": "maximum_service_as_printed",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": null,
+    "simultaneous_tp_verified": false
+  },
+  "properties": [
+    {
+      "name": "pH_range",
+      "value": [
+        0,
+        14
+      ],
+      "unit": null,
+      "qualifier": "catalogue_range_not_universal_chemical_approval",
+      "test_method_as_printed": null,
+      "conditions": {},
+      "value_as_printed": "[0, 14]",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 45,
+        "printed_page": 47,
+        "section": null,
+        "page_text": "source-pages/page-045.md",
+        "page_image": "assets/pages/page-045.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    }
+  ],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": null,
+    "rating_column": null,
+    "scope": "not_assigned",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "notes": []
+  },
+  "standards_claims": [],
+  "application_guidance": [],
+  "notes": [],
+  "source_pages_pdf": [
+    45,
+    51
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 45,
+      "printed_page": 47,
+      "section": null,
+      "page_text": "source-pages/page-045.md",
+      "page_image": "assets/pages/page-045.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 51,
+      "printed_page": 53,
+      "section": null,
+      "page_text": "source-pages/page-051.md",
+      "page_image": "assets/pages/page-051.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p051-t01",
+    "jeil-p051-t02"
+  ],
+  "source_page_images": [
+    "assets/pages/page-045.jpg",
+    "assets/pages/page-051.jpg"
+  ],
+  "product_images": [
+    {
+      "id": "jeil-image-033",
+      "file": "assets/products/jeil-p045-033.jpg",
+      "product_keys": [
+        "3020-I"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.12087566216260881,
+        0.6160157858694348,
+        0.2817447440138698,
+        0.7090145127395356
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 45,
+        "printed_page": 47,
+        "section": null,
+        "page_text": "source-pages/page-045.md",
+        "page_image": "assets/pages/page-045.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X247"
+    }
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 45,
+      "printed_page": 47,
+      "section": null,
+      "page_text": "source-pages/page-045.md",
+      "page_image": "assets/pages/page-045.jpg"
+    },
+    "fields": {
+      "limits": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 45,
+          "printed_page": 47,
+          "section": "Application / service limits",
+          "page_text": "source-pages/page-045.md",
+          "page_image": "assets/pages/page-045.jpg"
+        }
+      ],
+      "application_flags_as_printed": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 51,
+          "printed_page": 53,
+          "section": "Properties",
+          "page_text": "source-pages/page-051.md",
+          "page_image": "assets/pages/page-051.jpg"
+        }
+      ],
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 45,
+          "printed_page": 47,
+          "section": "Product description",
+          "page_text": "source-pages/page-045.md",
+          "page_image": "assets/pages/page-045.jpg"
+        }
+      ],
+      "features_en": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 45,
+          "printed_page": 47,
+          "section": "Product text; raw excerpt can interleave limits",
+          "page_text": "source-pages/page-045.md",
+          "page_image": "assets/pages/page-045.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "applications_en",
+      "color"
+    ]
+  },
+  "engineering_review_required": true,
+  "application_flags_as_printed": {
+    "valves": "O",
+    "centrifugal_pumps": "X",
+    "pistons": "X",
+    "chemicals": "O"
+  },
+  "description_excerpt_as_extracted": "JIC 3020-I\n인코넬선입 팽창 흑연 패킹\nInconel wire inserted expanded Graphite yarns are braided into a square\ntype of packing with It shows superior heat resistant and thermal\nconductivity. Excellent thermal scattering and long life by self-lubricating. pH 0~14\nSuitable for high temperature/pressure valves, etc. Service Temp.\n-- -200 ~ 600°C\nRange (°C)\nExpanded Graphite Yarn을 인코넬선으로 보강하여 단면 각형으로 편조한 패킹. 내\nMax. Pressure 260kgf /cm2\n열도가 우수하고, 열전도성이 양호하며, 마찰열에 대한 열방산성이 뛰어나므로 고\n온, 고압의 밸브류에 적합한 패킹이다. 주로 JIC 4101과 병합하여 사용.\nGland\nPacking\n47",
+  "known_issue_indices": [
+    13,
+    14
+  ]
+}

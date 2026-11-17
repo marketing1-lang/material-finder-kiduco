@@ -1,0 +1,1008 @@
+{
+  "id": "frenzelit-novaflon-500",
+  "brand": "FRENZELIT",
+  "title": "novaflon 500",
+  "style": "novaflon 500",
+  "family": "novaflon",
+  "product_type": "flat_gasket_sheet",
+  "composition": "100% PTFE giãn nở đa hướng.",
+  "source_url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaflon",
+  "sources": [
+    {
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaflon",
+      "title": "Frenzelit novaflon",
+      "pdf_page": null,
+      "revision": null,
+      "local_file": "source/web/novaflon.html"
+    },
+    {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novaflon® 500",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2021-11-26",
+        "number": "01628",
+        "version": 4
+      },
+      "sha256": "1d68d51fe6f55babc26fade655bf20d46823691017680a212192ab950ee770f2",
+      "source_id": "novaflon-500-tdb-tds-de-en",
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+      "pdf_file": "source/pdf/novaflon_500_TDB-TDS_de-en.pdf",
+      "page_text": "source-pages/novaflon-500-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novaflon-500-tdb-tds-de-en-p001.jpg"
+    },
+    {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/Brochure_novaflon_en.pdf",
+      "title": "Brochure novaflon®",
+      "pdf_page": 1,
+      "revision": null,
+      "sha256": "8004d99cfcb91baa8e03ebd28af5526546a0e63002f5692b600235d30afd0334",
+      "source_id": "brochure-novaflon-en",
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/Brochure_novaflon_en.pdf",
+      "pdf_file": "source/pdf/Brochure_novaflon_en.pdf",
+      "page_text": "source-pages/brochure-novaflon-en-p001.md",
+      "page_image": "assets/pages/brochure-novaflon-en-p001.jpg"
+    }
+  ],
+  "documents": [
+    {
+      "title": "Brochure novaflon®",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/Brochure_novaflon_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": "source/pdf/Brochure_novaflon_en.pdf",
+      "downloaded_in_package": true
+    },
+    {
+      "title": "Technical Data Sheet novaflon® 500",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": "source/pdf/novaflon_500_TDB-TDS_de-en.pdf",
+      "downloaded_in_package": true
+    },
+    {
+      "title": "Gasket Constants acc. ASTM F3149-15 novaflon®",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/Gasket-Constants-ASTM-F3149-15_novaflon.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Gasket Constants acc. DIN 28090-1 DIN 2505 novaflon® 500",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon-500_Gasket-Constants-DIN-28090-1-DIN-2505.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Gasket Characteristics DIN EN 13555 novaflon® 500",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_Gasket_Characteristics_DIN_EN_13555_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Approval Certificate DNV GL novaflon®",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/DNV-GL_Zertifikat_novaflon_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Compliance with food acc. to EU 1935/2004 novaflon®",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/novaflon_EG1935-2004_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "BAM Report for Oxygen novaflon® 500",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_BAM_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Certificate of Conformance FDA novaflon®",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/novaflon_FDA_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "novaflon® 500 Blow-out resistance VDI 2200",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_blow_out_resistance_VDI_2200__06-2007__11-2017_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    }
+  ],
+  "tds_revision": {
+    "valid_from": "2021-11-26",
+    "number": "01628",
+    "version": 4
+  },
+  "novadisc_grade_id": 7,
+  "limits": {
+    "temperature_min_c": -210,
+    "temperature_max_c": 260,
+    "pressure_max_bar": 100,
+    "temperature_continuous_c": null,
+    "temperature_steam_c": null,
+    "pressure_max_mpa": 10.0,
+    "simultaneous_tp_verified": false,
+    "basis": "reference_bounds_from_archived_sources_not_a_joint_operating_envelope",
+    "conditional_limits": [
+      {
+        "minimum_c": -210,
+        "maximum_c": 260,
+        "kind": "family_application_range",
+        "scope": "Live family page and family brochure p2; medium-specific resistance and combined p/T still required.",
+        "source": {
+          "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaflon",
+          "title": "Frenzelit novaflon",
+          "pdf_page": null,
+          "revision": null
+        }
+      },
+      {
+        "pressure_max_bar": 100,
+        "kind": "manufacturer_internal_pressure_claim",
+        "scope": "Vacuum to stated pressure in product description, not combined with maximum temperature.",
+        "source": {
+          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/Brochure_novaflon_en.pdf",
+          "title": "Brochure novaflon®",
+          "pdf_page": 3,
+          "revision": null,
+          "sha256": "8004d99cfcb91baa8e03ebd28af5526546a0e63002f5692b600235d30afd0334"
+        }
+      }
+    ]
+  },
+  "application_bounds": [
+    {
+      "minimum_c": -210,
+      "maximum_c": 260,
+      "kind": "family_application_range",
+      "scope": "Live family page and family brochure p2; medium-specific resistance and combined p/T still required.",
+      "source": {
+        "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaflon",
+        "title": "Frenzelit novaflon",
+        "pdf_page": null,
+        "revision": null
+      }
+    },
+    {
+      "pressure_max_bar": 100,
+      "kind": "manufacturer_internal_pressure_claim",
+      "scope": "Vacuum to stated pressure in product description, not combined with maximum temperature.",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/Brochure_novaflon_en.pdf",
+        "title": "Brochure novaflon®",
+        "pdf_page": 3,
+        "revision": null,
+        "sha256": "8004d99cfcb91baa8e03ebd28af5526546a0e63002f5692b600235d30afd0334"
+      }
+    }
+  ],
+  "dimensions": {
+    "thicknesses_mm": [],
+    "thickness_range_mm": [
+      0.5,
+      9.0
+    ],
+    "sheet_sizes_mm": [
+      [
+        1500,
+        1500
+      ]
+    ],
+    "conditions": [],
+    "raw": "/ Product data (Toleranzen nach DIN 28091-1 / tolerances acc. to DIN 28091-1):\nFormate / dimensions [mm] 1500 x 1500\nDicken / thicknesses [mm] 0,5 – 9,0\nWeitere Dicken auf Anfrage / further thicknesses on request",
+    "import_supply_form": "sheet_only"
+  },
+  "properties": [
+    {
+      "name": "density",
+      "label_as_extracted": "Dichte / density DIN 28090-2 ",
+      "value": 0.9,
+      "unit": "g/cm³",
+      "value_as_printed": "0,90",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaflon-500-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaflon_500_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaflon-500-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaflon-500-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "residual_stress",
+      "label_as_extracted": "Druckstandfestigkeit / residual stress 150°C DIN 52913 ",
+      "value": 18.0,
+      "unit": "N/mm²",
+      "value_as_printed": "18",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52913",
+      "conditions": {
+        "test_temperature_c": 150.0,
+        "is_operating_fluid_pressure": false,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaflon-500-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaflon_500_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaflon-500-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaflon-500-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "compressibility",
+      "label_as_extracted": "Zusammendrückung / compressibility ",
+      "value": 50.0,
+      "unit": "%",
+      "value_as_printed": "50",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 M",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaflon-500-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaflon_500_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaflon-500-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaflon-500-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "recovery",
+      "label_as_extracted": "Rückfederung / recovery ",
+      "value": 10.0,
+      "unit": "%",
+      "value_as_printed": "10",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 M",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaflon-500-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaflon_500_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaflon-500-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaflon-500-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "cold_compressibility",
+      "label_as_extracted": "Kaltstauchwertε / cold compressibility ",
+      "value": 40.0,
+      "unit": "%",
+      "value_as_printed": "40",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaflon-500-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaflon_500_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaflon-500-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaflon-500-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "cold_recovery",
+      "label_as_extracted": "Kaltrückverformungswertε / cold recovery ",
+      "value": 3.0,
+      "unit": "%",
+      "value_as_printed": "3",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaflon-500-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaflon_500_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaflon-500-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaflon-500-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "hot_creep",
+      "label_as_extracted": "Warmsetzwertε / hot creep ",
+      "value": 15.0,
+      "unit": "%",
+      "value_as_printed": "15",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 150,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaflon-500-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaflon_500_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaflon-500-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaflon-500-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "hot_recovery",
+      "label_as_extracted": "Warmrückverformungswertε / hot recovery ",
+      "value": 2.0,
+      "unit": "%",
+      "value_as_printed": "2",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 150,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaflon-500-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaflon_500_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaflon-500-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaflon-500-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "specific_leakage_rate",
+      "label_as_extracted": "Spezifische Leckagerate / specific leakage rate DIN 3535-6 ",
+      "value": 0.015,
+      "unit": "mg/m/s",
+      "value_as_printed": "< 0,015",
+      "qualifier": "less_than_as_printed",
+      "test_method_as_printed": "DIN 3535-6",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaflon-500-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaflon_500_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaflon-500-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaflon-500-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "tensile_strength",
+      "label_as_extracted": "Zugfestigkeit / tensile strength DIN 52910 ",
+      "value": 26.0,
+      "unit": "N/mm²",
+      "value_as_printed": "26",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52910",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaflon-500-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaflon_500_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaflon-500-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaflon-500-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    }
+  ],
+  "physical_properties_raw": "Dicke / thickness [mm] 2,00\nDichte / density DIN 28090-2 [g/cm³] 0,90\nDruckstandfestigkeit / residual stress 150°C DIN 52913 [N/mm²] 18\nZusammendrückung / compressibility [%] 50\nASTM F 36 M\nRückfederung / recovery [%] 10\nKaltstauchwertε / cold compressibility [%] 40\nKSW\nKaltrückverformungswertε / cold recovery [%] 3\nKRW\nDIN 28090-2\nWarmsetzwertε / hot creep [%] 15\nWSW/150\nWarmrückverformungswertε / hot recovery [%] 2\nWRW/150\nSpezifische Leckagerate / specific leakage rate DIN 3535-6 [mg/m/s] < 0,015\nZugfestigkeit / tensile strength DIN 52910 [N/mm²] 26",
+  "certification_labels": [
+    {
+      "label": "BAM",
+      "status": "manufacturer_tds_claim",
+      "scope": "novaflon 500",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "title": "Technical Data Sheet novaflon® 500",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2021-11-26",
+          "number": "01628",
+          "version": 4
+        },
+        "sha256": "1d68d51fe6f55babc26fade655bf20d46823691017680a212192ab950ee770f2"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "Blow-out VDI 2200",
+      "status": "manufacturer_tds_claim",
+      "scope": "novaflon 500",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "title": "Technical Data Sheet novaflon® 500",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2021-11-26",
+          "number": "01628",
+          "version": 4
+        },
+        "sha256": "1d68d51fe6f55babc26fade655bf20d46823691017680a212192ab950ee770f2"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "EG 1935/2004",
+      "status": "manufacturer_tds_claim",
+      "scope": "novaflon 500",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "title": "Technical Data Sheet novaflon® 500",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2021-11-26",
+          "number": "01628",
+          "version": 4
+        },
+        "sha256": "1d68d51fe6f55babc26fade655bf20d46823691017680a212192ab950ee770f2"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "FDA",
+      "status": "manufacturer_tds_claim",
+      "scope": "novaflon 500",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "title": "Technical Data Sheet novaflon® 500",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2021-11-26",
+          "number": "01628",
+          "version": 4
+        },
+        "sha256": "1d68d51fe6f55babc26fade655bf20d46823691017680a212192ab950ee770f2"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "DNV GL",
+      "status": "manufacturer_tds_claim",
+      "scope": "novaflon 500",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "title": "Technical Data Sheet novaflon® 500",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2021-11-26",
+          "number": "01628",
+          "version": 4
+        },
+        "sha256": "1d68d51fe6f55babc26fade655bf20d46823691017680a212192ab950ee770f2"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "TA Luft",
+      "status": "manufacturer_tds_claim",
+      "scope": "novaflon 500",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "title": "Technical Data Sheet novaflon® 500",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2021-11-26",
+          "number": "01628",
+          "version": 4
+        },
+        "sha256": "1d68d51fe6f55babc26fade655bf20d46823691017680a212192ab950ee770f2"
+      },
+      "verified_certificate": false
+    }
+  ],
+  "parameter_provenance": {
+    "composition": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novaflon® 500",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2021-11-26",
+        "number": "01628",
+        "version": 4
+      },
+      "sha256": "1d68d51fe6f55babc26fade655bf20d46823691017680a212192ab950ee770f2"
+    },
+    "dimensions": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novaflon® 500",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2021-11-26",
+        "number": "01628",
+        "version": 4
+      },
+      "sha256": "1d68d51fe6f55babc26fade655bf20d46823691017680a212192ab950ee770f2"
+    },
+    "properties": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novaflon® 500",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2021-11-26",
+        "number": "01628",
+        "version": 4
+      },
+      "sha256": "1d68d51fe6f55babc26fade655bf20d46823691017680a212192ab950ee770f2"
+    },
+    "certification_labels": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novaflon® 500",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2021-11-26",
+        "number": "01628",
+        "version": 4
+      },
+      "sha256": "1d68d51fe6f55babc26fade655bf20d46823691017680a212192ab950ee770f2"
+    },
+    "limits.temperature_min_c": {
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaflon",
+      "title": "Frenzelit novaflon",
+      "pdf_page": null,
+      "revision": null
+    },
+    "limits.temperature_max_c": {
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaflon",
+      "title": "Frenzelit novaflon",
+      "pdf_page": null,
+      "revision": null
+    },
+    "limits.pressure_max_bar": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/Brochure_novaflon_en.pdf",
+      "title": "Brochure novaflon®",
+      "pdf_page": 3,
+      "revision": null,
+      "sha256": "8004d99cfcb91baa8e03ebd28af5526546a0e63002f5692b600235d30afd0334"
+    }
+  },
+  "notes": [
+    "Thông số vật lý là giá trị điển hình của mẫu theo TDS, không phải giới hạn áp suất trong đường ống.",
+    "Chưa nội suy hoặc số hóa biểu đồ áp suất–nhiệt độ từ brochure; cần dữ liệu ứng dụng tương ứng hoặc novaDISC.",
+    "Khoảng pH hoặc mô tả kháng hóa chất chung không thay cho rating của từng môi chất/nồng độ/nhiệt độ."
+  ],
+  "variants": [],
+  "source_conflicts": [],
+  "native_grade_aliases": [],
+  "pt_charts": [
+    {
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/Brochure_novaflon_en.pdf",
+      "pdf_page": 5,
+      "digitized": false,
+      "conditions": "2.0 mm thickness, raised-face/smooth flanges; cautious estimates rather than specific operational limits, as stated by manufacturer.",
+      "points": null
+    }
+  ],
+  "brand_display": "Frenzelit",
+  "manufacturer": "Frenzelit GmbH",
+  "model_code": "novaflon 500",
+  "model_key": "novaflon 500",
+  "legacy_id": "f-novaflon-500",
+  "aliases": [
+    "novaflon 500",
+    "Frenzelit novaflon 500"
+  ],
+  "import_scope": "cuttable_gasket_sheet",
+  "identity_basis": "individual_manufacturer_tds_in_archived_research",
+  "current_status_verified": false,
+  "engineering_review_required": true,
+  "product_images": [
+    {
+      "id": "frenzelit-image-016",
+      "file": "assets/products/frenzelit-016.jpg",
+      "product_ids": [
+        "frenzelit-novaflon-500"
+      ],
+      "scope": "exact_named_product",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "brochure-novaflon-en",
+        "pdf_page": 3,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/Brochure_novaflon_en.pdf",
+        "pdf_file": "source/pdf/Brochure_novaflon_en.pdf",
+        "page_text": "source-pages/brochure-novaflon-en-p003.md",
+        "page_image": "assets/pages/brochure-novaflon-en-p003.jpg"
+      },
+      "bbox_page_fraction": [
+        0.06,
+        0.7130000000000001,
+        0.27,
+        0.8580000000000001
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    }
+  ],
+  "raw_properties": [
+    {
+      "raw": "Dicke / thickness [mm] 2,00",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Dichte / density DIN 28090-2 [g/cm³] 0,90",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Druckstandfestigkeit / residual stress 150°C DIN 52913 [N/mm²] 18",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Zusammendrückung / compressibility [%] 50",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "ASTM F 36 M",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Rückfederung / recovery [%] 10",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Kaltstauchwertε / cold compressibility [%] 40",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Kaltrückverformungswertε / cold recovery [%] 3",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "DIN 28090-2",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Warmsetzwertε / hot creep [%] 15",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Warmrückverformungswertε / hot recovery [%] 2",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Spezifische Leckagerate / specific leakage rate DIN 3535-6 [mg/m/s] < 0,015",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Zugfestigkeit / tensile strength DIN 52910 [N/mm²] 26",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    }
+  ],
+  "quality": {
+    "automatic_acceptance_enabled": false,
+    "missing_fields": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "novaflon-500-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+      "pdf_file": "source/pdf/novaflon_500_TDB-TDS_de-en.pdf",
+      "page_text": "source-pages/novaflon-500-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novaflon-500-tdb-tds-de-en-p001.jpg"
+    },
+    "composition": {
+      "source_id": "novaflon-500-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+      "pdf_file": "source/pdf/novaflon_500_TDB-TDS_de-en.pdf",
+      "page_text": "source-pages/novaflon-500-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novaflon-500-tdb-tds-de-en-p001.jpg"
+    }
+  },
+  "tds_file": "source/pdf/novaflon_500_TDB-TDS_de-en.pdf",
+  "tds_source_ref": {
+    "source_id": "novaflon-500-tdb-tds-de-en",
+    "pdf_page": 1,
+    "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+    "pdf_file": "source/pdf/novaflon_500_TDB-TDS_de-en.pdf",
+    "page_text": "source-pages/novaflon-500-tdb-tds-de-en-p001.md",
+    "page_image": "assets/pages/novaflon-500-tdb-tds-de-en-p001.jpg"
+  },
+  "source_refs": [
+    {
+      "source_url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaflon",
+      "pdf_page": null,
+      "status": "archived_web_page_or_linked_document_not_downloaded"
+    },
+    {
+      "source_id": "novaflon-500-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+      "pdf_file": "source/pdf/novaflon_500_TDB-TDS_de-en.pdf",
+      "page_text": "source-pages/novaflon-500-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novaflon-500-tdb-tds-de-en-p001.jpg"
+    },
+    {
+      "source_id": "brochure-novaflon-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/Brochure_novaflon_en.pdf",
+      "pdf_file": "source/pdf/Brochure_novaflon_en.pdf",
+      "page_text": "source-pages/brochure-novaflon-en-p001.md",
+      "page_image": "assets/pages/brochure-novaflon-en-p001.jpg"
+    }
+  ],
+  "standards_claims": [
+    {
+      "label": "BAM",
+      "status": "manufacturer_tds_claim",
+      "scope": "novaflon 500",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "title": "Technical Data Sheet novaflon® 500",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2021-11-26",
+          "number": "01628",
+          "version": 4
+        },
+        "sha256": "1d68d51fe6f55babc26fade655bf20d46823691017680a212192ab950ee770f2"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novaflon-500-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaflon_500_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaflon-500-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaflon-500-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "Blow-out VDI 2200",
+      "status": "manufacturer_tds_claim",
+      "scope": "novaflon 500",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "title": "Technical Data Sheet novaflon® 500",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2021-11-26",
+          "number": "01628",
+          "version": 4
+        },
+        "sha256": "1d68d51fe6f55babc26fade655bf20d46823691017680a212192ab950ee770f2"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novaflon-500-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaflon_500_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaflon-500-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaflon-500-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "EG 1935/2004",
+      "status": "manufacturer_tds_claim",
+      "scope": "novaflon 500",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "title": "Technical Data Sheet novaflon® 500",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2021-11-26",
+          "number": "01628",
+          "version": 4
+        },
+        "sha256": "1d68d51fe6f55babc26fade655bf20d46823691017680a212192ab950ee770f2"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novaflon-500-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaflon_500_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaflon-500-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaflon-500-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "FDA",
+      "status": "manufacturer_tds_claim",
+      "scope": "novaflon 500",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "title": "Technical Data Sheet novaflon® 500",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2021-11-26",
+          "number": "01628",
+          "version": 4
+        },
+        "sha256": "1d68d51fe6f55babc26fade655bf20d46823691017680a212192ab950ee770f2"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novaflon-500-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaflon_500_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaflon-500-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaflon-500-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "DNV GL",
+      "status": "manufacturer_tds_claim",
+      "scope": "novaflon 500",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "title": "Technical Data Sheet novaflon® 500",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2021-11-26",
+          "number": "01628",
+          "version": 4
+        },
+        "sha256": "1d68d51fe6f55babc26fade655bf20d46823691017680a212192ab950ee770f2"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novaflon-500-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaflon_500_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaflon-500-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaflon-500-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "TA Luft",
+      "status": "manufacturer_tds_claim",
+      "scope": "novaflon 500",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "title": "Technical Data Sheet novaflon® 500",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2021-11-26",
+          "number": "01628",
+          "version": 4
+        },
+        "sha256": "1d68d51fe6f55babc26fade655bf20d46823691017680a212192ab950ee770f2"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novaflon-500-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/500/novaflon_500_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaflon_500_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaflon-500-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaflon-500-tdb-tds-de-en-p001.jpg"
+      }
+    }
+  ],
+  "color_as_printed": "weiß / white",
+  "composition_source_text": "Dichtungsmaterial auf Basis von reinem, multi-direktional expandiertem PTFE.\nGasket material made of 100 % multi-directional expanded PTFE.",
+  "tds_sample_thicknesses_mm": [
+    2.0
+  ],
+  "pt_envelope": {
+    "status": "native_medium_specific_numeric_profiles_available",
+    "native_grade_id": 7,
+    "profile_ids": [
+      "p_eb98b1b63314f6cb",
+      "p_25a989d7450cac68",
+      "p_2b9245b2e691e87a",
+      "p_84ace22043f5b0e4",
+      "p_9778fcccac77ae34",
+      "p_09ffec90ec63562a"
+    ],
+    "profiles_file": "pt-curves.json",
+    "media_file": "chemical-compatibility.json",
+    "brochure_charts": [
+      {
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/Brochure_novaflon_en.pdf",
+        "pdf_page": 5,
+        "digitized": false,
+        "conditions": "2.0 mm thickness, raised-face/smooth flanges; cautious estimates rather than specific operational limits, as stated by manufacturer.",
+        "points": null,
+        "source_ref": {
+          "source_id": "brochure-novaflon-en",
+          "pdf_page": 5,
+          "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/Brochure_novaflon_en.pdf",
+          "pdf_file": "source/pdf/Brochure_novaflon_en.pdf",
+          "page_text": "source-pages/brochure-novaflon-en-p005.md",
+          "page_image": "assets/pages/brochure-novaflon-en-p005.jpg"
+        }
+      }
+    ],
+    "single_universal_curve": null,
+    "notes": [
+      "Native numeric points are separate from brochure chart images. No pixel-based digitization is claimed."
+    ]
+  },
+  "chemical_compatibility": {
+    "matrix_file": "chemical-compatibility.json",
+    "rating_system": "native_medium_specific_pt_profiles_not_ABC",
+    "native_grade_id": 7,
+    "notes": [
+      "No profile for an unreturned grade/medium is not a fabricated chemical incompatibility rating."
+    ]
+  },
+  "supply_form_scope": "sheet_only",
+  "ready_made_gasket": false
+}

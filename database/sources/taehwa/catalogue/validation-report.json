@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "counts": {
+    "product_records": 63,
+    "indexed_product_records": 62,
+    "additional_explicit_codes_with_conflict": 1,
+    "raw_table_regions": 106,
+    "source_pages": 56,
+    "embedded_raster_assets": 1786,
+    "verified_product_images": 45,
+    "products_with_photo": 54,
+    "chemical_media_rows": 126,
+    "chemical_rating_cells": 881,
+    "normalized_product_properties": 90,
+    "normalized_design_criteria": 46
+  },
+  "source_references_checked": 770,
+  "pressure_conversions_checked": 36,
+  "chemical_rating_cells_independently_matched_to_source_text": 881,
+  "chemical_ratings_matched_to_nonempty_raw_table_cells": 819,
+  "checks": [
+    "62 unique index codes fully accounted for; 1 additional detailed code retained as unresolved W/M conflict",
+    "Original PDF hash matches; all manifest file hashes/lengths verified",
+    "56 source texts/page images, 106 raw table regions, 1786 raster objects and 45 assigned product images verified",
+    "All JSON parses and per-product files match master; source, image and table links resolve",
+    "881 chemical ratings independently agree with source text; single DIOXANE blank remains null",
+    "All short-term peaks kept separate from continuous/normal limits; no numeric p-T points generated",
+    "TH4029 variant pressures, TH5009 application pressures, TH5012 static scope and TH4000W/M conflict retained",
+    "m/y design stresses and component ratings remain separate from fluid pressure",
+    "Historical revision preserved; certificate validity and current availability not inferred; automatic acceptance disabled"
+  ],
+  "limitations": [
+    "Partial engineering normalization; remaining details are in source text/tables/page images.",
+    "Korean and some English glyphs lack Unicode mapping; CID markers retained, no OCR or full Korean translation claimed.",
+    "p-T charts preserved as images, not digitized curves.",
+    "TH4000W versus TH4000M equivalence is unconfirmed.",
+    "Catalogue revision is May 2018; current specifications/certificates were not independently checked.",
+    "Chemical chart has no complete temperature/concentration conditions and preserves source spelling/formula errors.",
+    "Product images include family/variant representations; many raw embedded assets are image fragments."
+  ]
+}

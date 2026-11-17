@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "completedAt": "2026-11-17",
+  "scope": "workspace layout and path migration",
+  "preMove": {
+    "files": 6915,
+    "bytes": 411596832,
+    "htmlFiles": 1,
+    "htmlSha256": "72337D5D3FAC1758DE3355219122BF53A86F0EA436B8965DE4C81CAEE7FE4C8F"
+  },
+  "postMoveExcludingThisReport": {
+    "files": 6919,
+    "bytes": 411620914,
+    "htmlFiles": 1,
+    "htmlSha256": "D65F3DD760C74DDA34758052DCB96C3B5277FDE8E0F2BBBF633E23C4B5B4D327"
+  },
+  "moves": {
+    "topLevelItemsMoved": 27,
+    "filesDeleted": 0,
+    "approvedRootEntries": [
+      "AGENTS.md",
+      "Material-Finder.html",
+      "app",
+      "database",
+      "docs",
+      "tools"
+    ]
+  },
+  "pathMigration": {
+    "liveFilesUpdated": [
+      "app/materials-data.json",
+      "app/materials-data.js",
+      "Material-Finder.html"
+    ],
+    "reason": "Relocated source references must resolve after moving catalogue packages under database/sources."
+  },
+  "verification": {
+    "databaseJsonFilesParsed": 2972,
+    "databaseJsonErrors": 0,
+    "foundationTests": 5,
+    "layoutTests": 6,
+    "frenzelitProductsReadable": 22,
+    "jeilProductsReadable": 152
+  }
+}
+

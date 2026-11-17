@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "custom-gasket-service",
+  "legacyId": "custom_gasket_service",
+  "groupId": "sealing",
+  "label": "Gia công gioăng phớt theo yêu cầu",
+  "migrationStatus": "pending"
+}
+

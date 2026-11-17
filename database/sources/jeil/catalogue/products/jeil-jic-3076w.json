@@ -1,0 +1,235 @@
+{
+  "id": "jeil-jic-3076w",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 3076W",
+  "model_key": "3076W",
+  "title": "JEIL JIC 3076W — PTFE Fiber Packing with White Lubricant",
+  "name_en": "PTFE Fiber Packing with White Lubricant",
+  "aliases": [
+    "JIC 3076W",
+    "JIC3076W",
+    "JEIL 3076W",
+    "JIC 3076-W"
+  ],
+  "is_series": false,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "gland_packing",
+  "import_scope": "separate_product_type",
+  "composition": "PTFE yarn with special white heat-resistant lubricant",
+  "features_en": "JIC 3076W\n충진제입 테프론 섬유 패킹\nPTFE yarns are impregnated with special white and heat resistant\nlubricant, are braided into square section. Excellent thermal conductive and\nlow frictional co-efficient packing with no damage to shaft. Suitable for a pH 0 ~ 14\nshaft seal for rotary pumps & equipments for food and medicine industries.\nMax. Temp.(°C) 260 (500°F)\n",
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": 260,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": 1.96133,
+    "pressure_max_bar": 19.6133,
+    "pressure_as_printed": "20 kgf/cm2",
+    "basis": "maximum_service_as_printed",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": null,
+    "simultaneous_tp_verified": false
+  },
+  "properties": [
+    {
+      "name": "pH_range",
+      "value": [
+        0,
+        14
+      ],
+      "unit": null,
+      "qualifier": "catalogue_range_not_universal_chemical_approval",
+      "test_method_as_printed": null,
+      "conditions": {},
+      "value_as_printed": "[0, 14]",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 47,
+        "printed_page": 49,
+        "section": null,
+        "page_text": "source-pages/page-047.md",
+        "page_image": "assets/pages/page-047.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    },
+    {
+      "name": "shaft_speed_max",
+      "value": 16,
+      "unit": "m/s",
+      "qualifier": "maximum_as_printed_not_joint_pv_envelope",
+      "test_method_as_printed": null,
+      "conditions": {},
+      "value_as_printed": "16",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 47,
+        "printed_page": 49,
+        "section": null,
+        "page_text": "source-pages/page-047.md",
+        "page_image": "assets/pages/page-047.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    }
+  ],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": null,
+    "rating_column": null,
+    "scope": "not_assigned",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "notes": []
+  },
+  "standards_claims": [],
+  "application_guidance": [],
+  "notes": [
+    "Contents uses 3076-W; detail/summary use 3076W. Kept as one product with spelling alias."
+  ],
+  "source_pages_pdf": [
+    47,
+    51
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 47,
+      "printed_page": 49,
+      "section": null,
+      "page_text": "source-pages/page-047.md",
+      "page_image": "assets/pages/page-047.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 51,
+      "printed_page": 53,
+      "section": null,
+      "page_text": "source-pages/page-051.md",
+      "page_image": "assets/pages/page-051.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p051-t01",
+    "jeil-p051-t02"
+  ],
+  "source_page_images": [
+    "assets/pages/page-047.jpg",
+    "assets/pages/page-051.jpg"
+  ],
+  "product_images": [
+    {
+      "id": "jeil-image-039",
+      "file": "assets/products/jeil-p047-039.jpg",
+      "product_keys": [
+        "3076W"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.11004669316819457,
+        0.39823773877068835,
+        0.30347569641628436,
+        0.5251319607377094
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 47,
+        "printed_page": 49,
+        "section": null,
+        "page_text": "source-pages/page-047.md",
+        "page_image": "assets/pages/page-047.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X256"
+    }
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 47,
+      "printed_page": 49,
+      "section": null,
+      "page_text": "source-pages/page-047.md",
+      "page_image": "assets/pages/page-047.jpg"
+    },
+    "fields": {
+      "limits": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 47,
+          "printed_page": 49,
+          "section": "Application / service limits",
+          "page_text": "source-pages/page-047.md",
+          "page_image": "assets/pages/page-047.jpg"
+        }
+      ],
+      "application_flags_as_printed": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 51,
+          "printed_page": 53,
+          "section": "Properties",
+          "page_text": "source-pages/page-051.md",
+          "page_image": "assets/pages/page-051.jpg"
+        }
+      ],
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 47,
+          "printed_page": 49,
+          "section": "Product description",
+          "page_text": "source-pages/page-047.md",
+          "page_image": "assets/pages/page-047.jpg"
+        }
+      ],
+      "features_en": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 47,
+          "printed_page": 49,
+          "section": "Product text; raw excerpt can interleave limits",
+          "page_text": "source-pages/page-047.md",
+          "page_image": "assets/pages/page-047.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "applications_en",
+      "color"
+    ]
+  },
+  "engineering_review_required": true,
+  "application_flags_as_printed": {
+    "valves": "O",
+    "centrifugal_pumps": "O",
+    "pistons": "O",
+    "chemicals": "O"
+  },
+  "description_excerpt_as_extracted": "JIC 3076W\n충진제입 테프론 섬유 패킹\nPTFE yarns are impregnated with special white and heat resistant\nlubricant, are braided into square section. Excellent thermal conductive and\nlow frictional co-efficient packing with no damage to shaft. Suitable for a pH 0 ~ 14\nshaft seal for rotary pumps & equipments for food and medicine industries.\nMax. Temp.(°C) 260 (500°F)\n--\n백색충진제와 윤활유를 함유한 테프론 섬유를 단면각형으로 편조한 패킹. 열팽창, 열 Max. Pressure 20kgf /cm2\n전도, 내화학약품성이 뛰어나며 패킹에 의한 축마모가 거의 없어 순수 테프론 그랜드 Shaft speed V-16m/s\n패킹보다 고주속에서 사용가능.\nHatch Cover Packing\nHatch Cover Packing\n",
+  "known_issue_indices": [
+    13,
+    14
+  ]
+}

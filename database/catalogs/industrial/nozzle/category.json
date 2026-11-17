@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "nozzle",
+  "legacyId": "nozzle",
+  "groupId": "industrial",
+  "label": "Béc phun công nghiệp (Nozzle)",
+  "migrationStatus": "pending"
+}
+

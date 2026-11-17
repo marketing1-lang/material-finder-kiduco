@@ -1,0 +1,17 @@
+{
+  "completed": 1195,
+  "mediaCount": 1196,
+  "errors": [],
+  "stopped": false,
+  "parameters": {
+    "getQualitaeten": "true",
+    "lang": "en",
+    "langgrp": "4",
+    "taluft": "false",
+    "tempmin": "0",
+    "tempmax": "0",
+    "ea": "false",
+    "grades": "true"
+  },
+  "endpoint": "https://www.novadisc.de/dichtungsqualitaet-auslegung?tx_novadisc_selector%5Baction%5D=getQualitaeten&tx_novadisc_selector%5Bcontroller%5D=Dichtungsqualitaet&tx_novadisc_selector%5Bformat%5D=json&type=456&cHash=5f67ec4451d4bf6a8891a165a419495d"
+}

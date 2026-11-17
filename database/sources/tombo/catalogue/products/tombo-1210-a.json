@@ -1,0 +1,195 @@
+{
+  "id": "tombo-1210-a",
+  "brand": "TOMBO",
+  "manufacturer": "NICHIAS Corporation",
+  "model_code": "1210-A",
+  "name_en": "GRASEAL™ gasket MI-A",
+  "title": "TOMBO 1210-A - GRASEAL™ gasket MI-A",
+  "is_series": false,
+  "identity_basis": "explicit_detailed_page",
+  "aliases": [
+    "1210-A",
+    "TOMBO 1210-A",
+    "GRASEAL™ gasket MI-A"
+  ],
+  "category": "graphite_gasket",
+  "family": "GRASEAL / CMGC",
+  "product_type": "reinforced_or_unreinforced_graphite_gasket",
+  "import_scope": "gasket_material",
+  "composition": "Expanded graphite sheet reinforced with 316 stainless steel with standing edges, 0.1 mm",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "basis": "not_normalized",
+    "simultaneous_tp_verified": false,
+    "conditional_limits": [
+      {
+        "condition": "Oxidizing atmosphere",
+        "temperature_min_c": -240,
+        "temperature_max_c": 400,
+        "pressure_max_mpa": 5.2,
+        "pressure_max_bar": 52.0,
+        "simultaneous_tp_verified": false,
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 33,
+          "printed_page": 32,
+          "section": null,
+          "table_id": null,
+          "page_text": "source-pages/page-033.md",
+          "page_image": "assets/pages/page-033.jpg"
+        }
+      },
+      {
+        "condition": "Non-oxidizing atmosphere",
+        "temperature_min_c": -240,
+        "temperature_max_c": 800,
+        "pressure_max_mpa": 5.2,
+        "pressure_max_bar": 52.0,
+        "simultaneous_tp_verified": false,
+        "source_ref": {
+          "source_id": "tombo-user-catalogue",
+          "pdf_page": 33,
+          "printed_page": 32,
+          "section": null,
+          "table_id": null,
+          "page_text": "source-pages/page-033.md",
+          "page_image": "assets/pages/page-033.jpg"
+        }
+      }
+    ],
+    "pressure_by_fluid": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": "Oxidizing acids (nitric, concentrated/hot sulfuric, chromic and mixed acids); oxidizing salts; halogen compounds; pure oxygen.",
+    "test_results": [],
+    "notes": [
+      "Also verify metal reinforcement compatibility with the fluid."
+    ],
+    "source_refs": [
+      {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 35,
+        "printed_page": 34,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-035.md",
+        "page_image": "assets/pages/page-035.jpg"
+      }
+    ]
+  },
+  "properties": [],
+  "design_criteria": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "variants": [],
+  "related_product_ids": [
+    "tombo-1210"
+  ],
+  "material_grade_ids": [],
+  "standards_claims": [],
+  "notes": [],
+  "source_pages_pdf": [
+    33,
+    35
+  ],
+  "source_refs": [
+    {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 33,
+      "printed_page": 32,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-033.md",
+      "page_image": "assets/pages/page-033.jpg"
+    },
+    {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 35,
+      "printed_page": 34,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-035.md",
+      "page_image": "assets/pages/page-035.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-033-table-01",
+    "pdf-035-table-01",
+    "pdf-035-table-02",
+    "pdf-035-table-03",
+    "pdf-035-table-04",
+    "pdf-035-table-05"
+  ],
+  "product_images": [
+    {
+      "image_id": "image-033-02",
+      "file": "assets/extracted/page-033-image-02.jpg",
+      "caption": "GRASEAL MI-A",
+      "scope": "identified_model",
+      "source_ref": {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 33,
+        "printed_page": 32,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-033.md",
+        "page_image": "assets/pages/page-033.jpg"
+      }
+    }
+  ],
+  "source_page_images": [
+    "assets/pages/page-033.jpg",
+    "assets/pages/page-035.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 33,
+      "printed_page": 32,
+      "section": "Explicit named product in detailed page",
+      "table_id": null,
+      "page_text": "source-pages/page-033.md",
+      "page_image": "assets/pages/page-033.jpg"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 33,
+        "printed_page": 32,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-033.md",
+        "page_image": "assets/pages/page-033.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "limits.temperature_min_c",
+      "limits.temperature_max_c",
+      "limits.pressure_max_mpa"
+    ]
+  },
+  "engineering_review_required": true
+}

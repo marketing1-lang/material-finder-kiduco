@@ -1,0 +1,168 @@
+{
+  "id": "taehwa-th4027",
+  "brand": "TAEHWA",
+  "brand_display": "TaeHwa Kalpa Seal",
+  "manufacturer": "TaeHwa Kalpa Seal Co., Ltd.",
+  "model_code": "TH4027",
+  "name_en": "PTFE Solid Gasket",
+  "title": "TaeHwa TH4027 - PTFE Solid Gasket",
+  "aliases": [
+    "TH4027",
+    "TH 4027",
+    "TaeHwa TH4027"
+  ],
+  "identity_basis": "catalogue_index",
+  "is_series": false,
+  "category": "ptfe_gasket",
+  "family": "PTFE",
+  "product_type": "ptfe_or_filled_ptfe_product",
+  "import_scope": "gasket_material",
+  "composition": "PTFE sheet cut gasket; carbon, glass or other filler possible for special service.",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": 100,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": 0.980665,
+    "pressure_max_bar": 9.80665,
+    "basis": "independent_explicit_catalogue_limits",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "simultaneous_tp_verified": false,
+    "source_refs": [
+      {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 18,
+        "printed_page": 18,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-18.md",
+        "page_image": "assets/pages/page-18.jpg"
+      }
+    ]
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_column": "TH4027",
+    "rating_scope": "exact_column_model",
+    "matrix_file": "chemical-compatibility.json",
+    "notes": [],
+    "source_refs": [
+      {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg"
+      },
+      {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg"
+      },
+      {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg"
+      }
+    ]
+  },
+  "application_guidance": [],
+  "standards_claims": [],
+  "notes": [],
+  "product_images": [
+    {
+      "image_id": "photo-18-13",
+      "file": "assets/products/photo-18-13.jpg",
+      "caption": "TH4027 PTFE cut gaskets",
+      "scope": "identified_model",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 18,
+        "printed_page": 18,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-18.md",
+        "page_image": "assets/pages/page-18.jpg"
+      }
+    }
+  ],
+  "source_pages_pdf": [
+    18
+  ],
+  "source_refs": [
+    {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 18,
+      "printed_page": 18,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-18.md",
+      "page_image": "assets/pages/page-18.jpg"
+    }
+  ],
+  "source_table_ids": [],
+  "source_page_images": [
+    "assets/pages/page-18.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 4,
+      "printed_page": 4,
+      "section": "Product index",
+      "table_id": null,
+      "page_text": "source-pages/page-04.md",
+      "page_image": "assets/pages/page-04.jpg"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 18,
+        "printed_page": 18,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-18.md",
+        "page_image": "assets/pages/page-18.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "limits.temperature_min_c"
+    ]
+  },
+  "engineering_review_required": true
+}

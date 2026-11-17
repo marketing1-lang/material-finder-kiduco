@@ -1,0 +1,131 @@
+{
+  "id": "valqua-550-zr",
+  "brand": "VALQUA",
+  "manufacturer_as_printed": "NIPPON VALQUA INDUSTRIES",
+  "model_code": "550-ZR",
+  "variant_key": null,
+  "is_series": false,
+  "catalogue_code_raw": "550-ZR",
+  "name_en": "Circle Shaped Metallic Gasket (Circle cross section)",
+  "title": "VALQUA 550-ZR",
+  "aliases": [
+    "550-ZR",
+    "Circle Shaped Metallic Gasket (Circle cross section)"
+  ],
+  "category": "metallic_gasket",
+  "family": "Ring Joint Gasket",
+  "product_type": "ring_joint_gasket",
+  "import_scope": "separate_product_type",
+  "composition": "Metal material selected according to application and mating flange",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_system": null,
+    "notes": []
+  },
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "pressure_reference": "not_stated",
+    "basis": "not_normalized",
+    "simultaneous_tp_verified": false,
+    "pressure_by_fluid": [],
+    "conditional_limits": [],
+    "source_refs": []
+  },
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [],
+  "certifications": [],
+  "claims": [],
+  "notes": [
+    "Cần chọn kim loại, độ cứng và chuẩn mặt bích/rãnh; xem PDF 40–41. Không suy ra áp suất chung từ tên RTJ."
+  ],
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en"
+    ],
+    "pt_status": "not_identified",
+    "requires_engineering_review": true
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 51,
+      "printed_page": 48,
+      "table_id": "pdf-51-table-01",
+      "section": null,
+      "page_text": "source-pages/page-51.md",
+      "page_image": "assets/pages/page-51.jpg",
+      "row_1_based": 35,
+      "side": "left"
+    },
+    "fields": {}
+  },
+  "source_pages_printed": [
+    37,
+    38
+  ],
+  "source_pages_pdf": [
+    40,
+    41
+  ],
+  "source_refs": [
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 40,
+      "printed_page": 37,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-40.md",
+      "page_image": "assets/pages/page-40.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 41,
+      "printed_page": 38,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-41.md",
+      "page_image": "assets/pages/page-41.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-40-table-01",
+    "pdf-40-table-02",
+    "pdf-41-table-01",
+    "pdf-41-table-02",
+    "pdf-41-table-03",
+    "pdf-41-table-04",
+    "pdf-41-table-05",
+    "pdf-41-table-06",
+    "pdf-41-table-07"
+  ],
+  "product_images": [],
+  "source_page_images": [
+    "assets/pages/page-40.jpg",
+    "assets/pages/page-41.jpg"
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "source_raster_image_ids": [
+    "pdf-40-image-01"
+  ]
+}

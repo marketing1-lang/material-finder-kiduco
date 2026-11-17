@@ -1,0 +1,165 @@
+{
+  "id": "taehwa-th4024",
+  "brand": "TAEHWA",
+  "brand_display": "TaeHwa Kalpa Seal",
+  "manufacturer": "TaeHwa Kalpa Seal Co., Ltd.",
+  "model_code": "TH4024",
+  "name_en": "Flexible Graphite Crinkled Tape",
+  "title": "TaeHwa TH4024 - Flexible Graphite Crinkled Tape",
+  "aliases": [
+    "TH4024",
+    "TH 4024",
+    "TaeHwa TH4024"
+  ],
+  "identity_basis": "catalogue_index",
+  "is_series": false,
+  "category": "graphite_tape",
+  "family": "Graphite",
+  "product_type": "crinkled_graphite_sealing_tape",
+  "import_scope": "formed_seal",
+  "composition": "Corrugated flexible graphite tape; adhesive-backed version for flange sealing.",
+  "features_en": null,
+  "applications_en": "Pump/valve packing, small-diameter valves and large-diameter flange sealing.",
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "basis": "not_normalized",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "simultaneous_tp_verified": false,
+    "source_refs": []
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [
+      {
+        "thickness_mm": 0.4,
+        "width_mm": [
+          6.4,
+          12.7,
+          19.1,
+          25.4
+        ],
+        "length_m": 15
+      }
+    ],
+    "source_refs": [
+      {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 17,
+        "printed_page": 17,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-17.md",
+        "page_image": "assets/pages/page-17.jpg"
+      }
+    ]
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_column": null,
+    "rating_scope": null,
+    "matrix_file": "chemical-compatibility.json",
+    "notes": [],
+    "source_refs": []
+  },
+  "application_guidance": [],
+  "standards_claims": [],
+  "notes": [],
+  "product_images": [
+    {
+      "image_id": "photo-17-10",
+      "file": "assets/products/photo-17-10.jpg",
+      "caption": "TH4024 graphite tape",
+      "scope": "identified_model",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 17,
+        "printed_page": 17,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-17.md",
+        "page_image": "assets/pages/page-17.jpg"
+      }
+    }
+  ],
+  "source_pages_pdf": [
+    17
+  ],
+  "source_refs": [
+    {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 17,
+      "printed_page": 17,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-17.md",
+      "page_image": "assets/pages/page-17.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-17-table-01",
+    "pdf-17-table-02",
+    "pdf-17-table-03"
+  ],
+  "source_page_images": [
+    "assets/pages/page-17.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 4,
+      "printed_page": 4,
+      "section": "Product index",
+      "table_id": null,
+      "page_text": "source-pages/page-04.md",
+      "page_image": "assets/pages/page-04.jpg"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 17,
+        "printed_page": 17,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-17.md",
+        "page_image": "assets/pages/page-17.jpg"
+      },
+      "applications_en": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 17,
+        "printed_page": 17,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-17.md",
+        "page_image": "assets/pages/page-17.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "color",
+      "limits.temperature_min_c",
+      "limits.temperature_max_c",
+      "limits.pressure_max_mpa"
+    ]
+  },
+  "engineering_review_required": true
+}

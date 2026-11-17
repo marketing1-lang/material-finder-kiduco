@@ -1,0 +1,333 @@
+{
+  "validated_on": "2026-10-28",
+  "status": "passed_with_documented_collection_gap_and_source_limitations",
+  "counts": {
+    "product_records": 25,
+    "families": 7,
+    "source_pdfs": 36,
+    "source_pdf_pages": 100,
+    "raw_table_regions": 283,
+    "normalized_property_cells": 937,
+    "chemical_media": 1196,
+    "media_with_saved_response": 1195,
+    "pending_medium_responses": 1,
+    "native_grade_records": 25,
+    "native_pt_profiles": 149,
+    "native_grade_medium_links": 26552,
+    "documented_products_mapped_to_novadisc": 21,
+    "mapped_product_images": 18,
+    "records_with_image": 23
+  },
+  "checks": [
+    {
+      "check": "25 unique documented materials across7 families",
+      "passed": true
+    },
+    {
+      "check": "Catalogue includes21 native mappings and4 deliberately unmapped products",
+      "passed": true
+    },
+    {
+      "check": "All25 individual product files match catalogue",
+      "passed": true
+    },
+    {
+      "check": "No automatic acceptance or joint scalar T/P envelope enabled",
+      "passed": true
+    },
+    {
+      "check": "1196 source media with one documented missing response",
+      "passed": true
+    },
+    {
+      "check": "Missing ammonium carbamide not filled by inferred profiles",
+      "passed": true
+    },
+    {
+      "check": "Fluorine engineering/no-data condition retained",
+      "passed": true
+    },
+    {
+      "check": "Oxygen BAM conditions retained",
+      "passed": true
+    },
+    {
+      "check": "Native query settings preserved",
+      "passed": true
+    },
+    {
+      "check": "All26552 grade-medium links and curve points match1195 saved responses",
+      "passed": true
+    },
+    {
+      "check": "149 native profiles preserved including zero padding",
+      "passed": true
+    },
+    {
+      "check": "Nonmonotonic profile not sorted or repaired",
+      "passed": true
+    },
+    {
+      "check": "Both known pmax/curve conflicts retained",
+      "passed": true
+    },
+    {
+      "check": "All brochure charts remain explicitly undigitized",
+      "passed": true
+    },
+    {
+      "check": "novapress880 residual stress retains four sample thickness columns",
+      "passed": true
+    },
+    {
+      "check": "novapress880 immersion thickness change retained with150C/5h conditions",
+      "passed": true
+    },
+    {
+      "check": "MREEL alternative density is not collapsed to a scalar",
+      "passed": true
+    },
+    {
+      "check": "XP oxidation kept as a separate condition",
+      "passed": true
+    },
+    {
+      "check": "Novamica scientific notation retained accurately",
+      "passed": true
+    },
+    {
+      "check": "Conflicting novatec reference temperatures retain both source claims",
+      "passed": true
+    },
+    {
+      "check": "All structured local source/image/page links resolve",
+      "passed": true
+    },
+    {
+      "check": "36 PDF files match recorded SHA256 and research originals",
+      "passed": true
+    },
+    {
+      "check": "100 source pages each have image and text",
+      "passed": true
+    },
+    {
+      "check": "18 mapped images decode; shared-image scope explicit",
+      "passed": true
+    },
+    {
+      "check": "No replacement-character damage in medium identities/formulas",
+      "passed": true
+    }
+  ],
+  "native_response_reconciliation": {
+    "response_files_compared": 1195,
+    "grade_medium_links_compared": 26552,
+    "points_and_metadata": "exact_match"
+  },
+  "visual_review": {
+    "brochure_layout_contact_sheets": 6,
+    "product_images": 18,
+    "full_tds_tables": [
+      "novapress880",
+      "novatecPREMIUM XP",
+      "novamica200"
+    ],
+    "scope": "Selected TDS fields and mapped brochure images; no claim every raw table cell or certificate has been independently verified."
+  },
+  "known_issues": [
+    {
+      "scope": "snapshot",
+      "issue": "Archived research from2026-10-15; no current product/certificate verification is claimed."
+    },
+    {
+      "scope": "collection_gap",
+      "medium_id": 68,
+      "issue": "Ammonium carbamide is in medium list; no saved grade response. Keep unknown, not unsuitable."
+    },
+    {
+      "scope": "native_data",
+      "issue": "25 native grades and25 documented products are different sets;21 products are mapped. Four source-only native grades remain reference records."
+    },
+    {
+      "scope": "native_curves",
+      "issue": "Nonmonotonic profile and pmax/curve-peak conflicts retained; see pt-curves.json and source/novadisc/frenzelit-chemistry-research.md."
+    },
+    {
+      "scope": "brochure_vs_selector",
+      "issue": "Brochure chart images are not digitized. Numeric profiles come directly from archived selector responses and have different source/query scope."
+    },
+    {
+      "scope": "certificates",
+      "issue": "TDS claims, planned approvals, web links and downloaded PDFs are separate. Certificate validity has not been verified."
+    },
+    {
+      "scope": "properties",
+      "issue": "TDS text parsing retains raw rows and thickness mapping status. Slash-separated alternatives and unresolved values stay null; test data is not a process-pressure rating."
+    },
+    {
+      "product_id": "frenzelit-novaone-blue",
+      "field": "certification_labels",
+      "affects_tmp": false,
+      "summary": "TDS 2025 ghi FDA, EG 1935/2004, TA Luft là coming soon; brochure và trang sản phẩm công bố các mục/chứng từ tương ứng.",
+      "claims": [
+        {
+          "value": "coming soon: FDA, EG 1935/2004, TA Luft",
+          "source": {
+            "url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+            "title": "Technical Data Sheet novaone® BLUE",
+            "pdf_page": 1,
+            "revision": {
+              "valid_from": "2025-11-11",
+              "number": "06291",
+              "version": 2
+            },
+            "sha256": "feba85eb0d0591927a19e1207ede3ad22ece2b29882c3fbd6ead9d23e2824983"
+          }
+        },
+        {
+          "value": "FDA, EG 1935/2004, TA Luft listed",
+          "source": {
+            "url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/Brochure_novaone_BLUE_EN.pdf",
+            "title": "Brochure novaone® BLUE",
+            "pdf_page": 3,
+            "revision": null,
+            "sha256": "a4fa04d751c27df34b86260aa93523a21d56c910382654a35eb4bb8ad5995571"
+          }
+        },
+        {
+          "value": "FDA and EU 1935/2004 document links",
+          "source": {
+            "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaone",
+            "title": "Frenzelit novaone",
+            "pdf_page": null,
+            "revision": null
+          }
+        }
+      ],
+      "resolution": "Chỉ ghi nhận tuyên bố và liên kết; chưa xác minh hiệu lực chứng nhận."
+    },
+    {
+      "product_id": "frenzelit-novatec-premium-xp",
+      "field": "temperature_max_c",
+      "affects_tmp": true,
+      "summary": "Trang hiện tại mô tả nhiệt độ tới khoảng 250 °C; brochure cũ mô tả tối đa 300 °C.",
+      "claims": [
+        {
+          "value_c": 250,
+          "qualification": "approximate application temperature",
+          "source": {
+            "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novatec",
+            "title": "Frenzelit novatec",
+            "pdf_page": null,
+            "revision": null
+          }
+        },
+        {
+          "value_c": 300,
+          "qualification": "brochure maximum",
+          "source": {
+            "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_brochure_en.pdf",
+            "title": "Brochure novatec® PREMIUM XP",
+            "pdf_page": 3,
+            "revision": null,
+            "sha256": "df4f82fa70a28d4a3d653e02aeef2366044f536bc6bc96c0474714da7b7ef702"
+          }
+        }
+      ],
+      "resolution": "Ưu tiên dữ liệu ứng dụng novaDISC theo đúng môi chất; không xác nhận kết hợp p/T từ hai trần độc lập."
+    },
+    {
+      "product_id": "frenzelit-novaphit-mst",
+      "field": "temperature_min_c",
+      "affects_tmp": true,
+      "summary": "Trang họ vật liệu hiện tại nêu -270 °C; brochure ghi khoảng -200 °C cho nhóm SSTC/TA-L/MST.",
+      "claims": [
+        {
+          "value_c": -270,
+          "qualification": "live family description",
+          "source": {
+            "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit",
+            "title": "Frenzelit novaphit",
+            "pdf_page": null,
+            "revision": null
+          }
+        },
+        {
+          "value_c": -200,
+          "qualification": "brochure named subgroup application range",
+          "source": {
+            "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/Brochure_novaphit_en.pdf",
+            "title": "Brochure novaphit®",
+            "pdf_page": 2,
+            "revision": null,
+            "sha256": "054dcf5492796f4035f79958668d34b76c6a64df7212e8717f2b542a9fd24cf9"
+          }
+        }
+      ],
+      "resolution": "Dữ liệu môi chất/nhiệt độ cụ thể trong novaDISC quyết định khi có; không tự kết luận phù hợp vùng lạnh sâu từ mô tả chung."
+    },
+    {
+      "product_id": "frenzelit-novaphit-sstc-ta-l",
+      "field": "temperature_min_c",
+      "affects_tmp": true,
+      "summary": "Trang họ vật liệu hiện tại nêu -270 °C; brochure ghi khoảng -200 °C cho nhóm SSTC/TA-L/MST.",
+      "claims": [
+        {
+          "value_c": -270,
+          "qualification": "live family description",
+          "source": {
+            "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit",
+            "title": "Frenzelit novaphit",
+            "pdf_page": null,
+            "revision": null
+          }
+        },
+        {
+          "value_c": -200,
+          "qualification": "brochure named subgroup application range",
+          "source": {
+            "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/Brochure_novaphit_en.pdf",
+            "title": "Brochure novaphit®",
+            "pdf_page": 2,
+            "revision": null,
+            "sha256": "054dcf5492796f4035f79958668d34b76c6a64df7212e8717f2b542a9fd24cf9"
+          }
+        }
+      ],
+      "resolution": "Dữ liệu môi chất/nhiệt độ cụ thể trong novaDISC quyết định khi có; không tự kết luận phù hợp vùng lạnh sâu từ mô tả chung."
+    },
+    {
+      "product_id": "frenzelit-novaphit-sstc",
+      "field": "temperature_min_c",
+      "affects_tmp": true,
+      "summary": "Trang họ vật liệu hiện tại nêu -270 °C; brochure ghi khoảng -200 °C cho nhóm SSTC/TA-L/MST.",
+      "claims": [
+        {
+          "value_c": -270,
+          "qualification": "live family description",
+          "source": {
+            "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit",
+            "title": "Frenzelit novaphit",
+            "pdf_page": null,
+            "revision": null
+          }
+        },
+        {
+          "value_c": -200,
+          "qualification": "brochure named subgroup application range",
+          "source": {
+            "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/Brochure_novaphit_en.pdf",
+            "title": "Brochure novaphit®",
+            "pdf_page": 2,
+            "revision": null,
+            "sha256": "054dcf5492796f4035f79958668d34b76c6a64df7212e8717f2b542a9fd24cf9"
+          }
+        }
+      ],
+      "resolution": "Dữ liệu môi chất/nhiệt độ cụ thể trong novaDISC quyết định khi có; không tự kết luận phù hợp vùng lạnh sâu từ mô tả chung."
+    }
+  ],
+  "html_files_modified": false,
+  "website_deployed": false
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "v-packing",
+  "legacyId": "v_packing",
+  "groupId": "sealing",
+  "label": "Phớt xếp PTFE chữ V (V-Packing Seal)",
+  "migrationStatus": "pending"
+}
+

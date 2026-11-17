@@ -1,0 +1,165 @@
+{
+  "id": "taehwa-th3020",
+  "brand": "TAEHWA",
+  "brand_display": "TaeHwa Kalpa Seal",
+  "manufacturer": "TaeHwa Kalpa Seal Co., Ltd.",
+  "model_code": "TH3020",
+  "name_en": "Low-Grade Compressed Non-Asbestos Joint Sheet & Gasket",
+  "title": "TaeHwa TH3020 - Low-Grade Compressed Non-Asbestos Joint Sheet & Gasket",
+  "aliases": [
+    "TH3020",
+    "TH 3020",
+    "TaeHwa TH3020"
+  ],
+  "identity_basis": "catalogue_index",
+  "is_series": false,
+  "category": "sheet_gasket",
+  "family": "Compressed non-asbestos",
+  "product_type": "compressed_fiber_sheet",
+  "import_scope": "gasket_material",
+  "composition": "Organic / inorganic fibers with synthetic rubber binder.",
+  "features_en": null,
+  "applications_en": null,
+  "color": "Orange",
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": 150,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": 0.980665,
+    "pressure_max_bar": 9.80665,
+    "basis": "independent_explicit_catalogue_limits",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "simultaneous_tp_verified": false,
+    "source_refs": [
+      {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 14,
+        "printed_page": 14,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-14.md",
+        "page_image": "assets/pages/page-14.jpg"
+      }
+    ]
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": "Water, oil/fuels, salt solution, mild acids and alkalis.",
+    "unsuitable_fluids_text": "Oxygen lines, steam lines, explosive or toxic gas lines.",
+    "rating_column": null,
+    "rating_scope": null,
+    "matrix_file": "chemical-compatibility.json",
+    "notes": [],
+    "source_refs": [
+      {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 14,
+        "printed_page": 14,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-14.md",
+        "page_image": "assets/pages/page-14.jpg"
+      }
+    ]
+  },
+  "application_guidance": [],
+  "standards_claims": [],
+  "notes": [],
+  "product_images": [
+    {
+      "image_id": "photo-14-07",
+      "file": "assets/products/photo-14-07.jpg",
+      "caption": "TH3020 sheet and cut gaskets",
+      "scope": "identified_model",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 14,
+        "printed_page": 14,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-14.md",
+        "page_image": "assets/pages/page-14.jpg"
+      }
+    }
+  ],
+  "source_pages_pdf": [
+    14
+  ],
+  "source_refs": [
+    {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 14,
+      "printed_page": 14,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-14.md",
+      "page_image": "assets/pages/page-14.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-14-table-01",
+    "pdf-14-table-02",
+    "pdf-14-table-03",
+    "pdf-14-table-04",
+    "pdf-14-table-05",
+    "pdf-14-table-06"
+  ],
+  "source_page_images": [
+    "assets/pages/page-14.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 4,
+      "printed_page": 4,
+      "section": "Product index",
+      "table_id": null,
+      "page_text": "source-pages/page-04.md",
+      "page_image": "assets/pages/page-04.jpg"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 14,
+        "printed_page": 14,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-14.md",
+        "page_image": "assets/pages/page-14.jpg"
+      },
+      "color": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 14,
+        "printed_page": 14,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-14.md",
+        "page_image": "assets/pages/page-14.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "limits.temperature_min_c"
+    ]
+  },
+  "engineering_review_required": true
+}

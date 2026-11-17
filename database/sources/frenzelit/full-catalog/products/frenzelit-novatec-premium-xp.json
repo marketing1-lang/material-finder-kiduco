@@ -1,0 +1,1500 @@
+{
+  "id": "frenzelit-novatec-premium-xp",
+  "brand": "FRENZELIT",
+  "title": "novatec PREMIUM XP",
+  "style": "novatec PREMIUM XP",
+  "family": "novatec",
+  "product_type": "flat_gasket_sheet",
+  "composition": "Graphite, sợi aramid chất lượng cao và chất độn chức năng, liên kết bằng NBR.",
+  "source_url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novatec",
+  "sources": [
+    {
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novatec",
+      "title": "Frenzelit novatec",
+      "pdf_page": null,
+      "revision": null,
+      "local_file": "source/web/novatec.html"
+    },
+    {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "title": "Technical Data Sheet novatec® PREMIUM XP",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2025-02-17",
+        "number": "02894",
+        "version": 5
+      },
+      "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57",
+      "source_id": "novatec-premium-xp-tdb-tds-de-en",
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+    },
+    {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_brochure_en.pdf",
+      "title": "Brochure novatec® PREMIUM XP",
+      "pdf_page": 1,
+      "revision": null,
+      "sha256": "df4f82fa70a28d4a3d653e02aeef2366044f536bc6bc96c0474714da7b7ef702",
+      "source_id": "novatec-premium-xp-brochure-en",
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_brochure_en.pdf",
+      "pdf_file": "source/pdf/novatec_PREMIUM_XP_brochure_en.pdf",
+      "page_text": "source-pages/novatec-premium-xp-brochure-en-p001.md",
+      "page_image": "assets/pages/novatec-premium-xp-brochure-en-p001.jpg"
+    }
+  ],
+  "documents": [
+    {
+      "title": "Technical Data Sheet novatec® PREMIUM XP",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "downloaded_in_package": true
+    },
+    {
+      "title": "Brochure novatec® PREMIUM XP",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_brochure_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": "source/pdf/novatec_PREMIUM_XP_brochure_en.pdf",
+      "downloaded_in_package": true
+    },
+    {
+      "title": "Gasket Constants acc. ASTM F3149-15 novatec®",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/Gasket-Constants-ASTM-F3149-15_novatec.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Gasket Constants acc. DIN 28090-1 DIN 2505 novatec® PREMIUM XP",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec-PREMIUM-XP_Gasket-Constants-DIN-28090-1-DIN-2505.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Gasket Characteristics DIN EN 13555 novatec® PREMIUM XP",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_Gasket_Characteristics_DIN_EN_13555_2mm_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Approval Certificate GL novatec®",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/GL_Zertifikat_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "BAM Report for Oxygen novatec® PREMIUM XP",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_BAM_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Certificate of Conformance acc. to BS 7531 Grade X novatec® PREMIUM XP",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_premium_xp_BS7531_grade_X_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Examination Certificate DVGW novatec® PREMIUM XP",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_premium_xp_DVGW_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Confirmation Trinking Water acc. KTW BWGL novatec® PREMIUM",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_KTW_BWGL_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Test Certificate for drinking water acc. to elastomer guideline novatec® PREMIUM XP",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_drinking_water_e-guideline_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Compliance with food acc. to EU 1935/2004 novatec PREMIUM XP",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_EG1935-2004_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Examination certificate HTB DIN 30653 novatec® PREMIUM XP",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_premium_xp_HTB_DIN_30653_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Material Approval WRAS novatec® PREMIUM XP",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_WRAS_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Approval Certificate DNV GL novapress®, novatec®, novaform®",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/DNV_GL_Zertifikat_FA_-_novapress-novatec-novaform_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    }
+  ],
+  "tds_revision": {
+    "valid_from": "2025-02-17",
+    "number": "02894",
+    "version": 5
+  },
+  "novadisc_grade_id": 6,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": 300,
+    "pressure_max_bar": null,
+    "temperature_continuous_c": null,
+    "temperature_steam_c": null,
+    "temperature_recommended_c": 250,
+    "pressure_max_mpa": null,
+    "simultaneous_tp_verified": false,
+    "basis": "reference_bounds_from_archived_sources_not_a_joint_operating_envelope",
+    "conditional_limits": [
+      {
+        "maximum_c": 300,
+        "kind": "brochure_maximum",
+        "scope": "General applications, not combined p/T envelope; live web page describes approx. 250 °C.",
+        "source": {
+          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_brochure_en.pdf",
+          "title": "Brochure novatec® PREMIUM XP",
+          "pdf_page": 3,
+          "revision": null,
+          "sha256": "df4f82fa70a28d4a3d653e02aeef2366044f536bc6bc96c0474714da7b7ef702"
+        }
+      }
+    ]
+  },
+  "application_bounds": [
+    {
+      "maximum_c": 300,
+      "kind": "brochure_maximum",
+      "scope": "General applications, not combined p/T envelope; live web page describes approx. 250 °C.",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_brochure_en.pdf",
+        "title": "Brochure novatec® PREMIUM XP",
+        "pdf_page": 3,
+        "revision": null,
+        "sha256": "df4f82fa70a28d4a3d653e02aeef2366044f536bc6bc96c0474714da7b7ef702"
+      }
+    }
+  ],
+  "dimensions": {
+    "thicknesses_mm": [
+      1.0,
+      1.5,
+      2.0,
+      3.0
+    ],
+    "thickness_range_mm": null,
+    "sheet_sizes_mm": [
+      [
+        1500,
+        2000
+      ]
+    ],
+    "conditions": [],
+    "raw": "/ Product data (Toleranzen nach DIN 28091-1 / tolerances acc. to DIN 28091-1):\nFormate / dimensions [mm] 1500 x 2000\nDicken / thicknesses [mm] 1,0 / 1,5 / 2,0 / 3,0\nWeitere Dicken auf Anfrage / further thicknesses on request"
+  },
+  "properties": [
+    {
+      "name": "density",
+      "label_as_extracted": "Dichte / density DIN 28090-2 ",
+      "value": 1.74,
+      "unit": "g/cm³",
+      "value_as_printed": "1,74",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "residual_stress",
+      "label_as_extracted": "Druckstandfestigkeit / residual stress 175 °C ",
+      "value": 37.0,
+      "unit": "N/mm²",
+      "value_as_printed": "37",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52913",
+      "conditions": {
+        "test_temperature_c": 175.0,
+        "is_operating_fluid_pressure": false,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "residual_stress",
+      "label_as_extracted": "300 °C ",
+      "value": 30.0,
+      "unit": "N/mm²",
+      "value_as_printed": "30",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52913",
+      "conditions": {
+        "test_temperature_c": 300.0,
+        "is_operating_fluid_pressure": false,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "compressibility",
+      "label_as_extracted": "Zusammendrückung / compressibility ",
+      "value": 6.0,
+      "unit": "%",
+      "value_as_printed": "6",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "recovery",
+      "label_as_extracted": "Rückfederung / recovery ",
+      "value": 60.0,
+      "unit": "%",
+      "value_as_printed": "60",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "cold_compressibility",
+      "label_as_extracted": "Kaltstauchwertε / cold compressibility ",
+      "value": 6.0,
+      "unit": "%",
+      "value_as_printed": "6",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "cold_recovery",
+      "label_as_extracted": "Kaltrückverformungswertε / cold recovery ",
+      "value": 3.0,
+      "unit": "%",
+      "value_as_printed": "3",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "hot_creep",
+      "label_as_extracted": "Warmsetzwertε / hot creep ",
+      "value": 8.0,
+      "unit": "%",
+      "value_as_printed": "8",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 200,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "hot_recovery",
+      "label_as_extracted": "Warmrückverformungswertε / hot recovery ",
+      "value": 2.0,
+      "unit": "%",
+      "value_as_printed": "2",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 200,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "specific_leakage_rate",
+      "label_as_extracted": "Spezifische Leckagerate / specific leakage rate DIN 3535-6 ",
+      "value": 0.05,
+      "unit": "mg/m/s",
+      "value_as_printed": "0,05",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 3535-6",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "tensile_strength",
+      "label_as_extracted": "Zugfestigkeit längs / tensile strength longitudinal ",
+      "value": 20.0,
+      "unit": "N/mm²",
+      "value_as_printed": "20",
+      "qualifier": "typical_value",
+      "test_method_as_printed": null,
+      "conditions": {
+        "orientation": "longitudinal",
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "tensile_strength",
+      "label_as_extracted": "Zugfestigkeit quer / tensile strength transverse ",
+      "value": 18.0,
+      "unit": "N/mm²",
+      "value_as_printed": "18",
+      "qualifier": "typical_value",
+      "test_method_as_printed": null,
+      "conditions": {
+        "orientation": "transverse",
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "weight_change",
+      "label_as_extracted": "IRM 903 Änderung Gewicht / weight change ",
+      "value": 8.0,
+      "unit": "%",
+      "value_as_printed": "8",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "IRM 903",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "duration_h": 5,
+        "test_temperature_c": 150,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "thickness_change",
+      "label_as_extracted": "IRM 903 Änderung Dicke / thickness change ",
+      "value": 5.0,
+      "unit": "%",
+      "value_as_printed": "5",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "IRM 903",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "duration_h": 5,
+        "test_temperature_c": 150,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "weight_change",
+      "label_as_extracted": "Fuel B Änderung Gewicht / weight change ",
+      "value": 8.0,
+      "unit": "%",
+      "value_as_printed": "8",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "Fuel B",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "duration_h": 5,
+        "test_temperature_c": 23,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "thickness_change",
+      "label_as_extracted": "Fuel B Änderung Dicke / thickness change ",
+      "value": 5.0,
+      "unit": "%",
+      "value_as_printed": "5",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "Fuel B",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "duration_h": 5,
+        "test_temperature_c": 23,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "leachable_chloride_content",
+      "label_as_extracted": "Chloridgehalt löslich / leachable chloride content PV01605 ",
+      "value": 50.0,
+      "unit": "ppm",
+      "value_as_printed": "≤ 50",
+      "qualifier": "less_than_or_equal_as_printed",
+      "test_method_as_printed": "PV01605",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    }
+  ],
+  "physical_properties_raw": "Dicke / thickness [mm] 2,00\nDichte / density DIN 28090-2 [g/cm³] 1,74\nDruckstandfestigkeit / residual stress 175 °C [N/mm²] 37\nDIN 52913\n300 °C [N/mm²] 30\nZusammendrückung / compressibility [%] 6\nASTM F 36 J\nRückfederung / recovery [%] 60\nKaltstauchwertε / cold compressibility [%] 6\nKSW\nKaltrückverformungswertε / cold recovery [%] 3\nKRW\nDIN 28090-2\nWarmsetzwertε / hot creep [%] 8\nWSW/200\nWarmrückverformungswertε / hot recovery [%] 2\nWRW/200\nSpezifische Leckagerate / specific leakage rate DIN 3535-6 [mg/m/s] 0,05\nZugfestigkeit längs / tensile strength longitudinal [N/mm²] 20\nASTM F152\nZugfestigkeit quer / tensile strength transverse [N/mm²] 18\nMedienbeständigkeit / fluid resistance ASTM F 146\nIRM 903 Änderung Gewicht / weight change [%] 8\n5 h / 150 °C\nIRM 903 Änderung Dicke / thickness change [%] 5\nFuel B Änderung Gewicht / weight change [%] 8\n5 h / 23 °C\nFuel B Änderung Dicke / thickness change [%] 5\nChloridgehalt löslich / leachable chloride content PV01605 [ppm] ≤ 50",
+  "certification_labels": [
+    {
+      "label": "BAM",
+      "status": "manufacturer_tds_claim",
+      "scope": "novatec PREMIUM XP",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novatec® PREMIUM XP",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-02-17",
+          "number": "02894",
+          "version": 5
+        },
+        "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "BS 7531 Grade X",
+      "status": "manufacturer_tds_claim",
+      "scope": "novatec PREMIUM XP",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novatec® PREMIUM XP",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-02-17",
+          "number": "02894",
+          "version": 5
+        },
+        "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "DNV GL",
+      "status": "manufacturer_tds_claim",
+      "scope": "novatec PREMIUM XP",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novatec® PREMIUM XP",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-02-17",
+          "number": "02894",
+          "version": 5
+        },
+        "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "DVGW",
+      "status": "manufacturer_tds_claim",
+      "scope": "novatec PREMIUM XP",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novatec® PREMIUM XP",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-02-17",
+          "number": "02894",
+          "version": 5
+        },
+        "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "EG 1935/2004",
+      "status": "manufacturer_tds_claim",
+      "scope": "novatec PREMIUM XP",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novatec® PREMIUM XP",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-02-17",
+          "number": "02894",
+          "version": 5
+        },
+        "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "SVGW",
+      "status": "manufacturer_tds_claim",
+      "scope": "novatec PREMIUM XP",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novatec® PREMIUM XP",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-02-17",
+          "number": "02894",
+          "version": 5
+        },
+        "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "TA Luft",
+      "status": "manufacturer_tds_claim",
+      "scope": "novatec PREMIUM XP",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novatec® PREMIUM XP",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-02-17",
+          "number": "02894",
+          "version": 5
+        },
+        "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "KTW BWGL P3",
+      "status": "manufacturer_tds_claim",
+      "scope": "novatec PREMIUM XP",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novatec® PREMIUM XP",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-02-17",
+          "number": "02894",
+          "version": 5
+        },
+        "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "HTB DIN 30653",
+      "status": "manufacturer_tds_claim",
+      "scope": "novatec PREMIUM XP",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novatec® PREMIUM XP",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-02-17",
+          "number": "02894",
+          "version": 5
+        },
+        "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "WRAS",
+      "status": "manufacturer_tds_claim",
+      "scope": "novatec PREMIUM XP",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novatec® PREMIUM XP",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-02-17",
+          "number": "02894",
+          "version": 5
+        },
+        "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "DIN EN 16421",
+      "status": "manufacturer_tds_claim",
+      "scope": "novatec PREMIUM XP",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novatec® PREMIUM XP",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-02-17",
+          "number": "02894",
+          "version": 5
+        },
+        "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+      },
+      "verified_certificate": false
+    }
+  ],
+  "parameter_provenance": {
+    "composition": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "title": "Technical Data Sheet novatec® PREMIUM XP",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2025-02-17",
+        "number": "02894",
+        "version": 5
+      },
+      "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+    },
+    "dimensions": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "title": "Technical Data Sheet novatec® PREMIUM XP",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2025-02-17",
+        "number": "02894",
+        "version": 5
+      },
+      "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+    },
+    "properties": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "title": "Technical Data Sheet novatec® PREMIUM XP",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2025-02-17",
+        "number": "02894",
+        "version": 5
+      },
+      "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+    },
+    "certification_labels": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "title": "Technical Data Sheet novatec® PREMIUM XP",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2025-02-17",
+        "number": "02894",
+        "version": 5
+      },
+      "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+    },
+    "limits.temperature_max_c": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_brochure_en.pdf",
+      "title": "Brochure novatec® PREMIUM XP",
+      "pdf_page": 3,
+      "revision": null,
+      "sha256": "df4f82fa70a28d4a3d653e02aeef2366044f536bc6bc96c0474714da7b7ef702"
+    },
+    "limits.temperature_recommended_c": {
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novatec",
+      "title": "Frenzelit novatec",
+      "pdf_page": null,
+      "revision": null
+    }
+  },
+  "notes": [
+    "Thông số vật lý là giá trị điển hình của mẫu theo TDS, không phải giới hạn áp suất trong đường ống.",
+    "Chưa nội suy hoặc số hóa biểu đồ áp suất–nhiệt độ từ brochure; cần dữ liệu ứng dụng tương ứng hoặc novaDISC.",
+    "Trang hiện tại mô tả khoảng 250 °C; brochure cũ mô tả tối đa 300 °C. Giữ hai giá trị và xuất xứ riêng, không coi 300 °C là giới hạn kết hợp áp suất."
+  ],
+  "variants": [],
+  "source_conflicts": [
+    {
+      "field": "temperature_max_c",
+      "affects_tmp": true,
+      "summary": "Trang hiện tại mô tả nhiệt độ tới khoảng 250 °C; brochure cũ mô tả tối đa 300 °C.",
+      "claims": [
+        {
+          "value_c": 250,
+          "qualification": "approximate application temperature",
+          "source": {
+            "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novatec",
+            "title": "Frenzelit novatec",
+            "pdf_page": null,
+            "revision": null
+          }
+        },
+        {
+          "value_c": 300,
+          "qualification": "brochure maximum",
+          "source": {
+            "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_brochure_en.pdf",
+            "title": "Brochure novatec® PREMIUM XP",
+            "pdf_page": 3,
+            "revision": null,
+            "sha256": "df4f82fa70a28d4a3d653e02aeef2366044f536bc6bc96c0474714da7b7ef702"
+          }
+        }
+      ],
+      "resolution": "Ưu tiên dữ liệu ứng dụng novaDISC theo đúng môi chất; không xác nhận kết hợp p/T từ hai trần độc lập."
+    }
+  ],
+  "native_grade_aliases": [],
+  "pt_charts": [
+    {
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_brochure_en.pdf",
+      "pdf_page": 2,
+      "digitized": false,
+      "conditions": "2.0 mm thickness, raised-face/smooth flanges; cautious estimates rather than specific operational limits, as stated by manufacturer.",
+      "points": null
+    }
+  ],
+  "brand_display": "Frenzelit",
+  "manufacturer": "Frenzelit GmbH",
+  "model_code": "novatec PREMIUM XP",
+  "model_key": "novatec premium xp",
+  "legacy_id": "f-novatec-premium-xp",
+  "aliases": [
+    "novatec PREMIUM XP",
+    "Frenzelit novatec PREMIUM XP"
+  ],
+  "import_scope": "gasket_material",
+  "identity_basis": "individual_manufacturer_tds_in_archived_research",
+  "current_status_verified": false,
+  "engineering_review_required": true,
+  "product_images": [
+    {
+      "id": "frenzelit-image-008",
+      "file": "assets/products/frenzelit-008.jpg",
+      "product_ids": [
+        "frenzelit-novatec-premium-xp"
+      ],
+      "scope": "exact_named_product",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "novatec-premium-xp-brochure-en",
+        "pdf_page": 3,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_brochure_en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_brochure_en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-brochure-en-p003.md",
+        "page_image": "assets/pages/novatec-premium-xp-brochure-en-p003.jpg"
+      },
+      "bbox_page_fraction": [
+        0.0,
+        0.0,
+        0.61,
+        0.2
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    }
+  ],
+  "raw_properties": [
+    {
+      "raw": "Dicke / thickness [mm] 2,00",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Dichte / density DIN 28090-2 [g/cm³] 1,74",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Druckstandfestigkeit / residual stress 175 °C [N/mm²] 37",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "DIN 52913",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "300 °C [N/mm²] 30",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Zusammendrückung / compressibility [%] 6",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "ASTM F 36 J",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Rückfederung / recovery [%] 60",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Kaltstauchwertε / cold compressibility [%] 6",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Kaltrückverformungswertε / cold recovery [%] 3",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "DIN 28090-2",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Warmsetzwertε / hot creep [%] 8",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Warmrückverformungswertε / hot recovery [%] 2",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Spezifische Leckagerate / specific leakage rate DIN 3535-6 [mg/m/s] 0,05",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Zugfestigkeit längs / tensile strength longitudinal [N/mm²] 20",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "ASTM F152",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Zugfestigkeit quer / tensile strength transverse [N/mm²] 18",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Medienbeständigkeit / fluid resistance ASTM F 146",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "IRM 903 Änderung Gewicht / weight change [%] 8",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "IRM 903 Änderung Dicke / thickness change [%] 5",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Fuel B Änderung Gewicht / weight change [%] 8",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Fuel B Änderung Dicke / thickness change [%] 5",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Chloridgehalt löslich / leachable chloride content PV01605 [ppm] ≤ 50",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    }
+  ],
+  "quality": {
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "universal_pressure_limit_not_published_or_not_normalized"
+    ]
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "novatec-premium-xp-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+    },
+    "composition": {
+      "source_id": "novatec-premium-xp-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+    }
+  },
+  "tds_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+  "tds_source_ref": {
+    "source_id": "novatec-premium-xp-tdb-tds-de-en",
+    "pdf_page": 1,
+    "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+    "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+    "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+    "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+  },
+  "source_refs": [
+    {
+      "source_url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novatec",
+      "pdf_page": null,
+      "status": "archived_web_page_or_linked_document_not_downloaded"
+    },
+    {
+      "source_id": "novatec-premium-xp-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+      "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+    },
+    {
+      "source_id": "novatec-premium-xp-brochure-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_brochure_en.pdf",
+      "pdf_file": "source/pdf/novatec_PREMIUM_XP_brochure_en.pdf",
+      "page_text": "source-pages/novatec-premium-xp-brochure-en-p001.md",
+      "page_image": "assets/pages/novatec-premium-xp-brochure-en-p001.jpg"
+    }
+  ],
+  "standards_claims": [
+    {
+      "label": "BAM",
+      "status": "manufacturer_tds_claim",
+      "scope": "novatec PREMIUM XP",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novatec® PREMIUM XP",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-02-17",
+          "number": "02894",
+          "version": 5
+        },
+        "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "BS 7531 Grade X",
+      "status": "manufacturer_tds_claim",
+      "scope": "novatec PREMIUM XP",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novatec® PREMIUM XP",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-02-17",
+          "number": "02894",
+          "version": 5
+        },
+        "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "DNV GL",
+      "status": "manufacturer_tds_claim",
+      "scope": "novatec PREMIUM XP",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novatec® PREMIUM XP",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-02-17",
+          "number": "02894",
+          "version": 5
+        },
+        "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "DVGW",
+      "status": "manufacturer_tds_claim",
+      "scope": "novatec PREMIUM XP",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novatec® PREMIUM XP",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-02-17",
+          "number": "02894",
+          "version": 5
+        },
+        "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "EG 1935/2004",
+      "status": "manufacturer_tds_claim",
+      "scope": "novatec PREMIUM XP",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novatec® PREMIUM XP",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-02-17",
+          "number": "02894",
+          "version": 5
+        },
+        "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "SVGW",
+      "status": "manufacturer_tds_claim",
+      "scope": "novatec PREMIUM XP",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novatec® PREMIUM XP",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-02-17",
+          "number": "02894",
+          "version": 5
+        },
+        "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "TA Luft",
+      "status": "manufacturer_tds_claim",
+      "scope": "novatec PREMIUM XP",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novatec® PREMIUM XP",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-02-17",
+          "number": "02894",
+          "version": 5
+        },
+        "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "KTW BWGL P3",
+      "status": "manufacturer_tds_claim",
+      "scope": "novatec PREMIUM XP",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novatec® PREMIUM XP",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-02-17",
+          "number": "02894",
+          "version": 5
+        },
+        "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "HTB DIN 30653",
+      "status": "manufacturer_tds_claim",
+      "scope": "novatec PREMIUM XP",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novatec® PREMIUM XP",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-02-17",
+          "number": "02894",
+          "version": 5
+        },
+        "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "WRAS",
+      "status": "manufacturer_tds_claim",
+      "scope": "novatec PREMIUM XP",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novatec® PREMIUM XP",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-02-17",
+          "number": "02894",
+          "version": 5
+        },
+        "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "DIN EN 16421",
+      "status": "manufacturer_tds_claim",
+      "scope": "novatec PREMIUM XP",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novatec® PREMIUM XP",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-02-17",
+          "number": "02894",
+          "version": 5
+        },
+        "sha256": "b0d6844ed4d3aae053fb695921abe8b35d143978c758c1c0e67af89144f64b57"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novatec-premium-xp-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novatec-premium-xp-tdb-tds-de-en-p001.jpg"
+      }
+    }
+  ],
+  "color_as_printed": "königsblau / royal blue",
+  "composition_source_text": "Dichtungswerkstoff auf Basis von Graphit, hochwertigen Aramidfasern und speziellen Funktionsfüllstoffen, gebunden mit NBR.\nGasket material based on graphite, high-quality aramid fibers and special functional fillers, bonded with NBR.",
+  "tds_sample_thicknesses_mm": [
+    2.0
+  ],
+  "pt_envelope": {
+    "status": "native_medium_specific_numeric_profiles_available",
+    "native_grade_id": 6,
+    "profile_ids": [
+      "p_af348ce19f1f093a",
+      "p_8fc97109da917276",
+      "p_b28ee321d31abc6d",
+      "p_041bb461a16ba1b1",
+      "p_f67a12885a2f53e1",
+      "p_36811a5f2c7d1777",
+      "p_251fd5319a5c4b20"
+    ],
+    "profiles_file": "pt-curves.json",
+    "media_file": "chemical-compatibility.json",
+    "brochure_charts": [
+      {
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_brochure_en.pdf",
+        "pdf_page": 2,
+        "digitized": false,
+        "conditions": "2.0 mm thickness, raised-face/smooth flanges; cautious estimates rather than specific operational limits, as stated by manufacturer.",
+        "points": null,
+        "source_ref": {
+          "source_id": "novatec-premium-xp-brochure-en",
+          "pdf_page": 2,
+          "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_brochure_en.pdf",
+          "pdf_file": "source/pdf/novatec_PREMIUM_XP_brochure_en.pdf",
+          "page_text": "source-pages/novatec-premium-xp-brochure-en-p002.md",
+          "page_image": "assets/pages/novatec-premium-xp-brochure-en-p002.jpg"
+        }
+      }
+    ],
+    "single_universal_curve": null,
+    "notes": [
+      "Native numeric points are separate from brochure chart images. No pixel-based digitization is claimed."
+    ]
+  },
+  "chemical_compatibility": {
+    "matrix_file": "chemical-compatibility.json",
+    "rating_system": "native_medium_specific_pt_profiles_not_ABC",
+    "native_grade_id": 6,
+    "notes": [
+      "No profile for an unreturned grade/medium is not a fabricated chemical incompatibility rating."
+    ]
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "id": "taehwa-th4025",
+  "brand": "TAEHWA",
+  "brand_display": "TaeHwa Kalpa Seal",
+  "manufacturer": "TaeHwa Kalpa Seal Co., Ltd.",
+  "model_code": "TH4025",
+  "name_en": "PTFE Cushion Gasket (Enveloped Gasket)",
+  "title": "TaeHwa TH4025 - PTFE Cushion Gasket (Enveloped Gasket)",
+  "aliases": [
+    "TH4025",
+    "TH 4025",
+    "TaeHwa TH4025"
+  ],
+  "identity_basis": "catalogue_index",
+  "is_series": false,
+  "category": "envelope_gasket",
+  "family": "PTFE",
+  "product_type": "ptfe_envelope_gasket",
+  "import_scope": "formed_seal",
+  "composition": "Elastic non-asbestos cushion sheet enclosed by PTFE envelope.",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": 150,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": 1.96133,
+    "pressure_max_bar": 19.6133,
+    "basis": "independent_explicit_catalogue_limits",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "simultaneous_tp_verified": false,
+    "source_refs": [
+      {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 17,
+        "printed_page": 17,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-17.md",
+        "page_image": "assets/pages/page-17.jpg"
+      }
+    ]
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [
+    {
+      "variant_key": "S type",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 17,
+        "printed_page": 17,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-17.md",
+        "page_image": "assets/pages/page-17.jpg"
+      }
+    },
+    {
+      "variant_key": "F type",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 17,
+        "printed_page": 17,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-17.md",
+        "page_image": "assets/pages/page-17.jpg"
+      }
+    },
+    {
+      "variant_key": "M type",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 17,
+        "printed_page": 17,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-17.md",
+        "page_image": "assets/pages/page-17.jpg"
+      }
+    }
+  ],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_column": null,
+    "rating_scope": null,
+    "matrix_file": "chemical-compatibility.json",
+    "notes": [],
+    "source_refs": []
+  },
+  "application_guidance": [],
+  "standards_claims": [
+    {
+      "name": "JIS 5K / 10K; ASME B16.5 150LB",
+      "scope": "Standard size reference",
+      "status": "historical_catalogue_reference_not_current_certificate",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 17,
+        "printed_page": 17,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-17.md",
+        "page_image": "assets/pages/page-17.jpg"
+      }
+    }
+  ],
+  "notes": [],
+  "product_images": [
+    {
+      "image_id": "photo-17-11",
+      "file": "assets/products/photo-17-11.jpg",
+      "caption": "TH4025 envelope gasket",
+      "scope": "identified_model",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 17,
+        "printed_page": 17,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-17.md",
+        "page_image": "assets/pages/page-17.jpg"
+      }
+    }
+  ],
+  "source_pages_pdf": [
+    17
+  ],
+  "source_refs": [
+    {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 17,
+      "printed_page": 17,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-17.md",
+      "page_image": "assets/pages/page-17.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-17-table-01",
+    "pdf-17-table-02",
+    "pdf-17-table-03"
+  ],
+  "source_page_images": [
+    "assets/pages/page-17.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 4,
+      "printed_page": 4,
+      "section": "Product index",
+      "table_id": null,
+      "page_text": "source-pages/page-04.md",
+      "page_image": "assets/pages/page-04.jpg"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 17,
+        "printed_page": 17,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-17.md",
+        "page_image": "assets/pages/page-17.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "limits.temperature_min_c"
+    ]
+  },
+  "engineering_review_required": true
+}

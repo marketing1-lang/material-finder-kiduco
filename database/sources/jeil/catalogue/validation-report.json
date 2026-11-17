@@ -1,0 +1,283 @@
+{
+  "validated_on": "2026-10-28",
+  "status": "passed_with_documented_source_limitations",
+  "counts": {
+    "catalogue_records": 152,
+    "model_records": 140,
+    "family_patterns": 12,
+    "source_pages": 73,
+    "raw_table_regions": 209,
+    "chemical_media_rows": 132,
+    "chemical_nonblank_ratings": 867,
+    "mapped_product_images": 55,
+    "composed_page_crops": 34,
+    "original_embedded_product_photos": 21,
+    "records_with_image": 136,
+    "normalized_properties": 212,
+    "product_type_counts": {
+      "compressed_fiber_sheet": 12,
+      "graphite_sheet": 4,
+      "graphite_tape": 2,
+      "ptfe_sheet": 3,
+      "ptfe_envelope_gasket": 2,
+      "ptfe_joint_sealant": 1,
+      "mica_sheet": 1,
+      "spiral_wound_gasket": 48,
+      "metal_jacketed_gasket": 25,
+      "kammprofile_gasket": 3,
+      "ring_joint_gasket": 4,
+      "metal_gasket": 7,
+      "metal_o_ring": 1,
+      "insulation_textile": 6,
+      "gland_packing": 19,
+      "hatch_cover_packing": 2,
+      "rubber_sheet_gasket": 2,
+      "ptfe_rubber_composite_gasket": 1,
+      "flange_insulation_kit": 3,
+      "insulating_gasket": 6
+    }
+  },
+  "checks": [
+    {
+      "check": "Source PDF hash matches unmodified supplied file",
+      "passed": true
+    },
+    {
+      "check": "152 unique stable records and model keys",
+      "passed": true
+    },
+    {
+      "check": "12 family patterns are labelled and not fully specified SKUs",
+      "passed": true
+    },
+    {
+      "check": "JIC6000 peaks separated from continuous temperature",
+      "passed": true
+    },
+    {
+      "check": "Missing JIC6000W detail did not acquire inferred operating limits",
+      "passed": true
+    },
+    {
+      "check": "JIC4201-HT test pressure is not generalized",
+      "passed": true
+    },
+    {
+      "check": "Graphite packing1650C is conditional, not used for anti-VOC",
+      "passed": true
+    },
+    {
+      "check": "All automatic acceptance disabled and T/P envelope not claimed",
+      "passed": true
+    },
+    {
+      "check": "3076W spelling is an alias, no duplicate product",
+      "passed": true
+    },
+    {
+      "check": "Rubber variants have distinct temperatures and are not a common maximum",
+      "passed": true
+    },
+    {
+      "check": "Chemical chart132 rows includes blank Styrene",
+      "passed": true
+    },
+    {
+      "check": "Acrylonitrile lone C stays in JIC6400 column",
+      "passed": true
+    },
+    {
+      "check": "Dioxane/JIC4201 blank preserved",
+      "passed": true
+    },
+    {
+      "check": "Chemical Steam restrictions remain exact columns",
+      "passed": true
+    },
+    {
+      "check": "Rubber chart has21 data rows and8 columns",
+      "passed": true
+    },
+    {
+      "check": "73 pages render/text references preserved",
+      "passed": true
+    },
+    {
+      "check": "924 chemical cells agree with independent word-coordinate extraction",
+      "passed": true
+    },
+    {
+      "check": "All structured file/page/image references resolve",
+      "passed": true
+    },
+    {
+      "check": "55 mapped images decode and contain visual detail",
+      "passed": true
+    },
+    {
+      "check": "Single-product JSONs agree with catalogue",
+      "passed": true
+    }
+  ],
+  "visual_review": {
+    "page_layout_contact_sheets_reviewed": 39,
+    "full_page_reviews_pdf": [
+      16,
+      23,
+      48,
+      51,
+      55,
+      69,
+      70,
+      71
+    ],
+    "product_crop_contact_sheets": "Reviewed and adjusted; shared images/diagrams explicitly scoped.",
+    "scope": "Selected normalized tables, source layouts and mapped image crops; not a claim every raw table cell or Korean paragraph was verified."
+  },
+  "limitations": [
+    {
+      "pdf_pages": [
+        3,
+        7,
+        8,
+        23
+      ],
+      "issue": "Printed page 09 (JIC6000W detail) is absent. PDF7 is printed08; from PDF8 onward printed page=PDF+2. No 6000W T/P values inferred."
+    },
+    {
+      "pdf_pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        23
+      ],
+      "issue": "Short-term peak and continuous temperatures differ. Detail versus summary m/y thickness bases differ; retained independently."
+    },
+    {
+      "pdf_pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        23
+      ],
+      "issue": "850°C (1123°F) ignition-test conversion is inconsistent as printed. Values retained, not repaired."
+    },
+    {
+      "pdf_pages": [
+        9
+      ],
+      "issue": "150°C (423°F) short-term pair is inconsistent. Celsius read as printed; Fahrenheit not used for conversion."
+    },
+    {
+      "pdf_pages": [
+        14
+      ],
+      "issue": "JIC6210 heading says synthetic rubber; English paragraph says NBR. Composition ambiguity retained."
+    },
+    {
+      "pdf_pages": [
+        18
+      ],
+      "issue": "JIC8305 thickness 0.5~0.3 is reversed; do not silently turn into 0.5~3.0."
+    },
+    {
+      "pdf_pages": [
+        18,
+        46
+      ],
+      "issue": "Some English text is clipped or incomplete and may contradict Korean text, including PTFE chemical exceptions. Do not infer broad chemical suitability from incomplete phrases."
+    },
+    {
+      "pdf_pages": [
+        20
+      ],
+      "issue": "JIC8312 tensile strength printed 47.56 (13.7) has ambiguous units/equivalence; numeric normalized value null."
+    },
+    {
+      "pdf_pages": [
+        22
+      ],
+      "issue": "30 kgf/cm2 for JIC4201-HT is maximum TESTED pressure for Inner Jacketed Type, not general operating rating. Temperature/Fahrenheit pairs differ in prose/table."
+    },
+    {
+      "pdf_pages": [
+        28,
+        29,
+        34
+      ],
+      "issue": "□ model patterns denote an unspecified winding alloy, not complete SKU. Multi-filler labels/order codes retained, no unprinted combinations synthesized."
+    },
+    {
+      "pdf_pages": [
+        31,
+        38,
+        39
+      ],
+      "issue": "STARFOIL facing-tape patterns are broader than the explicit cross-section table; PDF39 example 3840-TF-(SF) conflicts with blank TF cell in PDF38. Only explicit table models included; ordering example remains source evidence."
+    },
+    {
+      "pdf_pages": [
+        33,
+        42
+      ],
+      "issue": "3850-SE identifies both bare serrated and faced Kammprofile constructions. SF prose confusingly calls facing STARPITE; labelled facing table retained. 17/23 MPa are seating stresses."
+    },
+    {
+      "pdf_pages": [
+        42
+      ],
+      "issue": "Metal O-ring vacuum exponent/minus is ambiguous in extraction; not normalized. 4000/3000 kgf/cm2 water/gas values kept by application, no common maximum inferred."
+    },
+    {
+      "pdf_pages": [
+        47,
+        51
+      ],
+      "issue": "3076-W in contents vs 3076W in detail retained as spelling alias. Summary 570°F/260°C mismatch retained; Celsius detail used."
+    },
+    {
+      "pdf_pages": [
+        48,
+        49,
+        50,
+        51
+      ],
+      "issue": "Packing product descriptions and summary application flags can disagree. Keep X/O/blank by application; do not infer all pressure/speed/temperature maxima simultaneous."
+    },
+    {
+      "pdf_pages": [
+        4,
+        55
+      ],
+      "issue": "STARTEC contents says Rubber Seal while detail says Rubber O-Ring. Merged EPDM/VITON/NBR labels not assigned to each model without additional confirmation."
+    },
+    {
+      "pdf_pages": [
+        5
+      ],
+      "issue": "Certificate/company/vendor-registration artwork is historical source evidence, not verified current certification for all products."
+    },
+    {
+      "pdf_pages": [
+        69,
+        70,
+        71
+      ],
+      "issue": "Chemical chart has intentionally blank cells. Names/formulas include typos or clipped glyphs; retain as printed and link page. No global test temperature/concentration provided."
+    },
+    {
+      "scope": "edition",
+      "issue": "Only PDF22 explicitly says Revised Date 04 March 2014. Not established as edition of the entire catalogue; PDF creation/modification timestamps are not edition dates."
+    }
+  ],
+  "original_html_modified": false,
+  "website_deployed": false
+}

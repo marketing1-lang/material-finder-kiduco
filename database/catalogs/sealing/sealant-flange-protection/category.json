@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "sealant-flange-protection",
+  "legacyId": "sealant_flange_protection",
+  "groupId": "sealing",
+  "label": "Keo làm kín và bọc bảo vệ mặt bích",
+  "migrationStatus": "pending"
+}
+

@@ -1,0 +1,160 @@
+{
+  "id": "taehwa-th4075",
+  "brand": "TAEHWA",
+  "brand_display": "TaeHwa Kalpa Seal",
+  "manufacturer": "TaeHwa Kalpa Seal Co., Ltd.",
+  "model_code": "TH4075",
+  "name_en": "Kammprofile - Inner and Outer Collar",
+  "title": "TaeHwa TH4075 - Kammprofile - Inner and Outer Collar",
+  "aliases": [
+    "TH4075",
+    "TH 4075",
+    "TaeHwa TH4075"
+  ],
+  "identity_basis": "catalogue_index",
+  "is_series": false,
+  "category": "metallic_gasket",
+  "family": "Kammprofile",
+  "product_type": "kammprofile_gasket",
+  "import_scope": "separate_product_type",
+  "composition": "Serrated metal core, optionally faced with graphite, PTFE or other soft material.",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "basis": "not_normalized",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "simultaneous_tp_verified": false,
+    "source_refs": []
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_column": null,
+    "rating_scope": null,
+    "matrix_file": "chemical-compatibility.json",
+    "notes": [],
+    "source_refs": []
+  },
+  "application_guidance": [],
+  "standards_claims": [],
+  "notes": [
+    "Core material temperatures, facing material data, flange dimensions and seating factors on page 28 are component/design references; no family-wide Tmax or Pmax is inferred."
+  ],
+  "product_images": [
+    {
+      "image_id": "photo-27-31",
+      "file": "assets/products/photo-27-31.jpg",
+      "caption": "TH4075 collar arrangement",
+      "scope": "identified_model",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 27,
+        "printed_page": 27,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-27.md",
+        "page_image": "assets/pages/page-27.jpg"
+      }
+    }
+  ],
+  "source_pages_pdf": [
+    27,
+    28
+  ],
+  "source_refs": [
+    {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 27,
+      "printed_page": 27,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-27.md",
+      "page_image": "assets/pages/page-27.jpg"
+    },
+    {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 28,
+      "printed_page": 28,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-28.md",
+      "page_image": "assets/pages/page-28.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-27-table-01",
+    "pdf-28-table-01",
+    "pdf-28-table-02",
+    "pdf-28-table-03",
+    "pdf-28-table-04",
+    "pdf-28-table-05",
+    "pdf-28-table-06",
+    "pdf-28-table-07",
+    "pdf-28-table-08",
+    "pdf-28-table-09",
+    "pdf-28-table-10",
+    "pdf-28-table-11",
+    "pdf-28-table-12",
+    "pdf-28-table-13"
+  ],
+  "source_page_images": [
+    "assets/pages/page-27.jpg",
+    "assets/pages/page-28.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 5,
+      "printed_page": 5,
+      "section": "Product index",
+      "table_id": null,
+      "page_text": "source-pages/page-05.md",
+      "page_image": "assets/pages/page-05.jpg"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 27,
+        "printed_page": 27,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-27.md",
+        "page_image": "assets/pages/page-27.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "limits.temperature_min_c",
+      "limits.temperature_max_c",
+      "limits.pressure_max_mpa"
+    ]
+  },
+  "engineering_review_required": true
+}

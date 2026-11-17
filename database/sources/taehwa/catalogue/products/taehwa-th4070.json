@@ -1,0 +1,142 @@
+{
+  "id": "taehwa-th4070",
+  "brand": "TAEHWA",
+  "brand_display": "TaeHwa Kalpa Seal",
+  "manufacturer": "TaeHwa Kalpa Seal Co., Ltd.",
+  "model_code": "TH4070",
+  "name_en": "Double Jacketed Gasket",
+  "title": "TaeHwa TH4070 - Double Jacketed Gasket",
+  "aliases": [
+    "TH4070",
+    "TH 4070",
+    "TaeHwa TH4070"
+  ],
+  "identity_basis": "catalogue_index",
+  "is_series": false,
+  "category": "semi_metallic_gasket",
+  "family": "Metal jacketed",
+  "product_type": "double_jacketed_gasket",
+  "import_scope": "separate_product_type",
+  "composition": "Metal jacket over selectable non-asbestos, graphite, PTFE or ceramic filler.",
+  "features_en": null,
+  "applications_en": "Heat exchangers and circular, oval, rectangular or branched special-shape seals.",
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "basis": "not_normalized",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "simultaneous_tp_verified": false,
+    "source_refs": []
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_column": null,
+    "rating_scope": null,
+    "matrix_file": "chemical-compatibility.json",
+    "notes": [],
+    "source_refs": []
+  },
+  "application_guidance": [],
+  "standards_claims": [],
+  "notes": [],
+  "product_images": [
+    {
+      "image_id": "photo-26-27",
+      "file": "assets/products/photo-26-27.jpg",
+      "caption": "TH4070 double-jacketed gaskets",
+      "scope": "identified_model",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 26,
+        "printed_page": 26,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-26.md",
+        "page_image": "assets/pages/page-26.jpg"
+      }
+    }
+  ],
+  "source_pages_pdf": [
+    26
+  ],
+  "source_refs": [
+    {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 26,
+      "printed_page": 26,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-26.md",
+      "page_image": "assets/pages/page-26.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-26-table-01"
+  ],
+  "source_page_images": [
+    "assets/pages/page-26.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 5,
+      "printed_page": 5,
+      "section": "Product index",
+      "table_id": null,
+      "page_text": "source-pages/page-05.md",
+      "page_image": "assets/pages/page-05.jpg"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 26,
+        "printed_page": 26,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-26.md",
+        "page_image": "assets/pages/page-26.jpg"
+      },
+      "applications_en": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 26,
+        "printed_page": 26,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-26.md",
+        "page_image": "assets/pages/page-26.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "color",
+      "limits.temperature_min_c",
+      "limits.temperature_max_c",
+      "limits.pressure_max_mpa"
+    ]
+  },
+  "engineering_review_required": true
+}

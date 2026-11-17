@@ -1,0 +1,50 @@
+{
+  "source": {
+    "id": "valqua-zy03-2016-01",
+    "supplied_filename": "Valwa.pdf",
+    "catalogue_brand": "VALQUA",
+    "title": "Gasket",
+    "catalogue_number": "ZY03",
+    "edition_as_printed": "2016.1",
+    "pdf_pages": 52,
+    "pdf_page_to_printed_page": "PDF 4..51 => printed PDF-3; cover/frontmatter/backcover have no printed page",
+    "file": "source/Valwa.pdf",
+    "sha256": "66ca0914a89379cdb3ad83ea5ca949123dfb8804782651d46421cd47d1d68c89",
+    "file_size_bytes": 1157074,
+    "external_currentness_verified": false,
+    "prepared_at": "2026-10-26",
+    "extraction": "pdfplumber/pdfminer Adobe-Japan1 mapping; pypdf naive text extraction was discarded because the PDF lacks ToUnicode mappings",
+    "normalization": "MPa to bar: multiply by 10. Original values/units and source references retained. No numeric p-T curves digitized."
+  },
+  "counts": {
+    "primary_index_entries": 92,
+    "distinct_model_codes": 90,
+    "rubber_2010_variants": [
+      "NBR",
+      "CR",
+      "EPDM"
+    ],
+    "additional_mentioned_codes": 3,
+    "products_with_numeric_temperature": 62,
+    "products_with_pressure_limits": 44,
+    "normalized_measurements": 168,
+    "raw_tables": 178,
+    "pages": 52,
+    "embedded_raster_objects": 56,
+    "page_renders": 52,
+    "categories": {
+      "textile": 17,
+      "semi_metallic_gasket": 17,
+      "soft_gasket": 30,
+      "tool": 1,
+      "metallic_gasket": 19,
+      "fabric_gasket": 2,
+      "paste": 6
+    }
+  },
+  "entry_point": "START_HERE.md",
+  "main_data": "valqua-catalog.json",
+  "page_text": "source-pages.json",
+  "raw_tables": "tables.json",
+  "image_index": "image-index.json"
+}

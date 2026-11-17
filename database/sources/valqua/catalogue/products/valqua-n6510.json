@@ -1,0 +1,163 @@
+{
+  "id": "valqua-n6510",
+  "brand": "VALQUA",
+  "manufacturer_as_printed": "NIPPON VALQUA INDUSTRIES",
+  "model_code": "N6510",
+  "variant_key": null,
+  "is_series": false,
+  "catalogue_code_raw": "N6510",
+  "name_en": "Metal Jacketed Gasket with VALQUAFOIL adhered",
+  "title": "VALQUA N6510",
+  "aliases": [
+    "N6510",
+    "Metal Jacketed Gasket with VALQUAFOIL adhered"
+  ],
+  "category": "semi_metallic_gasket",
+  "family": "Metal Jacketed Gasket",
+  "product_type": "metal_jacketed_gasket",
+  "import_scope": "separate_product_type",
+  "composition": "Metal jacket and cushion/core material; select ordering configuration.",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_system": null,
+    "notes": []
+  },
+  "limits": {
+    "temperature_min_c": -240,
+    "temperature_max_c": 400,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": 7,
+    "pressure_max_bar": 70,
+    "pressure_reference": "not_stated",
+    "basis": "independent_service_limits",
+    "simultaneous_tp_verified": false,
+    "pressure_by_fluid": [],
+    "conditional_limits": [],
+    "source_refs": [
+      {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 36,
+        "printed_page": 33,
+        "table_id": "pdf-36-table-01",
+        "section": null,
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg"
+      }
+    ]
+  },
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [],
+  "certifications": [],
+  "claims": [],
+  "notes": [
+    "Cần xác định vật liệu vỏ và lõi. Xem bảng mã cấu hình PDF 37; không dùng nhiệt độ của một kim loại cho mọi biến thể."
+  ],
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en"
+    ],
+    "pt_status": "not_identified",
+    "requires_engineering_review": true
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 51,
+      "printed_page": 48,
+      "table_id": "pdf-51-table-01",
+      "section": null,
+      "page_text": "source-pages/page-51.md",
+      "page_image": "assets/pages/page-51.jpg",
+      "row_1_based": 32,
+      "side": "right"
+    },
+    "fields": {}
+  },
+  "source_pages_printed": [
+    32,
+    33,
+    34
+  ],
+  "source_pages_pdf": [
+    35,
+    36,
+    37
+  ],
+  "source_refs": [
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 35,
+      "printed_page": 32,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-35.md",
+      "page_image": "assets/pages/page-35.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 36,
+      "printed_page": 33,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-36.md",
+      "page_image": "assets/pages/page-36.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 37,
+      "printed_page": 34,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-37.md",
+      "page_image": "assets/pages/page-37.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-35-table-01",
+    "pdf-36-table-01",
+    "pdf-36-table-02",
+    "pdf-36-table-03",
+    "pdf-36-table-04",
+    "pdf-37-table-01",
+    "pdf-37-table-02",
+    "pdf-37-table-03",
+    "pdf-37-table-04",
+    "pdf-37-table-05",
+    "pdf-37-table-06",
+    "pdf-37-table-07",
+    "pdf-37-table-08",
+    "pdf-37-table-09",
+    "pdf-37-table-10",
+    "pdf-37-table-11",
+    "pdf-37-table-12",
+    "pdf-37-table-13",
+    "pdf-37-table-14"
+  ],
+  "product_images": [],
+  "source_page_images": [
+    "assets/pages/page-35.jpg",
+    "assets/pages/page-36.jpg",
+    "assets/pages/page-37.jpg"
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "source_raster_image_ids": [
+    "pdf-35-image-01"
+  ]
+}

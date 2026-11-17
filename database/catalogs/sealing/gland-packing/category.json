@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "gland-packing",
+  "legacyId": "gland_packing",
+  "groupId": "sealing",
+  "label": "Dây tết chèn (Gland Packing)",
+  "migrationStatus": "complete"
+}
+

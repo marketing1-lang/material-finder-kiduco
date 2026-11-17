@@ -1,0 +1,220 @@
+{
+  "chemical_source_page_1based": 1,
+  "chemical_column_groups_raw": [
+    [
+      "If fire resistant gaskets are required please consult Fire Tests under Gasket Terms, or contact Applications Engineering.",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Medium",
+      "Garlock Style Numbers",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      "GYLON®",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Compressed Fiber",
+      null,
+      null,
+      null,
+      null
+    ]
+  ],
+  "chemical_sample_rows_raw": [
+    [
+      "Acetone",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "C",
+      "C",
+      "B",
+      "B",
+      "A"
+    ],
+    [
+      "Air, 150°F and below",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+    ],
+    [
+      "Air, 150°F to 300°F",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+    ],
+    [
+      "Ammonia Gas, Above 150°F",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "C",
+      "C",
+      "C",
+      "B",
+      "B"
+    ]
+  ],
+  "product_source_page_1based": 8,
+  "product_sample_table_raw": [
+    [
+      "",
+      "GYLON®\nStyle 3501-E",
+      "GYLON®\nStyle 3500",
+      "GYLON®\nStyle 3504",
+      "GYLON® Style\n3510",
+      "GYLON®\nStyle 3545"
+    ],
+    [
+      "Temperature Range",
+      "-268 °C up to\n+260 °C",
+      "-268 °C up to\n+260 °C",
+      "-268 °C up to\n+260 °C",
+      "-268 °C up to\n+260 °C",
+      "-268 °C up to\n+260 °C"
+    ],
+    [
+      "Maximum Pressure Load",
+      "83 bar",
+      "83 bar",
+      "55 bar",
+      "83 bar",
+      "83 bar"
+    ],
+    [
+      "P x T, max.* thickness 0,8 and\n1,6 mm, 3,2 mm",
+      "12000\n8600",
+      "12000\n8600",
+      "12000\n8600",
+      "12000\n8600",
+      "12000\n8600"
+    ],
+    [
+      "Compressive creep strenght\n(DIN 52913)\n150 °C - 30 MPa\n175 °C - 50 MPa",
+      "16\n25",
+      "16\n25",
+      "15\n–",
+      "14\n–",
+      "14\n–"
+    ],
+    [
+      "Compressibility (ASTM F 36)",
+      "7-12%",
+      "7-12%",
+      "25-45%",
+      "4-10%",
+      "60-70%"
+    ],
+    [
+      "Recovery (ASTM F 36)",
+      "40%",
+      "40%",
+      "30%",
+      "40%",
+      "15%"
+    ],
+    [
+      "Creep relaxation (ASTM F 38)",
+      "18%",
+      "18%",
+      "40%",
+      "11%",
+      "15%"
+    ],
+    [
+      "Tensile strength (ASTM D 1708)",
+      "14 MPa",
+      "14 MPa",
+      "14 MPa",
+      "14 MPa",
+      "–"
+    ],
+    [
+      "Sealability (ASTM F 37 B) ASTM Fuel\nA: internal presure = 0,7 bar,\nGasket load = 7 MPa",
+      "0,1 ml/h",
+      "0,22 ml/h",
+      "0,12 ml/h",
+      "0,04 ml/h",
+      "0,15 ml/h"
+    ],
+    [
+      "Gas sealability (DIN 3535/6)",
+      "0,10 cm3/min",
+      "0,25 cm3/min",
+      "0,15 cm3/min",
+      "0,10 cm3/min",
+      "0,04 cm3/min"
+    ],
+    [
+      "Leak rate (DIN 28090-2), λ2,0",
+      "<0,001 mg/\n(s x m)",
+      "<0,001 mg/\n(s x m)",
+      "<0,001 mg/\n(s x m)",
+      "<0,001 mg/\n(s x m)",
+      "<0,002 mg/\n(s x m)"
+    ],
+    [
+      "Density (DIN 28090-2)",
+      "2,19 g/cm3",
+      "2,10 g/cm3",
+      "1,70 g/cm3",
+      "2,80 g/cm3",
+      "-"
+    ]
+  ],
+  "note": "Feasibility sample only. Not imported into the application. Raw cells retain header groups and footnote references."
+}

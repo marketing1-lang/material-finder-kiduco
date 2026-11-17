@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "steel-equipment",
+  "legacyId": "steel_equipment",
+  "groupId": "steel",
+  "label": "Thiết bị và phụ tùng ngành thép khác",
+  "migrationStatus": "pending"
+}
+

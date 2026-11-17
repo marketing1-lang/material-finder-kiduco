@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "descaling-nozzle",
+  "legacyId": "descaling_nozzle",
+  "groupId": "steel",
+  "label": "Béc phun làm mát và tẩy gỉ phôi thép",
+  "migrationStatus": "pending"
+}
+

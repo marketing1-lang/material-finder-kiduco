@@ -1,0 +1,215 @@
+{
+  "id": "jeil-jic-3063",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 3063",
+  "model_key": "3063",
+  "title": "JEIL JIC 3063 — PTFE Fiber Packing",
+  "name_en": "PTFE Fiber Packing",
+  "aliases": [
+    "JIC 3063",
+    "JIC3063",
+    "JEIL 3063"
+  ],
+  "is_series": false,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "gland_packing",
+  "import_scope": "separate_product_type",
+  "composition": "Braided pure PTFE yarn",
+  "features_en": "JIC 3063\nPTFE Fiber Packing 테프론 섬유 패킹\nPure PTFE fiber yarns are braided into a packing in square or lattice-\nsection type. Excellent heat resistant and chemical resistant, but suitable for\nplaces where contamination of must be avoided because of excellent pH 0~14\nresistance against chemicals and corrosion. Outer cooling device is required Max. Temp.(°C) 260 (500°F)\nwhen heated packing is likely to stick to shaft in operation due to nature of\nMax. Pressure 100kgf /cm2\nPTFE. Suitable for fusing alkali, metal, acid except hot acid, alkaline\nsolvents, rotary machine, reciprocating machine, valve, etc.\n",
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": 260,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": 9.80665,
+    "pressure_max_bar": 98.0665,
+    "pressure_as_printed": "100 kgf/cm2",
+    "basis": "maximum_service_as_printed",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": null,
+    "simultaneous_tp_verified": false
+  },
+  "properties": [
+    {
+      "name": "pH_range",
+      "value": [
+        0,
+        14
+      ],
+      "unit": null,
+      "qualifier": "catalogue_range_not_universal_chemical_approval",
+      "test_method_as_printed": null,
+      "conditions": {},
+      "value_as_printed": "[0, 14]",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 46,
+        "printed_page": 48,
+        "section": null,
+        "page_text": "source-pages/page-046.md",
+        "page_image": "assets/pages/page-046.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    }
+  ],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": null,
+    "rating_column": null,
+    "scope": "not_assigned",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "notes": []
+  },
+  "standards_claims": [],
+  "application_guidance": [],
+  "notes": [],
+  "source_pages_pdf": [
+    46,
+    51
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 46,
+      "printed_page": 48,
+      "section": null,
+      "page_text": "source-pages/page-046.md",
+      "page_image": "assets/pages/page-046.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 51,
+      "printed_page": 53,
+      "section": null,
+      "page_text": "source-pages/page-051.md",
+      "page_image": "assets/pages/page-051.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p051-t01",
+    "jeil-p051-t02"
+  ],
+  "source_page_images": [
+    "assets/pages/page-046.jpg",
+    "assets/pages/page-051.jpg"
+  ],
+  "product_images": [
+    {
+      "id": "jeil-image-034",
+      "file": "assets/products/jeil-p046-034.jpg",
+      "product_keys": [
+        "3063"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.11509805865791696,
+        0.19606482843339132,
+        0.2775896830333132,
+        0.28926640890296684
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 46,
+        "printed_page": 48,
+        "section": null,
+        "page_text": "source-pages/page-046.md",
+        "page_image": "assets/pages/page-046.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X252"
+    }
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 46,
+      "printed_page": 48,
+      "section": null,
+      "page_text": "source-pages/page-046.md",
+      "page_image": "assets/pages/page-046.jpg"
+    },
+    "fields": {
+      "limits": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 46,
+          "printed_page": 48,
+          "section": "Application / service limits",
+          "page_text": "source-pages/page-046.md",
+          "page_image": "assets/pages/page-046.jpg"
+        }
+      ],
+      "application_flags_as_printed": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 51,
+          "printed_page": 53,
+          "section": "Properties",
+          "page_text": "source-pages/page-051.md",
+          "page_image": "assets/pages/page-051.jpg"
+        }
+      ],
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 46,
+          "printed_page": 48,
+          "section": "Product description",
+          "page_text": "source-pages/page-046.md",
+          "page_image": "assets/pages/page-046.jpg"
+        }
+      ],
+      "features_en": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 46,
+          "printed_page": 48,
+          "section": "Product text; raw excerpt can interleave limits",
+          "page_text": "source-pages/page-046.md",
+          "page_image": "assets/pages/page-046.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "applications_en",
+      "color"
+    ]
+  },
+  "engineering_review_required": true,
+  "application_flags_as_printed": {
+    "valves": "O",
+    "centrifugal_pumps": "X",
+    "pistons": "O",
+    "chemicals": "O"
+  },
+  "description_excerpt_as_extracted": "JIC 3063\nPTFE Fiber Packing 테프론 섬유 패킹\nPure PTFE fiber yarns are braided into a packing in square or lattice-\nsection type. Excellent heat resistant and chemical resistant, but suitable for\nplaces where contamination of must be avoided because of excellent pH 0~14\nresistance against chemicals and corrosion. Outer cooling device is required Max. Temp.(°C) 260 (500°F)\nwhen heated packing is likely to stick to shaft in operation due to nature of\nMax. Pressure 100kgf /cm2\nPTFE. Suitable for fusing alkali, metal, acid except hot acid, alkaline\nsolvents, rotary machine, reciprocating machine, valve, etc.\n--\nPTFE 섬유를 8편 또는 격자편으로 편조한 패킹. 내약품, 내식성 등이 극히 우수.\n패킹에 의한 유체 오염을 피하는 용도에 적합. PTFE는 저마찰성이지만 열팽창율이\n높고, 열전도율이 낮아 마찰면의 발열이 커 열부착의 위험성이 있을 때는 외부냉각\n이 필요. 용융알카리 금속, 고온불소를 제외한 전 산, 알카리, 용제, 회전기기, 왕복\n동기기, 밸브 등에 사용.\n",
+  "known_issue_indices": [
+    6,
+    13,
+    14
+  ]
+}

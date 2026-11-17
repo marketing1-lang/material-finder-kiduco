@@ -1,0 +1,591 @@
+{
+  "columns": [
+    "NR",
+    "NBR",
+    "CR",
+    "EPDM",
+    "SL",
+    "SBR",
+    "FKM",
+    "IIR"
+  ],
+  "legend": {
+    "◎": "Excellent",
+    "◯": "Good",
+    "△": "Suitable",
+    "X": "Unsuitable",
+    "null": "Blank / extraction missing; consult image"
+  },
+  "rows": [
+    {
+      "property_as_printed": "Hardness(Shore A))",
+      "values": {
+        "NR": "70±5",
+        "NBR": "60±5",
+        "CR": "60±5",
+        "EPDM": "75±5",
+        "SL": "65±5",
+        "SBR": "60±5",
+        "FKM": "75±5",
+        "IIR": "60±5"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      },
+      "bbox_pdf_points": [
+        83.362,
+        290.979,
+        534.071,
+        310.822
+      ]
+    },
+    {
+      "property_as_printed": "Tensile Strength(kgf/cm2)",
+      "values": {
+        "NR": "min.70",
+        "NBR": "min.80",
+        "CR": "min.60",
+        "EPDM": "min.152",
+        "SL": "min.80",
+        "SBR": "min.30",
+        "FKM": "min.93",
+        "IIR": "min.70"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      },
+      "bbox_pdf_points": [
+        83.362,
+        310.822,
+        534.071,
+        330.664
+      ]
+    },
+    {
+      "property_as_printed": "Elongation(%)",
+      "values": {
+        "NR": "min.150",
+        "NBR": "min.300",
+        "CR": "min.350",
+        "EPDM": "min.240",
+        "SL": "min.100",
+        "SBR": "min.150",
+        "FKM": "min.220",
+        "IIR": "min.350"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      },
+      "bbox_pdf_points": [
+        83.362,
+        330.664,
+        534.071,
+        350.507
+      ]
+    },
+    {
+      "property_as_printed": "Rebound Resilience",
+      "values": {
+        "NR": "◎",
+        "NBR": "◯",
+        "CR": "◎",
+        "EPDM": "◯",
+        "SL": "◎",
+        "SBR": "◯",
+        "FKM": "△",
+        "IIR": "△"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      },
+      "bbox_pdf_points": [
+        83.362,
+        350.507,
+        534.071,
+        370.35
+      ]
+    },
+    {
+      "property_as_printed": "Service Temp.(°C)",
+      "values": {
+        "NR": "-20~100",
+        "NBR": "-30~120",
+        "CR": "-30~120",
+        "EPDM": "-40~150",
+        "SL": "-60~200",
+        "SBR": "-20~100",
+        "FKM": "-20~200",
+        "IIR": "-40~120"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      },
+      "bbox_pdf_points": [
+        83.362,
+        370.35,
+        534.071,
+        390.192
+      ]
+    },
+    {
+      "property_as_printed": "Wear Resistance",
+      "values": {
+        "NR": "◯",
+        "NBR": "◎",
+        "CR": "◯",
+        "EPDM": "△",
+        "SL": "△",
+        "SBR": "◎",
+        "FKM": "◯",
+        "IIR": "△"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      },
+      "bbox_pdf_points": [
+        83.362,
+        390.192,
+        534.071,
+        410.035
+      ]
+    },
+    {
+      "property_as_printed": "Flexibility",
+      "values": {
+        "NR": "◎",
+        "NBR": "◯",
+        "CR": "◯",
+        "EPDM": "◯",
+        "SL": "△",
+        "SBR": "◯",
+        "FKM": "◯",
+        "IIR": "◎"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      },
+      "bbox_pdf_points": [
+        83.362,
+        410.035,
+        534.071,
+        429.877
+      ]
+    },
+    {
+      "property_as_printed": "Ozone Resistance",
+      "values": {
+        "NR": "X",
+        "NBR": "X",
+        "CR": "◯",
+        "EPDM": "◎",
+        "SL": "◎",
+        "SBR": "X",
+        "FKM": "◎",
+        "IIR": "◎"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      },
+      "bbox_pdf_points": [
+        83.362,
+        429.877,
+        534.071,
+        449.72
+      ]
+    },
+    {
+      "property_as_printed": "Gas permeability",
+      "values": {
+        "NR": "△",
+        "NBR": "◯",
+        "CR": "◯",
+        "EPDM": "△",
+        "SL": "X",
+        "SBR": "△",
+        "FKM": "◯",
+        "IIR": "◎"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      },
+      "bbox_pdf_points": [
+        83.362,
+        449.72,
+        534.071,
+        469.562
+      ]
+    },
+    {
+      "property_as_printed": "Flame Resistance of Salt Tolerance",
+      "values": {
+        "NR": "X",
+        "NBR": "X",
+        "CR": "◯",
+        "EPDM": "X",
+        "SL": "△",
+        "SBR": "X",
+        "FKM": "◎",
+        "IIR": "X"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      },
+      "bbox_pdf_points": [
+        83.362,
+        469.562,
+        534.071,
+        492.24
+      ]
+    },
+    {
+      "property_as_printed": "Lubricant",
+      "values": {
+        "NR": "X",
+        "NBR": "◎",
+        "CR": "◯",
+        "EPDM": "X",
+        "SL": "◯",
+        "SBR": "X",
+        "FKM": "◎",
+        "IIR": "X"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      },
+      "bbox_pdf_points": [
+        83.362,
+        492.24,
+        534.071,
+        512.082
+      ]
+    },
+    {
+      "property_as_printed": "Gasoline",
+      "values": {
+        "NR": "X",
+        "NBR": "◯",
+        "CR": "△",
+        "EPDM": "X",
+        "SL": "X",
+        "SBR": "X",
+        "FKM": "◎",
+        "IIR": "X"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      },
+      "bbox_pdf_points": [
+        83.362,
+        512.082,
+        534.071,
+        531.924
+      ]
+    },
+    {
+      "property_as_printed": "Aliphatic Hydrocarbon",
+      "values": {
+        "NR": "X",
+        "NBR": "◎",
+        "CR": "◯",
+        "EPDM": "X",
+        "SL": "X",
+        "SBR": "X",
+        "FKM": "◎",
+        "IIR": "X"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      },
+      "bbox_pdf_points": [
+        83.362,
+        531.924,
+        534.071,
+        551.767
+      ]
+    },
+    {
+      "property_as_printed": "Hydrocarbon",
+      "values": {
+        "NR": "X",
+        "NBR": "X",
+        "CR": "X",
+        "EPDM": "X",
+        "SL": "X",
+        "SBR": "X",
+        "FKM": "◯",
+        "IIR": "X"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      },
+      "bbox_pdf_points": [
+        83.362,
+        551.767,
+        534.071,
+        571.611
+      ]
+    },
+    {
+      "property_as_printed": "Aromatic hydrocarbon",
+      "values": {
+        "NR": "X",
+        "NBR": "X",
+        "CR": "X",
+        "EPDM": "X",
+        "SL": "X",
+        "SBR": "X",
+        "FKM": "◎",
+        "IIR": "X"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      },
+      "bbox_pdf_points": [
+        83.362,
+        571.611,
+        534.071,
+        591.452
+      ]
+    },
+    {
+      "property_as_printed": "Alcohol",
+      "values": {
+        "NR": "◎",
+        "NBR": "◎",
+        "CR": "◎",
+        "EPDM": "◎",
+        "SL": "△",
+        "SBR": "◎",
+        "FKM": "◯",
+        "IIR": "◎"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      },
+      "bbox_pdf_points": [
+        83.362,
+        591.452,
+        534.071,
+        611.295
+      ]
+    },
+    {
+      "property_as_printed": "Ketone",
+      "values": {
+        "NR": "◯",
+        "NBR": "◯",
+        "CR": "◎",
+        "EPDM": "◎",
+        "SL": "◯",
+        "SBR": "◯",
+        "FKM": "△",
+        "IIR": "◎"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      },
+      "bbox_pdf_points": [
+        83.362,
+        611.295,
+        534.071,
+        631.137
+      ]
+    },
+    {
+      "property_as_printed": "Water",
+      "values": {
+        "NR": "◎",
+        "NBR": "◎",
+        "CR": "◎",
+        "EPDM": "◎",
+        "SL": "◎",
+        "SBR": "◎",
+        "FKM": "◎",
+        "IIR": "◎"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      },
+      "bbox_pdf_points": [
+        83.362,
+        631.137,
+        534.071,
+        650.98
+      ]
+    },
+    {
+      "property_as_printed": "Weak Acid",
+      "values": {
+        "NR": "◯",
+        "NBR": "◯",
+        "CR": "◎",
+        "EPDM": "◎",
+        "SL": "◯",
+        "SBR": "◯",
+        "FKM": "◎",
+        "IIR": "◎"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      },
+      "bbox_pdf_points": [
+        83.362,
+        650.98,
+        534.071,
+        670.822
+      ]
+    },
+    {
+      "property_as_printed": "Strong Acid",
+      "values": {
+        "NR": "X",
+        "NBR": "X",
+        "CR": "△",
+        "EPDM": "◯",
+        "SL": "X",
+        "SBR": "X",
+        "FKM": "◎",
+        "IIR": "◯"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      },
+      "bbox_pdf_points": [
+        83.362,
+        670.822,
+        534.071,
+        690.665
+      ]
+    },
+    {
+      "property_as_printed": "Alkali",
+      "values": {
+        "NR": "◯",
+        "NBR": "◯",
+        "CR": "◎",
+        "EPDM": "◎",
+        "SL": "◯",
+        "SBR": "◯",
+        "FKM": "△",
+        "IIR": "◎"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 53,
+        "printed_page": 55,
+        "section": null,
+        "page_text": "source-pages/page-053.md",
+        "page_image": "assets/pages/page-053.jpg"
+      },
+      "bbox_pdf_points": [
+        83.362,
+        690.665,
+        534.071,
+        710.507
+      ]
+    }
+  ],
+  "notes": [
+    "Separate legend from A/B/C sheet chart. Preserve source broad hydrocarbon row labels; no application conditions are supplied."
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "tombo-9082-bl",
+  "brand": "TOMBO",
+  "manufacturer": "NICHIAS Corporation",
+  "model_code": "9082-BL",
+  "name_en": "NAFLON™ PTFE thread seal tape",
+  "title": "TOMBO 9082-BL - NAFLON™ PTFE thread seal tape",
+  "is_series": false,
+  "identity_basis": "product_number_index",
+  "aliases": [
+    "9082-BL",
+    "TOMBO 9082-BL",
+    "NAFLON™ PTFE thread seal tape"
+  ],
+  "category": "thread_seal",
+  "family": "NAFLON",
+  "product_type": "ptfe_thread_seal_tape",
+  "import_scope": "accessory",
+  "composition": "Unsintered extruded and rolled PTFE thread seal tape.",
+  "features_en": null,
+  "applications_en": "Tapered-thread screw couplings; exclude combustible and toxic gases.",
+  "color": null,
+  "limits": {
+    "temperature_min_c": -200,
+    "temperature_max_c": 260,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "basis": "independent_explicit_text_limits",
+    "simultaneous_tp_verified": false,
+    "conditional_limits": [],
+    "pressure_by_fluid": [],
+    "source_refs": [
+      {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 66,
+        "printed_page": 65,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-066.md",
+        "page_image": "assets/pages/page-066.jpg"
+      }
+    ]
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": "Combustible gases or toxic gases.",
+    "test_results": [],
+    "notes": [],
+    "source_refs": [
+      {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 66,
+        "printed_page": 65,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-066.md",
+        "page_image": "assets/pages/page-066.jpg"
+      }
+    ]
+  },
+  "properties": [],
+  "design_criteria": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "variants": [],
+  "related_product_ids": [
+    "tombo-9082"
+  ],
+  "material_grade_ids": [],
+  "standards_claims": [],
+  "notes": [],
+  "source_pages_pdf": [
+    66
+  ],
+  "source_refs": [
+    {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 66,
+      "printed_page": 65,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-066.md",
+      "page_image": "assets/pages/page-066.jpg"
+    }
+  ],
+  "source_table_ids": [],
+  "product_images": [
+    {
+      "image_id": "image-066-03",
+      "file": "assets/extracted/page-066-image-03.jpg",
+      "caption": "Shared PTFE thread-seal tape photo",
+      "scope": "family_or_variant_representation",
+      "source_ref": {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 66,
+        "printed_page": 65,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-066.md",
+        "page_image": "assets/pages/page-066.jpg"
+      }
+    }
+  ],
+  "source_page_images": [
+    "assets/pages/page-066.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 7,
+      "printed_page": 6,
+      "section": "Product-number index",
+      "table_id": null,
+      "page_text": "source-pages/page-007.md",
+      "page_image": "assets/pages/page-007.jpg",
+      "column": "right",
+      "row_1_based": 20,
+      "raw_line": "9082-BL NAFLONTM PTFE thread seal tape 65",
+      "crop_bbox_pdf_points": [
+        311,
+        153,
+        539,
+        786
+      ]
+    },
+    "fields": {
+      "composition": {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 66,
+        "printed_page": 65,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-066.md",
+        "page_image": "assets/pages/page-066.jpg"
+      },
+      "applications_en": {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 66,
+        "printed_page": 65,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-066.md",
+        "page_image": "assets/pages/page-066.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "color",
+      "limits.pressure_max_mpa"
+    ]
+  },
+  "engineering_review_required": true
+}

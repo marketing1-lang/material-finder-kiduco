@@ -1,0 +1,590 @@
+{
+  "id": "valqua-mf300",
+  "brand": "VALQUA",
+  "manufacturer_as_printed": "NIPPON VALQUA INDUSTRIES",
+  "model_code": "MF300",
+  "variant_key": null,
+  "is_series": false,
+  "catalogue_code_raw": "MF300",
+  "name_en": "BRIGHTHYPER",
+  "title": "VALQUA MF300",
+  "aliases": [
+    "MF300",
+    "BRIGHTHYPER"
+  ],
+  "category": "soft_gasket",
+  "family": "High Performance Non-asbestos Sheet",
+  "product_type": "sheet_gasket",
+  "import_scope": "gasket_material",
+  "composition": "PTFE, alumina",
+  "features_en": "Solid white high-performance sheet for acid and alkaline applications; observe excluded fluids.",
+  "applications_en": "Joint sections of pipe flanges, valve bonnets, towers and tanks, ovens, pressure vessels and heat exchangers; see product-specific catalogue text.",
+  "color": "White / None",
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": "Polymerizable monomer, toxic gas",
+    "rating_system": null,
+    "notes": []
+  },
+  "limits": {
+    "temperature_min_c": -200,
+    "temperature_max_c": 300,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": 3.5,
+    "pressure_max_bar": 35.0,
+    "pressure_reference": "not_stated",
+    "basis": "independent_service_limits",
+    "simultaneous_tp_verified": false,
+    "pressure_by_fluid": [],
+    "conditional_limits": [],
+    "source_refs": [
+      {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 11,
+        "printed_page": 8,
+        "table_id": "pdf-11-table-01",
+        "section": null,
+        "page_text": "source-pages/page-11.md",
+        "page_image": "assets/pages/page-11.jpg"
+      }
+    ]
+  },
+  "dimensions": {
+    "options": [
+      {
+        "thicknesses_mm": [
+          1.5,
+          3
+        ],
+        "sheet_sizes_mm": [
+          [
+            1270,
+            1270
+          ]
+        ]
+      }
+    ],
+    "source_refs": [
+      {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 11,
+        "printed_page": 8,
+        "table_id": "pdf-11-table-02",
+        "section": null,
+        "page_text": "source-pages/page-11.md",
+        "page_image": "assets/pages/page-11.jpg"
+      }
+    ]
+  },
+  "properties": [
+    {
+      "key": "tensile_strength_cd",
+      "value": 12.0,
+      "raw_value": "12.0",
+      "unit": "MPa",
+      "sample_thickness_mm": 1.5,
+      "condition": null,
+      "test_method": null,
+      "value_type": "measured_not_regulatory",
+      "source_ref": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 16,
+        "printed_page": 13,
+        "table_id": "pdf-16-table-03",
+        "section": null,
+        "page_text": "source-pages/page-16.md",
+        "page_image": "assets/pages/page-16.jpg",
+        "row_1_based": 1,
+        "column_1_based": 8
+      }
+    },
+    {
+      "key": "tensile_strength_cd",
+      "value": 14.1,
+      "raw_value": "14.1",
+      "unit": "MPa",
+      "sample_thickness_mm": 3.0,
+      "condition": null,
+      "test_method": null,
+      "value_type": "measured_not_regulatory",
+      "source_ref": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 16,
+        "printed_page": 13,
+        "table_id": "pdf-16-table-03",
+        "section": null,
+        "page_text": "source-pages/page-16.md",
+        "page_image": "assets/pages/page-16.jpg",
+        "row_1_based": 1,
+        "column_1_based": 9
+      }
+    },
+    {
+      "key": "compressibility",
+      "value": 5.0,
+      "raw_value": "5",
+      "unit": "%",
+      "sample_thickness_mm": 1.5,
+      "condition": {
+        "applied_stress_mpa": 34.3
+      },
+      "test_method": null,
+      "value_type": "measured_not_regulatory",
+      "source_ref": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 16,
+        "printed_page": 13,
+        "table_id": "pdf-16-table-03",
+        "section": null,
+        "page_text": "source-pages/page-16.md",
+        "page_image": "assets/pages/page-16.jpg",
+        "row_1_based": 2,
+        "column_1_based": 8
+      }
+    },
+    {
+      "key": "compressibility",
+      "value": 4.0,
+      "raw_value": "4",
+      "unit": "%",
+      "sample_thickness_mm": 3.0,
+      "condition": {
+        "applied_stress_mpa": 34.3
+      },
+      "test_method": null,
+      "value_type": "measured_not_regulatory",
+      "source_ref": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 16,
+        "printed_page": 13,
+        "table_id": "pdf-16-table-03",
+        "section": null,
+        "page_text": "source-pages/page-16.md",
+        "page_image": "assets/pages/page-16.jpg",
+        "row_1_based": 2,
+        "column_1_based": 9
+      }
+    },
+    {
+      "key": "recovery",
+      "value": 32.0,
+      "raw_value": "32",
+      "unit": "%",
+      "sample_thickness_mm": 1.5,
+      "condition": {
+        "applied_stress_mpa": 34.3
+      },
+      "test_method": null,
+      "value_type": "measured_not_regulatory",
+      "source_ref": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 16,
+        "printed_page": 13,
+        "table_id": "pdf-16-table-03",
+        "section": null,
+        "page_text": "source-pages/page-16.md",
+        "page_image": "assets/pages/page-16.jpg",
+        "row_1_based": 3,
+        "column_1_based": 8
+      }
+    },
+    {
+      "key": "recovery",
+      "value": 36.0,
+      "raw_value": "36",
+      "unit": "%",
+      "sample_thickness_mm": 3.0,
+      "condition": {
+        "applied_stress_mpa": 34.3
+      },
+      "test_method": null,
+      "value_type": "measured_not_regulatory",
+      "source_ref": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 16,
+        "printed_page": 13,
+        "table_id": "pdf-16-table-03",
+        "section": null,
+        "page_text": "source-pages/page-16.md",
+        "page_image": "assets/pages/page-16.jpg",
+        "row_1_based": 3,
+        "column_1_based": 9
+      }
+    },
+    {
+      "key": "density",
+      "value": 2910.0,
+      "raw_value": "2910",
+      "unit": "kg/m3",
+      "sample_thickness_mm": 1.5,
+      "condition": null,
+      "test_method": null,
+      "value_type": "measured_not_regulatory",
+      "source_ref": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 16,
+        "printed_page": 13,
+        "table_id": "pdf-16-table-03",
+        "section": null,
+        "page_text": "source-pages/page-16.md",
+        "page_image": "assets/pages/page-16.jpg",
+        "row_1_based": 5,
+        "column_1_based": 8
+      }
+    },
+    {
+      "key": "density",
+      "value": 2839.0,
+      "raw_value": "2839",
+      "unit": "kg/m3",
+      "sample_thickness_mm": 3.0,
+      "condition": null,
+      "test_method": null,
+      "value_type": "measured_not_regulatory",
+      "source_ref": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 16,
+        "printed_page": 13,
+        "table_id": "pdf-16-table-03",
+        "section": null,
+        "page_text": "source-pages/page-16.md",
+        "page_image": "assets/pages/page-16.jpg",
+        "row_1_based": 5,
+        "column_1_based": 9
+      }
+    },
+    {
+      "key": "creep_relaxation",
+      "value": 16.9,
+      "raw_value": "16.9",
+      "unit": "%",
+      "sample_thickness_mm": 1.5,
+      "condition": {
+        "temperature_c": 100,
+        "duration_h": 22,
+        "applied_stress_mpa": 20.6
+      },
+      "test_method": null,
+      "value_type": "measured_not_regulatory",
+      "source_ref": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 16,
+        "printed_page": 13,
+        "table_id": "pdf-16-table-06",
+        "section": null,
+        "page_text": "source-pages/page-16.md",
+        "page_image": "assets/pages/page-16.jpg",
+        "row_1_based": 1,
+        "column_1_based": 8
+      }
+    },
+    {
+      "key": "creep_relaxation",
+      "value": 30.2,
+      "raw_value": "30.2",
+      "unit": "%",
+      "sample_thickness_mm": 3.0,
+      "condition": {
+        "temperature_c": 100,
+        "duration_h": 22,
+        "applied_stress_mpa": 20.6
+      },
+      "test_method": null,
+      "value_type": "measured_not_regulatory",
+      "source_ref": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 16,
+        "printed_page": 13,
+        "table_id": "pdf-16-table-06",
+        "section": null,
+        "page_text": "source-pages/page-16.md",
+        "page_image": "assets/pages/page-16.jpg",
+        "row_1_based": 1,
+        "column_1_based": 9
+      }
+    },
+    {
+      "key": "creep_relaxation",
+      "value": 35.8,
+      "raw_value": "35.8",
+      "unit": "%",
+      "sample_thickness_mm": 1.5,
+      "condition": {
+        "temperature_c": 200,
+        "duration_h": 22,
+        "applied_stress_mpa": 20.6
+      },
+      "test_method": null,
+      "value_type": "measured_not_regulatory",
+      "source_ref": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 16,
+        "printed_page": 13,
+        "table_id": "pdf-16-table-06",
+        "section": null,
+        "page_text": "source-pages/page-16.md",
+        "page_image": "assets/pages/page-16.jpg",
+        "row_1_based": 2,
+        "column_1_based": 8
+      }
+    },
+    {
+      "key": "creep_relaxation",
+      "value": 55.0,
+      "raw_value": "55.0",
+      "unit": "%",
+      "sample_thickness_mm": 3.0,
+      "condition": {
+        "temperature_c": 200,
+        "duration_h": 22,
+        "applied_stress_mpa": 20.6
+      },
+      "test_method": null,
+      "value_type": "measured_not_regulatory",
+      "source_ref": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 16,
+        "printed_page": 13,
+        "table_id": "pdf-16-table-06",
+        "section": null,
+        "page_text": "source-pages/page-16.md",
+        "page_image": "assets/pages/page-16.jpg",
+        "row_1_based": 2,
+        "column_1_based": 9
+      }
+    }
+  ],
+  "design_criteria": [
+    {
+      "thickness_mm": 3,
+      "gasket_factor_m": 2,
+      "minimum_design_seating_stress_mpa": 11,
+      "recommended_tightening_stress_liquid_mpa": 25.5,
+      "recommended_tightening_stress_gas_mpa": 35,
+      "source_ref": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 11,
+        "printed_page": 8,
+        "table_id": "pdf-11-table-03",
+        "section": null,
+        "page_text": "source-pages/page-11.md",
+        "page_image": "assets/pages/page-11.jpg"
+      },
+      "note": "Ứng suất trên diện tích tiếp xúc gioăng, chưa kể end force do áp suất lưu chất; không phải áp suất vận hành."
+    },
+    {
+      "thickness_mm": 1.5,
+      "gasket_factor_m": 2.75,
+      "minimum_design_seating_stress_mpa": 25.5,
+      "recommended_tightening_stress_liquid_mpa": 25.5,
+      "recommended_tightening_stress_gas_mpa": 35,
+      "source_ref": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 11,
+        "printed_page": 8,
+        "table_id": "pdf-11-table-03",
+        "section": null,
+        "page_text": "source-pages/page-11.md",
+        "page_image": "assets/pages/page-11.jpg"
+      },
+      "note": "Ứng suất trên diện tích tiếp xúc gioăng, chưa kể end force do áp suất lưu chất; không phải áp suất vận hành."
+    },
+    {
+      "thickness_mm": 1,
+      "gasket_factor_m": 3.5,
+      "minimum_design_seating_stress_mpa": 44.8,
+      "recommended_tightening_stress_liquid_mpa": 25.5,
+      "recommended_tightening_stress_gas_mpa": 35,
+      "source_ref": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 11,
+        "printed_page": 8,
+        "table_id": "pdf-11-table-03",
+        "section": null,
+        "page_text": "source-pages/page-11.md",
+        "page_image": "assets/pages/page-11.jpg"
+      },
+      "note": "Ứng suất trên diện tích tiếp xúc gioăng, chưa kể end force do áp suất lưu chất; không phải áp suất vận hành."
+    }
+  ],
+  "variants": [],
+  "certifications": [],
+  "claims": [],
+  "notes": [],
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [],
+    "pt_status": "chart_present_not_digitized",
+    "requires_engineering_review": true
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 51,
+      "printed_page": 48,
+      "table_id": "pdf-51-table-01",
+      "section": null,
+      "page_text": "source-pages/page-51.md",
+      "page_image": "assets/pages/page-51.jpg",
+      "row_1_based": 22,
+      "side": "right"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 11,
+        "printed_page": 8,
+        "table_id": null,
+        "section": null,
+        "page_text": "source-pages/page-11.md",
+        "page_image": "assets/pages/page-11.jpg"
+      },
+      "color": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 11,
+        "printed_page": 8,
+        "table_id": null,
+        "section": null,
+        "page_text": "source-pages/page-11.md",
+        "page_image": "assets/pages/page-11.jpg"
+      },
+      "applications_en": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 11,
+        "printed_page": 8,
+        "table_id": null,
+        "section": null,
+        "page_text": "source-pages/page-11.md",
+        "page_image": "assets/pages/page-11.jpg"
+      },
+      "chemical_compatibility": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 11,
+        "printed_page": 8,
+        "table_id": null,
+        "section": null,
+        "page_text": "source-pages/page-11.md",
+        "page_image": "assets/pages/page-11.jpg"
+      },
+      "features_en": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 11,
+        "printed_page": 8,
+        "table_id": null,
+        "section": null,
+        "page_text": "source-pages/page-11.md",
+        "page_image": "assets/pages/page-11.jpg"
+      }
+    }
+  },
+  "source_pages_printed": [
+    8,
+    9,
+    13,
+    14
+  ],
+  "source_pages_pdf": [
+    11,
+    12,
+    16,
+    17
+  ],
+  "source_refs": [
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 11,
+      "printed_page": 8,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-11.md",
+      "page_image": "assets/pages/page-11.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 12,
+      "printed_page": 9,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-12.md",
+      "page_image": "assets/pages/page-12.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 16,
+      "printed_page": 13,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-16.md",
+      "page_image": "assets/pages/page-16.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 17,
+      "printed_page": 14,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-17.md",
+      "page_image": "assets/pages/page-17.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-11-table-01",
+    "pdf-11-table-02",
+    "pdf-11-table-03",
+    "pdf-12-table-01",
+    "pdf-12-table-02",
+    "pdf-16-table-01",
+    "pdf-16-table-02",
+    "pdf-16-table-03",
+    "pdf-16-table-04",
+    "pdf-16-table-05",
+    "pdf-16-table-06",
+    "pdf-16-table-07",
+    "pdf-17-table-01"
+  ],
+  "product_images": [
+    {
+      "path": "assets/extracted/pdf-11-image-02.jpg",
+      "role": "product_image",
+      "source_ref": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 11,
+        "printed_page": 8,
+        "table_id": null,
+        "section": null,
+        "page_text": "source-pages/page-11.md",
+        "page_image": "assets/pages/page-11.jpg"
+      },
+      "source_image_id": "pdf-11-image-02",
+      "caption_context": "Photo in the section explicitly labelled VALQUA No.MF300"
+    }
+  ],
+  "source_page_images": [
+    "assets/pages/page-11.jpg",
+    "assets/pages/page-12.jpg",
+    "assets/pages/page-16.jpg",
+    "assets/pages/page-17.jpg"
+  ],
+  "pt_envelope": {
+    "status": "chart_present_not_digitized",
+    "points": [],
+    "source_refs": [
+      {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 12,
+        "printed_page": 9,
+        "table_id": null,
+        "section": "Allowable ranges per fluid",
+        "page_text": "source-pages/page-12.md",
+        "page_image": "assets/pages/page-12.jpg"
+      }
+    ],
+    "note": "Đồ thị gốc giữ ở ảnh trang. Chưa số hóa; không dùng các số trục từ lớp chữ làm điểm đường cong."
+  },
+  "source_raster_image_ids": [
+    "pdf-11-image-01",
+    "pdf-11-image-02"
+  ]
+}

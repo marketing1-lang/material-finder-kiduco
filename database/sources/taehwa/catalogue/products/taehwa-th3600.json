@@ -1,0 +1,535 @@
+{
+  "id": "taehwa-th3600",
+  "brand": "TAEHWA",
+  "brand_display": "TaeHwa Kalpa Seal",
+  "manufacturer": "TaeHwa Kalpa Seal Co., Ltd.",
+  "model_code": "TH3600",
+  "name_en": "High-Performance Line Compressed Non-Asbestos Joint Sheet & Gasket",
+  "title": "TaeHwa TH3600 - High-Performance Line Compressed Non-Asbestos Joint Sheet & Gasket",
+  "aliases": [
+    "TH3600",
+    "TH 3600",
+    "TaeHwa TH3600"
+  ],
+  "identity_basis": "catalogue_index",
+  "is_series": false,
+  "category": "sheet_gasket",
+  "family": "Compressed non-asbestos",
+  "product_type": "compressed_fiber_sheet",
+  "import_scope": "gasket_material",
+  "composition": "Non-asbestos fibers with oil-resistant synthetic rubber, hot-calendered.",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "basis": "short_term_peaks_only_normal_range_in_chart",
+    "peak_limits": [
+      {
+        "temperature_max_c": 550,
+        "pressure_max_mpa": 5.88,
+        "pressure_max_bar": 58.8,
+        "pressure_as_printed": "60 kgf/cm2 [5.88 MPa]",
+        "pressure_kgf_cm2": 60,
+        "basis": "short_term_peak_not_continuous",
+        "simultaneous_tp_verified": false,
+        "source_ref": {
+          "source_id": "taehwa-rev201805",
+          "pdf_page": 12,
+          "printed_page": 12,
+          "section": "Application",
+          "table_id": null,
+          "page_text": "source-pages/page-12.md",
+          "page_image": "assets/pages/page-12.jpg"
+        }
+      }
+    ],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "simultaneous_tp_verified": false,
+    "source_refs": []
+  },
+  "properties": [
+    {
+      "name": "tensile_strength_across_grain",
+      "value": 13.7,
+      "unit": "MPa",
+      "conditions": {},
+      "test_method_as_printed": "ASTM F152",
+      "qualifier": "typical_value",
+      "value_as_printed": "13.7",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 12,
+        "printed_page": 12,
+        "section": "tensile_strength_across_grain",
+        "table_id": null,
+        "page_text": "source-pages/page-12.md",
+        "page_image": "assets/pages/page-12.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    },
+    {
+      "name": "compressibility",
+      "value": [
+        7,
+        17
+      ],
+      "unit": "%",
+      "conditions": {},
+      "test_method_as_printed": "ASTM F36J",
+      "qualifier": "typical_range",
+      "value_as_printed": "[7, 17]",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 12,
+        "printed_page": 12,
+        "section": "compressibility",
+        "table_id": null,
+        "page_text": "source-pages/page-12.md",
+        "page_image": "assets/pages/page-12.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    },
+    {
+      "name": "recovery",
+      "value": 40,
+      "unit": "%",
+      "conditions": {},
+      "test_method_as_printed": "ASTM F36J",
+      "qualifier": "minimum_as_printed",
+      "value_as_printed": "40",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 12,
+        "printed_page": 12,
+        "section": "recovery",
+        "table_id": null,
+        "page_text": "source-pages/page-12.md",
+        "page_image": "assets/pages/page-12.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    },
+    {
+      "name": "thickness_increase",
+      "value": 10,
+      "unit": "%",
+      "conditions": {
+        "fluid": "ASTM #3 Oil",
+        "temperature_c": 150,
+        "duration_h": 5
+      },
+      "test_method_as_printed": "ASTM F146",
+      "qualifier": "maximum_as_printed",
+      "value_as_printed": "10",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 12,
+        "printed_page": 12,
+        "section": "thickness_increase",
+        "table_id": null,
+        "page_text": "source-pages/page-12.md",
+        "page_image": "assets/pages/page-12.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    },
+    {
+      "name": "tensile_loss",
+      "value": 30,
+      "unit": "%",
+      "conditions": {
+        "fluid": "ASTM #3 Oil",
+        "temperature_c": 150,
+        "duration_h": 5
+      },
+      "test_method_as_printed": "ASTM F146",
+      "qualifier": "maximum_as_printed",
+      "value_as_printed": "30",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 12,
+        "printed_page": 12,
+        "section": "tensile_loss",
+        "table_id": null,
+        "page_text": "source-pages/page-12.md",
+        "page_image": "assets/pages/page-12.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    },
+    {
+      "name": "thickness_increase",
+      "value": 15,
+      "unit": "%",
+      "conditions": {
+        "fluid": "ASTM Fuel B",
+        "temperature_c_range": [
+          20,
+          30
+        ],
+        "duration_h": 5
+      },
+      "test_method_as_printed": "ASTM F146",
+      "qualifier": "maximum_as_printed",
+      "value_as_printed": "15",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 12,
+        "printed_page": 12,
+        "section": "thickness_increase",
+        "table_id": null,
+        "page_text": "source-pages/page-12.md",
+        "page_image": "assets/pages/page-12.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    },
+    {
+      "name": "weight_increase",
+      "value": 15,
+      "unit": "%",
+      "conditions": {
+        "fluid": "ASTM Fuel B",
+        "temperature_c_range": [
+          20,
+          30
+        ],
+        "duration_h": 5
+      },
+      "test_method_as_printed": "ASTM F146",
+      "qualifier": "maximum_as_printed",
+      "value_as_printed": "15",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 12,
+        "printed_page": 12,
+        "section": "weight_increase",
+        "table_id": null,
+        "page_text": "source-pages/page-12.md",
+        "page_image": "assets/pages/page-12.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    },
+    {
+      "name": "ignition_loss",
+      "value": 38,
+      "unit": "%",
+      "conditions": {
+        "duration_min": 30,
+        "temperature_text_as_printed": "850 C (1123 F) - inconsistent conversion"
+      },
+      "test_method_as_printed": "ASTM F495",
+      "qualifier": "maximum_as_printed",
+      "value_as_printed": "38",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 12,
+        "printed_page": 12,
+        "section": "ignition_loss",
+        "table_id": null,
+        "page_text": "source-pages/page-12.md",
+        "page_image": "assets/pages/page-12.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    }
+  ],
+  "design_criteria": [
+    {
+      "name": "gasket_factor_m",
+      "value": 2,
+      "unit": "1",
+      "conditions": {
+        "thickness_mm": 3.2
+      },
+      "test_method_as_printed": null,
+      "qualifier": "design_criterion",
+      "value_as_printed": "2",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 12,
+        "printed_page": 12,
+        "section": "gasket_factor_m",
+        "table_id": null,
+        "page_text": "source-pages/page-12.md",
+        "page_image": "assets/pages/page-12.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    },
+    {
+      "name": "minimum_design_seating_stress_y",
+      "value": 112,
+      "unit": "kgf/cm2",
+      "conditions": {
+        "thickness_mm": 3.2,
+        "alternative_psi_as_printed": 1600
+      },
+      "test_method_as_printed": null,
+      "qualifier": "design_criterion",
+      "value_as_printed": "112",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 12,
+        "printed_page": 12,
+        "section": "minimum_design_seating_stress_y",
+        "table_id": null,
+        "page_text": "source-pages/page-12.md",
+        "page_image": "assets/pages/page-12.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    },
+    {
+      "name": "gasket_factor_m",
+      "value": 2.75,
+      "unit": "1",
+      "conditions": {
+        "thickness_mm": 1.6
+      },
+      "test_method_as_printed": null,
+      "qualifier": "design_criterion",
+      "value_as_printed": "2.75",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 12,
+        "printed_page": 12,
+        "section": "gasket_factor_m",
+        "table_id": null,
+        "page_text": "source-pages/page-12.md",
+        "page_image": "assets/pages/page-12.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    },
+    {
+      "name": "minimum_design_seating_stress_y",
+      "value": 260,
+      "unit": "kgf/cm2",
+      "conditions": {
+        "thickness_mm": 1.6,
+        "alternative_psi_as_printed": 3700
+      },
+      "test_method_as_printed": null,
+      "qualifier": "design_criterion",
+      "value_as_printed": "260",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 12,
+        "printed_page": 12,
+        "section": "minimum_design_seating_stress_y",
+        "table_id": null,
+        "page_text": "source-pages/page-12.md",
+        "page_image": "assets/pages/page-12.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    },
+    {
+      "name": "gasket_factor_m",
+      "value": 3.5,
+      "unit": "1",
+      "conditions": {
+        "thickness_mm": 0.8
+      },
+      "test_method_as_printed": null,
+      "qualifier": "design_criterion",
+      "value_as_printed": "3.5",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 12,
+        "printed_page": 12,
+        "section": "gasket_factor_m",
+        "table_id": null,
+        "page_text": "source-pages/page-12.md",
+        "page_image": "assets/pages/page-12.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    },
+    {
+      "name": "minimum_design_seating_stress_y",
+      "value": 457,
+      "unit": "kgf/cm2",
+      "conditions": {
+        "thickness_mm": 0.8,
+        "alternative_psi_as_printed": 6500
+      },
+      "test_method_as_printed": null,
+      "qualifier": "design_criterion",
+      "value_as_printed": "457",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 12,
+        "printed_page": 12,
+        "section": "minimum_design_seating_stress_y",
+        "table_id": null,
+        "page_text": "source-pages/page-12.md",
+        "page_image": "assets/pages/page-12.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    }
+  ],
+  "variants": [],
+  "dimensions": {
+    "options": [
+      {
+        "thickness_mm_range": [
+          0.5,
+          3.2
+        ],
+        "sheet_mm": [
+          [
+            1500,
+            1000
+          ],
+          [
+            1500,
+            1500
+          ],
+          [
+            1500,
+            2000
+          ],
+          [
+            1500,
+            4000
+          ]
+        ]
+      }
+    ],
+    "source_refs": [
+      {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 12,
+        "printed_page": 12,
+        "section": "Size",
+        "table_id": null,
+        "page_text": "source-pages/page-12.md",
+        "page_image": "assets/pages/page-12.jpg"
+      }
+    ]
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": "Oil, water, fuels, hot oil, steam, salt solutions, mild acids and alkalis.",
+    "unsuitable_fluids_text": null,
+    "rating_column": null,
+    "rating_scope": null,
+    "matrix_file": "chemical-compatibility.json",
+    "notes": [
+      "Consult the dedicated chemical chart and all exclusions; favorable generic fluid text is not an unconditional approval."
+    ],
+    "source_refs": [
+      {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 12,
+        "printed_page": 12,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-12.md",
+        "page_image": "assets/pages/page-12.jpg"
+      }
+    ]
+  },
+  "application_guidance": [],
+  "standards_claims": [],
+  "notes": [
+    "Catalogue explicitly prohibits using maximum temperature and pressure at the same time.",
+    "For steam lines, the page recommends spiral wound or graphite sheet gasket. Do not override this using the generic applied-fluid list.",
+    "Density is printed in g/cm2; it is not silently corrected to g/cm3. Ignition test C/F figures also conflict; raw text is retained."
+  ],
+  "product_images": [
+    {
+      "image_id": "photo-12-05",
+      "file": "assets/products/photo-12-05.jpg",
+      "caption": "TH3600 sheet and cut gaskets",
+      "scope": "identified_model",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 12,
+        "printed_page": 12,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-12.md",
+        "page_image": "assets/pages/page-12.jpg"
+      }
+    }
+  ],
+  "source_pages_pdf": [
+    12
+  ],
+  "source_refs": [
+    {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 12,
+      "printed_page": 12,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-12.md",
+      "page_image": "assets/pages/page-12.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-12-table-01",
+    "pdf-12-table-02",
+    "pdf-12-table-03",
+    "pdf-12-table-04",
+    "pdf-12-table-05"
+  ],
+  "source_page_images": [
+    "assets/pages/page-12.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 4,
+      "printed_page": 4,
+      "section": "Product index",
+      "table_id": null,
+      "page_text": "source-pages/page-04.md",
+      "page_image": "assets/pages/page-04.jpg"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 12,
+        "printed_page": 12,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-12.md",
+        "page_image": "assets/pages/page-12.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "chart_present_not_digitized",
+    "points": [],
+    "source_refs": [
+      {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 12,
+        "printed_page": 12,
+        "section": "Pressure/Temperature Operating Guidelines",
+        "table_id": null,
+        "page_text": "source-pages/page-12.md",
+        "page_image": "assets/pages/page-12.jpg"
+      }
+    ],
+    "regions": [
+      "Normal",
+      "Maximum - short-term peak"
+    ],
+    "note": "No curve points inferred from axis text. kgf/cm2 and bar axes are printed approximately; retain exact units."
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "limits.temperature_min_c",
+      "limits.temperature_max_c",
+      "limits.pressure_max_mpa",
+      "digitized_pt_envelope"
+    ]
+  },
+  "engineering_review_required": true
+}

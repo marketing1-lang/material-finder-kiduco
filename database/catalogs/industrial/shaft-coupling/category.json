@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "shaft-coupling",
+  "legacyId": "shaft_coupling",
+  "groupId": "industrial",
+  "label": "Khớp nối trục",
+  "migrationStatus": "pending"
+}
+

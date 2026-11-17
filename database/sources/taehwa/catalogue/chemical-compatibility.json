@@ -1,0 +1,5711 @@
+{
+  "title": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+  "source_pages_pdf": [
+    36,
+    37,
+    38
+  ],
+  "columns_as_printed": [
+    "TH3000",
+    "TH3000W",
+    "TH3200",
+    "TH3200W",
+    "TH3600W",
+    "TH4027",
+    "TH 4000 Series"
+  ],
+  "normalized_column_keys": [
+    "TH3000",
+    "TH3000W",
+    "TH3200",
+    "TH3200W",
+    "TH3600W",
+    "TH4027",
+    "TH4000 Series"
+  ],
+  "legend": {
+    "A": "Suitable for application",
+    "B": "Suitability depends on operating conditions",
+    "C": "Not suitable",
+    "null": "Blank in source; no rating, never A"
+  },
+  "rows": [
+    {
+      "id": "taehwa-chem-36-02",
+      "medium_as_printed": "ACETIC ACID",
+      "molecular_formula_as_printed": "CH3COOH",
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 2,
+        "bbox_pdf_points": [
+          34.013,
+          145.73199999999997,
+          549.8690869565218,
+          160.61249999999995
+        ]
+      },
+      "raw_cells": [
+        "ACETIC ACID",
+        "CH3COOH",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-03",
+      "medium_as_printed": "ACETIC ACID, GLACIAL",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 3,
+        "bbox_pdf_points": [
+          34.013,
+          160.61249999999995,
+          549.8690869565218,
+          175.49349999999993
+        ]
+      },
+      "raw_cells": [
+        "ACETIC ACID, GLACIAL",
+        "",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-04",
+      "medium_as_printed": "ACTONE",
+      "molecular_formula_as_printed": "CH3COOH3",
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 4,
+        "bbox_pdf_points": [
+          34.013,
+          175.49349999999993,
+          549.8690869565218,
+          190.37400000000002
+        ]
+      },
+      "raw_cells": [
+        "ACTONE",
+        "CH3COOH3",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-05",
+      "medium_as_printed": "ACETIC ANHYDRIDE",
+      "molecular_formula_as_printed": "(CH3CO)2O",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 5,
+        "bbox_pdf_points": [
+          34.013,
+          190.37400000000002,
+          549.8690869565218,
+          205.2545
+        ]
+      },
+      "raw_cells": [
+        "ACETIC ANHYDRIDE",
+        "(CH3CO)2O",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-06",
+      "medium_as_printed": "ACETYLENE",
+      "molecular_formula_as_printed": "C2H2",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 6,
+        "bbox_pdf_points": [
+          34.013,
+          205.2545,
+          549.8690869565218,
+          220.135
+        ]
+      },
+      "raw_cells": [
+        "ACETYLENE",
+        "C2H2",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-07",
+      "medium_as_printed": "ALUM",
+      "molecular_formula_as_printed": "KAI(SO4)2",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 7,
+        "bbox_pdf_points": [
+          34.013,
+          220.135,
+          549.8690869565218,
+          235.01599999999996
+        ]
+      },
+      "raw_cells": [
+        "ALUM",
+        "KAI(SO4)2",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-08",
+      "medium_as_printed": "AMMONIA",
+      "molecular_formula_as_printed": "NH3",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 8,
+        "bbox_pdf_points": [
+          34.013,
+          235.01599999999996,
+          549.8690869565218,
+          249.89649999999995
+        ]
+      },
+      "raw_cells": [
+        "AMMONIA",
+        "NH3",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-09",
+      "medium_as_printed": "AMMONIA ANHYDROUS",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 9,
+        "bbox_pdf_points": [
+          34.013,
+          249.89649999999995,
+          549.8690869565218,
+          264.7774999999999
+        ]
+      },
+      "raw_cells": [
+        "AMMONIA ANHYDROUS",
+        "",
+        "A",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-10",
+      "medium_as_printed": "AMMONIUM HYDROXIDE",
+      "molecular_formula_as_printed": "NH4OH",
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 10,
+        "bbox_pdf_points": [
+          34.013,
+          264.7774999999999,
+          549.8690869565218,
+          279.6579999999999
+        ]
+      },
+      "raw_cells": [
+        "AMMONIUM HYDROXIDE",
+        "NH4OH",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-11",
+      "medium_as_printed": "ANILINE",
+      "molecular_formula_as_printed": "C6H5NH2",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 11,
+        "bbox_pdf_points": [
+          34.013,
+          279.6579999999999,
+          549.8690869565218,
+          294.5389999999999
+        ]
+      },
+      "raw_cells": [
+        "ANILINE",
+        "C6H5NH2",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-12",
+      "medium_as_printed": "ASPHAL (TAR)",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 12,
+        "bbox_pdf_points": [
+          34.013,
+          294.5389999999999,
+          549.8690869565218,
+          309.4192222222221
+        ]
+      },
+      "raw_cells": [
+        "ASPHAL (TAR)",
+        "",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-13",
+      "medium_as_printed": "ASTM OIL NO 1",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 13,
+        "bbox_pdf_points": [
+          34.013,
+          309.4192222222221,
+          549.8690869565218,
+          324.298
+        ]
+      },
+      "raw_cells": [
+        "ASTM OIL NO 1",
+        "",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-14",
+      "medium_as_printed": "ASTM OIL NO 3",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 14,
+        "bbox_pdf_points": [
+          34.013,
+          324.298,
+          549.8690869565218,
+          339.178
+        ]
+      },
+      "raw_cells": [
+        "ASTM OIL NO 3",
+        "",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-15",
+      "medium_as_printed": "BARIUM CHLORIDE",
+      "molecular_formula_as_printed": "BaCl2",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 15,
+        "bbox_pdf_points": [
+          34.013,
+          339.178,
+          549.8690869565218,
+          354.05899999999997
+        ]
+      },
+      "raw_cells": [
+        "BARIUM CHLORIDE",
+        "BaCl2",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-16",
+      "medium_as_printed": "BENZENE",
+      "molecular_formula_as_printed": "C6H6",
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 16,
+        "bbox_pdf_points": [
+          34.013,
+          354.05899999999997,
+          549.8690869565218,
+          368.93950000000007
+        ]
+      },
+      "raw_cells": [
+        "BENZENE",
+        "C6H6",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-17",
+      "medium_as_printed": "BENZOIC ACID",
+      "molecular_formula_as_printed": "C7H6O2",
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 17,
+        "bbox_pdf_points": [
+          34.013,
+          368.93950000000007,
+          549.8690869565218,
+          383.82050000000004
+        ]
+      },
+      "raw_cells": [
+        "BENZOIC ACID",
+        "C7H6O2",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-18",
+      "medium_as_printed": "BOILER FEED WATER",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 18,
+        "bbox_pdf_points": [
+          34.013,
+          383.82050000000004,
+          549.8690869565218,
+          398.7010000000001
+        ]
+      },
+      "raw_cells": [
+        "BOILER FEED WATER",
+        "",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-19",
+      "medium_as_printed": "BORAX",
+      "molecular_formula_as_printed": "NaB4O710H2O",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 19,
+        "bbox_pdf_points": [
+          34.013,
+          398.7010000000001,
+          549.8690869565218,
+          413.5820000000001
+        ]
+      },
+      "raw_cells": [
+        "BORAX",
+        "NaB4O710H2O",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-20",
+      "medium_as_printed": "BUTANE",
+      "molecular_formula_as_printed": "C4H10",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 20,
+        "bbox_pdf_points": [
+          34.013,
+          413.5820000000001,
+          549.8690869565218,
+          428.4625000000001
+        ]
+      },
+      "raw_cells": [
+        "BUTANE",
+        "C4H10",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-21",
+      "medium_as_printed": "BUTYL ACETATE",
+      "molecular_formula_as_printed": "CH3COOC4H9",
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 21,
+        "bbox_pdf_points": [
+          34.013,
+          428.4625000000001,
+          549.8690869565218,
+          443.3435000000001
+        ]
+      },
+      "raw_cells": [
+        "BUTYL ACETATE",
+        "CH3COOC4H9",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-22",
+      "medium_as_printed": "BUTYL ALCOHOL",
+      "molecular_formula_as_printed": "CH3(CH2)3OH",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 22,
+        "bbox_pdf_points": [
+          34.013,
+          443.3435000000001,
+          549.8690869565218,
+          458.22400000000005
+        ]
+      },
+      "raw_cells": [
+        "BUTYL ALCOHOL",
+        "CH3(CH2)3OH",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-23",
+      "medium_as_printed": "BUTYRIC ACID",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 23,
+        "bbox_pdf_points": [
+          34.013,
+          458.22400000000005,
+          549.8690869565218,
+          473.10249999999996
+        ]
+      },
+      "raw_cells": [
+        "BUTYRIC ACID",
+        "",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-24",
+      "medium_as_printed": "CALCIUM CHLORIDE",
+      "molecular_formula_as_printed": "CaCl2",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 24,
+        "bbox_pdf_points": [
+          34.013,
+          473.10249999999996,
+          549.8690869565218,
+          487.9850000000002
+        ]
+      },
+      "raw_cells": [
+        "CALCIUM CHLORIDE",
+        "CaCl2",
+        "A",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-25",
+      "medium_as_printed": "CALCIUM HYDROXIDE",
+      "molecular_formula_as_printed": "Ca(OH)2",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 25,
+        "bbox_pdf_points": [
+          34.013,
+          487.9850000000002,
+          549.8690869565218,
+          502.86516666666677
+        ]
+      },
+      "raw_cells": [
+        "CALCIUM HYDROXIDE",
+        "Ca(OH)2",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-26",
+      "medium_as_printed": "CALCIUM SULPHATE",
+      "molecular_formula_as_printed": "CaSO4",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 26,
+        "bbox_pdf_points": [
+          34.013,
+          502.86516666666677,
+          549.8690869565218,
+          517.744
+        ]
+      },
+      "raw_cells": [
+        "CALCIUM SULPHATE",
+        "CaSO4",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-27",
+      "medium_as_printed": "CARBON TETRACHLORIDE",
+      "molecular_formula_as_printed": "CCl4",
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 27,
+        "bbox_pdf_points": [
+          34.013,
+          517.744,
+          549.8690869565218,
+          532.625
+        ]
+      },
+      "raw_cells": [
+        "CARBON TETRACHLORIDE",
+        "CCl4",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-28",
+      "medium_as_printed": "CARBORIC ACID 100%",
+      "molecular_formula_as_printed": "C6H5OH",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 28,
+        "bbox_pdf_points": [
+          34.013,
+          532.625,
+          549.8690869565218,
+          547.5055
+        ]
+      },
+      "raw_cells": [
+        "CARBORIC ACID 100%",
+        "C6H5OH",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-29",
+      "medium_as_printed": "CARBON DIOXIDE",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 29,
+        "bbox_pdf_points": [
+          34.013,
+          547.5055,
+          549.8690869565218,
+          562.3865000000001
+        ]
+      },
+      "raw_cells": [
+        "CARBON DIOXIDE",
+        "",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-30",
+      "medium_as_printed": "CARBON DISULFIDE",
+      "molecular_formula_as_printed": "CS2",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 30,
+        "bbox_pdf_points": [
+          34.013,
+          562.3865000000001,
+          549.8690869565218,
+          577.2670000000002
+        ]
+      },
+      "raw_cells": [
+        "CARBON DISULFIDE",
+        "CS2",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-31",
+      "medium_as_printed": "CAUSTIC SODA",
+      "molecular_formula_as_printed": "NAOH",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 31,
+        "bbox_pdf_points": [
+          34.013,
+          577.2670000000002,
+          549.8690869565218,
+          592.1475000000002
+        ]
+      },
+      "raw_cells": [
+        "CAUSTIC SODA",
+        "NAOH",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-32",
+      "medium_as_printed": "CHLORINE (DRY)",
+      "molecular_formula_as_printed": "Cl",
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "B"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 32,
+        "bbox_pdf_points": [
+          34.013,
+          592.1475000000002,
+          549.8690869565218,
+          607.0280000000001
+        ]
+      },
+      "raw_cells": [
+        "CHLORINE (DRY)",
+        "Cl",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "B"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-33",
+      "medium_as_printed": "CHLORINE (WET)",
+      "molecular_formula_as_printed": "Cl",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "B"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 33,
+        "bbox_pdf_points": [
+          34.013,
+          607.0280000000001,
+          549.8690869565218,
+          621.9090000000001
+        ]
+      },
+      "raw_cells": [
+        "CHLORINE (WET)",
+        "Cl",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "B"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-34",
+      "medium_as_printed": "CHROMIC ACID",
+      "molecular_formula_as_printed": "H2CrO4",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "C"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 34,
+        "bbox_pdf_points": [
+          34.013,
+          621.9090000000001,
+          549.8690869565218,
+          636.7895000000001
+        ]
+      },
+      "raw_cells": [
+        "CHROMIC ACID",
+        "H2CrO4",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "C"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-35",
+      "medium_as_printed": "CHLOROFORM",
+      "molecular_formula_as_printed": "CHCL3",
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 35,
+        "bbox_pdf_points": [
+          34.013,
+          636.7895000000001,
+          549.8690869565218,
+          651.6705000000001
+        ]
+      },
+      "raw_cells": [
+        "CHLOROFORM",
+        "CHCL3",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-36",
+      "medium_as_printed": "CORN OIL",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 36,
+        "bbox_pdf_points": [
+          34.013,
+          651.6705000000001,
+          549.8690869565218,
+          666.551
+        ]
+      },
+      "raw_cells": [
+        "CORN OIL",
+        "",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-37",
+      "medium_as_printed": "COPPER SULPHATE",
+      "molecular_formula_as_printed": "CuSO4",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 37,
+        "bbox_pdf_points": [
+          34.013,
+          666.551,
+          549.8690869565218,
+          681.430888888889
+        ]
+      },
+      "raw_cells": [
+        "COPPER SULPHATE",
+        "CuSO4",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-38",
+      "medium_as_printed": "CRESOL",
+      "molecular_formula_as_printed": "C6H4(OH)CH3",
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 38,
+        "bbox_pdf_points": [
+          34.013,
+          681.430888888889,
+          549.8690869565218,
+          696.3105
+        ]
+      },
+      "raw_cells": [
+        "CRESOL",
+        "C6H4(OH)CH3",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-39",
+      "medium_as_printed": "CRUDE OIL",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 39,
+        "bbox_pdf_points": [
+          34.013,
+          696.3105,
+          549.8690869565218,
+          711.1915
+        ]
+      },
+      "raw_cells": [
+        "CRUDE OIL",
+        "",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-40",
+      "medium_as_printed": "CREOSOTE",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 40,
+        "bbox_pdf_points": [
+          34.013,
+          711.1915,
+          549.8690869565218,
+          726.071
+        ]
+      },
+      "raw_cells": [
+        "CREOSOTE",
+        "",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-41",
+      "medium_as_printed": "CYCLO HEXANE",
+      "molecular_formula_as_printed": "C6H12",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 41,
+        "bbox_pdf_points": [
+          34.013,
+          726.071,
+          549.8690869565218,
+          740.9519999999999
+        ]
+      },
+      "raw_cells": [
+        "CYCLO HEXANE",
+        "C6H12",
+        "A",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-42",
+      "medium_as_printed": "CUPRIC ACETATE",
+      "molecular_formula_as_printed": "(CH3COO)2CU",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 42,
+        "bbox_pdf_points": [
+          34.013,
+          740.9519999999999,
+          549.8690869565218,
+          755.8314999999999
+        ]
+      },
+      "raw_cells": [
+        "CUPRIC ACETATE",
+        "(CH3COO)2CU",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-36-43",
+      "medium_as_printed": "DETERGENT SOLUTIONS",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-36-table-01",
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg",
+        "row_1_based": 43,
+        "bbox_pdf_points": [
+          34.013,
+          755.8314999999999,
+          549.8690869565218,
+          770.7125
+        ]
+      },
+      "raw_cells": [
+        "DETERGENT SOLUTIONS",
+        "",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-02",
+      "medium_as_printed": "DI-BENZYL ETHER",
+      "molecular_formula_as_printed": "(C6H5CH2)2O",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 2,
+        "bbox_pdf_points": [
+          45.35,
+          145.73199999999997,
+          561.2070434782609,
+          160.61249999999995
+        ]
+      },
+      "raw_cells": [
+        "DI-BENZYL ETHER",
+        "(C6H5CH2)2O",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-03",
+      "medium_as_printed": "DIESEL OIL",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 3,
+        "bbox_pdf_points": [
+          45.35,
+          160.61249999999995,
+          561.2070434782609,
+          175.493
+        ]
+      },
+      "raw_cells": [
+        "DIESEL OIL",
+        "",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-04",
+      "medium_as_printed": "DIMETHYL FORMAMIDE",
+      "molecular_formula_as_printed": "HCON(CH3)2",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 4,
+        "bbox_pdf_points": [
+          45.35,
+          175.493,
+          561.2070434782609,
+          190.37400000000002
+        ]
+      },
+      "raw_cells": [
+        "DIMETHYL FORMAMIDE",
+        "HCON(CH3)2",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-05",
+      "medium_as_printed": "DIOXANE",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": null
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 5,
+        "bbox_pdf_points": [
+          45.35,
+          190.37400000000002,
+          561.2070434782609,
+          205.25300000000004
+        ]
+      },
+      "raw_cells": [
+        "DIOXANE",
+        "",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        ""
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-06",
+      "medium_as_printed": "ETHANE",
+      "molecular_formula_as_printed": "C2H6",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 6,
+        "bbox_pdf_points": [
+          45.35,
+          205.25300000000004,
+          561.2070434782609,
+          220.1345
+        ]
+      },
+      "raw_cells": [
+        "ETHANE",
+        "C2H6",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-07",
+      "medium_as_printed": "ETHYL ALCOHOL (ETHANOL)",
+      "molecular_formula_as_printed": "C2H2OH",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 7,
+        "bbox_pdf_points": [
+          45.35,
+          220.1345,
+          561.2070434782609,
+          235.01549999999997
+        ]
+      },
+      "raw_cells": [
+        "ETHYL ALCOHOL (ETHANOL)",
+        "C2H2OH",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-08",
+      "medium_as_printed": "ETHYL ACETATE",
+      "molecular_formula_as_printed": "CH3COOC2H5",
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 8,
+        "bbox_pdf_points": [
+          45.35,
+          235.01549999999997,
+          561.2070434782609,
+          249.89649999999995
+        ]
+      },
+      "raw_cells": [
+        "ETHYL ACETATE",
+        "CH3COOC2H5",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-09",
+      "medium_as_printed": "ETHYL CHLORIDE",
+      "molecular_formula_as_printed": "C2H5Cl",
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 9,
+        "bbox_pdf_points": [
+          45.35,
+          249.89649999999995,
+          561.2070434782609,
+          264.77699999999993
+        ]
+      },
+      "raw_cells": [
+        "ETHYL CHLORIDE",
+        "C2H5Cl",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-10",
+      "medium_as_printed": "ETHYL ETHER",
+      "molecular_formula_as_printed": "C2H5OC2H5",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 10,
+        "bbox_pdf_points": [
+          45.35,
+          264.77699999999993,
+          561.2070434782609,
+          279.6579999999999
+        ]
+      },
+      "raw_cells": [
+        "ETHYL ETHER",
+        "C2H5OC2H5",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-11",
+      "medium_as_printed": "ETHYLENE CHLORIDE",
+      "molecular_formula_as_printed": "(CH2Cl)2",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 11,
+        "bbox_pdf_points": [
+          45.35,
+          279.6579999999999,
+          561.2070434782609,
+          294.53849999999994
+        ]
+      },
+      "raw_cells": [
+        "ETHYLENE CHLORIDE",
+        "(CH2Cl)2",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-12",
+      "medium_as_printed": "ETHYLENE GLYCOL",
+      "molecular_formula_as_printed": "(CH2CH)2",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 12,
+        "bbox_pdf_points": [
+          45.35,
+          294.53849999999994,
+          561.2070434782609,
+          309.4175
+        ]
+      },
+      "raw_cells": [
+        "ETHYLENE GLYCOL",
+        "(CH2CH)2",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-13",
+      "medium_as_printed": "FERRIC CHLORIDE",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 13,
+        "bbox_pdf_points": [
+          45.35,
+          309.4175,
+          561.2070434782609,
+          324.2999999999999
+        ]
+      },
+      "raw_cells": [
+        "FERRIC CHLORIDE",
+        "",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-14",
+      "medium_as_printed": "FOMALDEHYDE",
+      "molecular_formula_as_printed": "HCHO",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 14,
+        "bbox_pdf_points": [
+          45.35,
+          324.2999999999999,
+          561.2070434782609,
+          339.179111111111
+        ]
+      },
+      "raw_cells": [
+        "FOMALDEHYDE",
+        "HCHO",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-15",
+      "medium_as_printed": "FORMIC ACID 85%",
+      "molecular_formula_as_printed": "HCOOH",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 15,
+        "bbox_pdf_points": [
+          45.35,
+          339.179111111111,
+          561.2070434782609,
+          354.058
+        ]
+      },
+      "raw_cells": [
+        "FORMIC ACID 85%",
+        "HCOOH",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-16",
+      "medium_as_printed": "FREON 12 FRIGEN 12",
+      "molecular_formula_as_printed": "12CCl2F2",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 16,
+        "bbox_pdf_points": [
+          45.35,
+          354.058,
+          561.2070434782609,
+          368.939
+        ]
+      },
+      "raw_cells": [
+        "FREON 12 FRIGEN 12",
+        "12CCl2F2",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-17",
+      "medium_as_printed": "FUEL A",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 17,
+        "bbox_pdf_points": [
+          45.35,
+          368.939,
+          561.2070434782609,
+          383.8195
+        ]
+      },
+      "raw_cells": [
+        "FUEL A",
+        "",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-18",
+      "medium_as_printed": "FUEL B",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 18,
+        "bbox_pdf_points": [
+          45.35,
+          383.8195,
+          561.2070434782609,
+          398.7005000000001
+        ]
+      },
+      "raw_cells": [
+        "FUEL B",
+        "",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-19",
+      "medium_as_printed": "FUEL C",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 19,
+        "bbox_pdf_points": [
+          45.35,
+          398.7005000000001,
+          561.2070434782609,
+          413.58050000000003
+        ]
+      },
+      "raw_cells": [
+        "FUEL C",
+        "",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-20",
+      "medium_as_printed": "GASOLINE",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 20,
+        "bbox_pdf_points": [
+          45.35,
+          413.58050000000003,
+          561.2070434782609,
+          428.46250000000003
+        ]
+      },
+      "raw_cells": [
+        "GASOLINE",
+        "",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-21",
+      "medium_as_printed": "GLYCERINE",
+      "molecular_formula_as_printed": "(CH2OH2)CHOH",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 21,
+        "bbox_pdf_points": [
+          45.35,
+          428.46250000000003,
+          561.2070434782609,
+          443.3430000000001
+        ]
+      },
+      "raw_cells": [
+        "GLYCERINE",
+        "(CH2OH2)CHOH",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-22",
+      "medium_as_printed": "GREEN SULFATA LIQUOR",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 22,
+        "bbox_pdf_points": [
+          45.35,
+          443.3430000000001,
+          561.2070434782609,
+          458.22249999999997
+        ]
+      },
+      "raw_cells": [
+        "GREEN SULFATA LIQUOR",
+        "",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-23",
+      "medium_as_printed": "HEPTANE",
+      "molecular_formula_as_printed": "C7H16",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 23,
+        "bbox_pdf_points": [
+          45.35,
+          458.22249999999997,
+          561.2070434782609,
+          473.10350000000005
+        ]
+      },
+      "raw_cells": [
+        "HEPTANE",
+        "C7H16",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-24",
+      "medium_as_printed": "HYDROCHLORIC ACID 20%",
+      "molecular_formula_as_printed": "HCL",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 24,
+        "bbox_pdf_points": [
+          45.35,
+          473.10350000000005,
+          561.2070434782609,
+          487.9845000000001
+        ]
+      },
+      "raw_cells": [
+        "HYDROCHLORIC ACID 20%",
+        "HCL",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-25",
+      "medium_as_printed": "HYDROCHLORIC ACID 37%",
+      "molecular_formula_as_printed": "HCL",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 25,
+        "bbox_pdf_points": [
+          45.35,
+          487.9845000000001,
+          561.2070434782609,
+          502.86500000000007
+        ]
+      },
+      "raw_cells": [
+        "HYDROCHLORIC ACID 37%",
+        "HCL",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-26",
+      "medium_as_printed": "HYDROGEN PEROXIDE 3%",
+      "molecular_formula_as_printed": "H2O2",
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 26,
+        "bbox_pdf_points": [
+          45.35,
+          502.86500000000007,
+          561.2070434782609,
+          517.7460000000002
+        ]
+      },
+      "raw_cells": [
+        "HYDROGEN PEROXIDE 3%",
+        "H2O2",
+        "B",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-27",
+      "medium_as_printed": "HYDROGEN PEROXIDE 35%",
+      "molecular_formula_as_printed": "H2O2",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 27,
+        "bbox_pdf_points": [
+          45.35,
+          517.7460000000002,
+          561.2070434782609,
+          532.6245
+        ]
+      },
+      "raw_cells": [
+        "HYDROGEN PEROXIDE 35%",
+        "H2O2",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-28",
+      "medium_as_printed": "ISOAMYL ACETATE",
+      "molecular_formula_as_printed": "CH3COOCH2CH(CH3)2",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 28,
+        "bbox_pdf_points": [
+          45.35,
+          532.6245,
+          561.2070434782609,
+          547.5055
+        ]
+      },
+      "raw_cells": [
+        "ISOAMYL ACETATE",
+        "CH3COOCH2CH(CH3)2",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-29",
+      "medium_as_printed": "ISOOCTANE",
+      "molecular_formula_as_printed": "(CH3)3(CH2CCH3)2",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 29,
+        "bbox_pdf_points": [
+          45.35,
+          547.5055,
+          561.2070434782609,
+          562.386
+        ]
+      },
+      "raw_cells": [
+        "ISOOCTANE",
+        "(CH3)3(CH2CCH3)2",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-30",
+      "medium_as_printed": "ISOPROPYLENE ALCOHOL",
+      "molecular_formula_as_printed": "(CH3)3CHOH2",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 30,
+        "bbox_pdf_points": [
+          45.35,
+          562.386,
+          561.2070434782609,
+          577.2665000000001
+        ]
+      },
+      "raw_cells": [
+        "ISOPROPYLENE ALCOHOL",
+        "(CH3)3CHOH2",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-31",
+      "medium_as_printed": "LACTIC ACID 50%",
+      "molecular_formula_as_printed": "CH3COOCH COOH",
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 31,
+        "bbox_pdf_points": [
+          45.35,
+          577.2665000000001,
+          561.2070434782609,
+          592.1465000000001
+        ]
+      },
+      "raw_cells": [
+        "LACTIC ACID 50%",
+        "CH3COOCH COOH",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-32",
+      "medium_as_printed": "LIME WATER",
+      "molecular_formula_as_printed": "Ca(OH)2",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 32,
+        "bbox_pdf_points": [
+          45.35,
+          592.1465000000001,
+          561.2070434782609,
+          607.0274999999999
+        ]
+      },
+      "raw_cells": [
+        "LIME WATER",
+        "Ca(OH)2",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-33",
+      "medium_as_printed": "LIN SEED OIL",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 33,
+        "bbox_pdf_points": [
+          45.35,
+          607.0274999999999,
+          561.2070434782609,
+          621.908
+        ]
+      },
+      "raw_cells": [
+        "LIN SEED OIL",
+        "",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-34",
+      "medium_as_printed": "LUBRICATING OIL",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 34,
+        "bbox_pdf_points": [
+          45.35,
+          621.908,
+          561.2070434782609,
+          636.7875
+        ]
+      },
+      "raw_cells": [
+        "LUBRICATING OIL",
+        "",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-35",
+      "medium_as_printed": "MAGNESIUM SULPHATE",
+      "molecular_formula_as_printed": "MgSO4",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 35,
+        "bbox_pdf_points": [
+          45.35,
+          636.7875,
+          561.2070434782609,
+          651.6695000000001
+        ]
+      },
+      "raw_cells": [
+        "MAGNESIUM SULPHATE",
+        "MgSO4",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-36",
+      "medium_as_printed": "METHYL ACETATE 97%",
+      "molecular_formula_as_printed": "CH3COOCH3",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 36,
+        "bbox_pdf_points": [
+          45.35,
+          651.6695000000001,
+          561.2070434782609,
+          666.5505
+        ]
+      },
+      "raw_cells": [
+        "METHYL ACETATE 97%",
+        "CH3COOCH3",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-37",
+      "medium_as_printed": "METHYL ACETATE 60%",
+      "molecular_formula_as_printed": "CH3COOCH3",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 37,
+        "bbox_pdf_points": [
+          45.35,
+          666.5505,
+          561.2070434782609,
+          681.4315000000001
+        ]
+      },
+      "raw_cells": [
+        "METHYL ACETATE 60%",
+        "CH3COOCH3",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-38",
+      "medium_as_printed": "METHYL ALCOHOL (METHANOL)",
+      "molecular_formula_as_printed": "CH3OH",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 38,
+        "bbox_pdf_points": [
+          45.35,
+          681.4315000000001,
+          561.2070434782609,
+          696.3125000000001
+        ]
+      },
+      "raw_cells": [
+        "METHYL ALCOHOL (METHANOL)",
+        "CH3OH",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-39",
+      "medium_as_printed": "MINERAL OIL",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 39,
+        "bbox_pdf_points": [
+          45.35,
+          696.3125000000001,
+          561.2070434782609,
+          711.193
+        ]
+      },
+      "raw_cells": [
+        "MINERAL OIL",
+        "",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-40",
+      "medium_as_printed": "MURIATIC ACID",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 40,
+        "bbox_pdf_points": [
+          45.35,
+          711.193,
+          561.2070434782609,
+          726.071
+        ]
+      },
+      "raw_cells": [
+        "MURIATIC ACID",
+        "",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-41",
+      "medium_as_printed": "NAPTHA",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 41,
+        "bbox_pdf_points": [
+          45.35,
+          726.071,
+          561.2070434782609,
+          740.9512777777777
+        ]
+      },
+      "raw_cells": [
+        "NAPTHA",
+        "",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-42",
+      "medium_as_printed": "NITRIC ACID 20%",
+      "molecular_formula_as_printed": "HNO\n3",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "B"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 42,
+        "bbox_pdf_points": [
+          45.35,
+          740.9512777777777,
+          561.2070434782609,
+          755.832
+        ]
+      },
+      "raw_cells": [
+        "NITRIC ACID 20%",
+        "HNO\n3",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "B"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-37-43",
+      "medium_as_printed": "NITRIC ACID 40%",
+      "molecular_formula_as_printed": "HNO3",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "B"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-37-table-01",
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg",
+        "row_1_based": 43,
+        "bbox_pdf_points": [
+          45.35,
+          755.832,
+          561.2070434782609,
+          770.712
+        ]
+      },
+      "raw_cells": [
+        "NITRIC ACID 40%",
+        "HNO3",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "B"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-02",
+      "medium_as_printed": "NITRIC ACID 96%",
+      "molecular_formula_as_printed": "HNO3",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "C"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 2,
+        "bbox_pdf_points": [
+          34.013,
+          145.596,
+          549.8690869565218,
+          160.34199999999998
+        ]
+      },
+      "raw_cells": [
+        "NITRIC ACID 96%",
+        "HNO3",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "C"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-03",
+      "medium_as_printed": "NITROBENZENE",
+      "molecular_formula_as_printed": "C6H5NO2",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 3,
+        "bbox_pdf_points": [
+          34.013,
+          160.34199999999998,
+          549.8690869565218,
+          175.0865
+        ]
+      },
+      "raw_cells": [
+        "NITROBENZENE",
+        "C6H5NO2",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-04",
+      "medium_as_printed": "OCTANE",
+      "molecular_formula_as_printed": "C8H18",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 4,
+        "bbox_pdf_points": [
+          34.013,
+          175.0865,
+          549.8690869565218,
+          189.83249999999998
+        ]
+      },
+      "raw_cells": [
+        "OCTANE",
+        "C8H18",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-05",
+      "medium_as_printed": "OLEIC ACID",
+      "molecular_formula_as_printed": "C17H33COOH",
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 5,
+        "bbox_pdf_points": [
+          34.013,
+          189.83249999999998,
+          549.8690869565218,
+          204.5775
+        ]
+      },
+      "raw_cells": [
+        "OLEIC ACID",
+        "C17H33COOH",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-06",
+      "medium_as_printed": "OLEUM",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "C"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 6,
+        "bbox_pdf_points": [
+          34.013,
+          204.5775,
+          549.8690869565218,
+          219.322
+        ]
+      },
+      "raw_cells": [
+        "OLEUM",
+        "",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "C"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-07",
+      "medium_as_printed": "PALMITIC ACID",
+      "molecular_formula_as_printed": "C15H31COOH",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 7,
+        "bbox_pdf_points": [
+          34.013,
+          219.322,
+          549.8690869565218,
+          234.068
+        ]
+      },
+      "raw_cells": [
+        "PALMITIC ACID",
+        "C15H31COOH",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-08",
+      "medium_as_printed": "PERCHLOROETHYLENE",
+      "molecular_formula_as_printed": "C2Cl4",
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 8,
+        "bbox_pdf_points": [
+          34.013,
+          234.068,
+          549.8690869565218,
+          248.81350000000006
+        ]
+      },
+      "raw_cells": [
+        "PERCHLOROETHYLENE",
+        "C2Cl4",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-09",
+      "medium_as_printed": "PETROLEUM ETHER",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 9,
+        "bbox_pdf_points": [
+          34.013,
+          248.81350000000006,
+          549.8690869565218,
+          263.55850000000004
+        ]
+      },
+      "raw_cells": [
+        "PETROLEUM ETHER",
+        "",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-10",
+      "medium_as_printed": "PHENOL",
+      "molecular_formula_as_printed": "C6H5OH",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 10,
+        "bbox_pdf_points": [
+          34.013,
+          263.55850000000004,
+          549.8690869565218,
+          278.30400000000003
+        ]
+      },
+      "raw_cells": [
+        "PHENOL",
+        "C6H5OH",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-11",
+      "medium_as_printed": "PHOSPHORIC ACID",
+      "molecular_formula_as_printed": "H3PO4",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 11,
+        "bbox_pdf_points": [
+          34.013,
+          278.30400000000003,
+          549.8690869565218,
+          293.04900000000004
+        ]
+      },
+      "raw_cells": [
+        "PHOSPHORIC ACID",
+        "H3PO4",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-12",
+      "medium_as_printed": "POTASSIUM CARBONATE",
+      "molecular_formula_as_printed": "K2COD3",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 12,
+        "bbox_pdf_points": [
+          34.013,
+          293.04900000000004,
+          549.8690869565218,
+          307.79400000000004
+        ]
+      },
+      "raw_cells": [
+        "POTASSIUM CARBONATE",
+        "K2COD3",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-13",
+      "medium_as_printed": "POTASSIUM CHLORIDE",
+      "molecular_formula_as_printed": "KCl",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 13,
+        "bbox_pdf_points": [
+          34.013,
+          307.79400000000004,
+          549.8690869565218,
+          322.53950000000003
+        ]
+      },
+      "raw_cells": [
+        "POTASSIUM CHLORIDE",
+        "KCl",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-14",
+      "medium_as_printed": "POTASSIUM CHLORATE",
+      "molecular_formula_as_printed": "KClO3",
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 14,
+        "bbox_pdf_points": [
+          34.013,
+          322.53950000000003,
+          549.8690869565218,
+          337.2845
+        ]
+      },
+      "raw_cells": [
+        "POTASSIUM CHLORATE",
+        "KClO3",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-15",
+      "medium_as_printed": "POTASSIUM HYDROXIDE",
+      "molecular_formula_as_printed": "KOH",
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 15,
+        "bbox_pdf_points": [
+          34.013,
+          337.2845,
+          549.8690869565218,
+          352.0294444444445
+        ]
+      },
+      "raw_cells": [
+        "POTASSIUM HYDROXIDE",
+        "KOH",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-16",
+      "medium_as_printed": "POTASSIUM IODIDE",
+      "molecular_formula_as_printed": "Kl",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 16,
+        "bbox_pdf_points": [
+          34.013,
+          352.0294444444445,
+          549.8690869565218,
+          366.7725
+        ]
+      },
+      "raw_cells": [
+        "POTASSIUM IODIDE",
+        "Kl",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-17",
+      "medium_as_printed": "POTASSIUM NITRATE",
+      "molecular_formula_as_printed": "KNO\n3",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 17,
+        "bbox_pdf_points": [
+          34.013,
+          366.7725,
+          549.8690869565218,
+          381.51800000000003
+        ]
+      },
+      "raw_cells": [
+        "POTASSIUM NITRATE",
+        "KNO\n3",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-18",
+      "medium_as_printed": "PROPANE",
+      "molecular_formula_as_printed": "C3H8",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 18,
+        "bbox_pdf_points": [
+          34.013,
+          381.51800000000003,
+          549.8690869565218,
+          396.26300000000003
+        ]
+      },
+      "raw_cells": [
+        "PROPANE",
+        "C3H8",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-19",
+      "medium_as_printed": "PROPYLENE GLYCOL",
+      "molecular_formula_as_printed": "CH3CH(OH)CH2OH",
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 19,
+        "bbox_pdf_points": [
+          34.013,
+          396.26300000000003,
+          549.8690869565218,
+          411.0085000000001
+        ]
+      },
+      "raw_cells": [
+        "PROPYLENE GLYCOL",
+        "CH3CH(OH)CH2OH",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-20",
+      "medium_as_printed": "PYRIDINE",
+      "molecular_formula_as_printed": "C5H5N",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 20,
+        "bbox_pdf_points": [
+          34.013,
+          411.0085000000001,
+          549.8690869565218,
+          425.753
+        ]
+      },
+      "raw_cells": [
+        "PYRIDINE",
+        "C5H5N",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-21",
+      "medium_as_printed": "SEA WATER",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 21,
+        "bbox_pdf_points": [
+          34.013,
+          425.753,
+          549.8690869565218,
+          440.49950000000007
+        ]
+      },
+      "raw_cells": [
+        "SEA WATER",
+        "",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-22",
+      "medium_as_printed": "SOAP",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 22,
+        "bbox_pdf_points": [
+          34.013,
+          440.49950000000007,
+          549.8690869565218,
+          455.2445000000001
+        ]
+      },
+      "raw_cells": [
+        "SOAP",
+        "",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-23",
+      "medium_as_printed": "SODIUM CARBONATE (SODA)",
+      "molecular_formula_as_printed": "Na 2CO3",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 23,
+        "bbox_pdf_points": [
+          34.013,
+          455.2445000000001,
+          549.8690869565218,
+          469.9895000000001
+        ]
+      },
+      "raw_cells": [
+        "SODIUM CARBONATE (SODA)",
+        "Na 2CO3",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-24",
+      "medium_as_printed": "SODIUM ALUMINATE",
+      "molecular_formula_as_printed": "Na3AlO3",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 24,
+        "bbox_pdf_points": [
+          34.013,
+          469.9895000000001,
+          549.8690869565218,
+          484.73500000000007
+        ]
+      },
+      "raw_cells": [
+        "SODIUM ALUMINATE",
+        "Na3AlO3",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-25",
+      "medium_as_printed": "SODIUM BISULPHITE",
+      "molecular_formula_as_printed": "NaHSO3",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "B",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 25,
+        "bbox_pdf_points": [
+          34.013,
+          484.73500000000007,
+          549.8690869565218,
+          499.4800000000001
+        ]
+      },
+      "raw_cells": [
+        "SODIUM BISULPHITE",
+        "NaHSO3",
+        "A",
+        "B",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-26",
+      "medium_as_printed": "SODIUM HYDROXIDE",
+      "molecular_formula_as_printed": "NaOH",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 26,
+        "bbox_pdf_points": [
+          34.013,
+          499.4800000000001,
+          549.8690869565218,
+          514.2255000000001
+        ]
+      },
+      "raw_cells": [
+        "SODIUM HYDROXIDE",
+        "NaOH",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-27",
+      "medium_as_printed": "SODIUM SILICATE",
+      "molecular_formula_as_printed": "(WATER GLASS)",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 27,
+        "bbox_pdf_points": [
+          34.013,
+          514.2255000000001,
+          549.8690869565218,
+          528.9705
+        ]
+      },
+      "raw_cells": [
+        "SODIUM SILICATE",
+        "(WATER GLASS)",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-28",
+      "medium_as_printed": "SODIUM SULPHATE",
+      "molecular_formula_as_printed": "Na 2SO4",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 28,
+        "bbox_pdf_points": [
+          34.013,
+          528.9705,
+          549.8690869565218,
+          543.7160000000001
+        ]
+      },
+      "raw_cells": [
+        "SODIUM SULPHATE",
+        "Na 2SO4",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-29",
+      "medium_as_printed": "SODIUM SULPHIDE",
+      "molecular_formula_as_printed": "Na2S",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 29,
+        "bbox_pdf_points": [
+          34.013,
+          543.7160000000001,
+          549.8690869565218,
+          558.4603333333334
+        ]
+      },
+      "raw_cells": [
+        "SODIUM SULPHIDE",
+        "Na2S",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-30",
+      "medium_as_printed": "STARCH",
+      "molecular_formula_as_printed": "(C6H10)5)X",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 30,
+        "bbox_pdf_points": [
+          34.013,
+          558.4603333333334,
+          549.8690869565218,
+          573.204
+        ]
+      },
+      "raw_cells": [
+        "STARCH",
+        "(C6H10)5)X",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-31",
+      "medium_as_printed": "STEAM",
+      "molecular_formula_as_printed": "H2O",
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 31,
+        "bbox_pdf_points": [
+          34.013,
+          573.204,
+          549.8690869565218,
+          587.9490000000001
+        ]
+      },
+      "raw_cells": [
+        "STEAM",
+        "H2O",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-32",
+      "medium_as_printed": "SULPHUR DIOXIDE",
+      "molecular_formula_as_printed": "SO2",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 32,
+        "bbox_pdf_points": [
+          34.013,
+          587.9490000000001,
+          549.8690869565218,
+          602.6945
+        ]
+      },
+      "raw_cells": [
+        "SULPHUR DIOXIDE",
+        "SO2",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-33",
+      "medium_as_printed": "SULPHURIC ACID (50%)",
+      "molecular_formula_as_printed": "H2SO4",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "B"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 33,
+        "bbox_pdf_points": [
+          34.013,
+          602.6945,
+          549.8690869565218,
+          617.4395
+        ]
+      },
+      "raw_cells": [
+        "SULPHURIC ACID (50%)",
+        "H2SO4",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "B"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-34",
+      "medium_as_printed": "SULPHUROUS ACID",
+      "molecular_formula_as_printed": "H2SO3",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 34,
+        "bbox_pdf_points": [
+          34.013,
+          617.4395,
+          549.8690869565218,
+          632.1835
+        ]
+      },
+      "raw_cells": [
+        "SULPHUROUS ACID",
+        "H2SO3",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-35",
+      "medium_as_printed": "TANNIC ACID",
+      "molecular_formula_as_printed": "C76H52O46",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 35,
+        "bbox_pdf_points": [
+          34.013,
+          632.1835,
+          549.8690869565218,
+          646.9295
+        ]
+      },
+      "raw_cells": [
+        "TANNIC ACID",
+        "C76H52O46",
+        "A",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-36",
+      "medium_as_printed": "TAR (ASPHALT)",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 36,
+        "bbox_pdf_points": [
+          34.013,
+          646.9295,
+          549.8690869565218,
+          661.6745
+        ]
+      },
+      "raw_cells": [
+        "TAR (ASPHALT)",
+        "",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-37",
+      "medium_as_printed": "TARTARIC ACID",
+      "molecular_formula_as_printed": "(CHOH COOH)2",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 37,
+        "bbox_pdf_points": [
+          34.013,
+          661.6745,
+          549.8690869565218,
+          676.42
+        ]
+      },
+      "raw_cells": [
+        "TARTARIC ACID",
+        "(CHOH COOH)2",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-38",
+      "medium_as_printed": "TETRACHLORETHANE",
+      "molecular_formula_as_printed": "C2H2Cl4",
+      "ratings": {
+        "TH3000": "C",
+        "TH3000W": "C",
+        "TH3200": "C",
+        "TH3200W": "C",
+        "TH3600W": "C",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 38,
+        "bbox_pdf_points": [
+          34.013,
+          676.42,
+          549.8690869565218,
+          691.1655
+        ]
+      },
+      "raw_cells": [
+        "TETRACHLORETHANE",
+        "C2H2Cl4",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-39",
+      "medium_as_printed": "TOLUENE",
+      "molecular_formula_as_printed": "C6H5CH3",
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 39,
+        "bbox_pdf_points": [
+          34.013,
+          691.1655,
+          549.8690869565218,
+          705.911
+        ]
+      },
+      "raw_cells": [
+        "TOLUENE",
+        "C6H5CH3",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-40",
+      "medium_as_printed": "TRANSFORMER OIL",
+      "molecular_formula_as_printed": null,
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 40,
+        "bbox_pdf_points": [
+          34.013,
+          705.911,
+          549.8690869565218,
+          720.6545000000001
+        ]
+      },
+      "raw_cells": [
+        "TRANSFORMER OIL",
+        "",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-41",
+      "medium_as_printed": "VINYL ACETATE",
+      "molecular_formula_as_printed": "CH3COOC2H3",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 41,
+        "bbox_pdf_points": [
+          34.013,
+          720.6545000000001,
+          549.8690869565218,
+          735.4015
+        ]
+      },
+      "raw_cells": [
+        "VINYL ACETATE",
+        "CH3COOC2H3",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-42",
+      "medium_as_printed": "WATER",
+      "molecular_formula_as_printed": "H2O",
+      "ratings": {
+        "TH3000": "A",
+        "TH3000W": "A",
+        "TH3200": "A",
+        "TH3200W": "A",
+        "TH3600W": "A",
+        "TH4027": "A",
+        "TH4000 Series": "A"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 42,
+        "bbox_pdf_points": [
+          34.013,
+          735.4015,
+          549.8690869565218,
+          750.1465000000001
+        ]
+      },
+      "raw_cells": [
+        "WATER",
+        "H2O",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "taehwa-chem-38-43",
+      "medium_as_printed": "XYLENE",
+      "molecular_formula_as_printed": "C6H4(CH3)2",
+      "ratings": {
+        "TH3000": "B",
+        "TH3000W": "B",
+        "TH3200": "B",
+        "TH3200W": "B",
+        "TH3600W": "B",
+        "TH4027": "A",
+        "TH4000 Series": "B"
+      },
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": "Chemical Resistance of TaeHwa Compressed sheet and Gasket",
+        "table_id": "pdf-38-table-01",
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg",
+        "row_1_based": 43,
+        "bbox_pdf_points": [
+          34.013,
+          750.1465000000001,
+          549.8690869565218,
+          764.8895
+        ]
+      },
+      "raw_cells": [
+        "XYLENE",
+        "C6H4(CH3)2",
+        "B",
+        "B",
+        "B",
+        "B",
+        "B",
+        "A",
+        "B"
+      ],
+      "extraction_method": "character_center_in_reconstructed_table_cells",
+      "temperature_c": null,
+      "concentration_basis": "Only concentrations explicitly included in medium name; no default inferred.",
+      "automatic_acceptance_enabled": false
+    }
+  ],
+  "notes": [
+    "Formula/spelling mistakes retained verbatim; do not use formulas as chemically validated identifiers.",
+    "TH3600 has no dedicated column; do not copy TH3600W ratings to it.",
+    "DIOXANE has no rating in TH4000 Series column; preserve null.",
+    "No temperature, pressure or general concentration conditions are specified for the chart. Ratings cannot alone confirm actual service.",
+    "Explicit product-page prohibitions override favorable generic chart ratings."
+  ]
+}

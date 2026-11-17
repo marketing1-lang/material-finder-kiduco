@@ -1,0 +1,103 @@
+[
+  {
+    "id": "kiduco",
+    "label": "KIDUCO",
+    "status": "known"
+  },
+  {
+    "id": "klinger",
+    "label": "KLINGER",
+    "status": "known"
+  },
+  {
+    "id": "garlock",
+    "label": "Garlock",
+    "status": "known"
+  },
+  {
+    "id": "chesterton",
+    "label": "A.W. Chesterton",
+    "status": "known"
+  },
+  {
+    "id": "flexitallic",
+    "label": "Flexitallic",
+    "status": "known"
+  },
+  {
+    "id": "frenzelit",
+    "label": "Frenzelit",
+    "status": "known"
+  },
+  {
+    "id": "teadit",
+    "label": "TEADIT",
+    "status": "known"
+  },
+  {
+    "id": "donit-tesnit",
+    "label": "DONIT TESNIT",
+    "status": "known"
+  },
+  {
+    "id": "jeil",
+    "label": "JEIL",
+    "status": "known"
+  },
+  {
+    "id": "taehwa",
+    "label": "TAEHWA",
+    "status": "known"
+  },
+  {
+    "id": "tombo",
+    "label": "TOMBO / Nichias",
+    "status": "known"
+  },
+  {
+    "id": "valqua",
+    "label": "VALQUA",
+    "status": "known"
+  },
+  {
+    "id": "ktr",
+    "label": "KTR",
+    "status": "known"
+  },
+  {
+    "id": "jac",
+    "label": "JAC Couplings",
+    "status": "known"
+  },
+  {
+    "id": "kyushu-hasec",
+    "label": "Kyushu Hasec",
+    "status": "known"
+  },
+  {
+    "id": "cinchseal",
+    "label": "CinchSeal",
+    "status": "known"
+  },
+  {
+    "id": "nara-samyang",
+    "label": "Nara Samyang",
+    "status": "known"
+  },
+  {
+    "id": "lechler",
+    "label": "Lechler",
+    "status": "known"
+  },
+  {
+    "id": "pnr-italia",
+    "label": "PNR Italia",
+    "status": "known"
+  },
+  {
+    "id": "cyco",
+    "label": "CYCO",
+    "status": "known"
+  }
+]
+

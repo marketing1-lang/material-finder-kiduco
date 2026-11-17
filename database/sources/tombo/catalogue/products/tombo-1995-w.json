@@ -1,0 +1,160 @@
+{
+  "id": "tombo-1995-w",
+  "brand": "TOMBO",
+  "manufacturer": "NICHIAS Corporation",
+  "model_code": "1995-W",
+  "name_en": "CLINSIL™ White",
+  "title": "TOMBO 1995-W - CLINSIL™ White",
+  "is_series": false,
+  "identity_basis": "explicit_detailed_page",
+  "aliases": [
+    "1995-W",
+    "TOMBO 1995-W",
+    "CLINSIL™ White"
+  ],
+  "category": "sheet_gasket",
+  "family": "CLINSIL",
+  "product_type": "compressed_fiber_sheet",
+  "import_scope": "gasket_material",
+  "composition": "White jointing sheet; catalogue states same performance as 1995.",
+  "features_en": null,
+  "applications_en": null,
+  "color": "White",
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "basis": "not_normalized",
+    "simultaneous_tp_verified": false,
+    "conditional_limits": [],
+    "pressure_by_fluid": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "test_results": [],
+    "notes": [],
+    "source_refs": []
+  },
+  "properties": [],
+  "design_criteria": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "variants": [],
+  "related_product_ids": [
+    "tombo-1995"
+  ],
+  "material_grade_ids": [],
+  "standards_claims": [],
+  "notes": [],
+  "source_pages_pdf": [
+    17,
+    19,
+    20
+  ],
+  "source_refs": [
+    {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 17,
+      "printed_page": 16,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-017.md",
+      "page_image": "assets/pages/page-017.jpg"
+    },
+    {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 19,
+      "printed_page": 18,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-019.md",
+      "page_image": "assets/pages/page-019.jpg"
+    },
+    {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 20,
+      "printed_page": 19,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-020.md",
+      "page_image": "assets/pages/page-020.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-017-table-01",
+    "pdf-017-table-02",
+    "pdf-017-table-03",
+    "pdf-017-table-04",
+    "pdf-017-table-05",
+    "pdf-017-table-06",
+    "pdf-017-table-07",
+    "pdf-017-table-08",
+    "pdf-017-table-09",
+    "pdf-017-table-10",
+    "pdf-019-table-01",
+    "pdf-019-table-02",
+    "pdf-019-table-03",
+    "pdf-019-table-04",
+    "pdf-020-table-01"
+  ],
+  "product_images": [],
+  "source_page_images": [
+    "assets/pages/page-017.jpg",
+    "assets/pages/page-019.jpg",
+    "assets/pages/page-020.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 17,
+      "printed_page": 16,
+      "section": "Explicit named product in detailed page",
+      "table_id": null,
+      "page_text": "source-pages/page-017.md",
+      "page_image": "assets/pages/page-017.jpg"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 17,
+        "printed_page": 16,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-017.md",
+        "page_image": "assets/pages/page-017.jpg"
+      },
+      "color": {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 17,
+        "printed_page": 16,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-017.md",
+        "page_image": "assets/pages/page-017.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "limits.temperature_min_c",
+      "limits.temperature_max_c",
+      "limits.pressure_max_mpa"
+    ]
+  },
+  "engineering_review_required": true
+}

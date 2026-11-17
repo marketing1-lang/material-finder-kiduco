@@ -1,0 +1,813 @@
+{
+  "generated_at": "2026-10-29",
+  "brands": {
+    "TOMBO": {
+      "source_gasket_material": 28,
+      "dropped": 1,
+      "rebuilt": 27,
+      "not_matched": [],
+      "with_image": 24
+    },
+    "Valqua": {
+      "source_gasket_material": 24,
+      "dropped": 0,
+      "rebuilt": 24,
+      "not_matched": [],
+      "with_image": 24
+    },
+    "TAEHWA": {
+      "source_gasket_material": 24,
+      "dropped": 2,
+      "rebuilt": 22,
+      "not_matched": [],
+      "with_image": 22
+    }
+  },
+  "dropped": [
+    {
+      "brand": "TOMBO",
+      "style": "1880-GR",
+      "title": "TOMBO No. 1880-GR (CMGC Gasket)",
+      "reason": "Gioăng CMGC: graphite phủ trên lõi thép 316 DẠNG SÓNG — gioăng bán kim loại định hình sẵn, không phải tấm nguyên liệu cắt được (nguồn: PDF 33, trang in 32)."
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH4026",
+      "title": "TAEHWA TH4026 (Filled PTFE Sheet)",
+      "reason": "PTFE or Material Filled PTFE — \"machined products\" (sản phẩm gia công cơ khí), không phải tấm cắt gioăng (nguồn: PDF 18, trang in 18)."
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH4028",
+      "title": "TAEHWA TH4028 (PTFE Serrated Cut Gasket)",
+      "reason": "PTFE Serration Gasket — gioăng PTFE gia công mặt răng, không phải tấm phẳng (nguồn: PDF 18, trang in 18)."
+    }
+  ],
+  "images": {
+    "converted": [],
+    "reused": [
+      "assets/tombo-page-059-image-01.webp",
+      "assets/tombo-page-059-image-01.webp",
+      "assets/tombo-page-017-image-01.webp",
+      "assets/tombo-page-014-image-01.webp",
+      "assets/tombo-page-021-image-01.webp",
+      "assets/tombo-page-034-image-01.webp",
+      "assets/tombo-page-018-image-02.webp",
+      "assets/tombo-page-018-image-01.webp",
+      "assets/tombo-page-017-image-03.webp",
+      "assets/tombo-page-017-image-02.webp",
+      "assets/tombo-page-026-image-01.webp",
+      "assets/tombo-page-026-image-02.webp",
+      "assets/tombo-page-023-image-01.webp",
+      "assets/tombo-page-022-image-02.webp",
+      "assets/tombo-page-024-image-02.webp",
+      "assets/tombo-page-022-image-01.webp",
+      "assets/tombo-page-021-image-03.webp",
+      "assets/tombo-page-024-image-01.webp",
+      "assets/tombo-page-023-image-02.webp",
+      "assets/tombo-page-021-image-02.webp",
+      "assets/tombo-page-023-image-02.webp",
+      "assets/tombo-page-022-image-03.webp",
+      "assets/tombo-page-017-image-01.webp",
+      "assets/tombo-page-033-image-02.webp",
+      "assets/tombo-page-033-image-01.webp",
+      "assets/valqua-pdf-18-image-02.webp",
+      "assets/valqua-pdf-18-image-02.webp",
+      "assets/valqua-pdf-18-image-03.webp",
+      "assets/valqua-pdf-18-image-03.webp",
+      "assets/valqua-pdf-18-image-01.webp",
+      "assets/valqua-pdf-18-image-01.webp",
+      "assets/valqua-pdf-18-image-01.webp",
+      "assets/valqua-pdf-18-image-01.webp",
+      "assets/valqua-pdf-46-image-02.webp",
+      "assets/valqua-pdf-10-image-01.webp",
+      "assets/valqua-pdf-46-image-02.webp",
+      "assets/valqua-pdf-46-image-02.webp",
+      "assets/valqua-pdf-11-image-02.webp",
+      "assets/valqua-pdf-46-image-02.webp",
+      "assets/valqua-pdf-46-image-02.webp",
+      "assets/valqua-pdf-13-image-02.webp",
+      "assets/valqua-pdf-13-image-01.webp",
+      "assets/valqua-pdf-13-image-03.webp",
+      "assets/valqua-pdf-14-image-01.webp",
+      "assets/valqua-pdf-14-image-02.webp",
+      "assets/valqua-pdf-11-image-01.webp",
+      "assets/valqua-pdf-10-image-02.webp",
+      "assets/valqua-pdf-26-image-01.webp",
+      "assets/valqua-pdf-26-image-01.webp",
+      "assets/taehwa-photo-08-01.webp",
+      "assets/taehwa-photo-09-02.webp",
+      "assets/taehwa-photo-10-03.webp",
+      "assets/taehwa-photo-11-04.webp",
+      "assets/taehwa-photo-12-05.webp",
+      "assets/taehwa-photo-13-06.webp",
+      "assets/taehwa-photo-14-07.webp",
+      "assets/taehwa-photo-15-09.webp",
+      "assets/taehwa-photo-15-09.webp",
+      "assets/taehwa-photo-15-09.webp",
+      "assets/taehwa-photo-15-09.webp",
+      "assets/taehwa-photo-14-08.webp",
+      "assets/taehwa-photo-18-13.webp",
+      "assets/taehwa-photo-19-15.webp",
+      "assets/taehwa-photo-19-16.webp",
+      "assets/taehwa-photo-22-19.webp",
+      "assets/taehwa-photo-22-19.webp",
+      "assets/taehwa-photo-22-19.webp",
+      "assets/taehwa-photo-22-19.webp",
+      "assets/taehwa-photo-22-19.webp",
+      "assets/taehwa-photo-22-19.webp",
+      "assets/taehwa-photo-22-19.webp",
+      "assets/taehwa-photo-15-09.webp"
+    ],
+    "missing": []
+  },
+  "limits_corrected": [
+    {
+      "brand": "TOMBO",
+      "style": "1050",
+      "fixes": [
+        "Tmin: -30 → KHÔNG có trong nguồn",
+        "Tmax: 120 → KHÔNG có trong nguồn",
+        "T liên tục: 100 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "1051",
+      "fixes": [
+        "Tmin: -30 → KHÔNG có trong nguồn",
+        "Tmax: 120 → KHÔNG có trong nguồn",
+        "T liên tục: 100 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "1120",
+      "fixes": [
+        "Tmin: -200 → KHÔNG có trong nguồn",
+        "Tmax: 260 → KHÔNG có trong nguồn",
+        "T liên tục: 200 → KHÔNG có trong nguồn",
+        "Pmax (bar): 30 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "1133",
+      "fixes": [
+        "Tmin: -100 → KHÔNG có trong nguồn",
+        "Tmax: 300 → KHÔNG có trong nguồn",
+        "T liên tục: 260 → KHÔNG có trong nguồn",
+        "Pmax (bar): 40 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "1200",
+      "fixes": [
+        "Tmin: -240 → chỉ đúng theo điều kiện \"Oxidizing atmosphere\" (-240 °C)",
+        "Tmax: 400 → chỉ đúng theo điều kiện \"Oxidizing atmosphere\" (400 °C)",
+        "T liên tục: 400 → KHÔNG có trong nguồn",
+        "Pmax (bar): 30 → chỉ đúng theo điều kiện \"Oxidizing atmosphere\" (30 bar)",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "1210",
+      "fixes": [
+        "Tmin: -240 → KHÔNG có trong nguồn",
+        "Tmax: 400 → KHÔNG có trong nguồn",
+        "T liên tục: 400 → KHÔNG có trong nguồn",
+        "Pmax (bar): 52 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "1215",
+      "fixes": [
+        "Tmin: -240 → KHÔNG có trong nguồn",
+        "Tmax: 400 → KHÔNG có trong nguồn",
+        "T liên tục: 400 → KHÔNG có trong nguồn",
+        "Pmax (bar): 52 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "1938",
+      "fixes": [
+        "Tmin: -29 → KHÔNG có trong nguồn",
+        "Tmax: 150 → KHÔNG có trong nguồn",
+        "T liên tục: 120 → KHÔNG có trong nguồn",
+        "Pmax (bar): 30 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "1991-NF",
+      "fixes": [
+        "Tmin: -100 → KHÔNG có trong nguồn",
+        "Tmax: 180 → KHÔNG có trong nguồn",
+        "T liên tục: 150 → KHÔNG có trong nguồn",
+        "Pmax (bar): 30 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "1993",
+      "fixes": [
+        "Tmin: -29 → KHÔNG có trong nguồn",
+        "Tmax: 250 → KHÔNG có trong nguồn",
+        "T liên tục: 214 → KHÔNG có trong nguồn",
+        "Pmax (bar): 30 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "1995",
+      "fixes": [
+        "Tmin: -29 → KHÔNG có trong nguồn",
+        "Tmax: 150 → KHÔNG có trong nguồn",
+        "T liên tục: 100 → KHÔNG có trong nguồn",
+        "Pmax (bar): 30 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "4140",
+      "fixes": [
+        "Tmin: -200 → KHÔNG có trong nguồn",
+        "T liên tục: 200 → KHÔNG có trong nguồn",
+        "Pmax (bar): 10 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "4140-NK",
+      "fixes": [
+        "Tmin: -200 → KHÔNG có trong nguồn",
+        "T liên tục: 200 → KHÔNG có trong nguồn",
+        "Pmax (bar): 10 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "9007",
+      "fixes": [
+        "Tmin: -100 → KHÔNG có trong nguồn",
+        "Tmax: 100 → KHÔNG có trong nguồn",
+        "T liên tục: 100 → KHÔNG có trong nguồn",
+        "Pmax (bar): 20 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "9007-FD",
+      "fixes": [
+        "Tmin: -100 → KHÔNG có trong nguồn",
+        "Tmax: 200 → KHÔNG có trong nguồn",
+        "T liên tục: 150 → KHÔNG có trong nguồn",
+        "Pmax (bar): 20 → KHÔNG có trong nguồn",
+        "bỏ 2 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "9007-G20",
+      "fixes": [
+        "Tmin: -100 → KHÔNG có trong nguồn",
+        "Tmax: 200 → KHÔNG có trong nguồn",
+        "T liên tục: 180 → KHÔNG có trong nguồn",
+        "Pmax (bar): 40 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "9007-GL",
+      "fixes": [
+        "Tmin: -100 → KHÔNG có trong nguồn",
+        "Tmax: 200 → KHÔNG có trong nguồn",
+        "T liên tục: 150 → KHÔNG có trong nguồn",
+        "Pmax (bar): 20 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "9007-LC",
+      "fixes": [
+        "Tmin: -100 → KHÔNG có trong nguồn",
+        "Tmax: 200 → KHÔNG có trong nguồn",
+        "T liên tục: 180 → KHÔNG có trong nguồn",
+        "Pmax (bar): 40 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "9007-LP",
+      "fixes": [
+        "Tmin: -100 → KHÔNG có trong nguồn",
+        "Tmax: 200 → KHÔNG có trong nguồn",
+        "T liên tục: 180 → KHÔNG có trong nguồn",
+        "Pmax (bar): 30 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "9007-ML",
+      "fixes": [
+        "Tmin: -100 → KHÔNG có trong nguồn",
+        "Tmax: 150 → KHÔNG có trong nguồn",
+        "T liên tục: 120 → KHÔNG có trong nguồn",
+        "Pmax (bar): 30 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "9007-SC",
+      "fixes": [
+        "Tmin: -100 → KHÔNG có trong nguồn",
+        "Tmax: 200 → KHÔNG có trong nguồn",
+        "T liên tục: 180 → KHÔNG có trong nguồn",
+        "Pmax (bar): 40 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "9007-ST",
+      "fixes": [
+        "Tmin: -100 → KHÔNG có trong nguồn",
+        "T liên tục: 120 → KHÔNG có trong nguồn",
+        "Pmax (bar): 30 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "9096-SGM",
+      "fixes": [
+        "Tmin: -100 → KHÔNG có trong nguồn",
+        "Tmax: 200 → KHÔNG có trong nguồn",
+        "T liên tục: 180 → KHÔNG có trong nguồn",
+        "Pmax (bar): 30 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "1120-LN",
+      "fixes": [
+        "Tmin: -200 → KHÔNG có trong nguồn",
+        "Tmax: 200 → KHÔNG có trong nguồn",
+        "T liên tục: 150 → KHÔNG có trong nguồn",
+        "Pmax (bar): 30 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "1995-W",
+      "fixes": [
+        "Tmin: -29 → KHÔNG có trong nguồn",
+        "Tmax: 150 → KHÔNG có trong nguồn",
+        "T liên tục: 100 → KHÔNG có trong nguồn",
+        "Pmax (bar): 30 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "1210-A",
+      "fixes": [
+        "Tmin: -240 → chỉ đúng theo điều kiện \"Oxidizing atmosphere\" (-240 °C)",
+        "Tmax: 400 → chỉ đúng theo điều kiện \"Oxidizing atmosphere\" (400 °C)",
+        "T liên tục: 400 → KHÔNG có trong nguồn",
+        "Pmax (bar): 52 → chỉ đúng theo điều kiện \"Oxidizing atmosphere\" (52 bar)",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TOMBO",
+      "style": "1215-A",
+      "fixes": [
+        "Tmin: -240 → chỉ đúng theo điều kiện \"Oxidizing atmosphere\" (-240 °C)",
+        "Tmax: 400 → chỉ đúng theo điều kiện \"Oxidizing atmosphere\" (400 °C)",
+        "T liên tục: 400 → KHÔNG có trong nguồn",
+        "Pmax (bar): 52 → chỉ đúng theo điều kiện \"Oxidizing atmosphere\" (52 bar)",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "Valqua",
+      "style": "6500",
+      "fixes": [
+        "Pmax (bar): 30 → nguồn phân trần theo nhóm môi chất (water_based 30 bar; oil_based 30 bar; gas 10 bar), không có một Pmax chung"
+      ]
+    },
+    {
+      "brand": "Valqua",
+      "style": "6500AC",
+      "fixes": [
+        "Pmax (bar): 30 → nguồn phân trần theo nhóm môi chất (water_based 30 bar; oil_based 30 bar; gas 10 bar), không có một Pmax chung"
+      ]
+    },
+    {
+      "brand": "Valqua",
+      "style": "6502",
+      "fixes": [
+        "Pmax (bar): 30 → nguồn phân trần theo nhóm môi chất (water_based 30 bar; oil_based 30 bar; gas 10 bar), không có một Pmax chung"
+      ]
+    },
+    {
+      "brand": "Valqua",
+      "style": "6503",
+      "fixes": [
+        "Pmax (bar): 30 → nguồn phân trần theo nhóm môi chất (water_based 30 bar; oil_based 30 bar; gas 10 bar), không có một Pmax chung"
+      ]
+    },
+    {
+      "brand": "Valqua",
+      "style": "6503AC",
+      "fixes": [
+        "Pmax (bar): 30 → nguồn phân trần theo nhóm môi chất (water_based 30 bar; oil_based 30 bar; gas 10 bar), không có một Pmax chung"
+      ]
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH3000",
+      "fixes": [
+        "Tmin: -50 → KHÔNG có trong nguồn",
+        "Tmax: 350 → giữ lại ở trường \"ngưỡng đỉnh ngắn hạn\" 350 °C (không còn là trần vận hành liên tục)",
+        "T liên tục: 200 → KHÔNG có trong nguồn",
+        "Pmax (bar): 30 → nguồn chỉ có áp suất đỉnh ngắn hạn 60 kgf/cm2 [5.88 MPa]",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH3000W",
+      "fixes": [
+        "Tmin: -50 → KHÔNG có trong nguồn",
+        "Tmax: 400 → giữ lại ở trường \"ngưỡng đỉnh ngắn hạn\" 400 °C (không còn là trần vận hành liên tục)",
+        "T liên tục: 250 → KHÔNG có trong nguồn",
+        "Pmax (bar): 50 → nguồn chỉ có áp suất đỉnh ngắn hạn 100 kgf/cm2 [9.8 MPa]",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH3200",
+      "fixes": [
+        "Tmin: -50 → KHÔNG có trong nguồn",
+        "Tmax: 480 → giữ lại ở trường \"ngưỡng đỉnh ngắn hạn\" 480 °C (không còn là trần vận hành liên tục)",
+        "T liên tục: 280 → KHÔNG có trong nguồn",
+        "Pmax (bar): 35 → nguồn chỉ có áp suất đỉnh ngắn hạn 60 kgf/cm2 [5.88 MPa]",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH3200W",
+      "fixes": [
+        "Tmin: -50 → KHÔNG có trong nguồn",
+        "Tmax: 500 → giữ lại ở trường \"ngưỡng đỉnh ngắn hạn\" 500 °C (không còn là trần vận hành liên tục)",
+        "T liên tục: 300 → KHÔNG có trong nguồn",
+        "Pmax (bar): 60 → nguồn chỉ có áp suất đỉnh ngắn hạn 100 kgf/cm2 [9.8 MPa]",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH3600",
+      "fixes": [
+        "Tmin: -50 → KHÔNG có trong nguồn",
+        "Tmax: 550 → giữ lại ở trường \"ngưỡng đỉnh ngắn hạn\" 550 °C (không còn là trần vận hành liên tục)",
+        "T liên tục: 350 → KHÔNG có trong nguồn",
+        "Pmax (bar): 40 → nguồn chỉ có áp suất đỉnh ngắn hạn 60 kgf/cm2 [5.88 MPa]",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH3600W",
+      "fixes": [
+        "Tmin: -50 → KHÔNG có trong nguồn",
+        "Tmax: 600 → giữ lại ở trường \"ngưỡng đỉnh ngắn hạn\" 600 °C (không còn là trần vận hành liên tục)",
+        "T liên tục: 400 → KHÔNG có trong nguồn",
+        "Pmax (bar): 70 → nguồn chỉ có áp suất đỉnh ngắn hạn 100 kgf/cm2 [9.8 MPa]",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH3020",
+      "fixes": [
+        "Tmin: -29 → KHÔNG có trong nguồn",
+        "T liên tục: 100 → KHÔNG có trong nguồn",
+        "Pmax (bar): 9.8 → 9.81",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH4000",
+      "fixes": [
+        "Tmin: -240 → KHÔNG có trong nguồn",
+        "Tmax: 450 → chỉ đúng theo điều kiện \"Atmosphere\" (450 °C)",
+        "T liên tục: 450 → KHÔNG có trong nguồn",
+        "Pmax (bar): 30 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH4000T",
+      "fixes": [
+        "Tmin: -240 → KHÔNG có trong nguồn",
+        "Tmax: 450 → chỉ đúng theo điều kiện \"Atmosphere\" (450 °C)",
+        "T liên tục: 450 → KHÔNG có trong nguồn",
+        "Pmax (bar): 50 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH4000P",
+      "fixes": [
+        "Tmin: -240 → KHÔNG có trong nguồn",
+        "Tmax: 450 → chỉ đúng theo điều kiện \"Atmosphere\" (450 °C)",
+        "T liên tục: 450 → KHÔNG có trong nguồn",
+        "Pmax (bar): 50 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH4000W",
+      "fixes": [
+        "Tmin: -240 → KHÔNG có trong nguồn",
+        "Tmax: 450 → KHÔNG có trong nguồn",
+        "T liên tục: 450 → KHÔNG có trong nguồn",
+        "Pmax (bar): 50 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH4010",
+      "fixes": [
+        "Tmin: -100 → KHÔNG có trong nguồn",
+        "T liên tục: 900 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH4027",
+      "fixes": [
+        "Tmin: -100 → KHÔNG có trong nguồn",
+        "T liên tục: 100 → KHÔNG có trong nguồn",
+        "Pmax (bar): 9.8 → 9.81",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH4029",
+      "fixes": [
+        "Tmin: -200 → KHÔNG có trong nguồn",
+        "Tmax: 260 → KHÔNG có trong nguồn",
+        "T liên tục: 200 → KHÔNG có trong nguồn",
+        "Pmax (bar): 35 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH4032",
+      "fixes": [
+        "T liên tục: 200 → KHÔNG có trong nguồn",
+        "Pmax (bar): 9.8 → 9.81",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH4033",
+      "fixes": [
+        "T liên tục: 80 → KHÔNG có trong nguồn",
+        "Pmax (bar): 9.8 → 9.81",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH4034",
+      "fixes": [
+        "T liên tục: 100 → KHÔNG có trong nguồn",
+        "Pmax (bar): 9.8 → 9.81",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH4035",
+      "fixes": [
+        "T liên tục: 100 → KHÔNG có trong nguồn",
+        "Pmax (bar): 9.8 → 9.81",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH4036",
+      "fixes": [
+        "T liên tục: 120 → KHÔNG có trong nguồn",
+        "Pmax (bar): 9.8 → 9.81",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH4037",
+      "fixes": [
+        "T liên tục: 100 → KHÔNG có trong nguồn",
+        "Pmax (bar): 9.8 → 9.81",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH4038",
+      "fixes": [
+        "T liên tục: 180 → KHÔNG có trong nguồn",
+        "Pmax (bar): 9.8 → 9.81",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH4000M",
+      "fixes": [
+        "Tmin: -240 → KHÔNG có trong nguồn",
+        "Tmax: 450 → chỉ đúng theo điều kiện \"Atmosphere\" (450 °C)",
+        "T liên tục: 450 → KHÔNG có trong nguồn",
+        "Pmax (bar): 50 → KHÔNG có trong nguồn",
+        "bỏ 3 nhóm áp suất theo môi chất vì nguồn không phân nhóm cho mã này"
+      ]
+    }
+  ],
+  "chemical_columns_corrected": [
+    {
+      "brand": "TOMBO",
+      "style": "1133",
+      "before": "0 dòng",
+      "after": "7 dòng — cột \"Bảng thử ngâm của 1133\""
+    },
+    {
+      "brand": "TOMBO",
+      "style": "9007-LC",
+      "before": "0 dòng",
+      "after": "7 dòng — cột \"Bảng thử ngâm của 9007-LC\""
+    },
+    {
+      "brand": "TOMBO",
+      "style": "9007-SC",
+      "before": "0 dòng",
+      "after": "7 dòng — cột \"Bảng thử ngâm của 9007-SC\""
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH3600",
+      "before": "126 dòng",
+      "after": "không có cột riêng trong nguồn"
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH4000",
+      "before": "125 dòng",
+      "after": "126 dòng — cột \"TH4000 Series\""
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH4000T",
+      "before": "125 dòng",
+      "after": "126 dòng — cột \"TH4000 Series\""
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH4000P",
+      "before": "125 dòng",
+      "after": "126 dòng — cột \"TH4000 Series\""
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH4000W",
+      "before": "125 dòng",
+      "after": "126 dòng — cột \"TH4000 Series\""
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH4029",
+      "before": "126 dòng",
+      "after": "không có cột riêng trong nguồn"
+    },
+    {
+      "brand": "TAEHWA",
+      "style": "TH4000M",
+      "before": "125 dòng",
+      "after": "126 dòng — cột \"TH4000 Series\""
+    }
+  ],
+  "conflicts": [],
+  "gaps": [
+    {
+      "brand": "TOMBO",
+      "items": [
+        "Đồ thị miền sử dụng (service range) in trong catalogue CHƯA số hóa; nhãn trục không phải điểm đường cong.",
+        "Ngày phát hành catalogue chưa được xác nhận; ngày tạo file PDF không phải năm catalogue.",
+        "Trang in 66 không có trong file được cung cấp."
+      ]
+    },
+    {
+      "brand": "Valqua",
+      "items": [
+        "Đồ thị p–T trong catalogue CHƯA số hóa; các điểm rỗng không được điền bằng số trên trục.",
+        "Catalogue 2016.1 là bản cũ; chưa xác nhận còn bán hoặc chứng chỉ còn hiệu lực.",
+        "Trường certifications để trống nghĩa là CHƯA xác minh, không phải khẳng định không có chứng chỉ."
+      ]
+    },
+    {
+      "brand": "TAEHWA",
+      "items": [
+        "Miền Normal / Maximum trên đồ thị p–T CHƯA số hóa; nhãn trục không phải đường cong.",
+        "Rev.201805 là catalogue tháng 05/2018, không phải phiên bản hiện hành. Ngày capture PDF 2026 không phải ngày phát hành.",
+        "Certificate công ty (trang 54–55) và ảnh API607 chỉ là bằng chứng lịch sử trong nguồn, không phải chứng chỉ hiện hành cho mọi mã.",
+        "Nhiều ký tự Hàn và một số tiêu đề tiếng Anh thiếu ánh xạ Unicode, giữ nguyên dạng (cid:…), chưa OCR."
+      ]
+    }
+  ],
+  "total_products": 174,
+  "by_brand": {
+    "Champion": 8,
+    "Flexitallic": 14,
+    "TEADIT": 14,
+    "DONIT TESNIT": 21,
+    "Valqua": 24,
+    "TOMBO": 27,
+    "TAEHWA": 22,
+    "JEIL": 22,
+    "FRENZELIT": 22
+  },
+  "build": {
+    "files": [
+      "klinger-material-finder/data.js",
+      "klinger-material-finder/garlock-data.js",
+      "klinger-material-finder/materials-data.js",
+      "klinger-material-finder/chesterton-data.js",
+      "index.html",
+      "Material-Finder.html",
+      "klinger-material-finder/index.html"
+    ],
+    "embedded_unique": 224,
+    "embed_missing": 0,
+    "counts": {
+      "KLINGER": 25,
+      "Garlock": 23,
+      "Champion": 8,
+      "Flexitallic": 14,
+      "TEADIT": 14,
+      "DONIT TESNIT": 21,
+      "Valqua": 24,
+      "TOMBO": 27,
+      "TAEHWA": 22,
+      "JEIL": 22,
+      "FRENZELIT": 22,
+      "Chesterton": 11
+    },
+    "segCounts": {
+      "eu_g7_high": 95,
+      "asian": 103,
+      "eu_mid": 35
+    },
+    "total": 233,
+    "unknownSegment": []
+  }
+}

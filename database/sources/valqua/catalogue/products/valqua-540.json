@@ -1,0 +1,158 @@
+{
+  "id": "valqua-540",
+  "brand": "VALQUA",
+  "manufacturer_as_printed": "NIPPON VALQUA INDUSTRIES",
+  "model_code": "540",
+  "variant_key": null,
+  "is_series": true,
+  "catalogue_code_raw": "540 Series",
+  "name_en": "Metal Serrated Gasket",
+  "title": "VALQUA 540",
+  "aliases": [
+    "540",
+    "540 Series",
+    "Metal Serrated Gasket"
+  ],
+  "category": "metallic_gasket",
+  "family": "Metallic Serrated / Flat",
+  "product_type": "metallic_flat_or_serrated_gasket",
+  "import_scope": "separate_product_type",
+  "composition": null,
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_system": null,
+    "notes": []
+  },
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": 14,
+    "pressure_max_bar": 140,
+    "pressure_reference": "not_stated",
+    "basis": "component_dependent_temperature_with_independent_pressure_limit",
+    "simultaneous_tp_verified": false,
+    "pressure_by_fluid": [],
+    "conditional_limits": [],
+    "source_refs": [
+      {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 38,
+        "printed_page": 35,
+        "table_id": "pdf-38-table-01",
+        "section": null,
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg"
+      }
+    ]
+  },
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [],
+  "certifications": [],
+  "claims": [],
+  "notes": [
+    "Nhiệt độ phụ thuộc kim loại cấu thành. Với lớp VALQUAFOIL, trên 400 °C cần tư vấn riêng.",
+    "Mục chỉ mục là một series; mã đặt hàng có thể phụ thuộc vòng, vật liệu, chiều dày và phụ kiện. Không tạo mọi tổ hợp thành SKU khi chưa có yêu cầu."
+  ],
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "composition",
+      "features_en",
+      "applications_en"
+    ],
+    "pt_status": "not_identified",
+    "requires_engineering_review": true
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 51,
+      "printed_page": 48,
+      "table_id": "pdf-51-table-01",
+      "section": null,
+      "page_text": "source-pages/page-51.md",
+      "page_image": "assets/pages/page-51.jpg",
+      "row_1_based": 27,
+      "side": "left"
+    },
+    "fields": {}
+  },
+  "source_pages_printed": [
+    35,
+    36
+  ],
+  "source_pages_pdf": [
+    38,
+    39
+  ],
+  "source_refs": [
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 38,
+      "printed_page": 35,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-38.md",
+      "page_image": "assets/pages/page-38.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 39,
+      "printed_page": 36,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-39.md",
+      "page_image": "assets/pages/page-39.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-38-table-01",
+    "pdf-38-table-02",
+    "pdf-38-table-03",
+    "pdf-38-table-04",
+    "pdf-38-table-05",
+    "pdf-38-table-06",
+    "pdf-39-table-01",
+    "pdf-39-table-02",
+    "pdf-39-table-03",
+    "pdf-39-table-04",
+    "pdf-39-table-05",
+    "pdf-39-table-06",
+    "pdf-39-table-07",
+    "pdf-39-table-08",
+    "pdf-39-table-09",
+    "pdf-39-table-10",
+    "pdf-39-table-11",
+    "pdf-39-table-12",
+    "pdf-39-table-13",
+    "pdf-39-table-14",
+    "pdf-39-table-15",
+    "pdf-39-table-16"
+  ],
+  "product_images": [],
+  "source_page_images": [
+    "assets/pages/page-38.jpg",
+    "assets/pages/page-39.jpg"
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "source_raster_image_ids": [
+    "pdf-38-image-01",
+    "pdf-38-image-02"
+  ]
+}

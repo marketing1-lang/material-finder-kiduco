@@ -1,0 +1,52 @@
+{
+  "role": "reference_only_not_catalogue_skus",
+  "handling_pages_pdf": [
+    24,
+    35,
+    56
+  ],
+  "design_and_ordering_pages_pdf": [
+    23,
+    34,
+    36,
+    37,
+    38,
+    39,
+    43,
+    55,
+    57,
+    72,
+    73
+  ],
+  "dimension_pages_pdf": [
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68
+  ],
+  "chemical_chart_pages_pdf": [
+    69,
+    70,
+    71
+  ],
+  "rubber_chart_pages_pdf": [
+    53
+  ],
+  "packing_application_table_pages_pdf": [
+    51
+  ],
+  "certificate_artwork_pages_pdf": [
+    5
+  ],
+  "notes": [
+    "Dimension rows, ring sizes, Class values, bolt codes, jacket metal grades and gasket factors are not additional product records.",
+    "Do not add a Size field or size table to the existing UI from this package."
+  ]
+}

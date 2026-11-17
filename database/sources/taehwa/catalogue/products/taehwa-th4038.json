@@ -1,0 +1,184 @@
+{
+  "id": "taehwa-th4038",
+  "brand": "TAEHWA",
+  "brand_display": "TaeHwa Kalpa Seal",
+  "manufacturer": "TaeHwa Kalpa Seal Co., Ltd.",
+  "model_code": "TH4038",
+  "name_en": "Viton:FPM",
+  "title": "TaeHwa TH4038 - Viton:FPM",
+  "aliases": [
+    "TH4038",
+    "TH 4038",
+    "TaeHwa TH4038"
+  ],
+  "identity_basis": "catalogue_index",
+  "is_series": false,
+  "category": "rubber_gasket",
+  "family": "Rubber sheet",
+  "product_type": "rubber_sheet_gasket",
+  "import_scope": "gasket_material",
+  "composition": "Viton / FPM",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": -20,
+    "temperature_max_c": 200,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": 0.980665,
+    "pressure_max_bar": 9.80665,
+    "basis": "independent_explicit_catalogue_limits",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "simultaneous_tp_verified": false,
+    "source_refs": [
+      {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 22,
+        "printed_page": 22,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-22.md",
+        "page_image": "assets/pages/page-22.jpg"
+      }
+    ]
+  },
+  "properties": [
+    {
+      "name": "hardness_shore_a",
+      "value": 60,
+      "unit": "Shore A",
+      "conditions": {
+        "tolerance_plus_minus": 5
+      },
+      "test_method_as_printed": null,
+      "qualifier": "nominal_with_tolerance",
+      "value_as_printed": "60",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 22,
+        "printed_page": 22,
+        "section": "hardness_shore_a",
+        "table_id": null,
+        "page_text": "source-pages/page-22.md",
+        "page_image": "assets/pages/page-22.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    }
+  ],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [
+      {
+        "thickness_mm": [
+          0.8,
+          1.5,
+          3
+        ]
+      }
+    ],
+    "source_refs": [
+      {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 22,
+        "printed_page": 22,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-22.md",
+        "page_image": "assets/pages/page-22.jpg"
+      }
+    ]
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_column": null,
+    "rating_scope": null,
+    "matrix_file": "chemical-compatibility.json",
+    "notes": [],
+    "source_refs": []
+  },
+  "application_guidance": [],
+  "standards_claims": [],
+  "notes": [
+    "The common rubber-sheet family pressure is printed 10 kgf/cm2 (150 psi); converted from kgf/cm2, not the rounded psi alternative."
+  ],
+  "product_images": [
+    {
+      "image_id": "photo-22-19",
+      "file": "assets/products/photo-22-19.jpg",
+      "caption": "Rubber sheet gasket family; not grade-specific",
+      "scope": "family_representation",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 22,
+        "printed_page": 22,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-22.md",
+        "page_image": "assets/pages/page-22.jpg"
+      }
+    }
+  ],
+  "source_pages_pdf": [
+    22
+  ],
+  "source_refs": [
+    {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 22,
+      "printed_page": 22,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-22.md",
+      "page_image": "assets/pages/page-22.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-22-table-01",
+    "pdf-22-table-02"
+  ],
+  "source_page_images": [
+    "assets/pages/page-22.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 4,
+      "printed_page": 4,
+      "section": "Product index",
+      "table_id": null,
+      "page_text": "source-pages/page-04.md",
+      "page_image": "assets/pages/page-04.jpg"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 22,
+        "printed_page": 22,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-22.md",
+        "page_image": "assets/pages/page-22.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color"
+    ]
+  },
+  "engineering_review_required": true
+}

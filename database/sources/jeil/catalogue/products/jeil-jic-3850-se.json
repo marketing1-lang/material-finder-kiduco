@@ -1,0 +1,268 @@
+{
+  "id": "jeil-jic-3850-se",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 3850-SE",
+  "model_key": "3850-SE",
+  "title": "JEIL JIC 3850-SE — Kammprofile Gasket — Parallel Root / Serrated",
+  "name_en": "Kammprofile Gasket — Parallel Root / Serrated",
+  "aliases": [
+    "JIC 3850-SE",
+    "JIC3850-SE",
+    "JEIL 3850-SE"
+  ],
+  "is_series": true,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "kammprofile_gasket",
+  "import_scope": "separate_product_type",
+  "composition": "Serrated metal core with facing selected to suit application",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "pressure_as_printed": null,
+    "basis": "not_stated_or_not_normalized",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": "Class 150 to 2500",
+    "simultaneous_tp_verified": false
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [
+    {
+      "variant_key": "SF",
+      "facing": "STARFOIL graphite",
+      "temperature_max_c": 450,
+      "minimum_applied_stress_mpa_at_room_temperature": 17,
+      "maximum_applied_stress": "Per Material",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 33,
+        "printed_page": 35,
+        "section": "Standard Facing Materials",
+        "page_text": "source-pages/page-033.md",
+        "page_image": "assets/pages/page-033.jpg"
+      },
+      "is_complete_joint_operating_envelope": false
+    },
+    {
+      "variant_key": "TF",
+      "facing": "STARFLON PTFE",
+      "temperature_max_c": 260,
+      "minimum_applied_stress_mpa_at_room_temperature": 23,
+      "maximum_applied_stress": "Per Material",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 33,
+        "printed_page": 35,
+        "section": "Standard Facing Materials",
+        "page_text": "source-pages/page-033.md",
+        "page_image": "assets/pages/page-033.jpg"
+      },
+      "is_complete_joint_operating_envelope": false
+    },
+    {
+      "variant_key": "HT",
+      "facing": "STARPITE",
+      "temperature_max_c": 1000,
+      "minimum_applied_stress_mpa_at_room_temperature": 17,
+      "maximum_applied_stress": "Per Material",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 33,
+        "printed_page": 35,
+        "section": "Standard Facing Materials",
+        "page_text": "source-pages/page-033.md",
+        "page_image": "assets/pages/page-033.jpg"
+      },
+      "is_complete_joint_operating_envelope": false
+    }
+  ],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": null,
+    "rating_column": null,
+    "scope": "not_assigned",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "notes": []
+  },
+  "standards_claims": [],
+  "application_guidance": [],
+  "notes": [
+    "Facing temperature and room-temperature minimum seating stress are component/design data. 17/23 MPa are not process-pressure ratings.",
+    "Same code is listed as a bare serrated metal gasket on PDF 42. Keep bare/faced configurations separate; PDF 33 prose inconsistently calls SF facing STARPITE. Prefer explicitly labelled facing table, preserve conflict."
+  ],
+  "source_pages_pdf": [
+    3,
+    4,
+    32,
+    33,
+    42,
+    55
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 3,
+      "printed_page": null,
+      "section": null,
+      "page_text": "source-pages/page-003.md",
+      "page_image": "assets/pages/page-003.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 4,
+      "printed_page": null,
+      "section": null,
+      "page_text": "source-pages/page-004.md",
+      "page_image": "assets/pages/page-004.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 32,
+      "printed_page": 34,
+      "section": null,
+      "page_text": "source-pages/page-032.md",
+      "page_image": "assets/pages/page-032.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 33,
+      "printed_page": 35,
+      "section": null,
+      "page_text": "source-pages/page-033.md",
+      "page_image": "assets/pages/page-033.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 42,
+      "printed_page": 44,
+      "section": null,
+      "page_text": "source-pages/page-042.md",
+      "page_image": "assets/pages/page-042.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 55,
+      "printed_page": 57,
+      "section": null,
+      "page_text": "source-pages/page-055.md",
+      "page_image": "assets/pages/page-055.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p004-t01",
+    "jeil-p004-t02",
+    "jeil-p032-t01",
+    "jeil-p033-t01",
+    "jeil-p033-t02",
+    "jeil-p033-t03",
+    "jeil-p033-t04",
+    "jeil-p033-t05",
+    "jeil-p033-t06",
+    "jeil-p042-t01",
+    "jeil-p042-t02",
+    "jeil-p042-t03",
+    "jeil-p042-t04",
+    "jeil-p042-t05",
+    "jeil-p055-t01",
+    "jeil-p055-t02"
+  ],
+  "source_page_images": [
+    "assets/pages/page-003.jpg",
+    "assets/pages/page-004.jpg",
+    "assets/pages/page-032.jpg",
+    "assets/pages/page-033.jpg",
+    "assets/pages/page-042.jpg",
+    "assets/pages/page-055.jpg"
+  ],
+  "product_images": [
+    {
+      "id": "jeil-image-030",
+      "file": "assets/products/jeil-p033-030.jpg",
+      "product_keys": [
+        "3850-SE",
+        "3850-SEB",
+        "3850-SEC"
+      ],
+      "kind": "product_photo",
+      "scope": "family_representation",
+      "label": null,
+      "bbox_page_fraction": [
+        0.49,
+        0.15,
+        0.89,
+        0.3
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 33,
+        "printed_page": 35,
+        "section": null,
+        "page_text": "source-pages/page-033.md",
+        "page_image": "assets/pages/page-033.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    }
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 3,
+      "printed_page": null,
+      "section": null,
+      "page_text": "source-pages/page-003.md",
+      "page_image": "assets/pages/page-003.jpg"
+    },
+    "fields": {
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 3,
+          "printed_page": null,
+          "section": "Description / heading",
+          "page_text": "source-pages/page-003.md",
+          "page_image": "assets/pages/page-003.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "unconditional_temperature_limit",
+      "unconditional_pressure_limit"
+    ]
+  },
+  "engineering_review_required": true,
+  "known_issue_indices": [
+    0,
+    11,
+    12,
+    15
+  ]
+}

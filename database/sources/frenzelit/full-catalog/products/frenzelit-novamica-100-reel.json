@@ -1,0 +1,656 @@
+{
+  "id": "frenzelit-novamica-100-reel",
+  "brand": "FRENZELIT",
+  "title": "novamica 100 REEL",
+  "style": "novamica 100 REEL",
+  "family": "novamica",
+  "product_type": "gasket_facing_or_filler_reel",
+  "composition": "Phlogopite mica tinh chế, chất kết dính nhựa silicone, dạng cuộn làm lớp phủ/chất điền gioăng bán kim loại.",
+  "source_url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novamica",
+  "sources": [
+    {
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novamica",
+      "title": "Frenzelit novamica",
+      "pdf_page": null,
+      "revision": null,
+      "local_file": "source/web/novamica.html"
+    },
+    {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novamica® 100 REEL",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2020-02-28",
+        "number": "01826",
+        "version": 7
+      },
+      "sha256": "3af948cd82c1074d12784da598b8ce66dfd1afb7556aa2d18414d578d573af92",
+      "source_id": "novamica-100-reel-tdb-tds-de-en",
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "pdf_file": "source/pdf/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "page_text": "source-pages/novamica-100-reel-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novamica-100-reel-tdb-tds-de-en-p001.jpg"
+    },
+    {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/Brochure_novamica_de-en.pdf",
+      "title": "Brochure novamica®",
+      "pdf_page": 1,
+      "revision": null,
+      "sha256": "2b4e5f647076381be709cc873b3b56a1a5a47163ecc54c4cee5401f6e9f5f2aa",
+      "source_id": "brochure-novamica-de-en",
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/Brochure_novamica_de-en.pdf",
+      "pdf_file": "source/pdf/Brochure_novamica_de-en.pdf",
+      "page_text": "source-pages/brochure-novamica-de-en-p001.md",
+      "page_image": "assets/pages/brochure-novamica-de-en-p001.jpg"
+    }
+  ],
+  "documents": [
+    {
+      "title": "Technical Data Sheet novamica® 100 REEL",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": "source/pdf/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "downloaded_in_package": true
+    },
+    {
+      "title": "Brochure novamica®",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/Brochure_novamica_de-en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": "source/pdf/Brochure_novamica_de-en.pdf",
+      "downloaded_in_package": true
+    },
+    {
+      "title": "Approval Certificate DNV GL novamica®",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/DNV_GL_Zertifikat_novamica_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    }
+  ],
+  "tds_revision": {
+    "valid_from": "2020-02-28",
+    "number": "01826",
+    "version": 7
+  },
+  "novadisc_grade_id": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": 1000,
+    "pressure_max_bar": null,
+    "temperature_continuous_c": 1000,
+    "temperature_steam_c": null,
+    "pressure_max_mpa": null,
+    "simultaneous_tp_verified": false,
+    "basis": "reference_bounds_from_archived_sources_not_a_joint_operating_envelope",
+    "conditional_limits": [
+      {
+        "maximum_c": 1000,
+        "kind": "manufacturer_high_temperature_claim",
+        "scope": "High-temperature mica gasket/insulation applications; no independent internal-pressure ceiling published here.",
+        "source": {
+          "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novamica",
+          "title": "Frenzelit novamica",
+          "pdf_page": null,
+          "revision": null
+        }
+      }
+    ]
+  },
+  "application_bounds": [
+    {
+      "maximum_c": 1000,
+      "kind": "manufacturer_high_temperature_claim",
+      "scope": "High-temperature mica gasket/insulation applications; no independent internal-pressure ceiling published here.",
+      "source": {
+        "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novamica",
+        "title": "Frenzelit novamica",
+        "pdf_page": null,
+        "revision": null
+      }
+    }
+  ],
+  "dimensions": {
+    "thicknesses_mm": [
+      0.5
+    ],
+    "thickness_range_mm": null,
+    "sheet_sizes_mm": [],
+    "conditions": [
+      "Khổ băng cắt khác theo yêu cầu; chiều dài cuộn nguyên và cuộn đã cắt được ghi riêng."
+    ],
+    "raw": "/ Product data:\nFormate / dimensions\nungeschnitten / uncut\nRollenbreite / width of roll [mm] 1000\nRollenlänge / length of roll [m] 50\ngeschnitten / cut\nvom Kunden definiert z. B. / defined by customer e. g.\nRollenbreite / width of reel [mm] 3,8 / 4,0 / 4,5 / 5,6 / 6,0 / 6,5 / 7,0 / 7,2 /\n8,0*\nRollenlänge / length of reel [m] 50\nDicke / thickness [mm] 0,50\n*andere Breiten auf Anfrage / other widths on request",
+    "roll_width_mm": 1000,
+    "roll_length_m": 50,
+    "slit_reel_length_m": 50,
+    "slit_reel_widths_mm": [
+      3.8,
+      4,
+      4.5,
+      5.6,
+      6,
+      6.5,
+      7,
+      7.2,
+      8
+    ]
+  },
+  "properties": [
+    {
+      "name": "density",
+      "label_as_extracted": "Dichte / density DIN 28090-2 ",
+      "value": 1.6,
+      "unit": "g/cm³",
+      "value_as_printed": "1,60",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novamica-100-reel-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_100_REEL_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novamica-100-reel-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-100-reel-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "residual_stress",
+      "label_as_extracted": "Druckstandfestigkeit / residual stress 300 °C DIN 52913 ",
+      "value": 45.0,
+      "unit": "N/mm²",
+      "value_as_printed": "45",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52913",
+      "conditions": {
+        "test_temperature_c": 300.0,
+        "is_operating_fluid_pressure": false,
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novamica-100-reel-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_100_REEL_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novamica-100-reel-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-100-reel-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "compressibility",
+      "label_as_extracted": "Zusammendrückung / compressibility ",
+      "value": 26.0,
+      "unit": "%",
+      "value_as_printed": "26",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novamica-100-reel-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_100_REEL_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novamica-100-reel-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-100-reel-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "recovery",
+      "label_as_extracted": "Rückfederung / recovery ",
+      "value": 32.0,
+      "unit": "%",
+      "value_as_printed": "32",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novamica-100-reel-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_100_REEL_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novamica-100-reel-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-100-reel-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "dielectric_strength",
+      "label_as_extracted": "Durchschlagfestigkeit / dielectric strength 23 °C DIN 60243-1 ",
+      "value": 17.0,
+      "unit": "kV/mm",
+      "value_as_printed": "17",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 60243-1",
+      "conditions": {
+        "test_temperature_c": 23.0,
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novamica-100-reel-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_100_REEL_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novamica-100-reel-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-100-reel-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "electrical_conductivity",
+      "label_as_extracted": "Elektrische Leitfähigkeit / electrical conductivity ",
+      "value": 5.9e-13,
+      "unit": "S/cm",
+      "value_as_printed": "5,9·10-13",
+      "qualifier": "typical_value",
+      "test_method_as_printed": null,
+      "conditions": {
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novamica-100-reel-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_100_REEL_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novamica-100-reel-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-100-reel-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "thermal_conductivity",
+      "label_as_extracted": "",
+      "value": 0.07,
+      "unit": "W/(m·K)",
+      "value_as_printed": "0,07",
+      "qualifier": "typical_value",
+      "test_method_as_printed": null,
+      "conditions": {
+        "orientation": "perpendicular",
+        "test_temperature_c": 23,
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novamica-100-reel-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_100_REEL_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novamica-100-reel-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-100-reel-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    }
+  ],
+  "physical_properties_raw": "Dicke / thickness [mm] 0,50\nDichte / density DIN 28090-2 [g/cm³] 1,60\nDruckstandfestigkeit / residual stress 300 °C DIN 52913 [N/mm²] 45\nZusammendrückung / compressibility [%] 26\nASTM F 36 J\nRückfederung / recovery [%] 32\nDurchschlagfestigkeit / dielectric strength 23 °C DIN 60243-1 [kV/mm] 17\nElektrische Leitfähigkeit / electrical conductivity [S/cm] 5,9·10-13\nWärmeleitfähigkeit (senkrecht) / 23 °C\n[W/(m·K)] 0,07\nthermal conductivity (perpendicular)\nDNI\nBrenntest / flammability test ASTM SAE J369\n(= does not ignite)",
+  "certification_labels": [
+    {
+      "label": "BAM",
+      "status": "manufacturer_tds_claim",
+      "scope": "novamica 100 REEL",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+        "title": "Technical Data Sheet novamica® 100 REEL",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2020-02-28",
+          "number": "01826",
+          "version": 7
+        },
+        "sha256": "3af948cd82c1074d12784da598b8ce66dfd1afb7556aa2d18414d578d573af92"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "GL",
+      "status": "manufacturer_tds_claim",
+      "scope": "novamica 100 REEL",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+        "title": "Technical Data Sheet novamica® 100 REEL",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2020-02-28",
+          "number": "01826",
+          "version": 7
+        },
+        "sha256": "3af948cd82c1074d12784da598b8ce66dfd1afb7556aa2d18414d578d573af92"
+      },
+      "verified_certificate": false
+    }
+  ],
+  "parameter_provenance": {
+    "composition": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novamica® 100 REEL",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2020-02-28",
+        "number": "01826",
+        "version": 7
+      },
+      "sha256": "3af948cd82c1074d12784da598b8ce66dfd1afb7556aa2d18414d578d573af92"
+    },
+    "dimensions": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novamica® 100 REEL",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2020-02-28",
+        "number": "01826",
+        "version": 7
+      },
+      "sha256": "3af948cd82c1074d12784da598b8ce66dfd1afb7556aa2d18414d578d573af92"
+    },
+    "properties": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novamica® 100 REEL",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2020-02-28",
+        "number": "01826",
+        "version": 7
+      },
+      "sha256": "3af948cd82c1074d12784da598b8ce66dfd1afb7556aa2d18414d578d573af92"
+    },
+    "certification_labels": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novamica® 100 REEL",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2020-02-28",
+        "number": "01826",
+        "version": 7
+      },
+      "sha256": "3af948cd82c1074d12784da598b8ce66dfd1afb7556aa2d18414d578d573af92"
+    },
+    "limits.temperature_max_c": {
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novamica",
+      "title": "Frenzelit novamica",
+      "pdf_page": null,
+      "revision": null
+    },
+    "limits.temperature_continuous_c": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novamica® 100 REEL",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2020-02-28",
+        "number": "01826",
+        "version": 7
+      },
+      "sha256": "3af948cd82c1074d12784da598b8ce66dfd1afb7556aa2d18414d578d573af92"
+    }
+  },
+  "notes": [
+    "Thông số vật lý là giá trị điển hình của mẫu theo TDS, không phải giới hạn áp suất trong đường ống.",
+    "Chưa nội suy hoặc số hóa biểu đồ áp suất–nhiệt độ từ brochure; cần dữ liệu ứng dụng tương ứng hoặc novaDISC.",
+    "Hãng khuyến nghị novamica phù hợp nhất ở mức từ 400 °C; độ kín ổn định sau lần gia nhiệt đầu, không suy từ thử kín ở nhiệt độ phòng."
+  ],
+  "variants": [],
+  "source_conflicts": [],
+  "native_grade_aliases": [],
+  "pt_charts": [],
+  "brand_display": "Frenzelit",
+  "manufacturer": "Frenzelit GmbH",
+  "model_code": "novamica 100 REEL",
+  "model_key": "novamica 100 reel",
+  "legacy_id": "f-novamica-100-reel",
+  "aliases": [
+    "novamica 100 REEL",
+    "Frenzelit novamica 100 REEL"
+  ],
+  "import_scope": "facing_or_filler_material",
+  "identity_basis": "individual_manufacturer_tds_in_archived_research",
+  "current_status_verified": false,
+  "engineering_review_required": true,
+  "product_images": [
+    {
+      "id": "frenzelit-image-017",
+      "file": "assets/products/frenzelit-017.jpg",
+      "product_ids": [
+        "frenzelit-novamica-thermex",
+        "frenzelit-novamica-200",
+        "frenzelit-novamica-100-reel"
+      ],
+      "scope": "novamica_family_group_not_individual_variant",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "brochure-novamica-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/Brochure_novamica_de-en.pdf",
+        "pdf_file": "source/pdf/Brochure_novamica_de-en.pdf",
+        "page_text": "source-pages/brochure-novamica-de-en-p001.md",
+        "page_image": "assets/pages/brochure-novamica-de-en-p001.jpg"
+      },
+      "bbox_page_fraction": [
+        0.0,
+        0.56,
+        0.97,
+        0.995
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    }
+  ],
+  "raw_properties": [
+    {
+      "raw": "Dicke / thickness [mm] 0,50",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Dichte / density DIN 28090-2 [g/cm³] 1,60",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Druckstandfestigkeit / residual stress 300 °C DIN 52913 [N/mm²] 45",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Zusammendrückung / compressibility [%] 26",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "ASTM F 36 J",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Rückfederung / recovery [%] 32",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Durchschlagfestigkeit / dielectric strength 23 °C DIN 60243-1 [kV/mm] 17",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Elektrische Leitfähigkeit / electrical conductivity [S/cm] 5,9·10-13",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "[W/(m·K)] 0,07",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "DNI",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Brenntest / flammability test ASTM SAE J369",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    }
+  ],
+  "quality": {
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "native_novadisc_grade_mapping",
+      "universal_pressure_limit_not_published_or_not_normalized"
+    ]
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "novamica-100-reel-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "pdf_file": "source/pdf/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "page_text": "source-pages/novamica-100-reel-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novamica-100-reel-tdb-tds-de-en-p001.jpg"
+    },
+    "composition": {
+      "source_id": "novamica-100-reel-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "pdf_file": "source/pdf/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "page_text": "source-pages/novamica-100-reel-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novamica-100-reel-tdb-tds-de-en-p001.jpg"
+    }
+  },
+  "tds_file": "source/pdf/novamica_100_REEL_TDB-TDS_de-en.pdf",
+  "tds_source_ref": {
+    "source_id": "novamica-100-reel-tdb-tds-de-en",
+    "pdf_page": 1,
+    "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+    "pdf_file": "source/pdf/novamica_100_REEL_TDB-TDS_de-en.pdf",
+    "page_text": "source-pages/novamica-100-reel-tdb-tds-de-en-p001.md",
+    "page_image": "assets/pages/novamica-100-reel-tdb-tds-de-en-p001.jpg"
+  },
+  "source_refs": [
+    {
+      "source_url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novamica",
+      "pdf_page": null,
+      "status": "archived_web_page_or_linked_document_not_downloaded"
+    },
+    {
+      "source_id": "novamica-100-reel-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "pdf_file": "source/pdf/novamica_100_REEL_TDB-TDS_de-en.pdf",
+      "page_text": "source-pages/novamica-100-reel-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novamica-100-reel-tdb-tds-de-en-p001.jpg"
+    },
+    {
+      "source_id": "brochure-novamica-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/Brochure_novamica_de-en.pdf",
+      "pdf_file": "source/pdf/Brochure_novamica_de-en.pdf",
+      "page_text": "source-pages/brochure-novamica-de-en-p001.md",
+      "page_image": "assets/pages/brochure-novamica-de-en-p001.jpg"
+    }
+  ],
+  "standards_claims": [
+    {
+      "label": "BAM",
+      "status": "manufacturer_tds_claim",
+      "scope": "novamica 100 REEL",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+        "title": "Technical Data Sheet novamica® 100 REEL",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2020-02-28",
+          "number": "01826",
+          "version": 7
+        },
+        "sha256": "3af948cd82c1074d12784da598b8ce66dfd1afb7556aa2d18414d578d573af92"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novamica-100-reel-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_100_REEL_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novamica-100-reel-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-100-reel-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "GL",
+      "status": "manufacturer_tds_claim",
+      "scope": "novamica 100 REEL",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+        "title": "Technical Data Sheet novamica® 100 REEL",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2020-02-28",
+          "number": "01826",
+          "version": 7
+        },
+        "sha256": "3af948cd82c1074d12784da598b8ce66dfd1afb7556aa2d18414d578d573af92"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novamica-100-reel-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_100_REEL_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_100_REEL_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novamica-100-reel-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-100-reel-tdb-tds-de-en-p001.jpg"
+      }
+    }
+  ],
+  "color_as_printed": "grüngold (glimmertypisch) / green-gold (characteristic of mica)",
+  "composition_source_text": "Dichtungswerkstoff aus veredeltem Phlogopit-Glimmer auf Rolle für eine maximale Anwendungsdauertemperatur bis 1000 °C.\nBesonders geeignet z. B. als Weichstoffauflage für Semi-Metalldichtungen und Füllmaterial für Spiraldichtungen.\nGasket material made of refined phlogopite-mica on reels for maximum continuous application temperature up to 1830 °F.\nEspecially suitable e. g. as soft layer for semi-metallic gaskets and filler for spiral wound gaskets.",
+  "tds_sample_thicknesses_mm": [
+    0.5
+  ],
+  "pt_envelope": {
+    "status": "no_native_grade_mapping",
+    "native_grade_id": null,
+    "profile_ids": [],
+    "profiles_file": "pt-curves.json",
+    "media_file": "chemical-compatibility.json",
+    "brochure_charts": [],
+    "single_universal_curve": null,
+    "notes": [
+      "Native numeric points are separate from brochure chart images. No pixel-based digitization is claimed."
+    ]
+  },
+  "chemical_compatibility": {
+    "matrix_file": "chemical-compatibility.json",
+    "rating_system": "native_medium_specific_pt_profiles_not_ABC",
+    "native_grade_id": null,
+    "notes": [
+      "No profile for an unreturned grade/medium is not a fabricated chemical incompatibility rating."
+    ]
+  }
+}

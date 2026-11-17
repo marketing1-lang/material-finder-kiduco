@@ -1,0 +1,233 @@
+{
+  "id": "jeil-jic-3064",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 3064",
+  "model_key": "3064",
+  "title": "JEIL JIC 3064 — Lubricated PTFE Fiber Packing",
+  "name_en": "Lubricated PTFE Fiber Packing",
+  "aliases": [
+    "JIC 3064",
+    "JIC3064",
+    "JEIL 3064"
+  ],
+  "is_series": false,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "gland_packing",
+  "import_scope": "separate_product_type",
+  "composition": "PTFE yarn impregnated with PTFE dispersion and special lubricant",
+  "features_en": "JIC 3064\nLubricated PTFE Fiber Packing 윤활유입 테프론 패킹\nSame as JIC 3063 but impregnated with PTFE dispersion and special\nlubricant. Mechanically strong, anti-corrosive and suitable for variety of\nmachinery. Suitable for corrosive hydrochloric acid, acetic acid, lactic pH 0~14\nacid, chemicals, strong alkali, rotary pump, reciprocating machine, rotary\nMax. Temp.(°C) 260 (500°F)\nmachine, etc.\n",
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": 260,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": 1.96133,
+    "pressure_max_bar": 19.6133,
+    "pressure_as_printed": "20 kgf/cm2",
+    "basis": "maximum_service_as_printed",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": null,
+    "simultaneous_tp_verified": false
+  },
+  "properties": [
+    {
+      "name": "pH_range",
+      "value": [
+        0,
+        14
+      ],
+      "unit": null,
+      "qualifier": "catalogue_range_not_universal_chemical_approval",
+      "test_method_as_printed": null,
+      "conditions": {},
+      "value_as_printed": "[0, 14]",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 46,
+        "printed_page": 48,
+        "section": null,
+        "page_text": "source-pages/page-046.md",
+        "page_image": "assets/pages/page-046.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    },
+    {
+      "name": "shaft_speed_max",
+      "value": 10,
+      "unit": "m/s",
+      "qualifier": "maximum_as_printed_not_joint_pv_envelope",
+      "test_method_as_printed": null,
+      "conditions": {},
+      "value_as_printed": "10",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 46,
+        "printed_page": 48,
+        "section": null,
+        "page_text": "source-pages/page-046.md",
+        "page_image": "assets/pages/page-046.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    }
+  ],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": null,
+    "rating_column": null,
+    "scope": "not_assigned",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "notes": []
+  },
+  "standards_claims": [],
+  "application_guidance": [],
+  "notes": [],
+  "source_pages_pdf": [
+    46,
+    51
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 46,
+      "printed_page": 48,
+      "section": null,
+      "page_text": "source-pages/page-046.md",
+      "page_image": "assets/pages/page-046.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 51,
+      "printed_page": 53,
+      "section": null,
+      "page_text": "source-pages/page-051.md",
+      "page_image": "assets/pages/page-051.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p051-t01",
+    "jeil-p051-t02"
+  ],
+  "source_page_images": [
+    "assets/pages/page-046.jpg",
+    "assets/pages/page-051.jpg"
+  ],
+  "product_images": [
+    {
+      "id": "jeil-image-035",
+      "file": "assets/products/jeil-p046-035.jpg",
+      "product_keys": [
+        "3064"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.11306432179224846,
+        0.4014868086328091,
+        0.27593674788393413,
+        0.5016678825331755
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 46,
+        "printed_page": 48,
+        "section": null,
+        "page_text": "source-pages/page-046.md",
+        "page_image": "assets/pages/page-046.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X253"
+    }
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 46,
+      "printed_page": 48,
+      "section": null,
+      "page_text": "source-pages/page-046.md",
+      "page_image": "assets/pages/page-046.jpg"
+    },
+    "fields": {
+      "limits": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 46,
+          "printed_page": 48,
+          "section": "Application / service limits",
+          "page_text": "source-pages/page-046.md",
+          "page_image": "assets/pages/page-046.jpg"
+        }
+      ],
+      "application_flags_as_printed": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 51,
+          "printed_page": 53,
+          "section": "Properties",
+          "page_text": "source-pages/page-051.md",
+          "page_image": "assets/pages/page-051.jpg"
+        }
+      ],
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 46,
+          "printed_page": 48,
+          "section": "Product description",
+          "page_text": "source-pages/page-046.md",
+          "page_image": "assets/pages/page-046.jpg"
+        }
+      ],
+      "features_en": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 46,
+          "printed_page": 48,
+          "section": "Product text; raw excerpt can interleave limits",
+          "page_text": "source-pages/page-046.md",
+          "page_image": "assets/pages/page-046.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "applications_en",
+      "color"
+    ]
+  },
+  "engineering_review_required": true,
+  "application_flags_as_printed": {
+    "valves": "X",
+    "centrifugal_pumps": "O",
+    "pistons": "O",
+    "chemicals": "O"
+  },
+  "description_excerpt_as_extracted": "JIC 3064\nLubricated PTFE Fiber Packing 윤활유입 테프론 패킹\nSame as JIC 3063 but impregnated with PTFE dispersion and special\nlubricant. Mechanically strong, anti-corrosive and suitable for variety of\nmachinery. Suitable for corrosive hydrochloric acid, acetic acid, lactic pH 0~14\nacid, chemicals, strong alkali, rotary pump, reciprocating machine, rotary\nMax. Temp.(°C) 260 (500°F)\nmachine, etc.\n-- Max. Pressure 20kgf /cm2\nJIC 3063 PTFE 섬유 편조 패킹에 PTFE Dispersion 및 특수윤활유를 함침시킨 패\nShaft speed V-10m/s\n킹, 가장 내식성이 우수한 패킹으로서, 거의 전 약품에 사용되며 기계적 강도가 강\n인하며 내마모성도 우수. 부식성 유체, 염산, 초산, 유산, 각종 화학 약품, 강알카리,\n회전펌프, 왕복동기기, 회전기기 등에 사용.\nPTFE Fiber and Aramid Fiber Packing\nLubricated PTFE Fiber and Aramid Fiber Packing\n",
+  "known_issue_indices": [
+    6,
+    13,
+    14
+  ]
+}

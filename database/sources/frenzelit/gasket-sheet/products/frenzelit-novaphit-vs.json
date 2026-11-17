@@ -1,0 +1,1207 @@
+{
+  "id": "frenzelit-novaphit-vs",
+  "brand": "FRENZELIT",
+  "title": "novaphit VS",
+  "style": "novaphit VS",
+  "family": "novaphit",
+  "product_type": "flat_gasket_sheet",
+  "composition": "Graphite giãn nở không có lõi kim loại; có tùy chọn công nghệ XP.",
+  "source_url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit",
+  "sources": [
+    {
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit",
+      "title": "Frenzelit novaphit",
+      "pdf_page": null,
+      "revision": null,
+      "local_file": "source/web/novaphit.html"
+    },
+    {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novaphit® VS",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2021-11-26",
+        "number": "01634",
+        "version": 4
+      },
+      "sha256": "270a18ed1f3997ed3a429c23377fd6e420796b275a8bdcf6c0a460f78f4e2771",
+      "source_id": "novaphit-vs-tdb-tds-de-en",
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+      "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+    },
+    {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/Brochure_novaphit_en.pdf",
+      "title": "Brochure novaphit®",
+      "pdf_page": 1,
+      "revision": null,
+      "sha256": "054dcf5492796f4035f79958668d34b76c6a64df7212e8717f2b542a9fd24cf9",
+      "source_id": "brochure-novaphit-en",
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/Brochure_novaphit_en.pdf",
+      "pdf_file": "source/pdf/Brochure_novaphit_en.pdf",
+      "page_text": "source-pages/brochure-novaphit-en-p001.md",
+      "page_image": "assets/pages/brochure-novaphit-en-p001.jpg"
+    }
+  ],
+  "documents": [
+    {
+      "title": "Brochure novaphit®",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/Brochure_novaphit_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": "source/pdf/Brochure_novaphit_en.pdf",
+      "downloaded_in_package": true
+    },
+    {
+      "title": "Technical Data Sheet novaphit® VS",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+      "downloaded_in_package": true
+    },
+    {
+      "title": "Gasket Constants acc. ASTM F3149-15 novaphit®",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/Gasket-Constants-ASTM-F3149-15_novaphit.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Gasket Constants acc. DIN 28090-1 DIN 2505 novaphit® VS",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit-VS_Gasket-Constants-DIN-28090-1-DIN-2505.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    }
+  ],
+  "tds_revision": {
+    "valid_from": "2021-11-26",
+    "number": "01634",
+    "version": 4
+  },
+  "novadisc_grade_id": 14,
+  "limits": {
+    "temperature_min_c": -270,
+    "temperature_max_c": 550,
+    "pressure_max_bar": null,
+    "temperature_continuous_c": null,
+    "temperature_steam_c": null,
+    "pressure_max_mpa": null,
+    "simultaneous_tp_verified": false,
+    "basis": "reference_bounds_from_archived_sources_not_a_joint_operating_envelope",
+    "conditional_limits": [
+      {
+        "minimum_c": -270,
+        "maximum_c": 550,
+        "kind": "family_application_range",
+        "scope": "Family claim on live manufacturer page; actual medium, oxidation, thickness and flange conditions required.",
+        "source": {
+          "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit",
+          "title": "Frenzelit novaphit",
+          "pdf_page": null,
+          "revision": null
+        }
+      }
+    ]
+  },
+  "application_bounds": [
+    {
+      "minimum_c": -270,
+      "maximum_c": 550,
+      "kind": "family_application_range",
+      "scope": "Family claim on live manufacturer page; actual medium, oxidation, thickness and flange conditions required.",
+      "source": {
+        "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit",
+        "title": "Frenzelit novaphit",
+        "pdf_page": null,
+        "revision": null
+      }
+    }
+  ],
+  "dimensions": {
+    "thicknesses_mm": [
+      0.5,
+      0.75,
+      1.0,
+      1.5,
+      2.0,
+      3.0
+    ],
+    "thickness_range_mm": null,
+    "sheet_sizes_mm": [
+      [
+        1000,
+        1000
+      ],
+      [
+        1500,
+        1500
+      ]
+    ],
+    "conditions": [],
+    "raw": "/ Product data (Toleranzen nach DIN 28091-1 / tolerances acc. to DIN 28091-1):\nFormate / dimensions [mm] 1000 x 1000 / 1500 x 1500\nDicken / thicknesses [mm] 0,5 / 0,75 / 1,0 / 1,5 / 2,0 / 3,0\nWeitere Dicken auf Anfrage / further thicknesses on request",
+    "import_supply_form": "sheet_only"
+  },
+  "properties": [
+    {
+      "name": "graphite_purity",
+      "label_as_extracted": "Reinheitsgrad Graphit / graphite purity DIN 51903 ",
+      "value": 99.0,
+      "unit": "%",
+      "value_as_printed": "> 99",
+      "qualifier": "greater_than_as_printed",
+      "test_method_as_printed": "DIN 51903",
+      "conditions": {
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "graphite_purity",
+      "label_as_extracted": "Reinheitsgrad Graphit / graphite purity DIN 51903 ",
+      "value": 99.0,
+      "unit": "%",
+      "value_as_printed": "> 99",
+      "qualifier": "greater_than_as_printed",
+      "test_method_as_printed": "DIN 51903",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "density",
+      "label_as_extracted": "Dichte / density DIN 28090-2 ",
+      "value": 1.4,
+      "unit": "g/cm³",
+      "value_as_printed": "1,40",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "density",
+      "label_as_extracted": "Dichte / density DIN 28090-2 ",
+      "value": 1.25,
+      "unit": "g/cm³",
+      "value_as_printed": "1,25",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "residual_stress",
+      "label_as_extracted": "Druckstandfestigkeit / residual stress 300 °C DIN 52913 ",
+      "value": 45.0,
+      "unit": "N/mm²",
+      "value_as_printed": "≥ 45",
+      "qualifier": "greater_than_or_equal_as_printed",
+      "test_method_as_printed": "DIN 52913",
+      "conditions": {
+        "test_temperature_c": 300.0,
+        "is_operating_fluid_pressure": false,
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "residual_stress",
+      "label_as_extracted": "Druckstandfestigkeit / residual stress 300 °C DIN 52913 ",
+      "value": 45.0,
+      "unit": "N/mm²",
+      "value_as_printed": "≥ 45",
+      "qualifier": "greater_than_or_equal_as_printed",
+      "test_method_as_printed": "DIN 52913",
+      "conditions": {
+        "test_temperature_c": 300.0,
+        "is_operating_fluid_pressure": false,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "compressibility",
+      "label_as_extracted": "Zusammendrückung / compressibility ",
+      "value": 24.0,
+      "unit": "%",
+      "value_as_printed": "24",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "compressibility",
+      "label_as_extracted": "Zusammendrückung / compressibility ",
+      "value": 32.0,
+      "unit": "%",
+      "value_as_printed": "32",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "recovery",
+      "label_as_extracted": "Rückfederung / recovery ",
+      "value": 26.0,
+      "unit": "%",
+      "value_as_printed": "26",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "recovery",
+      "label_as_extracted": "Rückfederung / recovery ",
+      "value": 18.0,
+      "unit": "%",
+      "value_as_printed": "18",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "cold_compressibility",
+      "label_as_extracted": "Kaltstauchwertε / cold compressibility ",
+      "value": 21.0,
+      "unit": "%",
+      "value_as_printed": "21",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "cold_compressibility",
+      "label_as_extracted": "Kaltstauchwertε / cold compressibility ",
+      "value": 31.0,
+      "unit": "%",
+      "value_as_printed": "31",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "cold_recovery",
+      "label_as_extracted": "Kaltrückverformungswertε / cold recovery ",
+      "value": 5.0,
+      "unit": "%",
+      "value_as_printed": "5",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "cold_recovery",
+      "label_as_extracted": "Kaltrückverformungswertε / cold recovery ",
+      "value": 5.0,
+      "unit": "%",
+      "value_as_printed": "5",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "hot_creep",
+      "label_as_extracted": "Warmsetzwertε / hot creep ",
+      "value": 1.0,
+      "unit": "%",
+      "value_as_printed": "1",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 300,
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "hot_creep",
+      "label_as_extracted": "Warmsetzwertε / hot creep ",
+      "value": 1.0,
+      "unit": "%",
+      "value_as_printed": "1",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 300,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "hot_recovery",
+      "label_as_extracted": "Warmrückverformungswertε / hot recovery ",
+      "value": 4.0,
+      "unit": "%",
+      "value_as_printed": "4",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 300,
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "hot_recovery",
+      "label_as_extracted": "Warmrückverformungswertε / hot recovery ",
+      "value": 4.0,
+      "unit": "%",
+      "value_as_printed": "4",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 300,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "specific_leakage_rate",
+      "label_as_extracted": "Spezifische Leckagerate / specific leakage rate DIN 3535-6 ",
+      "value": 0.05,
+      "unit": "mg/m/s",
+      "value_as_printed": "0,05",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 3535-6",
+      "conditions": {
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "specific_leakage_rate",
+      "label_as_extracted": "Spezifische Leckagerate / specific leakage rate DIN 3535-6 ",
+      "value": 0.08,
+      "unit": "mg/m/s",
+      "value_as_printed": "0,08",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 3535-6",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "oxidation_value",
+      "label_as_extracted": "Oxidationswert / oxidation value 670 °C ",
+      "value": 4.0,
+      "unit": "%/h",
+      "value_as_printed": "≤ 4",
+      "qualifier": "less_than_or_equal_as_printed",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 670.0,
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "oxidation_value",
+      "label_as_extracted": "Oxidationswert / oxidation value 670 °C ",
+      "value": 4.0,
+      "unit": "%/h",
+      "value_as_printed": "≤ 4",
+      "qualifier": "less_than_or_equal_as_printed",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 670.0,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "oxidation_value",
+      "label_as_extracted": "mit XP-Technologie / with XP technology ",
+      "value": 3.0,
+      "unit": "%/h",
+      "value_as_printed": "≤ 3",
+      "qualifier": "less_than_or_equal_as_printed",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "technology": "XP",
+        "test_temperature_c": 670.0,
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "oxidation_value",
+      "label_as_extracted": "mit XP-Technologie / with XP technology ",
+      "value": 3.0,
+      "unit": "%/h",
+      "value_as_printed": "≤ 3",
+      "qualifier": "less_than_or_equal_as_printed",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "technology": "XP",
+        "test_temperature_c": 670.0,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "tensile_strength",
+      "label_as_extracted": "Zugfestigkeit quer / tensile strength transverse DIN 52910 ",
+      "value": 6.0,
+      "unit": "N/mm²",
+      "value_as_printed": "6",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52910",
+      "conditions": {
+        "orientation": "transverse",
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "tensile_strength",
+      "label_as_extracted": "Zugfestigkeit quer / tensile strength transverse DIN 52910 ",
+      "value": 5.0,
+      "unit": "N/mm²",
+      "value_as_printed": "5",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52910",
+      "conditions": {
+        "orientation": "transverse",
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "total_chloride_content",
+      "label_as_extracted": "Chloridgehalt gesamt / total chloride content DIN 28090-2 ",
+      "value": 50.0,
+      "unit": "ppm",
+      "value_as_printed": "≤ 50",
+      "qualifier": "less_than_or_equal_as_printed",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "total_chloride_content",
+      "label_as_extracted": "Chloridgehalt gesamt / total chloride content DIN 28090-2 ",
+      "value": 50.0,
+      "unit": "ppm",
+      "value_as_printed": "≤ 50",
+      "qualifier": "less_than_or_equal_as_printed",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "leachable_chloride_content",
+      "label_as_extracted": "Chloridgehalt löslich / leachable chloride content PV01605 ",
+      "value": 20.0,
+      "unit": "ppm",
+      "value_as_printed": "≤ 20",
+      "qualifier": "less_than_or_equal_as_printed",
+      "test_method_as_printed": "PV01605",
+      "conditions": {
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "leachable_chloride_content",
+      "label_as_extracted": "Chloridgehalt löslich / leachable chloride content PV01605 ",
+      "value": 20.0,
+      "unit": "ppm",
+      "value_as_printed": "≤ 20",
+      "qualifier": "less_than_or_equal_as_printed",
+      "test_method_as_printed": "PV01605",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "total_fluoride_content",
+      "label_as_extracted": "Fluoridgehalt gesamt / total fluoride content DIN 51723 ",
+      "value": 50.0,
+      "unit": "ppm",
+      "value_as_printed": "≤ 50",
+      "qualifier": "less_than_or_equal_as_printed",
+      "test_method_as_printed": "DIN 51723",
+      "conditions": {
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "total_fluoride_content",
+      "label_as_extracted": "Fluoridgehalt gesamt / total fluoride content DIN 51723 ",
+      "value": 50.0,
+      "unit": "ppm",
+      "value_as_printed": "≤ 50",
+      "qualifier": "less_than_or_equal_as_printed",
+      "test_method_as_printed": "DIN 51723",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaphit-vs-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    }
+  ],
+  "physical_properties_raw": "Dicke / thickness [mm] 1,00 2,00\nReinheitsgrad Graphit / graphite purity DIN 51903 [%] > 99 > 99\nDichte / density DIN 28090-2 [g/cm³] 1,40 1,25\nDruckstandfestigkeit / residual stress 300 °C DIN 52913 [N/mm²] ≥ 45 ≥ 45\nZusammendrückung / compressibility [%] 24 32\nASTM F 36 J\nRückfederung / recovery [%] 26 18\nKaltstauchwertε / cold compressibility [%] 21 31\nKSW\nKaltrückverformungswertε / cold recovery [%] 5 5\nKRW\nDIN 28090-2\nWarmsetzwertε / hot creep [%] 1 1\nWSW/300\nWarmrückverformungswertε / hot recovery [%] 4 4\nWRW/300\nSpezifische Leckagerate / specific leakage rate DIN 3535-6 [mg/m/s] 0,05 0,08\nOxidationswert / oxidation value 670 °C [%/h] ≤ 4 ≤ 4\nDIN 28090-2\nmit XP-Technologie / with XP technology [%/h] ≤ 3 ≤ 3\nZugfestigkeit quer / tensile strength transverse DIN 52910 [N/mm²] 6 5\nChloridgehalt gesamt / total chloride content DIN 28090-2 [ppm] ≤ 50 ≤ 50\nChloridgehalt löslich / leachable chloride content PV01605 [ppm] ≤ 20 ≤ 20\nFluoridgehalt gesamt / total fluoride content DIN 51723 [ppm] ≤ 50 ≤ 50",
+  "certification_labels": [],
+  "parameter_provenance": {
+    "composition": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novaphit® VS",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2021-11-26",
+        "number": "01634",
+        "version": 4
+      },
+      "sha256": "270a18ed1f3997ed3a429c23377fd6e420796b275a8bdcf6c0a460f78f4e2771"
+    },
+    "dimensions": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novaphit® VS",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2021-11-26",
+        "number": "01634",
+        "version": 4
+      },
+      "sha256": "270a18ed1f3997ed3a429c23377fd6e420796b275a8bdcf6c0a460f78f4e2771"
+    },
+    "properties": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novaphit® VS",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2021-11-26",
+        "number": "01634",
+        "version": 4
+      },
+      "sha256": "270a18ed1f3997ed3a429c23377fd6e420796b275a8bdcf6c0a460f78f4e2771"
+    },
+    "certification_labels": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novaphit® VS",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2021-11-26",
+        "number": "01634",
+        "version": 4
+      },
+      "sha256": "270a18ed1f3997ed3a429c23377fd6e420796b275a8bdcf6c0a460f78f4e2771"
+    },
+    "limits.temperature_min_c": {
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit",
+      "title": "Frenzelit novaphit",
+      "pdf_page": null,
+      "revision": null
+    },
+    "limits.temperature_max_c": {
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit",
+      "title": "Frenzelit novaphit",
+      "pdf_page": null,
+      "revision": null
+    }
+  },
+  "notes": [
+    "Thông số vật lý là giá trị điển hình của mẫu theo TDS, không phải giới hạn áp suất trong đường ống.",
+    "Chưa nội suy hoặc số hóa biểu đồ áp suất–nhiệt độ từ brochure; cần dữ liệu ứng dụng tương ứng hoặc novaDISC.",
+    "Khoảng nhiệt độ chung của họ novaphit trên trang hãng; brochure SSTC/MST ghi -200 đến 550 °C. Phạm vi môi chất/điều kiện cụ thể phải đối chiếu riêng."
+  ],
+  "variants": [
+    {
+      "title": "novaphit VS XP",
+      "description": "Công nghệ XP tùy chọn; phạm vi độ dày/điều kiện theo trang hãng, không tạo SKU độc lập.",
+      "source": {
+        "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit",
+        "title": "Frenzelit novaphit",
+        "pdf_page": null,
+        "revision": null
+      },
+      "independent_tds_found": false
+    }
+  ],
+  "source_conflicts": [],
+  "native_grade_aliases": [],
+  "pt_charts": [],
+  "brand_display": "Frenzelit",
+  "manufacturer": "Frenzelit GmbH",
+  "model_code": "novaphit VS",
+  "model_key": "novaphit vs",
+  "legacy_id": "f-novaphit-vs",
+  "aliases": [
+    "novaphit VS",
+    "Frenzelit novaphit VS"
+  ],
+  "import_scope": "cuttable_gasket_sheet",
+  "identity_basis": "individual_manufacturer_tds_in_archived_research",
+  "current_status_verified": false,
+  "engineering_review_required": true,
+  "product_images": [
+    {
+      "id": "frenzelit-image-012",
+      "file": "assets/products/frenzelit-012.jpg",
+      "product_ids": [
+        "frenzelit-novaphit-vs"
+      ],
+      "scope": "novaphit_family_representation_not_exact_VS",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "brochure-novaphit-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/Brochure_novaphit_en.pdf",
+        "pdf_file": "source/pdf/Brochure_novaphit_en.pdf",
+        "page_text": "source-pages/brochure-novaphit-en-p001.md",
+        "page_image": "assets/pages/brochure-novaphit-en-p001.jpg"
+      },
+      "bbox_page_fraction": [
+        0.0,
+        0.6,
+        0.97,
+        0.94
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    }
+  ],
+  "raw_properties": [
+    {
+      "raw": "Dicke / thickness [mm] 1,00 2,00",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Reinheitsgrad Graphit / graphite purity DIN 51903 [%] > 99 > 99",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Dichte / density DIN 28090-2 [g/cm³] 1,40 1,25",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Druckstandfestigkeit / residual stress 300 °C DIN 52913 [N/mm²] ≥ 45 ≥ 45",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Zusammendrückung / compressibility [%] 24 32",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "ASTM F 36 J",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Rückfederung / recovery [%] 26 18",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Kaltstauchwertε / cold compressibility [%] 21 31",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Kaltrückverformungswertε / cold recovery [%] 5 5",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "DIN 28090-2",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Warmsetzwertε / hot creep [%] 1 1",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Warmrückverformungswertε / hot recovery [%] 4 4",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Spezifische Leckagerate / specific leakage rate DIN 3535-6 [mg/m/s] 0,05 0,08",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Oxidationswert / oxidation value 670 °C [%/h] ≤ 4 ≤ 4",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "DIN 28090-2",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "mit XP-Technologie / with XP technology [%/h] ≤ 3 ≤ 3",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Zugfestigkeit quer / tensile strength transverse DIN 52910 [N/mm²] 6 5",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Chloridgehalt gesamt / total chloride content DIN 28090-2 [ppm] ≤ 50 ≤ 50",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Chloridgehalt löslich / leachable chloride content PV01605 [ppm] ≤ 20 ≤ 20",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Fluoridgehalt gesamt / total fluoride content DIN 51723 [ppm] ≤ 50 ≤ 50",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    }
+  ],
+  "quality": {
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "universal_pressure_limit_not_published_or_not_normalized"
+    ]
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "novaphit-vs-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+      "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+    },
+    "composition": {
+      "source_id": "novaphit-vs-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+      "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+    }
+  },
+  "tds_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+  "tds_source_ref": {
+    "source_id": "novaphit-vs-tdb-tds-de-en",
+    "pdf_page": 1,
+    "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+    "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+    "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+    "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+  },
+  "source_refs": [
+    {
+      "source_url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit",
+      "pdf_page": null,
+      "status": "archived_web_page_or_linked_document_not_downloaded"
+    },
+    {
+      "source_id": "novaphit-vs-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/vs/novaphit_VS_TDB-TDS_de-en.pdf",
+      "pdf_file": "source/pdf/novaphit_VS_TDB-TDS_de-en.pdf",
+      "page_text": "source-pages/novaphit-vs-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novaphit-vs-tdb-tds-de-en-p001.jpg"
+    },
+    {
+      "source_id": "brochure-novaphit-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/Brochure_novaphit_en.pdf",
+      "pdf_file": "source/pdf/Brochure_novaphit_en.pdf",
+      "page_text": "source-pages/brochure-novaphit-en-p001.md",
+      "page_image": "assets/pages/brochure-novaphit-en-p001.jpg"
+    }
+  ],
+  "standards_claims": [],
+  "color_as_printed": "graphitgrau / graphite grey",
+  "composition_source_text": "Dichtungswerkstoff aus expandiertem Graphit ohne Metalleinlage. Optional erhältlich mit XP-Technologie für optimales\nAntihaftverhalten.\nGasket material made of expanded graphite without metal insert. Optionally available with XP technology for ideal antisticking\nbehaviour.",
+  "tds_sample_thicknesses_mm": [
+    1.0,
+    2.0
+  ],
+  "pt_envelope": {
+    "status": "native_medium_specific_numeric_profiles_available",
+    "native_grade_id": 14,
+    "profile_ids": [
+      "p_6dd7964901d8dcee",
+      "p_7945923ad7b07c74",
+      "p_47b6c54027f8f063",
+      "p_7c51d3486ae2d7dd",
+      "p_3ce6786a5a2f0997",
+      "p_4c73c72bc846ba81",
+      "p_08569095251c1f6c"
+    ],
+    "profiles_file": "pt-curves.json",
+    "media_file": "chemical-compatibility.json",
+    "brochure_charts": [],
+    "single_universal_curve": null,
+    "notes": [
+      "Native numeric points are separate from brochure chart images. No pixel-based digitization is claimed."
+    ]
+  },
+  "chemical_compatibility": {
+    "matrix_file": "chemical-compatibility.json",
+    "rating_system": "native_medium_specific_pt_profiles_not_ABC",
+    "native_grade_id": 14,
+    "notes": [
+      "No profile for an unreturned grade/medium is not a fabricated chemical incompatibility rating."
+    ]
+  },
+  "supply_form_scope": "sheet_only",
+  "ready_made_gasket": false
+}

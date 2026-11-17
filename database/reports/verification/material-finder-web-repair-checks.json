@@ -1,0 +1,13 @@
+{
+  "local_preview_passed": true,
+  "products": 195,
+  "brand_count": 10,
+  "valqua_products": 24,
+  "tombo_products": 28,
+  "taehwa_products": 24,
+  "initial_html_bytes": 20518,
+  "static_assets_http_checks": 227,
+  "script_syntax_checks": 11,
+  "production_page_observation": "Browser security policy blocked observation of the current error page; no alternate access attempted after that block.",
+  "production_deployment": "pending"
+}

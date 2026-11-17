@@ -1,0 +1,193 @@
+{
+  "id": "taehwa-th4039",
+  "brand": "TAEHWA",
+  "brand_display": "TaeHwa Kalpa Seal",
+  "manufacturer": "TaeHwa Kalpa Seal Co., Ltd.",
+  "model_code": "TH4039",
+  "name_en": "Steel Rubber Gasket Type-A, B",
+  "title": "TaeHwa TH4039 - Steel Rubber Gasket Type-A, B",
+  "aliases": [
+    "TH4039",
+    "TH 4039",
+    "TaeHwa TH4039"
+  ],
+  "identity_basis": "catalogue_index",
+  "is_series": true,
+  "category": "composite_gasket",
+  "family": "Rubber composite",
+  "product_type": "steel_reinforced_or_ptfe_bonded_rubber_gasket",
+  "import_scope": "formed_seal",
+  "composition": "Rubber molded over metal reinforcement; A and B are distinct constructions.",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "basis": "not_normalized",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "simultaneous_tp_verified": false,
+    "source_refs": []
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [
+    {
+      "variant_key": "type_a",
+      "composition": "Metal core and raised inner rubber rib",
+      "hardness_shore_a": 75,
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 22,
+        "printed_page": 22,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-22.md",
+        "page_image": "assets/pages/page-22.jpg"
+      }
+    },
+    {
+      "variant_key": "type_b",
+      "composition": "Carbon steel ring completely enclosed in vulcanized rubber",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 23,
+        "printed_page": 23,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-23.md",
+        "page_image": "assets/pages/page-23.jpg"
+      }
+    }
+  ],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_column": null,
+    "rating_scope": null,
+    "matrix_file": "chemical-compatibility.json",
+    "notes": [],
+    "source_refs": []
+  },
+  "application_guidance": [],
+  "standards_claims": [],
+  "notes": [],
+  "product_images": [
+    {
+      "image_id": "photo-22-20",
+      "file": "assets/products/photo-22-20.jpg",
+      "caption": "TH4039 Type A",
+      "scope": "variant_representation",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 22,
+        "printed_page": 22,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-22.md",
+        "page_image": "assets/pages/page-22.jpg"
+      }
+    },
+    {
+      "image_id": "photo-23-21",
+      "file": "assets/products/photo-23-21.jpg",
+      "caption": "TH4039 Type B",
+      "scope": "variant_representation",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 23,
+        "printed_page": 23,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-23.md",
+        "page_image": "assets/pages/page-23.jpg"
+      }
+    }
+  ],
+  "source_pages_pdf": [
+    22,
+    23
+  ],
+  "source_refs": [
+    {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 22,
+      "printed_page": 22,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-22.md",
+      "page_image": "assets/pages/page-22.jpg"
+    },
+    {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 23,
+      "printed_page": 23,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-23.md",
+      "page_image": "assets/pages/page-23.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-22-table-01",
+    "pdf-22-table-02",
+    "pdf-23-table-01",
+    "pdf-23-table-02",
+    "pdf-23-table-03",
+    "pdf-23-table-04"
+  ],
+  "source_page_images": [
+    "assets/pages/page-22.jpg",
+    "assets/pages/page-23.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 4,
+      "printed_page": 4,
+      "section": "Product index",
+      "table_id": null,
+      "page_text": "source-pages/page-04.md",
+      "page_image": "assets/pages/page-04.jpg"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 22,
+        "printed_page": 22,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-22.md",
+        "page_image": "assets/pages/page-22.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "limits.temperature_min_c",
+      "limits.temperature_max_c",
+      "limits.pressure_max_mpa"
+    ]
+  },
+  "engineering_review_required": true
+}

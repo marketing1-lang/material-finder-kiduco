@@ -1,0 +1,214 @@
+{
+  "id": "jeil-jic-3072",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 3072",
+  "model_key": "3072",
+  "title": "JEIL JIC 3072 — Inconel Wire Inserted Carbon Fiber Packing",
+  "name_en": "Inconel Wire Inserted Carbon Fiber Packing",
+  "aliases": [
+    "JIC 3072",
+    "JIC3072",
+    "JEIL 3072"
+  ],
+  "is_series": false,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "gland_packing",
+  "import_scope": "separate_product_type",
+  "composition": "Carbon yarn reinforced with Inconel wire and anti-corrosion treatment",
+  "features_en": "JIC 3072\n인코넬선입 탄소 섬유 패킹\nCarbon fiber yarns with inconel wire insertion are square-braided. Anti-\ncorrosive material is treated. Suitable for high temperature & high pressure\nvalve packing. Mainly used in combination with JIC 4101. pH 2 ~ 12\n",
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": 450,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": 9.80665,
+    "pressure_max_bar": 98.0665,
+    "pressure_as_printed": "100 kgf/cm2",
+    "basis": "maximum_service_as_printed",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": null,
+    "simultaneous_tp_verified": false
+  },
+  "properties": [
+    {
+      "name": "pH_range",
+      "value": [
+        2,
+        12
+      ],
+      "unit": null,
+      "qualifier": "catalogue_range_not_universal_chemical_approval",
+      "test_method_as_printed": null,
+      "conditions": {},
+      "value_as_printed": "[2, 12]",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 48,
+        "printed_page": 50,
+        "section": null,
+        "page_text": "source-pages/page-048.md",
+        "page_image": "assets/pages/page-048.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    }
+  ],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": null,
+    "rating_column": null,
+    "scope": "not_assigned",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "notes": []
+  },
+  "standards_claims": [],
+  "application_guidance": [],
+  "notes": [],
+  "source_pages_pdf": [
+    48,
+    51
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 48,
+      "printed_page": 50,
+      "section": null,
+      "page_text": "source-pages/page-048.md",
+      "page_image": "assets/pages/page-048.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 51,
+      "printed_page": 53,
+      "section": null,
+      "page_text": "source-pages/page-051.md",
+      "page_image": "assets/pages/page-051.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p051-t01",
+    "jeil-p051-t02"
+  ],
+  "source_page_images": [
+    "assets/pages/page-048.jpg",
+    "assets/pages/page-051.jpg"
+  ],
+  "product_images": [
+    {
+      "id": "jeil-image-042",
+      "file": "assets/products/jeil-p048-042.jpg",
+      "product_keys": [
+        "3072"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.11554410761663526,
+        0.20756853368852324,
+        0.2808331154919759,
+        0.30519582902877374
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 48,
+        "printed_page": 50,
+        "section": null,
+        "page_text": "source-pages/page-048.md",
+        "page_image": "assets/pages/page-048.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X259"
+    }
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 48,
+      "printed_page": 50,
+      "section": null,
+      "page_text": "source-pages/page-048.md",
+      "page_image": "assets/pages/page-048.jpg"
+    },
+    "fields": {
+      "limits": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 48,
+          "printed_page": 50,
+          "section": "Application / service limits",
+          "page_text": "source-pages/page-048.md",
+          "page_image": "assets/pages/page-048.jpg"
+        }
+      ],
+      "application_flags_as_printed": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 51,
+          "printed_page": 53,
+          "section": "Properties",
+          "page_text": "source-pages/page-051.md",
+          "page_image": "assets/pages/page-051.jpg"
+        }
+      ],
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 48,
+          "printed_page": 50,
+          "section": "Product description",
+          "page_text": "source-pages/page-048.md",
+          "page_image": "assets/pages/page-048.jpg"
+        }
+      ],
+      "features_en": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 48,
+          "printed_page": 50,
+          "section": "Product text; raw excerpt can interleave limits",
+          "page_text": "source-pages/page-048.md",
+          "page_image": "assets/pages/page-048.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "applications_en",
+      "color"
+    ]
+  },
+  "engineering_review_required": true,
+  "application_flags_as_printed": {
+    "valves": "O",
+    "centrifugal_pumps": "X",
+    "pistons": "X",
+    "chemicals": "X"
+  },
+  "description_excerpt_as_extracted": "JIC 3072\n인코넬선입 탄소 섬유 패킹\nCarbon fiber yarns with inconel wire insertion are square-braided. Anti-\ncorrosive material is treated. Suitable for high temperature & high pressure\nvalve packing. Mainly used in combination with JIC 4101. pH 2 ~ 12\n--\nMax. Temp.(°C) 450 (840°F)\n탄소섬유로 편조하면서 인코넬선으로 보강한 내열성 패킹. 비석면 제품에 방식처\n리제로 도포되었다. 고온, 고압용, 밸브패킹용 등에 사용된다. JIC 4101과 병합 사용. Max. Pressure 100kgf /cm2\nPTFE Impregnated Carbon Fiber Packing\n",
+  "known_issue_indices": [
+    13,
+    14
+  ]
+}

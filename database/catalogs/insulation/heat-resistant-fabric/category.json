@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "heat-resistant-fabric",
+  "legacyId": "heat_resistant_fabric",
+  "groupId": "insulation",
+  "label": "Vải chịu nhiệt và chống cháy",
+  "migrationStatus": "pending"
+}
+

@@ -1,0 +1,493 @@
+{
+  "extraction_check": "passed",
+  "checks": [
+    "25 unique product IDs",
+    "Every exported source technical field equals original",
+    "Pressure/temperature point values checked; non-numeric source values logged without alteration",
+    "Input options extracted from current script"
+  ],
+  "dictionary_conflicts": [],
+  "source_issues_preserved": [
+    {
+      "type": "duplicate_temperature",
+      "product_id": "2",
+      "curve": "pt1mm2",
+      "chemical_id": "576",
+      "temperature": "0",
+      "point_indices": [
+        56,
+        57
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "2",
+      "curve": "pt1mm2",
+      "chemical_id": "576",
+      "temperature": "0",
+      "point_indices": [
+        57,
+        58
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "2",
+      "curve": "pt1mm2",
+      "chemical_id": "576",
+      "temperature": "0",
+      "point_indices": [
+        58,
+        59
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "2",
+      "curve": "pt1mm2",
+      "chemical_id": "576",
+      "temperature": "0",
+      "point_indices": [
+        59,
+        416
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "2",
+      "curve": "pt1mm2",
+      "chemical_id": "576",
+      "temperature": "0",
+      "point_indices": [
+        416,
+        417
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "2",
+      "curve": "pt1mm2",
+      "chemical_id": "576",
+      "temperature": "0",
+      "point_indices": [
+        417,
+        418
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "7",
+      "curve": "pt1mm2",
+      "chemical_id": "568",
+      "temperature": "-51",
+      "point_indices": [
+        23,
+        28
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "7",
+      "curve": "pt1mm2",
+      "chemical_id": "574",
+      "temperature": "0",
+      "point_indices": [
+        75,
+        76
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "7",
+      "curve": "pt1mm2",
+      "chemical_id": "574",
+      "temperature": "0",
+      "point_indices": [
+        76,
+        77
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "8",
+      "curve": "pt1mm2",
+      "chemical_id": "576",
+      "temperature": "0",
+      "point_indices": [
+        91,
+        92
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "8",
+      "curve": "pt1mm2",
+      "chemical_id": "576",
+      "temperature": "0",
+      "point_indices": [
+        92,
+        93
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "8",
+      "curve": "pt1mm2",
+      "chemical_id": "576",
+      "temperature": "0",
+      "point_indices": [
+        93,
+        94
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "8",
+      "curve": "pt1mm2",
+      "chemical_id": "576",
+      "temperature": "0",
+      "point_indices": [
+        94,
+        95
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "8",
+      "curve": "pt1mm2",
+      "chemical_id": "576",
+      "temperature": "0",
+      "point_indices": [
+        95,
+        96
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "9",
+      "curve": "pt1mm2",
+      "chemical_id": "576",
+      "temperature": "0",
+      "point_indices": [
+        195,
+        196
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "9",
+      "curve": "pt1mm2",
+      "chemical_id": "576",
+      "temperature": "0",
+      "point_indices": [
+        196,
+        197
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "9",
+      "curve": "pt1mm2",
+      "chemical_id": "576",
+      "temperature": "0",
+      "point_indices": [
+        197,
+        198
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "10",
+      "curve": "pt3mm",
+      "chemical_id": null,
+      "temperature": "001",
+      "point_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "11",
+      "curve": "pt1mm2",
+      "chemical_id": "589",
+      "temperature": "0",
+      "point_indices": [
+        16,
+        17
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "12",
+      "curve": "pt1mm2",
+      "chemical_id": "423",
+      "temperature": "0",
+      "point_indices": [
+        16,
+        17
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "12",
+      "curve": "pt1mm2",
+      "chemical_id": "423",
+      "temperature": "0",
+      "point_indices": [
+        17,
+        18
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "12",
+      "curve": "pt1mm2",
+      "chemical_id": "423",
+      "temperature": "0",
+      "point_indices": [
+        18,
+        19
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "12",
+      "curve": "pt1mm2",
+      "chemical_id": "596",
+      "temperature": "130",
+      "point_indices": [
+        129,
+        133
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "25",
+      "curve": "pt1mm2",
+      "chemical_id": "500",
+      "temperature": "0",
+      "point_indices": [
+        93,
+        94
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "25",
+      "curve": "pt1mm2",
+      "chemical_id": "500",
+      "temperature": "0",
+      "point_indices": [
+        94,
+        95
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "25",
+      "curve": "pt1mm2",
+      "chemical_id": "500",
+      "temperature": "0",
+      "point_indices": [
+        95,
+        96
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "25",
+      "curve": "pt1mm2",
+      "chemical_id": "550",
+      "temperature": "0",
+      "point_indices": [
+        107,
+        108
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "25",
+      "curve": "pt1mm2",
+      "chemical_id": "550",
+      "temperature": "0",
+      "point_indices": [
+        108,
+        109
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "25",
+      "curve": "pt1mm2",
+      "chemical_id": "576",
+      "temperature": "0",
+      "point_indices": [
+        110,
+        111
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "25",
+      "curve": "pt1mm2",
+      "chemical_id": "576",
+      "temperature": "0",
+      "point_indices": [
+        111,
+        112
+      ]
+    },
+    {
+      "type": "non_numeric_pt_value",
+      "product_id": "25",
+      "curve": "pt1mm2",
+      "point_index": 113,
+      "chemical_id": "576",
+      "temperature": "0",
+      "pressure": "ß"
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "25",
+      "curve": "pt1mm2",
+      "chemical_id": "576",
+      "temperature": "0",
+      "point_indices": [
+        112,
+        113
+      ]
+    },
+    {
+      "type": "chemical_id_not_in_master",
+      "product_id": "31",
+      "chemical_id": "607"
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "31",
+      "curve": "pt1mm2",
+      "chemical_id": "607",
+      "temperature": "0",
+      "point_indices": [
+        75,
+        76
+      ]
+    },
+    {
+      "type": "chemical_id_not_in_master",
+      "product_id": "31",
+      "chemical_id": "607"
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "31",
+      "curve": "pt1mm2",
+      "chemical_id": "607",
+      "temperature": "0",
+      "point_indices": [
+        76,
+        77
+      ]
+    },
+    {
+      "type": "chemical_id_not_in_master",
+      "product_id": "31",
+      "chemical_id": "607"
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "31",
+      "curve": "pt1mm2",
+      "chemical_id": "607",
+      "temperature": "0",
+      "point_indices": [
+        77,
+        78
+      ]
+    },
+    {
+      "type": "chemical_id_not_in_master",
+      "product_id": "31",
+      "chemical_id": "607"
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "31",
+      "curve": "pt1mm2",
+      "chemical_id": "588",
+      "temperature": "80",
+      "point_indices": [
+        79,
+        80
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "33",
+      "curve": "pt1mm2",
+      "chemical_id": "582",
+      "temperature": "20",
+      "point_indices": [
+        30,
+        31
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "33",
+      "curve": "pt1mm2",
+      "chemical_id": "581",
+      "temperature": "80",
+      "point_indices": [
+        6,
+        155
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "33",
+      "curve": "pt1mm2",
+      "chemical_id": "581",
+      "temperature": "-100",
+      "point_indices": [
+        10,
+        156
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "33",
+      "curve": "pt1mm2",
+      "chemical_id": "581",
+      "temperature": "-101",
+      "point_indices": [
+        11,
+        157
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "36",
+      "curve": "pt1mm2",
+      "chemical_id": "582",
+      "temperature": "20",
+      "point_indices": [
+        24,
+        25
+      ]
+    },
+    {
+      "type": "duplicate_temperature",
+      "product_id": "36",
+      "curve": "pt1mm2",
+      "chemical_id": "593",
+      "temperature": "50",
+      "point_indices": [
+        64,
+        65
+      ]
+    }
+  ],
+  "source_issue_count": 46
+}

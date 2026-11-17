@@ -1,0 +1,186 @@
+{
+  "id": "valqua-7gp61s",
+  "brand": "VALQUA",
+  "manufacturer_as_printed": "NIPPON VALQUA INDUSTRIES",
+  "model_code": "7GP61S",
+  "variant_key": null,
+  "is_series": false,
+  "catalogue_code_raw": "7GP61S",
+  "name_en": "VALFLON Soft Gasket (Sheet)",
+  "title": "VALQUA 7GP61S",
+  "aliases": [
+    "7GP61S",
+    "VALFLON Soft Gasket (Sheet)"
+  ],
+  "category": "soft_gasket",
+  "family": "VALFLON / VALQUALON",
+  "product_type": "ptfe_sheet_gasket",
+  "import_scope": "gasket_material",
+  "composition": "PTFE; specially made mesh construction",
+  "features_en": null,
+  "applications_en": null,
+  "color": "White",
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_system": null,
+    "notes": []
+  },
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "pressure_reference": "not_stated",
+    "basis": "not_normalized",
+    "simultaneous_tp_verified": false,
+    "pressure_by_fluid": [],
+    "conditional_limits": [],
+    "source_refs": []
+  },
+  "dimensions": {
+    "options": [
+      {
+        "thicknesses_mm": [
+          0.5,
+          1,
+          1.5
+        ],
+        "sheet_sizes_mm": [
+          [
+            1500,
+            1500
+          ]
+        ]
+      }
+    ],
+    "source_refs": [
+      {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 19,
+        "printed_page": 16,
+        "table_id": "pdf-19-table-02",
+        "section": null,
+        "page_text": "source-pages/page-19.md",
+        "page_image": "assets/pages/page-19.jpg"
+      }
+    ]
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [],
+  "certifications": [],
+  "claims": [],
+  "notes": [
+    "Catalogue liệt kê đây là dạng sheet; bảng giới hạn trên PDF 19 ghi rõ 7GP66/7GP66S. Không tự sao chép giới hạn giữa các mã."
+  ],
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en"
+    ],
+    "pt_status": "not_identified",
+    "requires_engineering_review": true
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 51,
+      "printed_page": 48,
+      "table_id": "pdf-51-table-01",
+      "section": null,
+      "page_text": "source-pages/page-51.md",
+      "page_image": "assets/pages/page-51.jpg",
+      "row_1_based": 10,
+      "side": "right"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 18,
+        "printed_page": 15,
+        "table_id": null,
+        "section": null,
+        "page_text": "source-pages/page-18.md",
+        "page_image": "assets/pages/page-18.jpg"
+      },
+      "color": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 18,
+        "printed_page": 15,
+        "table_id": null,
+        "section": null,
+        "page_text": "source-pages/page-18.md",
+        "page_image": "assets/pages/page-18.jpg"
+      }
+    }
+  },
+  "source_pages_printed": [
+    15,
+    16,
+    18
+  ],
+  "source_pages_pdf": [
+    18,
+    19,
+    21
+  ],
+  "source_refs": [
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 18,
+      "printed_page": 15,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-18.md",
+      "page_image": "assets/pages/page-18.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 19,
+      "printed_page": 16,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-19.md",
+      "page_image": "assets/pages/page-19.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 21,
+      "printed_page": 18,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-21.md",
+      "page_image": "assets/pages/page-21.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-19-table-01",
+    "pdf-19-table-02",
+    "pdf-19-table-03",
+    "pdf-19-table-04",
+    "pdf-19-table-05",
+    "pdf-19-table-06",
+    "pdf-19-table-07"
+  ],
+  "product_images": [],
+  "source_page_images": [
+    "assets/pages/page-18.jpg",
+    "assets/pages/page-19.jpg",
+    "assets/pages/page-21.jpg"
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "source_raster_image_ids": [
+    "pdf-18-image-01",
+    "pdf-18-image-02",
+    "pdf-18-image-03"
+  ]
+}

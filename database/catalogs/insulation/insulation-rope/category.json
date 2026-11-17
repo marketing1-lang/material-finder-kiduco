@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "insulation-rope",
+  "legacyId": "insulation_rope",
+  "groupId": "insulation",
+  "label": "Dây thừng và dây bện chịu nhiệt",
+  "migrationStatus": "pending"
+}
+

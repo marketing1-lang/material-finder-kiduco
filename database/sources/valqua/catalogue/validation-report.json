@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "checks": [
+    "92 index rows accounted for with unique IDs and exact source names",
+    "2010 NBR/CR/EPDM kept distinct",
+    "Source PDF copied without alteration and SHA-256 verified",
+    "52 page texts and 52 rendered page images verified",
+    "178 raw tables retained; merged-cell interpretation not silently propagated",
+    "168 normalized measurements match exact source table cells",
+    "All MPa-to-bar conversions checked",
+    "All source references and relative file paths resolve",
+    "Envelope N/S/H, oxygen exception, cryogenic variants and component-dependent limits retained",
+    "No numerical p-T points invented; no automatic acceptance enabled",
+    "56 raster objects verified; 9 product-specific photo assignments retained"
+  ],
+  "counts": {
+    "primary_index_entries": 92,
+    "distinct_model_codes": 90,
+    "rubber_2010_variants": [
+      "NBR",
+      "CR",
+      "EPDM"
+    ],
+    "additional_mentioned_codes": 3,
+    "products_with_numeric_temperature": 62,
+    "products_with_pressure_limits": 44,
+    "normalized_measurements": 168,
+    "raw_tables": 178,
+    "pages": 52,
+    "embedded_raster_objects": 56,
+    "page_renders": 52,
+    "categories": {
+      "textile": 17,
+      "semi_metallic_gasket": 17,
+      "soft_gasket": 30,
+      "tool": 1,
+      "metallic_gasket": 19,
+      "fabric_gasket": 2,
+      "paste": 6
+    }
+  },
+  "source_references_checked": 798,
+  "product_photos_assigned": 9,
+  "limitations": [
+    "Catalogue edition is 2016.1; current product availability/certificates not verified",
+    "Only selected unambiguous technical values are normalized; consult source pages and raw tables for remaining data",
+    "p-T charts are preserved as images, not digitized numerical curves",
+    "Text extraction retains a few unmapped decorative bullet CID markers; original page images are included"
+  ]
+}

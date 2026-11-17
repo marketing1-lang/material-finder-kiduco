@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "oxygen-cutting-nozzle",
+  "legacyId": "oxygen_cutting_nozzle",
+  "groupId": "steel",
+  "label": "Béc cắt phôi thép và béc cắt oxy",
+  "migrationStatus": "pending"
+}
+

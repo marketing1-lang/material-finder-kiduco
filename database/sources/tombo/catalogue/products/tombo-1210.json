@@ -1,0 +1,118 @@
+{
+  "id": "tombo-1210",
+  "brand": "TOMBO",
+  "manufacturer": "NICHIAS Corporation",
+  "model_code": "1210",
+  "name_en": "GRASEAL™ Gasket",
+  "title": "TOMBO 1210 - GRASEAL™ Gasket",
+  "is_series": false,
+  "identity_basis": "product_number_index",
+  "aliases": [
+    "1210",
+    "TOMBO 1210",
+    "GRASEAL™ Gasket"
+  ],
+  "category": "graphite_gasket",
+  "family": "GRASEAL / CMGC",
+  "product_type": "reinforced_or_unreinforced_graphite_gasket",
+  "import_scope": "gasket_material",
+  "composition": null,
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "basis": "not_normalized",
+    "simultaneous_tp_verified": false,
+    "conditional_limits": [],
+    "pressure_by_fluid": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "test_results": [],
+    "notes": [],
+    "source_refs": []
+  },
+  "properties": [],
+  "design_criteria": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "variants": [],
+  "related_product_ids": [
+    "tombo-1210-a"
+  ],
+  "material_grade_ids": [],
+  "standards_claims": [],
+  "notes": [
+    "Index lists 1210; detailed comparison explicitly describes 1210-A. Keep the identities distinct; no automatic equivalence is asserted."
+  ],
+  "source_pages_pdf": [
+    33
+  ],
+  "source_refs": [
+    {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 33,
+      "printed_page": 32,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-033.md",
+      "page_image": "assets/pages/page-033.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-033-table-01"
+  ],
+  "product_images": [],
+  "source_page_images": [
+    "assets/pages/page-033.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 7,
+      "printed_page": 6,
+      "section": "Product-number index",
+      "table_id": null,
+      "page_text": "source-pages/page-007.md",
+      "page_image": "assets/pages/page-007.jpg",
+      "column": "left",
+      "row_1_based": 6,
+      "raw_line": "1210 GRASEALTM Gasket 32",
+      "crop_bbox_pdf_points": [
+        56,
+        153,
+        284,
+        786
+      ]
+    },
+    "fields": {}
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "composition",
+      "features_en",
+      "applications_en",
+      "color",
+      "limits.temperature_min_c",
+      "limits.temperature_max_c",
+      "limits.pressure_max_mpa"
+    ]
+  },
+  "engineering_review_required": true
+}

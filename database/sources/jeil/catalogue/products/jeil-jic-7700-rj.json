@@ -1,0 +1,178 @@
+{
+  "id": "jeil-jic-7700-rj",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 7700-RJ",
+  "model_key": "7700-RJ",
+  "title": "JEIL JIC 7700-RJ — Flange Insulation Set — RTJ",
+  "name_en": "Flange Insulation Set — RTJ",
+  "aliases": [
+    "JIC 7700-RJ",
+    "JIC7700-RJ",
+    "JEIL 7700-RJ"
+  ],
+  "is_series": true,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "flange_insulation_kit",
+  "import_scope": "separate_product_type",
+  "composition": "Gasket + insulating sleeves/washers and steel washers",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "pressure_as_printed": null,
+    "basis": "not_stated_or_not_normalized",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": null,
+    "simultaneous_tp_verified": false
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": null,
+    "rating_column": null,
+    "scope": "not_assigned",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "notes": []
+  },
+  "standards_claims": [],
+  "application_guidance": [],
+  "notes": [
+    "Temperature and class depend on selected gasket, seal, sleeve and washer. Component maxima are not whole-kit ratings."
+  ],
+  "source_pages_pdf": [
+    4,
+    54,
+    55
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 4,
+      "printed_page": null,
+      "section": null,
+      "page_text": "source-pages/page-004.md",
+      "page_image": "assets/pages/page-004.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 54,
+      "printed_page": 56,
+      "section": null,
+      "page_text": "source-pages/page-054.md",
+      "page_image": "assets/pages/page-054.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 55,
+      "printed_page": 57,
+      "section": null,
+      "page_text": "source-pages/page-055.md",
+      "page_image": "assets/pages/page-055.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p004-t01",
+    "jeil-p004-t02",
+    "jeil-p054-t01",
+    "jeil-p054-t02",
+    "jeil-p054-t03",
+    "jeil-p054-t04",
+    "jeil-p054-t05",
+    "jeil-p055-t01",
+    "jeil-p055-t02"
+  ],
+  "source_page_images": [
+    "assets/pages/page-004.jpg",
+    "assets/pages/page-054.jpg",
+    "assets/pages/page-055.jpg"
+  ],
+  "product_images": [
+    {
+      "id": "jeil-image-054",
+      "file": "assets/products/jeil-p054-054.jpg",
+      "product_keys": [
+        "7700-R",
+        "7700-F",
+        "7700-RJ"
+      ],
+      "kind": "product_photo",
+      "scope": "insulation_kit_family_representation",
+      "label": null,
+      "bbox_page_fraction": [
+        0.15,
+        0.05,
+        0.94,
+        0.35
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 54,
+        "printed_page": 56,
+        "section": null,
+        "page_text": "source-pages/page-054.md",
+        "page_image": "assets/pages/page-054.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    }
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 4,
+      "printed_page": null,
+      "section": null,
+      "page_text": "source-pages/page-004.md",
+      "page_image": "assets/pages/page-004.jpg"
+    },
+    "fields": {
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 4,
+          "printed_page": null,
+          "section": "Description / heading",
+          "page_text": "source-pages/page-004.md",
+          "page_image": "assets/pages/page-004.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "unconditional_temperature_limit",
+      "unconditional_pressure_limit"
+    ]
+  },
+  "engineering_review_required": true,
+  "known_issue_indices": [
+    15
+  ]
+}

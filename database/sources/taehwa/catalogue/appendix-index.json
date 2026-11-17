@@ -1,0 +1,36 @@
+{
+  "role": "reference_only_not_product_skus",
+  "chemical_matrix_pages_pdf": [
+    36,
+    37,
+    38
+  ],
+  "design_factor_pages_pdf": [
+    39,
+    40
+  ],
+  "handling_page_pdf": 41,
+  "dimension_pages_pdf": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53
+  ],
+  "company_certificate_pages_pdf": [
+    54,
+    55
+  ],
+  "notes": [
+    "R/BX ring numbers and DN/NPS sizes are dimension choices, not additional model records.",
+    "Keep Size input and dimensional table out of the existing Material Finder interface.",
+    "Historical standard references are not verified current standards."
+  ]
+}

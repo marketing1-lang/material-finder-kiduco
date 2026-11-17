@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "insulation-jacket",
+  "legacyId": "insulation_jacket",
+  "groupId": "insulation",
+  "label": "Áo cách nhiệt cho van và bích",
+  "migrationStatus": "pending"
+}
+

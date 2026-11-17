@@ -1,0 +1,84 @@
+{
+  "products": 250,
+  "counts": {
+    "Lechler": 114,
+    "PNR Italia": 82,
+    "CYCO": 54
+  },
+  "sources": 8,
+  "water_flow_points": 1757,
+  "source_quality_flags": [
+    {
+      "id": "lechler-460-724",
+      "flags": [
+        "Các điểm bảng không khớp công thức quy đổi của dòng; giữ nguyên số liệu, chỉ tra các điểm gốc."
+      ]
+    },
+    {
+      "id": "lechler-461-086",
+      "flags": [
+        "Các điểm bảng không khớp công thức quy đổi của dòng; giữ nguyên số liệu, chỉ tra các điểm gốc."
+      ]
+    },
+    {
+      "id": "lechler-460-368",
+      "flags": [
+        "Các điểm bảng không khớp công thức quy đổi của dòng; giữ nguyên số liệu, chỉ tra các điểm gốc."
+      ]
+    }
+  ],
+  "cyco_import": {
+    "package": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-29\\tim\\outputs\\CY-NOZZLE-Antigravity\\CY-NOZZLE-Antigravity",
+    "package_products": 54,
+    "existing_cyco_records_verified": 31,
+    "new_cyco_records_added": 23,
+    "cyco_before": 31,
+    "cyco_after": 54,
+    "products_before": 227,
+    "products_after": 250,
+    "new_series": [
+      "SPJT Spiral"
+    ],
+    "new_source": "cyco-spiral"
+  },
+  "product_images": {
+    "products_with_images": 250,
+    "by_brand": {
+      "Lechler": 114,
+      "PNR Italia": 82,
+      "CYCO": 54
+    },
+    "imported_packages": [
+      {
+        "package": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-29\\tim\\outputs\\LECHLER-NOZZLE-Antigravity",
+        "images": 3,
+        "products": 114
+      },
+      {
+        "package": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-29\\tim\\outputs\\CY-NOZZLE-Antigravity\\CY-NOZZLE-Antigravity",
+        "images": 4,
+        "products": 54
+      },
+      {
+        "package": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-29\\tim\\outputs\\PNR-NOZZLE-Antigravity",
+        "images": 4,
+        "products": 82
+      }
+    ]
+  },
+  "product_dimensions": {
+    "products_with_dimensions": 208,
+    "by_brand": {
+      "Lechler": 114,
+      "PNR Italia": 82,
+      "CYCO": 12
+    },
+    "products_without_dimensions": 42,
+    "missing_groups": {
+      "CYCO|BB": 11,
+      "CYCO|CC": 8,
+      "CYCO|SPJT Spiral": 23
+    },
+    "width_definition": "maximum published outer diameter or width across flats"
+  }
+}

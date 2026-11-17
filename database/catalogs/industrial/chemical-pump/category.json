@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "chemical-pump",
+  "legacyId": "chemical_pump",
+  "groupId": "industrial",
+  "label": "Bơm hóa chất và bơm công nghiệp",
+  "migrationStatus": "pending"
+}
+

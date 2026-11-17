@@ -1,0 +1,215 @@
+{
+  "id": "jeil-jic-4101-voc",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 4101-VOC",
+  "model_key": "4101-VOC",
+  "title": "JEIL JIC 4101-VOC — Anti-VOC Packing Set",
+  "name_en": "Anti-VOC Packing Set",
+  "aliases": [
+    "JIC 4101-VOC",
+    "JIC4101-VOC",
+    "JEIL 4101-VOC"
+  ],
+  "is_series": false,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "gland_packing",
+  "import_scope": "separate_product_type",
+  "composition": "Graphite-based anti-VOC packing set; final set arrangement to be specified",
+  "features_en": "JIC 4101-VOC\nAnti - VOC Packing Set l 휘발성 유기화학 물질 억제 패킹\nNowadays the environmental problems have been more considerably\nrecognized all over the world anfd many companies have been trying\nto comply with ISO 14000 program. Especially as the Volatile Organic pH 0 ~ 14\nCompounds (VOC) was known as the main cause of ozone and stink -240 ~ 450\ngeneration, the protective regulations and have been more reinforced Service Temp. (Oxidizing Atmosphere)\nagainst the whole process of oil and acts petrochemical products. ANTI-VOC Range (°C) -240 ~ 450\n(Non-Oxidizing Atmosphere)\npacking (AVP) is a kind of enviroment-friendly packing designed to minimize\nMax Pressure 350kgf /cm2\nthe leakage of VOC.\n",
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": -240,
+    "temperature_max_c": 450,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": 34.323275,
+    "pressure_max_bar": 343.23275,
+    "pressure_as_printed": "350 kgf/cm2",
+    "basis": "maximum_service_as_printed",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": null,
+    "simultaneous_tp_verified": false
+  },
+  "properties": [
+    {
+      "name": "pH_range",
+      "value": [
+        0,
+        14
+      ],
+      "unit": null,
+      "qualifier": "catalogue_range_not_universal_chemical_approval",
+      "test_method_as_printed": null,
+      "conditions": {},
+      "value_as_printed": "[0, 14]",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 50,
+        "printed_page": 52,
+        "section": null,
+        "page_text": "source-pages/page-050.md",
+        "page_image": "assets/pages/page-050.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    }
+  ],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": null,
+    "rating_column": null,
+    "scope": "not_assigned",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": "Strong acid excluded in summary pH note.",
+    "notes": []
+  },
+  "standards_claims": [],
+  "application_guidance": [],
+  "notes": [],
+  "source_pages_pdf": [
+    50,
+    51
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 50,
+      "printed_page": 52,
+      "section": null,
+      "page_text": "source-pages/page-050.md",
+      "page_image": "assets/pages/page-050.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 51,
+      "printed_page": 53,
+      "section": null,
+      "page_text": "source-pages/page-051.md",
+      "page_image": "assets/pages/page-051.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p050-t01",
+    "jeil-p051-t01",
+    "jeil-p051-t02"
+  ],
+  "source_page_images": [
+    "assets/pages/page-050.jpg",
+    "assets/pages/page-051.jpg"
+  ],
+  "product_images": [
+    {
+      "id": "jeil-image-052",
+      "file": "assets/products/jeil-p050-052.jpg",
+      "product_keys": [
+        "4101-VOC"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.11532836955509285,
+        0.6272185053313786,
+        0.26791647511650757,
+        0.6992483591685356
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 50,
+        "printed_page": 52,
+        "section": null,
+        "page_text": "source-pages/page-050.md",
+        "page_image": "assets/pages/page-050.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X268"
+    }
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 50,
+      "printed_page": 52,
+      "section": null,
+      "page_text": "source-pages/page-050.md",
+      "page_image": "assets/pages/page-050.jpg"
+    },
+    "fields": {
+      "limits": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 50,
+          "printed_page": 52,
+          "section": "Application / service limits",
+          "page_text": "source-pages/page-050.md",
+          "page_image": "assets/pages/page-050.jpg"
+        }
+      ],
+      "application_flags_as_printed": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 51,
+          "printed_page": 53,
+          "section": "Properties",
+          "page_text": "source-pages/page-051.md",
+          "page_image": "assets/pages/page-051.jpg"
+        }
+      ],
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 50,
+          "printed_page": 52,
+          "section": "Product description",
+          "page_text": "source-pages/page-050.md",
+          "page_image": "assets/pages/page-050.jpg"
+        }
+      ],
+      "features_en": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 50,
+          "printed_page": 52,
+          "section": "Product text; raw excerpt can interleave limits",
+          "page_text": "source-pages/page-050.md",
+          "page_image": "assets/pages/page-050.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "applications_en",
+      "color"
+    ]
+  },
+  "engineering_review_required": true,
+  "application_flags_as_printed": {
+    "valves": "O",
+    "centrifugal_pumps": "X",
+    "pistons": "X",
+    "chemicals": "O"
+  },
+  "description_excerpt_as_extracted": "JIC 4101-VOC\nAnti - VOC Packing Set l 휘발성 유기화학 물질 억제 패킹\nNowadays the environmental problems have been more considerably\nrecognized all over the world anfd many companies have been trying\nto comply with ISO 14000 program. Especially as the Volatile Organic pH 0 ~ 14\nCompounds (VOC) was known as the main cause of ozone and stink -240 ~ 450\ngeneration, the protective regulations and have been more reinforced Service Temp. (Oxidizing Atmosphere)\nagainst the whole process of oil and acts petrochemical products. ANTI-VOC Range (°C) -240 ~ 450\n(Non-Oxidizing Atmosphere)\npacking (AVP) is a kind of enviroment-friendly packing designed to minimize\nMax Pressure 350kgf /cm2\nthe leakage of VOC.\n--\n휘발성 유기 화합물인 각종 유기 용제류 , Gas류, Hot Water, Hot Oil, 극저온 액화\n가스(LNG, LPG 등) 각종 화학약품, 고온, 고압의 증기 등 다방면에 사용이 가능.\nApplications\nChemicals Pistons Centrifugal Pumps Valves\n52",
+  "known_issue_indices": [
+    13,
+    14
+  ]
+}

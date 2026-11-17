@@ -1,0 +1,232 @@
+{
+  "id": "jeil-jic-3080",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 3080",
+  "model_key": "3080",
+  "title": "JEIL JIC 3080 — Lubricated PTFE Impregnated Aramid Fiber Packing",
+  "name_en": "Lubricated PTFE Impregnated Aramid Fiber Packing",
+  "aliases": [
+    "JIC 3080",
+    "JIC3080",
+    "JEIL 3080"
+  ],
+  "is_series": false,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "gland_packing",
+  "import_scope": "separate_product_type",
+  "composition": "Aramid yarn impregnated with PTFE dispersion and lubricant",
+  "features_en": "JIC 3080\n윤활유입 테프론 함침 아라미드 섬유 패킹\nAramid fiber yarns produced by DuPont are square or lattice-braided.\nImpregnated with PTFE dispersion and lubricated. Suitable for water, brine,\npH 3 ~ 11\nagitator, etc.\nMax. Temp.(°C) 260 (500°F)\n",
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": 260,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": 1.96133,
+    "pressure_max_bar": 19.6133,
+    "pressure_as_printed": "20 kgf/cm2",
+    "basis": "maximum_service_as_printed",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": null,
+    "simultaneous_tp_verified": false
+  },
+  "properties": [
+    {
+      "name": "pH_range",
+      "value": [
+        3,
+        11
+      ],
+      "unit": null,
+      "qualifier": "catalogue_range_not_universal_chemical_approval",
+      "test_method_as_printed": null,
+      "conditions": {},
+      "value_as_printed": "[3, 11]",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 49,
+        "printed_page": 51,
+        "section": null,
+        "page_text": "source-pages/page-049.md",
+        "page_image": "assets/pages/page-049.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    },
+    {
+      "name": "shaft_speed_max",
+      "value": 10,
+      "unit": "m/s",
+      "qualifier": "maximum_as_printed_not_joint_pv_envelope",
+      "test_method_as_printed": null,
+      "conditions": {},
+      "value_as_printed": "10",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 49,
+        "printed_page": 51,
+        "section": null,
+        "page_text": "source-pages/page-049.md",
+        "page_image": "assets/pages/page-049.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    }
+  ],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": null,
+    "rating_column": null,
+    "scope": "not_assigned",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "notes": []
+  },
+  "standards_claims": [],
+  "application_guidance": [],
+  "notes": [],
+  "source_pages_pdf": [
+    49,
+    51
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 49,
+      "printed_page": 51,
+      "section": null,
+      "page_text": "source-pages/page-049.md",
+      "page_image": "assets/pages/page-049.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 51,
+      "printed_page": 53,
+      "section": null,
+      "page_text": "source-pages/page-051.md",
+      "page_image": "assets/pages/page-051.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p051-t01",
+    "jeil-p051-t02"
+  ],
+  "source_page_images": [
+    "assets/pages/page-049.jpg",
+    "assets/pages/page-051.jpg"
+  ],
+  "product_images": [
+    {
+      "id": "jeil-image-049",
+      "file": "assets/products/jeil-p049-049.jpg",
+      "product_keys": [
+        "3080"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.12404247455763182,
+        0.7481593742131187,
+        0.28847814525361243,
+        0.8458324410442019
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 49,
+        "printed_page": 51,
+        "section": null,
+        "page_text": "source-pages/page-049.md",
+        "page_image": "assets/pages/page-049.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X263"
+    }
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 49,
+      "printed_page": 51,
+      "section": null,
+      "page_text": "source-pages/page-049.md",
+      "page_image": "assets/pages/page-049.jpg"
+    },
+    "fields": {
+      "limits": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 49,
+          "printed_page": 51,
+          "section": "Application / service limits",
+          "page_text": "source-pages/page-049.md",
+          "page_image": "assets/pages/page-049.jpg"
+        }
+      ],
+      "application_flags_as_printed": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 51,
+          "printed_page": 53,
+          "section": "Properties",
+          "page_text": "source-pages/page-051.md",
+          "page_image": "assets/pages/page-051.jpg"
+        }
+      ],
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 49,
+          "printed_page": 51,
+          "section": "Product description",
+          "page_text": "source-pages/page-049.md",
+          "page_image": "assets/pages/page-049.jpg"
+        }
+      ],
+      "features_en": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 49,
+          "printed_page": 51,
+          "section": "Product text; raw excerpt can interleave limits",
+          "page_text": "source-pages/page-049.md",
+          "page_image": "assets/pages/page-049.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "applications_en",
+      "color"
+    ]
+  },
+  "engineering_review_required": true,
+  "application_flags_as_printed": {
+    "valves": "X",
+    "centrifugal_pumps": "O",
+    "pistons": "O",
+    "chemicals": null
+  },
+  "description_excerpt_as_extracted": "JIC 3080\n윤활유입 테프론 함침 아라미드 섬유 패킹\nAramid fiber yarns produced by DuPont are square or lattice-braided.\nImpregnated with PTFE dispersion and lubricated. Suitable for water, brine,\npH 3 ~ 11\nagitator, etc.\nMax. Temp.(°C) 260 (500°F)\n--\n아라미드 섬유를 8편 또는 격자편으로 편조하고 PTFE Dispersion과 내열성 윤활 Max. Pressure 20kgf /cm2\n유를 함침시킨 패킹. 물, 해수, 공업폐수, 산・알카리용액, 각종 유계 유체, 용제, 일반 Shaft speed V-10m/s\n회전용펌프, 화학펌프, 교반기 등의 회전기기 등에 사용.\nGland\nPacking\n51",
+  "known_issue_indices": [
+    13,
+    14
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "id": "taehwa-th4000t",
+  "brand": "TAEHWA",
+  "brand_display": "TaeHwa Kalpa Seal",
+  "manufacturer": "TaeHwa Kalpa Seal Co., Ltd.",
+  "model_code": "TH4000T",
+  "name_en": "Graphite Reinforced with Tanged Sheet & Gasket",
+  "title": "TaeHwa TH4000T - Graphite Reinforced with Tanged Sheet & Gasket",
+  "aliases": [
+    "TH4000T",
+    "TH 4000T",
+    "TaeHwa TH4000T"
+  ],
+  "identity_basis": "catalogue_index",
+  "is_series": false,
+  "category": "graphite_gasket",
+  "family": "Graphite sheet",
+  "product_type": "graphite_sheet_gasket",
+  "import_scope": "gasket_material",
+  "composition": "Expanded graphite with tanged metal sheet",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "basis": "not_normalized",
+    "peak_limits": [],
+    "conditional_limits": [
+      {
+        "condition": "Atmosphere",
+        "temperature_min_c": -200,
+        "temperature_max_c": 450,
+        "source_ref": {
+          "source_id": "taehwa-rev201805",
+          "pdf_page": 15,
+          "printed_page": 15,
+          "section": "Service Range",
+          "table_id": null,
+          "page_text": "source-pages/page-15.md",
+          "page_image": "assets/pages/page-15.jpg"
+        }
+      },
+      {
+        "condition": "Steam",
+        "temperature_min_c": -200,
+        "temperature_max_c": 650,
+        "source_ref": {
+          "source_id": "taehwa-rev201805",
+          "pdf_page": 15,
+          "printed_page": 15,
+          "section": "Service Range",
+          "table_id": null,
+          "page_text": "source-pages/page-15.md",
+          "page_image": "assets/pages/page-15.jpg"
+        }
+      }
+    ],
+    "pressure_by_application": [],
+    "simultaneous_tp_verified": false,
+    "source_refs": []
+  },
+  "properties": [
+    {
+      "name": "compressibility",
+      "value": [
+        30,
+        40
+      ],
+      "unit": "%",
+      "conditions": {},
+      "test_method_as_printed": "ASTM F36",
+      "qualifier": "typical_range",
+      "value_as_printed": "[30, 40]",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 15,
+        "printed_page": 15,
+        "section": "compressibility",
+        "table_id": null,
+        "page_text": "source-pages/page-15.md",
+        "page_image": "assets/pages/page-15.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    },
+    {
+      "name": "recovery",
+      "value": [
+        15,
+        20
+      ],
+      "unit": "%",
+      "conditions": {},
+      "test_method_as_printed": "ASTM F36",
+      "qualifier": "typical_range",
+      "value_as_printed": "[15, 20]",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 15,
+        "printed_page": 15,
+        "section": "recovery",
+        "table_id": null,
+        "page_text": "source-pages/page-15.md",
+        "page_image": "assets/pages/page-15.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    },
+    {
+      "name": "gas_permeability",
+      "value": 0.5,
+      "unit": "cc/min",
+      "conditions": {},
+      "test_method_as_printed": "DN3535 Part4 (1) - as printed",
+      "qualifier": "less_than",
+      "value_as_printed": "0.5",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 15,
+        "printed_page": 15,
+        "section": "gas_permeability",
+        "table_id": null,
+        "page_text": "source-pages/page-15.md",
+        "page_image": "assets/pages/page-15.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    },
+    {
+      "name": "creep_relaxation",
+      "value": 5,
+      "unit": "%",
+      "conditions": {},
+      "test_method_as_printed": "ASTM F38",
+      "qualifier": "less_than",
+      "value_as_printed": "5",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 15,
+        "printed_page": 15,
+        "section": "creep_relaxation",
+        "table_id": null,
+        "page_text": "source-pages/page-15.md",
+        "page_image": "assets/pages/page-15.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    }
+  ],
+  "design_criteria": [
+    {
+      "name": "gasket_factor_m",
+      "value": 2,
+      "unit": "1",
+      "conditions": {},
+      "test_method_as_printed": null,
+      "qualifier": "design_criterion",
+      "value_as_printed": "2",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 15,
+        "printed_page": 15,
+        "section": "gasket_factor_m",
+        "table_id": null,
+        "page_text": "source-pages/page-15.md",
+        "page_image": "assets/pages/page-15.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    },
+    {
+      "name": "minimum_design_seating_stress_y",
+      "value": 2500,
+      "unit": "psi",
+      "conditions": {},
+      "test_method_as_printed": null,
+      "qualifier": "design_criterion",
+      "value_as_printed": "2500",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 15,
+        "printed_page": 15,
+        "section": "minimum_design_seating_stress_y",
+        "table_id": null,
+        "page_text": "source-pages/page-15.md",
+        "page_image": "assets/pages/page-15.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    }
+  ],
+  "variants": [],
+  "dimensions": {
+    "options": [
+      {
+        "sheet_mm": [
+          [
+            1000,
+            1000
+          ],
+          [
+            1500,
+            1500
+          ]
+        ],
+        "thickness_mm": [
+          1,
+          1.5,
+          3
+        ]
+      }
+    ],
+    "source_refs": [
+      {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 15,
+        "printed_page": 15,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-15.md",
+        "page_image": "assets/pages/page-15.jpg"
+      }
+    ]
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_column": "TH4000 Series",
+    "rating_scope": "shared_series_column_not_variant_specific_validation",
+    "matrix_file": "chemical-compatibility.json",
+    "notes": [],
+    "source_refs": [
+      {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 36,
+        "printed_page": 36,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-36.md",
+        "page_image": "assets/pages/page-36.jpg"
+      },
+      {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 37,
+        "printed_page": 37,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-37.md",
+        "page_image": "assets/pages/page-37.jpg"
+      },
+      {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 38,
+        "printed_page": 38,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg"
+      }
+    ]
+  },
+  "application_guidance": [],
+  "standards_claims": [],
+  "notes": [],
+  "product_images": [
+    {
+      "image_id": "photo-15-09",
+      "file": "assets/products/photo-15-09.jpg",
+      "caption": "TH4000 series photo, visibly marked TH4000T",
+      "scope": "family_representation",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 15,
+        "printed_page": 15,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-15.md",
+        "page_image": "assets/pages/page-15.jpg"
+      }
+    }
+  ],
+  "source_pages_pdf": [
+    15
+  ],
+  "source_refs": [
+    {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 15,
+      "printed_page": 15,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-15.md",
+      "page_image": "assets/pages/page-15.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-15-table-01",
+    "pdf-15-table-02"
+  ],
+  "source_page_images": [
+    "assets/pages/page-15.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 4,
+      "printed_page": 4,
+      "section": "Product index",
+      "table_id": null,
+      "page_text": "source-pages/page-04.md",
+      "page_image": "assets/pages/page-04.jpg"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 15,
+        "printed_page": 15,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-15.md",
+        "page_image": "assets/pages/page-15.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "limits.temperature_min_c",
+      "limits.temperature_max_c",
+      "limits.pressure_max_mpa"
+    ]
+  },
+  "engineering_review_required": true
+}

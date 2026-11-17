@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "counts": {
+    "product_records": 67,
+    "product_number_index_records": 60,
+    "additional_explicit_products": 7,
+    "custom_configurations_without_model_code": 4,
+    "raw_tables": 418,
+    "rendered_pages": 121,
+    "embedded_raster_assets": 404,
+    "assigned_raster_assets": 45,
+    "material_grades": 19,
+    "normalized_product_properties": 106,
+    "normalized_design_criteria": 97
+  },
+  "source_references_checked": 840,
+  "normalized_measurements_compared_to_source_text": 69,
+  "products_with_assigned_photo": 47,
+  "checks": [
+    "60 indexed product codes and 7 explicitly named additions have unique identities",
+    "4 no-code configurations are separated from orderable model records",
+    "Original PDF SHA-256 matches; all manifest file hashes and lengths checked",
+    "121 page texts and rendered images, 418 raw table regions and 404 embedded raster assets retained",
+    "All JSON parses; per-product files match master; source/image/table/grade/related-product links resolve",
+    "69 normalized measured values independently match source text columns; additional selected table transcriptions visually reviewed",
+    "MPa/bar conversions and conditional graphite, grade-specific elastomer, envelope and metal O-seal semantics checked",
+    "m/y/sigma3 and seating stress kept separate from fluid pressure; no numerical p-T curve points invented",
+    "No automatic application acceptance; no current certificate or publication date inferred",
+    "Critical 1133 test/precaution conflict and printed-page gap preserved"
+  ],
+  "limitations": [
+    "Partial normalization: remaining engineering detail is retained in raw text, table regions and page images.",
+    "Automatic tables contain missing/merged cells, graphic frames and chart grids; not a verified numeric database.",
+    "p-T charts are preserved visually, not numerically digitized.",
+    "Publication date, current availability and certificate validity were not independently verified.",
+    "Most back-cover text is vector outlines; only the cover code is text-extractable. No OCR was claimed.",
+    "Photographs can represent a family or variant; exact-compound appearance is not inferred."
+  ]
+}

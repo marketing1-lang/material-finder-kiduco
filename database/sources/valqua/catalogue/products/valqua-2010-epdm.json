@@ -1,0 +1,158 @@
+{
+  "id": "valqua-2010-epdm",
+  "brand": "VALQUA",
+  "manufacturer_as_printed": "NIPPON VALQUA INDUSTRIES",
+  "model_code": "2010",
+  "variant_key": "EPDM",
+  "is_series": false,
+  "catalogue_code_raw": "2010",
+  "name_en": "Synthetic Rubber Sheet Gasket (EPDM)",
+  "title": "VALQUA 2010 EPDM",
+  "aliases": [
+    "2010",
+    "Synthetic Rubber Sheet Gasket (EPDM)",
+    "2010 EPDM"
+  ],
+  "category": "soft_gasket",
+  "family": "Synthetic Rubber Sheet",
+  "product_type": "rubber_sheet_gasket",
+  "import_scope": "gasket_material",
+  "composition": "Ethylene propylene rubber",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_system": null,
+    "notes": []
+  },
+  "limits": {
+    "temperature_min_c": -40,
+    "temperature_max_c": 150,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": 0.5,
+    "pressure_max_bar": 5,
+    "pressure_reference": "not_stated",
+    "basis": "catalogue_reference_ranges",
+    "simultaneous_tp_verified": false,
+    "pressure_by_fluid": [],
+    "conditional_limits": [],
+    "source_refs": [
+      {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 46,
+        "printed_page": 43,
+        "table_id": "pdf-46-table-03",
+        "section": null,
+        "page_text": "source-pages/page-46.md",
+        "page_image": "assets/pages/page-46.jpg"
+      }
+    ]
+  },
+  "dimensions": {
+    "options": [
+      {
+        "thicknesses_mm": [
+          1,
+          1.5,
+          2,
+          3,
+          4,
+          5
+        ],
+        "maximum_outer_diameter_mm": 1000
+      }
+    ],
+    "source_refs": [
+      {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 46,
+        "printed_page": 43,
+        "table_id": null,
+        "section": null,
+        "page_text": "source-pages/page-46.md",
+        "page_image": "assets/pages/page-46.jpg"
+      }
+    ]
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [],
+  "certifications": [],
+  "claims": [],
+  "notes": [
+    "Catalogue yêu cầu dùng nhiệt độ trên làm tham khảo. Compound/độ cứng chưa nêu; không suy ra tương thích hóa chất cho mọi compound."
+  ],
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en"
+    ],
+    "pt_status": "not_identified",
+    "requires_engineering_review": true
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 51,
+      "printed_page": 48,
+      "table_id": "pdf-51-table-01",
+      "section": null,
+      "page_text": "source-pages/page-51.md",
+      "page_image": "assets/pages/page-51.jpg",
+      "row_1_based": 21,
+      "side": "left"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 46,
+        "printed_page": 43,
+        "table_id": "pdf-46-table-03",
+        "section": null,
+        "page_text": "source-pages/page-46.md",
+        "page_image": "assets/pages/page-46.jpg"
+      }
+    }
+  },
+  "source_pages_printed": [
+    43
+  ],
+  "source_pages_pdf": [
+    46
+  ],
+  "source_refs": [
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 46,
+      "printed_page": 43,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-46.md",
+      "page_image": "assets/pages/page-46.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-46-table-01",
+    "pdf-46-table-02",
+    "pdf-46-table-03",
+    "pdf-46-table-04"
+  ],
+  "product_images": [],
+  "source_page_images": [
+    "assets/pages/page-46.jpg"
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "source_raster_image_ids": [
+    "pdf-46-image-01",
+    "pdf-46-image-02"
+  ]
+}

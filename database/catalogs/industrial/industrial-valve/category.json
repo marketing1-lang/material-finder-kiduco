@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "industrial-valve",
+  "legacyId": "industrial_valve",
+  "groupId": "industrial",
+  "label": "Van công nghiệp",
+  "migrationStatus": "pending"
+}
+

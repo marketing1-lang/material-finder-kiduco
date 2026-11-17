@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "bearing-isolator",
+  "legacyId": "bearing_isolator",
+  "groupId": "sealing",
+  "label": "Phớt cách ly ổ trục (Bearing Isolator)",
+  "migrationStatus": "pending"
+}
+

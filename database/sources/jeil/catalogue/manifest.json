@@ -1,0 +1,1918 @@
+{
+  "package": "JEIL-Antigravity",
+  "schema_version": "1.0.0",
+  "created_on": "2026-10-28",
+  "entrypoint": "jeil-catalog.json",
+  "prompt": "PROMPT_ANTIGRAVITY.md",
+  "source": {
+    "id": "jeil-jes-seal-supplied",
+    "file": "source/JEIL-JES-SEAL.pdf",
+    "original_filename": "JES-SEAL (1).pdf",
+    "sha256": "a75354484b14939c3b7a15c64ec28dc63273740e2fd3f66104e162d7c64255cc",
+    "page_count": 73,
+    "manufacturer_as_printed": "JEIL E&S",
+    "title": "JES-SEAL / JEIL E&S sealing catalogue (user-supplied filename)",
+    "languages": [
+      "English",
+      "Korean"
+    ],
+    "edition_date": null,
+    "local_revision_notes": [
+      {
+        "date": "2014-03-04",
+        "scope": "JIC4201-HT product page only",
+        "source_ref": {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 22,
+          "printed_page": 24,
+          "section": null,
+          "page_text": "source-pages/page-022.md",
+          "page_image": "assets/pages/page-022.jpg"
+        }
+      }
+    ],
+    "pdf_metadata_not_edition_date": {
+      "creation": "2014-07-11",
+      "modification": "2022-07-28"
+    },
+    "current_status_verified": false
+  },
+  "counts": {
+    "catalogue_records": 152,
+    "model_records": 140,
+    "family_patterns": 12,
+    "source_pages": 73,
+    "raw_table_regions": 209,
+    "chemical_media_rows": 132,
+    "chemical_nonblank_ratings": 867,
+    "mapped_product_images": 55,
+    "composed_page_crops": 34,
+    "original_embedded_product_photos": 21,
+    "records_with_image": 136,
+    "normalized_properties": 212,
+    "product_type_counts": {
+      "compressed_fiber_sheet": 12,
+      "graphite_sheet": 4,
+      "graphite_tape": 2,
+      "ptfe_sheet": 3,
+      "ptfe_envelope_gasket": 2,
+      "ptfe_joint_sealant": 1,
+      "mica_sheet": 1,
+      "spiral_wound_gasket": 48,
+      "metal_jacketed_gasket": 25,
+      "kammprofile_gasket": 3,
+      "ring_joint_gasket": 4,
+      "metal_gasket": 7,
+      "metal_o_ring": 1,
+      "insulation_textile": 6,
+      "gland_packing": 19,
+      "hatch_cover_packing": 2,
+      "rubber_sheet_gasket": 2,
+      "ptfe_rubber_composite_gasket": 1,
+      "flange_insulation_kit": 3,
+      "insulating_gasket": 6
+    }
+  },
+  "files": [
+    {
+      "path": "appendix-index.json",
+      "bytes": 845,
+      "sha256": "a2d77bcbbfea2a6d1d060712c9ac92a3f132c0e522b9970a5d6cd84b3beea82b"
+    },
+    {
+      "path": "assets/pages/page-001.jpg",
+      "bytes": 280471,
+      "sha256": "39598337eb941396407fb98a6f74ac6cd7d2b7af4b5b20e01759e3e8f7f5433e"
+    },
+    {
+      "path": "assets/pages/page-002.jpg",
+      "bytes": 280990,
+      "sha256": "93a3ace812b3d5fdf0b98b58be8ca8fd44ff14bdd93e0e872c2638603bed1f1a"
+    },
+    {
+      "path": "assets/pages/page-003.jpg",
+      "bytes": 238144,
+      "sha256": "8ff89d4bb4ce936832d428aadc4976a547f973fb1badfe876948189191acbb9a"
+    },
+    {
+      "path": "assets/pages/page-004.jpg",
+      "bytes": 257441,
+      "sha256": "2950a8505d2fe05457de27b5e95f3d466fc818622328c64e6e181ea38a9aa824"
+    },
+    {
+      "path": "assets/pages/page-005.jpg",
+      "bytes": 227985,
+      "sha256": "7c57888927237ebe702efb2cbf6dfe02b5fbced2b41da4030d1297ff5e1cb94f"
+    },
+    {
+      "path": "assets/pages/page-006.jpg",
+      "bytes": 170071,
+      "sha256": "e66eb0e91a3b34f806b1e6906ba8295815cc590542c34f94d7478be6be5a1a61"
+    },
+    {
+      "path": "assets/pages/page-007.jpg",
+      "bytes": 226924,
+      "sha256": "d160cb2dd4f1ed9563341fefbfc53414cda825962a8d7449cc43ce11af8437d9"
+    },
+    {
+      "path": "assets/pages/page-008.jpg",
+      "bytes": 219894,
+      "sha256": "c94aaa905d7cfbdf9a4e810b4ebfe73ebcabe797d191824dd1142b125e7b2250"
+    },
+    {
+      "path": "assets/pages/page-009.jpg",
+      "bytes": 235709,
+      "sha256": "12bfd606d0700e4c902cdf28e791fef89005c2490c4294a8e1726b779d635974"
+    },
+    {
+      "path": "assets/pages/page-010.jpg",
+      "bytes": 218787,
+      "sha256": "dfdec81999b2ef88aab7dea9db85d993d0d058c01aea367f04db87c01ff92f2d"
+    },
+    {
+      "path": "assets/pages/page-011.jpg",
+      "bytes": 235083,
+      "sha256": "ae1f5dfbe09b8caee7f22a242db46cc49bee8f53e81eb9f8e34e9e8990609ab6"
+    },
+    {
+      "path": "assets/pages/page-012.jpg",
+      "bytes": 231858,
+      "sha256": "4e65300f34a7f5a3ac574a4232ebdb56831bf390f921355fe37e25480f695b03"
+    },
+    {
+      "path": "assets/pages/page-013.jpg",
+      "bytes": 233709,
+      "sha256": "dc269e88e60ca0236bd574ec49ed4aa29311dbe269d15ffa979e45809e946b2e"
+    },
+    {
+      "path": "assets/pages/page-014.jpg",
+      "bytes": 210434,
+      "sha256": "4fbd25015cc3047121ccda028d66fcbed84b040063f83eabab26b06724a85999"
+    },
+    {
+      "path": "assets/pages/page-015.jpg",
+      "bytes": 233017,
+      "sha256": "30aa109089680ba2ca7e7f829624fc302f0b22b058ade493197b45f12728e6e6"
+    },
+    {
+      "path": "assets/pages/page-016.jpg",
+      "bytes": 259565,
+      "sha256": "90d724750a71a7e9faf4edce6e1007a6e765e63bf77208d9fd3c1f8331f1af1a"
+    },
+    {
+      "path": "assets/pages/page-017.jpg",
+      "bytes": 206989,
+      "sha256": "a5138f5a27067687c38b64cacea16918ee1d0b2121fd8e554a8abb6aa0df4a35"
+    },
+    {
+      "path": "assets/pages/page-018.jpg",
+      "bytes": 243275,
+      "sha256": "1954fd48f0d36c5b47c658e91d1ae954bb171308c24ce783fed9f8832c46ed23"
+    },
+    {
+      "path": "assets/pages/page-019.jpg",
+      "bytes": 202680,
+      "sha256": "7baf68017367449d1aca9c62bc1466bd4760ba1138f780ddaec8c0550a4c822b"
+    },
+    {
+      "path": "assets/pages/page-020.jpg",
+      "bytes": 183274,
+      "sha256": "8a1a62d4f57505a695244ac9aeb21486bcab6218e2efd6780b82767f192a98e9"
+    },
+    {
+      "path": "assets/pages/page-021.jpg",
+      "bytes": 237954,
+      "sha256": "a60247109eb9a3474c30ff75a78c7dc1484a3b59f58d8632792fdf96faf89d14"
+    },
+    {
+      "path": "assets/pages/page-022.jpg",
+      "bytes": 233704,
+      "sha256": "ba76c7ed009ddae701c0859ad3bc949bebe39da7844d186ade9fe2361890e045"
+    },
+    {
+      "path": "assets/pages/page-023.jpg",
+      "bytes": 206147,
+      "sha256": "52b99bb1b206512dfac6cdcde136c523248deca662acbc6bf692fd69b08c477a"
+    },
+    {
+      "path": "assets/pages/page-024.jpg",
+      "bytes": 246844,
+      "sha256": "a07e95f69c7e966bfd31af1ed046db767ce6aaef5c6366912af144dae1853044"
+    },
+    {
+      "path": "assets/pages/page-025.jpg",
+      "bytes": 161193,
+      "sha256": "169c170a89031ee328a03957c9a8d6606d8779ea3d26c73a86387e7d67c5560a"
+    },
+    {
+      "path": "assets/pages/page-026.jpg",
+      "bytes": 242135,
+      "sha256": "6acfa504ab5d926bc5aed0771382fc13f0fa7531e5a6e4bf262f7f060a0b1f16"
+    },
+    {
+      "path": "assets/pages/page-027.jpg",
+      "bytes": 185931,
+      "sha256": "98d3341935f9a6a10fbc6b7a45206ae017777e85e27ae07d0c898f71b3a22a9a"
+    },
+    {
+      "path": "assets/pages/page-028.jpg",
+      "bytes": 224656,
+      "sha256": "8adbacc76cf96d19cadd7a71c6f0bde1f117f758bc8a9dcb78eafdb0de183f33"
+    },
+    {
+      "path": "assets/pages/page-029.jpg",
+      "bytes": 248716,
+      "sha256": "009cac7ae2235bdc4b04da34ed78616c8d8df47e19eabff2e1a882bf50368e96"
+    },
+    {
+      "path": "assets/pages/page-030.jpg",
+      "bytes": 261380,
+      "sha256": "0c8facb5cab168729b6ea1f494a317bbebda61b0ff860235a80feed2958dfb28"
+    },
+    {
+      "path": "assets/pages/page-031.jpg",
+      "bytes": 242047,
+      "sha256": "d7e892faf7df17fe1d074146d2bdd581be88ed48996bef0fbddb547b394de732"
+    },
+    {
+      "path": "assets/pages/page-032.jpg",
+      "bytes": 192032,
+      "sha256": "674cad4aa98dcc47d7818abc158cf63a40ebee1a3311764e2fabf4970fe7c48f"
+    },
+    {
+      "path": "assets/pages/page-033.jpg",
+      "bytes": 245381,
+      "sha256": "1b561a33652bb42b41208a8af099c46b124a2df2982ac1e38b09cd9c57db959d"
+    },
+    {
+      "path": "assets/pages/page-034.jpg",
+      "bytes": 311976,
+      "sha256": "8034638827c1da04137658c32bb78545e26bf6ebc97477065e6770a6505c030f"
+    },
+    {
+      "path": "assets/pages/page-035.jpg",
+      "bytes": 224835,
+      "sha256": "35ee70d7fce5a81a34d8816adc0acbb5fc87eaf795c8a8023410246918c1d906"
+    },
+    {
+      "path": "assets/pages/page-036.jpg",
+      "bytes": 236851,
+      "sha256": "f8cdb3d034879e56d3404b25d23d97bef5c625f76b17272025037687118b9256"
+    },
+    {
+      "path": "assets/pages/page-037.jpg",
+      "bytes": 219425,
+      "sha256": "a4aa05517c24dc98075814f1942f787cfe5034dfe02800ef8c0851ca6f74bf66"
+    },
+    {
+      "path": "assets/pages/page-038.jpg",
+      "bytes": 182921,
+      "sha256": "d5a52d80177853b4fdb44b669ae9015da12b393831d8fcb30f259a441483b1c7"
+    },
+    {
+      "path": "assets/pages/page-039.jpg",
+      "bytes": 199342,
+      "sha256": "769ce17c216f77e11cd6f5d47e04556f773b2110b5e7f020032fc6ecc050a2cd"
+    },
+    {
+      "path": "assets/pages/page-040.jpg",
+      "bytes": 140841,
+      "sha256": "6287e710ff2e0209b0bfebfa23aa3b326df1cc2ca58ab01976ef56331fcd1874"
+    },
+    {
+      "path": "assets/pages/page-041.jpg",
+      "bytes": 230564,
+      "sha256": "bc32e7efad3b647dd270a4b3bc75e8744da6dee603ef9c0e9e0680362f491e75"
+    },
+    {
+      "path": "assets/pages/page-042.jpg",
+      "bytes": 284424,
+      "sha256": "781b9110f6078380132a692fefbfd48261df0fc0d46478e580dbf2927022748f"
+    },
+    {
+      "path": "assets/pages/page-043.jpg",
+      "bytes": 149631,
+      "sha256": "a6cdf784a2bbf310bd82e869d8d72421b583f8e6e1fc55240edbe25bf7216de3"
+    },
+    {
+      "path": "assets/pages/page-044.jpg",
+      "bytes": 224705,
+      "sha256": "6293f3a17fb60e1d256a13405fd8c766aade955728a4cb994526be9c4790a459"
+    },
+    {
+      "path": "assets/pages/page-045.jpg",
+      "bytes": 217908,
+      "sha256": "a7377713bd61483d25c2e95c7fd647773c5477e26e116fdbf61b1505b96601a5"
+    },
+    {
+      "path": "assets/pages/page-046.jpg",
+      "bytes": 270056,
+      "sha256": "5d2da8bf5722d43eab089b4af2f902e260a32b9208b84d18176e12f41e1a9d1e"
+    },
+    {
+      "path": "assets/pages/page-047.jpg",
+      "bytes": 221090,
+      "sha256": "724c678f94373e9c466afb51d385d1ea58831a3105234d6609d9924bcc709c00"
+    },
+    {
+      "path": "assets/pages/page-048.jpg",
+      "bytes": 215061,
+      "sha256": "bfd7a20f06c2d78b35c95164cadf29c700a7b312b32aa7634b4a141ebe6df597"
+    },
+    {
+      "path": "assets/pages/page-049.jpg",
+      "bytes": 234522,
+      "sha256": "36554c6a2131ea1a907ac953bb199f0832cce6e533d7d3f000b846aa165f34f6"
+    },
+    {
+      "path": "assets/pages/page-050.jpg",
+      "bytes": 241361,
+      "sha256": "0ea3de00c8c4b3a1952985de778fe9b26129f3e4f5b396e53bc2e323887aba70"
+    },
+    {
+      "path": "assets/pages/page-051.jpg",
+      "bytes": 197525,
+      "sha256": "edc43832ce0a619ba50004a7548d9e98129671dd3d57d37677b5e35a7142d870"
+    },
+    {
+      "path": "assets/pages/page-052.jpg",
+      "bytes": 247531,
+      "sha256": "ff34a0e93dda7daa27abd24281506e29c773b5b5d3f1b84735b920423ed2a4d6"
+    },
+    {
+      "path": "assets/pages/page-053.jpg",
+      "bytes": 156645,
+      "sha256": "7c38f8c01528c166085f0c71aa478ad9871ea242ad1d3f11ca60bf1ff781475b"
+    },
+    {
+      "path": "assets/pages/page-054.jpg",
+      "bytes": 187375,
+      "sha256": "e1b4ead8029fb8d4041f90e9c003e2f236efb461eb33018defd7d35ed9c0d95f"
+    },
+    {
+      "path": "assets/pages/page-055.jpg",
+      "bytes": 216720,
+      "sha256": "37fcddb725448de5e7614767c0a7dd1f4c84c94a21f9c4fa5a3cde7b83a7470f"
+    },
+    {
+      "path": "assets/pages/page-056.jpg",
+      "bytes": 125180,
+      "sha256": "8cf41c68d58b472265b290f98d90708a7d8941b1952952b9d705b4800cfc6105"
+    },
+    {
+      "path": "assets/pages/page-057.jpg",
+      "bytes": 195306,
+      "sha256": "28930ae042e6388d6648fe3f7827a891b8396d9eb4c659f6ac77e55148efc419"
+    },
+    {
+      "path": "assets/pages/page-058.jpg",
+      "bytes": 169824,
+      "sha256": "16466dd06ade89a1af0fac2d461727ee0ad89996553a3c1c0577ff6b175a3416"
+    },
+    {
+      "path": "assets/pages/page-059.jpg",
+      "bytes": 178877,
+      "sha256": "a6a575b9d3b3ce700b334e556e3e5a642f918d71a4d3019fe969a4eacb35aa3d"
+    },
+    {
+      "path": "assets/pages/page-060.jpg",
+      "bytes": 210583,
+      "sha256": "816a2f25f187172fd87c8e4f37d7ac4bc6b7610044cb8bef5b1dad095e071405"
+    },
+    {
+      "path": "assets/pages/page-061.jpg",
+      "bytes": 220862,
+      "sha256": "758613b6ea356951e0323c793a532666faa796d9376ab582efd3caeaf5575ffb"
+    },
+    {
+      "path": "assets/pages/page-062.jpg",
+      "bytes": 289916,
+      "sha256": "70e863779c87828bce951cbcd3264126021d958435704a41b3ace8dc26a75111"
+    },
+    {
+      "path": "assets/pages/page-063.jpg",
+      "bytes": 340831,
+      "sha256": "3b99625d858da8f76a7962bb22618dda0f7616c7028569a94d1f71be8825458d"
+    },
+    {
+      "path": "assets/pages/page-064.jpg",
+      "bytes": 240841,
+      "sha256": "3cfcac74b0d61bbe7aabd7b74023bc4ab59b399ae1306e070e821d5657f29f5d"
+    },
+    {
+      "path": "assets/pages/page-065.jpg",
+      "bytes": 172994,
+      "sha256": "7f1666f845b3800424e674be843ced0587d58a9290faaa30b4de874b8e970853"
+    },
+    {
+      "path": "assets/pages/page-066.jpg",
+      "bytes": 233629,
+      "sha256": "f4abddac33e9a20860bec78e9b0493f895ea962c9f29901573d929f704a136fe"
+    },
+    {
+      "path": "assets/pages/page-067.jpg",
+      "bytes": 246676,
+      "sha256": "eab0423db0e93119ddbb413b48806e844435df584314f015222d370984cfbab3"
+    },
+    {
+      "path": "assets/pages/page-068.jpg",
+      "bytes": 194258,
+      "sha256": "53bf8296c193131ef55bb5e904dcb6579f1bab4a29f705cc0446e9a88d0d1754"
+    },
+    {
+      "path": "assets/pages/page-069.jpg",
+      "bytes": 180876,
+      "sha256": "7e54b3000e1ec1a2edf023a793c01630bcceb29caa844104bdfc3afdbf3acb69"
+    },
+    {
+      "path": "assets/pages/page-070.jpg",
+      "bytes": 177633,
+      "sha256": "3764e9ab657d6b462c774a9549a0883572cc60129a02386e42c931c0ef7ec3d7"
+    },
+    {
+      "path": "assets/pages/page-071.jpg",
+      "bytes": 161843,
+      "sha256": "66953b5bdf908af175343bd645cbbedde108736f3d766a9c44f9555a0abdf362"
+    },
+    {
+      "path": "assets/pages/page-072.jpg",
+      "bytes": 146517,
+      "sha256": "d8bfe835baf3c1bb3f163b17e483e446d0235904d656b0de5779f4a0f64834c2"
+    },
+    {
+      "path": "assets/pages/page-073.jpg",
+      "bytes": 145738,
+      "sha256": "7aefda0ad43c2c86b4ddf8a8ec3eec47f5eacca557aebd3587d0138a8ad890ad"
+    },
+    {
+      "path": "assets/products/jeil-p007-001.jpg",
+      "bytes": 57059,
+      "sha256": "2d2c0e527c15a4c74833d9e8b483a8b9108b4f4bb1da1ba0e790fc6432b1b134"
+    },
+    {
+      "path": "assets/products/jeil-p008-002.jpg",
+      "bytes": 56753,
+      "sha256": "ff5f0df4658e0602d1cd931c32cde0afcbf84ab417420b25a5b1758163c60495"
+    },
+    {
+      "path": "assets/products/jeil-p009-003.jpg",
+      "bytes": 52564,
+      "sha256": "01cd70b07bcd719d680a6a4ec255a662cb6a6ebf13c66a86d9c3ee284ae865b3"
+    },
+    {
+      "path": "assets/products/jeil-p010-004.jpg",
+      "bytes": 49179,
+      "sha256": "5e47b56337d396a7b2535dd77d3b8a48f35a5209f50d912c86d70f63008c8837"
+    },
+    {
+      "path": "assets/products/jeil-p011-005.jpg",
+      "bytes": 44815,
+      "sha256": "de70529efce429228bdf653764cae7c14c3da3259ef3a040b4cff8d801443d3d"
+    },
+    {
+      "path": "assets/products/jeil-p012-006.jpg",
+      "bytes": 57264,
+      "sha256": "449640386294546bb1505ae7646ac0b581d299e41a0cf8125c84735831737624"
+    },
+    {
+      "path": "assets/products/jeil-p013-007.jpg",
+      "bytes": 47402,
+      "sha256": "84643ca96e328c283bc99840256f0f126688d24d8c1f8e4bf763fd8ad3bbdfd3"
+    },
+    {
+      "path": "assets/products/jeil-p014-008.jpg",
+      "bytes": 22923,
+      "sha256": "a3fec740fef7e49e8264a743f93704eb89586e45fdb77fc9828fd8b962ea18f7"
+    },
+    {
+      "path": "assets/products/jeil-p014-009.jpg",
+      "bytes": 22115,
+      "sha256": "4e412a66cd67116dc9bae4e3817483933f52e934f326fd51a10a7ed365d7a1a9"
+    },
+    {
+      "path": "assets/products/jeil-p015-010.jpg",
+      "bytes": 20451,
+      "sha256": "2d8e5bc4a4f7a1e4529075ed439cb68c7d7518d1daa8427ed5603d8fd1d52043"
+    },
+    {
+      "path": "assets/products/jeil-p015-011.jpg",
+      "bytes": 27835,
+      "sha256": "0eab8e31346238b8d1e75145b48322c46c04cfa335a9689046cdf531dbc5aff5"
+    },
+    {
+      "path": "assets/products/jeil-p016-012.jpg",
+      "bytes": 37183,
+      "sha256": "bf90d0084ead9790876fc4e99dfc47b3a740f7004975ae0745b1fd54823a2f66"
+    },
+    {
+      "path": "assets/products/jeil-p016-013.jpg",
+      "bytes": 4114,
+      "sha256": "4712d6172b17b9f847ce307e9a8db9d800c437b8ad7b3ec9fbbf749492c257a8"
+    },
+    {
+      "path": "assets/products/jeil-p016-014.jpg",
+      "bytes": 4966,
+      "sha256": "d14f9884f1dc231c61a746df5367058212d1e77e7486234f0e60fb211be37137"
+    },
+    {
+      "path": "assets/products/jeil-p016-015.jpg",
+      "bytes": 5284,
+      "sha256": "438e05b724c81ddede6df52b5deadd5e8e284fb67e654a6d591f2980a36ae4ad"
+    },
+    {
+      "path": "assets/products/jeil-p016-016.jpg",
+      "bytes": 5425,
+      "sha256": "a21d3e5dd93a193d59271e4bc3f9cbb5b3bb2daaece6732005fad7651ace68b1"
+    },
+    {
+      "path": "assets/products/jeil-p017-017.jpg",
+      "bytes": 42699,
+      "sha256": "fa242615481560acfa7cab8d81f618a56585488ea9a9ee7229ee843861e70df5"
+    },
+    {
+      "path": "assets/products/jeil-p018-018.jpg",
+      "bytes": 10694,
+      "sha256": "1e874723e4d213bc4be8633f7c5b4c35f158e8fb9c72f240fe74cef6f0a0336c"
+    },
+    {
+      "path": "assets/products/jeil-p019-019.jpg",
+      "bytes": 12432,
+      "sha256": "cb7ad2d5f45c643924678211f5df052cdb7d06d13616dade5984624b94050268"
+    },
+    {
+      "path": "assets/products/jeil-p019-020.jpg",
+      "bytes": 9384,
+      "sha256": "f6dd0bfc9f255e449a00798e4e4862b4741a69eb23c0aaf56a165c8d7a399019"
+    },
+    {
+      "path": "assets/products/jeil-p020-021.jpg",
+      "bytes": 10781,
+      "sha256": "b6d88f40511785db25dbb033e87c256ab3667a6cab87493fa3169041b3f62386"
+    },
+    {
+      "path": "assets/products/jeil-p021-022.jpg",
+      "bytes": 36121,
+      "sha256": "88dd566fd8efc9a07bc2ce72ae14747afb5af59eda1063f15c00edad5d4c8ff3"
+    },
+    {
+      "path": "assets/products/jeil-p022-023.jpg",
+      "bytes": 45074,
+      "sha256": "a6b0dea421760ad1c03b703b85d1a97a59b338af572fb4b0f220de30b63d04f4"
+    },
+    {
+      "path": "assets/products/jeil-p026-024.jpg",
+      "bytes": 28374,
+      "sha256": "e239f1eff57d0010ceead452ba6b94c80cef65d331e52b5da68b35609891d328"
+    },
+    {
+      "path": "assets/products/jeil-p027-025.jpg",
+      "bytes": 8260,
+      "sha256": "1a2cfa009b71e2c0bb0561ecb51414b84c3f9a418fadf3d7765697c97c0a57dc"
+    },
+    {
+      "path": "assets/products/jeil-p027-026.jpg",
+      "bytes": 9161,
+      "sha256": "df06548645ae190ef3fef5ecee73a4313e84e326fa09ac2c1ec933fb97181ccd"
+    },
+    {
+      "path": "assets/products/jeil-p027-027.jpg",
+      "bytes": 8408,
+      "sha256": "d45391ad8026fab2b70f766761d8e1c925397fae549036628cb209b6fc4a0245"
+    },
+    {
+      "path": "assets/products/jeil-p027-028.jpg",
+      "bytes": 9039,
+      "sha256": "ca79f7ba22855ac216498566681091f11d252672db600f3470a696920808714c"
+    },
+    {
+      "path": "assets/products/jeil-p030-029.jpg",
+      "bytes": 80547,
+      "sha256": "a3660f8d1a7fb4acf50c1da2e0e828d262d2d07f381931e3e15a790d9dd726bf"
+    },
+    {
+      "path": "assets/products/jeil-p033-030.jpg",
+      "bytes": 22802,
+      "sha256": "9edb6017f62f51f6e2e39349eba177c9c501f8cac5767cddb4575d8b9a72f976"
+    },
+    {
+      "path": "assets/products/jeil-p041-031.jpg",
+      "bytes": 46704,
+      "sha256": "1d89dedc29d1503d812cb5c7af599fe8c4a19e9420002193f930e3f978b7d006"
+    },
+    {
+      "path": "assets/products/jeil-p045-032.jpg",
+      "bytes": 25038,
+      "sha256": "3a04ac8ea7775df634be015aedd5995f6bb75c2e09f7b462223427695f582008"
+    },
+    {
+      "path": "assets/products/jeil-p045-033.jpg",
+      "bytes": 20671,
+      "sha256": "b32d10bc5f668fc1c0175ae5dae07004254009dbc270359eb6b59345b3650d91"
+    },
+    {
+      "path": "assets/products/jeil-p046-034.jpg",
+      "bytes": 5607,
+      "sha256": "f10dd345fdf4b347beefdce28ebeeafc4bc2b89a9149a02a0f5573549b2197de"
+    },
+    {
+      "path": "assets/products/jeil-p046-035.jpg",
+      "bytes": 4358,
+      "sha256": "622cfb608136e8da65f0d32b1d18c3a526d4711c844ab7448e059c977b07d247"
+    },
+    {
+      "path": "assets/products/jeil-p046-036.jpg",
+      "bytes": 7105,
+      "sha256": "b92b814797309d790cf8940f50f9ecf1ddefbcfa4d29e46dd252b2590b33489c"
+    },
+    {
+      "path": "assets/products/jeil-p046-037.jpg",
+      "bytes": 8096,
+      "sha256": "9eaa8f80cd10c5a3710bed61bd4ea919ac3d3003edc3e8b323251a96711b1101"
+    },
+    {
+      "path": "assets/products/jeil-p047-038.jpg",
+      "bytes": 7660,
+      "sha256": "bc41947e5f21ad0f5dcd40bed79f3ba5ca2d223285ae4f1e6783581ba035aab3"
+    },
+    {
+      "path": "assets/products/jeil-p047-039.jpg",
+      "bytes": 6047,
+      "sha256": "2402101d31f46ead8b324cb7e4f07f49acf03aada1d82ece575b966ca55cca42"
+    },
+    {
+      "path": "assets/products/jeil-p047-040.jpg",
+      "bytes": 4087,
+      "sha256": "7528cceb43992c327235aa28f5766c1730cdd5ef98ad3f0e0946f52dd1afd95c"
+    },
+    {
+      "path": "assets/products/jeil-p047-041.jpg",
+      "bytes": 4114,
+      "sha256": "6e0afd912b316d2805ee4cd7ec949fb500007aec909a524205442bcc09b3b24f"
+    },
+    {
+      "path": "assets/products/jeil-p048-042.jpg",
+      "bytes": 16713,
+      "sha256": "21557b7c08f7ce2997d267d288efa27d55e8f81b5125363615a9192ed38c9521"
+    },
+    {
+      "path": "assets/products/jeil-p048-043.jpg",
+      "bytes": 29016,
+      "sha256": "d5c1d887719c6838f3176eb13cf15e4ab0526d58c4dc0714a1ef87cb434dfaae"
+    },
+    {
+      "path": "assets/products/jeil-p048-044.jpg",
+      "bytes": 19556,
+      "sha256": "846e6230de95f62e704be051f1ad9a09f22639b0744063701efcd4088f336bcc"
+    },
+    {
+      "path": "assets/products/jeil-p048-045.jpg",
+      "bytes": 20817,
+      "sha256": "a70532c0d5f6c34aeb4baac11fcae528eb5d44391264b5f829678ddf5b080982"
+    },
+    {
+      "path": "assets/products/jeil-p049-046.jpg",
+      "bytes": 10087,
+      "sha256": "3b2177e4df3a6f495057afbd7d897706d473375684d852fda7172ec3890dacf0"
+    },
+    {
+      "path": "assets/products/jeil-p049-047.jpg",
+      "bytes": 18070,
+      "sha256": "a015ed2b3ef92edf2aa6c2d89c42a6a7f4647e8d113598d2f949579d8e8ff24a"
+    },
+    {
+      "path": "assets/products/jeil-p049-048.jpg",
+      "bytes": 8453,
+      "sha256": "90da427ee39e96807bb32562e7ae6d16527989308c77b42ce6c49ebcdd829f55"
+    },
+    {
+      "path": "assets/products/jeil-p049-049.jpg",
+      "bytes": 7271,
+      "sha256": "3cfe1bf3ee1752141a1949bb5a2687dcbf1b5b98d888c0f5269b8173614cda7d"
+    },
+    {
+      "path": "assets/products/jeil-p050-050.jpg",
+      "bytes": 21337,
+      "sha256": "adc92c506831751267b2733868afef5d3ffc518a1282401937f6af8ae91b8328"
+    },
+    {
+      "path": "assets/products/jeil-p050-051.jpg",
+      "bytes": 17015,
+      "sha256": "064bb8cfe5e0481f051bd4e3dd50535b7c839176fb8b56b74b0245a7301e850a"
+    },
+    {
+      "path": "assets/products/jeil-p050-052.jpg",
+      "bytes": 13924,
+      "sha256": "c36b79f9c59f8ee8bf41e91caeb2e656f8ea8becc8142faffa566f9663ee0c20"
+    },
+    {
+      "path": "assets/products/jeil-p052-053.jpg",
+      "bytes": 25507,
+      "sha256": "c41e513fea1766e393b1c44d9f84c29dcabff4194bfb6bc701be7852c52fae22"
+    },
+    {
+      "path": "assets/products/jeil-p054-054.jpg",
+      "bytes": 41841,
+      "sha256": "15804a8146a4cdf119427f35ebd1f40fda0efb422201fa5666d81eed566aa209"
+    },
+    {
+      "path": "assets/products/jeil-p055-055.jpg",
+      "bytes": 38856,
+      "sha256": "e5d6ed8efe0a60b4a719edba3a06a976871603352a7559c2abbdc2c1947384d9"
+    },
+    {
+      "path": "catalogue-text.md",
+      "bytes": 171244,
+      "sha256": "3d644389c06013d70605064774e8cf38bf09bb2adacd82e3dcaa9b7bfefe355c"
+    },
+    {
+      "path": "chemical-compatibility.json",
+      "bytes": 131625,
+      "sha256": "6834800276ef63ba37517d5984efb899c186c19447ab64ecfc0bc041f6c4f8cc"
+    },
+    {
+      "path": "chemical-compatibility.md",
+      "bytes": 6609,
+      "sha256": "48f67a79c41f32ad0dcb4da9f33d61f658cd30556c75b45d3cc26111cb6729b4"
+    },
+    {
+      "path": "DATA_DICTIONARY.md",
+      "bytes": 6620,
+      "sha256": "5ee92651b67e33387272e64863c2cde45c330626f644e6bf4e71be8e231c3365"
+    },
+    {
+      "path": "image-index.json",
+      "bytes": 44579,
+      "sha256": "2d2efb6603244c3e13e6fb0dfc69a207462e455885544381a8d9194715384434"
+    },
+    {
+      "path": "jeil-catalog.json",
+      "bytes": 1538993,
+      "sha256": "c80a52525208921357729a081fa13071683c177e8f6a57f4825299ff9bdc46f8"
+    },
+    {
+      "path": "product-catalog.md",
+      "bytes": 70185,
+      "sha256": "0f78ff90aabc95dd501b03bdba3c62d9eeed1d2540c4c20aabd079f7ecd917ae"
+    },
+    {
+      "path": "products/jeil-jic-3020-i.json",
+      "bytes": 7038,
+      "sha256": "ac0ddfb55deed917a5c29d4c1225d0151c910c147e91698b0001d29f46d79054"
+    },
+    {
+      "path": "products/jeil-jic-3020.json",
+      "bytes": 6906,
+      "sha256": "f341e4d2dc4e3a3633a74383b1f8ec4121477dd6cc0dfbada6810f8d1b874569"
+    },
+    {
+      "path": "products/jeil-jic-3063.json",
+      "bytes": 7604,
+      "sha256": "4f9167dfae5c8bc4276636550f5b45cef58cccb6dd63aafdd6927b32dc9b1c8d"
+    },
+    {
+      "path": "products/jeil-jic-3064.json",
+      "bytes": 7881,
+      "sha256": "918a97b72bf4ff9fd96dd1c35e88dbe8b55568726eb2a60a7b91639ec0c6fd96"
+    },
+    {
+      "path": "products/jeil-jic-3065.json",
+      "bytes": 7856,
+      "sha256": "f175407b337cdac679679bbe794c17830bf32696e5785e3c98722c054bec2bf6"
+    },
+    {
+      "path": "products/jeil-jic-3067.json",
+      "bytes": 7760,
+      "sha256": "e2ba0170bfc24441c77f083080593a297a22e6636274f538d529729fc462ac03"
+    },
+    {
+      "path": "products/jeil-jic-3069-gs.json",
+      "bytes": 6282,
+      "sha256": "d3b96ace2dd9477a62a99fac7c77c955844a9ff3c56ee5c7ff6d02efaf69b44b"
+    },
+    {
+      "path": "products/jeil-jic-3069.json",
+      "bytes": 6844,
+      "sha256": "630a93a0537097dbaca1be1114c5814de140f83276c7be8e44d6a168c9190569"
+    },
+    {
+      "path": "products/jeil-jic-3072.json",
+      "bytes": 6809,
+      "sha256": "e96364f61d1f0c68a0d7bb3fcda768d92e13a23bc1db3ba0396b8006cd8f0dea"
+    },
+    {
+      "path": "products/jeil-jic-3074-cr.json",
+      "bytes": 7227,
+      "sha256": "82769a5250a5d979a0d578a080e5b8c0efcf273f000fefcce582f0307299e158"
+    },
+    {
+      "path": "products/jeil-jic-3074.json",
+      "bytes": 7399,
+      "sha256": "bb2e33e1edf099f229fe97a91b08e3213bb2eb74dae96070adef3554759ff2f5"
+    },
+    {
+      "path": "products/jeil-jic-3075.json",
+      "bytes": 7516,
+      "sha256": "d1f37f866942fc1eef91fad7c987802be87dd8c7abd9e910e6f8b1fec5b81e6b"
+    },
+    {
+      "path": "products/jeil-jic-3076.json",
+      "bytes": 7867,
+      "sha256": "2b21003a5c97edb1808c6637136b6ebbb3ef75ceff21e869b3c98d85408578e2"
+    },
+    {
+      "path": "products/jeil-jic-3076w.json",
+      "bytes": 7799,
+      "sha256": "1370bc743676ab05ba688ec41e33cf737746f27352e45b9cd193ae941fde8567"
+    },
+    {
+      "path": "products/jeil-jic-3077.json",
+      "bytes": 7594,
+      "sha256": "ee1e3e220ddfe5499b02ca8d30e8a65cd141b6c32e058747f63acd8d3888f409"
+    },
+    {
+      "path": "products/jeil-jic-3080.json",
+      "bytes": 7463,
+      "sha256": "42c5865055bdc593d15c5ba803856dfd36713a91f2eac58f5487b6797f893e63"
+    },
+    {
+      "path": "products/jeil-jic-3085.json",
+      "bytes": 6568,
+      "sha256": "977c1e0e3c852a2be3615f2421602106bed2cf257b91d9982b3ec0f8ea6c1290"
+    },
+    {
+      "path": "products/jeil-jic-3094.json",
+      "bytes": 6997,
+      "sha256": "7dd82fd3e4b6f0f4c6c38fb3fedfa69a529a2b2d9c13b6da23064acf211fa65f"
+    },
+    {
+      "path": "products/jeil-jic-3095.json",
+      "bytes": 7491,
+      "sha256": "d00e2dea52fbaf737604ab0a30acd26968e8778d3657c15e7876e69d9c8092c2"
+    },
+    {
+      "path": "products/jeil-jic-380-x-ht.json",
+      "bytes": 7607,
+      "sha256": "05158c12af683633a1f79d84eea59f869d230d25e606890d0ca3ad504934caf7"
+    },
+    {
+      "path": "products/jeil-jic-380-x-htg.json",
+      "bytes": 7245,
+      "sha256": "6b61b5153f0c5abd675032cc2499fe6909da3afcf6539e7d7aeca058460665ca"
+    },
+    {
+      "path": "products/jeil-jic-380-x-multi-filler.json",
+      "bytes": 7742,
+      "sha256": "e6adfd2ce1c13b2a7483df7ee2e9d5a5136df12eae8d7f91d802dad7e0f18eb3"
+    },
+    {
+      "path": "products/jeil-jic-380-x-r-ht.json",
+      "bytes": 7658,
+      "sha256": "37d3ce7960ce667cb1ee8a1fea979131a4cbec4ce732d9eaee847b5fcaefe01f"
+    },
+    {
+      "path": "products/jeil-jic-380-x-r-htg.json",
+      "bytes": 7296,
+      "sha256": "b69d2c38dba2d3b241da8c2d50efaa76478b5d532486345d22c8afdd1f1a50d3"
+    },
+    {
+      "path": "products/jeil-jic-380-x-r-multi-filler.json",
+      "bytes": 7793,
+      "sha256": "3551a5f0c5e595fa28666b518fef8268438fba9586bd9216e8eb69ca4aab79db"
+    },
+    {
+      "path": "products/jeil-jic-3800.json",
+      "bytes": 9031,
+      "sha256": "437a134deb5f8b79ebcdb42b3995b1190b088bc90f81fcae9b7d714a465b3356"
+    },
+    {
+      "path": "products/jeil-jic-3804-na.json",
+      "bytes": 9409,
+      "sha256": "38ef43817d5314032ec1010fd65c29d54a43ec6fcbdbe02efcef5dfd48f9ea91"
+    },
+    {
+      "path": "products/jeil-jic-3804-r-na.json",
+      "bytes": 9460,
+      "sha256": "21c3c09cacaf5104c7427f13f3692259ccee2d23b3a44ab63d334d228e2ccbfa"
+    },
+    {
+      "path": "products/jeil-jic-3804-r-sf.json",
+      "bytes": 9385,
+      "sha256": "171cbfac21536e3998799b00d2c03d315094143621d069d20bd2219cbfe7c7ae"
+    },
+    {
+      "path": "products/jeil-jic-3804-r-tf.json",
+      "bytes": 9379,
+      "sha256": "b8e96c659fa47074e8aef099d8bdbfbd5cb8d768c898b533c1fdbda5d266f915"
+    },
+    {
+      "path": "products/jeil-jic-3804-sf.json",
+      "bytes": 9334,
+      "sha256": "b2b33046395a8e1b363248bf4d81b0b6619affb7b31386a25f9a17e35b6baf20"
+    },
+    {
+      "path": "products/jeil-jic-3804-tf.json",
+      "bytes": 9328,
+      "sha256": "56b76dd45b6a98bf14c36c61ad5c0d9a6cf2fbd3105eb98f327d74d10b9de379"
+    },
+    {
+      "path": "products/jeil-jic-3806-na.json",
+      "bytes": 9409,
+      "sha256": "611dbeb4d040320448813e2a3696c89a92bc1ce6a027d849cbc7385b6df62118"
+    },
+    {
+      "path": "products/jeil-jic-3806-r-na.json",
+      "bytes": 9460,
+      "sha256": "3dfb22117f6e7f69ee930af46cdc2c2999e46b639a552a0df15c225822d3ac38"
+    },
+    {
+      "path": "products/jeil-jic-3806-r-sf.json",
+      "bytes": 9385,
+      "sha256": "cf26a8733f6a7472c739da7e4853df4f92ed66c0fbb177810c2159b17ef12e6d"
+    },
+    {
+      "path": "products/jeil-jic-3806-r-tf.json",
+      "bytes": 9379,
+      "sha256": "a69a755c529120535ce52dba81945aad49d53e4810d308814f7ba220d79d3905"
+    },
+    {
+      "path": "products/jeil-jic-3806-sf.json",
+      "bytes": 9334,
+      "sha256": "f63106aa11789a1f0a787e045c728ff6f63085e7c2885686c913ec6251ad692f"
+    },
+    {
+      "path": "products/jeil-jic-3806-tf.json",
+      "bytes": 9328,
+      "sha256": "c3528b77e2d548232893130244570860c5d57b1094052c9da53a7beef37d5c2f"
+    },
+    {
+      "path": "products/jeil-jic-3808-na.json",
+      "bytes": 9420,
+      "sha256": "0e3fa55dbdd803951f0968b48528f59c8f59d534777796b01402f5f941671848"
+    },
+    {
+      "path": "products/jeil-jic-3808-r-na.json",
+      "bytes": 9471,
+      "sha256": "7929718d969d035534001da8b1fddc5afd5d3f9aae31b2e504890260f9ff1e43"
+    },
+    {
+      "path": "products/jeil-jic-3808-r-sf.json",
+      "bytes": 9396,
+      "sha256": "0de414b2113cb56018abd7fc6dbd7df65faafb66d9ecb8b2feec9e733dba8073"
+    },
+    {
+      "path": "products/jeil-jic-3808-r-tf.json",
+      "bytes": 9390,
+      "sha256": "adc42d9df5195c3f122ea17295c0a496a9da9a99ffc9231d3a75ad393b61d6c9"
+    },
+    {
+      "path": "products/jeil-jic-3808-sf.json",
+      "bytes": 9345,
+      "sha256": "8e34c5b86a9cd3fc051de391f3d17c8865885aa6a99e1c2cafa2a5cdef344f4a"
+    },
+    {
+      "path": "products/jeil-jic-3808-tf.json",
+      "bytes": 9339,
+      "sha256": "377263f95617d8cb3fbe6bc59a14d1ff23eb5afb75debd5d058f4a7b1d61f70c"
+    },
+    {
+      "path": "products/jeil-jic-383-x-ht.json",
+      "bytes": 7607,
+      "sha256": "42804137c136162736aff292c2ddb86753ef6808f9993fed66c20260f90d4ae8"
+    },
+    {
+      "path": "products/jeil-jic-383-x-htg.json",
+      "bytes": 7245,
+      "sha256": "d5bec2f9bc9c5eb0579081814845c554ae15e2ace62564864e5cc8fedd722206"
+    },
+    {
+      "path": "products/jeil-jic-383-x-multi-filler.json",
+      "bytes": 7742,
+      "sha256": "af6b438955270fec5305e65af7cd3ee46c76a99ab7aaa8c9714dfe18c5fca6d9"
+    },
+    {
+      "path": "products/jeil-jic-383-x-r-ht.json",
+      "bytes": 7665,
+      "sha256": "3423b0ef6f809eea7ec7462e8ebbc14f439eb5e1d1233619cbadd27559d4266b"
+    },
+    {
+      "path": "products/jeil-jic-383-x-r-htg.json",
+      "bytes": 7303,
+      "sha256": "e717665d2c83d47d0c44c0b28137e7e5a0c272a79aa5beb228f3540f37481bcb"
+    },
+    {
+      "path": "products/jeil-jic-383-x-r-multi-filler.json",
+      "bytes": 7800,
+      "sha256": "fa0a7eb06baa3e6be4498dc63bd1a6635a40dd1b0e3181392468c1649cb96deb"
+    },
+    {
+      "path": "products/jeil-jic-3834-na.json",
+      "bytes": 9409,
+      "sha256": "fb536bc0ec688b5c2ededb3810000d6c94dd558f29ea0bac91d3faeca040d6ed"
+    },
+    {
+      "path": "products/jeil-jic-3834-r-na.json",
+      "bytes": 9467,
+      "sha256": "375c5c14a545d1fa009580730fabc3e9ee58ef07003befd3d4e1cb97ddee797d"
+    },
+    {
+      "path": "products/jeil-jic-3834-r-sf.json",
+      "bytes": 9392,
+      "sha256": "5c065d159ce58d2cc967d8475c0d61e0cc4b8a9f4bfca2306de939902d4fdb2d"
+    },
+    {
+      "path": "products/jeil-jic-3834-r-tf.json",
+      "bytes": 9386,
+      "sha256": "b6cdd7eeb5756d8f5e779d84b015114fa76558cf1c3545b8416ec5f59721b5b6"
+    },
+    {
+      "path": "products/jeil-jic-3834-sf.json",
+      "bytes": 9334,
+      "sha256": "d0010fe6d7ca75437a30537561ce7e6de081fb2ae29ad18c4f2859cb1f02d8d8"
+    },
+    {
+      "path": "products/jeil-jic-3834-tf.json",
+      "bytes": 9328,
+      "sha256": "fe9c69283b33690266c301f429ed36c23c33472a3a46765b874c333d7ae0c38e"
+    },
+    {
+      "path": "products/jeil-jic-3836-na.json",
+      "bytes": 9409,
+      "sha256": "b1fa0797d9b6b6be64864462d9fee8df33d5fce787a922449d04a8791ccbd45a"
+    },
+    {
+      "path": "products/jeil-jic-3836-r-na.json",
+      "bytes": 9467,
+      "sha256": "ff800713e7f8f4358f64a9cb8cc282f5bd3a27af3a0725a4695f1dc2cdb0718a"
+    },
+    {
+      "path": "products/jeil-jic-3836-r-sf.json",
+      "bytes": 9392,
+      "sha256": "c15fdc6874d52f3371531eab46169a81c44f18611531ad1210c616ae28d4d87f"
+    },
+    {
+      "path": "products/jeil-jic-3836-r-tf.json",
+      "bytes": 9386,
+      "sha256": "d0da5fbb7d365c4c73162adf5ef56489eb8e0773c2be37b04ef2e7ce83814f66"
+    },
+    {
+      "path": "products/jeil-jic-3836-sf.json",
+      "bytes": 9334,
+      "sha256": "55b222a3067dc8d16207af9b0a2080a496f7631b31a4bf50abb3af0b7c5549a6"
+    },
+    {
+      "path": "products/jeil-jic-3836-tf.json",
+      "bytes": 9328,
+      "sha256": "d054760274aff3f5abf4fe6b33fa9c614b236675d12bc43222cc6907294951a5"
+    },
+    {
+      "path": "products/jeil-jic-3838-na.json",
+      "bytes": 9420,
+      "sha256": "6e28106c9e036c25d62c551c078d89f839b007e87e6ba2d592a37a41fb617c1b"
+    },
+    {
+      "path": "products/jeil-jic-3838-r-na.json",
+      "bytes": 9478,
+      "sha256": "cde46d98611c9be1ade7aa7956a87516251dad49eb0965a772c03193995694bb"
+    },
+    {
+      "path": "products/jeil-jic-3838-r-sf.json",
+      "bytes": 9403,
+      "sha256": "73be21b03fed2a5a7071f0f165ad22acadaf86d10b40038337b69ed78d92b82e"
+    },
+    {
+      "path": "products/jeil-jic-3838-r-tf.json",
+      "bytes": 9397,
+      "sha256": "8ad6ed2ab3f6918408f3f0b87b5c3b90e1b5e3c93384b68edb948300f0e5bd07"
+    },
+    {
+      "path": "products/jeil-jic-3838-sf.json",
+      "bytes": 9345,
+      "sha256": "38b4d1242f66aa6af4c000df5520547797d6a001340612b99747debf0fc8b239"
+    },
+    {
+      "path": "products/jeil-jic-3838-tf.json",
+      "bytes": 9339,
+      "sha256": "d71babbc15c4bb6a9d2e33cae4913ec33eec9169e96836081097f81dfb5c9760"
+    },
+    {
+      "path": "products/jeil-jic-3840-ce-sf.json",
+      "bytes": 10796,
+      "sha256": "796a76ec68f0ef1f559fd30349470460d02f31780ee6c827cbaec03effad4dd5"
+    },
+    {
+      "path": "products/jeil-jic-3840-ce.json",
+      "bytes": 9936,
+      "sha256": "327e276b2784c30beff51437f5661bcefdc7a52ea8f320950a6e8a2fc2e089d6"
+    },
+    {
+      "path": "products/jeil-jic-3840-na-sf.json",
+      "bytes": 10801,
+      "sha256": "64d986641b78daa5be673006ce3abd70221d03db715585415621a492f8ae5f27"
+    },
+    {
+      "path": "products/jeil-jic-3840-na.json",
+      "bytes": 9254,
+      "sha256": "15a13996e01ba9db7bb7bf1f24593c2185982cdaf64e1fcee973559899b11555"
+    },
+    {
+      "path": "products/jeil-jic-3840-sf-sf.json",
+      "bytes": 10800,
+      "sha256": "ee81e7f082709b27920d4350fbb3189486e0baeb9ec0ce25b7a7535f2ac83620"
+    },
+    {
+      "path": "products/jeil-jic-3840-sf.json",
+      "bytes": 9818,
+      "sha256": "a6b37ad3cd3b63cac51d2b6ec93fc7ce1dd9d278abdeaec2cd7de6424b9dd117"
+    },
+    {
+      "path": "products/jeil-jic-3841-ce-sf.json",
+      "bytes": 10796,
+      "sha256": "2ddd807aeb23f0ad5a4a6aafb828abab59cca3fcebfd8d619f9b528aabc3f67d"
+    },
+    {
+      "path": "products/jeil-jic-3841-ce.json",
+      "bytes": 9966,
+      "sha256": "1c8bad3300f6c5d1df3f93f68065c6e4fa239ee1d106ce1205b8ed431308fb24"
+    },
+    {
+      "path": "products/jeil-jic-3841-na-sf.json",
+      "bytes": 10801,
+      "sha256": "170307a771f4a832cdd493ced3422284b83794e7a23e3c42fc5121b561435d3e"
+    },
+    {
+      "path": "products/jeil-jic-3841-na.json",
+      "bytes": 9284,
+      "sha256": "f9d9c262aa2d922b593a98fd0d97158a8ba333f0027b57ca30b43eda9aea9601"
+    },
+    {
+      "path": "products/jeil-jic-3841-sf-sf.json",
+      "bytes": 10800,
+      "sha256": "04cd8d5ccb4df7e30ca0aa7b937fad0b288ac3ad881b0fe5b476ac72bbe02667"
+    },
+    {
+      "path": "products/jeil-jic-3841-sf.json",
+      "bytes": 9848,
+      "sha256": "9d5eb11ccee8f2ceb1ad774708593ff0bd633ad3cfd31cf8e95335266551fcf8"
+    },
+    {
+      "path": "products/jeil-jic-3841-tf-sf.json",
+      "bytes": 11096,
+      "sha256": "b0d06fb8cec55e921d27e30b04eb7dadc8af5d599a855f0b170a098c301f9c8f"
+    },
+    {
+      "path": "products/jeil-jic-3841-tf.json",
+      "bytes": 9156,
+      "sha256": "ab5d1784b4e3001bcb7d69a5051d0234b599382b3d49c94b5599765fc3dc8beb"
+    },
+    {
+      "path": "products/jeil-jic-3842-ce.json",
+      "bytes": 10234,
+      "sha256": "1f4f005aac2dbb5be28b957d3f80f22764ce0574faf7c895454414f9efbf5718"
+    },
+    {
+      "path": "products/jeil-jic-3842-na.json",
+      "bytes": 9555,
+      "sha256": "d462e846d06a50d5718230558947db3eb979e6b1ecc364fd35f1c993695164da"
+    },
+    {
+      "path": "products/jeil-jic-3842-sf.json",
+      "bytes": 10119,
+      "sha256": "e29f67f760188f9f3e568915e9980b1f93b236d27d8cb7aa4dd5dd12226cdc18"
+    },
+    {
+      "path": "products/jeil-jic-3842-tf.json",
+      "bytes": 9424,
+      "sha256": "7671a52719b0d5b57d46d76e586f735ff6d078e02110cddb71954e419454755e"
+    },
+    {
+      "path": "products/jeil-jic-3843-ce.json",
+      "bytes": 10240,
+      "sha256": "b17e3e5a11671cae973f37a4d4814a4b199a0773c9401578a26410f51636a324"
+    },
+    {
+      "path": "products/jeil-jic-3843-na.json",
+      "bytes": 9561,
+      "sha256": "5fc3b1cb8600d9dae76812c7188b5a5e1f5466eeb7e0308463ec97f4d6f579da"
+    },
+    {
+      "path": "products/jeil-jic-3843-sf.json",
+      "bytes": 10125,
+      "sha256": "52efeaf883325a80f93cbcd7d0a69d465455c6b2c0748aea29df3aff2a090830"
+    },
+    {
+      "path": "products/jeil-jic-3843-tf.json",
+      "bytes": 9430,
+      "sha256": "f024d73b4866548be57a556e0003289631dd1c453d8b68398a8f4e20ab5a74bc"
+    },
+    {
+      "path": "products/jeil-jic-3850-b.json",
+      "bytes": 3513,
+      "sha256": "5bfa5d36814781688af82f3f44bb55e385fac02e80981d614c3ee21be0f09124"
+    },
+    {
+      "path": "products/jeil-jic-3850-bx.json",
+      "bytes": 5805,
+      "sha256": "fb3aa3903e226e971b7d3646ee049613188e53711bcd631472ecfd464e1394bf"
+    },
+    {
+      "path": "products/jeil-jic-3850-c.json",
+      "bytes": 6584,
+      "sha256": "631edd165133cdc791c335afc0bd3b86bc9557b98559374ca8914646b5083e74"
+    },
+    {
+      "path": "products/jeil-jic-3850-cor-sf.json",
+      "bytes": 3598,
+      "sha256": "e024be88c9be04be6e22d51d6454ea914826e463e35abe662f93edb3d98028eb"
+    },
+    {
+      "path": "products/jeil-jic-3850-d.json",
+      "bytes": 3505,
+      "sha256": "53fd0e8901620d02e51dab5e10c477cb7a12fe99356a7006429e05eea1462029"
+    },
+    {
+      "path": "products/jeil-jic-3850-dc.json",
+      "bytes": 3524,
+      "sha256": "94a9eda54348914dcc8eac5a9f399e19479487823db77d1056e5afa49bf55d6f"
+    },
+    {
+      "path": "products/jeil-jic-3850-l.json",
+      "bytes": 3923,
+      "sha256": "d02c39a422c3bc0eced2d64e7f21c391f6f025151856605520267822549b40c1"
+    },
+    {
+      "path": "products/jeil-jic-3850-p.json",
+      "bytes": 3527,
+      "sha256": "18d1f069b2b44d375ca3067f48581bca77a3271ebe2e85bc7a4275692cdaf4ae"
+    },
+    {
+      "path": "products/jeil-jic-3850-rx.json",
+      "bytes": 5302,
+      "sha256": "2ff5068dfcdfeede8e9e1cba6137e21bc2742fa604bf5fa05d6e63700ad5860c"
+    },
+    {
+      "path": "products/jeil-jic-3850-se.json",
+      "bytes": 7728,
+      "sha256": "ea269e1efc716a6f4951d1a2c344fe6c68313fd5d37f345eea1bb23cc193451d"
+    },
+    {
+      "path": "products/jeil-jic-3850-seb.json",
+      "bytes": 6794,
+      "sha256": "fef2c6faef1b756bd1f935a4d8d8e419cf302ea3cd0e27d891a1b2506f1bc774"
+    },
+    {
+      "path": "products/jeil-jic-3850-sec.json",
+      "bytes": 6770,
+      "sha256": "0628c7d8edb174d2694b9218449090f3c391d59461acc6d49f8ce2d278d4a281"
+    },
+    {
+      "path": "products/jeil-jic-3850-v.json",
+      "bytes": 6574,
+      "sha256": "e290ddbb572d8f5b8e607ea49bcc6d54820c2c856c69e6d9f7b80f7a853becb6"
+    },
+    {
+      "path": "products/jeil-jic-3850-wr.json",
+      "bytes": 4580,
+      "sha256": "8a66eb76b513f968a2e90be16d1403ef136495b676a365a896fd33c3d9da811d"
+    },
+    {
+      "path": "products/jeil-jic-3860-ce.json",
+      "bytes": 9958,
+      "sha256": "08109d1422a23c58363abf95bd56db5960fb4616cb246cd703d73b0aa2fd975c"
+    },
+    {
+      "path": "products/jeil-jic-3860-na.json",
+      "bytes": 9276,
+      "sha256": "66a13c2591f072bf1a4ab36e848107531f3ad3387acf8961e9b80f43d060d6ec"
+    },
+    {
+      "path": "products/jeil-jic-3860-sf.json",
+      "bytes": 9840,
+      "sha256": "abe4e03aca717ceffe239a26a0a1d5f7c7e8bb15d64c95fbe028b5f1cb753974"
+    },
+    {
+      "path": "products/jeil-jic-4101-voc.json",
+      "bytes": 7738,
+      "sha256": "c5bb344eebcc4c4ba6610bd5cd5ecb27b1e92f71af44c1fc08f59cabe6d638ad"
+    },
+    {
+      "path": "products/jeil-jic-4101.json",
+      "bytes": 8442,
+      "sha256": "26c9c10ac832848acf9c6184b1e1b6572e74031b9cf16f0eb98d51e2fc757c29"
+    },
+    {
+      "path": "products/jeil-jic-4201-b.json",
+      "bytes": 12180,
+      "sha256": "3ff6bafac0e77a4d89f10b894523f4396de2d1359e3582d6b67f2b84c6efa920"
+    },
+    {
+      "path": "products/jeil-jic-4201-ht.json",
+      "bytes": 9259,
+      "sha256": "1ab5c7da6e9d7e96abe74f2243d315b3d2b932fd8ecad308ea6fee324ecbd65e"
+    },
+    {
+      "path": "products/jeil-jic-4201-p.json",
+      "bytes": 12177,
+      "sha256": "698f1c39d677c07b81cffc93b43f3bd8a6d11c37fe5e414c89e7f96f1183616c"
+    },
+    {
+      "path": "products/jeil-jic-4201-w.json",
+      "bytes": 12182,
+      "sha256": "391ff5a84da6ab57df031f9930b2b4d818f741fe078ba2c219d7b840f7b05234"
+    },
+    {
+      "path": "products/jeil-jic-4201.json",
+      "bytes": 12194,
+      "sha256": "74c8eb230b7ff80d91801eee1ce29626c00d57fe71182ff0b154848360c9ce06"
+    },
+    {
+      "path": "products/jeil-jic-4204.json",
+      "bytes": 5600,
+      "sha256": "72058b18c4246cebb907df946f4d974f63b935b17977fcabdde415d719e0b962"
+    },
+    {
+      "path": "products/jeil-jic-4205.json",
+      "bytes": 5606,
+      "sha256": "7e40f8510e1fabb6489c7407d52ca6bfdf71431b9107be62ce35930cc57d197e"
+    },
+    {
+      "path": "products/jeil-jic-6000.json",
+      "bytes": 18616,
+      "sha256": "cb032bb31650e050fcc327c07512913ee76b8d36d717bbd167383cf584217ac5"
+    },
+    {
+      "path": "products/jeil-jic-6000w.json",
+      "bytes": 14356,
+      "sha256": "e6c77c15e6eb125729710e54cef54dce21fe12e26d217499cd33207e602af9be"
+    },
+    {
+      "path": "products/jeil-jic-6010.json",
+      "bytes": 18598,
+      "sha256": "8d0979968630179db2b98c827646f6c3e51a4061dc70fc63eef8174f54c4b15a"
+    },
+    {
+      "path": "products/jeil-jic-6030.json",
+      "bytes": 19275,
+      "sha256": "21f94129d6b1b25a979ebf14fea7f2aded3c2855447e2dc196ae7353bb4639f2"
+    },
+    {
+      "path": "products/jeil-jic-6066.json",
+      "bytes": 4056,
+      "sha256": "819fef038eb54ce191247dde027f61ef25293c32615f26ed25d46ea640450651"
+    },
+    {
+      "path": "products/jeil-jic-6100.json",
+      "bytes": 18653,
+      "sha256": "cd930fe4e80384fb50b1a81b42d86300c62fc8c2362c56792898a32c8d1618c2"
+    },
+    {
+      "path": "products/jeil-jic-6200.json",
+      "bytes": 18639,
+      "sha256": "bf94e6d2456d9b92bf07b6e051b88f011d7ea1802e5b92c9feb993698ab00fac"
+    },
+    {
+      "path": "products/jeil-jic-6210.json",
+      "bytes": 17686,
+      "sha256": "74a18f19fef74de82bcf2c8ff2a3befd1a8102a2c785026f7b5ee54bb5fcebb6"
+    },
+    {
+      "path": "products/jeil-jic-6215.json",
+      "bytes": 17661,
+      "sha256": "96a8be9c67e9d0d343f7170cdbf85c5e12a617653bc78aff26e742c4d9fcb123"
+    },
+    {
+      "path": "products/jeil-jic-6330.json",
+      "bytes": 17653,
+      "sha256": "6e393dfccc78ebe733a84ba80d22ef5e9f3bcd7c4548582c26cde606a69a2f5e"
+    },
+    {
+      "path": "products/jeil-jic-6400.json",
+      "bytes": 18632,
+      "sha256": "467263c3b31d13456194d973fb0fab47c79a85b13875a6c01dec9013b40a7048"
+    },
+    {
+      "path": "products/jeil-jic-6400w.json",
+      "bytes": 18311,
+      "sha256": "22436d784d1f5c0bd0214805ea0ff45f58edef7011f3ea5dbd01784bb0927445"
+    },
+    {
+      "path": "products/jeil-jic-6700.json",
+      "bytes": 17682,
+      "sha256": "ed1692419849f3f4650729bdb9ef064e4475655d6da2950125f1e483baa28bc8"
+    },
+    {
+      "path": "products/jeil-jic-7000.json",
+      "bytes": 3766,
+      "sha256": "6aa328c699241cef9a7a27c55acaeaedeed344ae019b9997df357d94f04d09f6"
+    },
+    {
+      "path": "products/jeil-jic-7200.json",
+      "bytes": 3802,
+      "sha256": "5a7e8c53dc1c79f17341dff95f2188728fa805f91b5a500f52c28718c8baa655"
+    },
+    {
+      "path": "products/jeil-jic-7300.json",
+      "bytes": 3773,
+      "sha256": "109a4a05cd2f1eaf3f7b3344d7dfe7294c071ee8a992cff6d526e68ccf10b598"
+    },
+    {
+      "path": "products/jeil-jic-7400.json",
+      "bytes": 3809,
+      "sha256": "e060a0393ee1269267f02a0a8a283df88484eb5debe18b100410035568fa1f3c"
+    },
+    {
+      "path": "products/jeil-jic-7500.json",
+      "bytes": 3770,
+      "sha256": "360fea91e2f7af628c15d32c23cfda2a8bbfc7abfc99c605aa00ddfd48677d00"
+    },
+    {
+      "path": "products/jeil-jic-7600.json",
+      "bytes": 3806,
+      "sha256": "ac255b6396d026f8497ad9f3d0709818b12c1eabca4ffa2126e24bdfb1c1b989"
+    },
+    {
+      "path": "products/jeil-jic-7700-f.json",
+      "bytes": 4766,
+      "sha256": "6bc4289744b004a4d57d16b8809d804edf34d4ae0f450f96596762ce368953c6"
+    },
+    {
+      "path": "products/jeil-jic-7700-r.json",
+      "bytes": 4770,
+      "sha256": "ba53d249b54296cf9ee7c3dc517cb8a93899495c151a731b3085331a14d1e315"
+    },
+    {
+      "path": "products/jeil-jic-7700-rj.json",
+      "bytes": 4761,
+      "sha256": "54ce3e1fb3266176944cc70ad5641d9f688efd68e63a71415785accc6680fd1b"
+    },
+    {
+      "path": "products/jeil-jic-8305.json",
+      "bytes": 9354,
+      "sha256": "98a2483c8977d70f52b4cc3e2dac0e722a67dc94f9cb3543d6e4052a180fb41b"
+    },
+    {
+      "path": "products/jeil-jic-8305g.json",
+      "bytes": 9621,
+      "sha256": "ac363c94dc5c78296fffc9ec513eef2f176b4059a344e13883c697e614624b36"
+    },
+    {
+      "path": "products/jeil-jic-8310.json",
+      "bytes": 7733,
+      "sha256": "846a3d797dd35358bcd03453e0cc5b47cce9810e5ba88b30b73021665f8e5cfa"
+    },
+    {
+      "path": "products/jeil-jic-8312.json",
+      "bytes": 10146,
+      "sha256": "f039269979e5d458e8d73c3a40f4ba8dedcf8df3c2b7263241f26678d3575c54"
+    },
+    {
+      "path": "products/jeil-jic-8313.json",
+      "bytes": 7653,
+      "sha256": "66a2bb38b0f04a9ee8c8344097b6c32873b81d166f72f18ce64c2d0232946e3f"
+    },
+    {
+      "path": "products/jeil-jic-9000.json",
+      "bytes": 9686,
+      "sha256": "eb8b678cb886d7fe11b2b68c749a0e6e348d6232e3b82b24ceaa56913e4deb44"
+    },
+    {
+      "path": "products/jeil-jic-9001.json",
+      "bytes": 9690,
+      "sha256": "506fe5f8595caed4e9be1101ae878b300818cf3effb50723737f34de486af894"
+    },
+    {
+      "path": "products/jeil-jic-9010-epdm.json",
+      "bytes": 4146,
+      "sha256": "df176e9b889ba1723cadfb50f6fa99f0dfb7f6a1b87d009c4faa08a42e01b72d"
+    },
+    {
+      "path": "products/jeil-jic-9020-cp.json",
+      "bytes": 5304,
+      "sha256": "c6f9d7b31087f2f5102e7f9f4d3fc1bb9b291ef18e900add10848f4c500e85d6"
+    },
+    {
+      "path": "products/jeil-jic-9210-er.json",
+      "bytes": 5583,
+      "sha256": "5cd38b9bac4b24dd2dd02a7d1361ed7ef3df168a29b0954fd8afd4b346a01dcc"
+    },
+    {
+      "path": "products/jeil-jic-9220-pr.json",
+      "bytes": 5584,
+      "sha256": "a1c4084240e9d44c633ccfd0fd47324d881131eb083019a0c341c3d222d187b9"
+    },
+    {
+      "path": "products/jeil-jic-9230-es.json",
+      "bytes": 5400,
+      "sha256": "af327b1146a353f15d6896f801dce52d1300038b2fe0cf7e1b49e049ae379714"
+    },
+    {
+      "path": "products/jeil-jic-9310-os.json",
+      "bytes": 4658,
+      "sha256": "bfd9df97b2a518ff485cd57d3563b95df54781c51490f69aa6744b4c2003d79f"
+    },
+    {
+      "path": "products/jeil-jic-9320-os.json",
+      "bytes": 5371,
+      "sha256": "c8f44d2b4805b80a0d5c3b490cc3749b78e66a90c965899597b930198363fa16"
+    },
+    {
+      "path": "PROMPT_ANTIGRAVITY.md",
+      "bytes": 5684,
+      "sha256": "8bdda443e139e1c1ee84321bb0873115e4459c96611046e6617784b47a2007dd"
+    },
+    {
+      "path": "rubber-properties-compatibility.json",
+      "bytes": 13962,
+      "sha256": "de2099a3c3b079a7f9c770cf42a0ef77d36a5dc691519d429e9137dba1702e66"
+    },
+    {
+      "path": "source/JEIL-JES-SEAL.pdf",
+      "bytes": 11474465,
+      "sha256": "a75354484b14939c3b7a15c64ec28dc63273740e2fd3f66104e162d7c64255cc"
+    },
+    {
+      "path": "source-pages/page-001.md",
+      "bytes": 2262,
+      "sha256": "293fbb3444ddc8f73023b20769f98ebdd7210d9ea343f5feb0ad8076b3186bdf"
+    },
+    {
+      "path": "source-pages/page-002.md",
+      "bytes": 3959,
+      "sha256": "6b7325eb5c202ca97adc734c2951b1bf80b9a188f056043e7c4fefffdb4d0dc9"
+    },
+    {
+      "path": "source-pages/page-003.md",
+      "bytes": 3071,
+      "sha256": "4c2cdd7fc167bbb34d0d833ed4d17720370b87e6a69a17e6507268ed2a6d7e5c"
+    },
+    {
+      "path": "source-pages/page-004.md",
+      "bytes": 3396,
+      "sha256": "8d5750f4ffa3b9535746a58fc34841127b146c48548408c8b1dc3c3136f2d0b0"
+    },
+    {
+      "path": "source-pages/page-005.md",
+      "bytes": 1169,
+      "sha256": "20043e3a0a90cf26ad364c0d798ad4b918774ffccfd2111eafa532fc599412a9"
+    },
+    {
+      "path": "source-pages/page-006.md",
+      "bytes": 405,
+      "sha256": "8f237a88c9cd399fd25e53b5d96b66b6326203af625da65b3d1f6450ac64b095"
+    },
+    {
+      "path": "source-pages/page-007.md",
+      "bytes": 2079,
+      "sha256": "993169a0bddd5d9a4c4710daac217b68f576fb137511c5cbb33fe8bcd3d1daa2"
+    },
+    {
+      "path": "source-pages/page-008.md",
+      "bytes": 1989,
+      "sha256": "4ad42c36adb4b01ba6d1771e00896b053f5c6555a5ee1ecb5740c11f32257f75"
+    },
+    {
+      "path": "source-pages/page-009.md",
+      "bytes": 2066,
+      "sha256": "9b0055db12e70f3a05df2eb93b02eaaea399c58e571c98e448db30e018653329"
+    },
+    {
+      "path": "source-pages/page-010.md",
+      "bytes": 2084,
+      "sha256": "636301df157771375e064be843ae78cdbb86b0a452326db00d4569fdc8e7f897"
+    },
+    {
+      "path": "source-pages/page-011.md",
+      "bytes": 2416,
+      "sha256": "f3595f1f4fa9ab39141327404c736b9a9e447758d3dcea2cf94b6223d8413e2e"
+    },
+    {
+      "path": "source-pages/page-012.md",
+      "bytes": 2197,
+      "sha256": "d3bb7b2e0b5221d98c12fd76aacb20526f4f5959dfdde1e7ecf7a0b2aa6f6f04"
+    },
+    {
+      "path": "source-pages/page-013.md",
+      "bytes": 2177,
+      "sha256": "36e4634e7be53190ad10789ec8e077b78d212c444bd05ce1c0f72a532a213e1a"
+    },
+    {
+      "path": "source-pages/page-014.md",
+      "bytes": 1464,
+      "sha256": "96a8f5be4e8a3d36683f747fb440aa9073fb13427df595f6304f5dbe7e6f177f"
+    },
+    {
+      "path": "source-pages/page-015.md",
+      "bytes": 2333,
+      "sha256": "9034e929dde62e1731c85c34a948c309768cd4cd13add743070bc595165c5dfa"
+    },
+    {
+      "path": "source-pages/page-016.md",
+      "bytes": 2021,
+      "sha256": "15f6742d08ee7603f71d193ec0bb8aafa8f990d979a96606dc2b87b40a3564d6"
+    },
+    {
+      "path": "source-pages/page-017.md",
+      "bytes": 1542,
+      "sha256": "c0c80da0fc8834b9b1676e6ace3516a8425ad27378fbb8cd514e2c48ebc1a892"
+    },
+    {
+      "path": "source-pages/page-018.md",
+      "bytes": 2489,
+      "sha256": "d4480074739b28f3db7e18767b12cf457b6cb7da1b61290eeb6841d1cdf0408b"
+    },
+    {
+      "path": "source-pages/page-019.md",
+      "bytes": 1899,
+      "sha256": "8be5d055da81cc39c639165ad2a3f42e13c9a6161acb50cce3f6047fe4b99f1e"
+    },
+    {
+      "path": "source-pages/page-020.md",
+      "bytes": 1469,
+      "sha256": "e6bbee0e1b3ae5c09a53b85c5e237d67e7b8ec59a0992ddce7bdfe5281268587"
+    },
+    {
+      "path": "source-pages/page-021.md",
+      "bytes": 1493,
+      "sha256": "be116c94c728af6bed7831bbeb663ba2ff0c4f1dd70f4b984f9ad02914fe0a42"
+    },
+    {
+      "path": "source-pages/page-022.md",
+      "bytes": 1800,
+      "sha256": "ee9c5bef4d081d262faf1edb526f04d58adc72f5f13c44bb553e10c9a95b9f29"
+    },
+    {
+      "path": "source-pages/page-023.md",
+      "bytes": 2543,
+      "sha256": "b93015844162fb0ad523a9a8584933a4c519eb543444917ea76a3ef2bec0ab22"
+    },
+    {
+      "path": "source-pages/page-024.md",
+      "bytes": 4403,
+      "sha256": "b42da72ef9f3d7f502685a30bffe6493d2a6833cb66155bca9b9e174b9f7f3d6"
+    },
+    {
+      "path": "source-pages/page-025.md",
+      "bytes": 382,
+      "sha256": "6d1c9363cf38811220b83683284d9da038f95b7847af62d28f373d674faa9af9"
+    },
+    {
+      "path": "source-pages/page-026.md",
+      "bytes": 3194,
+      "sha256": "eb913abb2499193f9d49315d2cc14f6312a32000acc4af29bb700b622efe4736"
+    },
+    {
+      "path": "source-pages/page-027.md",
+      "bytes": 1710,
+      "sha256": "fd9d60edda6bf3c3e0ac959b4d335423d9891cc34eaa4f752819abfa8ed616d1"
+    },
+    {
+      "path": "source-pages/page-028.md",
+      "bytes": 2627,
+      "sha256": "f66fdfee7ca759d5a7133846b53af93f5decbc7d19f7b20eb92ff9d050f0b150"
+    },
+    {
+      "path": "source-pages/page-029.md",
+      "bytes": 3030,
+      "sha256": "8dcd8118d6e464e7f97219e031a1deeb71fd7ac3eec15052121cb5ce88d13399"
+    },
+    {
+      "path": "source-pages/page-030.md",
+      "bytes": 2470,
+      "sha256": "f41b9c118872fe7a6e2b8c9107827dff3e88683601105ed49646d7e269c18760"
+    },
+    {
+      "path": "source-pages/page-031.md",
+      "bytes": 2133,
+      "sha256": "dd6831d210fe8100571bd10d2f7d25b099330fc8b049afc11708d66a92f85cab"
+    },
+    {
+      "path": "source-pages/page-032.md",
+      "bytes": 2161,
+      "sha256": "87810a1bdfbd25e4997975d8ecdfa4f86614eb0d6d5a6db66df2937f8574f69b"
+    },
+    {
+      "path": "source-pages/page-033.md",
+      "bytes": 3222,
+      "sha256": "f6f3f7c11cd3e8773af16c2b88208e9ab348ab90d3730267504d8800d8a93a0c"
+    },
+    {
+      "path": "source-pages/page-034.md",
+      "bytes": 5577,
+      "sha256": "d0ec46796bbd592d4b34c43fee0b9dcca6f4218cee2eb23f3b1180feb4b1464c"
+    },
+    {
+      "path": "source-pages/page-035.md",
+      "bytes": 3291,
+      "sha256": "358b08a39d46166ca8e1c740a855c685b0c9c081ca546b777ab03683bceba63f"
+    },
+    {
+      "path": "source-pages/page-036.md",
+      "bytes": 5601,
+      "sha256": "ef4163c4c55c54263cd492d39362190a42dbea538bf029b73ee0a47df9c51fba"
+    },
+    {
+      "path": "source-pages/page-037.md",
+      "bytes": 3358,
+      "sha256": "b6d38c21c82f20744bf2c34303eaed00c363345b80d7549f11fe2f215d98df2f"
+    },
+    {
+      "path": "source-pages/page-038.md",
+      "bytes": 1848,
+      "sha256": "f6b920ee1725e37082f5fa81ed64d22da0dd04562925b90e2a5a8a1d8b168d29"
+    },
+    {
+      "path": "source-pages/page-039.md",
+      "bytes": 1781,
+      "sha256": "fab2685e299eca1dd2422cb036eb732fddb3a6df1eb3f226e6afb9e450e53cd5"
+    },
+    {
+      "path": "source-pages/page-040.md",
+      "bytes": 439,
+      "sha256": "79858a3491c4795c3f9f62e705054abaa1c8eafab6119e2b9c50644e179b2942"
+    },
+    {
+      "path": "source-pages/page-041.md",
+      "bytes": 1951,
+      "sha256": "d36b5668bc12da3bda188c32a7e6f6d8e19306945fc32b8ddc304f7adf9da475"
+    },
+    {
+      "path": "source-pages/page-042.md",
+      "bytes": 4468,
+      "sha256": "09129d4bfada96a3ebecfb74b9d93ea0086fa02f613887d4e553c8f4ced8130e"
+    },
+    {
+      "path": "source-pages/page-043.md",
+      "bytes": 1074,
+      "sha256": "d20728f57d9678377fa8a5ba1dce63234e68f4f8a2499b5b0e7cb83879e29f3a"
+    },
+    {
+      "path": "source-pages/page-044.md",
+      "bytes": 2226,
+      "sha256": "f6b7d7eb0a736b570ec4c12763aece05cbcbfa0927fa66ec29137d2ed57b6da2"
+    },
+    {
+      "path": "source-pages/page-045.md",
+      "bytes": 1679,
+      "sha256": "5dcc0b87385c55f40d37abfd1db151cc0dd643d1ca53c4cca66c4de06662c377"
+    },
+    {
+      "path": "source-pages/page-046.md",
+      "bytes": 3996,
+      "sha256": "277e91912a94aa022676f5fabef4f255494660136287f1c3fc658976db0b44ab"
+    },
+    {
+      "path": "source-pages/page-047.md",
+      "bytes": 3185,
+      "sha256": "653660955c8bf828c7826078589122d636331b20af2fb71fc264c0aeb8d2dfc1"
+    },
+    {
+      "path": "source-pages/page-048.md",
+      "bytes": 3113,
+      "sha256": "5044a6803bee846ba37c00222df3a931e9990682af5173511e7a888e2db58817"
+    },
+    {
+      "path": "source-pages/page-049.md",
+      "bytes": 2832,
+      "sha256": "0613865ff2ac1c2259d31d575186853311a75a755ed23f806717b8690feab917"
+    },
+    {
+      "path": "source-pages/page-050.md",
+      "bytes": 2734,
+      "sha256": "b4ec478f56aa3dfb943685bb8024f5c47cd81f5bef5177d3f20c51a87485caff"
+    },
+    {
+      "path": "source-pages/page-051.md",
+      "bytes": 2110,
+      "sha256": "89d2f7643012bd6b4c06a2d79ffb25377e3fa9e2799367043c00107b5581801a"
+    },
+    {
+      "path": "source-pages/page-052.md",
+      "bytes": 2691,
+      "sha256": "cbf5cfed9372a8d6426be7340b51e10af7eba250744db8adc75dc1f8dab8df9a"
+    },
+    {
+      "path": "source-pages/page-053.md",
+      "bytes": 1654,
+      "sha256": "39d473172cb54d142594400e7ffa2f07c97f817e29ec55d791f18a7e4a754b4c"
+    },
+    {
+      "path": "source-pages/page-054.md",
+      "bytes": 4970,
+      "sha256": "bff4e0ea0e9732200f72320d0b655e1cd0312732dd5270a308a693539de8cded"
+    },
+    {
+      "path": "source-pages/page-055.md",
+      "bytes": 2243,
+      "sha256": "a7a9d2b37dcf21e740840aba446f2550b057d9f5b8110077a303e805ca05040a"
+    },
+    {
+      "path": "source-pages/page-056.md",
+      "bytes": 1653,
+      "sha256": "74b9f592d13c95f14dd8fe8f1728f54a9996b91fb16f57e8ca50d15a623d246d"
+    },
+    {
+      "path": "source-pages/page-057.md",
+      "bytes": 2794,
+      "sha256": "e922ada74cf1116e5ced6a0192b796cbabaeec620b414626fa554b92c29ea954"
+    },
+    {
+      "path": "source-pages/page-058.md",
+      "bytes": 2288,
+      "sha256": "9e42ec214abbcff1c69508f4b3517a27694548f12d811d047a9a3d3db8730fca"
+    },
+    {
+      "path": "source-pages/page-059.md",
+      "bytes": 2297,
+      "sha256": "faf368b58974b612c6ee0efeeecc056c0359d52554b6bce6ec5f3a4c20c21364"
+    },
+    {
+      "path": "source-pages/page-060.md",
+      "bytes": 2626,
+      "sha256": "c2a1cf2d05c31804468e1f2706d7377244b62eea1a08ecca8e02e00c8bfe9036"
+    },
+    {
+      "path": "source-pages/page-061.md",
+      "bytes": 2496,
+      "sha256": "95c4528659d26c788145eade9109cf409ffaeb43ceb145d14f45954c45577979"
+    },
+    {
+      "path": "source-pages/page-062.md",
+      "bytes": 4079,
+      "sha256": "4a267f05db377330845c322be29674c328a53c38c3c90f16df75403164c142f4"
+    },
+    {
+      "path": "source-pages/page-063.md",
+      "bytes": 5396,
+      "sha256": "6dc673607280ccfc64ae518fd7173cdcda77749c61aa19a93dda39f3a84241b9"
+    },
+    {
+      "path": "source-pages/page-064.md",
+      "bytes": 3081,
+      "sha256": "0b3adc68dd5c4a81ecbce198010cd98e9a79c5342e3b363acf83a0637a69d485"
+    },
+    {
+      "path": "source-pages/page-065.md",
+      "bytes": 1959,
+      "sha256": "27f10b907a121b2f2b449990f72471508d2d4441e94db22d600a71730acc699c"
+    },
+    {
+      "path": "source-pages/page-066.md",
+      "bytes": 2833,
+      "sha256": "2dfce4524e2744a4403b19e9b15b0614923a16d4a9d67ef50e2d907c9f25f2c5"
+    },
+    {
+      "path": "source-pages/page-067.md",
+      "bytes": 2742,
+      "sha256": "303f4f3d2e99a3d51ad3d3bce4d61b0d470b2a186d358892317f8235d0961de6"
+    },
+    {
+      "path": "source-pages/page-068.md",
+      "bytes": 2253,
+      "sha256": "72a8f115f01eecc9b98fd1c6908598e540dc192391540bebea1266599a236902"
+    },
+    {
+      "path": "source-pages/page-069.md",
+      "bytes": 1931,
+      "sha256": "31f2cb36a93dc0268405c77edf4259be3f42391f14ef312dfa13044c081aaca6"
+    },
+    {
+      "path": "source-pages/page-070.md",
+      "bytes": 1948,
+      "sha256": "3818e5f6174cfbcd5a0019f571ce62fdf22fd6b8d141e70255323579014a87b6"
+    },
+    {
+      "path": "source-pages/page-071.md",
+      "bytes": 1835,
+      "sha256": "31b724bfb472fabc5cf520936e32ea2afd875697f8146ebb7f4c0ae30789487a"
+    },
+    {
+      "path": "source-pages/page-072.md",
+      "bytes": 1706,
+      "sha256": "04fb73c0802fa784d1b78f45b6ac0957da77d29c7d1f05fa573dc4c9ecae0ea6"
+    },
+    {
+      "path": "source-pages/page-073.md",
+      "bytes": 1597,
+      "sha256": "11f6ac32d80029406fb1caa3a0b099c36a80255d30411e1135dcd159b8bb997b"
+    },
+    {
+      "path": "source-pages.json",
+      "bytes": 194075,
+      "sha256": "dad38fd8da604bf96bcd17fdc1162d6888ef229f3e0c7bb16ae87cbae09e0207"
+    },
+    {
+      "path": "START_HERE.md",
+      "bytes": 2823,
+      "sha256": "971fd619571124758ef8b00729756b26630b2460aa9a406a9bf5e336cbca27ce"
+    },
+    {
+      "path": "tables.json",
+      "bytes": 250914,
+      "sha256": "6ac49d978bd83c29e78e80ac7bcef472559361526aee73e00bc5de6c766ef988"
+    },
+    {
+      "path": "validation-report.json",
+      "bytes": 8450,
+      "sha256": "878677d5d5d8b4e4a6c82123186f9f6c784bf0128d851bab897659f75643ea77"
+    }
+  ]
+}

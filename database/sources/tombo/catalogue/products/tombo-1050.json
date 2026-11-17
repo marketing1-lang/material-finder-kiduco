@@ -1,0 +1,197 @@
+{
+  "id": "tombo-1050",
+  "brand": "TOMBO",
+  "manufacturer": "NICHIAS Corporation",
+  "model_code": "1050",
+  "name_en": "Elastomer Cut Gasket",
+  "title": "TOMBO 1050 - Elastomer Cut Gasket",
+  "is_series": false,
+  "identity_basis": "product_number_index",
+  "aliases": [
+    "1050",
+    "TOMBO 1050",
+    "Elastomer Cut Gasket"
+  ],
+  "category": "elastomer_gasket",
+  "family": "Elastomer cut",
+  "product_type": "rubber_sheet_gasket",
+  "import_scope": "gasket_material",
+  "composition": "Cut elastomer sheet; material grade must be specified.",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "pressure_max_mpa": 1,
+    "pressure_max_bar": 10,
+    "basis": "independent_explicit_text_limits",
+    "simultaneous_tp_verified": false,
+    "conditional_limits": [],
+    "pressure_by_fluid": [],
+    "source_refs": [
+      {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 59,
+        "printed_page": 58,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-059.md",
+        "page_image": "assets/pages/page-059.jpg"
+      }
+    ]
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "test_results": [],
+    "notes": [],
+    "source_refs": []
+  },
+  "properties": [],
+  "design_criteria": [],
+  "dimensions": {
+    "options": [
+      {
+        "nominal_thickness_mm": [
+          1,
+          1.5,
+          2,
+          3,
+          5,
+          10
+        ],
+        "width_mm": 1000,
+        "max_od_mm": 1000
+      }
+    ],
+    "source_refs": [
+      {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 61,
+        "printed_page": 60,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-061.md",
+        "page_image": "assets/pages/page-061.jpg"
+      }
+    ]
+  },
+  "variants": [],
+  "related_product_ids": [],
+  "material_grade_ids": [
+    "tombo-cut-gasket-nbr",
+    "tombo-cut-gasket-cr",
+    "tombo-cut-gasket-ep",
+    "tombo-cut-gasket-iir",
+    "tombo-cut-gasket-si",
+    "tombo-cut-gasket-fa",
+    "tombo-cut-gasket-fs",
+    "tombo-cut-gasket-nr"
+  ],
+  "standards_claims": [],
+  "notes": [
+    "Temperature depends on specified elastomer; no family-wide temperature range."
+  ],
+  "source_pages_pdf": [
+    59,
+    61
+  ],
+  "source_refs": [
+    {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 59,
+      "printed_page": 58,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-059.md",
+      "page_image": "assets/pages/page-059.jpg"
+    },
+    {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 61,
+      "printed_page": 60,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-061.md",
+      "page_image": "assets/pages/page-061.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-059-table-01",
+    "pdf-061-table-01",
+    "pdf-061-table-02",
+    "pdf-061-table-03",
+    "pdf-061-table-04"
+  ],
+  "product_images": [
+    {
+      "image_id": "image-059-01",
+      "file": "assets/extracted/page-059-image-01.jpg",
+      "caption": "Elastomer cut gaskets",
+      "scope": "family_or_variant_representation",
+      "source_ref": {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 59,
+        "printed_page": 58,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-059.md",
+        "page_image": "assets/pages/page-059.jpg"
+      }
+    }
+  ],
+  "source_page_images": [
+    "assets/pages/page-059.jpg",
+    "assets/pages/page-061.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 7,
+      "printed_page": 6,
+      "section": "Product-number index",
+      "table_id": null,
+      "page_text": "source-pages/page-007.md",
+      "page_image": "assets/pages/page-007.jpg",
+      "column": "left",
+      "row_1_based": 1,
+      "raw_line": "1050 Elastomer Cut Gasket 58",
+      "crop_bbox_pdf_points": [
+        56,
+        153,
+        284,
+        786
+      ]
+    },
+    "fields": {
+      "composition": {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 59,
+        "printed_page": 58,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-059.md",
+        "page_image": "assets/pages/page-059.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "limits.temperature_min_c",
+      "limits.temperature_max_c"
+    ]
+  },
+  "engineering_review_required": true
+}

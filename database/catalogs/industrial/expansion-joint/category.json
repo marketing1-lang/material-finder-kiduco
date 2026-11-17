@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "expansion-joint",
+  "legacyId": "expansion_joint",
+  "groupId": "industrial",
+  "label": "Khớp nối giãn nở (Expansion Joint)",
+  "migrationStatus": "pending"
+}
+

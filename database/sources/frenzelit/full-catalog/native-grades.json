@@ -1,0 +1,355 @@
+{
+  "grades": {
+    "28": {
+      "id": 28,
+      "name": "novaone BLUE",
+      "description": [
+        "PFAS-free Gasket material based on high-performance synthetic fibers, functional fillers",
+        "and EPDM binder"
+      ],
+      "approvals_text": "EG 1935/2004, FDA",
+      "thickness_mm_source": "0.5;0.75;1.0;1.5;2.0;3.0",
+      "thickness_inch_source": "0.02\";1/32\";0.04\";1/16\";0.08\";1/8\"",
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaone#novaone-BLUE",
+      "url_de": "https://www.frenzelit.com/produkte/dichtungen/dichtungsmaterialien/novaone#novaone-BLUE",
+      "visible_in_standard_vietnam_water_selection": true
+    },
+    "22": {
+      "id": 22,
+      "name": "novapress 850",
+      "description": [
+        "Special compound with extreme high adaptability for extraordinary tightness",
+        "For the use in \"light\" flange constructions with low pressures involved"
+      ],
+      "approvals_text": "DNV GL, DVGW, EG 1935/2004, FDA, HTB DIN 30653, KTW BWGL P2, W270 DIN 16421, WRAS 85 °C, ZP5123",
+      "thickness_mm_source": "0.5;0.75;1.0;1.5;2.0;3.0",
+      "thickness_inch_source": "0.02\";1/32\";0.04\";1/16\";0.08\";1/8\"",
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novapress-gasket-materials#novapress-850",
+      "url_de": "https://www.frenzelit.com/produkte/dichtungen/dichtungsmaterialien/novapress-dichtungswerkstoffe#novapress-850",
+      "visible_in_standard_vietnam_water_selection": true
+    },
+    "26": {
+      "id": 26,
+      "name": "novapress 880",
+      "description": [
+        "Material on the basis of high-grade aramid fibres and filler combined with NBR",
+        "For increased demands on temperature, pressure and medium, extrem high adaptability"
+      ],
+      "approvals_text": "BAM, BS 7531 X, DNV GL, DVGW, EG 1935/2004, FDA, HTB DIN 30653, KTW BWGL P2, SVGW, W270 DIN 16421, WRAS 85 °C, ZP5123",
+      "thickness_mm_source": "0.3;0.5;0.75;1.0;1.5;2.0;3.0;4.0",
+      "thickness_inch_source": "0.012\";0.02\";1/32\";0.04\";1/16\";0.08\";1/8\";0.16\"",
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novapress-gasket-materials#novapress-880",
+      "url_de": "https://www.frenzelit.com/produkte/dichtungen/dichtungsmaterialien/novapress-dichtungswerkstoffe#novapress-880",
+      "visible_in_standard_vietnam_water_selection": true
+    },
+    "2": {
+      "id": 2,
+      "name": "novapress UNIVERSAL",
+      "description": [
+        "Material on the basis of high-grade aramid fibres and filler combined with NBR",
+        "For increased demands on temperature, pressure and medium"
+      ],
+      "approvals_text": "BAM, BS 7531 X, DNV GL, DVGW, EG 1935/2004, KTW BWGL P2, SVGW, W270 DIN 16421, WRAS 85°C, ZP5123",
+      "thickness_mm_source": "0.3;0.5;0.75;1.0;1.5;2.0;3.0;4.0",
+      "thickness_inch_source": "0.012\";0.02\";1/32\";0.04\";1/16\";0.08\";1/8\";0.16\"",
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novapress-gasket-materials#novapress-UNIVERSAL",
+      "url_de": "https://www.frenzelit.com/produkte/dichtungen/dichtungsmaterialien/novapress-dichtungswerkstoffe#novapress-UNIVERSAL",
+      "visible_in_standard_vietnam_water_selection": true
+    },
+    "1": {
+      "id": 1,
+      "name": "novapress BASIC",
+      "description": [
+        "Balanced raw material combination of aramid fibres, special filler and NBR binder",
+        "Wide application range in many areas with low temperature and pressure loads involved"
+      ],
+      "approvals_text": "BS 7531 Y, DNV GL, DVGW, EG 1935/2004, HTB DIN 30653, KTW BWGL P2 cold  P3 hot, SVGW,  W270 DIN 16421, WRAS 85°C,",
+      "thickness_mm_source": "0.3;0.5;0.75;1.0;1.5;2.0;3.0;4.0",
+      "thickness_inch_source": "0.012\";0.02\";1/32\";0.04\";1/16\";0.08\";1/8\";0.16\"",
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novapress-gasket-materials#novapress-BASIC",
+      "url_de": "https://www.frenzelit.com/produkte/dichtungen/dichtungsmaterialien/novapress-dichtungswerkstoffe#novapress-BASIC",
+      "visible_in_standard_vietnam_water_selection": true
+    },
+    "27": {
+      "id": 27,
+      "name": "novapress 260",
+      "description": [
+        "Asbestos-free raw material combination of high-quality Kevlar fibres bonded with NBR and optimized with special fillers",
+        "for a wide range of applications under low temperature and pressure conditions and uncritical media"
+      ],
+      "approvals_text": "BS 7531 Y, DNV GL, DVGW, W270 DIN 16421, WRAS 85°C",
+      "thickness_mm_source": "0.3;0.5;0.75;1.0;1.5;2.0;3.0;4,0",
+      "thickness_inch_source": "0.012\";0.02\";1/32\";0.04\";1/16\";0.08\";1/8\";0.16\"",
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novapress-gasket-materials#novapress-260",
+      "url_de": "https://www.frenzelit.com/produkte/dichtungen/dichtungsmaterialien/novapress-dichtungswerkstoffe#novapress-260",
+      "visible_in_standard_vietnam_water_selection": true
+    },
+    "4": {
+      "id": 4,
+      "name": "novapress MULTI II",
+      "description": [
+        "Patented material compound of graphite, high-grade aramid fibres and NBR binder",
+        "To be used in high temperatures"
+      ],
+      "approvals_text": "BAM, BS 7531 X, DNV GL, DVGW",
+      "thickness_mm_source": "0.3;0.5;0.75;1.0;1.5;2.0;3.0;4.0",
+      "thickness_inch_source": "0.012\";0.02\";1/32\";0.04\";1/16\";0.08\";1/8\";0.16\"",
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novapress-gasket-materials#novapress-MULTI-II",
+      "url_de": "https://www.frenzelit.com/produkte/dichtungen/dichtungsmaterialien/novapress-dichtungswerkstoffe#novapress-MULTI-II",
+      "visible_in_standard_vietnam_water_selection": true
+    },
+    "5": {
+      "id": 5,
+      "name": "novapress MULTI II EG",
+      "description": [
+        "Material compound based on graphite with a chrome-nickel-steel wire mesh insert",
+        "For increased mechanical and thermal loads"
+      ],
+      "approvals_text": "",
+      "thickness_mm_source": "1.0;1.5;2.0;3.0",
+      "thickness_inch_source": "0.04\";1/16\";0.08\";1/8\"",
+      "url": null,
+      "url_de": null,
+      "visible_in_standard_vietnam_water_selection": false
+    },
+    "3": {
+      "id": 3,
+      "name": "novapress FLEXIBLE/815",
+      "description": [
+        "Special compound with a high percentage of NBR for extraordinary tightness and oil resistance",
+        "For the use in \"light\" flange constructions with low pressures involved"
+      ],
+      "approvals_text": "DNV GL, DVGW, EG 1935/2004, SVGW",
+      "thickness_mm_source": "0.3;0.5;0.75;1.0;1.5;2.0;3.0;4.0",
+      "thickness_inch_source": "0.012\";0.02\";1/32\";0.04\";1/16\";0.08\";1/8\";0.16\"",
+      "url": null,
+      "url_de": null,
+      "visible_in_standard_vietnam_water_selection": true
+    },
+    "24": {
+      "id": 24,
+      "name": "novapress 280",
+      "description": [
+        "Asbestos-free raw material combination of high-quality Kevlar fibres bonded with NBR and optimized with special fillers",
+        "for a wide range of applications under low temperature and pressure conditions and uncritical media"
+      ],
+      "approvals_text": "DNV GL",
+      "thickness_mm_source": "0.3;0.5;0.75;1.0;1.5;2.0;3.0;4,0",
+      "thickness_inch_source": "0.012\";0.02\";1/32\";0.04\";1/16\";0.08\";1/8\";0.16\"",
+      "url": null,
+      "url_de": null,
+      "visible_in_standard_vietnam_water_selection": false
+    },
+    "6": {
+      "id": 6,
+      "name": "novatec PREMIUM XP",
+      "description": [
+        "Patented special compound of graphite, Kevlar® and a very low percentage of NBR",
+        "Universally applicable, high safety with regard to temperature, pressure and chemical resistance"
+      ],
+      "approvals_text": "BAM, BS 7531 X,DNV GL, DVGW, EG 1935/2004, HTB DIN 30653, KTW BWGL P3, W270 DIN 16421, WRAS 85°C",
+      "thickness_mm_source": "0.5;0.8;1.0;1.5;2.0;3.0",
+      "thickness_inch_source": "0.02\";1/32\";0.04\";1/16\";0.08\";1/8\"",
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novatec#novatec-PREMIUM-XP",
+      "url_de": "https://www.frenzelit.com/produkte/dichtungen/dichtungsmaterialien/novatec#novatec-PREMIUM-XP",
+      "visible_in_standard_vietnam_water_selection": true
+    },
+    "11": {
+      "id": 11,
+      "name": "novatec PLUS",
+      "description": [
+        "Compressed special compound of graphite, Kevlar® and a very low percentage of NBR",
+        "Excellent adaptability and ease of cutting"
+      ],
+      "approvals_text": "DNV GL",
+      "thickness_mm_source": "0.5;0.8;1.0;1.5;2.0;3.0",
+      "thickness_inch_source": "0.02\";1/32\";0.04\";1/16\";0.08\";1/8\"",
+      "url": null,
+      "url_de": null,
+      "visible_in_standard_vietnam_water_selection": true
+    },
+    "12": {
+      "id": 12,
+      "name": "novaphit SSTC / XP",
+      "description": [
+        "Binder-free expanded graphite, reinforced with an expanded metal insert of acid-proof stainless steel (AISI 316L, 1.4404)",
+        "Unique high-performance graphite compound with an expanded metal reinforcement for manifold applications"
+      ],
+      "approvals_text": "BAM, DNV GL, DVGW, EG 1935/2004, FireSafe",
+      "thickness_mm_source": "1.0;1.5;2.0;3.0",
+      "thickness_inch_source": "0.04\";1/16\";0.08\";1/8\"",
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit#novaphit-SSTC",
+      "url_de": "https://www.frenzelit.com/produkte/dichtungen/dichtungsmaterialien/novaphit#novaphit-SSTC",
+      "visible_in_standard_vietnam_water_selection": true
+    },
+    "18": {
+      "id": 18,
+      "name": "novaphit SSTC TA-L / XP",
+      "description": [
+        "Gradient composite material made from multi-layers of expanded graphite and an unique expanded chrome-nickel steel reinforcement",
+        "(1.4404, AISI 316 L) fulfils strictest international fugitive emission laws. \"ONE FITS ALL\""
+      ],
+      "approvals_text": "BAM, DNV GL, DVGW, FireSafe, HTB DIN 30653",
+      "thickness_mm_source": "1.0;1.6;2.0;3.0",
+      "thickness_inch_source": "0.04\";1/16\";0.08\";1/8\"",
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit#novaphit-SSTCTA-L",
+      "url_de": "https://www.frenzelit.com/produkte/dichtungen/dichtungsmaterialien/novaphit#novaphit-SSTCTA-L",
+      "visible_in_standard_vietnam_water_selection": true
+    },
+    "13": {
+      "id": 13,
+      "name": "novaphit MST / XP",
+      "description": [
+        "Binder-free expanded graphite, multilayer, reinforced with expanded metal inserts of acid-proof stainless steel (AISI 316L, 1.4404)",
+        "Reinforced graphite compound for highest demands on mechanical properties and pressure"
+      ],
+      "approvals_text": "BAM, DNV GL, DVGW, FireSafe",
+      "thickness_mm_source": "1.5;2.0;3.0;4.0",
+      "thickness_inch_source": "1/16\";0.08\";1/8\";0.16\"",
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit#novaphit-MST",
+      "url_de": "https://www.frenzelit.com/produkte/dichtungen/dichtungsmaterialien/novaphit#novaphit-MST",
+      "visible_in_standard_vietnam_water_selection": true
+    },
+    "14": {
+      "id": 14,
+      "name": "novaphit VS",
+      "description": [
+        "Binder-free expanded graphite, pre-compressed",
+        "For extreme demands on compatibility and high temperatures with low pressures"
+      ],
+      "approvals_text": "",
+      "thickness_mm_source": "0.5;0.75;1.0;1.5;2.0",
+      "thickness_inch_source": "0.02\";1/32\";0.04\";1/16\";0.08\"",
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit#novaphit-VS",
+      "url_de": "https://www.frenzelit.com/produkte/dichtungen/dichtungsmaterialien/novaphit#novaphit-VS",
+      "visible_in_standard_vietnam_water_selection": true
+    },
+    "16": {
+      "id": 16,
+      "name": "novaphit SSTC TRD401",
+      "description": [
+        "Binder-free expanded graphite, reinforced with a stainless-steel expanded metal insert",
+        "The boiler gasket for oval closures. TÜV approved to class d (highest class) of TRD 401 (250°C/40bar)"
+      ],
+      "approvals_text": " VdTÜV MB 100 (TRD 401)",
+      "thickness_mm_source": "2.0;4.0;6.0",
+      "thickness_inch_source": "0.08\";0.16\";1/4\"",
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit#novaphit-SSTCTRD-401",
+      "url_de": "https://www.frenzelit.com/produkte/dichtungen/dichtungsmaterialien/novaphit#novaphit-SSTCTRD-401",
+      "visible_in_standard_vietnam_water_selection": false
+    },
+    "17": {
+      "id": 17,
+      "name": "novaphit 400",
+      "description": [
+        "Gasket material made of expanded graphite (purity 99% min.) with a stainless insert (1.4404, AISI316L)",
+        ""
+      ],
+      "approvals_text": "DNV GL, EG 1935/2004",
+      "thickness_mm_source": "0.5;0.75;1.0;1.5;2.0;3.0",
+      "thickness_inch_source": "0.02\";1/32\";0.04\";1/16\";0.08\";1/8\"",
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit#novaphit-400",
+      "url_de": "https://www.frenzelit.com/produkte/dichtungen/dichtungsmaterialien/novaphit#novaphit-400",
+      "visible_in_standard_vietnam_water_selection": true
+    },
+    "9": {
+      "id": 9,
+      "name": "novamica THERMEX",
+      "description": [
+        "Mica based high temperatur compound reinforced with an expanded metal insert of stainless steel (AISI 316L)",
+        "optimized mica-binder-ratio for lowest leakage rate up to 1000°C"
+      ],
+      "approvals_text": "DNV GL",
+      "thickness_mm_source": "1.0;1.5;2.0;3.0",
+      "thickness_inch_source": "0.04\";1/16\";0.08\";1/8\"",
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novamica#novamica-THERMEX",
+      "url_de": "https://www.frenzelit.com/produkte/dichtungen/dichtungsmaterialien/novamica#novamica-THERMEX",
+      "visible_in_standard_vietnam_water_selection": false
+    },
+    "25": {
+      "id": 25,
+      "name": "novamica 200",
+      "description": [
+        "Phlogopit mica based high temperatur compound",
+        "optimized mica-binder-ratio for lowest leakage rate up to 1000°C"
+      ],
+      "approvals_text": "DNV GL",
+      "thickness_mm_source": "0.8;1.0;1.5;2.0;3.0",
+      "thickness_inch_source": "1/32\";0.04\";1/16\";0.08\";1/8\"",
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novamica#novamica-200",
+      "url_de": "https://www.frenzelit.com/produkte/dichtungen/dichtungsmaterialien/novamica#novamica-200",
+      "visible_in_standard_vietnam_water_selection": false
+    },
+    "19": {
+      "id": 19,
+      "name": "novaflon 100",
+      "description": [
+        "Modified PTFE gasket material filled with hollowglass microspheres",
+        ""
+      ],
+      "approvals_text": "DNV GL, EG 1935/2004, FDA",
+      "thickness_mm_source": "1.0;1.5;2.0;3.0",
+      "thickness_inch_source": "0.04\";1/16\";0.08\";1/8\"",
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaflon#novaflon-100",
+      "url_de": "https://www.frenzelit.com/produkte/dichtungen/dichtungsmaterialien/novaflon#novaflon-100",
+      "visible_in_standard_vietnam_water_selection": true
+    },
+    "20": {
+      "id": 20,
+      "name": "novaflon 200",
+      "description": [
+        "Modified PTFE gasket material fillied with barium sulphate",
+        ""
+      ],
+      "approvals_text": "BAM, DNV GL, DVGW, EG 1935/2004, FDA",
+      "thickness_mm_source": "1.0;1.5;2.0;3.0",
+      "thickness_inch_source": "0.04\";1/16\";0.08\";1/8\"",
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaflon#novaflon-200",
+      "url_de": "https://www.frenzelit.com/produkte/dichtungen/dichtungsmaterialien/novaflon#novaflon-200",
+      "visible_in_standard_vietnam_water_selection": true
+    },
+    "21": {
+      "id": 21,
+      "name": "novaflon 300",
+      "description": [
+        "Modified PTFE gasket material filled with silica",
+        ""
+      ],
+      "approvals_text": "BAM, DNV GL, DVGW, EG 1935/2004, FDA",
+      "thickness_mm_source": "1.0;1.5;2.0;3.0",
+      "thickness_inch_source": "0.04\";1/16\";0.08\";1/8\"",
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaflon#novaflon-300",
+      "url_de": "https://www.frenzelit.com/produkte/dichtungen/dichtungsmaterialien/novaflon#novaflon-300",
+      "visible_in_standard_vietnam_water_selection": true
+    },
+    "7": {
+      "id": 7,
+      "name": "novaflon 500",
+      "description": [
+        "Multi-directional expanded PTFE gasket material made of virgin PTFE",
+        ""
+      ],
+      "approvals_text": "BAM, DNV GL, EG 1935/2004, FDA",
+      "thickness_mm_source": "0.5;1.0;1.5;2.0;3.0;6.0;9.0",
+      "thickness_inch_source": "0.02\";1/32\";0.04\";1/16\";0.08\";1/8\";0.16\";1/4\";0.35\"",
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaflon#novaflon-500",
+      "url_de": "https://www.frenzelit.com/produkte/dichtungen/dichtungsmaterialien/novaflon#novaflon-500",
+      "visible_in_standard_vietnam_water_selection": true
+    },
+    "15": {
+      "id": 15,
+      "name": "novaform SK",
+      "description": [
+        "Functional, NR bound minerals, reinforced with aramid fibres and a galvanised iron mesh (1.0314)",
+        "The \"exhaust gasket\" for extreme mechanical and thermal loads"
+      ],
+      "approvals_text": "DNV GL",
+      "thickness_mm_source": "0.8;1.0;1.5;2.0;3.0",
+      "thickness_inch_source": "1/32\";0.04\";1/16\";0.08\";1/8\"",
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaform-exhaust-gaskets/",
+      "url_de": "https://www.frenzelit.com/produkte/dichtungen/dichtungsmaterialien/novaform-exhaust-gaskets/",
+      "visible_in_standard_vietnam_water_selection": false
+    }
+  },
+  "note": "25 native grade records include regional/legacy entries, distinct from the25 documented TDS products. Do not create new catalogue products solely from this file."
+}

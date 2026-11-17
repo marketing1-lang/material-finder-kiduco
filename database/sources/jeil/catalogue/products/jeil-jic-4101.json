@@ -1,0 +1,251 @@
+{
+  "id": "jeil-jic-4101",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 4101",
+  "model_key": "4101",
+  "title": "JEIL JIC 4101 — STARFOIL Molded Graphite Packing",
+  "name_en": "STARFOIL Molded Graphite Packing",
+  "aliases": [
+    "JIC 4101",
+    "JIC4101",
+    "JEIL 4101"
+  ],
+  "is_series": false,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "gland_packing",
+  "import_scope": "separate_product_type",
+  "composition": "Compression-molded natural graphite ring",
+  "features_en": "JIC 4101.\nMax. Temp.(°C) 450 (840°F)\n",
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": 34.323275,
+    "pressure_max_bar": 343.23275,
+    "pressure_as_printed": "350 kgf/cm2",
+    "basis": "maximum_service_as_printed",
+    "peak_limits": [],
+    "conditional_limits": [
+      {
+        "condition": "Oxidizing atmosphere",
+        "temperature_min_c": -240,
+        "temperature_max_c": 450,
+        "pressure_kgf_cm2": null,
+        "pressure_max_mpa": null,
+        "basis": "conditional_service_limit",
+        "simultaneous_tp_verified": false,
+        "source_ref": {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 50,
+          "printed_page": 52,
+          "section": null,
+          "page_text": "source-pages/page-050.md",
+          "page_image": "assets/pages/page-050.jpg"
+        }
+      },
+      {
+        "condition": "Non-oxidizing atmosphere",
+        "temperature_min_c": -240,
+        "temperature_max_c": 1650,
+        "pressure_kgf_cm2": null,
+        "pressure_max_mpa": null,
+        "basis": "conditional_service_limit",
+        "simultaneous_tp_verified": false,
+        "source_ref": {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 50,
+          "printed_page": 52,
+          "section": null,
+          "page_text": "source-pages/page-050.md",
+          "page_image": "assets/pages/page-050.jpg"
+        }
+      }
+    ],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": null,
+    "simultaneous_tp_verified": false
+  },
+  "properties": [
+    {
+      "name": "pH_range",
+      "value": [
+        0,
+        14
+      ],
+      "unit": null,
+      "qualifier": "catalogue_range_not_universal_chemical_approval",
+      "test_method_as_printed": null,
+      "conditions": {},
+      "value_as_printed": "[0, 14]",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 50,
+        "printed_page": 52,
+        "section": null,
+        "page_text": "source-pages/page-050.md",
+        "page_image": "assets/pages/page-050.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    }
+  ],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": null,
+    "rating_column": null,
+    "scope": "not_assigned",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "notes": []
+  },
+  "standards_claims": [],
+  "application_guidance": [],
+  "notes": [],
+  "source_pages_pdf": [
+    50,
+    51
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 50,
+      "printed_page": 52,
+      "section": null,
+      "page_text": "source-pages/page-050.md",
+      "page_image": "assets/pages/page-050.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 51,
+      "printed_page": 53,
+      "section": null,
+      "page_text": "source-pages/page-051.md",
+      "page_image": "assets/pages/page-051.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p050-t01",
+    "jeil-p051-t01",
+    "jeil-p051-t02"
+  ],
+  "source_page_images": [
+    "assets/pages/page-050.jpg",
+    "assets/pages/page-051.jpg"
+  ],
+  "product_images": [
+    {
+      "id": "jeil-image-051",
+      "file": "assets/products/jeil-p050-051.jpg",
+      "product_keys": [
+        "4101"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.11560645531547936,
+        0.4026269776460981,
+        0.2736375901036925,
+        0.5009471992318861
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 50,
+        "printed_page": 52,
+        "section": null,
+        "page_text": "source-pages/page-050.md",
+        "page_image": "assets/pages/page-050.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X271"
+    }
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 50,
+      "printed_page": 52,
+      "section": null,
+      "page_text": "source-pages/page-050.md",
+      "page_image": "assets/pages/page-050.jpg"
+    },
+    "fields": {
+      "limits": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 50,
+          "printed_page": 52,
+          "section": "Application / service limits",
+          "page_text": "source-pages/page-050.md",
+          "page_image": "assets/pages/page-050.jpg"
+        }
+      ],
+      "application_flags_as_printed": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 51,
+          "printed_page": 53,
+          "section": "Properties",
+          "page_text": "source-pages/page-051.md",
+          "page_image": "assets/pages/page-051.jpg"
+        }
+      ],
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 50,
+          "printed_page": 52,
+          "section": "Product description",
+          "page_text": "source-pages/page-050.md",
+          "page_image": "assets/pages/page-050.jpg"
+        }
+      ],
+      "features_en": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 50,
+          "printed_page": 52,
+          "section": "Product text; raw excerpt can interleave limits",
+          "page_text": "source-pages/page-050.md",
+          "page_image": "assets/pages/page-050.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "applications_en",
+      "color",
+      "unconditional_temperature_limit"
+    ]
+  },
+  "engineering_review_required": true,
+  "application_flags_as_printed": {
+    "valves": "O",
+    "centrifugal_pumps": "O",
+    "pistons": "X",
+    "chemicals": "X"
+  },
+  "description_excerpt_as_extracted": "JIC 4101.\nMax. Temp.(°C) 450 (840°F)\n--\n인코넬선입 유리섬유를 특수윤활제로 처리하여 편조한 다음 표면을 흑연으로 처리하여 Max Pressure 150kgf /cm2\n내열, 내압, 내약품성이 우수하고 고온・고압의 밸브용 패킹이다. 주로 JIC 4101과 병\n합 사용.\nSTARFOIL® Molded Packing\nJIC 4101 STARFOIL®(Graphite) Molded Packing l 팽창 흑연 성형 패킹\nSTARFOIL® (natural pure graphite) with a wide range of service temperature\nis made into compression mold ring packing. Especially there is little creep\nrelaxation and temperature loss. Suitable for high temperature and high pH 0 ~ 14\npressure steam, hot water, gas, hot oil, hot hydrocarbon, organic solvents, -240 ~ 450\nService Temp. (Oxidizing Atmosphere)\n-- Range (°C) -240~1650\nGraphite를 금형으로 일정한 치수로 압축 성형한 링-패킹. 순수 천연 흑연 패킹이 (Non-Oxidizing Atmosphere)\n므로 저온에서 고온 영역까지 사용 가능. 특히 응력완화 및 열감량 현상이 거의 없 Max Pressure 350kgf /cm2\n다. 고온・고압증기, 열수, Gas, 열유, 고온 탄화수소, 유기용제, 극저온유체, LNG 등\nValve용 및 Pump용으로 사용.\nAnti - VOC(Volatile Organic Compound) Packing Set\n",
+  "known_issue_indices": [
+    13,
+    14
+  ]
+}

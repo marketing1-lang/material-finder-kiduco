@@ -1,0 +1,140 @@
+{
+  "id": "jeil-jic-7000",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 7000",
+  "model_key": "7000",
+  "title": "JEIL JIC 7000 — Glass Fiber Cloth",
+  "name_en": "Glass Fiber Cloth",
+  "aliases": [
+    "JIC 7000",
+    "JIC7000",
+    "JEIL 7000"
+  ],
+  "is_series": false,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "insulation_textile",
+  "import_scope": "separate_product_type",
+  "composition": "Glass Fiber",
+  "features_en": null,
+  "applications_en": "Heat insulation / flame protection",
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": 550,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "pressure_as_printed": null,
+    "basis": "thermal_insulation_temperature_not_gasket_service_rating",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": null,
+    "simultaneous_tp_verified": false
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [
+      {
+        "width_mm": 1000,
+        "thicknesses_mm": [
+          1.5,
+          3
+        ],
+        "length_m": 30,
+        "source_ref": {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 44,
+          "printed_page": 46,
+          "section": null,
+          "page_text": "source-pages/page-044.md",
+          "page_image": "assets/pages/page-044.jpg"
+        }
+      }
+    ],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": null,
+    "rating_column": null,
+    "scope": "not_assigned",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "notes": []
+  },
+  "standards_claims": [],
+  "application_guidance": [],
+  "notes": [],
+  "source_pages_pdf": [
+    44
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 44,
+      "printed_page": 46,
+      "section": null,
+      "page_text": "source-pages/page-044.md",
+      "page_image": "assets/pages/page-044.jpg"
+    }
+  ],
+  "source_table_ids": [],
+  "source_page_images": [
+    "assets/pages/page-044.jpg"
+  ],
+  "product_images": [],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 44,
+      "printed_page": 46,
+      "section": null,
+      "page_text": "source-pages/page-044.md",
+      "page_image": "assets/pages/page-044.jpg"
+    },
+    "fields": {
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 44,
+          "printed_page": 46,
+          "section": "Description / heading",
+          "page_text": "source-pages/page-044.md",
+          "page_image": "assets/pages/page-044.jpg"
+        }
+      ],
+      "limits": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 44,
+          "printed_page": 46,
+          "section": "Application / service limits",
+          "page_text": "source-pages/page-044.md",
+          "page_image": "assets/pages/page-044.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "color",
+      "unconditional_pressure_limit",
+      "individual_product_image"
+    ]
+  },
+  "engineering_review_required": true,
+  "known_issue_indices": []
+}

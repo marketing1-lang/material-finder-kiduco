@@ -1,0 +1,1331 @@
+{
+  "id": "frenzelit-novamica-thermex",
+  "brand": "FRENZELIT",
+  "title": "novamica THERMEX",
+  "style": "novamica THERMEX",
+  "family": "novamica",
+  "product_type": "flat_gasket_sheet",
+  "composition": "Phlogopite mica tinh chế, chất kết dính nhựa silicone, lưới thép giãn 316L (1.4404).",
+  "source_url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novamica",
+  "sources": [
+    {
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novamica",
+      "title": "Frenzelit novamica",
+      "pdf_page": null,
+      "revision": null,
+      "local_file": "source/web/novamica.html"
+    },
+    {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "title": "Technical Data Sheet novamica® THERMEX",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2021-11-26",
+        "number": "01825",
+        "version": 6
+      },
+      "sha256": "d7a604d2d28a4bd64bd38fe8a2eea1b5a911b353f8924b9492ed805bb5dba44f",
+      "source_id": "novamica-thermex-tdb-tds-de-en",
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+      "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+    },
+    {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/Brochure_novamica_de-en.pdf",
+      "title": "Brochure novamica®",
+      "pdf_page": 1,
+      "revision": null,
+      "sha256": "2b4e5f647076381be709cc873b3b56a1a5a47163ecc54c4cee5401f6e9f5f2aa",
+      "source_id": "brochure-novamica-de-en",
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/Brochure_novamica_de-en.pdf",
+      "pdf_file": "source/pdf/Brochure_novamica_de-en.pdf",
+      "page_text": "source-pages/brochure-novamica-de-en-p001.md",
+      "page_image": "assets/pages/brochure-novamica-de-en-p001.jpg"
+    }
+  ],
+  "documents": [
+    {
+      "title": "Technical Data Sheet novamica® THERMEX",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+      "downloaded_in_package": true
+    },
+    {
+      "title": "Brochure novamica®",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/Brochure_novamica_de-en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": "source/pdf/Brochure_novamica_de-en.pdf",
+      "downloaded_in_package": true
+    },
+    {
+      "title": "Gasket Constants acc. ASTM F3149-15 novamica®",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/Gasket-Constants-ASTM-F3149-15_novamica.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Gasket Constants acc. DIN 28090-1 DIN 2505 novamica® THERMEX",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica-THERMEX_Gasket-Constants-DIN-28090-1-DIN-2505.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Approval Certificate DNV GL novamica®",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/DNV_GL_Zertifikat_novamica_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    }
+  ],
+  "tds_revision": {
+    "valid_from": "2021-11-26",
+    "number": "01825",
+    "version": 6
+  },
+  "novadisc_grade_id": 9,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": 1000,
+    "pressure_max_bar": null,
+    "temperature_continuous_c": null,
+    "temperature_steam_c": null,
+    "pressure_max_mpa": null,
+    "simultaneous_tp_verified": false,
+    "basis": "reference_bounds_from_archived_sources_not_a_joint_operating_envelope",
+    "conditional_limits": [
+      {
+        "maximum_c": 1000,
+        "kind": "manufacturer_high_temperature_claim",
+        "scope": "High-temperature mica gasket/insulation applications; no independent internal-pressure ceiling published here.",
+        "source": {
+          "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novamica",
+          "title": "Frenzelit novamica",
+          "pdf_page": null,
+          "revision": null
+        }
+      }
+    ]
+  },
+  "application_bounds": [
+    {
+      "maximum_c": 1000,
+      "kind": "manufacturer_high_temperature_claim",
+      "scope": "High-temperature mica gasket/insulation applications; no independent internal-pressure ceiling published here.",
+      "source": {
+        "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novamica",
+        "title": "Frenzelit novamica",
+        "pdf_page": null,
+        "revision": null
+      }
+    }
+  ],
+  "dimensions": {
+    "thicknesses_mm": [
+      1.0,
+      1.5,
+      2.0,
+      3.0,
+      4.0,
+      5.0
+    ],
+    "thickness_range_mm": null,
+    "sheet_sizes_mm": [
+      [
+        1200,
+        1000
+      ]
+    ],
+    "conditions": [],
+    "raw": "/ Product data (Toleranzen nach DIN 28091-1 / tolerances acc. to DIN 28091-1):\nFormate / dimensions [mm] 1200 x 1000\nDicken / thicknesses [mm] 1,0 / 1,5 / 2,0 / 3,0 / 4,0 / 5,0\nWeitere Dicken auf Anfrage / further thicknesses on request"
+  },
+  "properties": [
+    {
+      "name": "density",
+      "label_as_extracted": "Dichte / density DIN 28090-2 ",
+      "value": 1.85,
+      "unit": "g/cm³",
+      "value_as_printed": "1,85",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 1.5
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "density",
+      "label_as_extracted": "Dichte / density DIN 28090-2 ",
+      "value": 1.8,
+      "unit": "g/cm³",
+      "value_as_printed": "1,80",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "density",
+      "label_as_extracted": "Dichte / density DIN 28090-2 ",
+      "value": 1.75,
+      "unit": "g/cm³",
+      "value_as_printed": "1,75",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "residual_stress",
+      "label_as_extracted": "Druckstandfestigkeit / residual stress 300 °C DIN 52913 ",
+      "value": 37.0,
+      "unit": "N/mm²",
+      "value_as_printed": "37",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52913",
+      "conditions": {
+        "test_temperature_c": 300.0,
+        "is_operating_fluid_pressure": false,
+        "sample_thickness_mm": 1.5
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "residual_stress",
+      "label_as_extracted": "Druckstandfestigkeit / residual stress 300 °C DIN 52913 ",
+      "value": 32.0,
+      "unit": "N/mm²",
+      "value_as_printed": "32",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52913",
+      "conditions": {
+        "test_temperature_c": 300.0,
+        "is_operating_fluid_pressure": false,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "residual_stress",
+      "label_as_extracted": "Druckstandfestigkeit / residual stress 300 °C DIN 52913 ",
+      "value": 25.0,
+      "unit": "N/mm²",
+      "value_as_printed": "25",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52913",
+      "conditions": {
+        "test_temperature_c": 300.0,
+        "is_operating_fluid_pressure": false,
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "compressibility",
+      "label_as_extracted": "Zusammendrückung / compressibility ",
+      "value": 18.0,
+      "unit": "%",
+      "value_as_printed": "18",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 1.5
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "compressibility",
+      "label_as_extracted": "Zusammendrückung / compressibility ",
+      "value": 20.0,
+      "unit": "%",
+      "value_as_printed": "20",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "compressibility",
+      "label_as_extracted": "Zusammendrückung / compressibility ",
+      "value": 22.0,
+      "unit": "%",
+      "value_as_printed": "22",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "recovery",
+      "label_as_extracted": "Rückfederung / recovery ",
+      "value": 42.0,
+      "unit": "%",
+      "value_as_printed": "42",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 1.5
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "recovery",
+      "label_as_extracted": "Rückfederung / recovery ",
+      "value": 40.0,
+      "unit": "%",
+      "value_as_printed": "40",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "recovery",
+      "label_as_extracted": "Rückfederung / recovery ",
+      "value": 38.0,
+      "unit": "%",
+      "value_as_printed": "38",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "cold_compressibility",
+      "label_as_extracted": "Kaltstauchwertε / cold compressibility ",
+      "value": 15.0,
+      "unit": "%",
+      "value_as_printed": "15",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 1.5
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "cold_compressibility",
+      "label_as_extracted": "Kaltstauchwertε / cold compressibility ",
+      "value": 15.0,
+      "unit": "%",
+      "value_as_printed": "15",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "cold_compressibility",
+      "label_as_extracted": "Kaltstauchwertε / cold compressibility ",
+      "value": 15.0,
+      "unit": "%",
+      "value_as_printed": "15",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "cold_recovery",
+      "label_as_extracted": "Kaltrückverformungswertε / cold recovery ",
+      "value": 5.0,
+      "unit": "%",
+      "value_as_printed": "5",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 1.5
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "cold_recovery",
+      "label_as_extracted": "Kaltrückverformungswertε / cold recovery ",
+      "value": 5.0,
+      "unit": "%",
+      "value_as_printed": "5",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "cold_recovery",
+      "label_as_extracted": "Kaltrückverformungswertε / cold recovery ",
+      "value": 5.0,
+      "unit": "%",
+      "value_as_printed": "5",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "hot_creep",
+      "label_as_extracted": "Warmsetzwertε / hot creep ",
+      "value": 10.0,
+      "unit": "%",
+      "value_as_printed": "10",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 300,
+        "sample_thickness_mm": 1.5
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "hot_creep",
+      "label_as_extracted": "Warmsetzwertε / hot creep ",
+      "value": 10.0,
+      "unit": "%",
+      "value_as_printed": "10",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 300,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "hot_creep",
+      "label_as_extracted": "Warmsetzwertε / hot creep ",
+      "value": 10.0,
+      "unit": "%",
+      "value_as_printed": "10",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 300,
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "hot_recovery",
+      "label_as_extracted": "Warmrückverformungswertε / hot recovery ",
+      "value": 2.0,
+      "unit": "%",
+      "value_as_printed": "2",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 300,
+        "sample_thickness_mm": 1.5
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "hot_recovery",
+      "label_as_extracted": "Warmrückverformungswertε / hot recovery ",
+      "value": 2.0,
+      "unit": "%",
+      "value_as_printed": "2",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 300,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "hot_recovery",
+      "label_as_extracted": "Warmrückverformungswertε / hot recovery ",
+      "value": 2.0,
+      "unit": "%",
+      "value_as_printed": "2",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 300,
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "residual_stress",
+      "label_as_extracted": "20 °C / 5 bar DIN 28090-2 ",
+      "value": 3.0,
+      "unit": "mg/m/s",
+      "value_as_printed": "3",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52913",
+      "conditions": {
+        "test_temperature_c": 20.0,
+        "is_operating_fluid_pressure": false,
+        "sample_thickness_mm": 1.5
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "residual_stress",
+      "label_as_extracted": "20 °C / 5 bar DIN 28090-2 ",
+      "value": 3.0,
+      "unit": "mg/m/s",
+      "value_as_printed": "3",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52913",
+      "conditions": {
+        "test_temperature_c": 20.0,
+        "is_operating_fluid_pressure": false,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "residual_stress",
+      "label_as_extracted": "20 °C / 5 bar DIN 28090-2 ",
+      "value": 3.0,
+      "unit": "mg/m/s",
+      "value_as_printed": "3",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52913",
+      "conditions": {
+        "test_temperature_c": 20.0,
+        "is_operating_fluid_pressure": false,
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "residual_stress",
+      "label_as_extracted": "500 °C / 5 bar ",
+      "value": 0.8,
+      "unit": "mg/m/s",
+      "value_as_printed": "0,8",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52913",
+      "conditions": {
+        "test_temperature_c": 500.0,
+        "is_operating_fluid_pressure": false,
+        "sample_thickness_mm": 1.5
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "residual_stress",
+      "label_as_extracted": "500 °C / 5 bar ",
+      "value": 0.8,
+      "unit": "mg/m/s",
+      "value_as_printed": "0,8",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52913",
+      "conditions": {
+        "test_temperature_c": 500.0,
+        "is_operating_fluid_pressure": false,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "residual_stress",
+      "label_as_extracted": "500 °C / 5 bar ",
+      "value": 0.8,
+      "unit": "mg/m/s",
+      "value_as_printed": "0,8",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52913",
+      "conditions": {
+        "test_temperature_c": 500.0,
+        "is_operating_fluid_pressure": false,
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "tensile_strength",
+      "label_as_extracted": "Zugfestigkeit quer / tensile strength transverse DIN 52910 ",
+      "value": 30.0,
+      "unit": "N/mm²",
+      "value_as_printed": "30",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52910",
+      "conditions": {
+        "orientation": "transverse",
+        "sample_thickness_mm": 1.5
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "tensile_strength",
+      "label_as_extracted": "Zugfestigkeit quer / tensile strength transverse DIN 52910 ",
+      "value": 25.0,
+      "unit": "N/mm²",
+      "value_as_printed": "25",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52910",
+      "conditions": {
+        "orientation": "transverse",
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "tensile_strength",
+      "label_as_extracted": "Zugfestigkeit quer / tensile strength transverse DIN 52910 ",
+      "value": 20.0,
+      "unit": "N/mm²",
+      "value_as_printed": "20",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52910",
+      "conditions": {
+        "orientation": "transverse",
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "dielectric_strength",
+      "label_as_extracted": "Durchschlagsfestigkeit / dielectric strength 23 °C IEC 243 ",
+      "value": 17.5,
+      "unit": "kV/mm",
+      "value_as_printed": "17,5",
+      "qualifier": "typical_value",
+      "test_method_as_printed": null,
+      "conditions": {
+        "test_temperature_c": 23.0,
+        "sample_thickness_mm": 1.5
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "dielectric_strength",
+      "label_as_extracted": "Durchschlagsfestigkeit / dielectric strength 23 °C IEC 243 ",
+      "value": 17.5,
+      "unit": "kV/mm",
+      "value_as_printed": "17,5",
+      "qualifier": "typical_value",
+      "test_method_as_printed": null,
+      "conditions": {
+        "test_temperature_c": 23.0,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "dielectric_strength",
+      "label_as_extracted": "Durchschlagsfestigkeit / dielectric strength 23 °C IEC 243 ",
+      "value": 17.5,
+      "unit": "kV/mm",
+      "value_as_printed": "17,5",
+      "qualifier": "typical_value",
+      "test_method_as_printed": null,
+      "conditions": {
+        "test_temperature_c": 23.0,
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "electrical_conductivity",
+      "label_as_extracted": "Elektrische Leitfähigkeit / electrical conductivity ",
+      "value": 1e-14,
+      "unit": "S/cm",
+      "value_as_printed": "1,0·10-14",
+      "qualifier": "typical_value",
+      "test_method_as_printed": null,
+      "conditions": {
+        "sample_thickness_mm": null
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "not_assigned_to_individual_thickness"
+    },
+    {
+      "name": "thermal_conductivity",
+      "label_as_extracted": "",
+      "value": 0.09,
+      "unit": "W/(m·K)",
+      "value_as_printed": "0,09",
+      "qualifier": "typical_value",
+      "test_method_as_printed": null,
+      "conditions": {
+        "orientation": "perpendicular",
+        "test_temperature_c": 23,
+        "sample_thickness_mm": null
+      },
+      "source_ref": {
+        "source_id": "novamica-thermex-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "not_assigned_to_individual_thickness"
+    }
+  ],
+  "physical_properties_raw": "Dicke / thickness [mm] 1,50 2,00 3,00\nDichte / density DIN 28090-2 [g/cm³] 1,85 1,80 1,75\nDruckstandfestigkeit / residual stress 300 °C DIN 52913 [N/mm²] 37 32 25\nZusammendrückung / compressibility [%] 18 20 22\nASTM F 36 J\nRückfederung / recovery [%] 42 40 38\nKaltstauchwertε / cold compressibility [%] 15 15 15\nKSW\nKaltrückverformungswertε / cold recovery [%] 5 5 5\nKRW\nDIN 28090-2\nWarmsetzwertε / hot creep [%] 10 10 10\nWSW/300\nWarmrückverformungswertε / hot recovery [%] 2 2 2\nWRW/300\nSpezifische Leckagerate / specific leakage rate\n20 °C / 5 bar DIN 28090-2 [mg/m/s] 3 3 3\n500 °C / 5 bar [mg/m/s] 0,8 0,8 0,8\nZugfestigkeit quer / tensile strength transverse DIN 52910 [N/mm²] 30 25 20\nDurchschlagsfestigkeit / dielectric strength 23 °C IEC 243 [kV/mm] 17,5 17,5 17,5\nElektrische Leitfähigkeit / electrical conductivity [S/cm] 1,0·10-14\nWärmeleitfähigkeit (senkrecht) / 23 °C\n[W/(m·K)] 0,09\nthermal conductivity (perpendicular)\nDNI DNI DNI\nBrenntest / flammability test ASTM SAE J369\n(= does not ignite)",
+  "certification_labels": [],
+  "parameter_provenance": {
+    "composition": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "title": "Technical Data Sheet novamica® THERMEX",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2021-11-26",
+        "number": "01825",
+        "version": 6
+      },
+      "sha256": "d7a604d2d28a4bd64bd38fe8a2eea1b5a911b353f8924b9492ed805bb5dba44f"
+    },
+    "dimensions": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "title": "Technical Data Sheet novamica® THERMEX",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2021-11-26",
+        "number": "01825",
+        "version": 6
+      },
+      "sha256": "d7a604d2d28a4bd64bd38fe8a2eea1b5a911b353f8924b9492ed805bb5dba44f"
+    },
+    "properties": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "title": "Technical Data Sheet novamica® THERMEX",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2021-11-26",
+        "number": "01825",
+        "version": 6
+      },
+      "sha256": "d7a604d2d28a4bd64bd38fe8a2eea1b5a911b353f8924b9492ed805bb5dba44f"
+    },
+    "certification_labels": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "title": "Technical Data Sheet novamica® THERMEX",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2021-11-26",
+        "number": "01825",
+        "version": 6
+      },
+      "sha256": "d7a604d2d28a4bd64bd38fe8a2eea1b5a911b353f8924b9492ed805bb5dba44f"
+    },
+    "limits.temperature_max_c": {
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novamica",
+      "title": "Frenzelit novamica",
+      "pdf_page": null,
+      "revision": null
+    }
+  },
+  "notes": [
+    "Thông số vật lý là giá trị điển hình của mẫu theo TDS, không phải giới hạn áp suất trong đường ống.",
+    "Chưa nội suy hoặc số hóa biểu đồ áp suất–nhiệt độ từ brochure; cần dữ liệu ứng dụng tương ứng hoặc novaDISC.",
+    "Hãng khuyến nghị novamica phù hợp nhất ở mức từ 400 °C; độ kín ổn định sau lần gia nhiệt đầu, không suy từ thử kín ở nhiệt độ phòng."
+  ],
+  "variants": [],
+  "source_conflicts": [],
+  "native_grade_aliases": [],
+  "pt_charts": [],
+  "brand_display": "Frenzelit",
+  "manufacturer": "Frenzelit GmbH",
+  "model_code": "novamica THERMEX",
+  "model_key": "novamica thermex",
+  "legacy_id": "f-novamica-thermex",
+  "aliases": [
+    "novamica THERMEX",
+    "Frenzelit novamica THERMEX"
+  ],
+  "import_scope": "gasket_material",
+  "identity_basis": "individual_manufacturer_tds_in_archived_research",
+  "current_status_verified": false,
+  "engineering_review_required": true,
+  "product_images": [
+    {
+      "id": "frenzelit-image-017",
+      "file": "assets/products/frenzelit-017.jpg",
+      "product_ids": [
+        "frenzelit-novamica-thermex",
+        "frenzelit-novamica-200",
+        "frenzelit-novamica-100-reel"
+      ],
+      "scope": "novamica_family_group_not_individual_variant",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "brochure-novamica-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/Brochure_novamica_de-en.pdf",
+        "pdf_file": "source/pdf/Brochure_novamica_de-en.pdf",
+        "page_text": "source-pages/brochure-novamica-de-en-p001.md",
+        "page_image": "assets/pages/brochure-novamica-de-en-p001.jpg"
+      },
+      "bbox_page_fraction": [
+        0.0,
+        0.56,
+        0.97,
+        0.995
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    }
+  ],
+  "raw_properties": [
+    {
+      "raw": "Dicke / thickness [mm] 1,50 2,00 3,00",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Dichte / density DIN 28090-2 [g/cm³] 1,85 1,80 1,75",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Druckstandfestigkeit / residual stress 300 °C DIN 52913 [N/mm²] 37 32 25",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Zusammendrückung / compressibility [%] 18 20 22",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "ASTM F 36 J",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Rückfederung / recovery [%] 42 40 38",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Kaltstauchwertε / cold compressibility [%] 15 15 15",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Kaltrückverformungswertε / cold recovery [%] 5 5 5",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "DIN 28090-2",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Warmsetzwertε / hot creep [%] 10 10 10",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Warmrückverformungswertε / hot recovery [%] 2 2 2",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "20 °C / 5 bar DIN 28090-2 [mg/m/s] 3 3 3",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "500 °C / 5 bar [mg/m/s] 0,8 0,8 0,8",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Zugfestigkeit quer / tensile strength transverse DIN 52910 [N/mm²] 30 25 20",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Durchschlagsfestigkeit / dielectric strength 23 °C IEC 243 [kV/mm] 17,5 17,5 17,5",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Elektrische Leitfähigkeit / electrical conductivity [S/cm] 1,0·10-14",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "[W/(m·K)] 0,09",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "DNI DNI DNI",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Brenntest / flammability test ASTM SAE J369",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    }
+  ],
+  "quality": {
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "universal_pressure_limit_not_published_or_not_normalized"
+    ]
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "novamica-thermex-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+      "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+    },
+    "composition": {
+      "source_id": "novamica-thermex-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+      "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+    }
+  },
+  "tds_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+  "tds_source_ref": {
+    "source_id": "novamica-thermex-tdb-tds-de-en",
+    "pdf_page": 1,
+    "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+    "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+    "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+    "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+  },
+  "source_refs": [
+    {
+      "source_url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novamica",
+      "pdf_page": null,
+      "status": "archived_web_page_or_linked_document_not_downloaded"
+    },
+    {
+      "source_id": "novamica-thermex-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/novamica_thermex_tdb-tds_de-en.pdf",
+      "pdf_file": "source/pdf/novamica_thermex_tdb-tds_de-en.pdf",
+      "page_text": "source-pages/novamica-thermex-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novamica-thermex-tdb-tds-de-en-p001.jpg"
+    },
+    {
+      "source_id": "brochure-novamica-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/Brochure_novamica_de-en.pdf",
+      "pdf_file": "source/pdf/Brochure_novamica_de-en.pdf",
+      "page_text": "source-pages/brochure-novamica-de-en-p001.md",
+      "page_image": "assets/pages/brochure-novamica-de-en-p001.jpg"
+    }
+  ],
+  "standards_claims": [],
+  "color_as_printed": "grüngold (glimmertypisch) / green-gold (characteristic of mica)",
+  "composition_source_text": "Dichtungswerkstoff aus veredeltem Phlogopit-Glimmer mit einer säurebeständigen Streckmetalleinlage aus Chrom-Nickel-\nStahl.\nGasket material made of refined phlogopite-mica with an acid-proof expanded metal insert made of chrome nickel steel.",
+  "tds_sample_thicknesses_mm": [
+    1.5,
+    2.0,
+    3.0
+  ],
+  "pt_envelope": {
+    "status": "native_medium_specific_numeric_profiles_available",
+    "native_grade_id": 9,
+    "profile_ids": [
+      "p_2fc8dfb2066d86a1",
+      "p_7c92f3d0fba72b0d",
+      "p_bbf166ae06d1aae5",
+      "p_b94708c9383a77ed",
+      "p_d2e6d2ec42f8df04"
+    ],
+    "profiles_file": "pt-curves.json",
+    "media_file": "chemical-compatibility.json",
+    "brochure_charts": [],
+    "single_universal_curve": null,
+    "notes": [
+      "Native numeric points are separate from brochure chart images. No pixel-based digitization is claimed."
+    ]
+  },
+  "chemical_compatibility": {
+    "matrix_file": "chemical-compatibility.json",
+    "rating_system": "native_medium_specific_pt_profiles_not_ABC",
+    "native_grade_id": 9,
+    "notes": [
+      "No profile for an unreturned grade/medium is not a fabricated chemical incompatibility rating."
+    ]
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "id": "tombo-9094",
+  "brand": "TOMBO",
+  "manufacturer": "NICHIAS Corporation",
+  "model_code": "9094",
+  "name_en": "NAFLON™ manhole gasket",
+  "title": "TOMBO 9094 - NAFLON™ manhole gasket",
+  "is_series": false,
+  "identity_basis": "explicit_detailed_page",
+  "aliases": [
+    "9094",
+    "TOMBO 9094",
+    "NAFLON™ manhole gasket"
+  ],
+  "category": "cloth_gasket",
+  "family": "Cloth gasket",
+  "product_type": "woven_fabric_gasket",
+  "import_scope": "separate_product_type",
+  "composition": "Manhole gasket with PTFE dispersion filler.",
+  "features_en": null,
+  "applications_en": "Ducts requiring chemical or solvent resistance; corrosive gas such as acidic exhaust gas.",
+  "color": "White",
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": 300,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "basis": "independent_explicit_text_limits",
+    "simultaneous_tp_verified": false,
+    "conditional_limits": [],
+    "pressure_by_fluid": [],
+    "source_refs": [
+      {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 63,
+        "printed_page": 62,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-063.md",
+        "page_image": "assets/pages/page-063.jpg"
+      }
+    ]
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "test_results": [],
+    "notes": [],
+    "source_refs": []
+  },
+  "properties": [],
+  "design_criteria": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "variants": [],
+  "related_product_ids": [],
+  "material_grade_ids": [],
+  "standards_claims": [],
+  "notes": [
+    "Cloth gaskets are not suitable for tight gas seals; use only where a certain leakage amount is permitted. Heat-resistance values are not certified pressure-sealing ratings."
+  ],
+  "source_pages_pdf": [
+    63,
+    64
+  ],
+  "source_refs": [
+    {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 63,
+      "printed_page": 62,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-063.md",
+      "page_image": "assets/pages/page-063.jpg"
+    },
+    {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 64,
+      "printed_page": 63,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-064.md",
+      "page_image": "assets/pages/page-064.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-063-table-01",
+    "pdf-063-table-02",
+    "pdf-063-table-03",
+    "pdf-064-table-01"
+  ],
+  "product_images": [],
+  "source_page_images": [
+    "assets/pages/page-063.jpg",
+    "assets/pages/page-064.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 63,
+      "printed_page": 62,
+      "section": "Explicit named product in detailed page",
+      "table_id": null,
+      "page_text": "source-pages/page-063.md",
+      "page_image": "assets/pages/page-063.jpg"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 63,
+        "printed_page": 62,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-063.md",
+        "page_image": "assets/pages/page-063.jpg"
+      },
+      "color": {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 63,
+        "printed_page": 62,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-063.md",
+        "page_image": "assets/pages/page-063.jpg"
+      },
+      "applications_en": {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 63,
+        "printed_page": 62,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-063.md",
+        "page_image": "assets/pages/page-063.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "limits.temperature_min_c",
+      "limits.pressure_max_mpa"
+    ]
+  },
+  "engineering_review_required": true
+}

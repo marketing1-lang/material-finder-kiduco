@@ -1,0 +1,232 @@
+{
+  "generated_at": "2026-10-28",
+  "source_package": "FRENZELIT-Gasket-Sheet-Antigravity (snapshot nghiên cứu 15/10/2026)",
+  "added": [
+    "novapress 880",
+    "novapress 850",
+    "novapress UNIVERSAL",
+    "novapress BASIC",
+    "novapress MULTI II",
+    "novapress 260",
+    "novaone BLUE",
+    "novatec PREMIUM XP",
+    "novaphit MST",
+    "novaphit SSTC TA-L",
+    "novaphit SSTC",
+    "novaphit SSTC TRD 401",
+    "novaphit 400",
+    "novaphit VS",
+    "novaflon 500",
+    "novaflon 300",
+    "novaflon 200",
+    "novaflon 100",
+    "novamica THERMEX",
+    "novamica 200",
+    "novaform SK",
+    "novaform STF"
+  ],
+  "updated": [],
+  "skipped_duplicate": [],
+  "legacy_id_matches": [],
+  "by_family": {
+    "Gioăng tấm sợi nén không amiăng (CNAF)": 6,
+    "Gioăng tấm sợi tổng hợp liên kết EPDM": 1,
+    "Gioăng tấm sợi aramid & graphite nén": 1,
+    "Gioăng tấm graphite giãn nở": 6,
+    "Gioăng tấm PTFE & Filled PTFE": 4,
+    "Gioăng tấm khoáng mica chịu nhiệt độ cao": 2,
+    "Gioăng tấm khí xả có gia cường lưới thép": 2
+  },
+  "by_product_type": {
+    "flat_gasket_sheet": 19,
+    "oval_closure_gasket_sheet": 1,
+    "exhaust_gasket_sheet": 2
+  },
+  "images": {
+    "mapped": 20,
+    "unique_files": 18,
+    "missing": [
+      "novaphit SSTC TRD 401",
+      "novaform STF"
+    ],
+    "by_scope": {
+      "exact_named_product": 15,
+      "SSTC_family_representation_not_specific_grade": 2,
+      "novaphit_family_representation_not_exact_VS": 1,
+      "novamica_family_representation_not_exact_individual_sheet": 2
+    }
+  },
+  "pt": {
+    "media": 1196,
+    "pending_media": [
+      68
+    ],
+    "profiles": 125,
+    "grade_medium_links": 22343,
+    "query_status": {
+      "profiles_returned": 1194,
+      "missing_response": 1,
+      "source_no_data": 1
+    },
+    "query_status_vi": {
+      "profiles_returned": "Nguồn trả về đường cong P–T cho môi chất này",
+      "source_no_data": "Nguồn không trả dữ liệu cho môi chất này - không phải kết luận không tương thích",
+      "missing_response": "Chưa thu thập được phản hồi cho môi chất này - giữ trạng thái chưa rõ",
+      "no_in_scope_sheet_profiles_returned": "Không có đường cong của tấm trong phạm vi sau khi lọc"
+    },
+    "profiles_with_issues": [
+      "p_0ad0e0b22e1dbc7d (curve_peak_exceeds_source_pmax_metadata, metadata_tmax_differs_from_curve_end)",
+      "p_cce6f4948da83e7f (metadata_tmax_differs_from_curve_end)",
+      "p_e140a2f54529e33e (metadata_tmax_differs_from_curve_end)",
+      "p_40c895791f1ed491 (metadata_tmax_differs_from_curve_end)",
+      "p_313254001ae3fa18 (metadata_tmax_differs_from_curve_end)",
+      "p_8467d3bdbbd419dc (metadata_tmax_differs_from_curve_end)",
+      "p_af348ce19f1f093a (curve_peak_exceeds_source_pmax_metadata, metadata_tmax_differs_from_curve_end)",
+      "p_9199bc77bbe3bed3 (metadata_tmax_differs_from_curve_end)",
+      "p_ea07f31ab1c4b9c1 (metadata_tmax_differs_from_curve_end)",
+      "p_4bc8f5969a3e3e82 (metadata_tmax_differs_from_curve_end)",
+      "p_ff3924d0914a27eb (metadata_tmax_differs_from_curve_end)",
+      "p_38662d65889a29bb (metadata_tmax_differs_from_curve_end)",
+      "p_33df3cd3f86fe0f1 (metadata_tmax_differs_from_curve_end)",
+      "p_f0e4353fd88030e3 (metadata_tmax_differs_from_curve_end)",
+      "p_eb98b1b63314f6cb (metadata_tmax_differs_from_curve_end)",
+      "p_8fc97109da917276 (metadata_tmax_differs_from_curve_end)",
+      "p_a1657dd6b37f4033 (metadata_tmax_differs_from_curve_end)",
+      "p_271fb17eb1ed11ad (metadata_tmax_differs_from_curve_end)",
+      "p_f3aaaf0aa13c48b9 (metadata_tmax_differs_from_curve_end)",
+      "p_bd4ed36e67ff658a (metadata_tmax_differs_from_curve_end)",
+      "p_32f0f13277809fcd (metadata_tmax_differs_from_curve_end)",
+      "p_71e55eede0c5a8c5 (metadata_tmax_differs_from_curve_end)",
+      "p_022cd1dc20a04e32 (metadata_tmax_differs_from_curve_end)",
+      "p_b884e31b23bb2b20 (metadata_tmax_differs_from_curve_end)",
+      "p_947ed1261d765e77 (metadata_tmax_differs_from_curve_end)",
+      "p_0cb771a0f2bc1e79 (metadata_tmax_differs_from_curve_end)",
+      "p_8a2b90b1cc398da3 (metadata_tmax_differs_from_curve_end)",
+      "p_6ce582f0eb2c0429 (metadata_tmax_differs_from_curve_end)",
+      "p_ed368e1f7ead4d20 (metadata_tmax_differs_from_curve_end)",
+      "p_761929a2ec0d8d1c (metadata_tmax_differs_from_curve_end)",
+      "p_fd21493f494e3a3c (metadata_tmax_differs_from_curve_end)",
+      "p_3c12fa3142c18cce (metadata_tmax_differs_from_curve_end)",
+      "p_041bb461a16ba1b1 (metadata_tmax_differs_from_curve_end)",
+      "p_c549cdb00484ad65 (metadata_tmax_differs_from_curve_end)",
+      "p_f67a12885a2f53e1 (metadata_tmax_differs_from_curve_end)",
+      "p_76956feee9bfe7cb (metadata_tmax_differs_from_curve_end)",
+      "p_25a989d7450cac68 (metadata_tmax_differs_from_curve_end)",
+      "p_2aaefaa19723bc72 (metadata_tmax_differs_from_curve_end)",
+      "p_b29abbf091dd826f (metadata_tmax_differs_from_curve_end)",
+      "p_e23b5942ba79fd9b (metadata_tmax_differs_from_curve_end)",
+      "p_3bdfcbad4dc7b777 (metadata_tmax_differs_from_curve_end)",
+      "p_2b9245b2e691e87a (metadata_tmax_differs_from_curve_end)",
+      "p_2dd050481a79be35 (metadata_tmax_differs_from_curve_end)",
+      "p_eb2ca304257a3395 (metadata_tmax_differs_from_curve_end)",
+      "p_57ffb2fa18116a17 (metadata_tmax_differs_from_curve_end)",
+      "p_9f54530f2d86847e (metadata_tmax_differs_from_curve_end)",
+      "p_ace001234673178f (metadata_tmax_differs_from_curve_end)",
+      "p_08a5f21b763a7bff (metadata_tmax_differs_from_curve_end)",
+      "p_3753e4c113e3a14a (metadata_tmax_differs_from_curve_end)",
+      "p_914ec1d0429abae0 (metadata_tmax_differs_from_curve_end)",
+      "p_7da64aa14484ee1e (metadata_tmax_differs_from_curve_end)",
+      "p_b09da966a5adce62 (metadata_tmax_differs_from_curve_end)",
+      "p_84ace22043f5b0e4 (metadata_tmax_differs_from_curve_end)",
+      "p_9778fcccac77ae34 (metadata_tmax_differs_from_curve_end)",
+      "p_10ade76a5af39ebf (metadata_tmax_differs_from_curve_end)",
+      "p_7a203f39443a89aa (metadata_tmax_differs_from_curve_end)",
+      "p_cb307d963e8e4a74 (metadata_tmax_differs_from_curve_end)",
+      "p_8e2b0f9f7a81b613 (metadata_tmax_differs_from_curve_end)",
+      "p_8d53412c65360ab3 (metadata_tmax_differs_from_curve_end)",
+      "p_fee393188f7318c5 (metadata_tmax_differs_from_curve_end)",
+      "p_6f4501b9f1bebffe (metadata_tmax_differs_from_curve_end)",
+      "p_0eede14d1d5ec084 (metadata_tmax_differs_from_curve_end)",
+      "p_251fd5319a5c4b20 (metadata_tmax_differs_from_curve_end)",
+      "p_37f4f77ff6ea65ea (metadata_tmax_differs_from_curve_end)",
+      "p_09ffec90ec63562a (metadata_tmax_differs_from_curve_end)"
+    ],
+    "payload_kb": 321.6
+  },
+  "conflicts_retained": [
+    "novaone BLUE · certification_labels: TDS 2025 ghi FDA, EG 1935/2004, TA Luft là coming soon; brochure và trang sản phẩm công bố các mục/chứng từ tương ứng.",
+    "novatec PREMIUM XP · temperature_max_c: Trang hiện tại mô tả nhiệt độ tới khoảng 250 °C; brochure cũ mô tả tối đa 300 °C.",
+    "novaphit MST · temperature_min_c: Trang họ vật liệu hiện tại nêu -270 °C; brochure ghi khoảng -200 °C cho nhóm SSTC/TA-L/MST.",
+    "novaphit SSTC TA-L · temperature_min_c: Trang họ vật liệu hiện tại nêu -270 °C; brochure ghi khoảng -200 °C cho nhóm SSTC/TA-L/MST.",
+    "novaphit SSTC · temperature_min_c: Trang họ vật liệu hiện tại nêu -270 °C; brochure ghi khoảng -200 °C cho nhóm SSTC/TA-L/MST."
+  ],
+  "excluded_from_source": [
+    "novaphit M — Facing/filler material for composite or semi-metallic gaskets, or dedicated REEL form; not in the requested stock-sheet catalogue.",
+    "novaphit M REEL — Facing/filler material for composite or semi-metallic gaskets, or dedicated REEL form; not in the requested stock-sheet catalogue.",
+    "novamica 100 REEL — Facing/filler material for composite or semi-metallic gaskets, or dedicated REEL form; not in the requested stock-sheet catalogue."
+  ],
+  "missing_data": [
+    "novaphit SSTC TRD 401: TDS không nêu nhãn chứng nhận",
+    "novaphit VS: TDS không nêu nhãn chứng nhận",
+    "novamica THERMEX: TDS không nêu nhãn chứng nhận",
+    "novamica 200: TDS không nêu nhãn chứng nhận",
+    "novaform STF: chưa có đường cong p–T trong phạm vi gói",
+    "novaform STF: TDS không nêu nhãn chứng nhận"
+  ],
+  "files_written": [
+    "klinger-material-finder/materials-data.json",
+    "klinger-material-finder/data.js",
+    "klinger-material-finder/garlock-data.js",
+    "klinger-material-finder/materials-data.js",
+    "klinger-material-finder/chesterton-data.js",
+    "index.html",
+    "Material-Finder.html",
+    "klinger-material-finder/index.html"
+  ],
+  "rebuild": {
+    "files": [
+      "klinger-material-finder/data.js",
+      "klinger-material-finder/garlock-data.js",
+      "klinger-material-finder/materials-data.js",
+      "klinger-material-finder/chesterton-data.js",
+      "index.html",
+      "Material-Finder.html",
+      "klinger-material-finder/index.html"
+    ],
+    "embedded_unique": 177,
+    "embed_missing": 0,
+    "counts": {
+      "KLINGER": 25,
+      "Garlock": 23,
+      "Champion": 8,
+      "Flexitallic": 14,
+      "TEADIT": 14,
+      "DONIT TESNIT": 21,
+      "Valqua": 24,
+      "TOMBO": 28,
+      "TAEHWA": 24,
+      "JEIL": 22,
+      "FRENZELIT": 22,
+      "Chesterton": 11
+    },
+    "segCounts": {
+      "eu_g7_high": 73,
+      "asian": 106,
+      "eu_mid": 35,
+      "other": 22
+    },
+    "total": 236
+  },
+  "totals": {
+    "package_records": 22,
+    "added": 22,
+    "updated": 0,
+    "skipped_duplicate": 0,
+    "supplementary_products_after": 177,
+    "catalogue_total_after": 236,
+    "brands_after": {
+      "KLINGER": 25,
+      "Garlock": 23,
+      "Champion": 8,
+      "Flexitallic": 14,
+      "TEADIT": 14,
+      "DONIT TESNIT": 21,
+      "Valqua": 24,
+      "TOMBO": 28,
+      "TAEHWA": 24,
+      "JEIL": 22,
+      "FRENZELIT": 22,
+      "Chesterton": 11
+    }
+  }
+}

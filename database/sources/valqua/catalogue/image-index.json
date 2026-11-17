@@ -1,0 +1,1319 @@
+{
+  "images": [
+    {
+      "id": "pdf-01-image-01",
+      "pdf_page": 1,
+      "path": "assets/extracted/pdf-01-image-01.jpg",
+      "source_object_name": "Im3.jpg",
+      "bbox_pdf_points_top_left": [
+        -0.9198,
+        225.78300000000002,
+        596.5752,
+        757.78
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "bcf1c5c694c55536603ed400b09b48d09530e60ca4657cdc429266bbc670e061"
+    },
+    {
+      "id": "pdf-01-image-02",
+      "pdf_page": 1,
+      "path": "assets/extracted/pdf-01-image-02.jpg",
+      "source_object_name": "Im4.jpg",
+      "bbox_pdf_points_top_left": [
+        152.988,
+        776.588,
+        436.812,
+        791.612
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "2b5bfd5f4329741be363fd4cc86b9fc4fa79f8be2f686f1f28c81d81874950a0"
+    },
+    {
+      "id": "pdf-02-image-01",
+      "pdf_page": 2,
+      "path": "assets/extracted/pdf-02-image-01.jpg",
+      "source_object_name": "Im5.jpg",
+      "bbox_pdf_points_top_left": [
+        -8.772,
+        -8.932000000000016,
+        278.22,
+        849.932
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "34f0730b89f9859547aa9e8de14f51d7e897e3b44a2588c91a04fe96bde53d22"
+    },
+    {
+      "id": "pdf-05-image-01",
+      "pdf_page": 5,
+      "path": "assets/extracted/pdf-05-image-01.jpg",
+      "source_object_name": "Im10.jpg",
+      "bbox_pdf_points_top_left": [
+        337.06,
+        345.639,
+        393.23,
+        390.24
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "7c4df6ae0bdf88b1bf88ba296717162b658728d3ecbfd947a036a749f9aa5d1c"
+    },
+    {
+      "id": "pdf-05-image-02",
+      "pdf_page": 5,
+      "path": "assets/extracted/pdf-05-image-02.jpg",
+      "source_object_name": "Im11.jpg",
+      "bbox_pdf_points_top_left": [
+        280.032,
+        426.99,
+        336.205,
+        471.619
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "5d990d5222d315de90632b9aa21bb2953cc52888ff227bbfd1a5cd866b134f58"
+    },
+    {
+      "id": "pdf-05-image-03",
+      "pdf_page": 5,
+      "path": "assets/extracted/pdf-05-image-03.jpg",
+      "source_object_name": "Im12.jpg",
+      "bbox_pdf_points_top_left": [
+        337.024,
+        426.967,
+        393.166,
+        471.642
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "1f1ba566014ae7f2367ff497e7098ca8e9138e5bd13586b0ee58ef43c254f4b3"
+    },
+    {
+      "id": "pdf-05-image-04",
+      "pdf_page": 5,
+      "path": "assets/extracted/pdf-05-image-04.jpg",
+      "source_object_name": "Im13.jpg",
+      "bbox_pdf_points_top_left": [
+        280.046,
+        508.358,
+        336.191,
+        552.956
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "238575d86c455b5b3175a8585419357d367dc38dbfc637c8e8a42e5e5992f50c"
+    },
+    {
+      "id": "pdf-05-image-05",
+      "pdf_page": 5,
+      "path": "assets/extracted/pdf-05-image-05.jpg",
+      "source_object_name": "Im14.jpg",
+      "bbox_pdf_points_top_left": [
+        279.978,
+        589.617,
+        336.174,
+        634.39
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "bd337c7bf35a9aaafaea8830b930564ee55583f717b2b895906c7a09ae79ea8b"
+    },
+    {
+      "id": "pdf-05-image-06",
+      "pdf_page": 5,
+      "path": "assets/extracted/pdf-05-image-06.jpg",
+      "source_object_name": "Im15.jpg",
+      "bbox_pdf_points_top_left": [
+        280.045,
+        670.931,
+        336.175,
+        715.734
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "6bb4f32fad65bafbb65ea95f4de1ad5e9ccce7c96ec4251db5b7e84d87efaa3e"
+    },
+    {
+      "id": "pdf-05-image-07",
+      "pdf_page": 5,
+      "path": "assets/extracted/pdf-05-image-07.jpg",
+      "source_object_name": "Im16.jpg",
+      "bbox_pdf_points_top_left": [
+        280.031,
+        752.331,
+        336.185,
+        797.053
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "46c6e08f555d4c5861796c8b419b2a494b936244c38fcdd5385516778d61e6bc"
+    },
+    {
+      "id": "pdf-05-image-08",
+      "pdf_page": 5,
+      "path": "assets/extracted/pdf-05-image-08.jpg",
+      "source_object_name": "Im17.jpg",
+      "bbox_pdf_points_top_left": [
+        393.723,
+        426.877,
+        449.908,
+        471.76
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "932d816e5ec8badcad3a9d3a6ab2810b31fedc54cd5daa5106a03c2cc8240460"
+    },
+    {
+      "id": "pdf-05-image-09",
+      "pdf_page": 5,
+      "path": "assets/extracted/pdf-05-image-09.jpg",
+      "source_object_name": "Im18.jpg",
+      "bbox_pdf_points_top_left": [
+        450.803,
+        427.01599999999996,
+        506.973,
+        471.582
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "3a2e0cc164db6e9da99d6e1b9681081195a5c2a6e95bf8932185bae8470d0853"
+    },
+    {
+      "id": "pdf-05-image-10",
+      "pdf_page": 5,
+      "path": "assets/extracted/pdf-05-image-10.jpg",
+      "source_object_name": "Im19.jpg",
+      "bbox_pdf_points_top_left": [
+        424.846,
+        553.477,
+        481.023,
+        598.202
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "8f6d50d63038324efca79dddd29a13ad4ce2e48e2b4c731c3b027189717767fc"
+    },
+    {
+      "id": "pdf-05-image-11",
+      "pdf_page": 5,
+      "path": "assets/extracted/pdf-05-image-11.jpg",
+      "source_object_name": "Im6.jpg",
+      "bbox_pdf_points_top_left": [
+        280.05,
+        183.03600000000006,
+        336.212,
+        227.625
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "2719bf71498c30015124f4a9ca1d3a177ee4d2c288bffd783d24ad6c43518b96"
+    },
+    {
+      "id": "pdf-05-image-12",
+      "pdf_page": 5,
+      "path": "assets/extracted/pdf-05-image-12.jpg",
+      "source_object_name": "Im7.jpg",
+      "bbox_pdf_points_top_left": [
+        337.036,
+        183.04999999999995,
+        393.198,
+        227.63400000000001
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "31490cfc27b58a0d1c0609cfb2c903ce31896c8b4b32593825305bd1986c3571"
+    },
+    {
+      "id": "pdf-05-image-13",
+      "pdf_page": 5,
+      "path": "assets/extracted/pdf-05-image-13.jpg",
+      "source_object_name": "Im8.jpg",
+      "bbox_pdf_points_top_left": [
+        279.974,
+        264.221,
+        336.158,
+        309.1
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "db6fbbe3e38758142ff33f75f2ed8bc8f86321c01e417bbaead9ca58eea14d1e"
+    },
+    {
+      "id": "pdf-05-image-14",
+      "pdf_page": 5,
+      "path": "assets/extracted/pdf-05-image-14.jpg",
+      "source_object_name": "Im9.jpg",
+      "bbox_pdf_points_top_left": [
+        279.843,
+        345.53600000000006,
+        336.028,
+        390.494
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "06b0055a94426399cfb6321080a59683f5a2e1fdb3778a8b308e84e2c78fa203"
+    },
+    {
+      "id": "pdf-10-image-01",
+      "pdf_page": 10,
+      "path": "assets/extracted/pdf-10-image-01.jpg",
+      "source_object_name": "Im20.jpg",
+      "bbox_pdf_points_top_left": [
+        50.06,
+        565.978,
+        210.604,
+        694.076
+      ],
+      "assignment_status": "assigned_by_product_section_and_page_layout",
+      "sha256": "3f27ad49583d2a8c964da342641b63e8ad188b52edece8a39a5e6ee688c3cd07",
+      "product_id": "valqua-gf300"
+    },
+    {
+      "id": "pdf-10-image-02",
+      "pdf_page": 10,
+      "path": "assets/extracted/pdf-10-image-02.jpg",
+      "source_object_name": "Im21.jpg",
+      "bbox_pdf_points_top_left": [
+        50.096,
+        214.438,
+        234.327,
+        363.621
+      ],
+      "assignment_status": "assigned_by_product_section_and_page_layout",
+      "sha256": "7afde56cee7ddc34e9b6ece530604ffd1737eb462a446315745fd1b5b2797b57",
+      "product_id": "valqua-uf300"
+    },
+    {
+      "id": "pdf-11-image-01",
+      "pdf_page": 11,
+      "path": "assets/extracted/pdf-11-image-01.jpg",
+      "source_object_name": "Im22.jpg",
+      "bbox_pdf_points_top_left": [
+        69.745,
+        120.35799999999995,
+        230.481,
+        248.79999999999995
+      ],
+      "assignment_status": "assigned_by_product_section_and_page_layout",
+      "sha256": "bebd147ea93cc55ef03d869a30fc058cd902880d4ea6544354dd67fbe89f7f53",
+      "product_id": "valqua-sf300"
+    },
+    {
+      "id": "pdf-11-image-02",
+      "pdf_page": 11,
+      "path": "assets/extracted/pdf-11-image-02.jpg",
+      "source_object_name": "Im23.jpg",
+      "bbox_pdf_points_top_left": [
+        69.829,
+        327.592,
+        230.43399999999997,
+        455.727
+      ],
+      "assignment_status": "assigned_by_product_section_and_page_layout",
+      "sha256": "acb514e1e92605bef8aabb89f3efc295181a41572fa1645beca73252db8bd98b",
+      "product_id": "valqua-mf300"
+    },
+    {
+      "id": "pdf-13-image-01",
+      "pdf_page": 13,
+      "path": "assets/extracted/pdf-13-image-01.jpg",
+      "source_object_name": "Im24.jpg",
+      "bbox_pdf_points_top_left": [
+        69.798,
+        368.424,
+        230.404,
+        496.698
+      ],
+      "assignment_status": "assigned_by_product_section_and_page_layout",
+      "sha256": "1b4f3f92019894241ec66435395f8f882cf35944675bbfcc3032ee402ab927a5",
+      "product_id": "valqua-6500ac"
+    },
+    {
+      "id": "pdf-13-image-02",
+      "pdf_page": 13,
+      "path": "assets/extracted/pdf-13-image-02.jpg",
+      "source_object_name": "Im25.jpg",
+      "bbox_pdf_points_top_left": [
+        69.911,
+        158.24199999999996,
+        230.514,
+        286.476
+      ],
+      "assignment_status": "assigned_by_product_section_and_page_layout",
+      "sha256": "7c6e1545d0007fa5cfe49263e50ffd769c33bcf84a015aaa038c5f595d71346f",
+      "product_id": "valqua-6500"
+    },
+    {
+      "id": "pdf-13-image-03",
+      "pdf_page": 13,
+      "path": "assets/extracted/pdf-13-image-03.jpg",
+      "source_object_name": "Im26.jpg",
+      "bbox_pdf_points_top_left": [
+        69.844,
+        571.7570000000001,
+        230.513,
+        699.936
+      ],
+      "assignment_status": "assigned_by_product_section_and_page_layout",
+      "sha256": "6fcc895cac61c7fe68123915251b87b2d34282e5754c6fd5a8f09191747eca9f",
+      "product_id": "valqua-6502"
+    },
+    {
+      "id": "pdf-14-image-01",
+      "pdf_page": 14,
+      "path": "assets/extracted/pdf-14-image-01.jpg",
+      "source_object_name": "Im27.jpg",
+      "bbox_pdf_points_top_left": [
+        50.187,
+        120.25999999999999,
+        210.86899999999997,
+        248.76099999999997
+      ],
+      "assignment_status": "assigned_by_product_section_and_page_layout",
+      "sha256": "19bc489bbfcd3091f8e1c3f147a6f397926fe603c5fd5dbdd33ca56104b4ab63",
+      "product_id": "valqua-6503"
+    },
+    {
+      "id": "pdf-14-image-02",
+      "pdf_page": 14,
+      "path": "assets/extracted/pdf-14-image-02.jpg",
+      "source_object_name": "Im28.jpg",
+      "bbox_pdf_points_top_left": [
+        49.927,
+        330.117,
+        210.432,
+        458.475
+      ],
+      "assignment_status": "assigned_by_product_section_and_page_layout",
+      "sha256": "0d2469ae4d54eef83e8b7ca6aa11433fd2bf1752abcc587fb2f0f4bd961d50c1",
+      "product_id": "valqua-6503ac"
+    },
+    {
+      "id": "pdf-18-image-01",
+      "pdf_page": 18,
+      "path": "assets/extracted/pdf-18-image-01.jpg",
+      "source_object_name": "Im29.jpg",
+      "bbox_pdf_points_top_left": [
+        49.999,
+        657.61,
+        211.154,
+        786.364
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "461e0712a92c82bc15f34d80c4f6feb06a7fb356764e0e1978425fc4926b25a0"
+    },
+    {
+      "id": "pdf-18-image-02",
+      "pdf_page": 18,
+      "path": "assets/extracted/pdf-18-image-02.jpg",
+      "source_object_name": "Im30.jpg",
+      "bbox_pdf_points_top_left": [
+        50.163,
+        435.6,
+        210.666,
+        563.6890000000001
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "235577c9de775f35421e475b0e494156582e36804bb703479d84a8305ef0c481"
+    },
+    {
+      "id": "pdf-18-image-03",
+      "pdf_page": 18,
+      "path": "assets/extracted/pdf-18-image-03.jpg",
+      "source_object_name": "Im31.jpg",
+      "bbox_pdf_points_top_left": [
+        50.105,
+        162.37200000000007,
+        210.827,
+        290.922
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "1e873a2861b7f85372bd32e9bcb92dd3cf0acf84d267135f63d39742aa6b553b"
+    },
+    {
+      "id": "pdf-20-image-01",
+      "pdf_page": 20,
+      "path": "assets/extracted/pdf-20-image-01.jpg",
+      "source_object_name": "Im32.jpg",
+      "bbox_pdf_points_top_left": [
+        50.051,
+        99.01199999999994,
+        210.767,
+        227.207
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "0eae1775d742f7b95a4eb53c0eb8a00fd80aa1f8385d895ec727a1d6ca3c1ca6"
+    },
+    {
+      "id": "pdf-20-image-02",
+      "pdf_page": 20,
+      "path": "assets/extracted/pdf-20-image-02.jpg",
+      "source_object_name": "Im33.jpg",
+      "bbox_pdf_points_top_left": [
+        49.308,
+        536.588,
+        122.68799999999999,
+        588.932
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "e469cde2d687fe0129936d7a23902aaba5ee632bcc49afbfe9f74fda2e2eb3fa"
+    },
+    {
+      "id": "pdf-20-image-03",
+      "pdf_page": 20,
+      "path": "assets/extracted/pdf-20-image-03.png",
+      "source_object_name": "Im34.png",
+      "bbox_pdf_points_top_left": [
+        48.708,
+        333.548,
+        120.134,
+        385.532
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "48d3594df922d406814bbd652c972ee5db99b3844de61e55dbfc4d7a1738f842"
+    },
+    {
+      "id": "pdf-20-image-04",
+      "pdf_page": 20,
+      "path": "assets/extracted/pdf-20-image-04.png",
+      "source_object_name": "Im35.png",
+      "bbox_pdf_points_top_left": [
+        47.988,
+        698.588,
+        120.371,
+        763.772
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "48d2f470ce5122699d0b676911aba300b53ffbc1307f06a314e241223b4cccbe"
+    },
+    {
+      "id": "pdf-22-image-01",
+      "pdf_page": 22,
+      "path": "assets/extracted/pdf-22-image-01.jpg",
+      "source_object_name": "Im36.jpg",
+      "bbox_pdf_points_top_left": [
+        50.079,
+        174.375,
+        256.097,
+        303.52200000000005
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "dabbdf4aadf9786eaf13b976f7c8c0b29bd6818ba577ec07332829afe65506b3"
+    },
+    {
+      "id": "pdf-22-image-02",
+      "pdf_page": 22,
+      "path": "assets/extracted/pdf-22-image-02.jpg",
+      "source_object_name": "Im37.jpg",
+      "bbox_pdf_points_top_left": [
+        50.224,
+        304.39200000000005,
+        256.15,
+        414.582
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "0522927e34e7bb7a2a0275d285ec6c4fd76aeeea625242a6bec2da3eecf02d14"
+    },
+    {
+      "id": "pdf-26-image-01",
+      "pdf_page": 26,
+      "path": "assets/extracted/pdf-26-image-01.jpg",
+      "source_object_name": "Im1.jpg",
+      "bbox_pdf_points_top_left": [
+        50.157,
+        166.93600000000004,
+        255.94099999999997,
+        326.6
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "01d0a9bf2b3a4fb656829b84db8702dc7f1a6271cf5bea400cf2d962d68232b6"
+    },
+    {
+      "id": "pdf-29-image-01",
+      "pdf_page": 29,
+      "path": "assets/extracted/pdf-29-image-01.jpg",
+      "source_object_name": "Im2.jpg",
+      "bbox_pdf_points_top_left": [
+        69.973,
+        99.0340000000001,
+        241.942,
+        242.11300000000006
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "f31556c9e3bea76c2be897bfee6e5bfda4e9d9509fb65e1de89ce9b7625f02ff"
+    },
+    {
+      "id": "pdf-30-image-01",
+      "pdf_page": 30,
+      "path": "assets/extracted/pdf-30-image-01.jpg",
+      "source_object_name": "Im3.jpg",
+      "bbox_pdf_points_top_left": [
+        49.892,
+        548.854,
+        210.658,
+        677.377
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "0cee5b669a608bfe6cc1e9ccb5f07d867941708e582f25044da85d8b884a8d5a"
+    },
+    {
+      "id": "pdf-30-image-02",
+      "pdf_page": 30,
+      "path": "assets/extracted/pdf-30-image-02.jpg",
+      "source_object_name": "Im4.jpg",
+      "bbox_pdf_points_top_left": [
+        49.989,
+        385.485,
+        210.678,
+        514.154
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "23d3b85489a34d7a8c271a71fe9a08db46b518555f9c1e073ee6c6070c3ab346"
+    },
+    {
+      "id": "pdf-31-image-01",
+      "pdf_page": 31,
+      "path": "assets/extracted/pdf-31-image-01.jpg",
+      "source_object_name": "Im5.jpg",
+      "bbox_pdf_points_top_left": [
+        69.605,
+        120.16200000000003,
+        231.003,
+        248.79399999999998
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "b12eebb46c1aee6cf627966976dcef10d8a2fbf2de2e52f40af7a9be87f2364c"
+    },
+    {
+      "id": "pdf-31-image-02",
+      "pdf_page": 31,
+      "path": "assets/extracted/pdf-31-image-02.jpg",
+      "source_object_name": "Im6.jpg",
+      "bbox_pdf_points_top_left": [
+        69.84,
+        637.322,
+        230.324,
+        765.5
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "2dcde99c83596b2ba94c3f60fd311291f2d9ab08f11d5f4cde1ce68a925bce85"
+    },
+    {
+      "id": "pdf-31-image-03",
+      "pdf_page": 31,
+      "path": "assets/extracted/pdf-31-image-03.jpg",
+      "source_object_name": "Im7.jpg",
+      "bbox_pdf_points_top_left": [
+        69.746,
+        456.42600000000004,
+        230.92399999999998,
+        584.934
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "d61d624e4b3964967bc5b7f4b6dc6917b528f2aeb1893a8b7bf60ca196ab7e57"
+    },
+    {
+      "id": "pdf-35-image-01",
+      "pdf_page": 35,
+      "path": "assets/extracted/pdf-35-image-01.jpg",
+      "source_object_name": "Im8.jpg",
+      "bbox_pdf_points_top_left": [
+        69.965,
+        98.91500000000008,
+        275.365,
+        258.55600000000004
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "7f7cef7354b501cac68a4f5556ff0f7b48f09c28745693379e55a80cabae1b7a"
+    },
+    {
+      "id": "pdf-38-image-01",
+      "pdf_page": 38,
+      "path": "assets/extracted/pdf-38-image-01.jpg",
+      "source_object_name": "Im1.jpg",
+      "bbox_pdf_points_top_left": [
+        50.169,
+        573.396,
+        210.60000000000002,
+        701.405
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "54a3712b4aa80c60bc74a9ee8c3e023f5193c44e28f5427a57d27fa2a31c5dc6"
+    },
+    {
+      "id": "pdf-38-image-02",
+      "pdf_page": 38,
+      "path": "assets/extracted/pdf-38-image-02.jpg",
+      "source_object_name": "Im2.jpg",
+      "bbox_pdf_points_top_left": [
+        50.534,
+        150.543,
+        222.48,
+        293.74800000000005
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "ff1aeebe4ea5ccac6a730ee8123d1e99f1fdb74c02738398959cd71eb6f60ff2"
+    },
+    {
+      "id": "pdf-40-image-01",
+      "pdf_page": 40,
+      "path": "assets/extracted/pdf-40-image-01.jpg",
+      "source_object_name": "Im3.jpg",
+      "bbox_pdf_points_top_left": [
+        50.784,
+        132.572,
+        278.55,
+        322.119
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "0280dda776b4a173346e352f3996e4fb71316762c86afc0ddaa84442837528f9"
+    },
+    {
+      "id": "pdf-42-image-01",
+      "pdf_page": 42,
+      "path": "assets/extracted/pdf-42-image-01.jpg",
+      "source_object_name": "Im4.jpg",
+      "bbox_pdf_points_top_left": [
+        50.463,
+        162.01599999999996,
+        222.549,
+        305.251
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "2d5a40d442d690b562d58bb895e46b56bf08d3dd530f558d0766438ea53e8032"
+    },
+    {
+      "id": "pdf-44-image-01",
+      "pdf_page": 44,
+      "path": "assets/extracted/pdf-44-image-01.jpg",
+      "source_object_name": "Im5.jpg",
+      "bbox_pdf_points_top_left": [
+        50.498,
+        150.563,
+        222.65699999999998,
+        293.74
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "ca0002abb424bb812a2c91d875057f8fc8fb8e66ce9f2de4935c864ef3133113"
+    },
+    {
+      "id": "pdf-46-image-01",
+      "pdf_page": 46,
+      "path": "assets/extracted/pdf-46-image-01.jpg",
+      "source_object_name": "Im6.jpg",
+      "bbox_pdf_points_top_left": [
+        41.388,
+        125.82799999999997,
+        228.49200000000002,
+        266.25199999999995
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "2a017b76c83e034d38358fbe04801c532139d47b09fb899a9081b6437f82012e"
+    },
+    {
+      "id": "pdf-46-image-02",
+      "pdf_page": 46,
+      "path": "assets/extracted/pdf-46-image-02.jpg",
+      "source_object_name": "Im7.jpg",
+      "bbox_pdf_points_top_left": [
+        50.191,
+        544.499,
+        222.18200000000002,
+        673.4300000000001
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "a672c5c9e7310fcfc33be5268b20df300411d7d0f128ca79b1527fd60d9b2bd2"
+    },
+    {
+      "id": "pdf-47-image-01",
+      "pdf_page": 47,
+      "path": "assets/extracted/pdf-47-image-01.jpg",
+      "source_object_name": "Im8.jpg",
+      "bbox_pdf_points_top_left": [
+        69.9,
+        133.48399999999992,
+        290.459,
+        309.88199999999995
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "e9caa4ab86ee88919833e863dde003089ae72f702e5fb375c2abc07d70de0b0b"
+    },
+    {
+      "id": "pdf-48-image-01",
+      "pdf_page": 48,
+      "path": "assets/extracted/pdf-48-image-01.jpg",
+      "source_object_name": "Im9.jpg",
+      "bbox_pdf_points_top_left": [
+        50.372,
+        134.24,
+        278.323,
+        316.79999999999995
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "7613458f9ec86ef5a6f54c62e081cb319667a1ac89ed8dc8f0fc2753fe0e30b2"
+    },
+    {
+      "id": "pdf-49-image-01",
+      "pdf_page": 49,
+      "path": "assets/extracted/pdf-49-image-01.jpg",
+      "source_object_name": "Im10.jpg",
+      "bbox_pdf_points_top_left": [
+        63.948,
+        147.90800000000002,
+        302.387,
+        335.372
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "3cf162225c5e53c0b8cd64ea56bdb918b3443601edea04e59b28e03d4e979374"
+    },
+    {
+      "id": "pdf-50-image-01",
+      "pdf_page": 50,
+      "path": "assets/extracted/pdf-50-image-01.jpg",
+      "source_object_name": "Im11.jpg",
+      "bbox_pdf_points_top_left": [
+        49.585,
+        98.36399999999992,
+        313.31899999999996,
+        270.77099999999996
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "0524088e799be5d9f026b0fcc48eb89c28e20b59d3094c43f41f488226b535ca"
+    },
+    {
+      "id": "pdf-52-image-01",
+      "pdf_page": 52,
+      "path": "assets/extracted/pdf-52-image-01.jpg",
+      "source_object_name": "Im1.jpg",
+      "bbox_pdf_points_top_left": [
+        594.14,
+        225.78300000000002,
+        596.297,
+        757.78
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "fbeb4a04888e19d4bab572c8a9c34987e902903d8824a139f9b69f6231aae240"
+    },
+    {
+      "id": "pdf-52-image-02",
+      "pdf_page": 52,
+      "path": "assets/extracted/pdf-52-image-02.jpg",
+      "source_object_name": "Im2.jpg",
+      "bbox_pdf_points_top_left": [
+        134.628,
+        645.068,
+        463.78499999999997,
+        662.3720000000001
+      ],
+      "assignment_status": "unassigned_verify_caption_before_product_use",
+      "sha256": "3d48901318a1aa2c8cf0ecdd798110e1a6f9b8d7bef20ae06df79a745a259838"
+    }
+  ],
+  "page_renders": [
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 1,
+      "printed_page": null,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-01.md",
+      "page_image": "assets/pages/page-01.jpg",
+      "path": "assets/pages/page-01.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 2,
+      "printed_page": null,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-02.md",
+      "page_image": "assets/pages/page-02.jpg",
+      "path": "assets/pages/page-02.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 3,
+      "printed_page": null,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-03.md",
+      "page_image": "assets/pages/page-03.jpg",
+      "path": "assets/pages/page-03.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 4,
+      "printed_page": 1,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-04.md",
+      "page_image": "assets/pages/page-04.jpg",
+      "path": "assets/pages/page-04.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 5,
+      "printed_page": 2,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-05.md",
+      "page_image": "assets/pages/page-05.jpg",
+      "path": "assets/pages/page-05.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 6,
+      "printed_page": 3,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-06.md",
+      "page_image": "assets/pages/page-06.jpg",
+      "path": "assets/pages/page-06.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 7,
+      "printed_page": 4,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-07.md",
+      "page_image": "assets/pages/page-07.jpg",
+      "path": "assets/pages/page-07.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 8,
+      "printed_page": 5,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-08.md",
+      "page_image": "assets/pages/page-08.jpg",
+      "path": "assets/pages/page-08.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 9,
+      "printed_page": 6,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-09.md",
+      "page_image": "assets/pages/page-09.jpg",
+      "path": "assets/pages/page-09.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 10,
+      "printed_page": 7,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-10.md",
+      "page_image": "assets/pages/page-10.jpg",
+      "path": "assets/pages/page-10.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 11,
+      "printed_page": 8,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-11.md",
+      "page_image": "assets/pages/page-11.jpg",
+      "path": "assets/pages/page-11.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 12,
+      "printed_page": 9,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-12.md",
+      "page_image": "assets/pages/page-12.jpg",
+      "path": "assets/pages/page-12.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 13,
+      "printed_page": 10,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-13.md",
+      "page_image": "assets/pages/page-13.jpg",
+      "path": "assets/pages/page-13.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 14,
+      "printed_page": 11,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-14.md",
+      "page_image": "assets/pages/page-14.jpg",
+      "path": "assets/pages/page-14.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 15,
+      "printed_page": 12,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-15.md",
+      "page_image": "assets/pages/page-15.jpg",
+      "path": "assets/pages/page-15.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 16,
+      "printed_page": 13,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-16.md",
+      "page_image": "assets/pages/page-16.jpg",
+      "path": "assets/pages/page-16.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 17,
+      "printed_page": 14,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-17.md",
+      "page_image": "assets/pages/page-17.jpg",
+      "path": "assets/pages/page-17.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 18,
+      "printed_page": 15,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-18.md",
+      "page_image": "assets/pages/page-18.jpg",
+      "path": "assets/pages/page-18.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 19,
+      "printed_page": 16,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-19.md",
+      "page_image": "assets/pages/page-19.jpg",
+      "path": "assets/pages/page-19.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 20,
+      "printed_page": 17,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-20.md",
+      "page_image": "assets/pages/page-20.jpg",
+      "path": "assets/pages/page-20.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 21,
+      "printed_page": 18,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-21.md",
+      "page_image": "assets/pages/page-21.jpg",
+      "path": "assets/pages/page-21.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 22,
+      "printed_page": 19,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-22.md",
+      "page_image": "assets/pages/page-22.jpg",
+      "path": "assets/pages/page-22.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 23,
+      "printed_page": 20,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-23.md",
+      "page_image": "assets/pages/page-23.jpg",
+      "path": "assets/pages/page-23.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 24,
+      "printed_page": 21,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-24.md",
+      "page_image": "assets/pages/page-24.jpg",
+      "path": "assets/pages/page-24.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 25,
+      "printed_page": 22,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-25.md",
+      "page_image": "assets/pages/page-25.jpg",
+      "path": "assets/pages/page-25.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 26,
+      "printed_page": 23,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-26.md",
+      "page_image": "assets/pages/page-26.jpg",
+      "path": "assets/pages/page-26.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 27,
+      "printed_page": 24,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-27.md",
+      "page_image": "assets/pages/page-27.jpg",
+      "path": "assets/pages/page-27.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 28,
+      "printed_page": 25,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-28.md",
+      "page_image": "assets/pages/page-28.jpg",
+      "path": "assets/pages/page-28.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 29,
+      "printed_page": 26,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-29.md",
+      "page_image": "assets/pages/page-29.jpg",
+      "path": "assets/pages/page-29.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 30,
+      "printed_page": 27,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-30.md",
+      "page_image": "assets/pages/page-30.jpg",
+      "path": "assets/pages/page-30.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 31,
+      "printed_page": 28,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-31.md",
+      "page_image": "assets/pages/page-31.jpg",
+      "path": "assets/pages/page-31.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 32,
+      "printed_page": 29,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-32.md",
+      "page_image": "assets/pages/page-32.jpg",
+      "path": "assets/pages/page-32.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 33,
+      "printed_page": 30,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-33.md",
+      "page_image": "assets/pages/page-33.jpg",
+      "path": "assets/pages/page-33.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 34,
+      "printed_page": 31,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-34.md",
+      "page_image": "assets/pages/page-34.jpg",
+      "path": "assets/pages/page-34.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 35,
+      "printed_page": 32,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-35.md",
+      "page_image": "assets/pages/page-35.jpg",
+      "path": "assets/pages/page-35.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 36,
+      "printed_page": 33,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-36.md",
+      "page_image": "assets/pages/page-36.jpg",
+      "path": "assets/pages/page-36.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 37,
+      "printed_page": 34,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-37.md",
+      "page_image": "assets/pages/page-37.jpg",
+      "path": "assets/pages/page-37.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 38,
+      "printed_page": 35,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-38.md",
+      "page_image": "assets/pages/page-38.jpg",
+      "path": "assets/pages/page-38.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 39,
+      "printed_page": 36,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-39.md",
+      "page_image": "assets/pages/page-39.jpg",
+      "path": "assets/pages/page-39.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 40,
+      "printed_page": 37,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-40.md",
+      "page_image": "assets/pages/page-40.jpg",
+      "path": "assets/pages/page-40.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 41,
+      "printed_page": 38,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-41.md",
+      "page_image": "assets/pages/page-41.jpg",
+      "path": "assets/pages/page-41.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 42,
+      "printed_page": 39,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-42.md",
+      "page_image": "assets/pages/page-42.jpg",
+      "path": "assets/pages/page-42.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 43,
+      "printed_page": 40,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-43.md",
+      "page_image": "assets/pages/page-43.jpg",
+      "path": "assets/pages/page-43.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 44,
+      "printed_page": 41,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-44.md",
+      "page_image": "assets/pages/page-44.jpg",
+      "path": "assets/pages/page-44.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 45,
+      "printed_page": 42,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-45.md",
+      "page_image": "assets/pages/page-45.jpg",
+      "path": "assets/pages/page-45.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 46,
+      "printed_page": 43,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-46.md",
+      "page_image": "assets/pages/page-46.jpg",
+      "path": "assets/pages/page-46.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 47,
+      "printed_page": 44,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-47.md",
+      "page_image": "assets/pages/page-47.jpg",
+      "path": "assets/pages/page-47.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 48,
+      "printed_page": 45,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-48.md",
+      "page_image": "assets/pages/page-48.jpg",
+      "path": "assets/pages/page-48.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 49,
+      "printed_page": 46,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-49.md",
+      "page_image": "assets/pages/page-49.jpg",
+      "path": "assets/pages/page-49.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 50,
+      "printed_page": 47,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-50.md",
+      "page_image": "assets/pages/page-50.jpg",
+      "path": "assets/pages/page-50.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 51,
+      "printed_page": 48,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-51.md",
+      "page_image": "assets/pages/page-51.jpg",
+      "path": "assets/pages/page-51.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 52,
+      "printed_page": null,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-52.md",
+      "page_image": "assets/pages/page-52.jpg",
+      "path": "assets/pages/page-52.jpg"
+    }
+  ]
+}

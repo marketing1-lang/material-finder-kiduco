@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "metallic-gasket",
+  "legacyId": "metallic_gasket",
+  "groupId": "sealing",
+  "label": "Gioăng kim loại và bán kim loại",
+  "migrationStatus": "pending"
+}
+

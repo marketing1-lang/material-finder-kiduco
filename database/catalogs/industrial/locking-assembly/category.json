@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "locking-assembly",
+  "legacyId": "locking_assembly",
+  "groupId": "industrial",
+  "label": "Khóa trục côn",
+  "migrationStatus": "pending"
+}
+

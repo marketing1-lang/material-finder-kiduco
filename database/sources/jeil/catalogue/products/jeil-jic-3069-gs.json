@@ -1,0 +1,193 @@
+{
+  "id": "jeil-jic-3069-gs",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 3069-GS",
+  "model_key": "3069-GS",
+  "title": "JEIL JIC 3069-GS — Hatch Cover Packing — Gas Service",
+  "name_en": "Hatch Cover Packing — Gas Service",
+  "aliases": [
+    "JIC 3069-GS",
+    "JIC3069-GS",
+    "JEIL 3069-GS"
+  ],
+  "is_series": false,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "hatch_cover_packing",
+  "import_scope": "separate_product_type",
+  "composition": "Rubber tube core with synthetic-fiber cushion and lubricated PTFE yarn",
+  "features_en": "JIC 3069-GS\n해치카바 패킹\nSame as JIC 3069 but, using high-grade core rubber tube and PTFE tapes\nand improving work-process to be suitable for the use of Gas application.\nExcellent sealing performance in Gas lines. Max. Temp.(°C) 100\n",
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": 100,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "pressure_as_printed": null,
+    "basis": "maximum_service_as_printed",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": null,
+    "simultaneous_tp_verified": false
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": null,
+    "rating_column": null,
+    "scope": "not_assigned",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "notes": []
+  },
+  "standards_claims": [],
+  "application_guidance": [],
+  "notes": [],
+  "source_pages_pdf": [
+    47,
+    51
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 47,
+      "printed_page": 49,
+      "section": null,
+      "page_text": "source-pages/page-047.md",
+      "page_image": "assets/pages/page-047.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 51,
+      "printed_page": 53,
+      "section": null,
+      "page_text": "source-pages/page-051.md",
+      "page_image": "assets/pages/page-051.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p051-t01",
+    "jeil-p051-t02"
+  ],
+  "source_page_images": [
+    "assets/pages/page-047.jpg",
+    "assets/pages/page-051.jpg"
+  ],
+  "product_images": [
+    {
+      "id": "jeil-image-041",
+      "file": "assets/products/jeil-p047-041.jpg",
+      "product_keys": [
+        "3069-GS"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.12560491577281852,
+        0.8094120498263035,
+        0.27017570774183397,
+        0.9080329663849934
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 47,
+        "printed_page": 49,
+        "section": null,
+        "page_text": "source-pages/page-047.md",
+        "page_image": "assets/pages/page-047.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X254"
+    }
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 47,
+      "printed_page": 49,
+      "section": null,
+      "page_text": "source-pages/page-047.md",
+      "page_image": "assets/pages/page-047.jpg"
+    },
+    "fields": {
+      "limits": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 47,
+          "printed_page": 49,
+          "section": "Application / service limits",
+          "page_text": "source-pages/page-047.md",
+          "page_image": "assets/pages/page-047.jpg"
+        }
+      ],
+      "application_flags_as_printed": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 51,
+          "printed_page": 53,
+          "section": "Properties",
+          "page_text": "source-pages/page-051.md",
+          "page_image": "assets/pages/page-051.jpg"
+        }
+      ],
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 47,
+          "printed_page": 49,
+          "section": "Product description",
+          "page_text": "source-pages/page-047.md",
+          "page_image": "assets/pages/page-047.jpg"
+        }
+      ],
+      "features_en": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 47,
+          "printed_page": 49,
+          "section": "Product text; raw excerpt can interleave limits",
+          "page_text": "source-pages/page-047.md",
+          "page_image": "assets/pages/page-047.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "applications_en",
+      "color",
+      "unconditional_pressure_limit"
+    ]
+  },
+  "engineering_review_required": true,
+  "application_flags_as_printed": {
+    "valves": "X",
+    "centrifugal_pumps": "X",
+    "pistons": "X",
+    "chemicals": "O"
+  },
+  "description_excerpt_as_extracted": "JIC 3069-GS\n해치카바 패킹\nSame as JIC 3069 but, using high-grade core rubber tube and PTFE tapes\nand improving work-process to be suitable for the use of Gas application.\nExcellent sealing performance in Gas lines. Max. Temp.(°C) 100\n--\n중심에 탄력성이 있는 합성고무 Tube와 Cushion재로는 특수합성 섬유로 여러겹 편조하 Applied Fluids : Oil\n고 특수 윤활제가 처리된 PTFE Yarn으로 편조한 Chemical Tank 및 선박용 Hatch Cover products, animal or vegetable oil,\n패킹. JIC 3069-GS는 Product Carrier선의 Chemical Tank Hatch Cover의 Sealing용으 acid, alkali, oil, brine, etc.\n로 특수 제작된 패킹.\nGland\nPacking\n49",
+  "known_issue_indices": [
+    13,
+    14
+  ]
+}

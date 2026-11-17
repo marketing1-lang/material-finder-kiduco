@@ -1,0 +1,208 @@
+{
+  "id": "valqua-8590",
+  "brand": "VALQUA",
+  "manufacturer_as_printed": "NIPPON VALQUA INDUSTRIES",
+  "model_code": "8590",
+  "variant_key": null,
+  "is_series": true,
+  "catalogue_code_raw": "8590 Series",
+  "name_en": "CLEANTIGHT",
+  "title": "VALQUA 8590",
+  "aliases": [
+    "8590",
+    "8590 Series",
+    "CLEANTIGHT"
+  ],
+  "category": "semi_metallic_gasket",
+  "family": "VALQUATIGHT",
+  "product_type": "spiral_wound_gasket",
+  "import_scope": "separate_product_type",
+  "composition": "Spiral wound metal hoop; filler: Inorganic paper",
+  "features_en": "Spiral wound gasket using inorganic paper filler for high-temperature utility applications.",
+  "applications_en": null,
+  "color": null,
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_system": null,
+    "notes": []
+  },
+  "limits": {
+    "temperature_min_c": -200,
+    "temperature_max_c": 500,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": 30,
+    "pressure_max_bar": 300,
+    "pressure_reference": "not_stated",
+    "basis": "independent_service_limits",
+    "simultaneous_tp_verified": false,
+    "pressure_by_fluid": [],
+    "conditional_limits": [],
+    "source_refs": [
+      {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 34,
+        "printed_page": 31,
+        "table_id": "pdf-34-table-01",
+        "section": null,
+        "page_text": "source-pages/page-34.md",
+        "page_image": "assets/pages/page-34.jpg"
+      }
+    ]
+  },
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [],
+  "certifications": [],
+  "claims": [],
+  "notes": [
+    "Giới hạn còn phụ thuộc vật liệu hoop/vòng trong/vòng định tâm. Chọn đúng đồ thị theo nhóm môi chất.",
+    "500–600 °C chỉ có thể được xem xét theo điều kiện và tư vấn riêng nêu ở PDF 34; không nâng trần mặc định lên 600 °C.",
+    "Mục chỉ mục là một series; mã đặt hàng có thể phụ thuộc vòng, vật liệu, chiều dày và phụ kiện. Không tạo mọi tổ hợp thành SKU khi chưa có yêu cầu."
+  ],
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "applications_en"
+    ],
+    "pt_status": "chart_present_not_digitized",
+    "requires_engineering_review": true
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 51,
+      "printed_page": 48,
+      "table_id": "pdf-51-table-01",
+      "section": null,
+      "page_text": "source-pages/page-51.md",
+      "page_image": "assets/pages/page-51.jpg",
+      "row_1_based": 17,
+      "side": "right"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 30,
+        "printed_page": 27,
+        "table_id": null,
+        "section": null,
+        "page_text": "source-pages/page-30.md",
+        "page_image": "assets/pages/page-30.jpg"
+      },
+      "features_en": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 30,
+        "printed_page": 27,
+        "table_id": null,
+        "section": null,
+        "page_text": "source-pages/page-30.md",
+        "page_image": "assets/pages/page-30.jpg"
+      }
+    }
+  },
+  "source_pages_printed": [
+    27,
+    29,
+    30,
+    31
+  ],
+  "source_pages_pdf": [
+    30,
+    32,
+    33,
+    34
+  ],
+  "source_refs": [
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 30,
+      "printed_page": 27,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-30.md",
+      "page_image": "assets/pages/page-30.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 32,
+      "printed_page": 29,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-32.md",
+      "page_image": "assets/pages/page-32.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 33,
+      "printed_page": 30,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-33.md",
+      "page_image": "assets/pages/page-33.jpg"
+    },
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 34,
+      "printed_page": 31,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-34.md",
+      "page_image": "assets/pages/page-34.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-30-table-01",
+    "pdf-30-table-02",
+    "pdf-30-table-03",
+    "pdf-30-table-04",
+    "pdf-32-table-01",
+    "pdf-32-table-02",
+    "pdf-32-table-03",
+    "pdf-32-table-04",
+    "pdf-33-table-01",
+    "pdf-33-table-02",
+    "pdf-33-table-03",
+    "pdf-33-table-04",
+    "pdf-34-table-01",
+    "pdf-34-table-02",
+    "pdf-34-table-03",
+    "pdf-34-table-04",
+    "pdf-34-table-05",
+    "pdf-34-table-06",
+    "pdf-34-table-07"
+  ],
+  "product_images": [],
+  "source_page_images": [
+    "assets/pages/page-30.jpg",
+    "assets/pages/page-32.jpg",
+    "assets/pages/page-33.jpg",
+    "assets/pages/page-34.jpg"
+  ],
+  "pt_envelope": {
+    "status": "chart_present_not_digitized",
+    "points": [],
+    "source_refs": [
+      {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 34,
+        "printed_page": 31,
+        "table_id": null,
+        "section": "Allowable ranges per fluid",
+        "page_text": "source-pages/page-34.md",
+        "page_image": "assets/pages/page-34.jpg"
+      }
+    ],
+    "note": "Đồ thị gốc giữ ở ảnh trang. Chưa số hóa; không dùng các số trục từ lớp chữ làm điểm đường cong."
+  },
+  "source_raster_image_ids": [
+    "pdf-30-image-01",
+    "pdf-30-image-02"
+  ]
+}

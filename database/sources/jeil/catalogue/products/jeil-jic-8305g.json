@@ -1,0 +1,332 @@
+{
+  "id": "jeil-jic-8305g",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 8305G",
+  "model_key": "8305G",
+  "title": "JEIL JIC 8305G — STARFLON Reinforced PTFE Gasket",
+  "name_en": "STARFLON Reinforced PTFE Gasket",
+  "aliases": [
+    "JIC 8305G",
+    "JIC8305G",
+    "JEIL 8305G"
+  ],
+  "is_series": false,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "ptfe_sheet",
+  "import_scope": "gasket_material",
+  "composition": "PTFE filled with carbon, glass or other fillers; exact filler must be specified",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": 200,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": 3.92266,
+    "pressure_max_bar": 39.2266,
+    "pressure_as_printed": "40 kgf/cm2",
+    "basis": "maximum_service_as_printed",
+    "peak_limits": [],
+    "conditional_limits": [
+      {
+        "condition": "Insulation-gasket application table only; nominal Class 300",
+        "temperature_min_c": -200,
+        "temperature_max_c": 200,
+        "pressure_kgf_cm2": null,
+        "pressure_max_mpa": null,
+        "basis": "conditional_service_limit",
+        "simultaneous_tp_verified": false,
+        "source_ref": {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 55,
+          "printed_page": 57,
+          "section": null,
+          "page_text": "source-pages/page-055.md",
+          "page_image": "assets/pages/page-055.jpg"
+        }
+      }
+    ],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": null,
+    "simultaneous_tp_verified": false
+  },
+  "properties": [
+    {
+      "name": "density",
+      "value": 2.28,
+      "unit": "g/cm3",
+      "qualifier": "typical_value",
+      "test_method_as_printed": null,
+      "conditions": {},
+      "value_as_printed": "2.28",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 18,
+        "printed_page": 20,
+        "section": null,
+        "page_text": "source-pages/page-018.md",
+        "page_image": "assets/pages/page-018.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    },
+    {
+      "name": "tensile_strength",
+      "value": 14.7,
+      "unit": "MPa",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "JIS K 7137",
+      "conditions": {},
+      "value_as_printed": "14.7",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 18,
+        "printed_page": 20,
+        "section": null,
+        "page_text": "source-pages/page-018.md",
+        "page_image": "assets/pages/page-018.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    },
+    {
+      "name": "elongation",
+      "value": 330,
+      "unit": "%",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "JIS K 7137",
+      "conditions": {},
+      "value_as_printed": "330",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 18,
+        "printed_page": 20,
+        "section": null,
+        "page_text": "source-pages/page-018.md",
+        "page_image": "assets/pages/page-018.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    },
+    {
+      "name": "insulation_resistance",
+      "value": 130000000000.0,
+      "unit": "ohm",
+      "qualifier": "as_printed",
+      "test_method_as_printed": "ASTM D257-07",
+      "conditions": {
+        "test_voltage_v": 1000,
+        "tester_capacity_ohm": 20000000000000.0,
+        "application": "Insulation gasket"
+      },
+      "value_as_printed": "130000000000.0",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 55,
+        "printed_page": 57,
+        "section": null,
+        "page_text": "source-pages/page-055.md",
+        "page_image": "assets/pages/page-055.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    }
+  ],
+  "design_criteria": [
+    {
+      "thickness_mm": 1,
+      "gasket_factor_m": 3.5,
+      "minimum_seating_stress_y": 250,
+      "y_unit": "kgf/cm2",
+      "y_mpa": 24.516625,
+      "conditions": {},
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 18,
+        "printed_page": 20,
+        "section": null,
+        "page_text": "source-pages/page-018.md",
+        "page_image": "assets/pages/page-018.jpg"
+      },
+      "is_fluid_pressure_rating": false
+    },
+    {
+      "thickness_mm": 1.5,
+      "gasket_factor_m": 3.2,
+      "minimum_seating_stress_y": 230,
+      "y_unit": "kgf/cm2",
+      "y_mpa": 22.555295,
+      "conditions": {},
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 18,
+        "printed_page": 20,
+        "section": null,
+        "page_text": "source-pages/page-018.md",
+        "page_image": "assets/pages/page-018.jpg"
+      },
+      "is_fluid_pressure_rating": false
+    },
+    {
+      "thickness_mm": 2,
+      "gasket_factor_m": 3,
+      "minimum_seating_stress_y": 200,
+      "y_unit": "kgf/cm2",
+      "y_mpa": 19.6133,
+      "conditions": {},
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 18,
+        "printed_page": 20,
+        "section": null,
+        "page_text": "source-pages/page-018.md",
+        "page_image": "assets/pages/page-018.jpg"
+      },
+      "is_fluid_pressure_rating": false
+    },
+    {
+      "thickness_mm": 3,
+      "gasket_factor_m": 2.5,
+      "minimum_seating_stress_y": 200,
+      "y_unit": "kgf/cm2",
+      "y_mpa": 19.6133,
+      "conditions": {},
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 18,
+        "printed_page": 20,
+        "section": null,
+        "page_text": "source-pages/page-018.md",
+        "page_image": "assets/pages/page-018.jpg"
+      },
+      "is_fluid_pressure_rating": false
+    }
+  ],
+  "variants": [],
+  "dimensions": {
+    "options": [
+      {
+        "thickness_as_printed": "1.0 ~ 3.0",
+        "sheet_sizes_mm": [
+          [
+            1000,
+            1000
+          ],
+          [
+            1270,
+            1270
+          ]
+        ],
+        "source_ref": {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 18,
+          "printed_page": 20,
+          "section": null,
+          "page_text": "source-pages/page-018.md",
+          "page_image": "assets/pages/page-018.jpg"
+        }
+      }
+    ],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": null,
+    "rating_column": null,
+    "scope": "not_assigned",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "notes": []
+  },
+  "standards_claims": [],
+  "application_guidance": [],
+  "notes": [
+    "Electrical-insulation page has application-specific temperature/Class; not a replacement for sheet-page pressure rating. PTFE gasket note says not suitable for FR type (wording retained)."
+  ],
+  "source_pages_pdf": [
+    18,
+    55
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 18,
+      "printed_page": 20,
+      "section": null,
+      "page_text": "source-pages/page-018.md",
+      "page_image": "assets/pages/page-018.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 55,
+      "printed_page": 57,
+      "section": null,
+      "page_text": "source-pages/page-055.md",
+      "page_image": "assets/pages/page-055.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p018-t01",
+    "jeil-p018-t02",
+    "jeil-p018-t03",
+    "jeil-p018-t04",
+    "jeil-p055-t01",
+    "jeil-p055-t02"
+  ],
+  "source_page_images": [
+    "assets/pages/page-018.jpg",
+    "assets/pages/page-055.jpg"
+  ],
+  "product_images": [],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 18,
+      "printed_page": 20,
+      "section": null,
+      "page_text": "source-pages/page-018.md",
+      "page_image": "assets/pages/page-018.jpg"
+    },
+    "fields": {
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 18,
+          "printed_page": 20,
+          "section": "Description / heading",
+          "page_text": "source-pages/page-018.md",
+          "page_image": "assets/pages/page-018.jpg"
+        }
+      ],
+      "limits": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 18,
+          "printed_page": 20,
+          "section": "Application / service limits",
+          "page_text": "source-pages/page-018.md",
+          "page_image": "assets/pages/page-018.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "individual_product_image"
+    ]
+  },
+  "engineering_review_required": true,
+  "known_issue_indices": [
+    5,
+    6,
+    15
+  ]
+}

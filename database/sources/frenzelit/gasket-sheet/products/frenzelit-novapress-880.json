@@ -1,0 +1,2506 @@
+{
+  "id": "frenzelit-novapress-880",
+  "brand": "FRENZELIT",
+  "title": "novapress 880",
+  "style": "novapress 880",
+  "family": "novapress",
+  "product_type": "flat_gasket_sheet",
+  "composition": "Sợi aramid chất lượng cao và chất độn chức năng, liên kết bằng NBR.",
+  "source_url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novapress-gasket-materials",
+  "sources": [
+    {
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novapress-gasket-materials",
+      "title": "Frenzelit novapress",
+      "pdf_page": null,
+      "revision": null,
+      "local_file": "source/web/novapress.html"
+    },
+    {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "title": "Technical Data Sheet novapress® 880",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2025-10-28",
+        "number": "01608",
+        "version": 12
+      },
+      "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd",
+      "source_id": "novapress-880-tdb-tds-de-en",
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+      "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+    },
+    {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_brochure_de-en.pdf",
+      "title": "Brochure novapress® 880",
+      "pdf_page": 1,
+      "revision": null,
+      "sha256": "c04223d8df4df61c39f6a4a8bac5510f1e8db4e72d7211b55a0bb9bb6df01263",
+      "source_id": "novapress-880-brochure-de-en",
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_brochure_de-en.pdf",
+      "pdf_file": "source/pdf/novapress_880_brochure_de-en.pdf",
+      "page_text": "source-pages/novapress-880-brochure-de-en-p001.md",
+      "page_image": "assets/pages/novapress-880-brochure-de-en-p001.jpg"
+    }
+  ],
+  "documents": [
+    {
+      "title": "Brochure novapress® 880",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_brochure_de-en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": "source/pdf/novapress_880_brochure_de-en.pdf",
+      "downloaded_in_package": true
+    },
+    {
+      "title": "Technical Data Sheet novapress® 880",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+      "downloaded_in_package": true
+    },
+    {
+      "title": "Gasket Constants acc. ASTM F3149-15 novapress®",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/Gasket-Constants-ASTM-F3149-15_novapress.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Gasket Constants acc. DIN 28090-1 DIN 2505 novapress® 880",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress-880_Gasket-Constants-DIN-28090-1-DIN-2505.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Gasket Characteristics DIN EN 13555 novapress® 880",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_2_0_mm_Gasket_Characteristic_DIN_EN_13555_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Gasket Characteristics DIN EN 13555 novapress® 880 with inner eyelet",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_2_0_mm_mit_IB_0_1_mm_Gasket_Characteristics_DIN_EN_13555_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Examination Certificate DVGW novapress® 880",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_dvgw_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Compliance with food acc. to EU 1935/2004 novapress® 880",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_EG1935-2004_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Hygiene Certificate novapress® 880",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_Hygiene_Zertifikat_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Certificate Blow-out resistance VDI 2200 novapress® 880",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_blow_out_resistance_VDI_2200_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Certificate of Conformance FDA novapress® 880",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_fda_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "BAM Report for Oxygen novapress® 880",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_BAM_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Material Approval WRAS novapress® 880",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_WRAS_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Approval Certificate DNV GL novapress®, novatec®, novaform®",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/DNV_GL_Zertifikat_FA_-_novapress-novatec-novaform_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    }
+  ],
+  "tds_revision": {
+    "valid_from": "2025-10-28",
+    "number": "01608",
+    "version": 12
+  },
+  "novadisc_grade_id": 26,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "pressure_max_bar": null,
+    "temperature_continuous_c": null,
+    "temperature_steam_c": null,
+    "pressure_max_mpa": null,
+    "simultaneous_tp_verified": false,
+    "basis": "reference_bounds_from_archived_sources_not_a_joint_operating_envelope",
+    "conditional_limits": []
+  },
+  "application_bounds": [],
+  "dimensions": {
+    "thicknesses_mm": [
+      0.3,
+      0.5,
+      0.75,
+      1.0,
+      1.5,
+      2.0,
+      3.0
+    ],
+    "thickness_range_mm": null,
+    "sheet_sizes_mm": [
+      [
+        1000,
+        1500
+      ],
+      [
+        1500,
+        1500
+      ],
+      [
+        3000,
+        1500
+      ]
+    ],
+    "conditions": [],
+    "raw": "/ Product data (Toleranzen nach DIN 28091-1 / tolerances acc. to DIN 28091-1):\nFormate / dimensions [mm] 1000 x 1500 / 1500 x 1500 / 3000 x 1500\nDicken / thicknesses [mm] 0,3 / 0,5 / 0,75 / 1,0 / 1,5 / 2,0 / 3,0\nWeitere Dicken auf Anfrage / further thicknesses on request",
+    "import_supply_form": "sheet_only"
+  },
+  "properties": [
+    {
+      "name": "density",
+      "label_as_extracted": "Dichte / density DIN 28090-2 ",
+      "value": 1.3,
+      "unit": "g/cm³",
+      "value_as_printed": "1,30",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "density",
+      "label_as_extracted": "Dichte / density DIN 28090-2 ",
+      "value": 1.3,
+      "unit": "g/cm³",
+      "value_as_printed": "1,30",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "density",
+      "label_as_extracted": "Dichte / density DIN 28090-2 ",
+      "value": 1.3,
+      "unit": "g/cm³",
+      "value_as_printed": "1,30",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "density",
+      "label_as_extracted": "Dichte / density DIN 28090-2 ",
+      "value": 1.3,
+      "unit": "g/cm³",
+      "value_as_printed": "1,30",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "residual_stress",
+      "label_as_extracted": "Druckstandfestigkeit / residual stress 300 °C DIN 52913 ",
+      "value": 44.0,
+      "unit": "N/mm²",
+      "value_as_printed": "44",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52913",
+      "conditions": {
+        "test_temperature_c": 300.0,
+        "is_operating_fluid_pressure": false,
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "residual_stress",
+      "label_as_extracted": "Druckstandfestigkeit / residual stress 300 °C DIN 52913 ",
+      "value": 34.0,
+      "unit": "N/mm²",
+      "value_as_printed": "34",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52913",
+      "conditions": {
+        "test_temperature_c": 300.0,
+        "is_operating_fluid_pressure": false,
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "residual_stress",
+      "label_as_extracted": "Druckstandfestigkeit / residual stress 300 °C DIN 52913 ",
+      "value": 20.0,
+      "unit": "N/mm²",
+      "value_as_printed": "20",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52913",
+      "conditions": {
+        "test_temperature_c": 300.0,
+        "is_operating_fluid_pressure": false,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "residual_stress",
+      "label_as_extracted": "Druckstandfestigkeit / residual stress 300 °C DIN 52913 ",
+      "value": 12.0,
+      "unit": "N/mm²",
+      "value_as_printed": "12",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52913",
+      "conditions": {
+        "test_temperature_c": 300.0,
+        "is_operating_fluid_pressure": false,
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "compressibility",
+      "label_as_extracted": "Zusammendrückung / compressibility ",
+      "value": 18.0,
+      "unit": "%",
+      "value_as_printed": "18",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "compressibility",
+      "label_as_extracted": "Zusammendrückung / compressibility ",
+      "value": 18.0,
+      "unit": "%",
+      "value_as_printed": "18",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "compressibility",
+      "label_as_extracted": "Zusammendrückung / compressibility ",
+      "value": 18.0,
+      "unit": "%",
+      "value_as_printed": "18",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "compressibility",
+      "label_as_extracted": "Zusammendrückung / compressibility ",
+      "value": 18.0,
+      "unit": "%",
+      "value_as_printed": "18",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "recovery",
+      "label_as_extracted": "Rückfederung / recovery ",
+      "value": 65.0,
+      "unit": "%",
+      "value_as_printed": "65",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "recovery",
+      "label_as_extracted": "Rückfederung / recovery ",
+      "value": 65.0,
+      "unit": "%",
+      "value_as_printed": "65",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "recovery",
+      "label_as_extracted": "Rückfederung / recovery ",
+      "value": 65.0,
+      "unit": "%",
+      "value_as_printed": "65",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "recovery",
+      "label_as_extracted": "Rückfederung / recovery ",
+      "value": 65.0,
+      "unit": "%",
+      "value_as_printed": "65",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "cold_compressibility",
+      "label_as_extracted": "Kaltstauchwertε / cold compressibility ",
+      "value": 12.0,
+      "unit": "%",
+      "value_as_printed": "12",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "cold_compressibility",
+      "label_as_extracted": "Kaltstauchwertε / cold compressibility ",
+      "value": 13.0,
+      "unit": "%",
+      "value_as_printed": "13",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "cold_compressibility",
+      "label_as_extracted": "Kaltstauchwertε / cold compressibility ",
+      "value": 16.0,
+      "unit": "%",
+      "value_as_printed": "16",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "cold_compressibility",
+      "label_as_extracted": "Kaltstauchwertε / cold compressibility ",
+      "value": 18.0,
+      "unit": "%",
+      "value_as_printed": "18",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "cold_recovery",
+      "label_as_extracted": "Kaltrückverformungswertε / cold recovery ",
+      "value": 6.0,
+      "unit": "%",
+      "value_as_printed": "6",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "cold_recovery",
+      "label_as_extracted": "Kaltrückverformungswertε / cold recovery ",
+      "value": 6.0,
+      "unit": "%",
+      "value_as_printed": "6",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "cold_recovery",
+      "label_as_extracted": "Kaltrückverformungswertε / cold recovery ",
+      "value": 7.0,
+      "unit": "%",
+      "value_as_printed": "7",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "cold_recovery",
+      "label_as_extracted": "Kaltrückverformungswertε / cold recovery ",
+      "value": 8.0,
+      "unit": "%",
+      "value_as_printed": "8",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "hot_creep",
+      "label_as_extracted": "Warmsetzwertε / hot creep ",
+      "value": 5.0,
+      "unit": "%",
+      "value_as_printed": "5",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 200,
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "hot_creep",
+      "label_as_extracted": "Warmsetzwertε / hot creep ",
+      "value": 9.0,
+      "unit": "%",
+      "value_as_printed": "9",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 200,
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "hot_creep",
+      "label_as_extracted": "Warmsetzwertε / hot creep ",
+      "value": 19.0,
+      "unit": "%",
+      "value_as_printed": "19",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 200,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "hot_creep",
+      "label_as_extracted": "Warmsetzwertε / hot creep ",
+      "value": 25.0,
+      "unit": "%",
+      "value_as_printed": "25",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 200,
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "hot_recovery",
+      "label_as_extracted": "Warmrückverformungswertε / hot recovery ",
+      "value": 2.0,
+      "unit": "%",
+      "value_as_printed": "2",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 200,
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "hot_recovery",
+      "label_as_extracted": "Warmrückverformungswertε / hot recovery ",
+      "value": 2.0,
+      "unit": "%",
+      "value_as_printed": "2",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 200,
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "hot_recovery",
+      "label_as_extracted": "Warmrückverformungswertε / hot recovery ",
+      "value": 2.0,
+      "unit": "%",
+      "value_as_printed": "2",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 200,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "hot_recovery",
+      "label_as_extracted": "Warmrückverformungswertε / hot recovery ",
+      "value": 2.0,
+      "unit": "%",
+      "value_as_printed": "2",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 200,
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "specific_leakage_rate",
+      "label_as_extracted": "Spezifische Leckagerate / specific leakage rate DIN 3535-6 ",
+      "value": 0.01,
+      "unit": "mg/m/s",
+      "value_as_printed": "0,01",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 3535-6",
+      "conditions": {
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "specific_leakage_rate",
+      "label_as_extracted": "Spezifische Leckagerate / specific leakage rate DIN 3535-6 ",
+      "value": 0.01,
+      "unit": "mg/m/s",
+      "value_as_printed": "0,01",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 3535-6",
+      "conditions": {
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "specific_leakage_rate",
+      "label_as_extracted": "Spezifische Leckagerate / specific leakage rate DIN 3535-6 ",
+      "value": 0.01,
+      "unit": "mg/m/s",
+      "value_as_printed": "0,01",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 3535-6",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "specific_leakage_rate",
+      "label_as_extracted": "Spezifische Leckagerate / specific leakage rate DIN 3535-6 ",
+      "value": 0.01,
+      "unit": "mg/m/s",
+      "value_as_printed": "0,01",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 3535-6",
+      "conditions": {
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "tensile_strength",
+      "label_as_extracted": "Zugfestigkeit quer / tensile strength transverse DIN 52910 ",
+      "value": 6.0,
+      "unit": "N/mm²",
+      "value_as_printed": "6",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52910",
+      "conditions": {
+        "orientation": "transverse",
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "tensile_strength",
+      "label_as_extracted": "Zugfestigkeit quer / tensile strength transverse DIN 52910 ",
+      "value": 6.0,
+      "unit": "N/mm²",
+      "value_as_printed": "6",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52910",
+      "conditions": {
+        "orientation": "transverse",
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "tensile_strength",
+      "label_as_extracted": "Zugfestigkeit quer / tensile strength transverse DIN 52910 ",
+      "value": 6.0,
+      "unit": "N/mm²",
+      "value_as_printed": "6",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52910",
+      "conditions": {
+        "orientation": "transverse",
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "tensile_strength",
+      "label_as_extracted": "Zugfestigkeit quer / tensile strength transverse DIN 52910 ",
+      "value": 6.0,
+      "unit": "N/mm²",
+      "value_as_printed": "6",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52910",
+      "conditions": {
+        "orientation": "transverse",
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "weight_change",
+      "label_as_extracted": "IRM 903 Änderung Gewicht / weight change ",
+      "value": 6.0,
+      "unit": "%",
+      "value_as_printed": "6",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "IRM 903",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "duration_h": 5,
+        "test_temperature_c": 150,
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "weight_change",
+      "label_as_extracted": "IRM 903 Änderung Gewicht / weight change ",
+      "value": 6.0,
+      "unit": "%",
+      "value_as_printed": "6",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "IRM 903",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "duration_h": 5,
+        "test_temperature_c": 150,
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "weight_change",
+      "label_as_extracted": "IRM 903 Änderung Gewicht / weight change ",
+      "value": 6.0,
+      "unit": "%",
+      "value_as_printed": "6",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "IRM 903",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "duration_h": 5,
+        "test_temperature_c": 150,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "weight_change",
+      "label_as_extracted": "IRM 903 Änderung Gewicht / weight change ",
+      "value": 6.0,
+      "unit": "%",
+      "value_as_printed": "6",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "IRM 903",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "duration_h": 5,
+        "test_temperature_c": 150,
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "thickness_change",
+      "label_as_extracted": "IRM 903 Änderung Dicke / thickness change ",
+      "value": 2.0,
+      "unit": "%",
+      "value_as_printed": "2",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "IRM 903",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "duration_h": 5,
+        "test_temperature_c": 150,
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "thickness_change",
+      "label_as_extracted": "IRM 903 Änderung Dicke / thickness change ",
+      "value": 2.0,
+      "unit": "%",
+      "value_as_printed": "2",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "IRM 903",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "duration_h": 5,
+        "test_temperature_c": 150,
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "thickness_change",
+      "label_as_extracted": "IRM 903 Änderung Dicke / thickness change ",
+      "value": 2.0,
+      "unit": "%",
+      "value_as_printed": "2",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "IRM 903",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "duration_h": 5,
+        "test_temperature_c": 150,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "thickness_change",
+      "label_as_extracted": "IRM 903 Änderung Dicke / thickness change ",
+      "value": 2.0,
+      "unit": "%",
+      "value_as_printed": "2",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "IRM 903",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "duration_h": 5,
+        "test_temperature_c": 150,
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "weight_change",
+      "label_as_extracted": "Fuel B Änderung Gewicht / weight change ",
+      "value": 7.0,
+      "unit": "%",
+      "value_as_printed": "7",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "Fuel B",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "duration_h": 5,
+        "test_temperature_c": 23,
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "weight_change",
+      "label_as_extracted": "Fuel B Änderung Gewicht / weight change ",
+      "value": 7.0,
+      "unit": "%",
+      "value_as_printed": "7",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "Fuel B",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "duration_h": 5,
+        "test_temperature_c": 23,
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "weight_change",
+      "label_as_extracted": "Fuel B Änderung Gewicht / weight change ",
+      "value": 7.0,
+      "unit": "%",
+      "value_as_printed": "7",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "Fuel B",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "duration_h": 5,
+        "test_temperature_c": 23,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "weight_change",
+      "label_as_extracted": "Fuel B Änderung Gewicht / weight change ",
+      "value": 7.0,
+      "unit": "%",
+      "value_as_printed": "7",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "Fuel B",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "duration_h": 5,
+        "test_temperature_c": 23,
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "thickness_change",
+      "label_as_extracted": "Fuel B Änderung Dicke / thickness change ",
+      "value": 6.0,
+      "unit": "%",
+      "value_as_printed": "6",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "Fuel B",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "duration_h": 5,
+        "test_temperature_c": 23,
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "thickness_change",
+      "label_as_extracted": "Fuel B Änderung Dicke / thickness change ",
+      "value": 6.0,
+      "unit": "%",
+      "value_as_printed": "6",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "Fuel B",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "duration_h": 5,
+        "test_temperature_c": 23,
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "thickness_change",
+      "label_as_extracted": "Fuel B Änderung Dicke / thickness change ",
+      "value": 6.0,
+      "unit": "%",
+      "value_as_printed": "6",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "Fuel B",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "duration_h": 5,
+        "test_temperature_c": 23,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "thickness_change",
+      "label_as_extracted": "Fuel B Änderung Dicke / thickness change ",
+      "value": 6.0,
+      "unit": "%",
+      "value_as_printed": "6",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "Fuel B",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "duration_h": 5,
+        "test_temperature_c": 23,
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "leachable_chloride_content",
+      "label_as_extracted": "Chloridgehalt löslich / leachable chloride content PV01605 ",
+      "value": 150.0,
+      "unit": "ppm",
+      "value_as_printed": "≤ 150",
+      "qualifier": "less_than_or_equal_as_printed",
+      "test_method_as_printed": "PV01605",
+      "conditions": {
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "leachable_chloride_content",
+      "label_as_extracted": "Chloridgehalt löslich / leachable chloride content PV01605 ",
+      "value": 150.0,
+      "unit": "ppm",
+      "value_as_printed": "≤ 150",
+      "qualifier": "less_than_or_equal_as_printed",
+      "test_method_as_printed": "PV01605",
+      "conditions": {
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "leachable_chloride_content",
+      "label_as_extracted": "Chloridgehalt löslich / leachable chloride content PV01605 ",
+      "value": 150.0,
+      "unit": "ppm",
+      "value_as_printed": "≤ 150",
+      "qualifier": "less_than_or_equal_as_printed",
+      "test_method_as_printed": "PV01605",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "leachable_chloride_content",
+      "label_as_extracted": "Chloridgehalt löslich / leachable chloride content PV01605 ",
+      "value": 150.0,
+      "unit": "ppm",
+      "value_as_printed": "≤ 150",
+      "qualifier": "less_than_or_equal_as_printed",
+      "test_method_as_printed": "PV01605",
+      "conditions": {
+        "sample_thickness_mm": 3.0
+      },
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    }
+  ],
+  "physical_properties_raw": "Dicke / thickness [mm] 0,50 1,00 2,00 3,00\nDichte / density DIN 28090-2 [g/cm³] 1,30 1,30 1,30 1,30\nDruckstandfestigkeit / residual stress 300 °C DIN 52913 [N/mm²] 44 34 20 12\nZusammendrückung / compressibility [%] 18 18 18 18\nASTM F 36 J\nRückfederung / recovery [%] 65 65 65 65\nKaltstauchwertε / cold compressibility [%] 12 13 16 18\nKSW\nKaltrückverformungswertε / cold recovery [%] 6 6 7 8\nKRW\nDIN 28090-2\nWarmsetzwertε / hot creep [%] 5 9 19 25\nWSW/200\nWarmrückverformungswertε / hot recovery [%] 2 2 2 2\nWRW/200\nSpezifische Leckagerate / specific leakage rate DIN 3535-6 [mg/m/s] 0,01 0,01 0,01 0,01\nZugfestigkeit quer / tensile strength transverse DIN 52910 [N/mm²] 6 6 6 6\nMedienbeständigkeit / fluid resistance ASTM F 146\nIRM 903 Änderung Gewicht / weight change [%] 6 6 6 6\n5 h / 150 °C\nIRM 903 Änderung Dicke / thickness change [%] 2 2 2 2\nFuel B Änderung Gewicht / weight change [%] 7 7 7 7\n5 h / 23 °C\nFuel B Änderung Dicke / thickness change [%] 6 6 6 6\nChloridgehalt löslich / leachable chloride content PV01605 [ppm] ≤ 150 ≤ 150 ≤ 150 ≤ 150",
+  "certification_labels": [
+    {
+      "label": "BAM",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "Blow-out VDI 2200",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "BS 7531 Grade X",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "DIN EN 16421",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "DNV GL",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "DVGW",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "EG 1935/2004",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "FDA",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "HTB DIN 30653",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "KTW-BWGL (P2)",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "SVGW",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "TA Luft",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "WRAS",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false
+    }
+  ],
+  "parameter_provenance": {
+    "composition": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "title": "Technical Data Sheet novapress® 880",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2025-10-28",
+        "number": "01608",
+        "version": 12
+      },
+      "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+    },
+    "dimensions": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "title": "Technical Data Sheet novapress® 880",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2025-10-28",
+        "number": "01608",
+        "version": 12
+      },
+      "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+    },
+    "properties": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "title": "Technical Data Sheet novapress® 880",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2025-10-28",
+        "number": "01608",
+        "version": 12
+      },
+      "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+    },
+    "certification_labels": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "title": "Technical Data Sheet novapress® 880",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2025-10-28",
+        "number": "01608",
+        "version": 12
+      },
+      "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+    }
+  },
+  "notes": [
+    "Thông số vật lý là giá trị điển hình của mẫu theo TDS, không phải giới hạn áp suất trong đường ống.",
+    "Chưa nội suy hoặc số hóa biểu đồ áp suất–nhiệt độ từ brochure; cần dữ liệu ứng dụng tương ứng hoặc novaDISC."
+  ],
+  "variants": [],
+  "source_conflicts": [],
+  "native_grade_aliases": [],
+  "pt_charts": [
+    {
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_brochure_de-en.pdf",
+      "pdf_page": 9,
+      "digitized": false,
+      "conditions": "2.0 mm thickness, raised-face/smooth flanges; cautious estimates rather than specific operational limits, as stated by manufacturer.",
+      "points": null
+    }
+  ],
+  "brand_display": "Frenzelit",
+  "manufacturer": "Frenzelit GmbH",
+  "model_code": "novapress 880",
+  "model_key": "novapress 880",
+  "legacy_id": "f-novapress-880",
+  "aliases": [
+    "novapress 880",
+    "Frenzelit novapress 880"
+  ],
+  "import_scope": "cuttable_gasket_sheet",
+  "identity_basis": "individual_manufacturer_tds_in_archived_research",
+  "current_status_verified": false,
+  "engineering_review_required": true,
+  "product_images": [
+    {
+      "id": "frenzelit-image-001",
+      "file": "assets/products/frenzelit-001.jpg",
+      "product_ids": [
+        "frenzelit-novapress-880"
+      ],
+      "scope": "exact_named_product",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "novapress-880-brochure-de-en",
+        "pdf_page": 4,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_brochure_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_brochure_de-en.pdf",
+        "page_text": "source-pages/novapress-880-brochure-de-en-p004.md",
+        "page_image": "assets/pages/novapress-880-brochure-de-en-p004.jpg"
+      },
+      "bbox_page_fraction": [
+        0.0,
+        0.73,
+        1,
+        0.995
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    }
+  ],
+  "raw_properties": [
+    {
+      "raw": "Dicke / thickness [mm] 0,50 1,00 2,00 3,00",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Dichte / density DIN 28090-2 [g/cm³] 1,30 1,30 1,30 1,30",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Druckstandfestigkeit / residual stress 300 °C DIN 52913 [N/mm²] 44 34 20 12",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Zusammendrückung / compressibility [%] 18 18 18 18",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "ASTM F 36 J",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Rückfederung / recovery [%] 65 65 65 65",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Kaltstauchwertε / cold compressibility [%] 12 13 16 18",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Kaltrückverformungswertε / cold recovery [%] 6 6 7 8",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "DIN 28090-2",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Warmsetzwertε / hot creep [%] 5 9 19 25",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Warmrückverformungswertε / hot recovery [%] 2 2 2 2",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Spezifische Leckagerate / specific leakage rate DIN 3535-6 [mg/m/s] 0,01 0,01 0,01 0,01",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Zugfestigkeit quer / tensile strength transverse DIN 52910 [N/mm²] 6 6 6 6",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Medienbeständigkeit / fluid resistance ASTM F 146",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "IRM 903 Änderung Gewicht / weight change [%] 6 6 6 6",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "IRM 903 Änderung Dicke / thickness change [%] 2 2 2 2",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Fuel B Änderung Gewicht / weight change [%] 7 7 7 7",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Fuel B Änderung Dicke / thickness change [%] 6 6 6 6",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Chloridgehalt löslich / leachable chloride content PV01605 [ppm] ≤ 150 ≤ 150 ≤ 150 ≤ 150",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    }
+  ],
+  "quality": {
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "universal_pressure_limit_not_published_or_not_normalized"
+    ]
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "novapress-880-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+      "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+    },
+    "composition": {
+      "source_id": "novapress-880-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+      "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+    }
+  },
+  "tds_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+  "tds_source_ref": {
+    "source_id": "novapress-880-tdb-tds-de-en",
+    "pdf_page": 1,
+    "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+    "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+    "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+    "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+  },
+  "source_refs": [
+    {
+      "source_url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novapress-gasket-materials",
+      "pdf_page": null,
+      "status": "archived_web_page_or_linked_document_not_downloaded"
+    },
+    {
+      "source_id": "novapress-880-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+      "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+      "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+    },
+    {
+      "source_id": "novapress-880-brochure-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_brochure_de-en.pdf",
+      "pdf_file": "source/pdf/novapress_880_brochure_de-en.pdf",
+      "page_text": "source-pages/novapress-880-brochure-de-en-p001.md",
+      "page_image": "assets/pages/novapress-880-brochure-de-en-p001.jpg"
+    }
+  ],
+  "standards_claims": [
+    {
+      "label": "BAM",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "Blow-out VDI 2200",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "BS 7531 Grade X",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "DIN EN 16421",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "DNV GL",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "DVGW",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "EG 1935/2004",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "FDA",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "HTB DIN 30653",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "KTW-BWGL (P2)",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "SVGW",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "TA Luft",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "WRAS",
+      "status": "manufacturer_tds_claim",
+      "scope": "novapress 880",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novapress® 880",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-10-28",
+          "number": "01608",
+          "version": 12
+        },
+        "sha256": "83b4c530b7a40ed963d1da66fa7565912d114cea4571280e2028458f91aef6fd"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novapress-880-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novapress-880-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novapress-880-tdb-tds-de-en-p001.jpg"
+      }
+    }
+  ],
+  "color_as_printed": "beige (pigmentfrei) / beige (without colour-pigments)",
+  "composition_source_text": "Dichtungswerkstoff auf Basis von hochwertigen Aramidfasern und speziellen Funktionsfüllstoffen, gebunden mit NBR.\nGasket material based on high-quality aramid fibers and special functional fillers, bonded with NBR.",
+  "tds_sample_thicknesses_mm": [
+    0.5,
+    1.0,
+    2.0,
+    3.0
+  ],
+  "pt_envelope": {
+    "status": "native_medium_specific_numeric_profiles_available",
+    "native_grade_id": 26,
+    "profile_ids": [
+      "p_cce6f4948da83e7f",
+      "p_a1657dd6b37f4033",
+      "p_b2a1a93830407fbd",
+      "p_71e55eede0c5a8c5",
+      "p_6ce582f0eb2c0429",
+      "p_5144982d453671aa",
+      "p_fee393188f7318c5"
+    ],
+    "profiles_file": "pt-curves.json",
+    "media_file": "chemical-compatibility.json",
+    "brochure_charts": [
+      {
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_brochure_de-en.pdf",
+        "pdf_page": 9,
+        "digitized": false,
+        "conditions": "2.0 mm thickness, raised-face/smooth flanges; cautious estimates rather than specific operational limits, as stated by manufacturer.",
+        "points": null,
+        "source_ref": {
+          "source_id": "novapress-880-brochure-de-en",
+          "pdf_page": 9,
+          "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_brochure_de-en.pdf",
+          "pdf_file": "source/pdf/novapress_880_brochure_de-en.pdf",
+          "page_text": "source-pages/novapress-880-brochure-de-en-p009.md",
+          "page_image": "assets/pages/novapress-880-brochure-de-en-p009.jpg"
+        }
+      }
+    ],
+    "single_universal_curve": null,
+    "notes": [
+      "Native numeric points are separate from brochure chart images. No pixel-based digitization is claimed."
+    ]
+  },
+  "chemical_compatibility": {
+    "matrix_file": "chemical-compatibility.json",
+    "rating_system": "native_medium_specific_pt_profiles_not_ABC",
+    "native_grade_id": 26,
+    "notes": [
+      "No profile for an unreturned grade/medium is not a fabricated chemical incompatibility rating."
+    ]
+  },
+  "supply_form_scope": "sheet_only",
+  "ready_made_gasket": false
+}

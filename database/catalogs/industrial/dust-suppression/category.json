@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "dust-suppression",
+  "legacyId": "dust_suppression",
+  "groupId": "industrial",
+  "label": "Hệ thống phun sương dập bụi",
+  "migrationStatus": "pending"
+}
+

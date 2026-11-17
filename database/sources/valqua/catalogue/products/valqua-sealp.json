@@ -1,0 +1,136 @@
+{
+  "id": "valqua-sealp",
+  "brand": "VALQUA",
+  "manufacturer_as_printed": "NIPPON VALQUA INDUSTRIES",
+  "model_code": "SEALP",
+  "variant_key": null,
+  "is_series": false,
+  "catalogue_code_raw": "（SEALP）",
+  "name_en": "SEALPASTE",
+  "title": "VALQUA SEALP",
+  "aliases": [
+    "SEALP",
+    "（SEALP）",
+    "SEALPASTE"
+  ],
+  "category": "paste",
+  "family": "Gasket Paste",
+  "product_type": "gasket_paste",
+  "import_scope": "accessory",
+  "composition": null,
+  "features_en": "Light brown paste containing a special non-drying oil adhesive, compounded with inorganic filler material and a small amount of solvent.",
+  "applications_en": null,
+  "color": "Light brown",
+  "chemical_compatibility": {
+    "suitable_fluids_text": "When handling water, air and hydrocarbons such as gasoline, kerosene, lubricating oil, natural gas, LPG, refrigerants, hydrogen sulfide, ethylene, butane, and ethane, and also where the prevention of crevice corrosion on the flange surface is required.",
+    "unsuitable_fluids_text": null,
+    "rating_system": null,
+    "notes": []
+  },
+  "limits": {
+    "temperature_min_c": -50,
+    "temperature_max_c": 300,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "pressure_reference": "not_stated",
+    "basis": "paste_temperature_range_not_gasket_operating_limit",
+    "simultaneous_tp_verified": false,
+    "pressure_by_fluid": [],
+    "conditional_limits": [],
+    "source_refs": [
+      {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 29,
+        "printed_page": 26,
+        "table_id": "pdf-29-table-01",
+        "section": null,
+        "page_text": "source-pages/page-29.md",
+        "page_image": "assets/pages/page-29.jpg"
+      }
+    ]
+  },
+  "dimensions": {
+    "options": [
+      {
+        "packing": "800g metallic container with brush"
+      }
+    ],
+    "source_refs": []
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [],
+  "certifications": [],
+  "claims": [],
+  "notes": [
+    "Phụ trợ bôi mặt gioăng; không phải cấp vật liệu gioăng. Phải bôi lớp mỏng và đều theo lưu ý trang nguồn."
+  ],
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "composition",
+      "applications_en"
+    ],
+    "pt_status": "not_identified",
+    "requires_engineering_review": true
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 51,
+      "printed_page": 48,
+      "table_id": "pdf-51-table-01",
+      "section": null,
+      "page_text": "source-pages/page-51.md",
+      "page_image": "assets/pages/page-51.jpg",
+      "row_1_based": 43,
+      "side": "right"
+    },
+    "fields": {
+      "features_en": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 29,
+        "printed_page": 26,
+        "table_id": "pdf-29-table-01",
+        "section": null,
+        "page_text": "source-pages/page-29.md",
+        "page_image": "assets/pages/page-29.jpg"
+      }
+    }
+  },
+  "source_pages_printed": [
+    26
+  ],
+  "source_pages_pdf": [
+    29
+  ],
+  "source_refs": [
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 29,
+      "printed_page": 26,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-29.md",
+      "page_image": "assets/pages/page-29.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-29-table-01"
+  ],
+  "product_images": [],
+  "source_page_images": [
+    "assets/pages/page-29.jpg"
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "source_raster_image_ids": [
+    "pdf-29-image-01"
+  ]
+}

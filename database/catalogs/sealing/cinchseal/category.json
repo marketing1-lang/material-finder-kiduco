@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "cinchseal",
+  "legacyId": "cinchseal",
+  "groupId": "sealing",
+  "label": "Phớt trục quay (CinchSeal)",
+  "migrationStatus": "pending"
+}
+

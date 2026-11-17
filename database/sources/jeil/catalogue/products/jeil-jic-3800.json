@@ -1,0 +1,306 @@
+{
+  "id": "jeil-jic-3800",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 3800",
+  "model_key": "3800",
+  "title": "JEIL JIC 3800 — Metal O-Ring",
+  "name_en": "Metal O-Ring",
+  "aliases": [
+    "JIC 3800",
+    "JIC3800",
+    "JEIL 3800"
+  ],
+  "is_series": true,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "metal_o_ring",
+  "import_scope": "separate_product_type",
+  "composition": "Welded SUS321 or Inconel 600 tube with optional PTFE coating or silver plating",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "pressure_as_printed": null,
+    "basis": "not_stated_or_not_normalized",
+    "peak_limits": [],
+    "conditional_limits": [
+      {
+        "condition": "SUS321 / None",
+        "temperature_min_c": -250,
+        "temperature_max_c": 300,
+        "pressure_kgf_cm2": null,
+        "pressure_max_mpa": null,
+        "basis": "conditional_service_limit",
+        "simultaneous_tp_verified": false,
+        "source_ref": {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 42,
+          "printed_page": 44,
+          "section": null,
+          "page_text": "source-pages/page-042.md",
+          "page_image": "assets/pages/page-042.jpg"
+        }
+      },
+      {
+        "condition": "SUS321 / PTFE",
+        "temperature_min_c": -250,
+        "temperature_max_c": 250,
+        "pressure_kgf_cm2": null,
+        "pressure_max_mpa": null,
+        "basis": "conditional_service_limit",
+        "simultaneous_tp_verified": false,
+        "source_ref": {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 42,
+          "printed_page": 44,
+          "section": null,
+          "page_text": "source-pages/page-042.md",
+          "page_image": "assets/pages/page-042.jpg"
+        }
+      },
+      {
+        "condition": "SUS321 / Silver",
+        "temperature_min_c": null,
+        "temperature_max_c": 300,
+        "pressure_kgf_cm2": null,
+        "pressure_max_mpa": null,
+        "basis": "conditional_service_limit",
+        "simultaneous_tp_verified": false,
+        "source_ref": {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 42,
+          "printed_page": 44,
+          "section": null,
+          "page_text": "source-pages/page-042.md",
+          "page_image": "assets/pages/page-042.jpg"
+        }
+      },
+      {
+        "condition": "Inconel600 / None",
+        "temperature_min_c": null,
+        "temperature_max_c": 500,
+        "pressure_kgf_cm2": null,
+        "pressure_max_mpa": null,
+        "basis": "conditional_service_limit",
+        "simultaneous_tp_verified": false,
+        "source_ref": {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 42,
+          "printed_page": 44,
+          "section": null,
+          "page_text": "source-pages/page-042.md",
+          "page_image": "assets/pages/page-042.jpg"
+        }
+      },
+      {
+        "condition": "Inconel600 / PTFE",
+        "temperature_min_c": null,
+        "temperature_max_c": 250,
+        "pressure_kgf_cm2": null,
+        "pressure_max_mpa": null,
+        "basis": "conditional_service_limit",
+        "simultaneous_tp_verified": false,
+        "source_ref": {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 42,
+          "printed_page": 44,
+          "section": null,
+          "page_text": "source-pages/page-042.md",
+          "page_image": "assets/pages/page-042.jpg"
+        }
+      },
+      {
+        "condition": "Inconel600 / Silver",
+        "temperature_min_c": null,
+        "temperature_max_c": 500,
+        "pressure_kgf_cm2": null,
+        "pressure_max_mpa": null,
+        "basis": "conditional_service_limit",
+        "simultaneous_tp_verified": false,
+        "source_ref": {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 42,
+          "printed_page": 44,
+          "section": null,
+          "page_text": "source-pages/page-042.md",
+          "page_image": "assets/pages/page-042.jpg"
+        }
+      }
+    ],
+    "pressure_by_application": [
+      {
+        "application": "Water",
+        "pressure_kgf_cm2_as_printed": 4000,
+        "pressure_mpa": 392.266,
+        "source_ref": {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 42,
+          "printed_page": 44,
+          "section": null,
+          "page_text": "source-pages/page-042.md",
+          "page_image": "assets/pages/page-042.jpg"
+        }
+      },
+      {
+        "application": "Gases",
+        "pressure_kgf_cm2_as_printed": 3000,
+        "pressure_mpa": 294.1995,
+        "source_ref": {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 42,
+          "printed_page": 44,
+          "section": null,
+          "page_text": "source-pages/page-042.md",
+          "page_image": "assets/pages/page-042.jpg"
+        }
+      },
+      {
+        "application": "Vacuum",
+        "value_as_extracted": "up to 106 mm Hg",
+        "value": null,
+        "normalization_status": "superscript_or_minus_sign_ambiguous_verify_page",
+        "source_ref": {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 42,
+          "printed_page": 44,
+          "section": null,
+          "page_text": "source-pages/page-042.md",
+          "page_image": "assets/pages/page-042.jpg"
+        }
+      }
+    ],
+    "pressure_class_as_printed": null,
+    "simultaneous_tp_verified": false
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [
+    {
+      "variant_key": "3800-P",
+      "description": "Standard type, vacuum to 70 kgf/cm2",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 42,
+        "printed_page": 44,
+        "section": null,
+        "page_text": "source-pages/page-042.md",
+        "page_image": "assets/pages/page-042.jpg"
+      }
+    },
+    {
+      "variant_key": "3800-V",
+      "description": "Vented self-sealing type, above 70 kgf/cm2",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 42,
+        "printed_page": 44,
+        "section": null,
+        "page_text": "source-pages/page-042.md",
+        "page_image": "assets/pages/page-042.jpg"
+      }
+    }
+  ],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": null,
+    "rating_column": null,
+    "scope": "not_assigned",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "notes": []
+  },
+  "standards_claims": [],
+  "application_guidance": [],
+  "notes": [],
+  "source_pages_pdf": [
+    4,
+    42
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 4,
+      "printed_page": null,
+      "section": null,
+      "page_text": "source-pages/page-004.md",
+      "page_image": "assets/pages/page-004.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 42,
+      "printed_page": 44,
+      "section": null,
+      "page_text": "source-pages/page-042.md",
+      "page_image": "assets/pages/page-042.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p004-t01",
+    "jeil-p004-t02",
+    "jeil-p042-t01",
+    "jeil-p042-t02",
+    "jeil-p042-t03",
+    "jeil-p042-t04",
+    "jeil-p042-t05"
+  ],
+  "source_page_images": [
+    "assets/pages/page-004.jpg",
+    "assets/pages/page-042.jpg"
+  ],
+  "product_images": [],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 4,
+      "printed_page": null,
+      "section": null,
+      "page_text": "source-pages/page-004.md",
+      "page_image": "assets/pages/page-004.jpg"
+    },
+    "fields": {
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 4,
+          "printed_page": null,
+          "section": "Description / heading",
+          "page_text": "source-pages/page-004.md",
+          "page_image": "assets/pages/page-004.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "unconditional_temperature_limit",
+      "unconditional_pressure_limit",
+      "individual_product_image"
+    ]
+  },
+  "engineering_review_required": true,
+  "known_issue_indices": [
+    11,
+    12,
+    15
+  ]
+}

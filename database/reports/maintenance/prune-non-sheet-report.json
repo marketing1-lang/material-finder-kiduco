@@ -1,0 +1,909 @@
+{
+  "generated_at": "2026-10-28",
+  "rule": "Chỉ giữ gioăng tấm phẳng (gasket sheet). Loại bỏ gioăng bán kim loại, dây chèn, băng/dây đệm tự dính, bộ cách điện, vật liệu dệt và vật liệu màng.",
+  "kept_product_types": [
+    "flat_gasket_sheet",
+    "sheet_gasket",
+    "compressed_fiber_sheet",
+    "graphite_sheet",
+    "ptfe_sheet",
+    "mica_sheet",
+    "rubber_sheet_gasket"
+  ],
+  "removed": [
+    {
+      "brand": "Garlock",
+      "style": "3522",
+      "id": "g-3522",
+      "product_type": "diaphragm_material"
+    },
+    {
+      "brand": "Chesterton",
+      "style": "185 Joint Sealant",
+      "id": "ch-185",
+      "product_type": "joint_sealant_tape"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 4204",
+      "id": "jeil-jic-4204",
+      "product_type": "graphite_tape"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 4205",
+      "id": "jeil-jic-4205",
+      "product_type": "graphite_tape"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 8310",
+      "id": "jeil-jic-8310",
+      "product_type": "ptfe_envelope_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 8313",
+      "id": "jeil-jic-8313",
+      "product_type": "ptfe_envelope_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 6066",
+      "id": "jeil-jic-6066",
+      "product_type": "ptfe_joint_sealant"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3804-NA",
+      "id": "jeil-jic-3804-na",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3804-SF",
+      "id": "jeil-jic-3804-sf",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3804-TF",
+      "id": "jeil-jic-3804-tf",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3806-NA",
+      "id": "jeil-jic-3806-na",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3806-SF",
+      "id": "jeil-jic-3806-sf",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3806-TF",
+      "id": "jeil-jic-3806-tf",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3808-NA",
+      "id": "jeil-jic-3808-na",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3808-SF",
+      "id": "jeil-jic-3808-sf",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3808-TF",
+      "id": "jeil-jic-3808-tf",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3804-R-NA",
+      "id": "jeil-jic-3804-r-na",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3804-R-SF",
+      "id": "jeil-jic-3804-r-sf",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3804-R-TF",
+      "id": "jeil-jic-3804-r-tf",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3806-R-NA",
+      "id": "jeil-jic-3806-r-na",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3806-R-SF",
+      "id": "jeil-jic-3806-r-sf",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3806-R-TF",
+      "id": "jeil-jic-3806-r-tf",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3808-R-NA",
+      "id": "jeil-jic-3808-r-na",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3808-R-SF",
+      "id": "jeil-jic-3808-r-sf",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3808-R-TF",
+      "id": "jeil-jic-3808-r-tf",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3834-NA",
+      "id": "jeil-jic-3834-na",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3834-SF",
+      "id": "jeil-jic-3834-sf",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3834-TF",
+      "id": "jeil-jic-3834-tf",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3836-NA",
+      "id": "jeil-jic-3836-na",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3836-SF",
+      "id": "jeil-jic-3836-sf",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3836-TF",
+      "id": "jeil-jic-3836-tf",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3838-NA",
+      "id": "jeil-jic-3838-na",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3838-SF",
+      "id": "jeil-jic-3838-sf",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3838-TF",
+      "id": "jeil-jic-3838-tf",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3834-R-NA",
+      "id": "jeil-jic-3834-r-na",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3834-R-SF",
+      "id": "jeil-jic-3834-r-sf",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3834-R-TF",
+      "id": "jeil-jic-3834-r-tf",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3836-R-NA",
+      "id": "jeil-jic-3836-r-na",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3836-R-SF",
+      "id": "jeil-jic-3836-r-sf",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3836-R-TF",
+      "id": "jeil-jic-3836-r-tf",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3838-R-NA",
+      "id": "jeil-jic-3838-r-na",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3838-R-SF",
+      "id": "jeil-jic-3838-r-sf",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3838-R-TF",
+      "id": "jeil-jic-3838-r-tf",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 380□-Multi-Filler",
+      "id": "jeil-jic-380-x-multi-filler",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 380□-R-Multi-Filler",
+      "id": "jeil-jic-380-x-r-multi-filler",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 383□-Multi-Filler",
+      "id": "jeil-jic-383-x-multi-filler",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 383□-R-Multi-Filler",
+      "id": "jeil-jic-383-x-r-multi-filler",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 380□-HT",
+      "id": "jeil-jic-380-x-ht",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 380□-R-HT",
+      "id": "jeil-jic-380-x-r-ht",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 383□-HT",
+      "id": "jeil-jic-383-x-ht",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 383□-R-HT",
+      "id": "jeil-jic-383-x-r-ht",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 380□-HTG",
+      "id": "jeil-jic-380-x-htg",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 380□-R-HTG",
+      "id": "jeil-jic-380-x-r-htg",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 383□-HTG",
+      "id": "jeil-jic-383-x-htg",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 383□-R-HTG",
+      "id": "jeil-jic-383-x-r-htg",
+      "product_type": "spiral_wound_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3840-NA",
+      "id": "jeil-jic-3840-na",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3840-SF",
+      "id": "jeil-jic-3840-sf",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3840-CE",
+      "id": "jeil-jic-3840-ce",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3841-NA",
+      "id": "jeil-jic-3841-na",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3841-SF",
+      "id": "jeil-jic-3841-sf",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3841-TF",
+      "id": "jeil-jic-3841-tf",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3841-CE",
+      "id": "jeil-jic-3841-ce",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3860-NA",
+      "id": "jeil-jic-3860-na",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3860-SF",
+      "id": "jeil-jic-3860-sf",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3860-CE",
+      "id": "jeil-jic-3860-ce",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3842-NA",
+      "id": "jeil-jic-3842-na",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3842-SF",
+      "id": "jeil-jic-3842-sf",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3842-TF",
+      "id": "jeil-jic-3842-tf",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3842-CE",
+      "id": "jeil-jic-3842-ce",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3843-NA",
+      "id": "jeil-jic-3843-na",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3843-SF",
+      "id": "jeil-jic-3843-sf",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3843-TF",
+      "id": "jeil-jic-3843-tf",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3843-CE",
+      "id": "jeil-jic-3843-ce",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3840-NA(SF)",
+      "id": "jeil-jic-3840-na-sf",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3840-SF(SF)",
+      "id": "jeil-jic-3840-sf-sf",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3840-CE(SF)",
+      "id": "jeil-jic-3840-ce-sf",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3841-NA(SF)",
+      "id": "jeil-jic-3841-na-sf",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3841-SF(SF)",
+      "id": "jeil-jic-3841-sf-sf",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3841-TF(SF)",
+      "id": "jeil-jic-3841-tf-sf",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3841-CE(SF)",
+      "id": "jeil-jic-3841-ce-sf",
+      "product_type": "metal_jacketed_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3850-SE",
+      "id": "jeil-jic-3850-se",
+      "product_type": "kammprofile_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3850-SEB",
+      "id": "jeil-jic-3850-seb",
+      "product_type": "kammprofile_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3850-SEC",
+      "id": "jeil-jic-3850-sec",
+      "product_type": "kammprofile_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3850-V",
+      "id": "jeil-jic-3850-v",
+      "product_type": "ring_joint_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3850-C",
+      "id": "jeil-jic-3850-c",
+      "product_type": "ring_joint_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3850-BX",
+      "id": "jeil-jic-3850-bx",
+      "product_type": "ring_joint_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3850-RX",
+      "id": "jeil-jic-3850-rx",
+      "product_type": "ring_joint_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3850-P",
+      "id": "jeil-jic-3850-p",
+      "product_type": "metal_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3850-L",
+      "id": "jeil-jic-3850-l",
+      "product_type": "metal_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3850-DC",
+      "id": "jeil-jic-3850-dc",
+      "product_type": "metal_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3850-B",
+      "id": "jeil-jic-3850-b",
+      "product_type": "metal_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3850-D",
+      "id": "jeil-jic-3850-d",
+      "product_type": "metal_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3850-WR",
+      "id": "jeil-jic-3850-wr",
+      "product_type": "metal_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3850-COR(SF)",
+      "id": "jeil-jic-3850-cor-sf",
+      "product_type": "metal_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3800",
+      "id": "jeil-jic-3800",
+      "product_type": "metal_o_ring"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 7000",
+      "id": "jeil-jic-7000",
+      "product_type": "insulation_textile"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 7200",
+      "id": "jeil-jic-7200",
+      "product_type": "insulation_textile"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 7300",
+      "id": "jeil-jic-7300",
+      "product_type": "insulation_textile"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 7400",
+      "id": "jeil-jic-7400",
+      "product_type": "insulation_textile"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 7500",
+      "id": "jeil-jic-7500",
+      "product_type": "insulation_textile"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 7600",
+      "id": "jeil-jic-7600",
+      "product_type": "insulation_textile"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3020",
+      "id": "jeil-jic-3020",
+      "product_type": "gland_packing"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3020-I",
+      "id": "jeil-jic-3020-i",
+      "product_type": "gland_packing"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3063",
+      "id": "jeil-jic-3063",
+      "product_type": "gland_packing"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3064",
+      "id": "jeil-jic-3064",
+      "product_type": "gland_packing"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3065",
+      "id": "jeil-jic-3065",
+      "product_type": "gland_packing"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3067",
+      "id": "jeil-jic-3067",
+      "product_type": "gland_packing"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3076",
+      "id": "jeil-jic-3076",
+      "product_type": "gland_packing"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3076W",
+      "id": "jeil-jic-3076w",
+      "product_type": "gland_packing"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3069",
+      "id": "jeil-jic-3069",
+      "product_type": "hatch_cover_packing"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3069-GS",
+      "id": "jeil-jic-3069-gs",
+      "product_type": "hatch_cover_packing"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3072",
+      "id": "jeil-jic-3072",
+      "product_type": "gland_packing"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3074",
+      "id": "jeil-jic-3074",
+      "product_type": "gland_packing"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3074-CR",
+      "id": "jeil-jic-3074-cr",
+      "product_type": "gland_packing"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3075",
+      "id": "jeil-jic-3075",
+      "product_type": "gland_packing"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3094",
+      "id": "jeil-jic-3094",
+      "product_type": "gland_packing"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3095",
+      "id": "jeil-jic-3095",
+      "product_type": "gland_packing"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3077",
+      "id": "jeil-jic-3077",
+      "product_type": "gland_packing"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3080",
+      "id": "jeil-jic-3080",
+      "product_type": "gland_packing"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 3085",
+      "id": "jeil-jic-3085",
+      "product_type": "gland_packing"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 4101",
+      "id": "jeil-jic-4101",
+      "product_type": "gland_packing"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 4101-VOC",
+      "id": "jeil-jic-4101-voc",
+      "product_type": "gland_packing"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 9010-EPDM",
+      "id": "jeil-jic-9010-epdm",
+      "product_type": "ptfe_rubber_composite_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 7700-R",
+      "id": "jeil-jic-7700-r",
+      "product_type": "flange_insulation_kit"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 7700-F",
+      "id": "jeil-jic-7700-f",
+      "product_type": "flange_insulation_kit"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 7700-RJ",
+      "id": "jeil-jic-7700-rj",
+      "product_type": "flange_insulation_kit"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 9020-CP",
+      "id": "jeil-jic-9020-cp",
+      "product_type": "insulating_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 9210-ER",
+      "id": "jeil-jic-9210-er",
+      "product_type": "insulating_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 9220-PR",
+      "id": "jeil-jic-9220-pr",
+      "product_type": "insulating_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 9230-ES",
+      "id": "jeil-jic-9230-es",
+      "product_type": "insulating_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 9310-OS",
+      "id": "jeil-jic-9310-os",
+      "product_type": "insulating_gasket"
+    },
+    {
+      "brand": "JEIL",
+      "style": "JIC 9320-OS",
+      "id": "jeil-jic-9320-os",
+      "product_type": "insulating_gasket"
+    }
+  ],
+  "kept_total": 214,
+  "removed_total": 132,
+  "removed_by_type": {
+    "diaphragm_material": 1,
+    "joint_sealant_tape": 1,
+    "graphite_tape": 2,
+    "ptfe_envelope_gasket": 2,
+    "ptfe_joint_sealant": 1,
+    "spiral_wound_gasket": 48,
+    "metal_jacketed_gasket": 25,
+    "kammprofile_gasket": 3,
+    "ring_joint_gasket": 4,
+    "metal_gasket": 7,
+    "metal_o_ring": 1,
+    "insulation_textile": 6,
+    "gland_packing": 19,
+    "hatch_cover_packing": 2,
+    "ptfe_rubber_composite_gasket": 1,
+    "flange_insulation_kit": 3,
+    "insulating_gasket": 6
+  },
+  "removed_by_brand": {
+    "Garlock": 1,
+    "Chesterton": 1,
+    "JEIL": 130
+  },
+  "assets_deleted": [
+    "assets/g-3522-product_image.jpg",
+    "assets/ch-185-product_image.webp",
+    "assets/jeil-p017-017.webp",
+    "assets/jeil-p019-019.webp",
+    "assets/jeil-p019-020.webp",
+    "assets/jeil-p021-022.webp",
+    "assets/jeil-p026-024.webp",
+    "assets/jeil-p027-025.webp",
+    "assets/jeil-p027-027.webp",
+    "assets/jeil-p027-026.webp",
+    "assets/jeil-p027-028.webp",
+    "assets/jeil-p030-029.webp",
+    "assets/jeil-p033-030.webp",
+    "assets/jeil-p041-031.webp",
+    "assets/jeil-p045-032.webp",
+    "assets/jeil-p045-033.webp",
+    "assets/jeil-p046-034.webp",
+    "assets/jeil-p046-035.webp",
+    "assets/jeil-p046-036.webp",
+    "assets/jeil-p046-037.webp",
+    "assets/jeil-p047-038.webp",
+    "assets/jeil-p047-039.webp",
+    "assets/jeil-p047-040.webp",
+    "assets/jeil-p047-041.webp",
+    "assets/jeil-p048-042.webp",
+    "assets/jeil-p048-043.webp",
+    "assets/jeil-p048-044.webp",
+    "assets/jeil-p048-045.webp",
+    "assets/jeil-p049-046.webp",
+    "assets/jeil-p049-047.webp",
+    "assets/jeil-p049-048.webp",
+    "assets/jeil-p049-049.webp",
+    "assets/jeil-p050-050.webp",
+    "assets/jeil-p050-051.webp",
+    "assets/jeil-p050-052.webp",
+    "assets/jeil-p054-054.webp",
+    "assets/jeil-p055-055.webp"
+  ],
+  "files_written": [
+    "klinger-material-finder/klinger-data.json",
+    "klinger-material-finder/garlock-data.json",
+    "klinger-material-finder/chesterton-data.json",
+    "klinger-material-finder/materials-data.json",
+    "index.html",
+    "Material-Finder.html",
+    "klinger-material-finder/index.html"
+  ],
+  "rebuild": {
+    "files": [
+      "index.html",
+      "Material-Finder.html",
+      "klinger-material-finder/index.html"
+    ],
+    "embedded_unique": 159,
+    "embed_missing": 0,
+    "counts": {
+      "KLINGER": 25,
+      "Garlock": 23,
+      "Champion": 8,
+      "Flexitallic": 14,
+      "TEADIT": 14,
+      "DONIT TESNIT": 21,
+      "Valqua": 24,
+      "TOMBO": 28,
+      "TAEHWA": 24,
+      "JEIL": 22,
+      "Chesterton": 11
+    },
+    "segCounts": {
+      "eu_g7_high": 73,
+      "asian": 106,
+      "eu_mid": 35
+    },
+    "total": 214
+  }
+}

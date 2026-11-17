@@ -1,0 +1,1611 @@
+{
+  "product_images": [
+    {
+      "id": "jeil-image-001",
+      "file": "assets/products/jeil-p007-001.jpg",
+      "product_keys": [
+        "6000"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.47,
+        0.15,
+        0.97,
+        0.39
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 7,
+        "printed_page": 8,
+        "section": null,
+        "page_text": "source-pages/page-007.md",
+        "page_image": "assets/pages/page-007.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-002",
+      "file": "assets/products/jeil-p008-002.jpg",
+      "product_keys": [
+        "6010"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.47,
+        0.15,
+        0.97,
+        0.39
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 8,
+        "printed_page": 10,
+        "section": null,
+        "page_text": "source-pages/page-008.md",
+        "page_image": "assets/pages/page-008.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-003",
+      "file": "assets/products/jeil-p009-003.jpg",
+      "product_keys": [
+        "6030"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.47,
+        0.15,
+        0.97,
+        0.39
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 9,
+        "printed_page": 11,
+        "section": null,
+        "page_text": "source-pages/page-009.md",
+        "page_image": "assets/pages/page-009.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-004",
+      "file": "assets/products/jeil-p010-004.jpg",
+      "product_keys": [
+        "6100"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.47,
+        0.15,
+        0.97,
+        0.39
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 10,
+        "printed_page": 12,
+        "section": null,
+        "page_text": "source-pages/page-010.md",
+        "page_image": "assets/pages/page-010.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-005",
+      "file": "assets/products/jeil-p011-005.jpg",
+      "product_keys": [
+        "6200"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.47,
+        0.15,
+        0.97,
+        0.39
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 11,
+        "printed_page": 13,
+        "section": null,
+        "page_text": "source-pages/page-011.md",
+        "page_image": "assets/pages/page-011.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-006",
+      "file": "assets/products/jeil-p012-006.jpg",
+      "product_keys": [
+        "6400"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.47,
+        0.15,
+        0.97,
+        0.39
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 12,
+        "printed_page": 14,
+        "section": null,
+        "page_text": "source-pages/page-012.md",
+        "page_image": "assets/pages/page-012.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-007",
+      "file": "assets/products/jeil-p013-007.jpg",
+      "product_keys": [
+        "6400W"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.47,
+        0.15,
+        0.97,
+        0.39
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 13,
+        "printed_page": 15,
+        "section": null,
+        "page_text": "source-pages/page-013.md",
+        "page_image": "assets/pages/page-013.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-008",
+      "file": "assets/products/jeil-p014-008.jpg",
+      "product_keys": [
+        "6210"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.117,
+        0.246,
+        0.473,
+        0.351
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 14,
+        "printed_page": 16,
+        "section": null,
+        "page_text": "source-pages/page-014.md",
+        "page_image": "assets/pages/page-014.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-009",
+      "file": "assets/products/jeil-p014-009.jpg",
+      "product_keys": [
+        "6215"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.53,
+        0.246,
+        0.8859999999999999,
+        0.351
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 14,
+        "printed_page": 16,
+        "section": null,
+        "page_text": "source-pages/page-014.md",
+        "page_image": "assets/pages/page-014.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-010",
+      "file": "assets/products/jeil-p015-010.jpg",
+      "product_keys": [
+        "6330"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.117,
+        0.246,
+        0.473,
+        0.351
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 15,
+        "printed_page": 17,
+        "section": null,
+        "page_text": "source-pages/page-015.md",
+        "page_image": "assets/pages/page-015.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-011",
+      "file": "assets/products/jeil-p015-011.jpg",
+      "product_keys": [
+        "6700"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.53,
+        0.246,
+        0.8859999999999999,
+        0.351
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 15,
+        "printed_page": 17,
+        "section": null,
+        "page_text": "source-pages/page-015.md",
+        "page_image": "assets/pages/page-015.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-012",
+      "file": "assets/products/jeil-p016-012.jpg",
+      "product_keys": [
+        "4201",
+        "4201-P",
+        "4201-B",
+        "4201-W"
+      ],
+      "kind": "product_photo",
+      "scope": "family_representation",
+      "label": "Shared STARFOIL family photograph",
+      "bbox_page_fraction": [
+        0.46,
+        0.145,
+        0.97,
+        0.38
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 16,
+        "printed_page": 18,
+        "section": null,
+        "page_text": "source-pages/page-016.md",
+        "page_image": "assets/pages/page-016.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-013",
+      "file": "assets/products/jeil-p016-013.jpg",
+      "product_keys": [
+        "4201"
+      ],
+      "kind": "construction_diagram",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.275,
+        0.248,
+        0.42,
+        0.313
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 16,
+        "printed_page": 18,
+        "section": null,
+        "page_text": "source-pages/page-016.md",
+        "page_image": "assets/pages/page-016.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-014",
+      "file": "assets/products/jeil-p016-014.jpg",
+      "product_keys": [
+        "4201-P"
+      ],
+      "kind": "construction_diagram",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.275,
+        0.313,
+        0.42,
+        0.378
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 16,
+        "printed_page": 18,
+        "section": null,
+        "page_text": "source-pages/page-016.md",
+        "page_image": "assets/pages/page-016.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-015",
+      "file": "assets/products/jeil-p016-015.jpg",
+      "product_keys": [
+        "4201-B"
+      ],
+      "kind": "construction_diagram",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.275,
+        0.378,
+        0.42,
+        0.443
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 16,
+        "printed_page": 18,
+        "section": null,
+        "page_text": "source-pages/page-016.md",
+        "page_image": "assets/pages/page-016.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-016",
+      "file": "assets/products/jeil-p016-016.jpg",
+      "product_keys": [
+        "4201-W"
+      ],
+      "kind": "construction_diagram",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.275,
+        0.443,
+        0.42,
+        0.508
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 16,
+        "printed_page": 18,
+        "section": null,
+        "page_text": "source-pages/page-016.md",
+        "page_image": "assets/pages/page-016.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-017",
+      "file": "assets/products/jeil-p017-017.jpg",
+      "product_keys": [
+        "4204",
+        "4205"
+      ],
+      "kind": "product_photo",
+      "scope": "family_representation",
+      "label": "Shared graphite tape photograph; plain/crinkled not individually identified",
+      "bbox_page_fraction": [
+        0.5,
+        0.18,
+        0.98,
+        0.4
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 17,
+        "printed_page": 19,
+        "section": null,
+        "page_text": "source-pages/page-017.md",
+        "page_image": "assets/pages/page-017.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-018",
+      "file": "assets/products/jeil-p018-018.jpg",
+      "product_keys": [
+        "8305"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.1,
+        0.78,
+        0.51,
+        0.91
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 18,
+        "printed_page": 20,
+        "section": null,
+        "page_text": "source-pages/page-018.md",
+        "page_image": "assets/pages/page-018.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-019",
+      "file": "assets/products/jeil-p019-019.jpg",
+      "product_keys": [
+        "8310"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.12,
+        0.31,
+        0.48,
+        0.47
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 19,
+        "printed_page": 21,
+        "section": null,
+        "page_text": "source-pages/page-019.md",
+        "page_image": "assets/pages/page-019.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-020",
+      "file": "assets/products/jeil-p019-020.jpg",
+      "product_keys": [
+        "8313"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.52,
+        0.31,
+        0.89,
+        0.47
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 19,
+        "printed_page": 21,
+        "section": null,
+        "page_text": "source-pages/page-019.md",
+        "page_image": "assets/pages/page-019.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-021",
+      "file": "assets/products/jeil-p020-021.jpg",
+      "product_keys": [
+        "8312"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.56,
+        0.69,
+        0.94,
+        0.9
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 20,
+        "printed_page": 22,
+        "section": null,
+        "page_text": "source-pages/page-020.md",
+        "page_image": "assets/pages/page-020.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-022",
+      "file": "assets/products/jeil-p021-022.jpg",
+      "product_keys": [
+        "6066"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.66,
+        0.17,
+        0.94,
+        0.49
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 21,
+        "printed_page": 23,
+        "section": null,
+        "page_text": "source-pages/page-021.md",
+        "page_image": "assets/pages/page-021.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-023",
+      "file": "assets/products/jeil-p022-023.jpg",
+      "product_keys": [
+        "4201-HT"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.49,
+        0.17,
+        0.96,
+        0.38
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 22,
+        "printed_page": 24,
+        "section": null,
+        "page_text": "source-pages/page-022.md",
+        "page_image": "assets/pages/page-022.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-024",
+      "file": "assets/products/jeil-p026-024.jpg",
+      "product_keys": [
+        "3804-NA",
+        "3804-SF",
+        "3804-TF",
+        "3806-NA",
+        "3806-SF",
+        "3806-TF",
+        "3808-NA",
+        "3808-SF",
+        "3808-TF",
+        "3804-R-NA",
+        "3804-R-SF",
+        "3804-R-TF",
+        "3806-R-NA",
+        "3806-R-SF",
+        "3806-R-TF",
+        "3808-R-NA",
+        "3808-R-SF",
+        "3808-R-TF",
+        "3834-NA",
+        "3834-SF",
+        "3834-TF",
+        "3836-NA",
+        "3836-SF",
+        "3836-TF",
+        "3838-NA",
+        "3838-SF",
+        "3838-TF",
+        "3834-R-NA",
+        "3834-R-SF",
+        "3834-R-TF",
+        "3836-R-NA",
+        "3836-R-SF",
+        "3836-R-TF",
+        "3838-R-NA",
+        "3838-R-SF",
+        "3838-R-TF"
+      ],
+      "kind": "construction_illustration",
+      "scope": "generic_spiral_wound_representation",
+      "label": null,
+      "bbox_page_fraction": [
+        0.11,
+        0.66,
+        0.53,
+        0.9
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 26,
+        "printed_page": 28,
+        "section": null,
+        "page_text": "source-pages/page-026.md",
+        "page_image": "assets/pages/page-026.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-025",
+      "file": "assets/products/jeil-p027-025.jpg",
+      "product_keys": [
+        "3804-NA",
+        "3804-SF",
+        "3804-TF",
+        "3806-NA",
+        "3806-SF",
+        "3806-TF",
+        "3808-NA",
+        "3808-SF",
+        "3808-TF",
+        "380□-Multi-Filler",
+        "380□-HT",
+        "380□-HTG"
+      ],
+      "kind": "construction_diagram",
+      "scope": "ring_configuration_only_filler_not_identified",
+      "label": null,
+      "bbox_page_fraction": [
+        0.12,
+        0.708,
+        0.305,
+        0.815
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 27,
+        "printed_page": 29,
+        "section": null,
+        "page_text": "source-pages/page-027.md",
+        "page_image": "assets/pages/page-027.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-026",
+      "file": "assets/products/jeil-p027-026.jpg",
+      "product_keys": [
+        "3834-NA",
+        "3834-SF",
+        "3834-TF",
+        "3836-NA",
+        "3836-SF",
+        "3836-TF",
+        "3838-NA",
+        "3838-SF",
+        "3838-TF",
+        "383□-Multi-Filler",
+        "383□-HT",
+        "383□-HTG"
+      ],
+      "kind": "construction_diagram",
+      "scope": "ring_configuration_only_filler_not_identified",
+      "label": null,
+      "bbox_page_fraction": [
+        0.32,
+        0.708,
+        0.505,
+        0.815
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 27,
+        "printed_page": 29,
+        "section": null,
+        "page_text": "source-pages/page-027.md",
+        "page_image": "assets/pages/page-027.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-027",
+      "file": "assets/products/jeil-p027-027.jpg",
+      "product_keys": [
+        "3804-R-NA",
+        "3804-R-SF",
+        "3804-R-TF",
+        "3806-R-NA",
+        "3806-R-SF",
+        "3806-R-TF",
+        "3808-R-NA",
+        "3808-R-SF",
+        "3808-R-TF",
+        "380□-R-Multi-Filler",
+        "380□-R-HT",
+        "380□-R-HTG"
+      ],
+      "kind": "construction_diagram",
+      "scope": "ring_configuration_only_filler_not_identified",
+      "label": null,
+      "bbox_page_fraction": [
+        0.52,
+        0.708,
+        0.7050000000000001,
+        0.815
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 27,
+        "printed_page": 29,
+        "section": null,
+        "page_text": "source-pages/page-027.md",
+        "page_image": "assets/pages/page-027.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-028",
+      "file": "assets/products/jeil-p027-028.jpg",
+      "product_keys": [
+        "3834-R-NA",
+        "3834-R-SF",
+        "3834-R-TF",
+        "3836-R-NA",
+        "3836-R-SF",
+        "3836-R-TF",
+        "3838-R-NA",
+        "3838-R-SF",
+        "3838-R-TF",
+        "383□-R-Multi-Filler",
+        "383□-R-HT",
+        "383□-R-HTG"
+      ],
+      "kind": "construction_diagram",
+      "scope": "ring_configuration_only_filler_not_identified",
+      "label": null,
+      "bbox_page_fraction": [
+        0.7200000000000001,
+        0.708,
+        0.905,
+        0.815
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 27,
+        "printed_page": 29,
+        "section": null,
+        "page_text": "source-pages/page-027.md",
+        "page_image": "assets/pages/page-027.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-029",
+      "file": "assets/products/jeil-p030-029.jpg",
+      "product_keys": [
+        "3840-NA",
+        "3840-SF",
+        "3840-CE",
+        "3841-NA",
+        "3841-SF",
+        "3841-TF",
+        "3841-CE",
+        "3860-NA",
+        "3860-SF",
+        "3860-CE",
+        "3842-NA",
+        "3842-SF",
+        "3842-TF",
+        "3842-CE",
+        "3843-NA",
+        "3843-SF",
+        "3843-TF",
+        "3843-CE",
+        "3840-NA(SF)",
+        "3840-SF(SF)",
+        "3840-CE(SF)",
+        "3841-NA(SF)",
+        "3841-SF(SF)",
+        "3841-TF(SF)",
+        "3841-CE(SF)"
+      ],
+      "kind": "product_photo",
+      "scope": "family_representation",
+      "label": null,
+      "bbox_page_fraction": [
+        0.1,
+        0.64,
+        0.91,
+        0.895
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 30,
+        "printed_page": 32,
+        "section": null,
+        "page_text": "source-pages/page-030.md",
+        "page_image": "assets/pages/page-030.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-030",
+      "file": "assets/products/jeil-p033-030.jpg",
+      "product_keys": [
+        "3850-SE",
+        "3850-SEB",
+        "3850-SEC"
+      ],
+      "kind": "product_photo",
+      "scope": "family_representation",
+      "label": null,
+      "bbox_page_fraction": [
+        0.49,
+        0.15,
+        0.89,
+        0.3
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 33,
+        "printed_page": 35,
+        "section": null,
+        "page_text": "source-pages/page-033.md",
+        "page_image": "assets/pages/page-033.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-031",
+      "file": "assets/products/jeil-p041-031.jpg",
+      "product_keys": [
+        "3850-V",
+        "3850-C",
+        "3850-BX",
+        "3850-RX"
+      ],
+      "kind": "product_photo",
+      "scope": "mixed_metal_gasket_group_not_individual_type",
+      "label": null,
+      "bbox_page_fraction": [
+        0.1,
+        0.045,
+        0.65,
+        0.29
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 41,
+        "printed_page": 43,
+        "section": null,
+        "page_text": "source-pages/page-041.md",
+        "page_image": "assets/pages/page-041.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-032",
+      "file": "assets/products/jeil-p045-032.jpg",
+      "product_keys": [
+        "3020"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.12086619733121802,
+        0.44094712863318564,
+        0.28609360868480915,
+        0.538636315500886
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 45,
+        "printed_page": 47,
+        "section": null,
+        "page_text": "source-pages/page-045.md",
+        "page_image": "assets/pages/page-045.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X246"
+    },
+    {
+      "id": "jeil-image-033",
+      "file": "assets/products/jeil-p045-033.jpg",
+      "product_keys": [
+        "3020-I"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.12087566216260881,
+        0.6160157858694348,
+        0.2817447440138698,
+        0.7090145127395356
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 45,
+        "printed_page": 47,
+        "section": null,
+        "page_text": "source-pages/page-045.md",
+        "page_image": "assets/pages/page-045.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X247"
+    },
+    {
+      "id": "jeil-image-034",
+      "file": "assets/products/jeil-p046-034.jpg",
+      "product_keys": [
+        "3063"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.11509805865791696,
+        0.19606482843339132,
+        0.2775896830333132,
+        0.28926640890296684
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 46,
+        "printed_page": 48,
+        "section": null,
+        "page_text": "source-pages/page-046.md",
+        "page_image": "assets/pages/page-046.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X252"
+    },
+    {
+      "id": "jeil-image-035",
+      "file": "assets/products/jeil-p046-035.jpg",
+      "product_keys": [
+        "3064"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.11306432179224846,
+        0.4014868086328091,
+        0.27593674788393413,
+        0.5016678825331755
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 46,
+        "printed_page": 48,
+        "section": null,
+        "page_text": "source-pages/page-046.md",
+        "page_image": "assets/pages/page-046.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X253"
+    },
+    {
+      "id": "jeil-image-036",
+      "file": "assets/products/jeil-p046-036.jpg",
+      "product_keys": [
+        "3065"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.11564746958483946,
+        0.6165701033329647,
+        0.28081178206249197,
+        0.704663279497902
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 46,
+        "printed_page": 48,
+        "section": null,
+        "page_text": "source-pages/page-046.md",
+        "page_image": "assets/pages/page-046.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X250"
+    },
+    {
+      "id": "jeil-image-037",
+      "file": "assets/products/jeil-p046-037.jpg",
+      "product_keys": [
+        "3067"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.11521103569293083,
+        0.8149335077905666,
+        0.26631481531559953,
+        0.901995589934508
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 46,
+        "printed_page": 48,
+        "section": null,
+        "page_text": "source-pages/page-046.md",
+        "page_image": "assets/pages/page-046.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X251"
+    },
+    {
+      "id": "jeil-image-038",
+      "file": "assets/products/jeil-p047-038.jpg",
+      "product_keys": [
+        "3076"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.12412901015891904,
+        0.2075768878680839,
+        0.2881320028484636,
+        0.2915432169945191
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 47,
+        "printed_page": 49,
+        "section": null,
+        "page_text": "source-pages/page-047.md",
+        "page_image": "assets/pages/page-047.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X255"
+    },
+    {
+      "id": "jeil-image-039",
+      "file": "assets/products/jeil-p047-039.jpg",
+      "product_keys": [
+        "3076W"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.11004669316819457,
+        0.39823773877068835,
+        0.30347569641628436,
+        0.5251319607377094
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 47,
+        "printed_page": 49,
+        "section": null,
+        "page_text": "source-pages/page-047.md",
+        "page_image": "assets/pages/page-047.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X256"
+    },
+    {
+      "id": "jeil-image-040",
+      "file": "assets/products/jeil-p047-040.jpg",
+      "product_keys": [
+        "3069"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.1255827962705034,
+        0.6415084974350551,
+        0.27013502884094126,
+        0.7401228569890596
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 47,
+        "printed_page": 49,
+        "section": null,
+        "page_text": "source-pages/page-047.md",
+        "page_image": "assets/pages/page-047.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X257"
+    },
+    {
+      "id": "jeil-image-041",
+      "file": "assets/products/jeil-p047-041.jpg",
+      "product_keys": [
+        "3069-GS"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.12560491577281852,
+        0.8094120498263035,
+        0.27017570774183397,
+        0.9080329663849934
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 47,
+        "printed_page": 49,
+        "section": null,
+        "page_text": "source-pages/page-047.md",
+        "page_image": "assets/pages/page-047.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X254"
+    },
+    {
+      "id": "jeil-image-042",
+      "file": "assets/products/jeil-p048-042.jpg",
+      "product_keys": [
+        "3072"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.11554410761663526,
+        0.20756853368852324,
+        0.2808331154919759,
+        0.30519582902877374
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 48,
+        "printed_page": 50,
+        "section": null,
+        "page_text": "source-pages/page-048.md",
+        "page_image": "assets/pages/page-048.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X259"
+    },
+    {
+      "id": "jeil-image-043",
+      "file": "assets/products/jeil-p048-043.jpg",
+      "product_keys": [
+        "3074"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.1155667931648894,
+        0.36720396199907274,
+        0.2808603081027971,
+        0.46486185010954567
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 48,
+        "printed_page": 50,
+        "section": null,
+        "page_text": "source-pages/page-048.md",
+        "page_image": "assets/pages/page-048.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X260"
+    },
+    {
+      "id": "jeil-image-044",
+      "file": "assets/products/jeil-p048-044.jpg",
+      "product_keys": [
+        "3074-CR"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.115610060965533,
+        0.5648199615472411,
+        0.2808870500073616,
+        0.6624299602058658
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 48,
+        "printed_page": 50,
+        "section": null,
+        "page_text": "source-pages/page-048.md",
+        "page_image": "assets/pages/page-048.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X261"
+    },
+    {
+      "id": "jeil-image-045",
+      "file": "assets/products/jeil-p048-045.jpg",
+      "product_keys": [
+        "3075"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.1142170030437696,
+        0.7465728919816349,
+        0.2723379034947763,
+        0.8453005975003354
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 48,
+        "printed_page": 50,
+        "section": null,
+        "page_text": "source-pages/page-048.md",
+        "page_image": "assets/pages/page-048.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X262"
+    },
+    {
+      "id": "jeil-image-046",
+      "file": "assets/products/jeil-p049-046.jpg",
+      "product_keys": [
+        "3094"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.12413351722148608,
+        0.207617482120879,
+        0.28715697497979337,
+        0.3040168307302023
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 49,
+        "printed_page": 51,
+        "section": null,
+        "page_text": "source-pages/page-049.md",
+        "page_image": "assets/pages/page-049.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X264"
+    },
+    {
+      "id": "jeil-image-047",
+      "file": "assets/products/jeil-p049-047.jpg",
+      "product_keys": [
+        "3095"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.12415470041555118,
+        0.37438467349277654,
+        0.28770698684839147,
+        0.4661455698138783
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 49,
+        "printed_page": 51,
+        "section": null,
+        "page_text": "source-pages/page-049.md",
+        "page_image": "assets/pages/page-049.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X265"
+    },
+    {
+      "id": "jeil-image-048",
+      "file": "assets/products/jeil-p049-048.jpg",
+      "product_keys": [
+        "3077"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.12410196778351679,
+        0.5673948138194603,
+        0.2866416674929615,
+        0.6649644535542916
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 49,
+        "printed_page": 51,
+        "section": null,
+        "page_text": "source-pages/page-049.md",
+        "page_image": "assets/pages/page-049.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X266"
+    },
+    {
+      "id": "jeil-image-049",
+      "file": "assets/products/jeil-p049-049.jpg",
+      "product_keys": [
+        "3080"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.12404247455763182,
+        0.7481593742131187,
+        0.28847814525361243,
+        0.8458324410442019
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 49,
+        "printed_page": 51,
+        "section": null,
+        "page_text": "source-pages/page-049.md",
+        "page_image": "assets/pages/page-049.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X263"
+    },
+    {
+      "id": "jeil-image-050",
+      "file": "assets/products/jeil-p050-050.jpg",
+      "product_keys": [
+        "3085"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.11560284966542574,
+        0.20750417120655543,
+        0.2808272563106388,
+        0.3025013119591846
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 50,
+        "printed_page": 52,
+        "section": null,
+        "page_text": "source-pages/page-050.md",
+        "page_image": "assets/pages/page-050.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X270"
+    },
+    {
+      "id": "jeil-image-051",
+      "file": "assets/products/jeil-p050-051.jpg",
+      "product_keys": [
+        "4101"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.11560645531547936,
+        0.4026269776460981,
+        0.2736375901036925,
+        0.5009471992318861
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 50,
+        "printed_page": 52,
+        "section": null,
+        "page_text": "source-pages/page-050.md",
+        "page_image": "assets/pages/page-050.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X271"
+    },
+    {
+      "id": "jeil-image-052",
+      "file": "assets/products/jeil-p050-052.jpg",
+      "product_keys": [
+        "4101-VOC"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.11532836955509285,
+        0.6272185053313786,
+        0.26791647511650757,
+        0.6992483591685356
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 50,
+        "printed_page": 52,
+        "section": null,
+        "page_text": "source-pages/page-050.md",
+        "page_image": "assets/pages/page-050.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X268"
+    },
+    {
+      "id": "jeil-image-053",
+      "file": "assets/products/jeil-p052-053.jpg",
+      "product_keys": [
+        "9000",
+        "9001",
+        "9010-EPDM"
+      ],
+      "kind": "product_photo",
+      "scope": "rubber_gasket_family_representation",
+      "label": null,
+      "bbox_page_fraction": [
+        0.43,
+        0.15,
+        0.97,
+        0.325
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 52,
+        "printed_page": 54,
+        "section": null,
+        "page_text": "source-pages/page-052.md",
+        "page_image": "assets/pages/page-052.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-054",
+      "file": "assets/products/jeil-p054-054.jpg",
+      "product_keys": [
+        "7700-R",
+        "7700-F",
+        "7700-RJ"
+      ],
+      "kind": "product_photo",
+      "scope": "insulation_kit_family_representation",
+      "label": null,
+      "bbox_page_fraction": [
+        0.15,
+        0.05,
+        0.94,
+        0.35
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 54,
+        "printed_page": 56,
+        "section": null,
+        "page_text": "source-pages/page-054.md",
+        "page_image": "assets/pages/page-054.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-055",
+      "file": "assets/products/jeil-p055-055.jpg",
+      "product_keys": [
+        "9020-CP",
+        "9210-ER",
+        "9220-PR",
+        "9230-ES",
+        "9310-OS",
+        "9320-OS"
+      ],
+      "kind": "product_photo",
+      "scope": "mixed_insulating_gasket_group_not_individual_model",
+      "label": null,
+      "bbox_page_fraction": [
+        0.515,
+        0.255,
+        0.9,
+        0.697
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 55,
+        "printed_page": 57,
+        "section": null,
+        "page_text": "source-pages/page-055.md",
+        "page_image": "assets/pages/page-055.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    }
+  ],
+  "note": "Mapped page crops and original embedded packing photos are product assets. All original page renders are under assets/pages. Shared diagrams/photos have explicit scope."
+}

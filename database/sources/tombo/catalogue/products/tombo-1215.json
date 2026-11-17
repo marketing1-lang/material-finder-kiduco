@@ -1,0 +1,216 @@
+{
+  "id": "tombo-1215",
+  "brand": "TOMBO",
+  "manufacturer": "NICHIAS Corporation",
+  "model_code": "1215",
+  "name_en": "GRASEAL™ Gasket",
+  "title": "TOMBO 1215 - GRASEAL™ Gasket",
+  "is_series": true,
+  "identity_basis": "product_number_index",
+  "aliases": [
+    "1215",
+    "TOMBO 1215",
+    "GRASEAL™ Gasket"
+  ],
+  "category": "graphite_gasket",
+  "family": "GRASEAL / CMGC",
+  "product_type": "reinforced_or_unreinforced_graphite_gasket",
+  "import_scope": "gasket_material",
+  "composition": "Expanded graphite with SUS304 stainless steel core, 0.1 mm; additional -A, -B and treated variants are described separately.",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "basis": "not_normalized",
+    "simultaneous_tp_verified": false,
+    "conditional_limits": [],
+    "pressure_by_fluid": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "test_results": [],
+    "notes": [],
+    "source_refs": []
+  },
+  "properties": [],
+  "design_criteria": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "variants": [
+    {
+      "kind": "explicit_model",
+      "model_code": "1215-T",
+      "treatment": "impermeability treatment",
+      "temperature_max_c": 260,
+      "source_ref": {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 33,
+        "printed_page": 32,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-033.md",
+        "page_image": "assets/pages/page-033.jpg"
+      }
+    },
+    {
+      "kind": "explicit_model",
+      "model_code": "1215-AT",
+      "treatment": "impermeability treatment",
+      "temperature_max_c": 260,
+      "source_ref": {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 33,
+        "printed_page": 32,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-033.md",
+        "page_image": "assets/pages/page-033.jpg"
+      }
+    },
+    {
+      "kind": "explicit_model",
+      "model_code": "1215-BT-E04",
+      "treatment": "impermeability treatment",
+      "temperature_max_c": 260,
+      "source_ref": {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 33,
+        "printed_page": 32,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-033.md",
+        "page_image": "assets/pages/page-033.jpg"
+      }
+    },
+    {
+      "kind": "explicit_model",
+      "model_code": "1215-BT-E10",
+      "treatment": "impermeability treatment",
+      "temperature_max_c": 260,
+      "source_ref": {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 33,
+        "printed_page": 32,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-033.md",
+        "page_image": "assets/pages/page-033.jpg"
+      }
+    },
+    {
+      "kind": "explicit_model",
+      "model_code": "1215-B-E04",
+      "reinforcement": "SUS304",
+      "reinforcement_thickness_mm": 0.4,
+      "source_ref": {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 33,
+        "printed_page": 32,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-033.md",
+        "page_image": "assets/pages/page-033.jpg"
+      }
+    },
+    {
+      "kind": "explicit_model",
+      "model_code": "1215-B-E10",
+      "reinforcement": "SUS304",
+      "reinforcement_thickness_mm": 1.0,
+      "source_ref": {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 33,
+        "printed_page": 32,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-033.md",
+        "page_image": "assets/pages/page-033.jpg"
+      }
+    }
+  ],
+  "related_product_ids": [
+    "tombo-1215-a"
+  ],
+  "material_grade_ids": [],
+  "standards_claims": [],
+  "notes": [],
+  "source_pages_pdf": [
+    33
+  ],
+  "source_refs": [
+    {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 33,
+      "printed_page": 32,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-033.md",
+      "page_image": "assets/pages/page-033.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-033-table-01"
+  ],
+  "product_images": [],
+  "source_page_images": [
+    "assets/pages/page-033.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "tombo-user-catalogue",
+      "pdf_page": 7,
+      "printed_page": 6,
+      "section": "Product-number index",
+      "table_id": null,
+      "page_text": "source-pages/page-007.md",
+      "page_image": "assets/pages/page-007.jpg",
+      "column": "left",
+      "row_1_based": 7,
+      "raw_line": "1215 GRASEALTM Gasket 32",
+      "crop_bbox_pdf_points": [
+        56,
+        153,
+        284,
+        786
+      ]
+    },
+    "fields": {
+      "composition": {
+        "source_id": "tombo-user-catalogue",
+        "pdf_page": 33,
+        "printed_page": 32,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-033.md",
+        "page_image": "assets/pages/page-033.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "limits.temperature_min_c",
+      "limits.temperature_max_c",
+      "limits.pressure_max_mpa"
+    ]
+  },
+  "engineering_review_required": true
+}

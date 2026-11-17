@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "seal",
+  "legacyId": "seal",
+  "groupId": "sealing",
+  "label": "Phớt làm kín (Seal)",
+  "migrationStatus": "pending"
+}
+

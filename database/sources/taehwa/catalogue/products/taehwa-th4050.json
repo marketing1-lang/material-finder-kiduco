@@ -1,0 +1,214 @@
+{
+  "id": "taehwa-th4050",
+  "brand": "TAEHWA",
+  "brand_display": "TaeHwa Kalpa Seal",
+  "manufacturer": "TaeHwa Kalpa Seal Co., Ltd.",
+  "model_code": "TH4050",
+  "name_en": "Insulation Kit",
+  "title": "TaeHwa TH4050 - Insulation Kit",
+  "aliases": [
+    "TH4050",
+    "TH 4050",
+    "TaeHwa TH4050"
+  ],
+  "identity_basis": "catalogue_index",
+  "is_series": true,
+  "category": "insulation_kit",
+  "family": "Electrical insulation",
+  "product_type": "flange_insulation_kit",
+  "import_scope": "separate_product_type",
+  "composition": "Flange insulation kit: selectable gasket, insulating washers, sleeves and steel washers.",
+  "features_en": null,
+  "applications_en": "Electrical isolation and integrity of piping flange systems.",
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "basis": "not_normalized",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "simultaneous_tp_verified": false,
+    "source_refs": []
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [
+    {
+      "model_code": "TH4050E",
+      "name_en": "Full face",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 21,
+        "printed_page": 21,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-21.md",
+        "page_image": "assets/pages/page-21.jpg"
+      }
+    },
+    {
+      "model_code": "TH4050F",
+      "name_en": "Raised face",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 21,
+        "printed_page": 21,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-21.md",
+        "page_image": "assets/pages/page-21.jpg"
+      }
+    },
+    {
+      "model_code": "TH4050D",
+      "name_en": "RTJ",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 21,
+        "printed_page": 21,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-21.md",
+        "page_image": "assets/pages/page-21.jpg"
+      }
+    },
+    {
+      "model_code": "TH4050 IGFR",
+      "name_en": "IGFR construction",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 20,
+        "printed_page": 20,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-20.md",
+        "page_image": "assets/pages/page-20.jpg"
+      }
+    }
+  ],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_column": null,
+    "rating_scope": null,
+    "matrix_file": "chemical-compatibility.json",
+    "notes": [],
+    "source_refs": []
+  },
+  "application_guidance": [],
+  "standards_claims": [],
+  "notes": [
+    "Material/component temperature and electrical/mechanical tables do not rate the complete insulation kit. In particular mica component 900 C and compressive strength 50,000 psi are not assembled kit temperature or fluid-pressure ratings."
+  ],
+  "product_images": [
+    {
+      "image_id": "photo-20-18",
+      "file": "assets/products/photo-20-18.jpg",
+      "caption": "TH4050 insulation kit",
+      "scope": "family_representation",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 20,
+        "printed_page": 20,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-20.md",
+        "page_image": "assets/pages/page-20.jpg"
+      }
+    }
+  ],
+  "source_pages_pdf": [
+    20,
+    21
+  ],
+  "source_refs": [
+    {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 20,
+      "printed_page": 20,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-20.md",
+      "page_image": "assets/pages/page-20.jpg"
+    },
+    {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 21,
+      "printed_page": 21,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-21.md",
+      "page_image": "assets/pages/page-21.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-20-table-01",
+    "pdf-20-table-02",
+    "pdf-21-table-01",
+    "pdf-21-table-02",
+    "pdf-21-table-03",
+    "pdf-21-table-04",
+    "pdf-21-table-05"
+  ],
+  "source_page_images": [
+    "assets/pages/page-20.jpg",
+    "assets/pages/page-21.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 4,
+      "printed_page": 4,
+      "section": "Product index",
+      "table_id": null,
+      "page_text": "source-pages/page-04.md",
+      "page_image": "assets/pages/page-04.jpg"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 21,
+        "printed_page": 21,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-21.md",
+        "page_image": "assets/pages/page-21.jpg"
+      },
+      "applications_en": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 21,
+        "printed_page": 21,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-21.md",
+        "page_image": "assets/pages/page-21.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "color",
+      "limits.temperature_min_c",
+      "limits.temperature_max_c",
+      "limits.pressure_max_mpa"
+    ]
+  },
+  "engineering_review_required": true
+}

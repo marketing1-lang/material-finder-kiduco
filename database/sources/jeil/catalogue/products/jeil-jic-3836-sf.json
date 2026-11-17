@@ -1,0 +1,343 @@
+{
+  "id": "jeil-jic-3836-sf",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 3836-SF",
+  "model_key": "3836-SF",
+  "title": "JEIL JIC 3836-SF — Spiral Wound Gasket",
+  "name_en": "Spiral Wound Gasket",
+  "aliases": [
+    "JIC 3836-SF",
+    "JIC3836-SF",
+    "JEIL 3836-SF"
+  ],
+  "is_series": false,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "spiral_wound_gasket",
+  "import_scope": "separate_product_type",
+  "composition": "Flexible graphite + SUS 316 winding",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": 450,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "pressure_as_printed": null,
+    "basis": "service_temperature_and_nominal_class_separate",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": "Class 150 to 2500",
+    "simultaneous_tp_verified": false
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [
+    {
+      "variant_key": "ring_configuration",
+      "value": "outer",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 36,
+        "printed_page": 38,
+        "section": null,
+        "page_text": "source-pages/page-036.md",
+        "page_image": "assets/pages/page-036.jpg"
+      }
+    }
+  ],
+  "dimensions": {
+    "options": [
+      {
+        "nominal_gasket_thickness_mm": 4.5,
+        "source_ref": {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 36,
+          "printed_page": 38,
+          "section": null,
+          "page_text": "source-pages/page-036.md",
+          "page_image": "assets/pages/page-036.jpg"
+        }
+      }
+    ],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": null,
+    "rating_column": null,
+    "scope": "not_assigned",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "notes": []
+  },
+  "standards_claims": [
+    {
+      "standard_as_printed": "ASME B16.20",
+      "scope": "Applied size / flange standard as printed",
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 26,
+        "printed_page": 28,
+        "section": null,
+        "page_text": "source-pages/page-026.md",
+        "page_image": "assets/pages/page-026.jpg"
+      }
+    },
+    {
+      "standard_as_printed": "JIS B2404",
+      "scope": "Applied size / flange standard as printed",
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 26,
+        "printed_page": 28,
+        "section": null,
+        "page_text": "source-pages/page-026.md",
+        "page_image": "assets/pages/page-026.jpg"
+      }
+    },
+    {
+      "standard_as_printed": "KS B1518",
+      "scope": "Applied size / flange standard as printed",
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 26,
+        "printed_page": 28,
+        "section": null,
+        "page_text": "source-pages/page-026.md",
+        "page_image": "assets/pages/page-026.jpg"
+      }
+    },
+    {
+      "standard_as_printed": "JPI 7S-41",
+      "scope": "Applied size / flange standard as printed",
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 26,
+        "printed_page": 28,
+        "section": null,
+        "page_text": "source-pages/page-026.md",
+        "page_image": "assets/pages/page-026.jpg"
+      }
+    }
+  ],
+  "application_guidance": [
+    {
+      "text": "Inner rings mandatory at raised face, full face, male & female per catalogue note; confirm final construction.",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 26,
+        "printed_page": 28,
+        "section": "Note",
+        "page_text": "source-pages/page-026.md",
+        "page_image": "assets/pages/page-026.jpg"
+      }
+    }
+  ],
+  "notes": [],
+  "source_pages_pdf": [
+    26,
+    34,
+    36
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 26,
+      "printed_page": 28,
+      "section": null,
+      "page_text": "source-pages/page-026.md",
+      "page_image": "assets/pages/page-026.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 34,
+      "printed_page": 36,
+      "section": null,
+      "page_text": "source-pages/page-034.md",
+      "page_image": "assets/pages/page-034.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 36,
+      "printed_page": 38,
+      "section": null,
+      "page_text": "source-pages/page-036.md",
+      "page_image": "assets/pages/page-036.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p034-t01",
+    "jeil-p034-t02",
+    "jeil-p036-t01",
+    "jeil-p036-t02",
+    "jeil-p036-t03",
+    "jeil-p036-t04"
+  ],
+  "source_page_images": [
+    "assets/pages/page-026.jpg",
+    "assets/pages/page-034.jpg",
+    "assets/pages/page-036.jpg"
+  ],
+  "product_images": [
+    {
+      "id": "jeil-image-024",
+      "file": "assets/products/jeil-p026-024.jpg",
+      "product_keys": [
+        "3804-NA",
+        "3804-SF",
+        "3804-TF",
+        "3806-NA",
+        "3806-SF",
+        "3806-TF",
+        "3808-NA",
+        "3808-SF",
+        "3808-TF",
+        "3804-R-NA",
+        "3804-R-SF",
+        "3804-R-TF",
+        "3806-R-NA",
+        "3806-R-SF",
+        "3806-R-TF",
+        "3808-R-NA",
+        "3808-R-SF",
+        "3808-R-TF",
+        "3834-NA",
+        "3834-SF",
+        "3834-TF",
+        "3836-NA",
+        "3836-SF",
+        "3836-TF",
+        "3838-NA",
+        "3838-SF",
+        "3838-TF",
+        "3834-R-NA",
+        "3834-R-SF",
+        "3834-R-TF",
+        "3836-R-NA",
+        "3836-R-SF",
+        "3836-R-TF",
+        "3838-R-NA",
+        "3838-R-SF",
+        "3838-R-TF"
+      ],
+      "kind": "construction_illustration",
+      "scope": "generic_spiral_wound_representation",
+      "label": null,
+      "bbox_page_fraction": [
+        0.11,
+        0.66,
+        0.53,
+        0.9
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 26,
+        "printed_page": 28,
+        "section": null,
+        "page_text": "source-pages/page-026.md",
+        "page_image": "assets/pages/page-026.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-026",
+      "file": "assets/products/jeil-p027-026.jpg",
+      "product_keys": [
+        "3834-NA",
+        "3834-SF",
+        "3834-TF",
+        "3836-NA",
+        "3836-SF",
+        "3836-TF",
+        "3838-NA",
+        "3838-SF",
+        "3838-TF",
+        "383□-Multi-Filler",
+        "383□-HT",
+        "383□-HTG"
+      ],
+      "kind": "construction_diagram",
+      "scope": "ring_configuration_only_filler_not_identified",
+      "label": null,
+      "bbox_page_fraction": [
+        0.32,
+        0.708,
+        0.505,
+        0.815
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 27,
+        "printed_page": 29,
+        "section": null,
+        "page_text": "source-pages/page-027.md",
+        "page_image": "assets/pages/page-027.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    }
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 26,
+      "printed_page": 28,
+      "section": null,
+      "page_text": "source-pages/page-026.md",
+      "page_image": "assets/pages/page-026.jpg"
+    },
+    "fields": {
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 26,
+          "printed_page": 28,
+          "section": "Description / heading",
+          "page_text": "source-pages/page-026.md",
+          "page_image": "assets/pages/page-026.jpg"
+        }
+      ],
+      "limits": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 26,
+          "printed_page": 28,
+          "section": "Application / service limits",
+          "page_text": "source-pages/page-026.md",
+          "page_image": "assets/pages/page-026.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "unconditional_pressure_limit"
+    ]
+  },
+  "engineering_review_required": true,
+  "known_issue_indices": [
+    9
+  ]
+}

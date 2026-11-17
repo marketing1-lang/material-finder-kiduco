@@ -1,0 +1,457 @@
+{
+  "product_images": [
+    {
+      "id": "frenzelit-image-001",
+      "file": "assets/products/frenzelit-001.jpg",
+      "product_ids": [
+        "frenzelit-novapress-880"
+      ],
+      "scope": "exact_named_product",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "novapress-880-brochure-de-en",
+        "pdf_page": 4,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/880/de_en/novapress_880_brochure_de-en.pdf",
+        "pdf_file": "source/pdf/novapress_880_brochure_de-en.pdf",
+        "page_text": "source-pages/novapress-880-brochure-de-en-p004.md",
+        "page_image": "assets/pages/novapress-880-brochure-de-en-p004.jpg"
+      },
+      "bbox_page_fraction": [
+        0.0,
+        0.73,
+        1,
+        0.995
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    },
+    {
+      "id": "frenzelit-image-002",
+      "file": "assets/products/frenzelit-002.jpg",
+      "product_ids": [
+        "frenzelit-novapress-850"
+      ],
+      "scope": "exact_named_product",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "brochure-novapress-en",
+        "pdf_page": 3,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/Brochure_novapress_en.pdf",
+        "pdf_file": "source/pdf/Brochure_novapress_en.pdf",
+        "page_text": "source-pages/brochure-novapress-en-p003.md",
+        "page_image": "assets/pages/brochure-novapress-en-p003.jpg"
+      },
+      "bbox_page_fraction": [
+        0.33,
+        0.12,
+        0.48,
+        0.23
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    },
+    {
+      "id": "frenzelit-image-003",
+      "file": "assets/products/frenzelit-003.jpg",
+      "product_ids": [
+        "frenzelit-novapress-basic"
+      ],
+      "scope": "exact_named_product",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "brochure-novapress-en",
+        "pdf_page": 3,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/Brochure_novapress_en.pdf",
+        "pdf_file": "source/pdf/Brochure_novapress_en.pdf",
+        "page_text": "source-pages/brochure-novapress-en-p003.md",
+        "page_image": "assets/pages/brochure-novapress-en-p003.jpg"
+      },
+      "bbox_page_fraction": [
+        0.79,
+        0.12,
+        0.95,
+        0.23
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    },
+    {
+      "id": "frenzelit-image-004",
+      "file": "assets/products/frenzelit-004.jpg",
+      "product_ids": [
+        "frenzelit-novapress-universal"
+      ],
+      "scope": "exact_named_product",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "brochure-novapress-en",
+        "pdf_page": 4,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/Brochure_novapress_en.pdf",
+        "pdf_file": "source/pdf/Brochure_novapress_en.pdf",
+        "page_text": "source-pages/brochure-novapress-en-p004.md",
+        "page_image": "assets/pages/brochure-novapress-en-p004.jpg"
+      },
+      "bbox_page_fraction": [
+        0.28,
+        0.12,
+        0.45,
+        0.23
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    },
+    {
+      "id": "frenzelit-image-005",
+      "file": "assets/products/frenzelit-005.jpg",
+      "product_ids": [
+        "frenzelit-novapress-multi-ii"
+      ],
+      "scope": "exact_named_product",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "brochure-novapress-en",
+        "pdf_page": 4,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/Brochure_novapress_en.pdf",
+        "pdf_file": "source/pdf/Brochure_novapress_en.pdf",
+        "page_text": "source-pages/brochure-novapress-en-p004.md",
+        "page_image": "assets/pages/brochure-novapress-en-p004.jpg"
+      },
+      "bbox_page_fraction": [
+        0.75,
+        0.12,
+        0.92,
+        0.23
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    },
+    {
+      "id": "frenzelit-image-006",
+      "file": "assets/products/frenzelit-006.jpg",
+      "product_ids": [
+        "frenzelit-novapress-260"
+      ],
+      "scope": "exact_named_product",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "novapress-260-brochure-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novapress/260/de_en/novapress_260_brochure_en.pdf",
+        "pdf_file": "source/pdf/novapress_260_brochure_en.pdf",
+        "page_text": "source-pages/novapress-260-brochure-en-p001.md",
+        "page_image": "assets/pages/novapress-260-brochure-en-p001.jpg"
+      },
+      "bbox_page_fraction": [
+        0.0,
+        0.35,
+        0.65,
+        0.88
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    },
+    {
+      "id": "frenzelit-image-007",
+      "file": "assets/products/frenzelit-007.jpg",
+      "product_ids": [
+        "frenzelit-novaone-blue"
+      ],
+      "scope": "exact_named_product",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "brochure-novaone-blue-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/Brochure_novaone_BLUE_EN.pdf",
+        "pdf_file": "source/pdf/Brochure_novaone_BLUE_EN.pdf",
+        "page_text": "source-pages/brochure-novaone-blue-en-p001.md",
+        "page_image": "assets/pages/brochure-novaone-blue-en-p001.jpg"
+      },
+      "bbox_page_fraction": [
+        0.0,
+        0.62,
+        0.75,
+        0.94
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    },
+    {
+      "id": "frenzelit-image-008",
+      "file": "assets/products/frenzelit-008.jpg",
+      "product_ids": [
+        "frenzelit-novatec-premium-xp"
+      ],
+      "scope": "exact_named_product",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "novatec-premium-xp-brochure-en",
+        "pdf_page": 3,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_brochure_en.pdf",
+        "pdf_file": "source/pdf/novatec_PREMIUM_XP_brochure_en.pdf",
+        "page_text": "source-pages/novatec-premium-xp-brochure-en-p003.md",
+        "page_image": "assets/pages/novatec-premium-xp-brochure-en-p003.jpg"
+      },
+      "bbox_page_fraction": [
+        0.0,
+        0.0,
+        0.61,
+        0.2
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    },
+    {
+      "id": "frenzelit-image-009",
+      "file": "assets/products/frenzelit-009.jpg",
+      "product_ids": [
+        "frenzelit-novaphit-sstc",
+        "frenzelit-novaphit-sstc-ta-l"
+      ],
+      "scope": "SSTC_family_representation_not_specific_grade",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "brochure-novaphit-en",
+        "pdf_page": 8,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/Brochure_novaphit_en.pdf",
+        "pdf_file": "source/pdf/Brochure_novaphit_en.pdf",
+        "page_text": "source-pages/brochure-novaphit-en-p008.md",
+        "page_image": "assets/pages/brochure-novaphit-en-p008.jpg"
+      },
+      "bbox_page_fraction": [
+        0.05,
+        0.76,
+        0.52,
+        0.9
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    },
+    {
+      "id": "frenzelit-image-010",
+      "file": "assets/products/frenzelit-010.jpg",
+      "product_ids": [
+        "frenzelit-novaphit-mst"
+      ],
+      "scope": "exact_named_product",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "brochure-novaphit-en",
+        "pdf_page": 9,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/Brochure_novaphit_en.pdf",
+        "pdf_file": "source/pdf/Brochure_novaphit_en.pdf",
+        "page_text": "source-pages/brochure-novaphit-en-p009.md",
+        "page_image": "assets/pages/brochure-novaphit-en-p009.jpg"
+      },
+      "bbox_page_fraction": [
+        0.05,
+        0.74,
+        0.5,
+        0.93
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    },
+    {
+      "id": "frenzelit-image-011",
+      "file": "assets/products/frenzelit-011.jpg",
+      "product_ids": [
+        "frenzelit-novaphit-400"
+      ],
+      "scope": "exact_named_product",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "novaphit-400-brochure-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/400/novaphit_400_Brochure_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_400_Brochure_de-en.pdf",
+        "page_text": "source-pages/novaphit-400-brochure-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-400-brochure-de-en-p001.jpg"
+      },
+      "bbox_page_fraction": [
+        0.0,
+        0.61,
+        1,
+        0.995
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    },
+    {
+      "id": "frenzelit-image-012",
+      "file": "assets/products/frenzelit-012.jpg",
+      "product_ids": [
+        "frenzelit-novaphit-vs"
+      ],
+      "scope": "novaphit_family_representation_not_exact_VS",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "brochure-novaphit-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/Brochure_novaphit_en.pdf",
+        "pdf_file": "source/pdf/Brochure_novaphit_en.pdf",
+        "page_text": "source-pages/brochure-novaphit-en-p001.md",
+        "page_image": "assets/pages/brochure-novaphit-en-p001.jpg"
+      },
+      "bbox_page_fraction": [
+        0.0,
+        0.6,
+        0.97,
+        0.94
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    },
+    {
+      "id": "frenzelit-image-013",
+      "file": "assets/products/frenzelit-013.jpg",
+      "product_ids": [
+        "frenzelit-novaflon-100"
+      ],
+      "scope": "exact_named_product",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "brochure-novaflon-en",
+        "pdf_page": 3,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/Brochure_novaflon_en.pdf",
+        "pdf_file": "source/pdf/Brochure_novaflon_en.pdf",
+        "page_text": "source-pages/brochure-novaflon-en-p003.md",
+        "page_image": "assets/pages/brochure-novaflon-en-p003.jpg"
+      },
+      "bbox_page_fraction": [
+        0.06,
+        0.137,
+        0.27,
+        0.282
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    },
+    {
+      "id": "frenzelit-image-014",
+      "file": "assets/products/frenzelit-014.jpg",
+      "product_ids": [
+        "frenzelit-novaflon-200"
+      ],
+      "scope": "exact_named_product",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "brochure-novaflon-en",
+        "pdf_page": 3,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/Brochure_novaflon_en.pdf",
+        "pdf_file": "source/pdf/Brochure_novaflon_en.pdf",
+        "page_text": "source-pages/brochure-novaflon-en-p003.md",
+        "page_image": "assets/pages/brochure-novaflon-en-p003.jpg"
+      },
+      "bbox_page_fraction": [
+        0.06,
+        0.329,
+        0.27,
+        0.474
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    },
+    {
+      "id": "frenzelit-image-015",
+      "file": "assets/products/frenzelit-015.jpg",
+      "product_ids": [
+        "frenzelit-novaflon-300"
+      ],
+      "scope": "exact_named_product",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "brochure-novaflon-en",
+        "pdf_page": 3,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/Brochure_novaflon_en.pdf",
+        "pdf_file": "source/pdf/Brochure_novaflon_en.pdf",
+        "page_text": "source-pages/brochure-novaflon-en-p003.md",
+        "page_image": "assets/pages/brochure-novaflon-en-p003.jpg"
+      },
+      "bbox_page_fraction": [
+        0.06,
+        0.521,
+        0.27,
+        0.6659999999999999
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    },
+    {
+      "id": "frenzelit-image-016",
+      "file": "assets/products/frenzelit-016.jpg",
+      "product_ids": [
+        "frenzelit-novaflon-500"
+      ],
+      "scope": "exact_named_product",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "brochure-novaflon-en",
+        "pdf_page": 3,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/Brochure_novaflon_en.pdf",
+        "pdf_file": "source/pdf/Brochure_novaflon_en.pdf",
+        "page_text": "source-pages/brochure-novaflon-en-p003.md",
+        "page_image": "assets/pages/brochure-novaflon-en-p003.jpg"
+      },
+      "bbox_page_fraction": [
+        0.06,
+        0.7130000000000001,
+        0.27,
+        0.8580000000000001
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    },
+    {
+      "id": "frenzelit-image-017",
+      "file": "assets/products/frenzelit-017.jpg",
+      "product_ids": [
+        "frenzelit-novamica-thermex",
+        "frenzelit-novamica-200"
+      ],
+      "scope": "novamica_family_representation_not_exact_individual_sheet",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "brochure-novamica-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novamica/de_en/Brochure_novamica_de-en.pdf",
+        "pdf_file": "source/pdf/Brochure_novamica_de-en.pdf",
+        "page_text": "source-pages/brochure-novamica-de-en-p001.md",
+        "page_image": "assets/pages/brochure-novamica-de-en-p001.jpg"
+      },
+      "bbox_page_fraction": [
+        0.0,
+        0.56,
+        0.97,
+        0.995
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    },
+    {
+      "id": "frenzelit-image-018",
+      "file": "assets/products/frenzelit-018.jpg",
+      "product_ids": [
+        "frenzelit-novaform-sk"
+      ],
+      "scope": "exact_named_product",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "novaform-sk-brochure-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_SK_brochure_en.pdf",
+        "pdf_file": "source/pdf/novaform_SK_brochure_en.pdf",
+        "page_text": "source-pages/novaform-sk-brochure-en-p001.md",
+        "page_image": "assets/pages/novaform-sk-brochure-en-p001.jpg"
+      },
+      "bbox_page_fraction": [
+        0.0,
+        0.35,
+        0.64,
+        0.86
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    }
+  ],
+  "note": "Composed source-page crops; shared family illustrations explicitly scoped. No invented photo for STF or SSTC TRD401."
+}

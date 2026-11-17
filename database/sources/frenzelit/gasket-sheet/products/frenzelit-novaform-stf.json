@@ -1,0 +1,887 @@
+{
+  "id": "frenzelit-novaform-stf",
+  "brand": "FRENZELIT",
+  "title": "novaform STF",
+  "style": "novaform STF",
+  "family": "novaform",
+  "product_type": "exhaust_gasket_sheet",
+  "composition": "Sợi aramid và chất độn chức năng, liên kết NBR, gia cường lưới thép giãn mạ kẽm 1.0338.",
+  "source_url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaform-exhaust-gaskets",
+  "sources": [
+    {
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaform-exhaust-gaskets",
+      "title": "Frenzelit novaform-exhaust-gaskets",
+      "pdf_page": null,
+      "revision": null,
+      "local_file": "source/web/novaform-exhaust-gaskets.html"
+    },
+    {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novaform® STF",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2024-11-26",
+        "number": "01829",
+        "version": 6
+      },
+      "sha256": "b35c2d78414e438227c2af0e37afb323eec80a01c27f1eeaf42a758ecf5669c9",
+      "source_id": "novaform-stf-tdb-tds-de-en",
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+      "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+      "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+    },
+    {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_SK_brochure_en.pdf",
+      "title": "Brochure novaform® SK",
+      "pdf_page": 1,
+      "revision": null,
+      "sha256": "d721f1220d675a1f8c2d6484072720891fc1222f39db6d7faf8281ec4f96018f",
+      "source_id": "novaform-sk-brochure-en",
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_SK_brochure_en.pdf",
+      "pdf_file": "source/pdf/novaform_SK_brochure_en.pdf",
+      "page_text": "source-pages/novaform-sk-brochure-en-p001.md",
+      "page_image": "assets/pages/novaform-sk-brochure-en-p001.jpg"
+    }
+  ],
+  "documents": [
+    {
+      "title": "Technical Data Sheet novaform® STF",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+      "downloaded_in_package": true
+    },
+    {
+      "title": "Gasket Constants acc. DIN 28090-1 DIN 2505 novaform® STF",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform-STF_Gasket-Constants-DIN-28090-1-DIN-2505.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    }
+  ],
+  "tds_revision": {
+    "valid_from": "2024-11-26",
+    "number": "01829",
+    "version": 6
+  },
+  "novadisc_grade_id": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": 600,
+    "pressure_max_bar": null,
+    "temperature_continuous_c": null,
+    "temperature_steam_c": null,
+    "pressure_max_mpa": null,
+    "simultaneous_tp_verified": false,
+    "basis": "reference_bounds_from_archived_sources_not_a_joint_operating_envelope",
+    "conditional_limits": [
+      {
+        "maximum_c": 600,
+        "kind": "manufacturer_exhaust_application_maximum",
+        "scope": "Exhaust service; not a universal fluid/steam operating ceiling.",
+        "source": {
+          "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaform-exhaust-gaskets",
+          "title": "Frenzelit novaform-exhaust-gaskets",
+          "pdf_page": null,
+          "revision": null
+        }
+      }
+    ]
+  },
+  "application_bounds": [
+    {
+      "maximum_c": 600,
+      "kind": "manufacturer_exhaust_application_maximum",
+      "scope": "Exhaust service; not a universal fluid/steam operating ceiling.",
+      "source": {
+        "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaform-exhaust-gaskets",
+        "title": "Frenzelit novaform-exhaust-gaskets",
+        "pdf_page": null,
+        "revision": null
+      }
+    }
+  ],
+  "dimensions": {
+    "thicknesses_mm": [
+      0.6,
+      1.0,
+      1.2,
+      1.5,
+      1.8,
+      2.0,
+      3.0
+    ],
+    "thickness_range_mm": null,
+    "sheet_sizes_mm": [
+      [
+        1000,
+        1000
+      ]
+    ],
+    "conditions": [],
+    "raw": "/ Product data (Toleranzen nach DIN 28091-1 / tolerances acc. to DIN 28091-1):\nFormate / dimensions Platte / sheet [mm] 1000 x 1000\nRolle / reel [mm] Breite / width 1000\n[mm] Länge / length 10000\nDicken / thicknesses [mm] 0,6 / 1,0 / 1,2 / 1,5 / 1,8 / 2,0 / 3,0\nWeitere Dicken auf Anfrage / further thicknesses on request",
+    "import_supply_form": "sheet_only"
+  },
+  "properties": [
+    {
+      "name": "density",
+      "label_as_extracted": "Dichte / density DIN 28090-2 ",
+      "value": 2.15,
+      "unit": "g/cm³",
+      "value_as_printed": "2,15",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaform-stf-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "density",
+      "label_as_extracted": "Dichte / density DIN 28090-2 ",
+      "value": 1.6,
+      "unit": "g/cm³",
+      "value_as_printed": "1,60",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaform-stf-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "residual_stress",
+      "label_as_extracted": "Druckstandfestigkeit / residual stress 300 °C DIN 52913 ",
+      "value": 45.0,
+      "unit": "N/mm²",
+      "value_as_printed": "45",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52913",
+      "conditions": {
+        "test_temperature_c": 300.0,
+        "is_operating_fluid_pressure": false,
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaform-stf-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "residual_stress",
+      "label_as_extracted": "Druckstandfestigkeit / residual stress 300 °C DIN 52913 ",
+      "value": 39.0,
+      "unit": "N/mm²",
+      "value_as_printed": "39",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52913",
+      "conditions": {
+        "test_temperature_c": 300.0,
+        "is_operating_fluid_pressure": false,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaform-stf-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "compressibility",
+      "label_as_extracted": "Zusammendrückung / compressibility ",
+      "value": 14.0,
+      "unit": "%",
+      "value_as_printed": "14",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaform-stf-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "compressibility",
+      "label_as_extracted": "Zusammendrückung / compressibility ",
+      "value": 17.0,
+      "unit": "%",
+      "value_as_printed": "17",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaform-stf-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "recovery",
+      "label_as_extracted": "Rückfederung / recovery ",
+      "value": 37.0,
+      "unit": "%",
+      "value_as_printed": "37",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaform-stf-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "recovery",
+      "label_as_extracted": "Rückfederung / recovery ",
+      "value": 35.0,
+      "unit": "%",
+      "value_as_printed": "35",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaform-stf-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "tensile_strength",
+      "label_as_extracted": "Zugfestigkeit / tensile strength DIN 52910 ",
+      "value": 18.0,
+      "unit": "N/mm²",
+      "value_as_printed": "18",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52910",
+      "conditions": {
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaform-stf-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "tensile_strength",
+      "label_as_extracted": "Zugfestigkeit / tensile strength DIN 52910 ",
+      "value": 9.0,
+      "unit": "N/mm²",
+      "value_as_printed": "9",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52910",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaform-stf-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "weight_change",
+      "label_as_extracted": "IRM 903 Änderung Gewicht / weight change ",
+      "value": 27.0,
+      "unit": "%",
+      "value_as_printed": "27",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "IRM 903",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaform-stf-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "weight_change",
+      "label_as_extracted": "IRM 903 Änderung Gewicht / weight change ",
+      "value": 27.0,
+      "unit": "%",
+      "value_as_printed": "27",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "IRM 903",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaform-stf-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "thickness_change",
+      "label_as_extracted": "IRM 903 Änderung Dicke / thickness change ",
+      "value": 2.0,
+      "unit": "%",
+      "value_as_printed": "2",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "IRM 903",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaform-stf-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "thickness_change",
+      "label_as_extracted": "IRM 903 Änderung Dicke / thickness change ",
+      "value": 2.0,
+      "unit": "%",
+      "value_as_printed": "2",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "IRM 903",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaform-stf-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "weight_change",
+      "label_as_extracted": "Fuel B Änderung Gewicht / weight change ",
+      "value": 21.0,
+      "unit": "%",
+      "value_as_printed": "21",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "Fuel B",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaform-stf-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "weight_change",
+      "label_as_extracted": "Fuel B Änderung Gewicht / weight change ",
+      "value": 21.0,
+      "unit": "%",
+      "value_as_printed": "21",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "Fuel B",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaform-stf-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "thickness_change",
+      "label_as_extracted": "Fuel B Änderung Dicke / thickness change ",
+      "value": 2.0,
+      "unit": "%",
+      "value_as_printed": "2",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "Fuel B",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaform-stf-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "thickness_change",
+      "label_as_extracted": "Fuel B Änderung Dicke / thickness change ",
+      "value": 2.0,
+      "unit": "%",
+      "value_as_printed": "2",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 146",
+      "conditions": {
+        "fluid": "Fuel B",
+        "test_conditions_status": "Refer to paired TDS fluid-test label; not inferred from service limits",
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaform-stf-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "weight_change",
+      "label_as_extracted": "Änderung Gewicht / weight change 5 h / 100 °C ",
+      "value": 32.0,
+      "unit": "%",
+      "value_as_printed": "32",
+      "qualifier": "typical_value",
+      "test_method_as_printed": null,
+      "conditions": {
+        "test_temperature_c": 100.0,
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaform-stf-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "weight_change",
+      "label_as_extracted": "Änderung Gewicht / weight change 5 h / 100 °C ",
+      "value": 32.0,
+      "unit": "%",
+      "value_as_printed": "32",
+      "qualifier": "typical_value",
+      "test_method_as_printed": null,
+      "conditions": {
+        "test_temperature_c": 100.0,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaform-stf-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "thickness_change",
+      "label_as_extracted": "Änderung Dicke/ thickness change ",
+      "value": 4.0,
+      "unit": "%",
+      "value_as_printed": "4",
+      "qualifier": "typical_value",
+      "test_method_as_printed": null,
+      "conditions": {
+        "sample_thickness_mm": 1.0
+      },
+      "source_ref": {
+        "source_id": "novaform-stf-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "thickness_change",
+      "label_as_extracted": "Änderung Dicke/ thickness change ",
+      "value": 4.0,
+      "unit": "%",
+      "value_as_printed": "4",
+      "qualifier": "typical_value",
+      "test_method_as_printed": null,
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaform-stf-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    }
+  ],
+  "physical_properties_raw": "Dicke / thickness [mm] 1,00 2,00\nDichte / density DIN 28090-2 [g/cm³] 2,15 1,60\nDruckstandfestigkeit / residual stress 300 °C DIN 52913 [N/mm²] 45 39\nZusammendrückung / compressibility [%] 14 17\nASTM F 36 J\nRückfederung / recovery [%] 37 35\nZugfestigkeit / tensile strength DIN 52910 [N/mm²] 18 9\nMedienbeständigkeit / fluid resistance ASTM F 146\nIRM 903 Änderung Gewicht / weight change [%] 27 27\n5 h / 150 °C\nIRM 903 Änderung Dicke / thickness change [%] 2 2\nFuel B Änderung Gewicht / weight change [%] 21 21\n5 h / 23 °C\nFuel B Änderung Dicke / thickness change [%] 2 2\nKühlmittel/Wasser / coolant/water (50:50)\nÄnderung Gewicht / weight change 5 h / 100 °C [%] 32 32\nÄnderung Dicke/ thickness change [%] 4 4",
+  "certification_labels": [],
+  "parameter_provenance": {
+    "composition": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novaform® STF",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2024-11-26",
+        "number": "01829",
+        "version": 6
+      },
+      "sha256": "b35c2d78414e438227c2af0e37afb323eec80a01c27f1eeaf42a758ecf5669c9"
+    },
+    "dimensions": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novaform® STF",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2024-11-26",
+        "number": "01829",
+        "version": 6
+      },
+      "sha256": "b35c2d78414e438227c2af0e37afb323eec80a01c27f1eeaf42a758ecf5669c9"
+    },
+    "properties": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novaform® STF",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2024-11-26",
+        "number": "01829",
+        "version": 6
+      },
+      "sha256": "b35c2d78414e438227c2af0e37afb323eec80a01c27f1eeaf42a758ecf5669c9"
+    },
+    "certification_labels": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novaform® STF",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2024-11-26",
+        "number": "01829",
+        "version": 6
+      },
+      "sha256": "b35c2d78414e438227c2af0e37afb323eec80a01c27f1eeaf42a758ecf5669c9"
+    },
+    "limits.temperature_max_c": {
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaform-exhaust-gaskets",
+      "title": "Frenzelit novaform-exhaust-gaskets",
+      "pdf_page": null,
+      "revision": null
+    }
+  },
+  "notes": [
+    "Thông số vật lý là giá trị điển hình của mẫu theo TDS, không phải giới hạn áp suất trong đường ống.",
+    "Chưa nội suy hoặc số hóa biểu đồ áp suất–nhiệt độ từ brochure; cần dữ liệu ứng dụng tương ứng hoặc novaDISC.",
+    "Vật liệu chuyên dụng khí xả/động cơ, không mặc định cùng hồ sơ ứng dụng mặt bích công nghệ.",
+    "Import the explicitly listed 1000x1000 mm sheet only; roll/reel supply forms are outside this handoff."
+  ],
+  "variants": [],
+  "source_conflicts": [],
+  "native_grade_aliases": [],
+  "pt_charts": [],
+  "brand_display": "Frenzelit",
+  "manufacturer": "Frenzelit GmbH",
+  "model_code": "novaform STF",
+  "model_key": "novaform stf",
+  "legacy_id": "f-novaform-stf",
+  "aliases": [
+    "novaform STF",
+    "Frenzelit novaform STF"
+  ],
+  "import_scope": "cuttable_gasket_sheet",
+  "identity_basis": "individual_manufacturer_tds_in_archived_research",
+  "current_status_verified": false,
+  "engineering_review_required": true,
+  "product_images": [],
+  "raw_properties": [
+    {
+      "raw": "Dicke / thickness [mm] 1,00 2,00",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Dichte / density DIN 28090-2 [g/cm³] 2,15 1,60",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Druckstandfestigkeit / residual stress 300 °C DIN 52913 [N/mm²] 45 39",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Zusammendrückung / compressibility [%] 14 17",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "ASTM F 36 J",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Rückfederung / recovery [%] 37 35",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Zugfestigkeit / tensile strength DIN 52910 [N/mm²] 18 9",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Medienbeständigkeit / fluid resistance ASTM F 146",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "IRM 903 Änderung Gewicht / weight change [%] 27 27",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "IRM 903 Änderung Dicke / thickness change [%] 2 2",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Fuel B Änderung Gewicht / weight change [%] 21 21",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Fuel B Änderung Dicke / thickness change [%] 2 2",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Änderung Gewicht / weight change 5 h / 100 °C [%] 32 32",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Änderung Dicke/ thickness change [%] 4 4",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    }
+  ],
+  "quality": {
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "individual_product_image",
+      "native_novadisc_grade_mapping",
+      "universal_pressure_limit_not_published_or_not_normalized"
+    ]
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "novaform-stf-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+      "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+      "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+    },
+    "composition": {
+      "source_id": "novaform-stf-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+      "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+      "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+    }
+  },
+  "tds_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+  "tds_source_ref": {
+    "source_id": "novaform-stf-tdb-tds-de-en",
+    "pdf_page": 1,
+    "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+    "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+    "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+    "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+  },
+  "source_refs": [
+    {
+      "source_url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaform-exhaust-gaskets",
+      "pdf_page": null,
+      "status": "archived_web_page_or_linked_document_not_downloaded"
+    },
+    {
+      "source_id": "novaform-stf-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_STF_TDB-TDS_de-en.pdf",
+      "pdf_file": "source/pdf/novaform_STF_TDB-TDS_de-en.pdf",
+      "page_text": "source-pages/novaform-stf-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novaform-stf-tdb-tds-de-en-p001.jpg"
+    },
+    {
+      "source_id": "novaform-sk-brochure-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaform_exhaust_gaskets/de_en/novaform_SK_brochure_en.pdf",
+      "pdf_file": "source/pdf/novaform_SK_brochure_en.pdf",
+      "page_text": "source-pages/novaform-sk-brochure-en-p001.md",
+      "page_image": "assets/pages/novaform-sk-brochure-en-p001.jpg"
+    }
+  ],
+  "standards_claims": [],
+  "color_as_printed": "dunkelgrau / dark grey",
+  "composition_source_text": "Dichtungswerkstoff auf Basis von hochwertigen Aramidfasern und Funktionsfüllstoffen, gebunden mit NBR und verstärkt durch\nein verzinktes Eisen-Streckgitter.\nGasket material based on high-quality aramid fibers and functional fillers, bonded with NBR and reinforced by a galvanised iron\nexpanded metal.",
+  "tds_sample_thicknesses_mm": [
+    1.0,
+    2.0
+  ],
+  "pt_envelope": {
+    "status": "no_native_grade_mapping",
+    "native_grade_id": null,
+    "profile_ids": [],
+    "profiles_file": "pt-curves.json",
+    "media_file": "chemical-compatibility.json",
+    "brochure_charts": [],
+    "single_universal_curve": null,
+    "notes": [
+      "Native numeric points are separate from brochure chart images. No pixel-based digitization is claimed."
+    ]
+  },
+  "chemical_compatibility": {
+    "matrix_file": "chemical-compatibility.json",
+    "rating_system": "native_medium_specific_pt_profiles_not_ABC",
+    "native_grade_id": null,
+    "notes": [
+      "No profile for an unreturned grade/medium is not a fabricated chemical incompatibility rating."
+    ]
+  },
+  "supply_form_scope": "sheet_only",
+  "ready_made_gasket": false
+}

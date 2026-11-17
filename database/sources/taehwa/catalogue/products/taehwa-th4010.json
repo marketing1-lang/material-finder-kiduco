@@ -1,0 +1,193 @@
+{
+  "id": "taehwa-th4010",
+  "brand": "TAEHWA",
+  "brand_display": "TaeHwa Kalpa Seal",
+  "manufacturer": "TaeHwa Kalpa Seal Co., Ltd.",
+  "model_code": "TH4010",
+  "name_en": "Golden MICA Sheet & Gasket",
+  "title": "TaeHwa TH4010 - Golden MICA Sheet & Gasket",
+  "aliases": [
+    "TH4010",
+    "TH 4010",
+    "TaeHwa TH4010"
+  ],
+  "identity_basis": "catalogue_index",
+  "is_series": false,
+  "category": "sheet_gasket",
+  "family": "Mica",
+  "product_type": "reinforced_mica_sheet_gasket",
+  "import_scope": "gasket_material",
+  "composition": "Compressed mica sheet reinforced with perforated stainless steel.",
+  "features_en": null,
+  "applications_en": "Low-pressure high-temperature turbines, turbochargers, heat exchangers, hot dry gas, exhaust manifolds and engines.",
+  "color": "Gold",
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": 1000,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": 0.4903325,
+    "pressure_max_bar": 4.903325,
+    "basis": "independent_explicit_catalogue_limits",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "simultaneous_tp_verified": false,
+    "source_refs": [
+      {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 14,
+        "printed_page": 14,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-14.md",
+        "page_image": "assets/pages/page-14.jpg"
+      }
+    ]
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [
+      {
+        "sheet_mm": [
+          [
+            1000,
+            1200
+          ],
+          [
+            1500,
+            1500
+          ]
+        ],
+        "thickness_mm": [
+          1.5,
+          2,
+          3
+        ]
+      }
+    ],
+    "source_refs": [
+      {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 14,
+        "printed_page": 14,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-14.md",
+        "page_image": "assets/pages/page-14.jpg"
+      }
+    ]
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_column": null,
+    "rating_scope": null,
+    "matrix_file": "chemical-compatibility.json",
+    "notes": [],
+    "source_refs": []
+  },
+  "application_guidance": [],
+  "standards_claims": [],
+  "notes": [
+    "Independent catalogue maxima for a low-pressure mica product; no simultaneous p-T envelope is verified."
+  ],
+  "product_images": [
+    {
+      "image_id": "photo-14-08",
+      "file": "assets/products/photo-14-08.jpg",
+      "caption": "TH4010 mica sheet",
+      "scope": "identified_model",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 14,
+        "printed_page": 14,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-14.md",
+        "page_image": "assets/pages/page-14.jpg"
+      }
+    }
+  ],
+  "source_pages_pdf": [
+    14
+  ],
+  "source_refs": [
+    {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 14,
+      "printed_page": 14,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-14.md",
+      "page_image": "assets/pages/page-14.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-14-table-01",
+    "pdf-14-table-02",
+    "pdf-14-table-03",
+    "pdf-14-table-04",
+    "pdf-14-table-05",
+    "pdf-14-table-06"
+  ],
+  "source_page_images": [
+    "assets/pages/page-14.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 4,
+      "printed_page": 4,
+      "section": "Product index",
+      "table_id": null,
+      "page_text": "source-pages/page-04.md",
+      "page_image": "assets/pages/page-04.jpg"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 14,
+        "printed_page": 14,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-14.md",
+        "page_image": "assets/pages/page-14.jpg"
+      },
+      "color": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 14,
+        "printed_page": 14,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-14.md",
+        "page_image": "assets/pages/page-14.jpg"
+      },
+      "applications_en": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 14,
+        "printed_page": 14,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-14.md",
+        "page_image": "assets/pages/page-14.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "limits.temperature_min_c"
+    ]
+  },
+  "engineering_review_required": true
+}

@@ -1,0 +1,193 @@
+{
+  "id": "taehwa-th4026",
+  "brand": "TAEHWA",
+  "brand_display": "TaeHwa Kalpa Seal",
+  "manufacturer": "TaeHwa Kalpa Seal Co., Ltd.",
+  "model_code": "TH4026",
+  "name_en": "PTFE or Material Filled PTFE",
+  "title": "TaeHwa TH4026 - PTFE or Material Filled PTFE",
+  "aliases": [
+    "TH4026",
+    "TH 4026",
+    "TaeHwa TH4026"
+  ],
+  "identity_basis": "catalogue_index",
+  "is_series": false,
+  "category": "ptfe_gasket",
+  "family": "PTFE",
+  "product_type": "ptfe_or_filled_ptfe_product",
+  "import_scope": "gasket_material",
+  "composition": "PTFE or filled PTFE machined products.",
+  "features_en": null,
+  "applications_en": "Seals, bushings and pipe linings.",
+  "color": null,
+  "limits": {
+    "temperature_min_c": -200,
+    "temperature_max_c": 200,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "basis": "independent_explicit_catalogue_limits",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "simultaneous_tp_verified": false,
+    "source_refs": [
+      {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 18,
+        "printed_page": 18,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-18.md",
+        "page_image": "assets/pages/page-18.jpg"
+      }
+    ]
+  },
+  "properties": [
+    {
+      "name": "density",
+      "value": [
+        2.2,
+        2.3
+      ],
+      "unit": "g/cm3",
+      "conditions": {},
+      "test_method_as_printed": null,
+      "qualifier": "typical_range",
+      "value_as_printed": "[2.2, 2.3]",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 18,
+        "printed_page": 18,
+        "section": "density",
+        "table_id": null,
+        "page_text": "source-pages/page-18.md",
+        "page_image": "assets/pages/page-18.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    },
+    {
+      "name": "ph_range",
+      "value": [
+        0,
+        14
+      ],
+      "unit": "pH",
+      "conditions": {},
+      "test_method_as_printed": null,
+      "qualifier": "catalogue_range_not_universal_chemical_approval",
+      "value_as_printed": "[0, 14]",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 18,
+        "printed_page": 18,
+        "section": "ph_range",
+        "table_id": null,
+        "page_text": "source-pages/page-18.md",
+        "page_image": "assets/pages/page-18.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    }
+  ],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_column": null,
+    "rating_scope": null,
+    "matrix_file": "chemical-compatibility.json",
+    "notes": [],
+    "source_refs": []
+  },
+  "application_guidance": [],
+  "standards_claims": [],
+  "notes": [],
+  "product_images": [
+    {
+      "image_id": "photo-18-12",
+      "file": "assets/products/photo-18-12.jpg",
+      "caption": "TH4026 PTFE machined products",
+      "scope": "identified_model",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 18,
+        "printed_page": 18,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-18.md",
+        "page_image": "assets/pages/page-18.jpg"
+      }
+    }
+  ],
+  "source_pages_pdf": [
+    18
+  ],
+  "source_refs": [
+    {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 18,
+      "printed_page": 18,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-18.md",
+      "page_image": "assets/pages/page-18.jpg"
+    }
+  ],
+  "source_table_ids": [],
+  "source_page_images": [
+    "assets/pages/page-18.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 4,
+      "printed_page": 4,
+      "section": "Product index",
+      "table_id": null,
+      "page_text": "source-pages/page-04.md",
+      "page_image": "assets/pages/page-04.jpg"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 18,
+        "printed_page": 18,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-18.md",
+        "page_image": "assets/pages/page-18.jpg"
+      },
+      "applications_en": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 18,
+        "printed_page": 18,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-18.md",
+        "page_image": "assets/pages/page-18.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "color",
+      "limits.pressure_max_mpa"
+    ]
+  },
+  "engineering_review_required": true
+}

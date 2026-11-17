@@ -1,0 +1,418 @@
+{
+  "id": "jeil-jic-4201-p",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 4201-P",
+  "model_key": "4201-P",
+  "title": "JEIL JIC 4201-P — STARFOIL Flexible Graphite Sheet & Gasket",
+  "name_en": "STARFOIL Flexible Graphite Sheet & Gasket",
+  "aliases": [
+    "JIC 4201-P",
+    "JIC4201-P",
+    "JEIL 4201-P"
+  ],
+  "is_series": false,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "graphite_sheet",
+  "import_scope": "gasket_material",
+  "composition": "Graphite with stainless steel flat insert",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "pressure_as_printed": null,
+    "basis": "not_stated_or_not_normalized",
+    "peak_limits": [],
+    "conditional_limits": [
+      {
+        "condition": "Oxidizing Atmosphere Grade",
+        "temperature_min_c": -200,
+        "temperature_max_c": 450,
+        "pressure_kgf_cm2": null,
+        "pressure_max_mpa": null,
+        "basis": "conditional_service_limit",
+        "simultaneous_tp_verified": false,
+        "source_ref": {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 16,
+          "printed_page": 18,
+          "section": null,
+          "page_text": "source-pages/page-016.md",
+          "page_image": "assets/pages/page-016.jpg"
+        }
+      },
+      {
+        "condition": "Oxidation Resistant Grade",
+        "temperature_min_c": -200,
+        "temperature_max_c": 525,
+        "pressure_kgf_cm2": null,
+        "pressure_max_mpa": null,
+        "basis": "conditional_service_limit",
+        "simultaneous_tp_verified": false,
+        "source_ref": {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 16,
+          "printed_page": 18,
+          "section": null,
+          "page_text": "source-pages/page-016.md",
+          "page_image": "assets/pages/page-016.jpg"
+        }
+      },
+      {
+        "condition": "Steam service",
+        "temperature_min_c": null,
+        "temperature_max_c": 650,
+        "pressure_kgf_cm2": null,
+        "pressure_max_mpa": null,
+        "basis": "conditional_service_limit",
+        "simultaneous_tp_verified": false,
+        "source_ref": {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 16,
+          "printed_page": 18,
+          "section": null,
+          "page_text": "source-pages/page-016.md",
+          "page_image": "assets/pages/page-016.jpg"
+        }
+      }
+    ],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": null,
+    "simultaneous_tp_verified": false
+  },
+  "properties": [
+    {
+      "name": "carbon_content",
+      "value": 98,
+      "unit": "%",
+      "qualifier": "minimum_as_printed",
+      "test_method_as_printed": null,
+      "conditions": {},
+      "value_as_printed": "98",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 16,
+        "printed_page": 18,
+        "section": null,
+        "page_text": "source-pages/page-016.md",
+        "page_image": "assets/pages/page-016.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    },
+    {
+      "name": "ash_content",
+      "value": 2,
+      "unit": "%",
+      "qualifier": "maximum_as_printed",
+      "test_method_as_printed": null,
+      "conditions": {},
+      "value_as_printed": "2",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 16,
+        "printed_page": 18,
+        "section": null,
+        "page_text": "source-pages/page-016.md",
+        "page_image": "assets/pages/page-016.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    },
+    {
+      "name": "leachable_chloride_content",
+      "value": 50,
+      "unit": "ppm",
+      "qualifier": "maximum_as_printed",
+      "test_method_as_printed": null,
+      "conditions": {},
+      "value_as_printed": "50",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 16,
+        "printed_page": 18,
+        "section": null,
+        "page_text": "source-pages/page-016.md",
+        "page_image": "assets/pages/page-016.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    },
+    {
+      "name": "sulfur_content",
+      "value": 550,
+      "unit": "ppm",
+      "qualifier": "maximum_as_printed",
+      "test_method_as_printed": null,
+      "conditions": {},
+      "value_as_printed": "550",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 16,
+        "printed_page": 18,
+        "section": null,
+        "page_text": "source-pages/page-016.md",
+        "page_image": "assets/pages/page-016.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    },
+    {
+      "name": "compressibility",
+      "value": 35,
+      "unit": "%",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F36A",
+      "conditions": {},
+      "value_as_printed": "35",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 16,
+        "printed_page": 18,
+        "section": null,
+        "page_text": "source-pages/page-016.md",
+        "page_image": "assets/pages/page-016.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    },
+    {
+      "name": "recovery",
+      "value": 20,
+      "unit": "%",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F36A",
+      "conditions": {},
+      "value_as_printed": "20",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 16,
+        "printed_page": 18,
+        "section": null,
+        "page_text": "source-pages/page-016.md",
+        "page_image": "assets/pages/page-016.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    },
+    {
+      "name": "creep_relaxation",
+      "value": 5,
+      "unit": "%",
+      "qualifier": "less_than_as_printed",
+      "test_method_as_printed": "ASTM F38",
+      "conditions": {},
+      "value_as_printed": "5",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 16,
+        "printed_page": 18,
+        "section": null,
+        "page_text": "source-pages/page-016.md",
+        "page_image": "assets/pages/page-016.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    },
+    {
+      "name": "pH_range",
+      "value": [
+        0,
+        14
+      ],
+      "unit": null,
+      "qualifier": "catalogue_range_not_universal_chemical_approval",
+      "test_method_as_printed": null,
+      "conditions": {},
+      "value_as_printed": "[0, 14]",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 16,
+        "printed_page": 18,
+        "section": null,
+        "page_text": "source-pages/page-016.md",
+        "page_image": "assets/pages/page-016.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    }
+  ],
+  "design_criteria": [
+    {
+      "thickness_mm": null,
+      "gasket_factor_m": 2,
+      "minimum_seating_stress_y": 63,
+      "y_unit": "kgf/cm2",
+      "y_mpa": 6.1781895,
+      "conditions": {},
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 16,
+        "printed_page": 18,
+        "section": null,
+        "page_text": "source-pages/page-016.md",
+        "page_image": "assets/pages/page-016.jpg"
+      },
+      "is_fluid_pressure_rating": false
+    }
+  ],
+  "variants": [],
+  "dimensions": {
+    "options": [
+      {
+        "thickness_mm_range": [
+          0.8,
+          3.2
+        ],
+        "sheet_sizes_mm": [
+          [
+            1000,
+            1000
+          ],
+          [
+            1500,
+            1500
+          ]
+        ],
+        "source_ref": {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 16,
+          "printed_page": 18,
+          "section": null,
+          "page_text": "source-pages/page-016.md",
+          "page_image": "assets/pages/page-016.jpg"
+        }
+      }
+    ],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": null,
+    "rating_column": null,
+    "scope": "not_assigned",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "notes": []
+  },
+  "standards_claims": [],
+  "application_guidance": [],
+  "notes": [],
+  "source_pages_pdf": [
+    16
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 16,
+      "printed_page": 18,
+      "section": null,
+      "page_text": "source-pages/page-016.md",
+      "page_image": "assets/pages/page-016.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p016-t01",
+    "jeil-p016-t02"
+  ],
+  "source_page_images": [
+    "assets/pages/page-016.jpg"
+  ],
+  "product_images": [
+    {
+      "id": "jeil-image-012",
+      "file": "assets/products/jeil-p016-012.jpg",
+      "product_keys": [
+        "4201",
+        "4201-P",
+        "4201-B",
+        "4201-W"
+      ],
+      "kind": "product_photo",
+      "scope": "family_representation",
+      "label": "Shared STARFOIL family photograph",
+      "bbox_page_fraction": [
+        0.46,
+        0.145,
+        0.97,
+        0.38
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 16,
+        "printed_page": 18,
+        "section": null,
+        "page_text": "source-pages/page-016.md",
+        "page_image": "assets/pages/page-016.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    },
+    {
+      "id": "jeil-image-014",
+      "file": "assets/products/jeil-p016-014.jpg",
+      "product_keys": [
+        "4201-P"
+      ],
+      "kind": "construction_diagram",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.275,
+        0.313,
+        0.42,
+        0.378
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 16,
+        "printed_page": 18,
+        "section": null,
+        "page_text": "source-pages/page-016.md",
+        "page_image": "assets/pages/page-016.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    }
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 16,
+      "printed_page": 18,
+      "section": null,
+      "page_text": "source-pages/page-016.md",
+      "page_image": "assets/pages/page-016.jpg"
+    },
+    "fields": {
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 16,
+          "printed_page": 18,
+          "section": "Description / heading",
+          "page_text": "source-pages/page-016.md",
+          "page_image": "assets/pages/page-016.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "unconditional_temperature_limit",
+      "unconditional_pressure_limit"
+    ]
+  },
+  "engineering_review_required": true,
+  "known_issue_indices": []
+}

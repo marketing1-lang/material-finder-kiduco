@@ -1,0 +1,20 @@
+# File sinh tự động (dựng lại bằng tools/build-single-file.js)
+/Material-Finder.html
+
+# Tài liệu gốc dạng nhị phân: chỉ lưu trên máy, không đưa vào git
+# (xem docs/superpowers/specs/2026-11-17-web-tra-cuu-online-design.md, mục 6)
+/database/sources/**/*.pdf
+/database/sources/**/*.jpg
+/database/sources/**/*.jpeg
+/database/sources/**/*.png
+/database/sources/**/*.tif
+/database/sources/**/*.tiff
+/app/sources/**/*.pdf
+/app/data/**/*.pdf
+
+# Rác hệ điều hành / công cụ
+Thumbs.db
+desktop.ini
+.DS_Store
+node_modules/
+*.tmp

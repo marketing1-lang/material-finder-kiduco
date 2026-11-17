@@ -1,0 +1,712 @@
+{
+  "id": "frenzelit-novaone-blue",
+  "brand": "FRENZELIT",
+  "title": "novaone BLUE",
+  "style": "novaone BLUE",
+  "family": "novaone",
+  "product_type": "flat_gasket_sheet",
+  "composition": "Sợi tổng hợp hiệu suất cao và chất độn chức năng, liên kết bằng EPDM.",
+  "source_url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaone",
+  "sources": [
+    {
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaone",
+      "title": "Frenzelit novaone",
+      "pdf_page": null,
+      "revision": null,
+      "local_file": "source/web/novaone.html"
+    },
+    {
+      "url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+      "title": "Technical Data Sheet novaone® BLUE",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2025-11-11",
+        "number": "06291",
+        "version": 2
+      },
+      "sha256": "feba85eb0d0591927a19e1207ede3ad22ece2b29882c3fbd6ead9d23e2824983",
+      "source_id": "novaone-blue-tdb-tds-de-en",
+      "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+      "pdf_file": "source/pdf/novaone-BLUE_tdb-tds_de-en.pdf",
+      "page_text": "source-pages/novaone-blue-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novaone-blue-tdb-tds-de-en-p001.jpg"
+    },
+    {
+      "url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/Brochure_novaone_BLUE_EN.pdf",
+      "title": "Brochure novaone® BLUE",
+      "pdf_page": 1,
+      "revision": null,
+      "sha256": "a4fa04d751c27df34b86260aa93523a21d56c910382654a35eb4bb8ad5995571",
+      "source_id": "brochure-novaone-blue-en",
+      "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/Brochure_novaone_BLUE_EN.pdf",
+      "pdf_file": "source/pdf/Brochure_novaone_BLUE_EN.pdf",
+      "page_text": "source-pages/brochure-novaone-blue-en-p001.md",
+      "page_image": "assets/pages/brochure-novaone-blue-en-p001.jpg"
+    }
+  ],
+  "documents": [
+    {
+      "title": "Brochure novaone® BLUE",
+      "url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/Brochure_novaone_BLUE_EN.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": "source/pdf/Brochure_novaone_BLUE_EN.pdf",
+      "downloaded_in_package": true
+    },
+    {
+      "title": "Technical Data Sheet novaone® BLUE",
+      "url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": "source/pdf/novaone-BLUE_tdb-tds_de-en.pdf",
+      "downloaded_in_package": true
+    },
+    {
+      "title": "Compliance with food acc. to EU 1935/2004 novaone® BLUE",
+      "url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone_BLUE_EG_1935-2004_06-2024_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    },
+    {
+      "title": "Certificate of conformance FDA novaone® BLUE",
+      "url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone_BLUE_FDA_06-2024_en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": null,
+      "downloaded_in_package": false
+    }
+  ],
+  "tds_revision": {
+    "valid_from": "2025-11-11",
+    "number": "06291",
+    "version": 2
+  },
+  "novadisc_grade_id": 28,
+  "limits": {
+    "temperature_min_c": -100,
+    "temperature_max_c": 260,
+    "pressure_max_bar": null,
+    "temperature_continuous_c": null,
+    "temperature_steam_c": null,
+    "pressure_max_mpa": null,
+    "simultaneous_tp_verified": false,
+    "basis": "reference_bounds_from_archived_sources_not_a_joint_operating_envelope",
+    "conditional_limits": [
+      {
+        "minimum_c": -100,
+        "maximum_c": 260,
+        "kind": "manufacturer_application_temperature_range",
+        "scope": "Approximate application range; chemical medium and joint conditions still required.",
+        "source": {
+          "url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/Brochure_novaone_BLUE_EN.pdf",
+          "title": "Brochure novaone® BLUE",
+          "pdf_page": 2,
+          "revision": null,
+          "sha256": "a4fa04d751c27df34b86260aa93523a21d56c910382654a35eb4bb8ad5995571"
+        }
+      }
+    ]
+  },
+  "application_bounds": [
+    {
+      "minimum_c": -100,
+      "maximum_c": 260,
+      "kind": "manufacturer_application_temperature_range",
+      "scope": "Approximate application range; chemical medium and joint conditions still required.",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/Brochure_novaone_BLUE_EN.pdf",
+        "title": "Brochure novaone® BLUE",
+        "pdf_page": 2,
+        "revision": null,
+        "sha256": "a4fa04d751c27df34b86260aa93523a21d56c910382654a35eb4bb8ad5995571"
+      }
+    }
+  ],
+  "dimensions": {
+    "thicknesses_mm": [
+      0.5,
+      0.75,
+      1.0,
+      1.5,
+      2.0,
+      3.0
+    ],
+    "thickness_range_mm": null,
+    "sheet_sizes_mm": [
+      [
+        1000,
+        1500
+      ],
+      [
+        1500,
+        1500
+      ],
+      [
+        3000,
+        1500
+      ]
+    ],
+    "conditions": [],
+    "raw": "/ Product data (Toleranzen nach DIN 28091-1 / tolerances acc. to DIN 28091-1):\nFormate / dimensions [mm] 1000 x 1500 / 1500 x 1500 / 3000 x 1500\nDicken / thicknesses [mm] 0,5 / 0,75 / 1,0 / 1,5 / 2,0 / 3,0\nWeitere Dicken auf Anfrage / further thicknesses on request",
+    "import_supply_form": "sheet_only"
+  },
+  "properties": [
+    {
+      "name": "density",
+      "label_as_extracted": "Dichte / density DIN 28090-2 ",
+      "value": 1.4,
+      "unit": "g/cm³",
+      "value_as_printed": "1,40",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaone-blue-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novaone-BLUE_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novaone-blue-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaone-blue-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "residual_stress",
+      "label_as_extracted": "Druckstandfestigkeit / residual stress 300 °C DIN 52913 ",
+      "value": 22.0,
+      "unit": "N/mm²",
+      "value_as_printed": "22",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 52913",
+      "conditions": {
+        "test_temperature_c": 300.0,
+        "is_operating_fluid_pressure": false,
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaone-blue-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novaone-BLUE_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novaone-blue-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaone-blue-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "compressibility",
+      "label_as_extracted": "Zusammendrückung / compressibility ",
+      "value": 16.0,
+      "unit": "%",
+      "value_as_printed": "16",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaone-blue-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novaone-BLUE_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novaone-blue-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaone-blue-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "recovery",
+      "label_as_extracted": "Rückfederung / recovery ",
+      "value": 58.0,
+      "unit": "%",
+      "value_as_printed": "58",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaone-blue-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novaone-BLUE_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novaone-blue-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaone-blue-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "specific_leakage_rate",
+      "label_as_extracted": "Spezifische Leckagerate / specific leakage rate DIN 3535-6 ",
+      "value": 0.01,
+      "unit": "mg/m/s",
+      "value_as_printed": "0,01",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 3535-6",
+      "conditions": {
+        "sample_thickness_mm": 2.0
+      },
+      "source_ref": {
+        "source_id": "novaone-blue-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novaone-BLUE_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novaone-blue-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaone-blue-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    }
+  ],
+  "physical_properties_raw": "Dicke / thickness [mm] 2,00\nDichte / density DIN 28090-2 [g/cm³] 1,40\nDruckstandfestigkeit / residual stress 300 °C DIN 52913 [N/mm²] 22\nZusammendrückung / compressibility [%] 16\nASTM F 36 J\nRückfederung / recovery [%] 58\nSpezifische Leckagerate / specific leakage rate DIN 3535-6 [mg/m/s] 0,01",
+  "certification_labels": [
+    {
+      "label": "FDA",
+      "status": "planned_tds",
+      "scope": "novaone BLUE",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novaone® BLUE",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-11-11",
+          "number": "06291",
+          "version": 2
+        },
+        "sha256": "feba85eb0d0591927a19e1207ede3ad22ece2b29882c3fbd6ead9d23e2824983"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "EG 1935/2004",
+      "status": "planned_tds",
+      "scope": "novaone BLUE",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novaone® BLUE",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-11-11",
+          "number": "06291",
+          "version": 2
+        },
+        "sha256": "feba85eb0d0591927a19e1207ede3ad22ece2b29882c3fbd6ead9d23e2824983"
+      },
+      "verified_certificate": false
+    },
+    {
+      "label": "TA Luft",
+      "status": "planned_tds",
+      "scope": "novaone BLUE",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novaone® BLUE",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-11-11",
+          "number": "06291",
+          "version": 2
+        },
+        "sha256": "feba85eb0d0591927a19e1207ede3ad22ece2b29882c3fbd6ead9d23e2824983"
+      },
+      "verified_certificate": false
+    }
+  ],
+  "parameter_provenance": {
+    "composition": {
+      "url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+      "title": "Technical Data Sheet novaone® BLUE",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2025-11-11",
+        "number": "06291",
+        "version": 2
+      },
+      "sha256": "feba85eb0d0591927a19e1207ede3ad22ece2b29882c3fbd6ead9d23e2824983"
+    },
+    "dimensions": {
+      "url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+      "title": "Technical Data Sheet novaone® BLUE",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2025-11-11",
+        "number": "06291",
+        "version": 2
+      },
+      "sha256": "feba85eb0d0591927a19e1207ede3ad22ece2b29882c3fbd6ead9d23e2824983"
+    },
+    "properties": {
+      "url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+      "title": "Technical Data Sheet novaone® BLUE",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2025-11-11",
+        "number": "06291",
+        "version": 2
+      },
+      "sha256": "feba85eb0d0591927a19e1207ede3ad22ece2b29882c3fbd6ead9d23e2824983"
+    },
+    "certification_labels": {
+      "url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+      "title": "Technical Data Sheet novaone® BLUE",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2025-11-11",
+        "number": "06291",
+        "version": 2
+      },
+      "sha256": "feba85eb0d0591927a19e1207ede3ad22ece2b29882c3fbd6ead9d23e2824983"
+    },
+    "limits.temperature_min_c": {
+      "url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/Brochure_novaone_BLUE_EN.pdf",
+      "title": "Brochure novaone® BLUE",
+      "pdf_page": 2,
+      "revision": null,
+      "sha256": "a4fa04d751c27df34b86260aa93523a21d56c910382654a35eb4bb8ad5995571"
+    },
+    "limits.temperature_max_c": {
+      "url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/Brochure_novaone_BLUE_EN.pdf",
+      "title": "Brochure novaone® BLUE",
+      "pdf_page": 2,
+      "revision": null,
+      "sha256": "a4fa04d751c27df34b86260aa93523a21d56c910382654a35eb4bb8ad5995571"
+    }
+  },
+  "notes": [
+    "Thông số vật lý là giá trị điển hình của mẫu theo TDS, không phải giới hạn áp suất trong đường ống.",
+    "Chưa nội suy hoặc số hóa biểu đồ áp suất–nhiệt độ từ brochure; cần dữ liệu ứng dụng tương ứng hoặc novaDISC.",
+    "Mâu thuẫn nguồn: TDS 11.11.2025 ghi FDA, EG 1935/2004 và TA Luft là coming soon; brochure và trang sản phẩm liệt kê FDA/EG. Chứng nhận cần kiểm tra riêng, không tự kết luận đạt."
+  ],
+  "variants": [],
+  "source_conflicts": [
+    {
+      "field": "certification_labels",
+      "affects_tmp": false,
+      "summary": "TDS 2025 ghi FDA, EG 1935/2004, TA Luft là coming soon; brochure và trang sản phẩm công bố các mục/chứng từ tương ứng.",
+      "claims": [
+        {
+          "value": "coming soon: FDA, EG 1935/2004, TA Luft",
+          "source": {
+            "url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+            "title": "Technical Data Sheet novaone® BLUE",
+            "pdf_page": 1,
+            "revision": {
+              "valid_from": "2025-11-11",
+              "number": "06291",
+              "version": 2
+            },
+            "sha256": "feba85eb0d0591927a19e1207ede3ad22ece2b29882c3fbd6ead9d23e2824983"
+          }
+        },
+        {
+          "value": "FDA, EG 1935/2004, TA Luft listed",
+          "source": {
+            "url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/Brochure_novaone_BLUE_EN.pdf",
+            "title": "Brochure novaone® BLUE",
+            "pdf_page": 3,
+            "revision": null,
+            "sha256": "a4fa04d751c27df34b86260aa93523a21d56c910382654a35eb4bb8ad5995571"
+          }
+        },
+        {
+          "value": "FDA and EU 1935/2004 document links",
+          "source": {
+            "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaone",
+            "title": "Frenzelit novaone",
+            "pdf_page": null,
+            "revision": null
+          }
+        }
+      ],
+      "resolution": "Chỉ ghi nhận tuyên bố và liên kết; chưa xác minh hiệu lực chứng nhận."
+    }
+  ],
+  "native_grade_aliases": [],
+  "pt_charts": [
+    {
+      "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/Brochure_novaone_BLUE_EN.pdf",
+      "pdf_page": 3,
+      "digitized": false,
+      "conditions": "2.0 mm thickness, raised-face/smooth flanges; cautious estimates rather than specific operational limits, as stated by manufacturer.",
+      "points": null
+    }
+  ],
+  "brand_display": "Frenzelit",
+  "manufacturer": "Frenzelit GmbH",
+  "model_code": "novaone BLUE",
+  "model_key": "novaone blue",
+  "legacy_id": "f-novaone-blue",
+  "aliases": [
+    "novaone BLUE",
+    "Frenzelit novaone BLUE"
+  ],
+  "import_scope": "cuttable_gasket_sheet",
+  "identity_basis": "individual_manufacturer_tds_in_archived_research",
+  "current_status_verified": false,
+  "engineering_review_required": true,
+  "product_images": [
+    {
+      "id": "frenzelit-image-007",
+      "file": "assets/products/frenzelit-007.jpg",
+      "product_ids": [
+        "frenzelit-novaone-blue"
+      ],
+      "scope": "exact_named_product",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "brochure-novaone-blue-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/Brochure_novaone_BLUE_EN.pdf",
+        "pdf_file": "source/pdf/Brochure_novaone_BLUE_EN.pdf",
+        "page_text": "source-pages/brochure-novaone-blue-en-p001.md",
+        "page_image": "assets/pages/brochure-novaone-blue-en-p001.jpg"
+      },
+      "bbox_page_fraction": [
+        0.0,
+        0.62,
+        0.75,
+        0.94
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    }
+  ],
+  "raw_properties": [
+    {
+      "raw": "Dicke / thickness [mm] 2,00",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Dichte / density DIN 28090-2 [g/cm³] 1,40",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Druckstandfestigkeit / residual stress 300 °C DIN 52913 [N/mm²] 22",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Zusammendrückung / compressibility [%] 16",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "ASTM F 36 J",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Rückfederung / recovery [%] 58",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Spezifische Leckagerate / specific leakage rate DIN 3535-6 [mg/m/s] 0,01",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    }
+  ],
+  "quality": {
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "universal_pressure_limit_not_published_or_not_normalized"
+    ]
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "novaone-blue-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+      "pdf_file": "source/pdf/novaone-BLUE_tdb-tds_de-en.pdf",
+      "page_text": "source-pages/novaone-blue-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novaone-blue-tdb-tds-de-en-p001.jpg"
+    },
+    "composition": {
+      "source_id": "novaone-blue-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+      "pdf_file": "source/pdf/novaone-BLUE_tdb-tds_de-en.pdf",
+      "page_text": "source-pages/novaone-blue-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novaone-blue-tdb-tds-de-en-p001.jpg"
+    }
+  },
+  "tds_file": "source/pdf/novaone-BLUE_tdb-tds_de-en.pdf",
+  "tds_source_ref": {
+    "source_id": "novaone-blue-tdb-tds-de-en",
+    "pdf_page": 1,
+    "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+    "pdf_file": "source/pdf/novaone-BLUE_tdb-tds_de-en.pdf",
+    "page_text": "source-pages/novaone-blue-tdb-tds-de-en-p001.md",
+    "page_image": "assets/pages/novaone-blue-tdb-tds-de-en-p001.jpg"
+  },
+  "source_refs": [
+    {
+      "source_url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaone",
+      "pdf_page": null,
+      "status": "archived_web_page_or_linked_document_not_downloaded"
+    },
+    {
+      "source_id": "novaone-blue-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+      "pdf_file": "source/pdf/novaone-BLUE_tdb-tds_de-en.pdf",
+      "page_text": "source-pages/novaone-blue-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novaone-blue-tdb-tds-de-en-p001.jpg"
+    },
+    {
+      "source_id": "brochure-novaone-blue-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/Brochure_novaone_BLUE_EN.pdf",
+      "pdf_file": "source/pdf/Brochure_novaone_BLUE_EN.pdf",
+      "page_text": "source-pages/brochure-novaone-blue-en-p001.md",
+      "page_image": "assets/pages/brochure-novaone-blue-en-p001.jpg"
+    }
+  ],
+  "standards_claims": [
+    {
+      "label": "FDA",
+      "status": "planned_tds",
+      "scope": "novaone BLUE",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novaone® BLUE",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-11-11",
+          "number": "06291",
+          "version": 2
+        },
+        "sha256": "feba85eb0d0591927a19e1207ede3ad22ece2b29882c3fbd6ead9d23e2824983"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novaone-blue-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novaone-BLUE_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novaone-blue-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaone-blue-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "EG 1935/2004",
+      "status": "planned_tds",
+      "scope": "novaone BLUE",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novaone® BLUE",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-11-11",
+          "number": "06291",
+          "version": 2
+        },
+        "sha256": "feba85eb0d0591927a19e1207ede3ad22ece2b29882c3fbd6ead9d23e2824983"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novaone-blue-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novaone-BLUE_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novaone-blue-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaone-blue-tdb-tds-de-en-p001.jpg"
+      }
+    },
+    {
+      "label": "TA Luft",
+      "status": "planned_tds",
+      "scope": "novaone BLUE",
+      "source": {
+        "url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+        "title": "Technical Data Sheet novaone® BLUE",
+        "pdf_page": 1,
+        "revision": {
+          "valid_from": "2025-11-11",
+          "number": "06291",
+          "version": 2
+        },
+        "sha256": "feba85eb0d0591927a19e1207ede3ad22ece2b29882c3fbd6ead9d23e2824983"
+      },
+      "verified_certificate": false,
+      "current_validity_verified": false,
+      "source_ref": {
+        "source_id": "novaone-blue-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/novaone-BLUE_tdb-tds_de-en.pdf",
+        "pdf_file": "source/pdf/novaone-BLUE_tdb-tds_de-en.pdf",
+        "page_text": "source-pages/novaone-blue-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaone-blue-tdb-tds-de-en-p001.jpg"
+      }
+    }
+  ],
+  "color_as_printed": "blau / blue",
+  "composition_source_text": "Dichtungswerkstoff auf Basis von Hochleistungs-Synthesefasern und speziellen Funktionsfüllstoffen, gebunden mit EPDM.\nGasket material based on high-performance synthetic fibers and special functional fillers bonded with EPDM.",
+  "tds_sample_thicknesses_mm": [
+    2.0
+  ],
+  "pt_envelope": {
+    "status": "native_medium_specific_numeric_profiles_available",
+    "native_grade_id": 28,
+    "profile_ids": [
+      "p_e70af901c018df59",
+      "p_9b248e74886d9968",
+      "p_eaee87f0e52e3636",
+      "p_76956feee9bfe7cb",
+      "p_2c9a4254791699ce",
+      "p_65f3483829941b6f"
+    ],
+    "profiles_file": "pt-curves.json",
+    "media_file": "chemical-compatibility.json",
+    "brochure_charts": [
+      {
+        "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/Brochure_novaone_BLUE_EN.pdf",
+        "pdf_page": 3,
+        "digitized": false,
+        "conditions": "2.0 mm thickness, raised-face/smooth flanges; cautious estimates rather than specific operational limits, as stated by manufacturer.",
+        "points": null,
+        "source_ref": {
+          "source_id": "brochure-novaone-blue-en",
+          "pdf_page": 3,
+          "source_url": "https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/Brochure_novaone_BLUE_EN.pdf",
+          "pdf_file": "source/pdf/Brochure_novaone_BLUE_EN.pdf",
+          "page_text": "source-pages/brochure-novaone-blue-en-p003.md",
+          "page_image": "assets/pages/brochure-novaone-blue-en-p003.jpg"
+        }
+      }
+    ],
+    "single_universal_curve": null,
+    "notes": [
+      "Native numeric points are separate from brochure chart images. No pixel-based digitization is claimed."
+    ]
+  },
+  "chemical_compatibility": {
+    "matrix_file": "chemical-compatibility.json",
+    "rating_system": "native_medium_specific_pt_profiles_not_ABC",
+    "native_grade_id": 28,
+    "notes": [
+      "No profile for an unreturned grade/medium is not a fabricated chemical incompatibility rating."
+    ]
+  },
+  "supply_form_scope": "sheet_only",
+  "ready_made_gasket": false
+}

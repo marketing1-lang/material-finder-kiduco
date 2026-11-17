@@ -1,0 +1,19 @@
+{
+  "deployment_status": "succeeded",
+  "version": 7,
+  "project_id": "appgprj_6acef06d6c0c81919733f1a1eabde60e",
+  "deployment_id": "appgdep_6adef66fc95c8191b58549799a088d77",
+  "url": "https://klinger-material-finder-vn-20261014.marketingkiduco.chatgpt.site",
+  "commit_sha": "430bd16fb8290758f418c8cbd183bc45ca6c4517",
+  "source_html_sha256": "7384424cb3e2806f71cf5e55e4260cdbb12f147a4aef3d71e771e639953f7ec6",
+  "source_html_copied_unchanged": true,
+  "local_checks": [
+    "11 inline scripts syntax checked",
+    "HTTP 200 for local HTML",
+    "195 products / 10 brands loaded",
+    "TAEHWA brand filter and product detail opened",
+    "No captured JavaScript console errors in smoke test"
+  ],
+  "live_browser_verification": "unconfirmed: browser navigation timed out; direct request returned 403; service-auth request timed out",
+  "audience_preserved": "public"
+}

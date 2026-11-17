@@ -1,0 +1,282 @@
+{
+  "id": "taehwa-th5009",
+  "brand": "TAEHWA",
+  "brand_display": "TaeHwa Kalpa Seal",
+  "manufacturer": "TaeHwa Kalpa Seal Co., Ltd.",
+  "model_code": "TH5009",
+  "name_en": "Graphite Fiber Packing",
+  "title": "TaeHwa TH5009 - Graphite Fiber Packing",
+  "aliases": [
+    "TH5009",
+    "TH 5009",
+    "TaeHwa TH5009"
+  ],
+  "identity_basis": "catalogue_index",
+  "is_series": false,
+  "category": "gland_packing",
+  "family": "Braided / molded packing",
+  "product_type": "gland_or_cover_packing",
+  "import_scope": "separate_product_type",
+  "composition": "Low-sulphur expanded graphite yarn reinforced with glass or cotton fiber.",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": 550,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "basis": "independent_explicit_catalogue_limits",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [
+      {
+        "application": "valve",
+        "maximum_mpa": 24.516625,
+        "maximum_bar": 245.16625000000002,
+        "pressure_as_printed": "250 Kg/cm2",
+        "shaft_speed_max_m_s": null,
+        "source_ref": {
+          "source_id": "taehwa-rev201805",
+          "pdf_page": 35,
+          "printed_page": 35,
+          "section": null,
+          "table_id": null,
+          "page_text": "source-pages/page-35.md",
+          "page_image": "assets/pages/page-35.jpg"
+        }
+      },
+      {
+        "application": "piston",
+        "maximum_mpa": 9.80665,
+        "maximum_bar": 98.06649999999999,
+        "pressure_as_printed": "100 Kg/cm2",
+        "shaft_speed_max_m_s": 2,
+        "source_ref": {
+          "source_id": "taehwa-rev201805",
+          "pdf_page": 35,
+          "printed_page": 35,
+          "section": null,
+          "table_id": null,
+          "page_text": "source-pages/page-35.md",
+          "page_image": "assets/pages/page-35.jpg"
+        }
+      },
+      {
+        "application": "centrifugal_pump",
+        "maximum_mpa": 1.96133,
+        "maximum_bar": 19.6133,
+        "pressure_as_printed": "20 Kg/cm2",
+        "shaft_speed_max_m_s": 15,
+        "source_ref": {
+          "source_id": "taehwa-rev201805",
+          "pdf_page": 35,
+          "printed_page": 35,
+          "section": null,
+          "table_id": null,
+          "page_text": "source-pages/page-35.md",
+          "page_image": "assets/pages/page-35.jpg"
+        }
+      }
+    ],
+    "simultaneous_tp_verified": false,
+    "source_refs": [
+      {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 35,
+        "printed_page": 35,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-35.md",
+        "page_image": "assets/pages/page-35.jpg"
+      }
+    ]
+  },
+  "properties": [
+    {
+      "name": "ph_range",
+      "value": [
+        0,
+        14
+      ],
+      "unit": "pH",
+      "conditions": {},
+      "test_method_as_printed": null,
+      "qualifier": "catalogue_range_not_universal_chemical_approval",
+      "value_as_printed": "[0, 14]",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 35,
+        "printed_page": 35,
+        "section": "ph_range",
+        "table_id": null,
+        "page_text": "source-pages/page-35.md",
+        "page_image": "assets/pages/page-35.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    }
+  ],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_column": null,
+    "rating_scope": null,
+    "matrix_file": "chemical-compatibility.json",
+    "notes": [],
+    "source_refs": []
+  },
+  "application_guidance": [
+    {
+      "application": "valve",
+      "catalogue_mark": "circle",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 35,
+        "printed_page": 35,
+        "section": "Packing properties",
+        "table_id": null,
+        "page_text": "source-pages/page-35.md",
+        "page_image": "assets/pages/page-35.jpg"
+      }
+    },
+    {
+      "application": "piston",
+      "catalogue_mark": "circle",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 35,
+        "printed_page": 35,
+        "section": "Packing properties",
+        "table_id": null,
+        "page_text": "source-pages/page-35.md",
+        "page_image": "assets/pages/page-35.jpg"
+      }
+    },
+    {
+      "application": "centrifugal_pump",
+      "catalogue_mark": "circle",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 35,
+        "printed_page": 35,
+        "section": "Packing properties",
+        "table_id": null,
+        "page_text": "source-pages/page-35.md",
+        "page_image": "assets/pages/page-35.jpg"
+      }
+    },
+    {
+      "application": "chemicals",
+      "catalogue_mark": "circle",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 35,
+        "printed_page": 35,
+        "section": "Packing properties",
+        "table_id": null,
+        "page_text": "source-pages/page-35.md",
+        "page_image": "assets/pages/page-35.jpg"
+      }
+    }
+  ],
+  "standards_claims": [],
+  "notes": [
+    "Pressure unit printed Kg/cm2 is interpreted as kgf/cm2; temperature/pressure/speed limits are independent. Application marks are historical catalogue guidance.",
+    "Common table column gives 250 Kg/cm2, but application cells give 250 valve, 100 piston and 20 centrifugal pump. No unconditional family pressure is assigned."
+  ],
+  "product_images": [
+    {
+      "image_id": "photo-33-40",
+      "file": "assets/products/photo-33-40.jpg",
+      "caption": "TH5009 packing",
+      "scope": "identified_model",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 33,
+        "printed_page": 33,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-33.md",
+        "page_image": "assets/pages/page-33.jpg"
+      }
+    }
+  ],
+  "source_pages_pdf": [
+    33,
+    35
+  ],
+  "source_refs": [
+    {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 33,
+      "printed_page": 33,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-33.md",
+      "page_image": "assets/pages/page-33.jpg"
+    },
+    {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 35,
+      "printed_page": 35,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-35.md",
+      "page_image": "assets/pages/page-35.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-35-table-01"
+  ],
+  "source_page_images": [
+    "assets/pages/page-33.jpg",
+    "assets/pages/page-35.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 5,
+      "printed_page": 5,
+      "section": "Product index",
+      "table_id": null,
+      "page_text": "source-pages/page-05.md",
+      "page_image": "assets/pages/page-05.jpg"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 33,
+        "printed_page": 33,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-33.md",
+        "page_image": "assets/pages/page-33.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "limits.temperature_min_c",
+      "limits.pressure_max_mpa"
+    ]
+  },
+  "engineering_review_required": true
+}

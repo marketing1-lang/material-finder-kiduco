@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "cable-drag-chain",
+  "legacyId": "cable_drag_chain",
+  "groupId": "industrial",
+  "label": "Cáp xích công nghiệp",
+  "migrationStatus": "pending"
+}
+

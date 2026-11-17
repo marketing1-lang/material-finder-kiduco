@@ -1,0 +1,359 @@
+{
+  "id": "taehwa-th4029",
+  "brand": "TAEHWA",
+  "brand_display": "TaeHwa Kalpa Seal",
+  "manufacturer": "TaeHwa Kalpa Seal Co., Ltd.",
+  "model_code": "TH4029",
+  "name_en": "Special PTFE Sheet & Gasket",
+  "title": "TaeHwa TH4029 - Special PTFE Sheet & Gasket",
+  "aliases": [
+    "TH4029",
+    "TH 4029",
+    "TaeHwa TH4029"
+  ],
+  "identity_basis": "catalogue_index",
+  "is_series": true,
+  "category": "ptfe_gasket",
+  "family": "PTFE",
+  "product_type": "ptfe_or_filled_ptfe_product",
+  "import_scope": "gasket_material",
+  "composition": "Two distinct forms: multidirectional expanded soft PTFE, or PTFE reinforced with 15-25% glass.",
+  "features_en": null,
+  "applications_en": null,
+  "color": "White",
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "basis": "not_normalized",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "simultaneous_tp_verified": false,
+    "source_refs": []
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [
+    {
+      "variant_key": "soft_ptfe",
+      "name_en": "Soft PTFE",
+      "composition": "100% expanded PTFE with multidirectional orientation",
+      "limits": {
+        "temperature_min_c": -196,
+        "temperature_max_c": 260,
+        "pressure_max_mpa": 3.92266,
+        "pressure_max_bar": 39.2266,
+        "pressure_as_printed": "40 Kg/cm2 (treated as kgf/cm2 for conversion)",
+        "simultaneous_tp_verified": false
+      },
+      "properties": [
+        {
+          "name": "density",
+          "value": [
+            0.75,
+            0.85
+          ],
+          "unit": "g/cm3",
+          "qualifier": "typical_range",
+          "source_ref": {
+            "source_id": "taehwa-rev201805",
+            "pdf_page": 19,
+            "printed_page": 19,
+            "section": "Soft PTFE",
+            "table_id": null,
+            "page_text": "source-pages/page-19.md",
+            "page_image": "assets/pages/page-19.jpg"
+          }
+        },
+        {
+          "name": "compressibility",
+          "value": [
+            50,
+            60
+          ],
+          "unit": "%",
+          "qualifier": "typical_range",
+          "source_ref": {
+            "source_id": "taehwa-rev201805",
+            "pdf_page": 19,
+            "printed_page": 19,
+            "section": "Soft PTFE",
+            "table_id": null,
+            "page_text": "source-pages/page-19.md",
+            "page_image": "assets/pages/page-19.jpg"
+          }
+        },
+        {
+          "name": "recovery",
+          "value": [
+            9,
+            12
+          ],
+          "unit": "%",
+          "qualifier": "typical_range",
+          "source_ref": {
+            "source_id": "taehwa-rev201805",
+            "pdf_page": 19,
+            "printed_page": 19,
+            "section": "Soft PTFE",
+            "table_id": null,
+            "page_text": "source-pages/page-19.md",
+            "page_image": "assets/pages/page-19.jpg"
+          }
+        },
+        {
+          "name": "gas_permeability",
+          "value": 0.01,
+          "unit": "ml/h",
+          "qualifier": "typical_value",
+          "source_ref": {
+            "source_id": "taehwa-rev201805",
+            "pdf_page": 19,
+            "printed_page": 19,
+            "section": "Soft PTFE",
+            "table_id": null,
+            "page_text": "source-pages/page-19.md",
+            "page_image": "assets/pages/page-19.jpg"
+          }
+        }
+      ],
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 19,
+        "printed_page": 19,
+        "section": "Soft PTFE",
+        "table_id": null,
+        "page_text": "source-pages/page-19.md",
+        "page_image": "assets/pages/page-19.jpg"
+      }
+    },
+    {
+      "variant_key": "glass_filled_ptfe",
+      "name_en": "Glass filled PTFE",
+      "composition": "PTFE reinforced with 15-25% glass",
+      "limits": {
+        "temperature_min_c": -200,
+        "temperature_max_c": 260,
+        "pressure_max_mpa": 0.82737087518016,
+        "pressure_max_bar": 8.2737087518016,
+        "pressure_as_printed": "0-120 psi",
+        "simultaneous_tp_verified": false
+      },
+      "properties": [
+        {
+          "name": "density",
+          "value": [
+            2.1,
+            2.25
+          ],
+          "unit": "g/cm3",
+          "qualifier": "typical_range",
+          "source_ref": {
+            "source_id": "taehwa-rev201805",
+            "pdf_page": 19,
+            "printed_page": 19,
+            "section": "Glass filled PTFE",
+            "table_id": null,
+            "page_text": "source-pages/page-19.md",
+            "page_image": "assets/pages/page-19.jpg"
+          }
+        },
+        {
+          "name": "tensile_strength",
+          "value": [
+            12,
+            14
+          ],
+          "unit": "MPa",
+          "qualifier": "typical_range",
+          "source_ref": {
+            "source_id": "taehwa-rev201805",
+            "pdf_page": 19,
+            "printed_page": 19,
+            "section": "Glass filled PTFE",
+            "table_id": null,
+            "page_text": "source-pages/page-19.md",
+            "page_image": "assets/pages/page-19.jpg"
+          }
+        },
+        {
+          "name": "compressibility",
+          "value": [
+            25,
+            40
+          ],
+          "unit": "%",
+          "qualifier": "typical_range",
+          "source_ref": {
+            "source_id": "taehwa-rev201805",
+            "pdf_page": 19,
+            "printed_page": 19,
+            "section": "Glass filled PTFE",
+            "table_id": null,
+            "page_text": "source-pages/page-19.md",
+            "page_image": "assets/pages/page-19.jpg"
+          }
+        },
+        {
+          "name": "recovery",
+          "value": 30,
+          "unit": "%",
+          "qualifier": "greater_than",
+          "source_ref": {
+            "source_id": "taehwa-rev201805",
+            "pdf_page": 19,
+            "printed_page": 19,
+            "section": "Glass filled PTFE",
+            "table_id": null,
+            "page_text": "source-pages/page-19.md",
+            "page_image": "assets/pages/page-19.jpg"
+          }
+        },
+        {
+          "name": "gas_permeability",
+          "value": 0.01,
+          "unit": "ml/h",
+          "qualifier": "typical_value",
+          "source_ref": {
+            "source_id": "taehwa-rev201805",
+            "pdf_page": 19,
+            "printed_page": 19,
+            "section": "Glass filled PTFE",
+            "table_id": null,
+            "page_text": "source-pages/page-19.md",
+            "page_image": "assets/pages/page-19.jpg"
+          }
+        }
+      ],
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 19,
+        "printed_page": 19,
+        "section": "Glass filled PTFE",
+        "table_id": null,
+        "page_text": "source-pages/page-19.md",
+        "page_image": "assets/pages/page-19.jpg"
+      }
+    }
+  ],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_column": null,
+    "rating_scope": null,
+    "matrix_file": "chemical-compatibility.json",
+    "notes": [],
+    "source_refs": []
+  },
+  "application_guidance": [],
+  "standards_claims": [],
+  "notes": [
+    "No family-wide maximum pressure: soft PTFE is 40 Kg/cm2 while glass-filled PTFE is 120 psi. The bottom design-data block is not silently applied to both forms."
+  ],
+  "product_images": [
+    {
+      "image_id": "photo-19-15",
+      "file": "assets/products/photo-19-15.jpg",
+      "caption": "TH4029 soft PTFE form",
+      "scope": "variant_representation",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 19,
+        "printed_page": 19,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-19.md",
+        "page_image": "assets/pages/page-19.jpg"
+      }
+    },
+    {
+      "image_id": "photo-19-16",
+      "file": "assets/products/photo-19-16.jpg",
+      "caption": "TH4029 glass-filled PTFE form",
+      "scope": "variant_representation",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 19,
+        "printed_page": 19,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-19.md",
+        "page_image": "assets/pages/page-19.jpg"
+      }
+    }
+  ],
+  "source_pages_pdf": [
+    19
+  ],
+  "source_refs": [
+    {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 19,
+      "printed_page": 19,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-19.md",
+      "page_image": "assets/pages/page-19.jpg"
+    }
+  ],
+  "source_table_ids": [],
+  "source_page_images": [
+    "assets/pages/page-19.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 4,
+      "printed_page": 4,
+      "section": "Product index",
+      "table_id": null,
+      "page_text": "source-pages/page-04.md",
+      "page_image": "assets/pages/page-04.jpg"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 19,
+        "printed_page": 19,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-19.md",
+        "page_image": "assets/pages/page-19.jpg"
+      },
+      "color": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 19,
+        "printed_page": 19,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-19.md",
+        "page_image": "assets/pages/page-19.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "limits.temperature_min_c",
+      "limits.temperature_max_c",
+      "limits.pressure_max_mpa"
+    ]
+  },
+  "engineering_review_required": true
+}

@@ -1,0 +1,193 @@
+{
+  "id": "taehwa-th5012",
+  "brand": "TAEHWA",
+  "brand_display": "TaeHwa Kalpa Seal",
+  "manufacturer": "TaeHwa Kalpa Seal Co., Ltd.",
+  "model_code": "TH5012",
+  "name_en": "Graphite Mold Ring Packing",
+  "title": "TaeHwa TH5012 - Graphite Mold Ring Packing",
+  "aliases": [
+    "TH5012",
+    "TH 5012",
+    "TaeHwa TH5012"
+  ],
+  "identity_basis": "catalogue_index",
+  "is_series": false,
+  "category": "gland_packing",
+  "family": "Braided / molded packing",
+  "product_type": "gland_or_cover_packing",
+  "import_scope": "separate_product_type",
+  "composition": "Pure graphite molded into high-density sealing rings.",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": -240,
+    "temperature_max_c": 450,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "basis": "independent_explicit_catalogue_limits",
+    "peak_limits": [],
+    "conditional_limits": [
+      {
+        "condition": "Steam",
+        "temperature_max_c": 650,
+        "source_ref": {
+          "source_id": "taehwa-rev201805",
+          "pdf_page": 34,
+          "printed_page": 34,
+          "section": null,
+          "table_id": null,
+          "page_text": "source-pages/page-34.md",
+          "page_image": "assets/pages/page-34.jpg"
+        }
+      },
+      {
+        "condition": "Static service",
+        "pressure_max_mpa": 35,
+        "pressure_max_bar": 350,
+        "source_ref": {
+          "source_id": "taehwa-rev201805",
+          "pdf_page": 34,
+          "printed_page": 34,
+          "section": null,
+          "table_id": null,
+          "page_text": "source-pages/page-34.md",
+          "page_image": "assets/pages/page-34.jpg"
+        }
+      }
+    ],
+    "pressure_by_application": [],
+    "simultaneous_tp_verified": false,
+    "source_refs": [
+      {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 34,
+        "printed_page": 34,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-34.md",
+        "page_image": "assets/pages/page-34.jpg"
+      }
+    ]
+  },
+  "properties": [
+    {
+      "name": "ph_range",
+      "value": [
+        0,
+        14
+      ],
+      "unit": "pH",
+      "conditions": {},
+      "test_method_as_printed": null,
+      "qualifier": "catalogue_range_not_universal_chemical_approval",
+      "value_as_printed": "[0, 14]",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 34,
+        "printed_page": 34,
+        "section": "ph_range",
+        "table_id": null,
+        "page_text": "source-pages/page-34.md",
+        "page_image": "assets/pages/page-34.jpg"
+      },
+      "extraction_method": "selected_text_and_visually_checked_table_transcription"
+    }
+  ],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_column": null,
+    "rating_scope": null,
+    "matrix_file": "chemical-compatibility.json",
+    "notes": [],
+    "source_refs": []
+  },
+  "application_guidance": [],
+  "standards_claims": [],
+  "notes": [
+    "Maximum static pressure is 350 bar; it is not a dynamic pump-pressure rating."
+  ],
+  "product_images": [
+    {
+      "image_id": "photo-34-45",
+      "file": "assets/products/photo-34-45.jpg",
+      "caption": "TH5012 packing",
+      "scope": "identified_model",
+      "source_ref": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 34,
+        "printed_page": 34,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-34.md",
+        "page_image": "assets/pages/page-34.jpg"
+      }
+    }
+  ],
+  "source_pages_pdf": [
+    34
+  ],
+  "source_refs": [
+    {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 34,
+      "printed_page": 34,
+      "section": null,
+      "table_id": null,
+      "page_text": "source-pages/page-34.md",
+      "page_image": "assets/pages/page-34.jpg"
+    }
+  ],
+  "source_table_ids": [],
+  "source_page_images": [
+    "assets/pages/page-34.jpg"
+  ],
+  "provenance": {
+    "identity": {
+      "source_id": "taehwa-rev201805",
+      "pdf_page": 5,
+      "printed_page": 5,
+      "section": "Product index",
+      "table_id": null,
+      "page_text": "source-pages/page-05.md",
+      "page_image": "assets/pages/page-05.jpg"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "taehwa-rev201805",
+        "pdf_page": 34,
+        "printed_page": 34,
+        "section": null,
+        "table_id": null,
+        "page_text": "source-pages/page-34.md",
+        "page_image": "assets/pages/page-34.jpg"
+      }
+    }
+  },
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "limits.pressure_max_mpa"
+    ]
+  },
+  "engineering_review_required": true
+}

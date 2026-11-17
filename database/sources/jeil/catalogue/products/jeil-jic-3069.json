@@ -1,0 +1,215 @@
+{
+  "id": "jeil-jic-3069",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 3069",
+  "model_key": "3069",
+  "title": "JEIL JIC 3069 — Hatch Cover Packing",
+  "name_en": "Hatch Cover Packing",
+  "aliases": [
+    "JIC 3069",
+    "JIC3069",
+    "JEIL 3069"
+  ],
+  "is_series": false,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "hatch_cover_packing",
+  "import_scope": "separate_product_type",
+  "composition": "Elastic rubber core with synthetic fiber and PTFE yarn",
+  "features_en": "JIC 3069\n해치카바 패킹\nSpecial packing for hatch cover made of excellent elastic rubber, chemical\nresistant synthetic fiber and PTFE fiber. This shows excellent sealing\nperformance even under low seating stress without deformation for repeated pH 0 ~ 14\nusage. Order made product. Max. Temp.(°C) 100\n",
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": 100,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "pressure_as_printed": null,
+    "basis": "maximum_service_as_printed",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": null,
+    "simultaneous_tp_verified": false
+  },
+  "properties": [
+    {
+      "name": "pH_range",
+      "value": [
+        0,
+        14
+      ],
+      "unit": null,
+      "qualifier": "catalogue_range_not_universal_chemical_approval",
+      "test_method_as_printed": null,
+      "conditions": {},
+      "value_as_printed": "[0, 14]",
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 47,
+        "printed_page": 49,
+        "section": null,
+        "page_text": "source-pages/page-047.md",
+        "page_image": "assets/pages/page-047.jpg"
+      },
+      "extraction_method": "table_transcription_or_text_extraction_with_source_reference"
+    }
+  ],
+  "design_criteria": [],
+  "variants": [],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": null,
+    "rating_column": null,
+    "scope": "not_assigned",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "notes": []
+  },
+  "standards_claims": [],
+  "application_guidance": [],
+  "notes": [],
+  "source_pages_pdf": [
+    47,
+    51
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 47,
+      "printed_page": 49,
+      "section": null,
+      "page_text": "source-pages/page-047.md",
+      "page_image": "assets/pages/page-047.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 51,
+      "printed_page": 53,
+      "section": null,
+      "page_text": "source-pages/page-051.md",
+      "page_image": "assets/pages/page-051.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p051-t01",
+    "jeil-p051-t02"
+  ],
+  "source_page_images": [
+    "assets/pages/page-047.jpg",
+    "assets/pages/page-051.jpg"
+  ],
+  "product_images": [
+    {
+      "id": "jeil-image-040",
+      "file": "assets/products/jeil-p047-040.jpg",
+      "product_keys": [
+        "3069"
+      ],
+      "kind": "product_photo",
+      "scope": "exact_product_or_named_group",
+      "label": null,
+      "bbox_page_fraction": [
+        0.1255827962705034,
+        0.6415084974350551,
+        0.27013502884094126,
+        0.7401228569890596
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 47,
+        "printed_page": 49,
+        "section": null,
+        "page_text": "source-pages/page-047.md",
+        "page_image": "assets/pages/page-047.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "original_embedded_raster",
+      "pdf_xobject_name": "X257"
+    }
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 47,
+      "printed_page": 49,
+      "section": null,
+      "page_text": "source-pages/page-047.md",
+      "page_image": "assets/pages/page-047.jpg"
+    },
+    "fields": {
+      "limits": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 47,
+          "printed_page": 49,
+          "section": "Application / service limits",
+          "page_text": "source-pages/page-047.md",
+          "page_image": "assets/pages/page-047.jpg"
+        }
+      ],
+      "application_flags_as_printed": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 51,
+          "printed_page": 53,
+          "section": "Properties",
+          "page_text": "source-pages/page-051.md",
+          "page_image": "assets/pages/page-051.jpg"
+        }
+      ],
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 47,
+          "printed_page": 49,
+          "section": "Product description",
+          "page_text": "source-pages/page-047.md",
+          "page_image": "assets/pages/page-047.jpg"
+        }
+      ],
+      "features_en": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 47,
+          "printed_page": 49,
+          "section": "Product text; raw excerpt can interleave limits",
+          "page_text": "source-pages/page-047.md",
+          "page_image": "assets/pages/page-047.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "applications_en",
+      "color",
+      "unconditional_pressure_limit"
+    ]
+  },
+  "engineering_review_required": true,
+  "application_flags_as_printed": {
+    "valves": "X",
+    "centrifugal_pumps": "X",
+    "pistons": "X",
+    "chemicals": "O"
+  },
+  "description_excerpt_as_extracted": "JIC 3069\n해치카바 패킹\nSpecial packing for hatch cover made of excellent elastic rubber, chemical\nresistant synthetic fiber and PTFE fiber. This shows excellent sealing\nperformance even under low seating stress without deformation for repeated pH 0 ~ 14\nusage. Order made product. Max. Temp.(°C) 100\n--\n탄력성이 우수한 특수고무에 내약품성이 우수한 섬유를 편조한 후 PTFE Yarn으로 편조\n한 제품으로 낮은 체부압에도 우수한 Seal성을 발휘하며, 반복하여 사용하여도 변형이\n거의 없는 Hatch Cover 전용의 패킹.\nHatch Cover Packing\n",
+  "known_issue_indices": [
+    13,
+    14
+  ]
+}

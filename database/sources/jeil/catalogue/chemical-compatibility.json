@@ -1,0 +1,4448 @@
+{
+  "columns": [
+    "JIC 6000",
+    "JIC 6010",
+    "JIC 6100",
+    "JIC 6200",
+    "JIC 6400",
+    "JIC 8310",
+    "JIC 4201"
+  ],
+  "legend": {
+    "A": "Suitable for application",
+    "B": "Suitability depends on operating conditions",
+    "C": "Not suitable",
+    "null": "Blank in source; no rating"
+  },
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 69,
+      "printed_page": 71,
+      "section": null,
+      "page_text": "source-pages/page-069.md",
+      "page_image": "assets/pages/page-069.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 70,
+      "printed_page": 72,
+      "section": null,
+      "page_text": "source-pages/page-070.md",
+      "page_image": "assets/pages/page-070.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 71,
+      "printed_page": 73,
+      "section": null,
+      "page_text": "source-pages/page-071.md",
+      "page_image": "assets/pages/page-071.jpg"
+    }
+  ],
+  "rows": [
+    {
+      "id": "jeil-chem-001",
+      "medium_as_extracted": "Acetic acid",
+      "medium_as_printed": "Acetic acid",
+      "formula_text_extracted": "CH COOH 3",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "B",
+        "JIC 6200": "A",
+        "JIC 6400": "B",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        120.58750000000003,
+        594.1709999999999,
+        133.62650000000002
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-002",
+      "medium_as_extracted": "Acetic acid, glacial",
+      "medium_as_printed": "Acetic acid, glacial",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "B",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        133.62650000000002,
+        594.1709999999999,
+        146.6655
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-003",
+      "medium_as_extracted": "Acetone",
+      "medium_as_printed": "Acetone",
+      "formula_text_extracted": "CH COCH 3 3",
+      "ratings": {
+        "JIC 6000": "B",
+        "JIC 6010": "B",
+        "JIC 6100": "A",
+        "JIC 6200": "B",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        146.6655,
+        594.1709999999999,
+        159.7045
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-004",
+      "medium_as_extracted": "Acetic anhydride",
+      "medium_as_printed": "Acetic anhydride",
+      "formula_text_extracted": "(CH CO) O 3 2",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        159.7045,
+        594.1709999999999,
+        172.74349999999998
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-005",
+      "medium_as_extracted": "Acetylene",
+      "medium_as_printed": "Acetylene",
+      "formula_text_extracted": "C H 2 2",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "B",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        172.74349999999998,
+        594.1709999999999,
+        185.78249999999997
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-006",
+      "medium_as_extracted": "Acrylonitrile",
+      "medium_as_printed": "Acrylonitrile",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": null,
+        "JIC 6010": null,
+        "JIC 6100": null,
+        "JIC 6200": null,
+        "JIC 6400": "C",
+        "JIC 8310": null,
+        "JIC 4201": null
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        185.78249999999997,
+        594.1709999999999,
+        198.82149999999996
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-007",
+      "medium_as_extracted": "Alum",
+      "medium_as_printed": "Alum",
+      "formula_text_extracted": "KAI(SO ) 4 2",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        198.82149999999996,
+        594.1709999999999,
+        211.86049999999994
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-008",
+      "medium_as_extracted": "Ammonia",
+      "medium_as_printed": "Ammonia",
+      "formula_text_extracted": "NH 3",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        211.86049999999994,
+        594.1709999999999,
+        224.89949999999993
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-009",
+      "medium_as_extracted": "Ammonia anhydrous",
+      "medium_as_printed": "Ammonia anhydrous",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        224.89949999999993,
+        594.1709999999999,
+        237.93849999999992
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-010",
+      "medium_as_extracted": "Ammonium hydroxide",
+      "medium_as_printed": "Ammonium hydroxide",
+      "formula_text_extracted": "NH OH 4",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": null,
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        237.93849999999992,
+        594.1709999999999,
+        250.9774999999999
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-011",
+      "medium_as_extracted": "Aniline",
+      "medium_as_printed": "Aniline",
+      "formula_text_extracted": "C H NH 6 5 4",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "B",
+        "JIC 6200": "C",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        250.9774999999999,
+        594.1709999999999,
+        264.0164999999999
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-012",
+      "medium_as_extracted": "Asphalt (TAR)",
+      "medium_as_printed": "Asphalt (TAR)",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "B",
+        "JIC 6010": "B",
+        "JIC 6100": "B",
+        "JIC 6200": "B",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        264.0164999999999,
+        594.1709999999999,
+        277.0554999999999
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-013",
+      "medium_as_extracted": "ASTM oil NO 1",
+      "medium_as_printed": "ASTM oil NO 1",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "B",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        277.0554999999999,
+        594.1709999999999,
+        290.09449999999987
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-014",
+      "medium_as_extracted": "ASTM oil NO 3",
+      "medium_as_printed": "ASTM oil NO 3",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "B",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        290.09449999999987,
+        594.1709999999999,
+        303.13349999999986
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-015",
+      "medium_as_extracted": "Barium chloride",
+      "medium_as_printed": "Barium chloride",
+      "formula_text_extracted": "BaCl 2",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        316.17249999999984,
+        594.1709999999999,
+        329.21149999999983
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-016",
+      "medium_as_extracted": "Benzene",
+      "medium_as_printed": "Benzene",
+      "formula_text_extracted": "C H 6 6",
+      "ratings": {
+        "JIC 6000": "B",
+        "JIC 6010": "B",
+        "JIC 6100": "C",
+        "JIC 6200": "B",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        329.21149999999983,
+        594.1709999999999,
+        342.2504999999998
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-017",
+      "medium_as_extracted": "Benzoic acid",
+      "medium_as_printed": "Benzoic acid",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "B",
+        "JIC 6010": "B",
+        "JIC 6100": "B",
+        "JIC 6200": "B",
+        "JIC 6400": "B",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        342.2504999999998,
+        594.1709999999999,
+        355.2894999999998
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-018",
+      "medium_as_extracted": "Boiler feed water",
+      "medium_as_printed": "Boiler feed water",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        355.2894999999998,
+        594.1709999999999,
+        368.3284999999998
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-019",
+      "medium_as_extracted": "Borax",
+      "medium_as_printed": "Borax",
+      "formula_text_extracted": "Na B O 10H O 2 4 7 2",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": null,
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        368.3284999999998,
+        594.1709999999999,
+        381.3674999999998
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-020",
+      "medium_as_extracted": "Butane",
+      "medium_as_printed": "Butane",
+      "formula_text_extracted": "C H 4 10",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "B",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        381.3674999999998,
+        594.1709999999999,
+        394.40649999999977
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-021",
+      "medium_as_extracted": "Butyl acetate",
+      "medium_as_printed": "Butyl acetate",
+      "formula_text_extracted": "CH COOC H 3 4 9",
+      "ratings": {
+        "JIC 6000": "B",
+        "JIC 6010": "B",
+        "JIC 6100": "B",
+        "JIC 6200": "B",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        394.40649999999977,
+        594.1709999999999,
+        407.44549999999975
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-022",
+      "medium_as_extracted": "Butyl alcohol (Butanol)",
+      "medium_as_printed": "Butyl alcohol (Butanol)",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        407.44549999999975,
+        594.1709999999999,
+        420.48449999999974
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-023",
+      "medium_as_extracted": "Butyric acid",
+      "medium_as_printed": "Butyric acid",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        420.48449999999974,
+        594.1709999999999,
+        433.52349999999973
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-024",
+      "medium_as_extracted": "Calcium chloride",
+      "medium_as_printed": "Calcium chloride",
+      "formula_text_extracted": "CaCl 2",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        446.5624999999997,
+        594.1709999999999,
+        459.6014999999997
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-025",
+      "medium_as_extracted": "Calcium hydroxide",
+      "medium_as_printed": "Calcium hydroxide",
+      "formula_text_extracted": "Ca(OH) 2",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        459.6014999999997,
+        594.1709999999999,
+        472.6404999999997
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-026",
+      "medium_as_extracted": "Calcium sulphate",
+      "medium_as_printed": "Calcium sulphate",
+      "formula_text_extracted": "CaSO 4",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": null,
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        472.6404999999997,
+        594.1709999999999,
+        485.6794999999997
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-027",
+      "medium_as_extracted": "Carbon tetrachloride",
+      "medium_as_printed": "Carbon tetrachloride",
+      "formula_text_extracted": "CCl 4",
+      "ratings": {
+        "JIC 6000": "B",
+        "JIC 6010": "B",
+        "JIC 6100": "C",
+        "JIC 6200": "B",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        485.6794999999997,
+        594.1709999999999,
+        498.71849999999966
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-028",
+      "medium_as_extracted": "Carbonic acid 100%(Phenol)",
+      "medium_as_printed": "Carbonic acid 100%(Phenol)",
+      "formula_text_extracted": "C H OH 6 5",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "C",
+        "JIC 6200": "C",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": {
+        "percent_as_printed": 100.0,
+        "basis": "source_medium_label; mass/volume basis not specified"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        498.71849999999966,
+        594.1709999999999,
+        511.75749999999965
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-029",
+      "medium_as_extracted": "Carbon dioxide",
+      "medium_as_printed": "Carbon dioxide",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        511.75749999999965,
+        594.1709999999999,
+        524.7964999999997
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-030",
+      "medium_as_extracted": "Carbon",
+      "medium_as_printed": "Carbon disulfide",
+      "formula_text_extracted": "CS 2",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "C",
+        "JIC 6200": "C",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        524.7964999999997,
+        594.1709999999999,
+        537.8354999999997
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false,
+      "name_correction_basis": "Visually read from PDF 69; text layer clips disulfide."
+    },
+    {
+      "id": "jeil-chem-031",
+      "medium_as_extracted": "Caustic soda",
+      "medium_as_printed": "Caustic soda",
+      "formula_text_extracted": "NaOH",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "C",
+        "JIC 6200": "C",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        537.8354999999997,
+        594.1709999999999,
+        550.8744999999997
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-032",
+      "medium_as_extracted": "Chlorine (DRY)",
+      "medium_as_printed": "Chlorine (DRY)",
+      "formula_text_extracted": "Cl 2",
+      "ratings": {
+        "JIC 6000": "B",
+        "JIC 6010": "B",
+        "JIC 6100": "B",
+        "JIC 6200": "B",
+        "JIC 6400": "B",
+        "JIC 8310": "A",
+        "JIC 4201": "B"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        550.8744999999997,
+        594.1709999999999,
+        563.9134999999997
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-033",
+      "medium_as_extracted": "Chlorine (WET)",
+      "medium_as_printed": "Chlorine (WET)",
+      "formula_text_extracted": "Cl 2",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "C",
+        "JIC 6200": "C",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "B"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        563.9134999999997,
+        594.1709999999999,
+        576.9524999999996
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-034",
+      "medium_as_extracted": "Chromic acid",
+      "medium_as_printed": "Chromic acid",
+      "formula_text_extracted": "H CrO 2 4",
+      "ratings": {
+        "JIC 6000": "B",
+        "JIC 6010": "B",
+        "JIC 6100": "C",
+        "JIC 6200": "B",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "C"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        576.9524999999996,
+        594.1709999999999,
+        589.9914999999996
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-035",
+      "medium_as_extracted": "Corn oil",
+      "medium_as_printed": "Corn oil",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "B",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        589.9914999999996,
+        594.1709999999999,
+        603.0304999999996
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-036",
+      "medium_as_extracted": "Chloroform",
+      "medium_as_printed": "Chloroform",
+      "formula_text_extracted": "CHCI 3",
+      "ratings": {
+        "JIC 6000": "B",
+        "JIC 6010": "B",
+        "JIC 6100": "C",
+        "JIC 6200": "B",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        603.0304999999996,
+        594.1709999999999,
+        616.0694999999996
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-037",
+      "medium_as_extracted": "Copper sulphate",
+      "medium_as_printed": "Copper sulphate",
+      "formula_text_extracted": "CuSO 4",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        616.0694999999996,
+        594.1709999999999,
+        629.1084999999996
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-038",
+      "medium_as_extracted": "Cresol",
+      "medium_as_printed": "Cresol",
+      "formula_text_extracted": "C H (OH)CH 6 4( 3",
+      "ratings": {
+        "JIC 6000": "B",
+        "JIC 6010": "B",
+        "JIC 6100": null,
+        "JIC 6200": "B",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        629.1084999999996,
+        594.1709999999999,
+        642.1474999999996
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-039",
+      "medium_as_extracted": "Crude oil",
+      "medium_as_printed": "Crude oil",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "B",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        642.1474999999996,
+        594.1709999999999,
+        655.1864999999996
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-040",
+      "medium_as_extracted": "Creosote",
+      "medium_as_printed": "Creosote",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "C",
+        "JIC 6200": "C",
+        "JIC 6400": "B",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        655.1864999999996,
+        594.1709999999999,
+        668.2254999999996
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-041",
+      "medium_as_extracted": "Cyclo hexane",
+      "medium_as_printed": "Cyclo hexane",
+      "formula_text_extracted": "C H 6 12",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "B",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        668.2254999999996,
+        594.1709999999999,
+        681.2644999999995
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-042",
+      "medium_as_extracted": "Copper acetate",
+      "medium_as_printed": "Copper acetate",
+      "formula_text_extracted": "(CH COO) Cu 3 2",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": null,
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        681.2644999999995,
+        594.1709999999999,
+        694.3034999999995
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-043",
+      "medium_as_extracted": "Detergent solutions",
+      "medium_as_printed": "Detergent solutions",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        707.3424999999995,
+        594.1709999999999,
+        720.3814999999995
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-044",
+      "medium_as_extracted": "Di-benzyl ether",
+      "medium_as_printed": "Di-benzyl ether",
+      "formula_text_extracted": "(C H CH ) O 6 5 2 2",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "C",
+        "JIC 6200": "C",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        720.3814999999995,
+        594.1709999999999,
+        733.4204999999995
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-045",
+      "medium_as_extracted": "Diesel oil",
+      "medium_as_printed": "Diesel oil",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "B",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        733.4204999999995,
+        594.1709999999999,
+        746.4594999999995
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-046",
+      "medium_as_extracted": "Dimethyl formamide",
+      "medium_as_printed": "Dimethyl formamide",
+      "formula_text_extracted": "HCON(CH ) 3 2",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "C",
+        "JIC 6200": "C",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        746.4594999999995,
+        594.1709999999999,
+        759.4984999999995
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-047",
+      "medium_as_extracted": "Dioxane",
+      "medium_as_printed": "Dioxane",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "C",
+        "JIC 6200": "C",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": null
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 69,
+        "printed_page": 71,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-069.md",
+        "page_image": "assets/pages/page-069.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        759.4984999999995,
+        594.1709999999999,
+        772.5374999999995
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-048",
+      "medium_as_extracted": "Ethane",
+      "medium_as_printed": "Ethane",
+      "formula_text_extracted": "C H 2 6",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        120.58750000000003,
+        586.795,
+        132.7765
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-049",
+      "medium_as_extracted": "Ethyl alcohol(Ethanol)",
+      "medium_as_printed": "Ethyl alcohol(Ethanol)",
+      "formula_text_extracted": "C H OH 2 5",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        132.7765,
+        586.795,
+        144.96549999999996
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-050",
+      "medium_as_extracted": "Ethyl acetate",
+      "medium_as_printed": "Ethyl acetate",
+      "formula_text_extracted": "CH COOC H 3 2 5",
+      "ratings": {
+        "JIC 6000": "B",
+        "JIC 6010": "B",
+        "JIC 6100": "B",
+        "JIC 6200": "B",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        144.96549999999996,
+        586.795,
+        157.15449999999993
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-051",
+      "medium_as_extracted": "Ethyl chloride",
+      "medium_as_printed": "Ethyl chloride",
+      "formula_text_extracted": "C H Cl 2 5",
+      "ratings": {
+        "JIC 6000": "B",
+        "JIC 6010": "B",
+        "JIC 6100": "C",
+        "JIC 6200": "B",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        157.15449999999993,
+        586.795,
+        169.3434999999999
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-052",
+      "medium_as_extracted": "Ethyl ether",
+      "medium_as_printed": "Ethyl ether",
+      "formula_text_extracted": "C H OC H 2 5 2 5",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "B",
+        "JIC 6200": "A",
+        "JIC 6400": "B",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        169.3434999999999,
+        586.795,
+        181.53249999999986
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-053",
+      "medium_as_extracted": "Ethylene chloride",
+      "medium_as_printed": "Ethylene chloride",
+      "formula_text_extracted": "(CH Cl) 2 2",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "C",
+        "JIC 6200": "C",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        181.53249999999986,
+        586.795,
+        193.72149999999982
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-054",
+      "medium_as_extracted": "Ethylene glycol",
+      "medium_as_printed": "Ethylene glycol",
+      "formula_text_extracted": "(CH OH) 2 2",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        193.72149999999982,
+        586.795,
+        205.9104999999998
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-055",
+      "medium_as_extracted": "Ferric chloride",
+      "medium_as_printed": "Ferric chloride",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        218.09949999999975,
+        586.795,
+        230.28849999999971
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-056",
+      "medium_as_extracted": "Formaldehyde",
+      "medium_as_printed": "Formaldehyde",
+      "formula_text_extracted": "HCHO",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        230.28849999999971,
+        586.795,
+        242.47749999999968
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-057",
+      "medium_as_extracted": "Formic acid 85%",
+      "medium_as_printed": "Formic acid 85%",
+      "formula_text_extracted": "HCOOH",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": null,
+        "JIC 6200": "C",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": {
+        "percent_as_printed": 85.0,
+        "basis": "source_medium_label; mass/volume basis not specified"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        242.47749999999968,
+        586.795,
+        254.66649999999964
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-058",
+      "medium_as_extracted": "Freon 11",
+      "medium_as_printed": "Freon 11",
+      "formula_text_extracted": "CCl F 3",
+      "ratings": {
+        "JIC 6000": "B",
+        "JIC 6010": "B",
+        "JIC 6100": "C",
+        "JIC 6200": "B",
+        "JIC 6400": "B",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        254.66649999999964,
+        586.795,
+        266.8554999999996
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-059",
+      "medium_as_extracted": "Freon 12",
+      "medium_as_printed": "Freon 12",
+      "formula_text_extracted": "CCl F 2 2",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "B",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        266.8554999999996,
+        586.795,
+        279.0444999999996
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-060",
+      "medium_as_extracted": "Fuel A",
+      "medium_as_printed": "Fuel A",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "B",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        279.0444999999996,
+        586.795,
+        291.23349999999954
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-061",
+      "medium_as_extracted": "Fuel B",
+      "medium_as_printed": "Fuel B",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "B",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        291.23349999999954,
+        586.795,
+        303.4224999999995
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-062",
+      "medium_as_extracted": "Fuel C",
+      "medium_as_printed": "Fuel C",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "B",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        303.4224999999995,
+        586.795,
+        315.61149999999947
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-063",
+      "medium_as_extracted": "Gasoline",
+      "medium_as_printed": "Gasoline",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "C",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        327.80049999999943,
+        586.795,
+        339.9894999999994
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-064",
+      "medium_as_extracted": "Glycerine",
+      "medium_as_printed": "Glycerine",
+      "formula_text_extracted": "(CH OH) CHOH 2 2",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        339.9894999999994,
+        586.795,
+        352.17849999999936
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-065",
+      "medium_as_extracted": "Green sulfate liquor",
+      "medium_as_printed": "Green sulfate liquor",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "B",
+        "JIC 6010": "B",
+        "JIC 6100": "B",
+        "JIC 6200": "B",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        352.17849999999936,
+        586.795,
+        364.3674999999993
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-066",
+      "medium_as_extracted": "Heptane",
+      "medium_as_printed": "Heptane",
+      "formula_text_extracted": "C H 7 16",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "C",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        376.5564999999993,
+        586.795,
+        388.74549999999925
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-067",
+      "medium_as_extracted": "Hydrochloric acid",
+      "medium_as_printed": "Hydrochloric acid",
+      "formula_text_extracted": "HCI",
+      "ratings": {
+        "JIC 6000": null,
+        "JIC 6010": null,
+        "JIC 6100": null,
+        "JIC 6200": null,
+        "JIC 6400": "C",
+        "JIC 8310": null,
+        "JIC 4201": null
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        388.74549999999925,
+        586.795,
+        400.9344999999992
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-068",
+      "medium_as_extracted": "Hydrochloric acid 20%",
+      "medium_as_printed": "Hydrochloric acid 20%",
+      "formula_text_extracted": "HCI",
+      "ratings": {
+        "JIC 6000": "B",
+        "JIC 6010": "B",
+        "JIC 6100": "C",
+        "JIC 6200": "B",
+        "JIC 6400": null,
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": {
+        "percent_as_printed": 20.0,
+        "basis": "source_medium_label; mass/volume basis not specified"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        400.9344999999992,
+        586.795,
+        413.1234999999992
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-069",
+      "medium_as_extracted": "Hydrochloric acid 37%",
+      "medium_as_printed": "Hydrochloric acid 37%",
+      "formula_text_extracted": "HCI",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "C",
+        "JIC 6200": "C",
+        "JIC 6400": null,
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": {
+        "percent_as_printed": 37.0,
+        "basis": "source_medium_label; mass/volume basis not specified"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        413.1234999999992,
+        586.795,
+        425.31249999999915
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-070",
+      "medium_as_extracted": "Hydrogen peroxide 3 %",
+      "medium_as_printed": "Hydrogen peroxide 3 %",
+      "formula_text_extracted": "H O 2 2",
+      "ratings": {
+        "JIC 6000": "B",
+        "JIC 6010": "B",
+        "JIC 6100": "A",
+        "JIC 6200": "B",
+        "JIC 6400": "B",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": {
+        "percent_as_printed": 3.0,
+        "basis": "source_medium_label; mass/volume basis not specified"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        425.31249999999915,
+        586.795,
+        437.5014999999991
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-071",
+      "medium_as_extracted": "Hydrogen peroxide 3 5%",
+      "medium_as_printed": "Hydrogen peroxide 35%",
+      "formula_text_extracted": "H O 2 2",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "C",
+        "JIC 6200": "C",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": {
+        "percent_as_printed": 35.0,
+        "basis": "source_medium_label; mass/volume basis not specified"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        437.5014999999991,
+        586.795,
+        449.6904999999991
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false,
+      "name_correction_basis": "Visually read from PDF 70; embedded space in 35% removed."
+    },
+    {
+      "id": "jeil-chem-072",
+      "medium_as_extracted": "Isoamyl acetate",
+      "medium_as_printed": "Isoamyl acetate",
+      "formula_text_extracted": "CH COOCH CH(CH ) 3 2 3 2",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "B",
+        "JIC 6200": "C",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        461.87949999999904,
+        586.795,
+        474.068499999999
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-073",
+      "medium_as_extracted": "Isooctane",
+      "medium_as_printed": "Isooctane",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "B",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        474.068499999999,
+        586.795,
+        486.25749999999897
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-074",
+      "medium_as_extracted": "Isopropyl alcohol",
+      "medium_as_printed": "Isopropyl alcohol",
+      "formula_text_extracted": "(CH ) CHOH 3 2",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": null,
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        486.25749999999897,
+        586.795,
+        498.44649999999893
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-075",
+      "medium_as_extracted": "Lactic acid 50%",
+      "medium_as_printed": "Lactic acid 50%",
+      "formula_text_extracted": "CH CHOHCOOH 3",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": {
+        "percent_as_printed": 50.0,
+        "basis": "source_medium_label; mass/volume basis not specified"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        510.6354999999989,
+        586.795,
+        522.8244999999988
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-076",
+      "medium_as_extracted": "Lime water",
+      "medium_as_printed": "Lime water",
+      "formula_text_extracted": "Ca(OH) 2",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": null,
+        "JIC 6200": "A",
+        "JIC 6400": "B",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        522.8244999999988,
+        586.795,
+        535.0134999999988
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-077",
+      "medium_as_extracted": "Lin seed oil",
+      "medium_as_printed": "Lin seed oil",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "B",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        535.0134999999989,
+        586.795,
+        547.2024999999988
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-078",
+      "medium_as_extracted": "Lubicating oil",
+      "medium_as_printed": "Lubicating oil",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "B",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        547.2024999999987,
+        586.795,
+        559.3914999999987
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-079",
+      "medium_as_extracted": "Magnesium sulphate",
+      "medium_as_printed": "Magnesium sulphate",
+      "formula_text_extracted": "MgSO 4",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": null,
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        571.5804999999987,
+        586.795,
+        583.7694999999986
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-080",
+      "medium_as_extracted": "Methyl acetate",
+      "medium_as_printed": "Methyl acetate",
+      "formula_text_extracted": "CH COOCH 3 3",
+      "ratings": {
+        "JIC 6000": null,
+        "JIC 6010": null,
+        "JIC 6100": null,
+        "JIC 6200": null,
+        "JIC 6400": "C",
+        "JIC 8310": null,
+        "JIC 4201": null
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        583.7694999999987,
+        586.795,
+        595.9584999999987
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-081",
+      "medium_as_extracted": "Methyl acetate 97%",
+      "medium_as_printed": "Methyl acetate 97%",
+      "formula_text_extracted": "CH COOCH 3 3",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": null,
+        "JIC 6200": "C",
+        "JIC 6400": null,
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": {
+        "percent_as_printed": 97.0,
+        "basis": "source_medium_label; mass/volume basis not specified"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        595.9584999999986,
+        586.795,
+        608.1474999999986
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-082",
+      "medium_as_extracted": "Methyl acetate 60%",
+      "medium_as_printed": "Methyl acetate 60%",
+      "formula_text_extracted": "CH COOCH 3 3",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": null,
+        "JIC 6200": "C",
+        "JIC 6400": null,
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": {
+        "percent_as_printed": 60.0,
+        "basis": "source_medium_label; mass/volume basis not specified"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        608.1474999999987,
+        586.795,
+        620.3364999999986
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-083",
+      "medium_as_extracted": "Methyl alcohol(Methanol)",
+      "medium_as_printed": "Methyl alcohol(Methanol)",
+      "formula_text_extracted": "CH OH 3",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        620.3364999999985,
+        586.795,
+        632.5254999999985
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-084",
+      "medium_as_extracted": "Mineral oil(ASTM No 1, 3)",
+      "medium_as_printed": "Mineral oil(ASTM No 1, 3)",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "B",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        632.5254999999986,
+        586.795,
+        644.7144999999986
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-085",
+      "medium_as_extracted": "Muriatic acid",
+      "medium_as_printed": "Muriatic acid",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "C",
+        "JIC 6200": "C",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        644.7144999999985,
+        586.795,
+        656.9034999999984
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-086",
+      "medium_as_extracted": "Naphtha",
+      "medium_as_printed": "Naphtha",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "B",
+        "JIC 6010": "B",
+        "JIC 6100": "B",
+        "JIC 6200": "B",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        669.0924999999984,
+        586.795,
+        681.2814999999983
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-087",
+      "medium_as_extracted": "Nitric acid 20%",
+      "medium_as_printed": "Nitric acid 20%",
+      "formula_text_extracted": "HNO 3",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "C",
+        "JIC 6200": "C",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "B"
+      },
+      "temperature_c": null,
+      "concentration": {
+        "percent_as_printed": 20.0,
+        "basis": "source_medium_label; mass/volume basis not specified"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        681.2814999999985,
+        586.795,
+        693.4704999999984
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-088",
+      "medium_as_extracted": "Nitric acid 40%",
+      "medium_as_printed": "Nitric acid 40%",
+      "formula_text_extracted": "HNO 3",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "C",
+        "JIC 6200": "C",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "B"
+      },
+      "temperature_c": null,
+      "concentration": {
+        "percent_as_printed": 40.0,
+        "basis": "source_medium_label; mass/volume basis not specified"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        693.4704999999983,
+        586.795,
+        705.6594999999983
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-089",
+      "medium_as_extracted": "Nitric acid 96%",
+      "medium_as_printed": "Nitric acid 96%",
+      "formula_text_extracted": "HNO 3",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "C",
+        "JIC 6200": "C",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "C"
+      },
+      "temperature_c": null,
+      "concentration": {
+        "percent_as_printed": 96.0,
+        "basis": "source_medium_label; mass/volume basis not specified"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        705.6594999999984,
+        586.795,
+        717.8484999999984
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-090",
+      "medium_as_extracted": "Nitrobenzene",
+      "medium_as_printed": "Nitrobenzene",
+      "formula_text_extracted": "C H NO 6 5 2",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "C",
+        "JIC 6200": "C",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        717.8484999999982,
+        586.795,
+        730.0374999999982
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-091",
+      "medium_as_extracted": "Octane",
+      "medium_as_printed": "Octane",
+      "formula_text_extracted": "C H 8 18",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "C",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        742.2264999999982,
+        586.795,
+        754.4154999999981
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-092",
+      "medium_as_extracted": "Oleic acid",
+      "medium_as_printed": "Oleic acid",
+      "formula_text_extracted": "C H COOH 17 33",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": null,
+        "JIC 6200": "A",
+        "JIC 6400": "B",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        754.4154999999982,
+        586.795,
+        766.6044999999982
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-093",
+      "medium_as_extracted": "Oleum",
+      "medium_as_printed": "Oleum",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "C",
+        "JIC 6200": "C",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "C"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 70,
+        "printed_page": 72,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-070.md",
+        "page_image": "assets/pages/page-070.jpg"
+      },
+      "bbox_pdf_points": [
+        77.693,
+        766.6044999999981,
+        586.795,
+        778.7934999999981
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-094",
+      "medium_as_extracted": "Pentane(C H ) 5 12",
+      "medium_as_printed": "Pentane(C5H12)",
+      "formula_text_extracted": "C H 5 12",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": null,
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        120.58750000000003,
+        595.588,
+        132.7765
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false,
+      "name_correction_basis": "Visually read subscripts from PDF 71; plain-text chemical formula."
+    },
+    {
+      "id": "jeil-chem-095",
+      "medium_as_extracted": "Palmitic acid",
+      "medium_as_printed": "Palmitic acid",
+      "formula_text_extracted": "C H COOH 15 31",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": null,
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        132.7765,
+        595.588,
+        144.96549999999996
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-096",
+      "medium_as_extracted": "Perchloroethylene",
+      "medium_as_printed": "Perchloroethylene",
+      "formula_text_extracted": "C C 2 14",
+      "ratings": {
+        "JIC 6000": "B",
+        "JIC 6010": "B",
+        "JIC 6100": "C",
+        "JIC 6200": "B",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        144.96549999999996,
+        595.588,
+        157.15449999999993
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-097",
+      "medium_as_extracted": "Petroleum ether",
+      "medium_as_printed": "Petroleum ether",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "B",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        157.15449999999993,
+        595.588,
+        169.3434999999999
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-098",
+      "medium_as_extracted": "Phenol",
+      "medium_as_printed": "Phenol",
+      "formula_text_extracted": "C H OH 6 5",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "C",
+        "JIC 6200": "C",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        169.3434999999999,
+        595.588,
+        181.53249999999986
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-099",
+      "medium_as_extracted": "Phosphoric acid",
+      "medium_as_printed": "Phosphoric acid",
+      "formula_text_extracted": "H PO 3 4",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "B",
+        "JIC 6200": "A",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        181.53249999999986,
+        595.588,
+        193.72149999999982
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-100",
+      "medium_as_extracted": "Potassium carbonate",
+      "medium_as_printed": "Potassium carbonate",
+      "formula_text_extracted": "K CO 3 3",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": null,
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        193.72149999999982,
+        595.588,
+        205.9104999999998
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-101",
+      "medium_as_extracted": "Potassium chloride",
+      "medium_as_printed": "Potassium chloride",
+      "formula_text_extracted": "KCI",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": null,
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        205.9104999999998,
+        595.588,
+        218.09949999999975
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-102",
+      "medium_as_extracted": "Potassium chlorate",
+      "medium_as_printed": "Potassium chlorate",
+      "formula_text_extracted": "KCIO 3",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": null,
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "B"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        218.09949999999975,
+        595.588,
+        230.28849999999971
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-103",
+      "medium_as_extracted": "Potassium hydroxide",
+      "medium_as_printed": "Potassium hydroxide",
+      "formula_text_extracted": "KOH",
+      "ratings": {
+        "JIC 6000": "B",
+        "JIC 6010": "B",
+        "JIC 6100": "C",
+        "JIC 6200": "B",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        230.28849999999971,
+        595.588,
+        242.47749999999968
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-104",
+      "medium_as_extracted": "Potassium iodide",
+      "medium_as_printed": "Potassium iodide",
+      "formula_text_extracted": "KI",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": null,
+        "JIC 6200": "A",
+        "JIC 6400": "B",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        242.47749999999968,
+        595.588,
+        254.66649999999964
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-105",
+      "medium_as_extracted": "Potassium nitrate",
+      "medium_as_printed": "Potassium nitrate",
+      "formula_text_extracted": "KNO 3",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "B",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        254.66649999999964,
+        595.588,
+        266.8554999999996
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-106",
+      "medium_as_extracted": "Propane",
+      "medium_as_printed": "Propane",
+      "formula_text_extracted": "C H 3 8",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "B",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        266.8554999999996,
+        595.588,
+        279.0444999999996
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-107",
+      "medium_as_extracted": "Propylene glycol",
+      "medium_as_printed": "Propylene glycol",
+      "formula_text_extracted": "CH CH(OH)CH OH 3 2",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": null,
+        "JIC 6200": "A",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        279.0444999999996,
+        595.588,
+        291.23349999999954
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-108",
+      "medium_as_extracted": "Pyridine",
+      "medium_as_printed": "Pyridine",
+      "formula_text_extracted": "C H N 5 5",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "B",
+        "JIC 6200": "C",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        291.23349999999954,
+        595.588,
+        303.4224999999995
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-109",
+      "medium_as_extracted": "Sea water",
+      "medium_as_printed": "Sea water",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        315.61149999999947,
+        595.588,
+        327.80049999999943
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-110",
+      "medium_as_extracted": "Soap",
+      "medium_as_printed": "Soap",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        327.80049999999943,
+        595.588,
+        339.9894999999994
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-111",
+      "medium_as_extracted": "Sodium carbonate(Soda)",
+      "medium_as_printed": "Sodium carbonate(Soda)",
+      "formula_text_extracted": "Na CO 2 3",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": null,
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        339.9894999999994,
+        595.588,
+        352.17849999999936
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-112",
+      "medium_as_extracted": "Sodium aluminate",
+      "medium_as_printed": "Sodium aluminate",
+      "formula_text_extracted": "Na AlO 3 3",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": null,
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        352.17849999999936,
+        595.588,
+        364.3674999999993
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-113",
+      "medium_as_extracted": "Sodium bisulphite",
+      "medium_as_printed": "Sodium bisulphite",
+      "formula_text_extracted": "NaHSO 3",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": null,
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        364.3674999999993,
+        595.588,
+        376.5564999999993
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-114",
+      "medium_as_extracted": "Sodium hydroxide",
+      "medium_as_printed": "Sodium hydroxide",
+      "formula_text_extracted": "NAOH",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "C",
+        "JIC 6200": "C",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        376.5564999999993,
+        595.588,
+        388.74549999999925
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-115",
+      "medium_as_extracted": "Sodium silicate",
+      "medium_as_printed": "Sodium silicate",
+      "formula_text_extracted": "(Water glass)",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "B",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        388.74549999999925,
+        595.588,
+        400.9344999999992
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-116",
+      "medium_as_extracted": "Sodium sulphate",
+      "medium_as_printed": "Sodium sulphate",
+      "formula_text_extracted": "Na SO 2 4",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        400.9344999999992,
+        595.588,
+        413.1234999999992
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-117",
+      "medium_as_extracted": "Sodium sulphide",
+      "medium_as_printed": "Sodium sulphide",
+      "formula_text_extracted": "Na S 2",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": null,
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        413.1234999999992,
+        595.588,
+        425.31249999999915
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-118",
+      "medium_as_extracted": "Starch",
+      "medium_as_printed": "Starch",
+      "formula_text_extracted": "(C H O )X 6 10 5",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": null,
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        425.31249999999915,
+        595.588,
+        437.5014999999991
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-119",
+      "medium_as_extracted": "Steam",
+      "medium_as_printed": "Steam",
+      "formula_text_extracted": "H O 2",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": null,
+        "JIC 6200": "C",
+        "JIC 6400": "B",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        437.5014999999991,
+        595.588,
+        449.6904999999991
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-120",
+      "medium_as_extracted": "Styrene",
+      "medium_as_printed": "Styrene",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": null,
+        "JIC 6010": null,
+        "JIC 6100": null,
+        "JIC 6200": null,
+        "JIC 6400": null,
+        "JIC 8310": null,
+        "JIC 4201": null
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        449.6904999999991,
+        595.588,
+        461.87949999999904
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-121",
+      "medium_as_extracted": "Sulphur dioxide",
+      "medium_as_printed": "Sulphur dioxide",
+      "formula_text_extracted": "SO 2",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "B",
+        "JIC 6200": "C",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        461.87949999999904,
+        595.588,
+        474.068499999999
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-122",
+      "medium_as_extracted": "Sulphuric acid 50%",
+      "medium_as_printed": "Sulphuric acid 50%",
+      "formula_text_extracted": "H SO 2 4",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "C",
+        "JIC 6200": "C",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "B"
+      },
+      "temperature_c": null,
+      "concentration": {
+        "percent_as_printed": 50.0,
+        "basis": "source_medium_label; mass/volume basis not specified"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        474.068499999999,
+        595.588,
+        486.25749999999897
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-123",
+      "medium_as_extracted": "Sulphurous acid",
+      "medium_as_printed": "Sulphurous acid",
+      "formula_text_extracted": "H SO 2 3",
+      "ratings": {
+        "JIC 6000": "B",
+        "JIC 6010": "B",
+        "JIC 6100": null,
+        "JIC 6200": "B",
+        "JIC 6400": "B",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        486.25749999999897,
+        595.588,
+        498.44649999999893
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-124",
+      "medium_as_extracted": "Tannic acid",
+      "medium_as_printed": "Tannic acid",
+      "formula_text_extracted": "C H O 76 52 46",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        510.6354999999989,
+        595.588,
+        522.8244999999988
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-125",
+      "medium_as_extracted": "Tar(Asphalt)",
+      "medium_as_printed": "Tar(Asphalt)",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "B",
+        "JIC 6010": "B",
+        "JIC 6100": "B",
+        "JIC 6200": "B",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        522.8244999999988,
+        595.588,
+        535.0134999999988
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-126",
+      "medium_as_extracted": "Tartaric acid",
+      "medium_as_printed": "Tartaric acid",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": null,
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        535.0134999999989,
+        595.588,
+        547.2024999999988
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-127",
+      "medium_as_extracted": "Tetrachloroethane",
+      "medium_as_printed": "Tetrachloroethane",
+      "formula_text_extracted": "C H Cl 2 2 4",
+      "ratings": {
+        "JIC 6000": "C",
+        "JIC 6010": "C",
+        "JIC 6100": "C",
+        "JIC 6200": "C",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        547.2024999999987,
+        595.588,
+        559.3914999999987
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-128",
+      "medium_as_extracted": "Toluene",
+      "medium_as_printed": "Toluene",
+      "formula_text_extracted": "C H CH 6 5 3",
+      "ratings": {
+        "JIC 6000": "B",
+        "JIC 6010": "B",
+        "JIC 6100": "C",
+        "JIC 6200": "B",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        571.5804999999987,
+        595.588,
+        583.7694999999986
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-129",
+      "medium_as_extracted": "Transformer oil",
+      "medium_as_printed": "Transformer oil",
+      "formula_text_extracted": null,
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "B",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        583.7694999999987,
+        595.588,
+        595.9584999999987
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-130",
+      "medium_as_extracted": "Vinyl acetate",
+      "medium_as_printed": "Vinyl acetate",
+      "formula_text_extracted": "CH COOC H 3 2 3",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "C",
+        "JIC 6200": "A",
+        "JIC 6400": "B",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        595.9584999999986,
+        595.588,
+        608.1474999999986
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-131",
+      "medium_as_extracted": "Water",
+      "medium_as_printed": "Water",
+      "formula_text_extracted": "H O 2",
+      "ratings": {
+        "JIC 6000": "A",
+        "JIC 6010": "A",
+        "JIC 6100": "A",
+        "JIC 6200": "A",
+        "JIC 6400": "A",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        608.1474999999987,
+        595.588,
+        620.3364999999986
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    },
+    {
+      "id": "jeil-chem-132",
+      "medium_as_extracted": "Xylene",
+      "medium_as_printed": "Xylene",
+      "formula_text_extracted": "C H (CH ) 6 4 3 2",
+      "ratings": {
+        "JIC 6000": "B",
+        "JIC 6010": "B",
+        "JIC 6100": "C",
+        "JIC 6200": "B",
+        "JIC 6400": "C",
+        "JIC 8310": "A",
+        "JIC 4201": "A"
+      },
+      "temperature_c": null,
+      "concentration": null,
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 71,
+        "printed_page": 73,
+        "section": "Chemical resistance chart",
+        "page_text": "source-pages/page-071.md",
+        "page_image": "assets/pages/page-071.jpg"
+      },
+      "bbox_pdf_points": [
+        86.486,
+        620.3364999999985,
+        595.588,
+        632.5254999999985
+      ],
+      "extraction_method": "fixed_source_cell_geometry",
+      "automatic_acceptance_enabled": false
+    }
+  ],
+  "notes": [
+    "No general temperature / concentration conditions supplied. pH is not a substitute for chemical ratings.",
+    "Do not propagate JIC4201 to P/B/W, 6400 to 6400W, or 8310 to other PTFE models without evidence.",
+    "Formula glyph order can be imperfect; source page image is authoritative. Source chemical-name typos are not silently corrected."
+  ]
+}

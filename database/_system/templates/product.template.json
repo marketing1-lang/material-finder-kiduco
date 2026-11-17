@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "brand-model-or-product-name",
+  "categoryId": "copy-from-categories-json",
+  "brandId": "copy-from-brands-json",
+  "name": "Tên sản phẩm",
+  "model": "",
+  "description": "",
+  "status": "needs-review",
+  "specifications": {},
+  "applications": [],
+  "sources": [
+    {
+      "title": "Tên catalogue hoặc datasheet",
+      "document": "relative/path/to/source.pdf",
+      "page": 1
+    }
+  ],
+  "notes": [],
+  "updatedAt": "YYYY-MM-DD"
+}
+

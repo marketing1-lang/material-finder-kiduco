@@ -1,0 +1,347 @@
+{
+  "id": "jeil-jic-3842-tf",
+  "brand": "JEIL",
+  "manufacturer": "JEIL E&S",
+  "model_code": "JIC 3842-TF",
+  "model_key": "3842-TF",
+  "title": "JEIL JIC 3842-TF — French Type Gasket",
+  "name_en": "French Type Gasket",
+  "aliases": [
+    "JIC 3842-TF",
+    "JIC3842-TF",
+    "JEIL 3842-TF"
+  ],
+  "is_series": false,
+  "record_kind": "catalogue_model",
+  "identity_basis": "explicit_code_or_pattern_in_supplied_catalogue",
+  "product_type": "metal_jacketed_gasket",
+  "import_scope": "separate_product_type",
+  "composition": "PTFE filler with metal jacket",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "limits": {
+    "temperature_min_c": null,
+    "temperature_max_c": null,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "pressure_as_printed": null,
+    "basis": "not_stated_or_not_normalized",
+    "peak_limits": [],
+    "conditional_limits": [],
+    "pressure_by_application": [],
+    "pressure_class_as_printed": null,
+    "simultaneous_tp_verified": false,
+    "rating_scope": "family_reference_only_not_individually_qualified_model"
+  },
+  "properties": [],
+  "design_criteria": [
+    {
+      "thickness_mm": null,
+      "gasket_factor_m": 3.25,
+      "minimum_seating_stress_y": 38,
+      "y_unit": "MPa",
+      "y_mpa": 38,
+      "conditions": {
+        "jacket_material": "Soft aluminum"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 38,
+        "printed_page": 40,
+        "section": null,
+        "page_text": "source-pages/page-038.md",
+        "page_image": "assets/pages/page-038.jpg"
+      },
+      "is_fluid_pressure_rating": false
+    },
+    {
+      "thickness_mm": null,
+      "gasket_factor_m": 3.5,
+      "minimum_seating_stress_y": 45,
+      "y_unit": "MPa",
+      "y_mpa": 45,
+      "conditions": {
+        "jacket_material": "Soft copper or brass"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 38,
+        "printed_page": 40,
+        "section": null,
+        "page_text": "source-pages/page-038.md",
+        "page_image": "assets/pages/page-038.jpg"
+      },
+      "is_fluid_pressure_rating": false
+    },
+    {
+      "thickness_mm": null,
+      "gasket_factor_m": 3.75,
+      "minimum_seating_stress_y": 52,
+      "y_unit": "MPa",
+      "y_mpa": 52,
+      "conditions": {
+        "jacket_material": "Iron or soft steel"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 38,
+        "printed_page": 40,
+        "section": null,
+        "page_text": "source-pages/page-038.md",
+        "page_image": "assets/pages/page-038.jpg"
+      },
+      "is_fluid_pressure_rating": false
+    },
+    {
+      "thickness_mm": null,
+      "gasket_factor_m": 3.5,
+      "minimum_seating_stress_y": 55,
+      "y_unit": "MPa",
+      "y_mpa": 55,
+      "conditions": {
+        "jacket_material": "Monel"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 38,
+        "printed_page": 40,
+        "section": null,
+        "page_text": "source-pages/page-038.md",
+        "page_image": "assets/pages/page-038.jpg"
+      },
+      "is_fluid_pressure_rating": false
+    },
+    {
+      "thickness_mm": null,
+      "gasket_factor_m": 3.75,
+      "minimum_seating_stress_y": 62,
+      "y_unit": "MPa",
+      "y_mpa": 62,
+      "conditions": {
+        "jacket_material": "4%-6% chrome"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 38,
+        "printed_page": 40,
+        "section": null,
+        "page_text": "source-pages/page-038.md",
+        "page_image": "assets/pages/page-038.jpg"
+      },
+      "is_fluid_pressure_rating": false
+    },
+    {
+      "thickness_mm": null,
+      "gasket_factor_m": 3.75,
+      "minimum_seating_stress_y": 62,
+      "y_unit": "MPa",
+      "y_mpa": 62,
+      "conditions": {
+        "jacket_material": "Stainless and nickel-base alloys"
+      },
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 38,
+        "printed_page": 40,
+        "section": null,
+        "page_text": "source-pages/page-038.md",
+        "page_image": "assets/pages/page-038.jpg"
+      },
+      "is_fluid_pressure_rating": false
+    }
+  ],
+  "variants": [
+    {
+      "variant_key": "jacket_metal",
+      "options_as_printed": [
+        "Soft iron",
+        "Low carbon steel",
+        "Copper",
+        "Aluminium",
+        "SUS304",
+        "SUS304L",
+        "SUS316",
+        "SUS316L",
+        "SUS321",
+        "SUS410S",
+        "Monel",
+        "Brass",
+        "Lead",
+        "Nickel",
+        "Titanium"
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 39,
+        "printed_page": 41,
+        "section": "Ordering",
+        "page_text": "source-pages/page-039.md",
+        "page_image": "assets/pages/page-039.jpg"
+      }
+    }
+  ],
+  "dimensions": {
+    "options": [],
+    "source_refs": []
+  },
+  "chemical_compatibility": {
+    "matrix_file": null,
+    "rating_column": null,
+    "scope": "not_assigned",
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "notes": []
+  },
+  "standards_claims": [],
+  "application_guidance": [],
+  "notes": [
+    "PTFE filler code explicitly listed in cross-section table; no complete-gasket numeric rating assigned from another filler.",
+    "Identity is listed in PDF38; numeric data, where present, comes from broader filler/facing family descriptions on PDF30/31 and has not been qualified for this exact jacket construction. Technical confirmation required."
+  ],
+  "source_pages_pdf": [
+    30,
+    38,
+    39
+  ],
+  "source_refs": [
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 30,
+      "printed_page": 32,
+      "section": null,
+      "page_text": "source-pages/page-030.md",
+      "page_image": "assets/pages/page-030.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 38,
+      "printed_page": 40,
+      "section": null,
+      "page_text": "source-pages/page-038.md",
+      "page_image": "assets/pages/page-038.jpg"
+    },
+    {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 39,
+      "printed_page": 41,
+      "section": null,
+      "page_text": "source-pages/page-039.md",
+      "page_image": "assets/pages/page-039.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "jeil-p038-t01",
+    "jeil-p038-t02",
+    "jeil-p038-t03",
+    "jeil-p039-t01",
+    "jeil-p039-t02",
+    "jeil-p039-t03",
+    "jeil-p039-t04",
+    "jeil-p039-t05",
+    "jeil-p039-t06",
+    "jeil-p039-t07"
+  ],
+  "source_page_images": [
+    "assets/pages/page-030.jpg",
+    "assets/pages/page-038.jpg",
+    "assets/pages/page-039.jpg"
+  ],
+  "product_images": [
+    {
+      "id": "jeil-image-029",
+      "file": "assets/products/jeil-p030-029.jpg",
+      "product_keys": [
+        "3840-NA",
+        "3840-SF",
+        "3840-CE",
+        "3841-NA",
+        "3841-SF",
+        "3841-TF",
+        "3841-CE",
+        "3860-NA",
+        "3860-SF",
+        "3860-CE",
+        "3842-NA",
+        "3842-SF",
+        "3842-TF",
+        "3842-CE",
+        "3843-NA",
+        "3843-SF",
+        "3843-TF",
+        "3843-CE",
+        "3840-NA(SF)",
+        "3840-SF(SF)",
+        "3840-CE(SF)",
+        "3841-NA(SF)",
+        "3841-SF(SF)",
+        "3841-TF(SF)",
+        "3841-CE(SF)"
+      ],
+      "kind": "product_photo",
+      "scope": "family_representation",
+      "label": null,
+      "bbox_page_fraction": [
+        0.1,
+        0.64,
+        0.91,
+        0.895
+      ],
+      "source_ref": {
+        "source_id": "jeil-jes-seal-supplied",
+        "pdf_page": 30,
+        "printed_page": 32,
+        "section": null,
+        "page_text": "source-pages/page-030.md",
+        "page_image": "assets/pages/page-030.jpg"
+      },
+      "visually_mapped": true,
+      "extraction_method": "composed_page_crop",
+      "pdf_xobject_name": null
+    }
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "jeil-jes-seal-supplied",
+      "pdf_page": 30,
+      "printed_page": 32,
+      "section": null,
+      "page_text": "source-pages/page-030.md",
+      "page_image": "assets/pages/page-030.jpg"
+    },
+    "fields": {
+      "composition": [
+        {
+          "source_id": "jeil-jes-seal-supplied",
+          "pdf_page": 30,
+          "printed_page": 32,
+          "section": "Description / heading",
+          "page_text": "source-pages/page-030.md",
+          "page_image": "assets/pages/page-030.jpg"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en",
+      "color",
+      "unconditional_temperature_limit",
+      "unconditional_pressure_limit"
+    ]
+  },
+  "engineering_review_required": true,
+  "known_issue_indices": [
+    10
+  ]
+}

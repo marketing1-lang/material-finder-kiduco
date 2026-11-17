@@ -1,0 +1,155 @@
+{
+  "id": "valqua-6540hp",
+  "brand": "VALQUA",
+  "manufacturer_as_printed": "NIPPON VALQUA INDUSTRIES",
+  "model_code": "6540HP",
+  "variant_key": null,
+  "is_series": false,
+  "catalogue_code_raw": "6540HP",
+  "name_en": "Kammprofile Gasket (For piping)",
+  "title": "VALQUA 6540HP",
+  "aliases": [
+    "6540HP",
+    "Kammprofile Gasket (For piping)"
+  ],
+  "category": "metallic_gasket",
+  "family": "Metallic Serrated / Flat",
+  "product_type": "metallic_flat_or_serrated_gasket",
+  "import_scope": "separate_product_type",
+  "composition": "SUS304 or SUS316L with VALQUAFOIL facing",
+  "features_en": null,
+  "applications_en": null,
+  "color": null,
+  "chemical_compatibility": {
+    "suitable_fluids_text": null,
+    "unsuitable_fluids_text": null,
+    "rating_system": null,
+    "notes": []
+  },
+  "limits": {
+    "temperature_min_c": -240,
+    "temperature_max_c": 400,
+    "temperature_continuous_c": null,
+    "pressure_max_mpa": null,
+    "pressure_max_bar": null,
+    "pressure_reference": "not_stated",
+    "basis": "temperature_and_flange_rating_only",
+    "simultaneous_tp_verified": false,
+    "pressure_by_fluid": [],
+    "conditional_limits": [],
+    "source_refs": [
+      {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 38,
+        "printed_page": 35,
+        "table_id": null,
+        "section": null,
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg"
+      }
+    ]
+  },
+  "dimensions": {
+    "options": [
+      {
+        "flange_ratings": [
+          "JIS 10K",
+          "JPI Class 150",
+          "JPI Class 300"
+        ],
+        "maximum_nominal_size_jis": "600A",
+        "maximum_nominal_size_jpi": "24 inch"
+      }
+    ],
+    "source_refs": [
+      {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 38,
+        "printed_page": 35,
+        "table_id": null,
+        "section": null,
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg"
+      }
+    ]
+  },
+  "properties": [],
+  "design_criteria": [],
+  "variants": [],
+  "certifications": [],
+  "claims": [],
+  "notes": [],
+  "quality": {
+    "identity_status": "confirmed_in_supplied_catalogue",
+    "current_status_verified": false,
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "features_en",
+      "applications_en"
+    ],
+    "pt_status": "not_identified",
+    "requires_engineering_review": true
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 51,
+      "printed_page": 48,
+      "table_id": "pdf-51-table-01",
+      "section": null,
+      "page_text": "source-pages/page-51.md",
+      "page_image": "assets/pages/page-51.jpg",
+      "row_1_based": 45,
+      "side": "left"
+    },
+    "fields": {
+      "composition": {
+        "source_id": "valqua-zy03-2016-01",
+        "pdf_page": 38,
+        "printed_page": 35,
+        "table_id": null,
+        "section": null,
+        "page_text": "source-pages/page-38.md",
+        "page_image": "assets/pages/page-38.jpg"
+      }
+    }
+  },
+  "source_pages_printed": [
+    35
+  ],
+  "source_pages_pdf": [
+    38
+  ],
+  "source_refs": [
+    {
+      "source_id": "valqua-zy03-2016-01",
+      "pdf_page": 38,
+      "printed_page": 35,
+      "table_id": null,
+      "section": null,
+      "page_text": "source-pages/page-38.md",
+      "page_image": "assets/pages/page-38.jpg"
+    }
+  ],
+  "source_table_ids": [
+    "pdf-38-table-01",
+    "pdf-38-table-02",
+    "pdf-38-table-03",
+    "pdf-38-table-04",
+    "pdf-38-table-05",
+    "pdf-38-table-06"
+  ],
+  "product_images": [],
+  "source_page_images": [
+    "assets/pages/page-38.jpg"
+  ],
+  "pt_envelope": {
+    "status": "not_identified",
+    "points": [],
+    "source_refs": []
+  },
+  "source_raster_image_ids": [
+    "pdf-38-image-01",
+    "pdf-38-image-02"
+  ]
+}

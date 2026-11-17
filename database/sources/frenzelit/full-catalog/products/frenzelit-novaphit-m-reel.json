@@ -1,0 +1,616 @@
+{
+  "id": "frenzelit-novaphit-m-reel",
+  "brand": "FRENZELIT",
+  "title": "novaphit M REEL",
+  "style": "novaphit M REEL",
+  "family": "novaphit",
+  "product_type": "gasket_facing_or_filler_reel",
+  "composition": "Lá graphite giãn nở dạng cuộn, làm lớp mềm cho gioăng bán kim loại hoặc chất điền gioăng xoắn.",
+  "source_url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit",
+  "sources": [
+    {
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit",
+      "title": "Frenzelit novaphit",
+      "pdf_page": null,
+      "revision": null,
+      "local_file": "source/web/novaphit.html"
+    },
+    {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novaphit® M REEL",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2025-03-31",
+        "number": "03060",
+        "version": 4
+      },
+      "sha256": "a9f3f48eb0be825c1c7802ebfc4aec8314e3dd3edcb597c3553a0701f827f773",
+      "source_id": "novaphit-m-reel-tdb-tds-de-en",
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "pdf_file": "source/pdf/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "page_text": "source-pages/novaphit-m-reel-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novaphit-m-reel-tdb-tds-de-en-p001.jpg"
+    },
+    {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/Brochure_novaphit_en.pdf",
+      "title": "Brochure novaphit®",
+      "pdf_page": 1,
+      "revision": null,
+      "sha256": "054dcf5492796f4035f79958668d34b76c6a64df7212e8717f2b542a9fd24cf9",
+      "source_id": "brochure-novaphit-en",
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/Brochure_novaphit_en.pdf",
+      "pdf_file": "source/pdf/Brochure_novaphit_en.pdf",
+      "page_text": "source-pages/brochure-novaphit-en-p001.md",
+      "page_image": "assets/pages/brochure-novaphit-en-p001.jpg"
+    }
+  ],
+  "documents": [
+    {
+      "title": "Technical Data Sheet novaphit® M REEL",
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "status": "public_link_on_manufacturer_variant_page",
+      "certificate_validity_verified": false,
+      "local_file": "source/pdf/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "downloaded_in_package": true
+    }
+  ],
+  "tds_revision": {
+    "valid_from": "2025-03-31",
+    "number": "03060",
+    "version": 4
+  },
+  "novadisc_grade_id": null,
+  "limits": {
+    "temperature_min_c": -270,
+    "temperature_max_c": 550,
+    "pressure_max_bar": null,
+    "temperature_continuous_c": null,
+    "temperature_steam_c": null,
+    "pressure_max_mpa": null,
+    "simultaneous_tp_verified": false,
+    "basis": "reference_bounds_from_archived_sources_not_a_joint_operating_envelope",
+    "conditional_limits": [
+      {
+        "minimum_c": -270,
+        "maximum_c": 550,
+        "kind": "family_application_range",
+        "scope": "Family claim on live manufacturer page; actual medium, oxidation, thickness and flange conditions required.",
+        "source": {
+          "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit",
+          "title": "Frenzelit novaphit",
+          "pdf_page": null,
+          "revision": null
+        }
+      }
+    ]
+  },
+  "application_bounds": [
+    {
+      "minimum_c": -270,
+      "maximum_c": 550,
+      "kind": "family_application_range",
+      "scope": "Family claim on live manufacturer page; actual medium, oxidation, thickness and flange conditions required.",
+      "source": {
+        "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit",
+        "title": "Frenzelit novaphit",
+        "pdf_page": null,
+        "revision": null
+      }
+    }
+  ],
+  "dimensions": {
+    "thicknesses_mm": [
+      0.5
+    ],
+    "thickness_range_mm": null,
+    "sheet_sizes_mm": [],
+    "conditions": [
+      "Khổ băng cắt khác theo yêu cầu; chiều dài cuộn nguyên và cuộn đã cắt được ghi riêng."
+    ],
+    "raw": "/ Product data:\nFormate / dimensions\nungeschnitten / uncut\nRollenbreite / width of roll [mm] 1000\nRollenlänge / length of roll [m] 600\ngeschnitten / cut\nvom Kunden definiert z. B. / defined by customer e. g.\nRollenbreite / width of reel [mm] 5,6 / 6,0 / 6,5 / 7,0 / 7,2 / 8,0*\nRollenlänge /length of reel [m] 100\nDicke / thickness [mm] 0,50\n*andere Breiten auf Anfrage / other widths on request",
+    "roll_width_mm": 1000,
+    "roll_length_m": 600,
+    "slit_reel_length_m": 100,
+    "slit_reel_widths_mm": [
+      5.6,
+      6,
+      6.5,
+      7,
+      7.2,
+      8
+    ]
+  },
+  "properties": [
+    {
+      "name": "graphite_purity",
+      "label_as_extracted": "Reinheitsgrad Graphit / graphite purity DIN 51903 ",
+      "value": 99.0,
+      "unit": "%",
+      "value_as_printed": "> 99",
+      "qualifier": "greater_than_as_printed",
+      "test_method_as_printed": "DIN 51903",
+      "conditions": {
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novaphit-m-reel-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-m-reel-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-m-reel-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "density",
+      "label_as_extracted": "Dichte / density DIN 28090-2 ",
+      "value": null,
+      "unit": "g/cm³",
+      "value_as_printed": "0,7 / 1,0",
+      "qualifier": "alternatives_or_unresolved_as_printed",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novaphit-m-reel-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-m-reel-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-m-reel-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "residual_stress",
+      "label_as_extracted": "Druckstandfestigkeit / residual stress 300 °C DIN 52913 ",
+      "value": 45.0,
+      "unit": "N/mm²",
+      "value_as_printed": "≥ 45",
+      "qualifier": "greater_than_or_equal_as_printed",
+      "test_method_as_printed": "DIN 52913",
+      "conditions": {
+        "test_temperature_c": 300.0,
+        "is_operating_fluid_pressure": false,
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novaphit-m-reel-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-m-reel-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-m-reel-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "compressibility",
+      "label_as_extracted": "Zusammendrückung / compressibility ",
+      "value": 45.0,
+      "unit": "%",
+      "value_as_printed": "45",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novaphit-m-reel-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-m-reel-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-m-reel-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "recovery",
+      "label_as_extracted": "Rückfederung / recovery ",
+      "value": 10.0,
+      "unit": "%",
+      "value_as_printed": "10",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "ASTM F 36 J",
+      "conditions": {
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novaphit-m-reel-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-m-reel-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-m-reel-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "specific_leakage_rate",
+      "label_as_extracted": "Spezifische Leckagerate / specific leakage rate DIN 3535-6 ",
+      "value": 0.03,
+      "unit": "mg/m/s",
+      "value_as_printed": "0,03",
+      "qualifier": "typical_value",
+      "test_method_as_printed": "DIN 3535-6",
+      "conditions": {
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novaphit-m-reel-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-m-reel-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-m-reel-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "oxidation_value",
+      "label_as_extracted": "Oxidationswert / oxidation value 670 °C DIN 28090-2 ",
+      "value": 4.0,
+      "unit": "%/h",
+      "value_as_printed": "≤ 4",
+      "qualifier": "less_than_or_equal_as_printed",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "test_temperature_c": 670.0,
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novaphit-m-reel-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-m-reel-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-m-reel-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "total_chloride_content",
+      "label_as_extracted": "Chloridgehalt gesamt / total chloride content DIN 28090-2 ",
+      "value": 50.0,
+      "unit": "ppm",
+      "value_as_printed": "≤ 50",
+      "qualifier": "less_than_or_equal_as_printed",
+      "test_method_as_printed": "DIN 28090-2",
+      "conditions": {
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novaphit-m-reel-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-m-reel-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-m-reel-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "leachable_chloride_content",
+      "label_as_extracted": "Chloridgehalt löslich / leachable chloride content PV01605 ",
+      "value": 20.0,
+      "unit": "ppm",
+      "value_as_printed": "≤ 20",
+      "qualifier": "less_than_or_equal_as_printed",
+      "test_method_as_printed": "PV01605",
+      "conditions": {
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novaphit-m-reel-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-m-reel-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-m-reel-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    },
+    {
+      "name": "total_fluoride_content",
+      "label_as_extracted": "Fluoridgehalt gesamt / total fluoride content DIN 51723 ",
+      "value": 50.0,
+      "unit": "ppm",
+      "value_as_printed": "≤ 50",
+      "qualifier": "less_than_or_equal_as_printed",
+      "test_method_as_printed": "DIN 51723",
+      "conditions": {
+        "sample_thickness_mm": 0.5
+      },
+      "source_ref": {
+        "source_id": "novaphit-m-reel-tdb-tds-de-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+        "pdf_file": "source/pdf/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+        "page_text": "source-pages/novaphit-m-reel-tdb-tds-de-en-p001.md",
+        "page_image": "assets/pages/novaphit-m-reel-tdb-tds-de-en-p001.jpg"
+      },
+      "extraction_method": "tds_text_row_parsing_with_header_count_check",
+      "column_mapping_status": "matched_to_thickness_header"
+    }
+  ],
+  "physical_properties_raw": "Dicke / thickness [mm] 0,50\nReinheitsgrad Graphit / graphite purity DIN 51903 [%] > 99\nDichte / density DIN 28090-2 [g/cm³] 0,7 / 1,0\nDruckstandfestigkeit / residual stress 300 °C DIN 52913 [N/mm²] ≥ 45\nZusammendrückung / compressibility [%] 45\nASTM F 36 J\nRückfederung / recovery [%] 10\nSpezifische Leckagerate / specific leakage rate DIN 3535-6 [mg/m/s] 0,03\nOxidationswert / oxidation value 670 °C DIN 28090-2 [%/h] ≤ 4\nChloridgehalt gesamt / total chloride content DIN 28090-2 [ppm] ≤ 50\nChloridgehalt löslich / leachable chloride content PV01605 [ppm] ≤ 20\nFluoridgehalt gesamt / total fluoride content DIN 51723 [ppm] ≤ 50",
+  "certification_labels": [],
+  "parameter_provenance": {
+    "composition": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novaphit® M REEL",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2025-03-31",
+        "number": "03060",
+        "version": 4
+      },
+      "sha256": "a9f3f48eb0be825c1c7802ebfc4aec8314e3dd3edcb597c3553a0701f827f773"
+    },
+    "dimensions": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novaphit® M REEL",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2025-03-31",
+        "number": "03060",
+        "version": 4
+      },
+      "sha256": "a9f3f48eb0be825c1c7802ebfc4aec8314e3dd3edcb597c3553a0701f827f773"
+    },
+    "properties": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novaphit® M REEL",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2025-03-31",
+        "number": "03060",
+        "version": 4
+      },
+      "sha256": "a9f3f48eb0be825c1c7802ebfc4aec8314e3dd3edcb597c3553a0701f827f773"
+    },
+    "certification_labels": {
+      "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "title": "Technical Data Sheet novaphit® M REEL",
+      "pdf_page": 1,
+      "revision": {
+        "valid_from": "2025-03-31",
+        "number": "03060",
+        "version": 4
+      },
+      "sha256": "a9f3f48eb0be825c1c7802ebfc4aec8314e3dd3edcb597c3553a0701f827f773"
+    },
+    "limits.temperature_min_c": {
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit",
+      "title": "Frenzelit novaphit",
+      "pdf_page": null,
+      "revision": null
+    },
+    "limits.temperature_max_c": {
+      "url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit",
+      "title": "Frenzelit novaphit",
+      "pdf_page": null,
+      "revision": null
+    }
+  },
+  "notes": [
+    "Thông số vật lý là giá trị điển hình của mẫu theo TDS, không phải giới hạn áp suất trong đường ống.",
+    "Chưa nội suy hoặc số hóa biểu đồ áp suất–nhiệt độ từ brochure; cần dữ liệu ứng dụng tương ứng hoặc novaDISC.",
+    "Khoảng nhiệt độ chung của họ novaphit trên trang hãng; brochure SSTC/MST ghi -200 đến 550 °C. Phạm vi môi chất/điều kiện cụ thể phải đối chiếu riêng."
+  ],
+  "variants": [],
+  "source_conflicts": [],
+  "native_grade_aliases": [],
+  "pt_charts": [],
+  "brand_display": "Frenzelit",
+  "manufacturer": "Frenzelit GmbH",
+  "model_code": "novaphit M REEL",
+  "model_key": "novaphit m reel",
+  "legacy_id": "f-novaphit-m-reel",
+  "aliases": [
+    "novaphit M REEL",
+    "Frenzelit novaphit M REEL"
+  ],
+  "import_scope": "facing_or_filler_material",
+  "identity_basis": "individual_manufacturer_tds_in_archived_research",
+  "current_status_verified": false,
+  "engineering_review_required": true,
+  "product_images": [
+    {
+      "id": "frenzelit-image-012",
+      "file": "assets/products/frenzelit-012.jpg",
+      "product_ids": [
+        "frenzelit-novaphit-vs",
+        "frenzelit-novaphit-m",
+        "frenzelit-novaphit-m-reel"
+      ],
+      "scope": "novaphit_family_group_not_individual_VS_M_or_REEL",
+      "kind": "product_photo",
+      "source_ref": {
+        "source_id": "brochure-novaphit-en",
+        "pdf_page": 1,
+        "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/Brochure_novaphit_en.pdf",
+        "pdf_file": "source/pdf/Brochure_novaphit_en.pdf",
+        "page_text": "source-pages/brochure-novaphit-en-p001.md",
+        "page_image": "assets/pages/brochure-novaphit-en-p001.jpg"
+      },
+      "bbox_page_fraction": [
+        0.0,
+        0.6,
+        0.97,
+        0.94
+      ],
+      "extraction_method": "composed_page_crop",
+      "visually_mapped": true
+    }
+  ],
+  "raw_properties": [
+    {
+      "raw": "Dicke / thickness [mm] 0,50",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Reinheitsgrad Graphit / graphite purity DIN 51903 [%] > 99",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Dichte / density DIN 28090-2 [g/cm³] 0,7 / 1,0",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Druckstandfestigkeit / residual stress 300 °C DIN 52913 [N/mm²] ≥ 45",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Zusammendrückung / compressibility [%] 45",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "ASTM F 36 J",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Rückfederung / recovery [%] 10",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Spezifische Leckagerate / specific leakage rate DIN 3535-6 [mg/m/s] 0,03",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Oxidationswert / oxidation value 670 °C DIN 28090-2 [%/h] ≤ 4",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Chloridgehalt gesamt / total chloride content DIN 28090-2 [ppm] ≤ 50",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Chloridgehalt löslich / leachable chloride content PV01605 [ppm] ≤ 20",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    },
+    {
+      "raw": "Fluoridgehalt gesamt / total fluoride content DIN 51723 [ppm] ≤ 50",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "basis": "Typical values for sample thickness columns in TDS; not operational pressure/temperature limits."
+    }
+  ],
+  "quality": {
+    "automatic_acceptance_enabled": false,
+    "missing_fields": [
+      "native_novadisc_grade_mapping",
+      "universal_pressure_limit_not_published_or_not_normalized"
+    ]
+  },
+  "provenance": {
+    "identity": {
+      "source_id": "novaphit-m-reel-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "pdf_file": "source/pdf/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "page_text": "source-pages/novaphit-m-reel-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novaphit-m-reel-tdb-tds-de-en-p001.jpg"
+    },
+    "composition": {
+      "source_id": "novaphit-m-reel-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "pdf_file": "source/pdf/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "page_text": "source-pages/novaphit-m-reel-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novaphit-m-reel-tdb-tds-de-en-p001.jpg"
+    }
+  },
+  "tds_file": "source/pdf/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+  "tds_source_ref": {
+    "source_id": "novaphit-m-reel-tdb-tds-de-en",
+    "pdf_page": 1,
+    "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+    "pdf_file": "source/pdf/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+    "page_text": "source-pages/novaphit-m-reel-tdb-tds-de-en-p001.md",
+    "page_image": "assets/pages/novaphit-m-reel-tdb-tds-de-en-p001.jpg"
+  },
+  "source_refs": [
+    {
+      "source_url": "https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit",
+      "pdf_page": null,
+      "status": "archived_web_page_or_linked_document_not_downloaded"
+    },
+    {
+      "source_id": "novaphit-m-reel-tdb-tds-de-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/m_reel/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "pdf_file": "source/pdf/novaphit_M_REEL_TDB-TDS_de-en.pdf",
+      "page_text": "source-pages/novaphit-m-reel-tdb-tds-de-en-p001.md",
+      "page_image": "assets/pages/novaphit-m-reel-tdb-tds-de-en-p001.jpg"
+    },
+    {
+      "source_id": "brochure-novaphit-en",
+      "pdf_page": 1,
+      "source_url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/Brochure_novaphit_en.pdf",
+      "pdf_file": "source/pdf/Brochure_novaphit_en.pdf",
+      "page_text": "source-pages/brochure-novaphit-en-p001.md",
+      "page_image": "assets/pages/brochure-novaphit-en-p001.jpg"
+    }
+  ],
+  "standards_claims": [],
+  "color_as_printed": "graphitgrau / graphite grey",
+  "composition_source_text": "Graphitfolie aus expandiertem Graphit. Besonders geeignet z. B. als Weichstoffauflage für Semi-Metalldichtungen und\nFüllmaterial für Spiraldichtungen.\nGraphite foil made of expanded graphite. Especially suitable e. g. as soft layer for semi-metallic gaskets and filler for spiral wound\ngaskets.",
+  "tds_sample_thicknesses_mm": [
+    0.5
+  ],
+  "pt_envelope": {
+    "status": "no_native_grade_mapping",
+    "native_grade_id": null,
+    "profile_ids": [],
+    "profiles_file": "pt-curves.json",
+    "media_file": "chemical-compatibility.json",
+    "brochure_charts": [],
+    "single_universal_curve": null,
+    "notes": [
+      "Native numeric points are separate from brochure chart images. No pixel-based digitization is claimed."
+    ]
+  },
+  "chemical_compatibility": {
+    "matrix_file": "chemical-compatibility.json",
+    "rating_system": "native_medium_specific_pt_profiles_not_ABC",
+    "native_grade_id": null,
+    "notes": [
+      "No profile for an unreturned grade/medium is not a fabricated chemical incompatibility rating."
+    ]
+  }
+}

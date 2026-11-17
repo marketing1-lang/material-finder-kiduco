@@ -1,0 +1,10 @@
+{
+  "role": "source_reference_only",
+  "sheet_only": true,
+  "source_collected_on": "2026-10-15",
+  "notes": [
+    "Only stock sheets in products array are importable; do not discover/add products from source brochures or raw responses.",
+    "Source documents are unchanged and can mention finished gaskets, facings or reel forms. Do not import those.",
+    "Stock sheet dimensions retained as evidence; do not restore Size input or dimensional tables in the UI."
+  ]
+}
