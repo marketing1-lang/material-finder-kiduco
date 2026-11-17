@@ -3809,6 +3809,8 @@ dialog::backdrop {
 .gland-filter-grid { display: grid; grid-template-columns: minmax(0,1fr); gap: 12px; }
 .gland-field { display: grid; gap: 6px; min-width: 0; }
 .gland-field > span { font-size: 12px; font-weight: 600; color: var(--text-primary); }
+.gland-filter-divider { grid-column: 1 / -1; margin: 8px 0 0; padding-top: 12px; border-top: 1px solid var(--border, #e8eaed); font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--text-secondary); }
+.gland-photo-empty { display: block; width: 100%; height: 100%; }
 .gland-reset {
   justify-self: start;
   border: 0;

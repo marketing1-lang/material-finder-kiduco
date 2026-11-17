@@ -98,15 +98,16 @@ function create({data,filters,results,announce}){
       <summary><span><strong>Bộ lọc kỹ thuật</strong><small>Lọc theo đúng chế độ thiết bị và giới hạn đã xác minh</small></span><span class="gland-filter-chevron" aria-hidden="true"></span></summary>
       <div class="gland-filter-body">
         <form id="glandFilterForm" class="gland-filter-grid" autocomplete="off">
-          ${select('glandBrand','Hãng sản xuất',brands,state.brand,`Tất cả hãng (${data.products.length})`)}
           ${select('glandEquipment','Loại thiết bị',[{value:'valve',label:'Van / ứng dụng tĩnh'},{value:'pump',label:'Bơm quay'},{value:'reciprocating',label:'Thiết bị tịnh tiến'},{value:'rotating',label:'Máy quay khác'}],state.equipment,'Chọn để lọc áp suất')}
           ${select('glandMedium','Môi chất',media,state.medium,'Tất cả môi chất')}
-          ${select('glandApplication','Ứng dụng',applications,state.application,'Tất cả ứng dụng')}
           ${input('glandTemperature','Nhiệt độ làm việc (°C)','number',state.temperature,'Ví dụ: 150')}
           ${input('glandPressure','Áp suất yêu cầu (bar)','number',state.pressure,state.equipment?'Ví dụ: 25':'Chọn loại thiết bị trước',state.equipment?'':'disabled')}
           ${input('glandSpeed','Tốc độ trục (m/s)','number',state.speed,canUseSpeed?'Ví dụ: 10':'Không áp dụng khi chưa chọn thiết bị',canUseSpeed?'':'disabled')}
           ${input('glandPh','Độ pH môi chất','number',state.ph,'0–14','min="0" max="14" step="0.5"')}
           ${select('glandCrossSection','Tiết diện dây',crossSections,state.cross_section,'Tất cả cỡ đã công bố')}
+          ${select('glandApplication','Ứng dụng',applications,state.application,'Tất cả ứng dụng')}
+          <p class="gland-filter-divider">Hãng và tồn kho</p>
+          ${select('glandBrand','Hãng sản xuất',brands,state.brand,`Tất cả hãng (${data.products.length})`)}
           ${select('glandStock','Tình trạng tồn kho',[{value:'Chưa xác nhận tồn kho',label:'Chưa xác nhận tồn kho'}],state.stock,'Tất cả tình trạng')}
         </form>
         <button type="button" class="gland-reset" data-gland-reset>Đặt lại bộ lọc</button>
@@ -114,15 +115,9 @@ function create({data,filters,results,announce}){
     </details>`;
   }
 
-  const ACCENT={KLINGER:'#1261d6',Chesterton:'#c2410c',TEADIT:'#0f766e',VALQUA:'#0e7490'};
-  const modelOf=product=>String(product.style||product.name).split(' — ')[0];
-  // Mã chưa có ảnh trên web hãng (hoặc ảnh không tải được): vẽ vòng dây tết bện theo màu hãng kèm mã.
-  function visual(product,fallback){
-    const accent=ACCENT[product.brand]||'#475569';const id=`gp-${esc(product.id)}`;
-    return `<div class="shaft-coupling-visual spiral-wound-visual" aria-hidden="true"${fallback?' data-photo-fallback="true"':''}><svg viewBox="0 0 320 220"><defs><pattern id="${id}" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="${accent}"/><rect width="5" height="12" fill="#ffffff" fill-opacity=".35"/></pattern></defs><ellipse cx="160" cy="110" rx="112" ry="72" fill="none" stroke="url(#${id})" stroke-width="34"/><ellipse cx="160" cy="110" rx="129" ry="89" fill="none" stroke="#1f2937" stroke-width="3"/><ellipse cx="160" cy="110" rx="95" ry="55" fill="none" stroke="#1f2937" stroke-width="3"/><text x="160" y="118" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">${esc(modelOf(product))}</text></svg></div>`;
-  }
-  // Ảnh thực tế: link thẳng tới ảnh trên web hãng (database: images[0]); lỗi tải thì quay về hình minh họa.
-  const photo=product=>product.image_url?`<img class="gland-photo" src="${esc(product.image_url)}" alt="Ảnh ${esc(product.name)} từ web hãng" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-gland-photo="${esc(product.id)}">`:visual(product);
+  // Ảnh thực tế của hãng (database: images[0]). Mã chưa có ảnh, hoặc ảnh không tải được: để trống, không vẽ thay.
+  const emptyPhoto=failed=>`<span class="gland-photo-empty" aria-hidden="true"${failed?' data-photo-failed="true"':''}></span>`;
+  const photo=product=>product.image_url?`<img class="gland-photo" src="${esc(product.image_url)}" alt="Ảnh ${esc(product.name)} từ tài liệu hãng" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-gland-photo="${esc(product.id)}">`:emptyPhoto(false);
   const limit=(label,value)=>`<span class="limit-row"><span class="limit-lbl">${esc(label)}:</span><strong>${esc(value)}</strong></span>`;
   function renderCard(product){
     const reviewed=product.status==='reviewed'||product.status==='published';
@@ -193,7 +188,7 @@ function create({data,filters,results,announce}){
 
   function initialize(){
     if(initialized)return;initialized=true;
-    results.addEventListener?.('error',event=>{const img=event.target;if(!img?.matches?.('img.gland-photo'))return;const product=data.products.find(item=>item.id===img.dataset.glandPhoto);if(product)img.outerHTML=visual(product,true);},true);
+    results.addEventListener?.('error',event=>{const img=event.target;if(!img?.matches?.('img.gland-photo'))return;img.outerHTML=emptyPhoto(true);},true);
     results.addEventListener?.('input',event=>{if(event.target.id==='glandSearch')updateFromControl(event.target);});
     filters.addEventListener?.('change',event=>updateFromControl(event.target));
     filters.addEventListener?.('click',event=>{if(event.target.closest?.('[data-gland-reset]'))reset();});

@@ -22,6 +22,11 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
 
+### 2026-11-17 · Claude (dây tết chèn: bỏ hình vẽ, sắp lại tiêu chí)
+- Theo yêu cầu chủ dự án: mã chưa có ảnh (hiện là K54G) hoặc ảnh lỗi tải → ô ảnh để trống (`.gland-photo-empty`), không vẽ minh họa nữa. Đã xóa hàm vẽ SVG khỏi `app/gland-packing-finder.js`.
+- Cột "Tiêu chí xác định": tiêu chí kỹ thuật lên trước (Loại thiết bị → Môi chất → Nhiệt độ → Áp suất → Tốc độ → pH → Tiết diện → Ứng dụng), sau dòng ngăn "Hãng và tồn kho" mới đến Hãng sản xuất, Tình trạng tồn kho. CSS: `.gland-filter-divider` trong `app/styles.css`.
+- K54G: không tìm thấy mã này trong tài liệu KLINGER nào; đang chờ chủ dự án cho biết nguồn gốc mã.
+
 ### 2026-11-17 · Claude (ảnh dây tết chèn từ PDF hãng)
 - Chủ dự án duyệt lấy ảnh từ PDF cho các mã chưa có ảnh trên web. Đã cắt ảnh từ: datasheet KLINGER K25, K4322, K3222 (trang 1); catalogue KLINGER 2014 trang 212 (K54S); catalogue VALQUA ZY03 trang PDF 22, ảnh có chú thích "No.6232" (đối chiếu vị trí chú thích với ảnh).
 - Ảnh lưu dạng webp ở `app/assets/gland-packing/<id>.webp` (~60 KB tổng), được `tools/build/build-standalone-html.js` nhúng base64 vào HTML (như gioăng xoắn). Database: `images[].file` + `pageUrl` (PDF gốc) + `page`. Validator bắt file phải nằm trong `app/assets/` và tồn tại.
