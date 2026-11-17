@@ -25,7 +25,7 @@ const LINES = Object.freeze([
   { global: 'NARA_SAMYANG_DATA', categoryId: 'gear-motor', baselineFrom: 'scripts',
     scripts: ['nara-samyang-data.js'], outputs: { js: 'nara-samyang-data.js' } },
   { global: 'CINCHSEAL_DATA', categoryId: 'cinchseal', baselineFrom: 'scripts',
-    scripts: ['cinchseal-data.js'], outputs: { js: 'cinchseal-data.js' } },
+    scripts: ['cinchseal-data.js'], outputs: { js: 'cinchseal-data.js', keepCodeAfterFirstLine: true } },
   { global: 'BEARING_ISOLATOR_DATA', categoryId: 'bearing-isolator', baselineFrom: 'scripts',
     scripts: ['bearing-isolator-data.js'], outputs: { js: 'bearing-isolator-data.js' } },
   { global: 'SHAFT_COUPLING_DATA', categoryId: 'shaft-coupling', baselineFrom: 'scripts',

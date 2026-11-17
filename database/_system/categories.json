@@ -54,7 +54,7 @@
     "label": "Phớt trục quay (CinchSeal)",
     "sourcePath": "phot-truc-quay-cinchseal",
     "currentAppStatus": "active",
-    "migrationStatus": "pending",
+    "migrationStatus": "complete",
     "displayWhenEmpty": true,
     "order": 5,
     "path": "catalogs/sealing/cinchseal"

@@ -4,6 +4,5 @@
   "legacyId": "cinchseal",
   "groupId": "sealing",
   "label": "Phớt trục quay (CinchSeal)",
-  "migrationStatus": "pending"
+  "migrationStatus": "complete"
 }
-

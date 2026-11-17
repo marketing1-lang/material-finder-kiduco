@@ -1,0 +1,72 @@
+{
+  "global": "CINCHSEAL_DATA",
+  "keyOrder": [
+    "schema_version",
+    "retrieved_date",
+    "brand",
+    "scope",
+    "sources",
+    "products",
+    "data_rules"
+  ],
+  "derived": [],
+  "value": {
+    "schema_version": 1,
+    "retrieved_date": "2026-10-29",
+    "brand": "CinchSeal",
+    "scope": "Mười dòng phớt trục quay được đối chiếu trực tiếp từ catalogue tổng quan và trang sản phẩm chính thức của CinchSeal. Không phải bảng tồn kho hoặc bảng kích thước đặt hàng hoàn chỉnh.",
+    "sources": [
+      {
+        "id": "general",
+        "title": "CinchSeal General Brochure – Rotary Shaft Seals",
+        "url": "https://cinchseal.com/wp-content/uploads/2023/11/2023-CinchSeal-General-Brochure-English-PDF-Version.pdf"
+      },
+      {
+        "id": "series7500",
+        "title": "7500 Series CEMA Rotary Shaft Seals",
+        "url": "https://cinchseal.com/products/7500-cema-rotary-shaft-seal/"
+      },
+      {
+        "id": "series7600",
+        "title": "7600 Series Industrial Rotary Shaft Seals",
+        "url": "https://cinchseal.com/products/7600-industrial-rotary-shaft-seal/"
+      },
+      {
+        "id": "series7800",
+        "title": "7800 Series CEMA Stainless Steel Rotary Shaft Seals",
+        "url": "https://cinchseal.com/products/7800-cema-rotary-shaft-seal/"
+      },
+      {
+        "id": "series9700",
+        "title": "9700 Series Mixer Rotary Shaft Seal",
+        "url": "https://cinchseal.com/products/9700-mixer-rotary-shaft-seal/"
+      },
+      {
+        "id": "poly",
+        "title": "Poly Split CEMA Seals",
+        "url": "https://cinchseal.com/products/poly-split-cema-seals/"
+      },
+      {
+        "id": "cartridge",
+        "title": "Screw Conveyor Drive Cartridge Seals",
+        "url": "https://cinchseal.com/products/screw-conveyor-drive-cartridge-seals/"
+      },
+      {
+        "id": "airless",
+        "title": "Airless Rotary Face Seal",
+        "url": "https://cinchseal.com/product/airless-rotary-face-seal/"
+      },
+      {
+        "id": "chopper",
+        "title": "High Speed Chopper Seal",
+        "url": "https://cinchseal.com/product/high-speed-chopper-seal/"
+      }
+    ],
+    "data_rules": [
+      "Chỉ ghi giới hạn tốc độ, nhiệt độ, cỡ trục và độ đảo khi hãng công bố.",
+      "Không suy đoán dải kích thước đặt hàng cho các dòng không có bảng kích thước trong nguồn đã nhập.",
+      "Tình trạng tồn kho để Chưa xác nhận cho đến khi có dữ liệu kho KIDUCO.",
+      "Áp suất purge cao hơn áp suất thiết bị không phải áp suất làm việc cực đại của phớt."
+    ]
+  }
+}

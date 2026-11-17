@@ -72,3 +72,8 @@ test('json-backed runtime scripts agree with their JSON files', () => {
   const ids = readJson(path.join(APP, 'materials-data.json')).products.map((product) => product.id);
   for (const id of ['k-c-4243', 'k-c-4433']) assert.ok(ids.includes(id), id);
 });
+
+test('cinchseal-data.js keeps the CinchSealFinder code', () => {
+  const sandbox = runScripts(APP, ['cinchseal-data.js']);
+  assert.equal(typeof sandbox.CinchSealFinder?.create, 'function');
+});

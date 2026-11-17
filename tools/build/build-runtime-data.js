@@ -75,6 +75,14 @@ function writeRuntime(global, { appDir = APP } = {}) {
     const ktrOnly = { ...rest, products: value.products.filter((product) => product.brand !== 'JAC') };
     write(line.outputs.js, `/* Sinh tự động từ database — không sửa tay. */\nwindow.KTR_SPIDER_DATA = ${pretty(ktrOnly)};\n`);
     write(line.outputs.jacJs, `/* Sinh tự động từ database — không sửa tay. */\n(function (root) {\n  'use strict';\n  const data = root.KTR_SPIDER_DATA;\n  if (!data || !Array.isArray(data.products)) return;\n  const jacProducts = ${pretty(jac)};\n  data.products.push(...jacProducts);\n  data.jac_products = jacProducts;\n})(typeof window !== 'undefined' ? window : globalThis);\n`);
+  } else if (line.outputs.keepCodeAfterFirstLine) {
+    // Dòng 1 là dữ liệu; phần sau là mã (vd. CinchSealFinder) — giữ nguyên.
+    const existing = fs.readFileSync(path.join(appDir, line.outputs.js), 'utf8');
+    if (!/^window\.[A-Z_]+ ?=/.test(existing) || !existing.startsWith(`window.${global}`)) {
+      throw new Error(`${line.outputs.js} does not start with window.${global}`);
+    }
+    const code = existing.slice(existing.indexOf('\n') + 1);
+    write(line.outputs.js, `window.${global}=${JSON.stringify(value)};\n${code}`);
   } else if (line.outputs.js) {
     write(line.outputs.js, `window.${global} = ${pretty(value)};\n`);
   }

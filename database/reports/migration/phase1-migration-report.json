@@ -69,6 +69,15 @@
         "KTR": "ktr",
         "Kyushu Hasec": "kyushu-hasec"
       }
+    },
+    "CINCHSEAL_DATA": {
+      "categoryId": "cinchseal",
+      "runtimeProducts": 10,
+      "migrated": 10,
+      "held": [],
+      "brands": {
+        "CinchSeal": "cinchseal"
+      }
     }
   }
 }
