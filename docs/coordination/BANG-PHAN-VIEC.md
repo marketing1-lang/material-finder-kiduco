@@ -21,12 +21,15 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
 
+### 2026-11-17 · Claude (dây tết chèn: so sánh)
+- Dây tết chèn có nút "+ So sánh" (dùng `app/product-compare.js`), bảng so sánh 11 thông số. Như bìa gasket: chi tiết mở bằng cách bấm ảnh hoặc tên sản phẩm.
+- `tools/test-gland-packing-ui.js` kiểm tra luôn luồng so sánh.
+
 ### 2026-11-17 · Claude (gioăng xoắn: tìm kiếm + so sánh)
 - Biểu tượng tìm kiếm của gioăng xoắn nay nằm trong ô (thêm class `search-icon`).
 - Viết `app/product-compare.js` (`UniversalProductCompare.attach`) — trước đó gioăng xoắn gọi công cụ này nhưng nó chưa từng tồn tại, nên nút so sánh không hiện. Dùng lại giao diện so sánh của béc phun (khay "So sánh đã chọn", bảng). Tối đa 4 sản phẩm.
 - Đã thêm `product-compare.js` vào `app/index.template` và một khối inline trong `Material-Finder.html` (trước `spiral-wound-finder.js`).
 - Test mới: `tools/test-spiral-compare-ui.js` (Chrome headless).
-- Có thể dùng cùng công cụ này để thêm so sánh cho dây tết chèn.
 
 ### 2026-11-17 · Claude (giao diện dây tết chèn)
 - Theo yêu cầu chủ dự án: giao diện tết chèn nay dùng cùng khung với bìa gasket (thanh tìm kiếm + ô "Dòng phù hợp" ở đầu, lưới thẻ `material-card`, hộp giới hạn, nút cuối thẻ). Sửa `app/gland-packing-finder.js`.

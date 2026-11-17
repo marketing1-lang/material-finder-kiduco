@@ -58,6 +58,7 @@ function create({data,filters,results,announce}){
   const sourceById=new Map(data.sources.map(source=>[source.id,source]));
   let initialized=false;
   let active=false;
+  let compareApi=null;
 
   const values=key=>[...new Set(data.products.flatMap(product=>Array.isArray(product[key])?product[key]:[product[key]]).filter(value=>value!==''&&value!=null))].sort((a,b)=>String(a).localeCompare(String(b),'vi'));
   const format=value=>new Intl.NumberFormat('vi-VN',{maximumFractionDigits:1}).format(value);
@@ -132,7 +133,7 @@ function create({data,filters,results,announce}){
         <div class="structure-tags">${tags.map(value=>`<span class="structure-tag">${esc(value)}</span>`).join('')}</div>
         <div class="garlock-limits nozzle-limits">${limit('Nhiệt độ',tempLabel(product))}${limit('Áp suất',pressureLabel(product))}${limit('Tốc độ',speedLabel(product))}${limit('Hóa chất',phLabel(product))}</div>
       </div>
-      <div class="card-actions"><button type="button" class="compare-button" data-gland-detail="${esc(product.id)}">Xem thông số & nguồn</button></div>
+      <div class="card-actions"></div>
     </article>`;
   }
 
@@ -157,6 +158,7 @@ function create({data,filters,results,announce}){
       results.querySelector('#glandResultCount').textContent=matched.length;
       results.querySelector('#glandEmpty').hidden=!!matched.length;
     }
+    compareApi?.enhance();
     announce?.(`${matched.length} / ${data.products.length} dòng dây tết chèn phù hợp.`);
   }
 
@@ -200,7 +202,7 @@ function create({data,filters,results,announce}){
     });
   }
 
-  return {catalog:data,activate(){initialize();active=true;renderFilters();render();},deactivate(){active=false;},reset,get active(){return active;}};
+  return {catalog:data,activate(){initialize();active=true;renderFilters();render();compareApi=root.UniversalProductCompare?.attach({key:'glandPacking',root:results,cards:'#glandCards',products:data.products,title:'So sánh dây tết chèn',name:product=>product.name,facts:[['Hãng',product=>product.brand],['Xuất xứ',product=>product.country],['Dòng / loại',product=>product.family],['Vật liệu & cấu trúc',product=>product.material_structure],['Nhiệt độ',tempLabel],['Áp suất theo thiết bị',pressureLabel],['Tốc độ',speedLabel],['Hóa chất',phLabel],['Tiết diện',product=>product.cross_sections_mm.length?product.cross_sections_mm.join(' · ')+' mm':'Chưa xác minh'],['Môi chất',product=>product.mediums.join(' · ')||'Chưa xác minh'],['Tình trạng tồn kho',product=>product.stock_status]],announce})||null;},deactivate(){active=false;compareApi?.close();},reset,get active(){return active;}};
 }
 
 root.GlandPackingFinder={create,matchesProduct,pressureLimit,speedLimit};

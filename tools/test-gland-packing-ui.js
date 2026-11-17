@@ -76,7 +76,18 @@ async function run() {
         const disclosureSummary = disclosure?.querySelector('summary');
         const gridCss = grid && getComputedStyle(grid);
         const cardCss = card && getComputedStyle(card);
+        const compareButtons = cards.map(c => c.querySelector('.card-actions [data-compare-id]')).filter(Boolean);
+        let compare = { buttons: compareButtons.length, dialogOpen: false, columns: 0, rows: 0 };
+        if (compareButtons.length >= 2) {
+          compareButtons[0].click(); compareButtons[1].click(); await wait(100);
+          results.querySelector('.compare-tray [data-compare-open]').click(); await wait(200);
+          const dialog = results.querySelector('dialog.comparison-dialog');
+          const table = dialog?.querySelector('table');
+          compare = { buttons: compareButtons.length, dialogOpen: !!dialog?.open, columns: table ? table.querySelectorAll('thead th').length - 1 : 0, rows: table ? table.querySelectorAll('tbody tr').length : 0 };
+          dialog?.close(); results.querySelector('.compare-tray [data-compare-clear]').click();
+        }
         return {
+          compare,
           cardCount: cards.length,
           legacyCards: results.querySelectorAll('.gland-card').length,
           gridIsMaterialGrid: !!grid?.classList.contains('material-grid'),
@@ -101,6 +112,7 @@ async function run() {
     const image = await send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: false });
     const screenshotPath = path.join(os.tmpdir(), `material-finder-gland-fixed-${label}.png`);
     fs.writeFileSync(screenshotPath, Buffer.from(image.data, 'base64'));
+    if (!evaluated.result.value) throw new Error(`evaluate failed: ${JSON.stringify(evaluated.exceptionDetails || evaluated.result)}`);
     return { ...evaluated.result.value, screenshotPath };
   }
 
@@ -112,6 +124,7 @@ async function run() {
   assert.equal(desktop.countBadge, '17');
   assert.equal(desktop.cardsWithFrame, 17, 'every card uses the shared card frame');
   assert.equal(desktop.cardsWithVisual, 17, 'every card shows an illustration');
+  assert.deepEqual(desktop.compare, { buttons: 17, dialogOpen: true, columns: 2, rows: 11 }, 'gland packing compare works like gasket sheet');
   assert.equal(desktop.searchIconPosition, 'absolute', 'search icon sits inside the box like gasket sheet');
   assert.equal(desktop.gridColumns.split(' ').length, desktop.gasketColumns, 'same column count as gasket sheet');
   assert.equal(desktop.gridDisplay, 'grid');
