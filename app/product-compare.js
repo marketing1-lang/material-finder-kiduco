@@ -3,14 +3,14 @@
 
   /*
    * So sánh sản phẩm dùng chung cho các dòng dùng khung thẻ `material-card`.
-   *   const api = UniversalProductCompare.attach({ key, root, cards, products, title, name, facts, announce });
+   *   const api = UniversalProductCompare.attach({ key, root, cards, products, title, name, brand, image, sections, note, announce });
+   *   sections/brand/image/note: xem khuôn chung app/compare-table.js (nhóm 1 luôn là "Nhận dạng").
    *   api.enhance()  — thêm nút "+ So sánh" vào `.card-actions` của mỗi thẻ (gọi lại sau mỗi lần vẽ thẻ)
    *   api.close()    — đóng hộp so sánh và ẩn khay khi rời dòng sản phẩm
    * Giao diện dùng lại lớp CSS sẵn có của béc phun: compare-button, compare-tray, comparison-dialog, comparison-table.
    */
   const MAX = 4;
   const instances = new Map();
-  const esc = (value) => String(value ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
   function cardId(card) {
     if (card.dataset.productId) return card.dataset.productId;
@@ -21,7 +21,7 @@
     return null;
   }
 
-  function attach({ key, root: host, cards, products, title, name, facts, announce }) {
+  function attach({ key, root: host, cards, products, title, name, brand, image, sections, note, facts = [], announce }) {
     instances.get(key)?.destroy();
     const byId = new Map(products.map((product) => [String(product.id), product]));
     const controller = new AbortController();
@@ -79,10 +79,12 @@
     function open() {
       const chosen = selected.map((id) => byId.get(id)).filter(Boolean);
       if (chosen.length < 2) return;
-      dialog.innerHTML = `<div class="modal-heading"><h2 id="${esc(key)}CompareTitle">${esc(title)}</h2><button type="button" class="icon-button" data-compare-close aria-label="Đóng">×</button></div>
-        <p class="detail-note">Thông số gần nhau chưa có nghĩa là thay thế trực tiếp được; cần đối chiếu tài liệu hãng và điều kiện vận hành.</p>
-        <div class="comparison-scroll"><table class="comparison-table"><thead><tr><th>Thông số</th>${chosen.map((product) => `<th>${esc(name(product))}</th>`).join('')}</tr></thead>
-        <tbody>${facts.map(([label, value]) => `<tr><th>${esc(label)}</th>${chosen.map((product) => `<td>${esc(value(product))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+      // Khuôn chung của mọi bảng so sánh: app/compare-table.js
+      dialog.innerHTML = root.CompareTable.render({
+        titleId: `${key}CompareTitle`, title, closeAttr: 'data-compare-close', note,
+        products: chosen, brand: brand || ((product) => product.brand), name, image,
+        sections: sections || [{ title: 'Thông số', rows: facts }]
+      });
       dialog.showModal();
     }
 

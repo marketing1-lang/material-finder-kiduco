@@ -18,11 +18,19 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 | Giai đoạn 1 — chuyển dữ liệu (thực hiện) | Claude | xong | `database/`, `tools/`, `app/*-data.*`, `app/app.js` (khối INVENTORY_DB) | Đã review, đã gộp vào `main` (2026-11-17) |
 | Ảnh thực tế cho dây tết chèn (link ảnh từ web hãng) | Claude | xong | `database/catalogs/sealing/gland-packing/products.json`, `tools/build-gland-packing-data.js`, `app/gland-packing-*.js`, `Material-Finder.html`, `tools/test-gland-packing*.js` | |
 | Xuất PDF bảng so sánh (mọi dòng) | Claude | xong | `app/compare-pdf.js` (mới), `app/index.template`, `Material-Finder.html`, `app/styles.css`, `tools/test-compare-pdf-ui.js` (mới) | |
-| Thống nhất khuôn bảng so sánh các dòng | Claude | đang làm | `app/compare-table.js` (mới), `app/product-compare.js`, `app/nozzle-ui.js`, `app/ktr-spider-ui-extended.js`, `app/spiral-wound-finder.js`, `app/gland-packing-finder.js`, `app/app.js` (openComparison), `app/index.template`, `Material-Finder.html`, `tools/test-compare-uniform-ui.js` (mới) | |
+| Thống nhất khuôn bảng so sánh các dòng | Claude | xong | `app/compare-table.js` (mới), `app/product-compare.js`, `app/nozzle-ui.js`, `app/ktr-spider-ui-extended.js`, `app/spiral-wound-finder.js`, `app/gland-packing-finder.js`, `app/app.js` (openComparison), `app/index.template`, `Material-Finder.html`, `tools/test-compare-uniform-ui.js` (mới) | |
 
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-17 · Claude (thống nhất khuôn bảng so sánh)
+- Khuôn chung mới `app/compare-table.js` (`window.CompareTable.render/table/NOTE`), cùng markup với bảng so sánh bìa gasket: tiêu đề "So sánh <dòng>" · ghi chú chuẩn (`CompareTable.NOTE`) + ghi chú riêng của dòng · cột đầu "Thông số" · tên cột = hãng (`.cmp-brand`) + tên sản phẩm · hàng "Ảnh sản phẩm" · nhóm đánh số `.compare-section-header`, nhóm 1 luôn "Nhận dạng" (Hãng sản xuất … Tình trạng tồn kho).
+- Đã chuyển: béc phun (`nozzle-ui.js`), đệm khớp nối (`ktr-spider-ui-extended.js`), gioăng xoắn + dây tết chèn (`product-compare.js` nhận thêm `brand/image/sections/note`; khai báo nhóm trong `spiral-wound-finder.js`, `gland-packing-finder.js`). Bìa gasket (`app.js` openComparison) giữ code riêng nhưng đổi tiêu đề "So sánh gioăng tấm", cột "Thông số", ghi chú chuẩn, nhóm 1 "Nhận dạng".
+- Trong bảng so sánh, nhãn tồn kho / phân khúc hiện như chữ thường (CSS `.comparison-table td .stock-badge`).
+- `compare-table.js` nạp trước `nozzle-ui.js` (template + khối inline trong `Material-Finder.html`).
+- Test mới `tools/test-compare-uniform-ui.js` (cổng 9337) kiểm tra 5 dòng. Đã sửa `test-spiral-compare-ui.js` / `test-gland-packing-ui.js` để đếm dòng thông số (không tính hàng ảnh / tiêu đề nhóm).
+- Chưa có bảng so sánh: CinchSeal, động cơ hộp số, khớp nối trục, chặn ổ trục.
 
 ### 2026-11-17 · Claude (xuất PDF bảng so sánh)
 - Module mới `app/compare-pdf.js` (`window.ComparePdf`): tự gắn nút "Xuất PDF" vào `.modal-heading` của mọi `dialog.comparison-dialog` khi hộp mở (MutationObserver theo thuộc tính `open`), trừ `#requestedDialog`. Không cần sửa từng dòng sản phẩm.

@@ -1776,17 +1776,18 @@
     const e=PE.esc;
     const toText=v=>Array.isArray(v)?(v.length?v.join(', '):'—'):(v||'—');
     const colCount=ps.length+1;
-    const hdr=`<tr><th>Thông tin</th>${ps.map(p=>`<th><span class="cmp-brand">${escape(p.brand)}</span>${label(p.title)}</th>`).join('')}</tr>`;
+    const hdr=`<tr><th>Thông số</th>${ps.map(p=>`<th><span class="cmp-brand">${escape(p.brand)}</span>${label(p.title)}</th>`).join('')}</tr>`;
     const secRow=title=>`<tr class="compare-section-header"><td colspan="${colCount}">${title}</td></tr>`;
     const row=(lbl,fn)=>`<tr><th>${lbl}</th>${ps.map((p,i)=>`<td>${fn(p,profs[i])}</td>`).join('')}</tr>`;
     const allProps=[...new Set(profs.flatMap(prof=>prof.physical_properties.map(pr=>pr.name)))];
     let tbody='';
     /* Image row */
     tbody+=`<tr class="compare-image-row"><th>Ảnh sản phẩm</th>${ps.map(p=>`<td>${image(p,'product_image',false)}</td>`).join('')}</tr>`;
-    tbody+=secRow('1 · Phân khúc & Xuất xứ');
+    /* Khuôn chung với các dòng khác (app/compare-table.js): nhóm 1 luôn là "Nhận dạng", bắt đầu bằng hãng. */
+    tbody+=secRow('1 · Nhận dạng');
+    tbody+=row('Hãng sản xuất',(p,prof)=>e(p.brand));
     tbody+=row('Phân khúc hãng',(p,prof)=>brandSegmentBadge(p));
     tbody+=row('Khu vực xuất xứ',(p,prof)=>e(p.brand_origin||'—'));
-    tbody+=row('Hãng sản xuất',(p,prof)=>e(p.brand));
     tbody+=row('Tình trạng tồn kho',(p,prof)=>stockBadgeHtml(p));
     tbody+=secRow('2 · Thành phần và cấu trúc');
     tbody+=row('Vật liệu nền',(p,prof)=>e(prof.composition_structure.baseMaterial));
@@ -1821,7 +1822,8 @@
     }else{tbody+=`<tr><td colspan="${colCount}" style="text-align:center;color:var(--text-secondary)">Chưa có dữ liệu chỉ tiêu kỹ thuật</td></tr>`;}
     tbody+=secRow('9 · Chứng nhận và công bố đáp ứng');
     tbody+=row('Chứng nhận',(p,prof)=>prof.certifications.length?prof.certifications.map(c=>e(c.name+(c.org?' · '+c.org:''))).join('<br>'):'Chưa ghi nhận');
-    $('compareContent').innerHTML=`<p class="detail-note">So sánh theo hồ sơ kỹ thuật tiêu chuẩn. Bảng không khẳng định tương đương hay thay thế trực tiếp.</p><div class="comparison-scroll"><table class="comparison-table"><thead>${hdr}</thead><tbody>${tbody}</tbody></table></div>`;
+    $('compareTitle').textContent='So sánh gioăng tấm';
+    $('compareContent').innerHTML=`<p class="detail-note">${e(window.CompareTable.NOTE)} Bảng không khẳng định tương đương hay thay thế trực tiếp.</p><div class="comparison-scroll"><table class="comparison-table"><thead>${hdr}</thead><tbody>${tbody}</tbody></table></div>`;
     $('compareDialog').showModal();
   }
 

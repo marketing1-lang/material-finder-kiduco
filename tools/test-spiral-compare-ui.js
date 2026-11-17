@@ -82,7 +82,7 @@ async function run() {
         trayVisible, trayText, selectedPressed,
         dialogOpen: !!dialog?.open,
         productColumns: table ? table.querySelectorAll('thead th').length - 1 : 0,
-        factRows: table ? table.querySelectorAll('tbody tr').length : 0
+        factRows: table ? table.querySelectorAll('tbody tr:not(.compare-section-header):not(.compare-image-row)').length : 0
       };
       dialog?.close();
       pick('gasket_sheet'); await wait(300);
@@ -105,7 +105,7 @@ async function run() {
   assert.equal(r.selectedPressed, 'true');
   assert.equal(r.dialogOpen, true);
   assert.equal(r.productColumns, 2);
-  assert.equal(r.factRows, 12);
+  assert.equal(r.factRows, 13, 'fact rows (Nhận dạng gains Xuất xứ)');
   assert.equal(r.trayHiddenElsewhere, true);
   assert.equal(r.trayCountAfterReturn, 1, 'no duplicate tray after switching lines');
   assert.equal(r.dialogCountAfterReturn, 1, 'no duplicate dialog after switching lines');

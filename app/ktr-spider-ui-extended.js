@@ -84,8 +84,18 @@
 
     function showComparison(){
       const products=selected.map(id=>byId.get(id)).filter(Boolean);if(!products.length)return;
-      const factRows=[['Hãng',p=>p.brand],['Dòng',p=>p.series],['Kích cỡ',p=>p.size],['Vật liệu / độ cứng',gradeLabel],['Mô-men định mức',torqueLabel],['Mô-men cực đại',p=>isNumber(p.max_torque_nm)?`${fmt(p.max_torque_nm)} Nm`:'Chưa công bố'],['Lỗ trục',boreLabel],['Kích thước D × L',dimensionLabel],['Tồn kho',stockText]];
-      results.querySelector('#ktrCompareContent').innerHTML=`<div class="modal-heading"><h2 id="ktrCompareTitle">Đối chiếu giảm chấn / đệm hoa mai đã chọn</h2><button type="button" data-ktr-close="ktrCompareDialog" class="icon-button" aria-label="Đóng">×</button></div><div class="comparison-scroll"><table class="comparison-table nozzle-comparison"><thead><tr><th>Thông số</th>${products.map(p=>`<th>${esc(productName(p))}<br>${esc(p.hardness_short||p.material)}</th>`).join('')}</tr></thead><tbody>${factRows.map(([label,value])=>`<tr><th>${esc(label)}</th>${products.map(p=>`<td>${esc(value(p))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+      // Khuôn chung của mọi bảng so sánh: app/compare-table.js
+      results.querySelector('#ktrCompareContent').innerHTML=root.CompareTable.render({
+        titleId:'ktrCompareTitle',title:'So sánh đệm khớp nối',closeAttr:'data-ktr-close="ktrCompareDialog"',
+        products,brand:p=>p.brand,name:productName,sub:p=>p.hardness_short||p.material,
+        image:p=>`<div class="ktr-spider-detail-swatch">${swatch(p)}</div>`,
+        sections:[
+          {title:'Nhận dạng',rows:[['Hãng sản xuất',p=>p.brand],['Dòng',p=>p.series],['Kích cỡ',p=>p.size],['Tình trạng tồn kho',stockText]]},
+          {title:'Vật liệu',rows:[['Vật liệu / độ cứng',gradeLabel]]},
+          {title:'Mô-men xoắn',rows:[['Mô-men định mức',torqueLabel],['Mô-men cực đại',p=>isNumber(p.max_torque_nm)?`${fmt(p.max_torque_nm)} Nm`:'Chưa công bố']]},
+          {title:'Kích thước lắp',rows:[['Lỗ trục',boreLabel],['Kích thước D × L',dimensionLabel]]}
+        ]
+      });
       results.querySelector('#ktrCompareDialog').showModal();
     }
 

@@ -300,8 +300,19 @@
     }
     function showComparison() {
       const products = selected.map(id => byId.get(id)).filter(Boolean);if (!products.length) return;
-      const facts = [['Tình trạng tồn kho', stockText], ['Kiểu tia', p => engine.PATTERNS[p.pattern]], ['Góc phun', angleText], ['Lưu lượng tại áp suất đối chiếu', p => flowText(engine.assess(p, state))], ['Kích thước bao dài × rộng', dimensionText], ['Đầu nối', connections], ['Vật liệu', materials], ['Đường kính lỗ (mm)', p => fmt(p.bore_diameter_mm)], ['Tiết diện tự do nhỏ nhất (mm)', p => fmt(p.free_passage_mm)], ['Dải áp suất tra lưu lượng (bar)', p => fmt(Math.min(...p.flow_points.map(x => x.pressure_bar))) + '–' + fmt(Math.max(...p.flow_points.map(x => x.pressure_bar)))]];
-      results.querySelector('#nozzleCompareContent').innerHTML = dialogHead('nozzleCompareTitle', 'Đối chiếu béc phun đã chọn', 'nozzleCompareDialog') + `<p class="detail-note">So sánh lưu lượng nước tại cùng áp suất. Thông số gần nhau chưa xác nhận thay thế trực tiếp; cần đối chiếu mã đặt hàng và điều kiện lắp đặt.</p><div class="comparison-scroll"><table class="comparison-table nozzle-comparison"><thead><tr><th>Thông số</th>${products.map(p => `<th>${esc(p.brand)}<br>${esc(p.code)}</th>`).join('')}</tr></thead><tbody>${facts.map(([label, value]) => `<tr><th>${esc(label)}</th>${products.map(p => `<td>${esc(value(p))}</td>`).join('')}</tr>`).join('')}<tr><th>Nguồn</th>${products.map(p => `<td>${sourceLink(p)}</td>`).join('')}</tr></tbody></table></div>`;
+      // Khuôn chung của mọi bảng so sánh: app/compare-table.js
+      results.querySelector('#nozzleCompareContent').innerHTML = root.CompareTable.render({
+        titleId: 'nozzleCompareTitle', title: 'So sánh béc phun', closeAttr: 'data-nozzle-close="nozzleCompareDialog"',
+        note: 'Lưu lượng so sánh với nước tại cùng áp suất; cần đối chiếu mã đặt hàng và điều kiện lắp đặt.',
+        products, brand: p => p.brand, name: p => p.code,
+        image: p => p.image ? `<img src="${esc(assetSrc(p.image))}" alt="Ảnh đại diện dòng ${esc(p.series)}" loading="lazy">` : '',
+        sections: [
+          { title: 'Nhận dạng', rows: [['Hãng sản xuất', p => p.brand], ['Mã sản phẩm', p => p.code], ['Dòng', p => p.series], ['Tình trạng tồn kho', stockText]] },
+          { title: 'Đặc tính phun', rows: [['Kiểu tia', p => engine.PATTERNS[p.pattern]], ['Góc phun', angleText], ['Lưu lượng tại áp suất đối chiếu', p => flowText(engine.assess(p, state))], ['Dải áp suất tra lưu lượng (bar)', p => fmt(Math.min(...p.flow_points.map(x => x.pressure_bar))) + '–' + fmt(Math.max(...p.flow_points.map(x => x.pressure_bar)))]] },
+          { title: 'Kích thước và vật liệu', rows: [['Kích thước bao dài × rộng', dimensionText], ['Đầu nối', connections], ['Vật liệu', materials], ['Đường kính lỗ (mm)', p => fmt(p.bore_diameter_mm)], ['Tiết diện tự do nhỏ nhất (mm)', p => fmt(p.free_passage_mm)]] },
+          { title: 'Nguồn tài liệu', rows: [['Nguồn', p => sourceLink(p), { html: true }]] }
+        ]
+      });
       results.querySelector('#nozzleCompareDialog').showModal();
     }
     function reset() {

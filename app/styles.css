@@ -1109,6 +1109,9 @@ label[for="pressure"] .stamp-letter {
 .material-card .stock-badge:not(.review-badge) { display: none; }
 /* Nút "Xuất PDF" do app/compare-pdf.js gắn vào đầu mọi hộp so sánh */
 .modal-heading .compare-pdf-button { margin-left: auto; margin-right: 8px; white-space: nowrap; }
+/* Bảng so sánh: mọi ô là chữ thường như nhau (bìa gasket trước đây hiện nhãn màu cho phân khúc / tồn kho) */
+.comparison-table td .stock-badge, .comparison-table td .brand-segment-badge { display: inline; padding: 0; border: 0; border-radius: 0; background: none; color: inherit; font: inherit; letter-spacing: normal; text-transform: none; box-shadow: none; }
+.comparison-table td .stock-badge::before, .comparison-table td .brand-segment-badge::before { content: none; display: none; }
 .performance-badge {
   position: absolute;
   top: 8px;
