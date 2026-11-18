@@ -11,6 +11,7 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 | Việc | Ai làm | Trạng thái | File / thư mục sẽ sửa | Ghi chú |
 |---|---|---|---|---|
+| Xuất PDF theo mẫu văn bản KIDUCO (tài liệu kỹ thuật + bảng so sánh), mọi dòng | Claude | xong | `app/compare-pdf.js`, `app/assets/brand/` (mới), `tools/test-compare-pdf-ui.js`, `tools/build/build-standalone-html.js` (1 dòng `INLINE_IMAGE_FILES`), `Material-Finder.html` | Chủ dự án duyệt mẫu (12 vòng chỉnh); không sửa `app.js`/`index.template`/`styles.css` |
 | Đưa dòng khóa trục côn lên app và `Material-Finder.html` | Codex | đang làm | `docs/superpowers/specs/2026-11-18-locking-assembly-app-design.md`, `docs/superpowers/plans/2026-11-18-locking-assembly-app.md`, `tools/build-locking-assembly-data.js` (mới), `app/locking-assembly-data.js` (sinh từ database), `app/locking-assembly-finder.js` (mới), `app/app.js`, `app/index.template`, `app/styles.css`, `tools/build/build-standalone-html.js`, `tools/test-locking-assembly-*.js`, `tools/test-compare-uniform-ui.js`, `Material-Finder.html` | Chờ Claude hoàn tất dữ liệu 4 hãng; không sửa database hoặc test database đang thuộc việc Claude |
 | Bổ sung dữ liệu khóa trục côn KTR CLAMPEX | Codex | xong | `docs/superpowers/specs/2026-11-18-locking-assembly-data-design.md`, `docs/superpowers/plans/2026-11-18-locking-assembly-data.md`, `database/_incoming/locking-assembly/`, `database/catalogs/industrial/locking-assembly/`, `tools/tests/locking-assembly-data.test.js`, `tools/tests/database-foundation.test.js` | 14 dòng/model có nguồn KTR; metadata `partial`; chưa đưa lên giao diện/runtime |
 | Bổ sung 4 hãng khóa trục côn KIDUCO đang bán (MAV, REACH, ETP, Ringfeder) | Claude | xong | `database/_system/brands.json` (thêm `mav`, `reach`, `etp`, `ringfeder` — chủ dự án duyệt 2026-11-18), `database/_incoming/locking-assembly/kiduco-brands-research.json` (mới), `database/catalogs/industrial/locking-assembly/products.json` (chỉ thêm bản ghi mới, không sửa 14 bản ghi KTR), `tools/tests/database-foundation.test.js` (số sản phẩm/hãng), `tools/tests/locking-assembly-*.test.js` | Chỉ database; 53 bản ghi (MAV 27, RINGFEDER 15, REACH 5, ETP 6) |
@@ -32,6 +33,13 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-18 · Claude (xuất PDF theo mẫu văn bản KIDUCO)
+- `app/compare-pdf.js` viết lại: (1) hộp so sánh → nút "Xuất PDF" → **BẢNG SO SÁNH KỸ THUẬT** A4 ngang; (2) mọi hộp chi tiết (`dialog.detail-dialog` có `.profile-section-card`) → nút "Xuất PDF tài liệu kỹ thuật" trong `.detail-sidebar` → **TÀI LIỆU KỸ THUẬT** A4 dọc. API: `ComparePdf.exportDialog / exportDetail / print / buildDatasheet / buildComparison` (alias `window.KiducoPdf`).
+- Trình bày do chủ dự án duyệt: băng đầu/chân trang + watermark từ mẫu Word `VN_WORD_PORTRAIL`/`VN_WORD_LANDSCAPE` (ảnh trong `app/assets/brand/`, băng đầu trang đã cắt phần nền thừa); Times New Roman 13pt, nội dung đen/xám; không số trang; bảng so sánh không chân trang; bỏ thông tin nội bộ (phân khúc, tồn kho, trạng thái dữ liệu/xác minh); bảng hóa chất chỉ còn hóa chất phù hợp, sắp ABC; biểu đồ p–T lớn + chú thích vùng; tài liệu tham chiếu là tên có gắn link, mục này không bị ngắt trang.
+- Builder: thêm `'compare-pdf.js': 'brand'` vào `INLINE_IMAGE_FILES` (chỉ commit dòng này; phần sửa dở của Codex trong builder vẫn chưa commit). `Material-Finder.html` đã build + sắp lại thứ tự script (lỗi builder Codex vẫn còn).
+- **Lưu ý cho người sửa sau:** đừng viết chuỗi `assets/brand/<tên>` trong chú thích của `compare-pdf.js` — builder sẽ coi là ảnh cần nhúng.
+- Kiểm tra: `test-compare-pdf-ui` PASS trên 11 dòng (chi tiết + so sánh, in PDF thật dọc/ngang); `tools/tests` 49/49; validator 751; compare-uniform, detail-images (1502), locking, seal, gland, bearing isolator, spiral đều PASS.
 
 ### 2026-11-18 · Claude (ảnh thực tế cho khóa trục côn)
 - 66/67 bản ghi có ảnh `app/assets/locking-assembly/<id>.webp` (≤600 px, tổng ~1,3 MB) + `images[]` trong database (pageUrl = trang hãng): MAV 27 (trang sản phẩm MAV trên DirectIndustry), RINGFEDER 15 (ringfeder.com), KTR 14 (ktr.com — chỉ thêm `images`, không đổi dữ liệu khác của bản ghi Codex), ETP 5 (etp.se), REACH 5 (cắt từ catalogue PDF REACH, trang 6/8/9/11/24). ETP-EXPRESS R để trống (hãng không có ảnh riêng).

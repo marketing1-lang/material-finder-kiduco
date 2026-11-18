@@ -1,10 +1,12 @@
 'use strict';
 
 /*
- * Kiểm tra nút "Xuất PDF" trên các bảng so sánh (Chrome headless):
- *   - nút xuất hiện ở đầu hộp so sánh của bìa gasket, gioăng xoắn, dây tết chèn, béc phun
- *   - tài liệu in có tiêu đề, ngày, tên sản phẩm, đủ dòng của bảng, không còn nút bấm
- *   - tài liệu in ra được thành PDF thật (Page.printToPDF), khổ A4 ngang
+ * Kiểm tra xuất PDF theo mẫu văn bản KIDUCO trên cả 11 dòng sản phẩm (Chrome headless, Material-Finder.html):
+ *   - hộp chi tiết có nút "Xuất PDF tài liệu kỹ thuật" → TÀI LIỆU KỸ THUẬT, A4 dọc, băng đầu + chân trang, watermark
+ *   - hộp so sánh có nút "Xuất PDF" → BẢNG SO SÁNH KỸ THUẬT, A4 ngang, chỉ băng đầu trang (không chân trang)
+ *   - không số trang; bỏ thông tin nội bộ (phân khúc, tồn kho, trạng thái dữ liệu); không còn nút/ô nhập trong bản in
+ *   - gioăng tấm: bảng hóa chất chỉ có hóa chất phù hợp, sắp ABC; biểu đồ p–T kèm chú thích vùng
+ *   - in ra được thành PDF thật (Page.printToPDF): tài liệu kỹ thuật khổ dọc, bảng so sánh khổ ngang
  *   node tools/test-compare-pdf-ui.js
  */
 const assert = require('node:assert/strict');
@@ -24,153 +26,190 @@ const chrome = spawn(chromePath, [
 ], { stdio: 'ignore' });
 
 const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
+const LINES = ['gasket_sheet', 'gland_packing', 'spiral_wound_gasket', 'seal', 'cinchseal', 'bearing_isolator', 'coupling_insert', 'shaft_coupling', 'locking_assembly', 'nozzle', 'gear_motor'];
 
-async function pageTarget() {
-  for (let attempt = 0; attempt < 60; attempt += 1) {
+async function connect(filter) {
+  for (let attempt = 0; attempt < 80; attempt += 1) {
     try {
       const pages = await fetch(`http://127.0.0.1:${port}/json/list`).then(response => response.json());
-      const page = pages.find(item => item.type === 'page' && item.url.startsWith('file:'));
-      if (page) return page;
+      const page = pages.find(filter);
+      if (page) {
+        const socket = new WebSocket(page.webSocketDebuggerUrl);
+        await new Promise((resolve, reject) => { socket.addEventListener('open', resolve, { once: true }); socket.addEventListener('error', reject, { once: true }); });
+        let id = 0;
+        const pending = new Map();
+        socket.addEventListener('message', event => {
+          const message = JSON.parse(event.data);
+          if (!message.id || !pending.has(message.id)) return;
+          const promise = pending.get(message.id);
+          pending.delete(message.id);
+          message.error ? promise.reject(new Error(message.error.message)) : promise.resolve(message.result);
+        });
+        const send = (method, params = {}) => new Promise((resolve, reject) => {
+          const requestId = ++id;
+          pending.set(requestId, { resolve, reject });
+          socket.send(JSON.stringify({ id: requestId, method, params }));
+        });
+        return { send, socket };
+      }
     } catch {}
-    await delay(100);
+    await delay(150);
   }
   throw new Error('Chrome page was not ready');
 }
 
-async function run() {
-  const page = await pageTarget();
-  const socket = new WebSocket(page.webSocketDebuggerUrl);
-  await new Promise((resolve, reject) => {
-    socket.addEventListener('open', resolve, { once: true });
-    socket.addEventListener('error', reject, { once: true });
-  });
-  let id = 0;
-  const pending = new Map();
-  socket.addEventListener('message', event => {
-    const message = JSON.parse(event.data);
-    if (!message.id || !pending.has(message.id)) return;
-    const promise = pending.get(message.id);
-    pending.delete(message.id);
-    message.error ? promise.reject(new Error(message.error.message)) : promise.resolve(message.result);
-  });
-  const send = (method, params = {}) => new Promise((resolve, reject) => {
-    const requestId = ++id;
-    pending.set(requestId, { resolve, reject });
-    socket.send(JSON.stringify({ id: requestId, method, params }));
-  });
+async function printPdf(send, html) {
+  const { targetId } = await send('Target.createTarget', { url: 'about:blank' });
+  const tab = await connect(item => item.id === targetId);
+  await tab.send('Page.enable');
+  const tree = await tab.send('Page.getFrameTree');
+  await tab.send('Page.setDocumentContent', { frameId: tree.frameTree.frame.id, html });
+  await delay(1200);
+  const pdf = await tab.send('Page.printToPDF', { preferCSSPageSize: true, printBackground: true });
+  tab.socket.close();
+  return Buffer.from(pdf.data, 'base64');
+}
 
+async function run() {
+  const { send, socket } = await connect(item => item.type === 'page' && item.url.startsWith('file:'));
   await send('Page.enable');
   await send('Runtime.enable');
   await send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 1000, deviceScaleFactor: 1, mobile: false });
   await send('Page.reload', { ignoreCache: true });
-  await delay(1500);
+  await delay(3000);
 
   const evaluated = await send('Runtime.evaluate', {
     expression: `(async () => {
       const wait = ms => new Promise(r => setTimeout(r, ms));
-      const pick = async id => { document.querySelector('[data-line-id="' + id + '"]').click(); await wait(400); };
-      if (!window.ComparePdf) return { error: 'ComparePdf missing' };
+      if (!window.ComparePdf || !window.ComparePdf.exportDetail) return { error: 'ComparePdf missing' };
       const captured = [];
       window.ComparePdf.print = (html, filename) => captured.push({ html, filename });
-      const exportOpenDialog = async () => {
-        const dialog = [...document.querySelectorAll('dialog.comparison-dialog')].find(d => d.open);
-        if (!dialog) return { error: 'no open comparison dialog' };
-        const button = dialog.querySelector('.modal-heading [data-compare-pdf]');
-        const tableRows = dialog.querySelectorAll('table tbody tr').length;
-        const products = [...dialog.querySelectorAll('table thead th')].slice(1).map(th => th.textContent.trim());
-        if (!button) { dialog.close(); return { button: false }; }
-        const before = captured.length;
-        button.click(); await wait(100);
-        const doc = captured[before];
-        dialog.close();
-        if (!doc) return { button: true, exported: false };
+      const INTERNAL = /phân khúc|tồn kho|trạng thái dữ liệu|trạng thái xác minh/i;
+      const capture = async (button) => { const n = captured.length; button.click(); for (let i = 0; i < 60 && captured.length === n; i++) await wait(100); return captured[n]; };
+      const read = (doc) => {
         const parsed = new DOMParser().parseFromString(doc.html, 'text/html');
+        const style = parsed.querySelector('style')?.textContent || '';
+        const body = parsed.body;
         return {
-          button: true, buttonText: button.textContent.trim(), exported: true, filename: doc.filename,
-          title: parsed.querySelector('h1')?.textContent.trim(),
-          hasDate: /\\d{2}\\/\\d{2}\\/\\d{4}/.test(parsed.querySelector('.pdf-meta')?.textContent || ''),
-          hasLogo: !!parsed.querySelector('.pdf-header img[src^="data:image"]'),
-          landscape: /size:\\s*A4 landscape/.test(doc.html),
-          rows: parsed.querySelectorAll('table tbody tr').length, tableRows,
-          productsInPdf: products.every(name => parsed.querySelector('table thead').textContent.includes(name)),
-          productCount: products.length,
-          controls: parsed.querySelectorAll('button, input, select, dialog').length,
-          disclaimer: /tham khảo/i.test(parsed.querySelector('.pdf-footer')?.textContent || '')
+          filename: doc.filename,
+          doctype: body.querySelector('.kp-doctype')?.textContent.trim(),
+          docNumber: /^Số: KDC-/.test(body.querySelector('.kp-band .kp-doc')?.textContent.trim() || ''),
+          portrait: /size:\\s*A4 portrait/.test(style), landscape: /size:\\s*A4 landscape/.test(style),
+          headerImage: /@top-center\\s*\\{\\s*content:\\s*url\\("data:image\\/svg\\+xml/.test(style) && /data%3Aimage%2Fpng%3Bbase64|data:image\\/png;base64/.test(style),
+          footer: /@bottom-left/.test(style), pageNumber: /counter\\(page/.test(style),
+          watermark: !!body.querySelector('img.kp-watermark'),
+          font: /Times New Roman/.test(style),
+          internal: INTERNAL.test(body.textContent),
+          controls: body.querySelectorAll('button, input, select, textarea, dialog').length,
+          sections: [...body.querySelectorAll('.kp-section-head')].map(h => h.textContent.trim()),
+          title: body.querySelector('.kp-title')?.textContent.trim(),
+          refs: [...body.querySelectorAll('.kp-refs li a')].map(a => ({ text: a.textContent.trim(), href: a.getAttribute('href') })),
+          chemNames: [...body.querySelectorAll('table.kp-chem tbody td:nth-child(2) b, table.kp-chem tbody td:nth-child(5) b')].map(b => b.textContent.trim()),
+          ptZones: body.querySelectorAll('.kp-pt-zones p').length,
+          ptImage: !!body.querySelector('.kp-pt-img img'),
+          cmpHead: [...body.querySelectorAll('table.kp-cmp thead th')].slice(1).map(th => th.textContent.trim()),
+          cmpRows: body.querySelectorAll('table.kp-cmp tbody tr:not(.kp-group)').length,
+          disclaimer: /tổng hợp từ catalogue/i.test(body.querySelector('.kp-disclaimer')?.textContent || '')
         };
       };
       const out = {};
+      for (const id of ${JSON.stringify(LINES)}) {
+        document.querySelectorAll('dialog[open]').forEach(d => d.close());
+        document.querySelector('[data-line-id="' + id + '"]').click(); await wait(600);
+        const card = [...document.querySelectorAll('.material-card')].find(c => c.offsetParent);
+        (card.querySelector('.material-image') || card.querySelector('h3 button')).click(); await wait(600);
+        const dlg = [...document.querySelectorAll('dialog[open]')][0];
+        const detailButton = dlg?.querySelector('.detail-sidebar [data-detail-pdf]');
+        const dialogTitle = dlg?.querySelector('h2')?.textContent.trim();
+        const dialogSections = dlg?.querySelectorAll('.profile-section-card').length || 0;
+        const det = detailButton ? await capture(detailButton) : null;
+        dlg?.close(); await wait(150);
 
-      await pick('gasket_sheet');
-      for (let k = 0; k < 2; k += 1) { // thẻ được vẽ lại sau mỗi lần chọn: tìm lại nút mỗi lần
-        [...document.querySelectorAll('.material-card [data-compare]')].filter(b => b.offsetParent && b.getAttribute('aria-pressed') !== 'true')[0].click();
-        await wait(150);
+        const isCompare = el => el.offsetParent && el.closest('.material-card') && /So sánh/.test(el.textContent) && el.getAttribute('aria-pressed') !== 'true' && !el.classList.contains('selected');
+        for (let k = 0; k < 2; k += 1) { const b = [...document.querySelectorAll('.material-card button')].filter(isCompare)[0]; if (!b) break; b.click(); await wait(200); }
+        [...document.querySelectorAll('.compare-tray button, button')].find(b => b.offsetParent && !b.closest('.material-card') && /So sánh đã chọn/.test(b.textContent))?.click(); await wait(600);
+        const cmp = [...document.querySelectorAll('dialog.comparison-dialog')].find(d => d.open);
+        const cmpButton = cmp?.querySelector('.modal-heading [data-compare-pdf]');
+        const heads = cmp ? [...cmp.querySelectorAll('table thead th')].slice(1).map(th => { const t = th.cloneNode(true); t.querySelectorAll('.cmp-brand, .cmp-sub').forEach(e => e.remove()); return t.textContent.trim(); }) : [];
+        const expectedRows = cmp ? [...cmp.querySelectorAll('table tbody tr')].filter(r => !r.classList.contains('compare-section-header') && !r.classList.contains('compare-image-row') && !(r.cells.length === 1) && !INTERNAL.test(r.cells[0].textContent)).length : 0;
+        const cmpDoc = cmpButton ? await capture(cmpButton) : null;
+        cmp?.close();
+        [...document.querySelectorAll('button')].find(b => b.offsetParent && b.closest('.compare-tray') && /Bỏ chọn/.test(b.textContent))?.click(); await wait(150);
+
+        out[id] = {
+          detailButton: detailButton?.textContent.trim(), dialogTitle, dialogSections, detail: det ? read(det) : null,
+          compareButton: cmpButton?.textContent.trim(), heads, expectedRows, compare: cmpDoc ? read(cmpDoc) : null
+        };
       }
-      document.getElementById('compareOpen').click(); await wait(400);
-      out.gasket = await exportOpenDialog();
-      out.gasketHtml = captured[0]?.html.length || 0;
-
-      for (const [line, results] of [['spiral_wound_gasket', '#spiralWoundResults'], ['gland_packing', '#glandPackingResults']]) {
-        await pick(line);
-        const host = document.querySelector(results);
-        [...host.querySelectorAll('.material-card [data-compare-id]')].slice(0, 3).forEach(b => b.click());
-        await wait(100); host.querySelector('.compare-tray [data-compare-open]').click(); await wait(300);
-        out[line] = await exportOpenDialog();
-        host.querySelector('.compare-tray [data-compare-clear]')?.click();
-      }
-
-      await pick('nozzle');
-      for (let k = 0; k < 2; k += 1) {
-        [...document.querySelectorAll('.material-card [data-nozzle-compare]')].filter(b => b.offsetParent && b.getAttribute('aria-pressed') !== 'true')[0].click();
-        await wait(150);
-      }
-      document.querySelector('[data-nozzle-open-compare]').click(); await wait(300);
-      out.nozzle = await exportOpenDialog();
-
       out.requestedHasButton = !!document.querySelector('#requestedDialog [data-compare-pdf]');
-      out.gasketPdfHtml = captured[0]?.html || '';
+      out.samples = { detail: captured.find(c => /Tai-lieu-ky-thuat/.test(c.filename))?.html, compare: captured.find(c => /So-sanh/.test(c.filename))?.html };
       return out;
     })()`,
     awaitPromise: true,
     returnByValue: true
   });
   const r = evaluated.result.value;
-  assert.ok(r && !r.error, JSON.stringify(evaluated.exceptionDetails || r));
+  assert.ok(r && !r.error && !evaluated.exceptionDetails, JSON.stringify(evaluated.exceptionDetails || r).slice(0, 800));
 
-  for (const [line, expectedProducts] of [['gasket', 2], ['spiral_wound_gasket', 3], ['gland_packing', 3], ['nozzle', 2]]) {
+  for (const line of LINES) {
     const x = r[line];
-    assert.equal(x.button, true, `${line}: "Xuất PDF" button in the comparison dialog heading`);
-    assert.equal(x.buttonText, 'Xuất PDF', `${line}: button label`);
-    assert.equal(x.exported, true, `${line}: clicking exports`);
-    assert.equal(x.productCount, expectedProducts, `${line}: products compared`);
-    assert.equal(x.productsInPdf, true, `${line}: every compared product appears in the PDF header row`);
-    assert.equal(x.rows, x.tableRows, `${line}: PDF keeps every table row`);
-    assert.equal(x.title, 'Bảng so sánh kỹ thuật', `${line}: PDF title`);
-    assert.equal(x.hasDate, true, `${line}: PDF shows the export date`);
-    assert.equal(x.hasLogo, true, `${line}: PDF shows the KIDUCO logo`);
-    assert.equal(x.landscape, true, `${line}: A4 landscape`);
-    assert.equal(x.controls, 0, `${line}: no buttons or form controls in the PDF`);
-    assert.equal(x.disclaimer, true, `${line}: PDF footer says the data is for reference`);
-    assert.match(x.filename, /^KIDUCO-So-sanh-[A-Za-z0-9-]+-\d{4}-\d{2}-\d{2}$/, `${line}: file name`);
+    assert.equal(x.detailButton, 'Xuất PDF tài liệu kỹ thuật', `${line}: detail dialog has the PDF button`);
+    const d = x.detail;
+    assert.ok(d, `${line}: detail export captured`);
+    assert.equal(d.doctype, 'Tài liệu kỹ thuật', `${line}: detail title`);
+    assert.equal(d.docNumber, true, `${line}: document number on the right`);
+    assert.equal(d.portrait, true, `${line}: A4 portrait`);
+    assert.equal(d.headerImage, true, `${line}: header banner embedded`);
+    assert.equal(d.footer, true, `${line}: footer banner`);
+    assert.equal(d.watermark, true, `${line}: watermark`);
+    assert.equal(d.pageNumber, false, `${line}: no page number`);
+    assert.equal(d.font, true, `${line}: Times New Roman`);
+    assert.equal(d.internal, false, `${line}: no internal-only info`);
+    assert.equal(d.controls, 0, `${line}: no controls in the printout`);
+    assert.equal(d.title, x.dialogTitle, `${line}: product name`);
+    assert.ok(d.sections.length >= x.dialogSections, `${line}: every detail section printed`);
+    assert.equal(d.disclaimer, true, `${line}: disclaimer`);
+    assert.ok(d.refs.every(ref => /^https?:\/\//.test(ref.href) && !/^https?:/.test(ref.text)), `${line}: references are named links`);
+    assert.match(d.filename, /^KIDUCO-Tai-lieu-ky-thuat-[A-Za-z0-9-]+-\d{8}$/, `${line}: detail file name`);
+
+    assert.equal(x.compareButton, 'Xuất PDF', `${line}: comparison dialog has the PDF button`);
+    const c = x.compare;
+    assert.ok(c, `${line}: comparison export captured`);
+    assert.equal(c.doctype, 'Bảng so sánh kỹ thuật', `${line}: comparison title`);
+    assert.equal(c.landscape, true, `${line}: A4 landscape`);
+    assert.equal(c.headerImage, true, `${line}: comparison header banner`);
+    assert.equal(c.footer, false, `${line}: comparison has no footer`);
+    assert.equal(c.pageNumber, false, `${line}: comparison has no page number`);
+    assert.equal(c.internal, false, `${line}: comparison has no internal-only info`);
+    assert.equal(c.controls, 0, `${line}: no controls in the comparison printout`);
+    assert.equal(c.cmpHead.length, x.heads.length, `${line}: every compared product is a column`);
+    x.heads.forEach((name, i) => assert.ok(c.cmpHead[i].includes(name), `${line}: product ${name} in the header row`));
+    assert.equal(c.cmpRows, x.expectedRows, `${line}: every (non-internal) comparison row printed`);
+    assert.match(c.filename, /^KIDUCO-So-sanh-[A-Za-z0-9-]+-\d{8}$/, `${line}: comparison file name`);
   }
+
+  const g = r.gasket_sheet.detail;
+  assert.ok(g.sections.some(s => /Hóa chất phù hợp/i.test(s)), 'gasket: chemical section renamed to "Hóa chất phù hợp"');
+  assert.ok(g.chemNames.length > 50, 'gasket: chemical table lists the suitable chemicals');
+  const sorted = [...g.chemNames].sort((a, b) => a.localeCompare(b, 'en', { sensitivity: 'base', numeric: true }));
+  assert.deepEqual(g.chemNames.filter((_, i) => i % 2 === 0), sorted.filter((_, i) => i % 2 === 0), 'gasket: chemicals in alphabetical order (left to right)');
+  assert.equal(g.ptImage, true, 'gasket: p–T chart printed');
+  assert.equal(g.ptZones, 3, 'gasket: p–T legend explains 3 zones');
   assert.equal(r.requestedHasButton, false, 'the image-request dialog is not a product comparison');
 
-  // In tài liệu thành PDF thật để chắc chắn bản in dựng được.
-  const htmlFile = path.join(os.tmpdir(), 'kiduco-compare-pdf-test.html');
-  fs.writeFileSync(htmlFile, r.gasketPdfHtml, 'utf8');
-  await send('Page.navigate', { url: `file:///${htmlFile.replace(/\\/g, '/')}` });
-  await delay(1200);
-  const pdf = await send('Page.printToPDF', { preferCSSPageSize: true, printBackground: true });
-  const bytes = Buffer.from(pdf.data, 'base64');
-  const pdfFile = path.join(os.tmpdir(), 'kiduco-compare-pdf-test.pdf');
-  fs.writeFileSync(pdfFile, bytes);
-  assert.equal(bytes.subarray(0, 5).toString(), '%PDF-', 'a real PDF is produced');
-  const pageCount = (bytes.toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;
-  assert.ok(pageCount >= 1, 'PDF has at least one page');
-  const mediaBox = bytes.toString('latin1').match(/\/MediaBox\s*\[\s*0\s+0\s+([\d.]+)\s+([\d.]+)/);
-  assert.ok(mediaBox && Number(mediaBox[1]) > Number(mediaBox[2]), 'PDF pages are landscape');
+  // In thành PDF thật: tài liệu kỹ thuật khổ dọc, bảng so sánh khổ ngang.
+  for (const [kind, html, landscape] of [['detail', r.samples.detail, false], ['compare', r.samples.compare, true]]) {
+    const bytes = await printPdf(send, html);
+    const pdfFile = path.join(os.tmpdir(), `kiduco-${kind}-pdf-test.pdf`);
+    fs.writeFileSync(pdfFile, bytes);
+    assert.equal(bytes.subarray(0, 5).toString(), '%PDF-', `${kind}: a real PDF is produced`);
+    const mediaBox = bytes.toString('latin1').match(/\/MediaBox\s*\[\s*0\s+0\s+([\d.]+)\s+([\d.]+)/);
+    assert.ok(mediaBox, `${kind}: page size present`);
+    assert.equal(Number(mediaBox[1]) > Number(mediaBox[2]), landscape, `${kind}: ${landscape ? 'landscape' : 'portrait'} pages`);
+  }
 
   socket.close();
-  console.log(`PASS compare tables export to PDF (gasket, spiral wound, gland packing, nozzle); sample: ${pdfFile} (${pageCount} page(s))`);
+  console.log(`PASS PDF export on ${LINES.length} lines (technical document A4 portrait + comparison A4 landscape, KIDUCO letterhead)`);
 }
 
 run()

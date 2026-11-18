@@ -2,66 +2,401 @@
   'use strict';
 
   /*
-   * Xuất PDF bảng so sánh — dùng chung cho mọi dòng sản phẩm.
-   * Tự gắn nút "Xuất PDF" vào đầu mọi hộp so sánh (dialog.comparison-dialog) khi hộp mở.
-   * Bấm nút: dựng một trang in gọn (logo, tiêu đề, ngày xuất, bảng, ghi chú) khổ A4 ngang và mở hộp thoại in
-   * của trình duyệt; người dùng chọn "Lưu dưới dạng PDF". Không cần thư viện, chạy được khi không có mạng.
-   *   ComparePdf.buildDocument({...}) → chuỗi HTML của trang in
-   *   ComparePdf.exportDialog(dialog)  → xuất bảng trong hộp so sánh đang mở
-   *   ComparePdf.print(html, filename) → in (test có thể thay hàm này để bắt nội dung)
+   * Xuất PDF theo mẫu văn bản KIDUCO — dùng chung cho mọi dòng sản phẩm.
+   *   • Hộp so sánh (dialog.comparison-dialog): nút "Xuất PDF" → BẢNG SO SÁNH KỸ THUẬT, A4 ngang.
+   *   • Hộp chi tiết (dialog.detail-dialog): nút "Xuất PDF tài liệu kỹ thuật" → TÀI LIỆU KỸ THUẬT, A4 dọc.
+   * Trình bày: băng đầu/chân trang + watermark lấy từ mẫu Word của phòng MKT (app/assets/brand/), nội dung formal
+   * đen/xám, Times New Roman 13pt; không số trang; bảng so sánh không có chân trang; bỏ thông tin nội bộ (phân khúc, tồn kho);
+   * bảng hóa chất chỉ liệt kê hóa chất phù hợp theo ABC; biểu đồ p–T lớn kèm chú thích các vùng.
+   * In bằng hộp thoại in của trình duyệt → "Lưu dưới dạng PDF". Không cần thư viện, chạy được khi không có mạng.
    */
-  const SKIP_DIALOGS = new Set(['requestedDialog']); // hộp đối chiếu danh mục trong ảnh, không phải so sánh sản phẩm
-  const esc = (value) => String(value ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const pad = (n) => String(n).padStart(2, '0');
-  const slug = (text) => String(text || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D')
-    .replace(/[^A-Za-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'San-pham';
 
-  function cleanTable(table) {
-    const copy = table.cloneNode(true);
-    copy.querySelectorAll('button, input, select, textarea, dialog, script, [hidden]').forEach((el) => el.remove());
+  const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const pad = (n) => String(n).padStart(2, '0');
+  const fmtDate = (d) => `${pad(d.getDate())}/${pad(d.getMonth() + 1)}/${d.getFullYear()}`;
+  const stamp = (d) => `${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}`;
+  const slug = (t) => String(t || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D')
+    .replace(/[^A-Za-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'San-pham';
+  const text = (el) => (el ? el.textContent.replace(/\s+/g, ' ').trim() : '');
+
+  // Thông tin chỉ dùng nội bộ, không đưa vào tài liệu gửi khách.
+  const INTERNAL = /phân khúc|tồn kho|tình trạng kho|stock|trạng thái dữ liệu|trạng thái xác minh/i;
+  const isInternal = (label) => INTERNAL.test(label);
+
+  // Làm sạch một nút DOM để in: bỏ nút bấm/ô nhập/biểu tượng, bỏ style inline, mở mọi <details>, bỏ hàng thông tin nội bộ.
+  function clean(node) {
+    const copy = node.cloneNode(true);
+    copy.querySelectorAll('tr').forEach((tr) => { const th = tr.querySelector('th'); if (th && tr.cells.length === 2 && isInternal(text(th))) tr.remove(); });
+    copy.querySelectorAll('button, input, select, textarea, dialog, script, [hidden], svg.search-icon, .chem-search, .chem-filter').forEach((el) => el.remove());
     copy.querySelectorAll('[style]').forEach((el) => el.removeAttribute('style'));
-    copy.removeAttribute('class');
-    return copy.outerHTML;
+    copy.querySelectorAll('details').forEach((el) => el.setAttribute('open', ''));
+    copy.querySelectorAll('a').forEach((a) => { a.textContent = a.textContent.replace(/\s*↗\s*/g, ''); });
+    return copy;
   }
 
-  function buildDocument({ heading, line, tableHtml, notes = [], date = new Date(), logoSrc = '', productCount = 0 }) {
-    const day = `${pad(date.getDate())}/${pad(date.getMonth() + 1)}/${date.getFullYear()}`;
-    return `<!doctype html>
-<html lang="vi"><head><meta charset="utf-8"><title>${esc(`Bảng so sánh kỹ thuật — ${line}`)}</title>
-<style>
-  @page { size: A4 landscape; margin: 12mm 10mm 14mm; }
+  // Bảng tương thích hóa chất → chỉ giữ hóa chất PHÙ HỢP, sắp theo bảng chữ cái (tên quốc tế), dạng danh sách 2 cột để tra.
+  // Trả về số hóa chất phù hợp (null nếu mục không có bảng hóa chất).
+  const SUITABLE = /✓|phù hợp|đạt|resistant|suitable/i;
+  const NOT_SUITABLE = /không phù hợp|không đạt|✗|✕|×/i;
+  function chemicalList(container) {
+    const table = container.querySelector('table.chem-table') ||
+      [...container.querySelectorAll('table')].find((t) => t.rows.length > 20 && /tương thích/i.test(text(t.rows[0])));
+    if (!table) return null;
+    const header = [...table.rows[0].cells].map(text);
+    const iIntl = Math.max(0, header.findIndex((h) => /quốc tế|môi chất|chemical|medium/i.test(h)));
+    const iVi = header.findIndex((h) => /tiếng việt/i.test(h));
+    const iOk = header.length - 1;
+    const items = [...table.rows].slice(1).map((r) => ({
+      intl: text(r.cells[iIntl]), vi: iVi >= 0 ? text(r.cells[iVi]) : '', ok: text(r.cells[iOk])
+    })).filter((x) => x.intl && SUITABLE.test(x.ok) && !NOT_SUITABLE.test(x.ok));
+    items.sort((a, b) => a.intl.localeCompare(b.intl, 'en', { sensitivity: 'base', numeric: true }));
+    // Bảng có khung: mỗi hàng 2 hóa chất (STT | Tên quốc tế | Tên tiếng Việt) × 2, đánh số theo thứ tự chữ cái.
+    const cell = (x, n) => (x ? `<td class="kp-n">${n}</td><td><b>${esc(x.intl)}</b></td><td>${esc(x.vi || '')}</td>` : '<td class="kp-n"></td><td></td><td></td>');
+    let rows = '';
+    for (let i = 0; i < items.length; i += 2) rows += `<tr>${cell(items[i], i + 1)}${cell(items[i + 1], i + 2)}</tr>`;
+    const list = document.createElement('div');
+    list.innerHTML = `<p class="kp-chem-note">Danh sách gồm <b>${items.length}</b> hóa chất được nhà sản xuất đánh giá là phù hợp, sắp xếp theo thứ tự chữ cái của tên quốc tế (đọc từ trái sang phải, từ trên xuống dưới).</p>
+      <table class="kp-chem"><thead><tr><th class="kp-n">STT</th><th>Tên quốc tế</th><th>Tên tiếng Việt</th><th class="kp-n">STT</th><th>Tên quốc tế</th><th>Tên tiếng Việt</th></tr></thead><tbody>${rows}</tbody></table>`;
+    (table.closest('.chem-table-container') || table).replaceWith(...list.childNodes);
+    container.querySelectorAll('p').forEach((p) => { if (/môi chất hóa chất được kiểm tra/i.test(text(p))) p.remove(); });
+    return items.length;
+  }
+
+  // Biểu đồ p–T: ảnh lớn bên trái, giải thích các vùng (khối .pt-areas-grid ngay sau) đưa vào bên phải trong cùng ô.
+  function ptDiagram(container) {
+    container.querySelectorAll('.pt-diagram-card').forEach((card) => {
+      const img = card.querySelector('.pt-img-wrap img, img');
+      let areas = card.nextElementSibling;
+      if (!areas || !areas.classList.contains('pt-areas-grid')) areas = null;
+      const zones = areas ? [...areas.querySelectorAll('.pt-area-card')].map((a) => ({
+        badge: text(a.querySelector('.area-badge')), title: text(a.querySelector('strong')), body: text(a.querySelector('p'))
+      })) : [];
+      const head = card.querySelector('.pt-diagram-header');
+      const box = document.createElement('div');
+      box.className = 'kp-pt';
+      box.innerHTML = `${head ? `<div class="kp-pt-head">${head.innerHTML}</div>` : ''}
+        <div class="kp-pt-grid"><div class="kp-pt-img">${img ? img.outerHTML : ''}</div>
+        ${zones.length ? `<div class="kp-pt-zones"><b>Chú thích:</b>${zones.map((z, i) => `<p><b>${'①②③④⑤'[i] || i + 1} ${esc(z.badge.replace(/^VÙNG\s*\d+\s*·\s*/i, '').toLowerCase().replace(/^./, (c) => c.toUpperCase()))}</b> – ${esc(z.title)}. ${esc(z.body)}</p>`).join('')}</div>` : ''}</div>`;
+      box.querySelectorAll('img').forEach((i) => { i.removeAttribute('width'); i.removeAttribute('height'); i.removeAttribute('title'); });
+      card.replaceWith(box);
+      if (areas) areas.remove();
+    });
+  }
+
+  // Thông số chủ chốt: lấy từ các cặp nhãn/giá trị theo mẫu nhãn kỹ thuật thường gặp.
+  const KEY_PATTERNS = [
+    [/nhiệt độ.*(tối đa|max|đỉnh|liên tục|làm việc|vận hành)|^T liên tục/i, 'Nhiệt độ tối đa'],
+    [/^T đỉnh/i, 'Nhiệt độ đỉnh'],
+    [/nhiệt độ|^T tối thiểu/i, 'Nhiệt độ'],
+    [/áp suất.*(max|tối đa|cực đại|làm việc)|^áp suất|^P tối đa/i, 'Áp suất'],
+    [/mô-men|torque/i, 'Mô-men'],
+    [/đường kính trục|cỡ trục/i, 'Đường kính trục'],
+    [/tốc độ|vận tốc/i, 'Tốc độ'],
+    [/\bpH\b/, 'Dải pH'],
+    [/độ dày/i, 'Độ dày'],
+    [/tiêu chuẩn|chứng nhận/i, 'Tiêu chuẩn'],
+    [/vật liệu nền|vật liệu chính|vật liệu/i, 'Vật liệu']
+  ];
+  const BLANK = /chưa công bố|chưa xác minh|chưa ghi nhận|không có|^—$|^-$/i;
+  const factLabel = (label, key) => (/^T liên tục/i.test(key) ? 'Nhiệt độ liên tục' : /^T tối thiểu/i.test(key) ? 'Nhiệt độ tối thiểu'
+    : label === 'Nhiệt độ' ? key.replace(/\s*\(.*\)$/, '') : label);
+  function pickFacts(pairs, max) {
+    const facts = [];
+    for (const [re, label] of KEY_PATTERNS) {
+      if (label === 'Nhiệt độ' && facts.some((f) => f.label !== 'Nhiệt độ tối thiểu' && /^Nhiệt độ/.test(f.label))) continue;
+      const hit = pairs.find(([k, v]) => re.test(k) && v && !BLANK.test(v) && v.length < 60 && !facts.some((f) => f.key === k || f.value === v));
+      if (hit) facts.push({ label: factLabel(label, hit[0]), key: hit[0], value: hit[1] });
+      if (facts.length >= max) break;
+    }
+    return facts;
+  }
+  function keyFacts(sections, max = 6) {
+    const pairs = [];
+    sections.forEach((s) => s.body.querySelectorAll('tr').forEach((tr) => {
+      const th = tr.querySelector('th'), td = tr.querySelector('td');
+      if (th && td && tr.cells.length === 2) pairs.push([text(th), text(td)]);
+    }));
+    return pickFacts(pairs, max);
+  }
+
+  function extractDetail(dialog) {
+    const top = dialog.querySelector('.detail-top') || dialog;
+    const img = dialog.querySelector('.detail-sidebar-image img, .detail-sidebar img');
+    const docs = [...dialog.querySelectorAll('.detail-sidebar a[href^="http"]')].map((a) => ({ label: text(a).replace(/↗/g, '').trim(), url: a.href }));
+    const sections = [...dialog.querySelectorAll('.profile-section-card')].map((card, i) => {
+      const summary = card.querySelector('summary');
+      const num = text(summary?.querySelector('.ps-number')) || String(i + 1);
+      let title = text(summary).replace(new RegExp('^' + num), '').trim();
+      const body = clean(card.querySelector('.ps-body') || card);
+      if (chemicalList(body) !== null) title = 'Hóa chất phù hợp';
+      ptDiagram(body);
+      body.querySelectorAll('a[href^="http"]').forEach((a) => docs.some((d) => d.url === a.href) || docs.push({ label: text(a), url: a.href }));
+      return { num, title, body };
+    });
+    return {
+      eyebrow: text(top.querySelector('.eyebrow')),
+      title: text(top.querySelector('h2')),
+      subtitle: [...(top.querySelector('.detail-subtitle')?.childNodes || [])].map((n) => n.textContent).join('').split('/').map((s) => s.trim()).filter((s) => s && !isInternal(s)),
+      image: img ? img.getAttribute('src') : '',
+      docs,
+      sections
+    };
+  }
+
+  // ---------------- Kiểu chữ & trình bày chung (formal, đen/xám) ----------------
+  const FONT = '"Times New Roman", Times, serif';
+  const BASE_CSS = `
   * { box-sizing: border-box; }
-  body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; font-size: 9.5pt; color: #1f2937; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  .pdf-header { display: flex; align-items: center; gap: 14px; padding-bottom: 8px; margin-bottom: 10px; border-bottom: 2px solid #1a56db; }
-  .pdf-header img { height: 34px; width: auto; }
-  .pdf-header h1 { margin: 0; font-size: 15pt; color: #0f2a5c; }
-  .pdf-header .pdf-sub { margin: 2px 0 0; color: #4b5563; font-size: 9.5pt; }
-  .pdf-meta { margin-left: auto; text-align: right; color: #4b5563; font-size: 8.5pt; line-height: 1.5; }
-  .pdf-note { margin: 0 0 8px; padding: 6px 9px; background: #fff8e6; border-left: 3px solid #f59e0b; font-size: 8.5pt; }
-  table { width: 100%; border-collapse: collapse; table-layout: fixed; }
-  thead { display: table-header-group; }
-  tr { break-inside: avoid; page-break-inside: avoid; }
-  th, td { border: 1px solid #d1d5db; padding: 4px 6px; text-align: left; vertical-align: top; word-wrap: break-word; overflow-wrap: anywhere; line-height: 1.35; }
-  thead th { background: #0f2a5c; color: #fff; font-weight: 600; }
-  thead th span, thead th small { display: block; font-size: 7.5pt; font-weight: 400; opacity: .85; letter-spacing: .03em; }
-  tbody th { width: 22%; background: #f3f4f6; font-weight: 600; color: #374151; }
-  .compare-section-header td, tr[class*="section"] td { background: #e8eefc; color: #0f2a5c; font-weight: 700; }
-  .compare-section-header, tr[class*="section"] { break-after: avoid; page-break-after: avoid; }
-  img { max-width: 100%; max-height: 32mm; object-fit: contain; }
-  a { color: #1a56db; text-decoration: none; }
-  .pdf-footer { margin-top: 10px; padding-top: 6px; border-top: 1px solid #d1d5db; color: #6b7280; font-size: 8pt; }
-</style></head>
-<body>
-  <header class="pdf-header">
-    ${logoSrc ? `<img src="${esc(logoSrc)}" alt="KIDUCO">` : ''}
-    <div><h1>Bảng so sánh kỹ thuật</h1><p class="pdf-sub">${esc(line)}${heading ? ` — ${esc(heading)}` : ''}</p></div>
-    <div class="pdf-meta">Ngày xuất: ${day}<br>${productCount} sản phẩm so sánh</div>
-  </header>
-  ${notes.map((note) => `<p class="pdf-note">${esc(note)}</p>`).join('')}
-  ${tableHtml}
-  <footer class="pdf-footer">Dữ liệu tham khảo, tổng hợp từ tài liệu kỹ thuật của các hãng. Thông số gần nhau chưa có nghĩa là thay thế trực tiếp được;
-    cần đối chiếu tài liệu gốc của hãng và điều kiện vận hành thực tế trước khi chọn. Xuất từ Công cụ so sánh kỹ thuật KIDUCO.</footer>
+  html, body { margin: 0; padding: 0; }
+  body { font-family: ${FONT}; color: #000; font-size: 13pt; line-height: 1.35; }
+  a { color: #000; text-decoration: none; }
+  .kp-band { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 0 0 3px; border-bottom: 1.2pt solid #000; margin: 0 0 10px; }
+  .kp-band img { height: 44px; }
+  .kp-doc { font-size: 11pt; text-align: right; }
+  .kp-doctype { font-size: 13.5pt; font-weight: bold; text-transform: uppercase; }
+  .kp-section { margin: 0 0 12px; }
+  .kp-section-head { font-weight: bold; font-size: 13.5pt; text-transform: uppercase; padding: 0; margin: 4px 0 5px; break-after: avoid; }
+  .kp-section-body p { margin: 3px 0 6px; text-align: justify; }
+  table { width: 100%; border-collapse: collapse; margin: 0 0 8px; font-size: 12pt; }
+  th, td { border: 0.5pt solid #555; padding: 3px 6px; vertical-align: top; text-align: left; }
+  tbody tr > th:first-child { width: 42%; background: #f0f0f0; font-weight: bold; }
+  thead th, thead td { background: #e0e0e0; font-weight: bold; }
+  tr { break-inside: avoid; }
+  img { max-width: 100%; }
+  .kp-chem-note { font-style: italic; }
+  table.kp-chem { table-layout: fixed; font-size: 11.5pt; line-height: 1.25; }
+  table.kp-chem th, table.kp-chem td { padding: 2px 5px; }
+  table.kp-chem tbody tr > th:first-child { width: auto; }
+  table.kp-chem .kp-n { width: 7%; text-align: center; }
+  table.kp-chem th:nth-child(2), table.kp-chem td:nth-child(2), table.kp-chem th:nth-child(5), table.kp-chem td:nth-child(5) { width: 23%; }
+  table.kp-chem th:nth-child(3), table.kp-chem td:nth-child(3), table.kp-chem th:nth-child(6), table.kp-chem td:nth-child(6) { width: 20%; }
+  table.kp-chem td:nth-child(4), table.kp-chem th:nth-child(4) { border-left: 1.2pt solid #000; }
+  .kp-pt { border: 0.5pt solid #555; padding: 8px 10px; margin: 6px 0 10px; break-inside: avoid; }
+  .kp-pt-head strong { display: block; }
+  .kp-pt-head span { font-size: 11.5pt; font-style: italic; }
+  .kp-pt-grid { display: grid; grid-template-columns: 112mm 1fr; gap: 12px; align-items: center; margin-top: 6px; }
+  .kp-pt-img img { display: block; width: 100%; height: auto; }
+  .kp-pt-zones { font-size: 10.5pt; line-height: 1.3; font-style: italic; color: #222; }
+  .kp-pt-zones > b { font-style: normal; display: block; margin-bottom: 2px; }
+  .kp-pt-zones p { margin: 0 0 4px; text-align: left; }
+  .kp-pt-zones p b { font-style: normal; }
+  .kp-disclaimer { border: 0.5pt solid #000; padding: 6px 9px; font-size: 11pt; font-style: italic; margin: 10px 0; break-inside: avoid; text-align: justify; }
+  .kp-refs { break-inside: avoid; page-break-inside: avoid; }
+  .kp-refs ol { margin: 2px 0 0 20px; padding: 0; font-size: 11.5pt; }
+  .kp-refs li { margin: 0 0 3px; }
+  .kp-refs li a { color: #0b4f9c; text-decoration: underline; }
+  `;
+
+  /*
+   * Bộ nhận diện văn bản KIDUCO (lấy từ mẫu Word VN_WORD_PORTRAIL / VN_WORD_LANDSCAPE của phòng MKT):
+   * băng đầu trang + băng chân trang tràn hết khổ giấy, watermark khiên mờ giữa trang. Kích thước đúng như trong mẫu Word.
+   *   brand = { portrait: { header, footer }, landscape: { header, footer }, watermark }  (data URI ảnh PNG)
+   */
+  const LAYOUT = {
+    portrait: { size: 'A4 portrait', side: 20, top: 19, header: [210.2, 12.42], footer: [212.4, 25.3], footerShift: -2.3, mark: [129.7, 213.5] },
+    landscape: { size: 'A4 landscape', side: 18, top: 19, header: [296.8, 12.73], footer: null, footerShift: 0, mark: [81.0, 133.4] }
+  };
+  // Ảnh trong ô lề trang hiển thị theo kích thước gốc của ảnh → bọc PNG trong SVG có kích thước bằng mm để in đúng cỡ, sắc nét.
+  const sized = (png, [w, h]) => 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(
+    `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${w}mm" height="${h}mm" viewBox="0 0 ${w} ${h}"><image width="${w}" height="${h}" preserveAspectRatio="none" xlink:href="${png}"/></svg>`);
+
+  function pageRules(orientation, brand) {
+    const L = LAYOUT[orientation];
+    const set = brand && brand[orientation];
+    const withFooter = Boolean(set && set.footer && L.footer);
+    // Lề trái = lề phải để ảnh băng (canh từ mép vùng nội dung, lùi lại bằng text-indent âm) phủ đúng mép giấy.
+    return `@page { size: ${L.size}; margin: ${L.top}mm ${L.side}mm ${withFooter ? L.footer[1] + 6 : 14}mm ${L.side}mm;
+      ${set ? `@top-center { content: url("${sized(set.header, L.header)}"); vertical-align: top; line-height: 0; font-size: 0; text-align: left; text-indent: -${L.side}mm; }` : ''}
+      ${withFooter ? `@bottom-left { content: url("${sized(set.footer, L.footer)}"); vertical-align: bottom; line-height: 0; font-size: 0; text-align: left; text-indent: ${-L.side + L.footerShift}mm; }` : ''} }
+    .kp-watermark { position: fixed; left: 50%; top: 50%; width: ${L.mark[0]}mm; height: ${L.mark[1]}mm; transform: translate(-50%, -50%); opacity: .18; z-index: -1; }`;
+  }
+
+
+  function band(doctype, docCode, date, brand) {
+    return `${brand && brand.watermark ? `<img class="kp-watermark" src="${esc(brand.watermark)}" alt="">` : ''}
+    <header class="kp-band">
+      <span class="kp-doctype">${esc(doctype)}</span><span class="kp-doc">Số: ${esc(docCode)}</span>
+    </header>`;
+  }
+
+  const DISCLAIMER = 'Ghi chú: Thông tin trong tài liệu được KIDUCO tổng hợp từ catalogue, datasheet và website chính thức của nhà sản xuất tại thời điểm phát hành. Các giá trị giới hạn (nhiệt độ, áp suất, mô-men…) là giá trị độc lập theo công bố của hãng, không áp dụng đồng thời. Vui lòng liên hệ bộ phận kỹ thuật KIDUCO để được tư vấn lựa chọn theo điều kiện vận hành thực tế.';
+
+  function refsBlock(docs, num) {
+    if (!docs.length) return '';
+    return `<section class="kp-section kp-refs"><div class="kp-section-head">${num}. Tài liệu tham chiếu của nhà sản xuất</div>
+      <ol>${docs.map((d) => `<li><a href="${esc(d.url)}">${esc(d.label || 'Tài liệu của hãng')}</a></li>`).join('')}</ol></section>`;
+  }
+
+  // ---------------- Tờ dữ liệu chi tiết ----------------
+  const DATASHEET_CSS = `
+  .kp-hero { display: grid; grid-template-columns: 1fr 58mm; gap: 14px; align-items: start; margin: 0 0 12px; }
+  .kp-eyebrow { font-size: 11pt; text-transform: uppercase; letter-spacing: .6px; }
+  .kp-title { font-size: 22pt; line-height: 1.15; margin: 2px 0 4px; font-weight: bold; }
+  .kp-chips { font-size: 11.5pt; font-style: italic; margin: 0 0 8px; }
+  table.kp-facts { font-size: 12pt; margin: 0; }
+  table.kp-facts tbody tr > th:first-child { width: 42%; }
+  .kp-photo { border: 0.5pt solid #555; display: grid; place-items: center; padding: 6px; min-height: 50mm; }
+  .kp-photo img { max-height: 48mm; max-width: 100%; object-fit: contain; }
+  .kp-photo em { font-size: 11pt; }
+  .kp-toc { margin: 0 0 14px; font-size: 12pt; }
+  .kp-toc b { display: block; text-transform: uppercase; margin-bottom: 2px; }
+  .kp-toc ol { columns: 2; column-gap: 10mm; margin: 0; padding-left: 22px; }
+  `;
+
+  function buildDatasheet(data, { brand = null, date = new Date(), line = '' } = {}) {
+    const docCode = `KDC-TDS-${slug(data.title).toUpperCase().slice(0, 28)}-${stamp(date)}`;
+    const facts = keyFacts(data.sections);
+    const refNum = data.sections.length + 1;
+    const html = `<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<title>${esc(`KIDUCO — Tài liệu kỹ thuật — ${data.title}`)}</title>
+<style>${pageRules('portrait', brand)}${BASE_CSS}${DATASHEET_CSS}</style></head><body>
+${band('Tài liệu kỹ thuật', docCode, date, brand)}
+<section class="kp-hero">
+  <div>
+    <div class="kp-eyebrow">${esc(data.eyebrow || line)}</div>
+    <h1 class="kp-title">${esc(data.title)}</h1>
+    ${data.subtitle.length ? `<div class="kp-chips">${data.subtitle.map(esc).join(' &nbsp;|&nbsp; ')}</div>` : ''}
+    ${facts.length ? `<table class="kp-facts"><tbody>${facts.map((f) => `<tr><th>${esc(f.label)}</th><td>${esc(f.value)}</td></tr>`).join('')}</tbody></table>` : ''}
+  </div>
+  <div class="kp-photo">${data.image ? `<img src="${esc(data.image)}" alt="${esc(data.title)}">` : '<em>Chưa có ảnh từ nhà sản xuất</em>'}</div>
+</section>
+<nav class="kp-toc"><b>Nội dung tài liệu</b><ol>${data.sections.map((s) => `<li>${esc(s.title)}</li>`).join('')}${data.docs.length ? '<li>Tài liệu tham chiếu của nhà sản xuất</li>' : ''}</ol></nav>
+${data.sections.map((s) => `<section class="kp-section"><div class="kp-section-head">${esc(s.num)}. ${esc(s.title)}</div><div class="kp-section-body">${s.body.innerHTML}</div></section>`).join('\n')}
+${refsBlock(data.docs, refNum)}
+<div class="kp-disclaimer">${esc(DISCLAIMER)}</div>
 </body></html>`;
+    return { html, filename: `KIDUCO-Tai-lieu-ky-thuat-${slug(data.title)}-${stamp(date)}` };
+  }
+
+  // ---------------- Bảng so sánh ----------------
+  function extractComparison(dialog) {
+    const table = dialog.querySelector('table.comparison-table, table');
+    const heading = text(dialog.querySelector('h2, h3')).replace(/×/g, '').trim();
+    const headCells = [...table.tHead.rows[0].cells].slice(1);
+    const products = headCells.map((th) => {
+      const brand = text(th.querySelector('.cmp-brand'));
+      const sub = text(th.querySelector('.cmp-sub'));
+      const name = text(th).replace(brand, '').replace(sub, '').trim();
+      return { brand, name, sub, image: '' };
+    });
+    const groups = [];
+    let current = null;
+    const docs = [];
+    [...table.tBodies].flatMap((tb) => [...tb.rows]).forEach((tr) => {
+      const cells = [...tr.cells];
+      if (tr.classList.contains('compare-section-header') || (cells.length === 1 && cells[0].colSpan > 1)) {
+        current = { title: text(tr).replace(/^\d+\s*/, '').replace(/^[·•\-–\s]+/, ''), rows: [] };
+        groups.push(current);
+        return;
+      }
+      const label = text(cells[0]);
+      if (/^ảnh sản phẩm$/i.test(label)) {
+        cells.slice(1).forEach((c, i) => { const img = c.querySelector('img'); if (img && products[i]) products[i].image = img.getAttribute('src'); });
+        return;
+      }
+      if (isInternal(label)) return;
+      if (!current) { current = { title: 'Thông số', rows: [] }; groups.push(current); }
+      const values = cells.slice(1).map((c, ci) => {
+        const copy = clean(c);
+        copy.querySelectorAll('a[href^="http"]').forEach((a) => docs.some((d) => d.url === a.href) || docs.push({ label: `${products[ci] ? products[ci].name + " — " : ""}${text(a)}`, url: a.href }));
+        return copy.innerHTML.trim();
+      });
+      current.rows.push({ label, values });
+    });
+    return { heading, products, groups: groups.filter((g) => g.rows.length), docs };
+  }
+
+  const COMPARE_CSS = `
+  .kp-ctitle { margin: 0 0 8px; }
+  .kp-ctitle h1 { margin: 0; font-size: 20pt; font-weight: bold; }
+  .kp-ctitle span { font-size: 11.5pt; font-style: italic; }
+  .kp-cards { display: grid; gap: 8px; margin: 0 0 12px; }
+  .kp-card { border: 0.5pt solid #555; display: grid; grid-template-columns: 32mm 1fr; gap: 8px; padding: 6px; break-inside: avoid; }
+  .kp-card .kp-photo { min-height: 28mm; border: 0; padding: 0; }
+  .kp-card .kp-photo img { max-height: 28mm; }
+  .kp-card .kp-brand { font-size: 11pt; text-transform: uppercase; }
+  .kp-card .kp-name { font-weight: bold; font-size: 13pt; line-height: 1.2; margin: 1px 0 3px; }
+  .kp-card .kp-sub { font-size: 11pt; font-style: italic; }
+  .kp-card ul { margin: 3px 0 0; padding: 0; list-style: none; font-size: 11pt; line-height: 1.3; }
+  .kp-card li b { font-weight: bold; }
+  table.kp-cmp { table-layout: fixed; font-size: 11.5pt; }
+  table.kp-cmp tbody tr > th:first-child { width: auto; }
+  table.kp-cmp col.kp-label { width: 22%; }
+  table.kp-cmp thead th small { display: block; font-weight: normal; font-size: 10.5pt; text-transform: uppercase; }
+  table.kp-cmp tr.kp-group td { background: #d9d9d9; font-weight: bold; text-transform: uppercase; font-size: 11.5pt; }
+  table.kp-cmp tr.kp-group { break-after: avoid; }
+  table.kp-cmp tr.kp-diff > th::after { content: " (*)"; font-weight: normal; }
+  .kp-legend { font-size: 11pt; font-style: italic; margin: 4px 0 0; }
+  `;
+
+  function cardFacts(data, index, max = 4) {
+    const pairs = data.groups.flatMap((g) => g.rows).map((r) => [r.label, (r.values[index] || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()]);
+    return pickFacts(pairs.filter(([, v]) => v.length <= 48), max);
+  }
+
+  function buildComparison(data, { brand = null, date = new Date(), line = '' } = {}) {
+    const letters = 'ABCDEFGH';
+    const docCode = `KDC-CMP-${slug(line || data.heading).toUpperCase().slice(0, 24)}-${stamp(date)}`;
+    const n = data.products.length;
+    const rowCount = data.groups.reduce((s, g) => s + g.rows.length, 0);
+    const norm = (v) => v.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
+    const body = data.groups.map((g, gi) => `<tr class="kp-group"><td colspan="${n + 1}">${gi + 1}. ${esc(g.title)}</td></tr>` +
+      g.rows.map((r) => {
+        const filled = r.values.map(norm).filter((v) => v && v !== '—');
+        const diff = gi > 0 && filled.length > 1 && new Set(filled).size > 1;
+        return `<tr class="${diff ? 'kp-diff' : ''}"><th>${esc(r.label)}</th>${r.values.map((v) => `<td>${v || '—'}</td>`).join('')}</tr>`;
+      }).join('')).join('\n');
+    const html = `<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<title>${esc(`KIDUCO — Bảng so sánh kỹ thuật — ${data.heading}`)}</title>
+<style>${pageRules('landscape', brand)}${BASE_CSS}${DATASHEET_CSS}${COMPARE_CSS}</style></head><body>
+${band('Bảng so sánh kỹ thuật', docCode, date, brand)}
+<section class="kp-cards" style="grid-template-columns: repeat(${Math.min(n, 4)}, 1fr)">
+${data.products.map((p, i) => `<div class="kp-card"><div class="kp-photo">${p.image ? `<img src="${esc(p.image)}" alt="${esc(p.name)}">` : '<em>Chưa có ảnh</em>'}</div>
+<div><div class="kp-brand">${letters[i]}. ${esc(p.brand)}</div><div class="kp-name">${esc(p.name)}</div>${p.sub ? `<div class="kp-sub">${esc(p.sub)}</div>` : ''}<ul>${cardFacts(data, i).map((f) => `<li>${esc(f.label)}: <b>${esc(f.value)}</b></li>`).join('')}</ul></div></div>`).join('')}
+</section>
+<table class="kp-cmp"><colgroup><col class="kp-label">${data.products.map(() => '<col>').join('')}</colgroup>
+<thead><tr><th>Tiêu chí kỹ thuật</th>${data.products.map((p, i) => `<th><small>${letters[i]}. ${esc(p.brand)}</small>${esc(p.name)}</th>`).join('')}</tr></thead>
+<tbody>${body}</tbody></table>
+<p class="kp-legend">(*) Chỉ tiêu có giá trị khác nhau giữa các sản phẩm. Dấu “—”: hãng chưa công bố hoặc không áp dụng.</p>
+${refsBlock(data.docs, data.groups.length + 1)}
+<div class="kp-disclaimer">${esc(DISCLAIMER)}</div>
+</body></html>`;
+    return { html, filename: `KIDUCO-So-sanh-${slug(line || data.heading)}-${stamp(date)}` };
+  }
+
+
+  // =====================================================================================
+  // Tích hợp vào Material Finder: nút "Xuất PDF" trong hộp so sánh và hộp chi tiết của mọi dòng.
+  // =====================================================================================
+  // Ảnh nhận diện (mẫu Word VN_WORD_PORTRAIL / VN_WORD_LANDSCAPE). Khi build Material-Finder.html,
+  // builder nhúng các ảnh trong thư mục app/assets/brand thành data URI để file chạy được không cần mạng.
+  const BRAND_SRC = {
+    portrait: { header: 'assets/brand/header-portrait.png', footer: 'assets/brand/footer-portrait.png' },
+    landscape: { header: 'assets/brand/header-landscape.png' },
+    watermark: 'assets/brand/watermark.png'
+  };
+  const SKIP_DIALOGS = new Set(['requestedDialog']); // hộp đối chiếu danh mục trong ảnh, không phải so sánh sản phẩm
+
+  // Ảnh đặt trong SVG (băng đầu/chân trang) phải là data URI; khi chạy từ thư mục app/ thì đọc file và chuyển đổi.
+  const dataUriCache = new Map();
+  async function toDataUri(src) {
+    if (!src || /^data:/.test(src)) return src;
+    if (!dataUriCache.has(src)) {
+      dataUriCache.set(src, fetch(src).then((r) => r.blob()).then((blob) => new Promise((resolve) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result);
+        reader.onerror = () => resolve(src);
+        reader.readAsDataURL(blob);
+      })).catch(() => src));
+    }
+    return dataUriCache.get(src);
+  }
+  async function brandAssets() {
+    return {
+      portrait: { header: await toDataUri(BRAND_SRC.portrait.header), footer: await toDataUri(BRAND_SRC.portrait.footer) },
+      landscape: { header: await toDataUri(BRAND_SRC.landscape.header) },
+      watermark: BRAND_SRC.watermark
+    };
   }
 
   function print(html, filename) {
@@ -82,58 +417,81 @@
       win.document.title = filename;
       win.addEventListener('afterprint', cleanup);
       setTimeout(cleanup, 60000);
-      win.focus();
-      win.print();
+      // Chờ ảnh (ảnh sản phẩm, watermark) tải xong rồi mới mở hộp thoại in.
+      const images = [...win.document.images].filter((img) => !img.complete);
+      Promise.all(images.map((img) => new Promise((done) => { img.onload = img.onerror = done; }))).then(() => {
+        win.focus();
+        win.print();
+      });
     }, { once: true });
     frame.srcdoc = html;
     document.body.append(frame);
   }
 
-  function exportDialog(dialog) {
-    const table = dialog?.querySelector('table');
-    if (!table) return false;
-    const line = document.getElementById('currentLineLabel')?.textContent.trim() || 'Sản phẩm';
-    const date = new Date();
-    const html = buildDocument({
-      heading: dialog.querySelector('.modal-heading h2')?.textContent.trim() || '',
-      line,
-      tableHtml: cleanTable(table),
-      notes: [...dialog.querySelectorAll('.detail-note')].map((note) => note.textContent.trim()).filter(Boolean),
-      date,
-      logoSrc: document.querySelector('.brand-logo')?.getAttribute('src') || '',
-      productCount: Math.max(0, table.querySelectorAll('thead th').length - 1)
-    });
-    const filename = `KIDUCO-So-sanh-${slug(line)}-${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
-    api.print(html, filename);
+  const currentLine = () => document.getElementById('currentLineLabel')?.textContent.trim() || '';
+
+  async function exportDialog(dialog) {
+    if (!dialog?.querySelector('table')) return false;
+    const built = buildComparison(extractComparison(dialog), { brand: await brandAssets(), line: currentLine() });
+    api.print(built.html, built.filename);
+    return true;
+  }
+
+  async function exportDetail(dialog) {
+    if (!dialog?.querySelector('.profile-section-card')) return false;
+    const built = buildDatasheet(extractDetail(dialog), { brand: await brandAssets(), line: currentLine() });
+    api.print(built.html, built.filename);
     return true;
   }
 
   function ensureButton(dialog) {
-    if (!dialog.matches?.('dialog.comparison-dialog') || SKIP_DIALOGS.has(dialog.id)) return;
-    const heading = dialog.querySelector('.modal-heading');
-    if (!heading || heading.querySelector('[data-compare-pdf]')) return;
-    const button = document.createElement('button');
-    button.type = 'button';
-    button.className = 'secondary-button compare-pdf-button';
-    button.dataset.comparePdf = '';
-    button.title = 'Xuất bảng so sánh ra PDF (khổ A4 ngang)';
-    button.textContent = 'Xuất PDF';
-    const close = heading.querySelector('.icon-button, [data-close], [aria-label^="Đóng"]');
-    close ? heading.insertBefore(button, close) : heading.append(button);
+    if (!dialog.matches || SKIP_DIALOGS.has(dialog.id)) return;
+    if (dialog.matches('dialog.comparison-dialog')) {
+      const heading = dialog.querySelector('.modal-heading');
+      if (!heading || heading.querySelector('[data-compare-pdf]')) return;
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'secondary-button compare-pdf-button';
+      button.dataset.comparePdf = '';
+      button.title = 'Xuất bảng so sánh kỹ thuật ra PDF (A4 ngang, mẫu văn bản KIDUCO)';
+      button.textContent = 'Xuất PDF';
+      const close = heading.querySelector('.icon-button, [data-close], [aria-label^="Đóng"]');
+      close ? heading.insertBefore(button, close) : heading.append(button);
+      return;
+    }
+    if (dialog.matches('dialog.detail-dialog')) {
+      const sidebar = dialog.querySelector('.detail-sidebar');
+      if (!sidebar || sidebar.querySelector('[data-detail-pdf]') || !dialog.querySelector('.profile-section-card')) return;
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'secondary-button detail-pdf-button';
+      button.dataset.detailPdf = '';
+      button.title = 'Xuất tài liệu kỹ thuật của sản phẩm ra PDF (A4 dọc, mẫu văn bản KIDUCO)';
+      button.textContent = 'Xuất PDF tài liệu kỹ thuật';
+      const note = sidebar.querySelector(':scope > small');
+      note ? sidebar.insertBefore(button, note) : sidebar.append(button);
+    }
   }
 
   document.addEventListener('click', (event) => {
-    const button = event.target.closest?.('[data-compare-pdf]');
-    if (button) exportDialog(button.closest('dialog'));
+    const compare = event.target.closest?.('[data-compare-pdf]');
+    if (compare) { api.exportDialog(compare.closest('dialog')); return; }
+    const detail = event.target.closest?.('[data-detail-pdf]');
+    if (detail) api.exportDetail(detail.closest('dialog'));
   });
 
-  // Hộp so sánh được tạo/vẽ lại ở nhiều nơi; gắn nút mỗi khi một hộp mở.
+  // Hộp so sánh / chi tiết được tạo và vẽ lại ở nhiều nơi: gắn nút mỗi khi một hộp mở hoặc nội dung đổi.
   new MutationObserver((records) => {
     for (const record of records) {
       if (record.type === 'attributes' && record.target.open) ensureButton(record.target);
+      if (record.type === 'childList') {
+        const dialog = record.target.closest?.('dialog[open]');
+        if (dialog) ensureButton(dialog);
+      }
     }
-  }).observe(document.documentElement, { subtree: true, attributes: true, attributeFilter: ['open'] });
+  }).observe(document.documentElement, { subtree: true, childList: true, attributes: true, attributeFilter: ['open'] });
 
-  const api = { buildDocument, exportDialog, print, ensureButton };
+  const api = { exportDialog, exportDetail, print, ensureButton, extractDetail, extractComparison, buildDatasheet, buildComparison, brandAssets, keyFacts };
   root.ComparePdf = api;
+  root.KiducoPdf = api;
 })(window);
