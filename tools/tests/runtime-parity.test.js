@@ -28,7 +28,7 @@ test('baseline has the expected product counts', () => {
     KTR_SPIDER_DATA: 64,
     NARA_SAMYANG_DATA: 6,
     CINCHSEAL_DATA: 10,
-    BEARING_ISOLATOR_DATA: 5,
+    BEARING_ISOLATOR_DATA: 7,
     SHAFT_COUPLING_DATA: 17,
     GLAND_PACKING_DATA: 17,
     SPIRAL_WOUND_DATA: 36

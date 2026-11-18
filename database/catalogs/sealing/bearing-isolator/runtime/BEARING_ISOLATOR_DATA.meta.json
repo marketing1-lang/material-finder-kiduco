@@ -14,7 +14,7 @@
   "derived": [],
   "value": {
     "schema_version": 1,
-    "retrieved_date": "2026-11-13",
+    "retrieved_date": "2026-11-18",
     "brand": "Garlock",
     "product_brand": "KLOZURE®",
     "country": "Hoa Kỳ",
@@ -91,6 +91,48 @@
         "owner": "Garlock",
         "title": "Discontinued Bearing Isolators",
         "url": "https://legacy.garlock.com/en/products/discontinued-bearing-isolators"
+      },
+      {
+        "id": "kiduco-pur",
+        "owner": "KIDUCO",
+        "title": "Phớt Làm Kín Garlock Klozure® Bearing Isolators Pur-Gard™",
+        "url": "https://www.kiduco.com.vn/vong-lam-kin-bom-garlock-klozure-bearing-isolators-pur-gard"
+      },
+      {
+        "id": "kiduco-micro",
+        "owner": "KIDUCO",
+        "title": "Phớt Làm Kín Garlock Klozure® Bearing Isolators Micro-Tec® II",
+        "url": "https://www.kiduco.com.vn/vong-lam-kin-bom-garlock-klozure-bearing-isolators-micro-tec-ii"
+      },
+      {
+        "id": "garlock-pur",
+        "owner": "Garlock",
+        "title": "PUR-GARD™ Bearing Isolators for Food Processing",
+        "url": "https://legacy.garlock.com/en/products/pur-gard-fda-bearing-isolator"
+      },
+      {
+        "id": "garlock-pur-brochure",
+        "owner": "Garlock",
+        "title": "PUR-GARD™ Garlock KLOZURE® Bearing Isolator Brochure (KLZ 2-116, 06.2018)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_KLZ_2-116_PUR-GARD_06.2018_LR_EN-NA_0.pdf"
+      },
+      {
+        "id": "garlock-micro",
+        "owner": "Garlock",
+        "title": "MICRO-TEC® II Bearing Isolators",
+        "url": "https://legacy.garlock.com/en/products/micro-tec-ii-bearing-isolators"
+      },
+      {
+        "id": "garlock-micro-flyer",
+        "owner": "Garlock",
+        "title": "MICRO-TEC® II Bearing Isolator Flyer (KLZ 2-78, 03.2015)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Bearing_Isolator_Flyer_MICRO-TEC_EN-NA_KLZ2-78_032015LR.pdf"
+      },
+      {
+        "id": "garlock-family-brochure",
+        "owner": "Garlock",
+        "title": "Garlock KLOZURE® Bearing Isolator Family Brochure (KLZ 2-74, 06.2017)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_KLZ%202-74_Bearing_Iso_Family_06-2017_LR_EN-NA.pdf"
       }
     ],
     "exclusions": [

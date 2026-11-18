@@ -1,6 +1,6 @@
 window.BEARING_ISOLATOR_DATA = {
   "schema_version": 1,
-  "retrieved_date": "2026-11-13",
+  "retrieved_date": "2026-11-18",
   "brand": "Garlock",
   "product_brand": "KLOZURE®",
   "country": "Hoa Kỳ",
@@ -77,6 +77,48 @@ window.BEARING_ISOLATOR_DATA = {
       "owner": "Garlock",
       "title": "Discontinued Bearing Isolators",
       "url": "https://legacy.garlock.com/en/products/discontinued-bearing-isolators"
+    },
+    {
+      "id": "kiduco-pur",
+      "owner": "KIDUCO",
+      "title": "Phớt Làm Kín Garlock Klozure® Bearing Isolators Pur-Gard™",
+      "url": "https://www.kiduco.com.vn/vong-lam-kin-bom-garlock-klozure-bearing-isolators-pur-gard"
+    },
+    {
+      "id": "kiduco-micro",
+      "owner": "KIDUCO",
+      "title": "Phớt Làm Kín Garlock Klozure® Bearing Isolators Micro-Tec® II",
+      "url": "https://www.kiduco.com.vn/vong-lam-kin-bom-garlock-klozure-bearing-isolators-micro-tec-ii"
+    },
+    {
+      "id": "garlock-pur",
+      "owner": "Garlock",
+      "title": "PUR-GARD™ Bearing Isolators for Food Processing",
+      "url": "https://legacy.garlock.com/en/products/pur-gard-fda-bearing-isolator"
+    },
+    {
+      "id": "garlock-pur-brochure",
+      "owner": "Garlock",
+      "title": "PUR-GARD™ Garlock KLOZURE® Bearing Isolator Brochure (KLZ 2-116, 06.2018)",
+      "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_KLZ_2-116_PUR-GARD_06.2018_LR_EN-NA_0.pdf"
+    },
+    {
+      "id": "garlock-micro",
+      "owner": "Garlock",
+      "title": "MICRO-TEC® II Bearing Isolators",
+      "url": "https://legacy.garlock.com/en/products/micro-tec-ii-bearing-isolators"
+    },
+    {
+      "id": "garlock-micro-flyer",
+      "owner": "Garlock",
+      "title": "MICRO-TEC® II Bearing Isolator Flyer (KLZ 2-78, 03.2015)",
+      "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Bearing_Isolator_Flyer_MICRO-TEC_EN-NA_KLZ2-78_032015LR.pdf"
+    },
+    {
+      "id": "garlock-family-brochure",
+      "owner": "Garlock",
+      "title": "Garlock KLOZURE® Bearing Isolator Family Brochure (KLZ 2-74, 06.2017)",
+      "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_KLZ%202-74_Bearing_Iso_Family_06-2017_LR_EN-NA.pdf"
     }
   ],
   "exclusions": [
@@ -210,8 +252,11 @@ window.BEARING_ISOLATOR_DATA = {
       "kiduco_url": "https://www.kiduco.com.vn/vong-lam-kin-bom-garlock-klozure-bearing-isolators-guardian",
       "source_ids": [
         "kiduco-guardian",
-        "garlock-guardian"
-      ]
+        "garlock-guardian",
+        "garlock-family-brochure"
+      ],
+      "shaft_min_mm": 22.2,
+      "shaft_max_mm": 590.6
     },
     {
       "id": "garlock-split-guardian",
@@ -338,8 +383,11 @@ window.BEARING_ISOLATOR_DATA = {
       "kiduco_url": "https://www.kiduco.com.vn/san-pham-vat-lieu-lam-kin-garlock-trong-day-chuyen-san-xuat-thep",
       "source_ids": [
         "kiduco-steel",
-        "garlock-iso"
-      ]
+        "garlock-iso",
+        "garlock-family-brochure"
+      ],
+      "shaft_min_mm": 22.2,
+      "shaft_max_mm": 279.4
     },
     {
       "id": "garlock-sgi",
@@ -397,7 +445,143 @@ window.BEARING_ISOLATOR_DATA = {
       "kiduco_url": "https://www.kiduco.com.vn/san-pham-vat-lieu-lam-kin-garlock-trong-day-chuyen-san-xuat-thep",
       "source_ids": [
         "kiduco-steel",
-        "garlock-sgi"
+        "garlock-sgi",
+        "garlock-family-brochure"
+      ],
+      "shaft_min_mm": 22.2,
+      "shaft_max_mm": 152.4
+    },
+    {
+      "id": "garlock-pur-gard",
+      "name": "KLOZURE® PUR-GARD™",
+      "series": "PUR-GARD",
+      "brand": "Garlock",
+      "origin": "Chưa công bố",
+      "summary": "Phớt mê cung không tiếp xúc cho ngành chế biến thực phẩm: vật liệu đạt FDA, phát hiện được bằng máy dò kim loại và soi X-quang.",
+      "applications": [
+        "Bơm",
+        "Động cơ",
+        "Hộp số",
+        "Thiết bị quay"
+      ],
+      "conditions": [
+        "Rửa áp lực cao (wash-down)",
+        "Vùng nguy hiểm Zone 1 / Zone 2"
+      ],
+      "lubrication": [],
+      "split_solid": [
+        "Nguyên khối",
+        "Dạng tách"
+      ],
+      "configurations": [
+        "Có bích",
+        "Mặt cắt nhỏ",
+        "Không bích",
+        "Bề rộng hẹp",
+        "Gối đỡ tách",
+        "Trục bậc",
+        "Lắp đứng",
+        "Dạng tách"
+      ],
+      "materials": [
+        "Inox 316 (rotor và stator)",
+        "O-ring FKM DETECTOMER® phát hiện được bằng máy dò kim loại"
+      ],
+      "temp_min_c": -30,
+      "temp_max_c": 204,
+      "max_surface_speed_m_s": 60.9,
+      "misalignment_mm": 0.51,
+      "axial_motion_mm": 0.38,
+      "pressure_max_bar": 0,
+      "ip_rating": "IP66: có bích, mặt cắt nhỏ, gối đỡ tách, trục bậc, lắp đứng, dạng tách · IP55: không bích, không bích bề rộng hẹp",
+      "standards": [
+        "FDA",
+        "IP66",
+        "IP55"
+      ],
+      "features": [
+        "Vòng unitizing được cấp bằng sáng chế: không tiếp xúc kim loại–kim loại",
+        "Rãnh O-ring Cam-Lock: lắp bằng tay, không cần máy ép",
+        "Thiết kế không tiếp xúc giảm ma sát trục và tiêu hao năng lượng",
+        "Phát hiện được bằng máy dò kim loại và X-quang"
+      ],
+      "official_url": "https://legacy.garlock.com/en/products/pur-gard-fda-bearing-isolator",
+      "kiduco_url": "https://www.kiduco.com.vn/vong-lam-kin-bom-garlock-klozure-bearing-isolators-pur-gard",
+      "source_ids": [
+        "kiduco-pur",
+        "garlock-pur",
+        "garlock-pur-brochure"
+      ]
+    },
+    {
+      "id": "garlock-micro-tec-ii",
+      "name": "KLOZURE® MICRO-TEC® II",
+      "series": "MICRO-TEC II",
+      "brand": "Garlock",
+      "origin": "Hoa Kỳ",
+      "summary": "Phớt cách li ổ trục kim loại có lớp lọc xốp vi bọt (microcellular) chặn bụi trong không khí; cùng ưu điểm với GUARDIAN.",
+      "applications": [
+        "Bơm",
+        "Động cơ",
+        "Thiết bị quay"
+      ],
+      "conditions": [
+        "Bụi trong không khí nhiều",
+        "Khai thác mỏ",
+        "Nhà máy xay (đường, bột)",
+        "Nhà máy nhiệt điện than"
+      ],
+      "lubrication": [],
+      "split_solid": [
+        "Nguyên khối",
+        "Dạng tách"
+      ],
+      "configurations": [
+        "Có bích",
+        "Mặt cắt nhỏ",
+        "Không bích",
+        "Bề rộng hẹp",
+        "Trục bậc",
+        "Gối đỡ tách",
+        "Lắp đứng",
+        "Gắn bề mặt"
+      ],
+      "materials": [
+        "Đồng / Bronze (tiêu chuẩn, đạt API 610)",
+        "Inox 316 theo yêu cầu",
+        "Xốp vi bọt silicone ô kín (lọc khí)",
+        "O-ring fluoroelastomer"
+      ],
+      "temp_min_c": -30,
+      "temp_max_c": 204,
+      "max_surface_speed_m_s": 22.9,
+      "misalignment_mm": 0.51,
+      "axial_motion_mm": 0.64,
+      "pressure_max_bar": null,
+      "shaft_min_mm": 22.2,
+      "shaft_max_mm": 590.6,
+      "ip_rating": "IP65–IP66 theo NEMA MG 1-2003, tùy cấu hình",
+      "standards": [
+        "API 610",
+        "IEEE 841",
+        "NEMA MG 1",
+        "MSHA",
+        "IP65",
+        "IP66"
+      ],
+      "features": [
+        "Lớp lọc xốp vi bọt chặn bụi lọt vào buồng ổ trục",
+        "Vòng unitizing được cấp bằng sáng chế: không tiếp xúc kim loại–kim loại",
+        "Rãnh O-ring Cam-Lock: lắp bằng tay, không cần máy ép",
+        "Mặt cắt nhỏ lắp được khe từ 4,76 mm"
+      ],
+      "official_url": "https://legacy.garlock.com/en/products/micro-tec-ii-bearing-isolators",
+      "kiduco_url": "https://www.kiduco.com.vn/vong-lam-kin-bom-garlock-klozure-bearing-isolators-micro-tec-ii",
+      "source_ids": [
+        "kiduco-micro",
+        "garlock-micro",
+        "garlock-micro-flyer",
+        "garlock-family-brochure"
       ]
     }
   ]

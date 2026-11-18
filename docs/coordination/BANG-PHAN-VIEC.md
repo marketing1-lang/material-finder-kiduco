@@ -22,11 +22,18 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 | Thống nhất khuôn bảng so sánh các dòng | Claude | xong | `app/compare-table.js` (mới), `app/product-compare.js`, `app/nozzle-ui.js`, `app/ktr-spider-ui-extended.js`, `app/spiral-wound-finder.js`, `app/gland-packing-finder.js`, `app/app.js` (openComparison), `app/index.template`, `Material-Finder.html`, `tools/test-compare-uniform-ui.js` (mới) | |
 | So sánh cho phớt trục quay, động cơ hộp số, khớp nối trục | Claude | xong | `app/cinchseal-data.js` (chỉ phần code finder sau dòng dữ liệu), `app/nara-samyang-finder.js`, `app/shaft-coupling-finder.js`, `Material-Finder.html`, `tools/test-compare-uniform-ui.js` | Không đụng chặn ổ trục (việc ChatGPT đang tạm dừng) |
 | Mục "Thông tin bổ sung" trong bảng so sánh | Claude | xong | `app/compare-table.js`, `app/app.js` (openComparison), `app/gland-packing-finder.js`, `app/spiral-wound-finder.js`, `app/cinchseal-data.js` (phần code), `app/nara-samyang-finder.js`, `app/shaft-coupling-finder.js`, `app/styles.css`, `Material-Finder.html`, `tools/test-compare-uniform-ui.js` | |
-| Bổ sung dữ liệu phớt cách li ổ trục (PUR-GARD, MICRO-TEC II, dải cỡ trục) | Claude | đang làm | `database/catalogs/sealing/bearing-isolator/`, `app/bearing-isolator-data.js` (sinh từ database), `database/reports/migration/runtime-baseline.json`, `tools/tests/database-foundation.test.js`, `Material-Finder.html` | Chỉ dữ liệu; không sửa `app/bearing-isolator-finder.js` (việc ChatGPT) |
+| Bổ sung dữ liệu phớt cách li ổ trục (PUR-GARD, MICRO-TEC II, dải cỡ trục) | Claude | xong | `database/catalogs/sealing/bearing-isolator/`, `app/bearing-isolator-data.js` (sinh từ database), `database/reports/migration/runtime-baseline.json`, `tools/tests/database-foundation.test.js`, `Material-Finder.html` | Chỉ dữ liệu; không sửa `app/bearing-isolator-finder.js` (việc ChatGPT) |
 
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-18 · Claude (dữ liệu phớt cách li ổ trục)
+- Danh mục "Phớt Cách Li Ổ Trục" trên kiduco.com.vn chỉ có hãng Garlock, 7 dòng KLOZURE. Database trước đó có 5; đã thêm **PUR-GARD™** và **MICRO-TEC® II** (nguồn: trang KIDUCO, trang sản phẩm legacy.garlock.com, brochure PUR-GARD 2018, flyer MICRO-TEC II 2015, brochure họ sản phẩm 2017). Cả hai `needs-review`.
+- Bổ sung trường mới `shaft_min_mm` / `shaft_max_mm` (dải cỡ trục, cấu hình có bích) cho GUARDIAN 22,2–590,6, SGi 22,2–152,4, ISO-GARD 22,2–279,4, MICRO-TEC II 22,2–590,6 mm (brochure 2017). FLOOD-GARD, Split GUARDIAN, PUR-GARD: hãng không nêu → không có trường này.
+- MICRO-TEC II: `pressure_max_bar: null` (hãng không công bố); mâu thuẫn nhiệt độ min (-34 °C flyer 2015 / -30 °C brochure 2017) ghi trong `notes`. PUR-GARD: `origin: "Chưa công bố"`, áp suất "Ambient" → 0.
+- Đã dựng lại `app/bearing-isolator-data.js` từ database (`build-runtime-data.js --global BEARING_ISOLATOR_DATA`) và cập nhật baseline (chỉ `BEARING_ISOLATOR_DATA` đổi). Test đếm sản phẩm: 638 (database-foundation), 7 (runtime-parity).
+- **Cho ChatGPT (finder chặn ổ trục):** `app/bearing-isolator-finder.js` chưa dùng `shaft_min_mm/shaft_max_mm` và cần chịu được `pressure_max_bar: null`. Claude không sửa file finder.
 
 ### 2026-11-18 · Claude (ảnh tràn khung trong hộp chi tiết)
 - Chủ dự án báo một số ảnh tràn khỏi khung khi mở chi tiết. Đã đo mọi sản phẩm ở mọi dòng (máy tính + điện thoại): chỉ gioăng xoắn bị (36/36).
