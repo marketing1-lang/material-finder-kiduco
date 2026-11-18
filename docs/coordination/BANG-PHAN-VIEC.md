@@ -33,6 +33,11 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
 
+### 2026-11-18 · Claude (ảnh thực tế cho khóa trục côn)
+- 66/67 bản ghi có ảnh `app/assets/locking-assembly/<id>.webp` (≤600 px, tổng ~1,3 MB) + `images[]` trong database (pageUrl = trang hãng): MAV 27 (trang sản phẩm MAV trên DirectIndustry), RINGFEDER 15 (ringfeder.com), KTR 14 (ktr.com — chỉ thêm `images`, không đổi dữ liệu khác của bản ghi Codex), ETP 5 (etp.se), REACH 5 (cắt từ catalogue PDF REACH, trang 6/8/9/11/24). ETP-EXPRESS R để trống (hãng không có ảnh riêng).
+- Builder: thêm `'locking-assembly-data.js': 'locking-assembly'` vào `INLINE_IMAGE_FILES` để ảnh nhúng base64 vào `Material-Finder.html`. Commit chỉ đúng dòng này (qua patch vào index); phần sửa dở của Codex trong builder vẫn chưa commit. HTML đã build và sắp lại thứ tự script.
+- Test: thêm kiểm tra ảnh trong `locking-assembly-kiduco-brands.test.js`; `tools/tests` 49/49; UI khóa trục côn PASS; bảng so sánh PASS.
+
 ### 2026-11-18 · Claude (gán kiểu khóa cho dòng còn "Chưa công bố")
 - Theo mô tả trang sản phẩm hãng: MAV 1061, 1062, 4061, 5061, 6901, 6902, 6002, 1261 → tự định tâm; **MAV 2005 → không tự định tâm** (hãng ghi "not self-centering, self-releasing"); RfN 7012, 7012.2 → không tự định tâm. Thêm nguồn trang sản phẩm vào từng bản ghi. MAV 2005: trang DirectIndustry ghi Mt max 190.000 Nm khác bảng catalogue 562.000 Nm — giữ giá trị bảng, đã ghi chú.
 - Còn trống (nguồn không nêu định tâm, không suy luận): REACH 01/02/04/19, MAV 3012/3022/3023.

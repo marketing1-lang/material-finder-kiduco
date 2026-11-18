@@ -19,6 +19,18 @@ test('the four KIDUCO locking-assembly brands are registered', () => {
   for (const id of BRANDS) assert.ok(brands.some(brand => brand.id === id), `${id} registered`);
 });
 
+test('locking-assembly records carry a local manufacturer image except ETP-EXPRESS R', () => {
+  const products = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
+  for (const product of products) {
+    if (product.id === 'etp-express-r') { assert.ok(!product.images, 'no borrowed image'); continue; }
+    const image = product.images && product.images[0];
+    assert.ok(image, `${product.id}: image`);
+    assert.equal(image.file, `assets/locking-assembly/${product.id}.webp`);
+    assert.ok(fs.existsSync(path.join(root, 'app', image.file)), `${product.id}: file exists`);
+    assert.match(image.pageUrl, /^https:\/\//, `${product.id}: source page`);
+  }
+});
+
 test('KIDUCO brand records match the research inventory and carry sources', () => {
   const research = JSON.parse(fs.readFileSync(researchPath, 'utf8'));
   const products = JSON.parse(fs.readFileSync(catalogPath, 'utf8')).filter(product => BRANDS.includes(product.brandId));

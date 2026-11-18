@@ -31,8 +31,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 3017100,
       "temp_min_c": -20,
       "temp_max_c": 160,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ktr-clampex-ktr-100.webp",
+      "image_page_url": "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-100/",
       "sources": [
         {
           "title": "KTR — CLAMPEX® KTR 100",
@@ -80,8 +80,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 1900,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ktr-clampex-ktr-105.webp",
+      "image_page_url": "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-105/",
       "sources": [
         {
           "title": "KTR — CLAMPEX® KTR 105",
@@ -129,8 +129,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 2320,
       "temp_min_c": -20,
       "temp_max_c": 160,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ktr-clampex-ktr-130.webp",
+      "image_page_url": "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-130/",
       "sources": [
         {
           "title": "KTR — CLAMPEX® KTR 130",
@@ -178,8 +178,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 836,
       "temp_min_c": -20,
       "temp_max_c": 160,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ktr-clampex-ktr-131.webp",
+      "image_page_url": "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-131/",
       "sources": [
         {
           "title": "KTR — CLAMPEX® KTR 131",
@@ -227,8 +227,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 215000,
       "temp_min_c": -20,
       "temp_max_c": 160,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ktr-clampex-ktr-150.webp",
+      "image_page_url": "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-150/",
       "sources": [
         {
           "title": "KTR — CLAMPEX® KTR 150",
@@ -276,8 +276,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 68000,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ktr-clampex-ktr-200.webp",
+      "image_page_url": "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-200/",
       "sources": [
         {
           "title": "KTR — CLAMPEX® KTR 200",
@@ -325,8 +325,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 48800,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ktr-clampex-ktr-201.webp",
+      "image_page_url": "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-201/",
       "sources": [
         {
           "title": "KTR — CLAMPEX® KTR 201",
@@ -374,8 +374,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 487000,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ktr-clampex-ktr-203.webp",
+      "image_page_url": "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-203/",
       "sources": [
         {
           "title": "KTR — CLAMPEX® KTR 203",
@@ -423,8 +423,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 342000,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ktr-clampex-ktr-206.webp",
+      "image_page_url": "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-206/",
       "sources": [
         {
           "title": "KTR — CLAMPEX® KTR 206",
@@ -473,8 +473,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 1796,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ktr-clampex-ktr-225.webp",
+      "image_page_url": "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-225/",
       "sources": [
         {
           "title": "KTR — CLAMPEX® KTR 225",
@@ -523,8 +523,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 25000,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ktr-clampex-ktr-250.webp",
+      "image_page_url": "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-250/",
       "sources": [
         {
           "title": "KTR — CLAMPEX® KTR 250",
@@ -573,8 +573,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 1640000,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ktr-clampex-ktr-400.webp",
+      "image_page_url": "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-400/",
       "sources": [
         {
           "title": "KTR — CLAMPEX® KTR 400",
@@ -625,8 +625,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 1460000,
       "temp_min_c": -20,
       "temp_max_c": 160,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ktr-clampex-ktr-603.webp",
+      "image_page_url": "https://www.ktr.com/us/en/products/clampex-external-clamping-sets/clampex-ktr-603/",
       "sources": [
         {
           "title": "KTR — CLAMPEX® KTR 603",
@@ -674,8 +674,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 7394000,
       "temp_min_c": -20,
       "temp_max_c": 160,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ktr-clampex-ktr-620.webp",
+      "image_page_url": "https://www.ktr.com/us/en/products/clampex-external-clamping-sets/clampex-ktr-620/",
       "sources": [
         {
           "title": "KTR — CLAMPEX® KTR 620",
@@ -725,8 +725,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 378000,
       "temp_min_c": -20,
       "temp_max_c": 150,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-1061.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170111.html",
       "sources": [
         {
           "title": "MAV Standard Series catalogue — bảng MAV 1061 (trang 14)",
@@ -788,8 +788,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 503000,
       "temp_min_c": -20,
       "temp_max_c": 150,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-1062.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170127.html",
       "sources": [
         {
           "title": "MAV Standard Series catalogue — bảng MAV 1062 (trang 15)",
@@ -852,8 +852,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 562000,
       "temp_min_c": -20,
       "temp_max_c": 150,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-2005.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170131.html",
       "sources": [
         {
           "title": "MAV Standard Series catalogue — bảng MAV 2005 (trang 16–17)",
@@ -913,8 +913,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 334000,
       "temp_min_c": -20,
       "temp_max_c": 150,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-3003.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170143.html",
       "sources": [
         {
           "title": "MAV Standard Series catalogue — bảng MAV 3003 (trang 18–19)",
@@ -969,8 +969,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 1782000,
       "temp_min_c": -20,
       "temp_max_c": 150,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-4061.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170145.html",
       "sources": [
         {
           "title": "MAV Standard Series catalogue — bảng MAV 4061 (trang 20–21)",
@@ -1033,8 +1033,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 1247000,
       "temp_min_c": -20,
       "temp_max_c": 150,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-1008.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170157.html",
       "sources": [
         {
           "title": "MAV Standard Series catalogue — bảng MAV 1008 (trang 22–23)",
@@ -1090,8 +1090,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 26200,
       "temp_min_c": -20,
       "temp_max_c": 150,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-5061.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170161.html",
       "sources": [
         {
           "title": "MAV Standard Series catalogue — bảng MAV 5061 (trang 24–25)",
@@ -1154,8 +1154,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 647000,
       "temp_min_c": -20,
       "temp_max_c": 150,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-6901.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170173.html",
       "sources": [
         {
           "title": "MAV Standard Series catalogue — bảng MAV 6901 (trang 26)",
@@ -1218,8 +1218,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 398000,
       "temp_min_c": -20,
       "temp_max_c": 150,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-6902.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170177.html",
       "sources": [
         {
           "title": "MAV Standard Series catalogue — bảng MAV 6902 (trang 27)",
@@ -1282,8 +1282,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 1071000,
       "temp_min_c": -20,
       "temp_max_c": 150,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-6002.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170181.html",
       "sources": [
         {
           "title": "MAV Standard Series catalogue — bảng MAV 6002 (trang 28–29)",
@@ -1347,8 +1347,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 19700,
       "temp_min_c": -20,
       "temp_max_c": 150,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-6903.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170191.html",
       "sources": [
         {
           "title": "MAV Standard Series catalogue — bảng MAV 6903 (trang 30–31)",
@@ -1406,8 +1406,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 1236,
       "temp_min_c": -20,
       "temp_max_c": 150,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-1261.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170197.html",
       "sources": [
         {
           "title": "MAV Standard Series catalogue — bảng MAV 1261 (trang 32–33)",
@@ -1466,8 +1466,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 512625,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ringfeder-rfn-7003.webp",
+      "image_page_url": "https://www.ringfeder.com/products/locking-assemblies/rfn-7003/",
       "sources": [
         {
           "title": "RINGFEDER — Locking Assemblies",
@@ -1513,8 +1513,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 63903,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ringfeder-rfn-7004.webp",
+      "image_page_url": "https://www.ringfeder.com/products/locking-assemblies/rfn-7004/",
       "sources": [
         {
           "title": "RINGFEDER — Locking Assemblies",
@@ -1560,8 +1560,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 1800000,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ringfeder-rfn-7005.webp",
+      "image_page_url": "https://www.ringfeder.com/products/locking-assemblies/rfn-7005/",
       "sources": [
         {
           "title": "RINGFEDER — Locking Assemblies",
@@ -1607,8 +1607,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 375945,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ringfeder-rfn-7006.webp",
+      "image_page_url": "https://www.ringfeder.com/products/locking-assemblies/rfn-7006/",
       "sources": [
         {
           "title": "RINGFEDER — Locking Assemblies",
@@ -1654,8 +1654,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 48800,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ringfeder-rfn-7007.webp",
+      "image_page_url": "https://www.ringfeder.com/products/locking-assemblies/rfn-7007/",
       "sources": [
         {
           "title": "RINGFEDER — Locking Assemblies",
@@ -1703,8 +1703,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 2400000,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ringfeder-rfn-7012.webp",
+      "image_page_url": "https://www.ringfeder.com/products/locking-assemblies/rfn-7012/",
       "sources": [
         {
           "title": "RINGFEDER — Locking Assemblies",
@@ -1759,8 +1759,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 1600000,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ringfeder-rfn-7012-2.webp",
+      "image_page_url": "https://www.ringfeder.com/products/locking-assemblies/rfn-7012.2/",
       "sources": [
         {
           "title": "RINGFEDER — Locking Assemblies",
@@ -1813,8 +1813,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 28500,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ringfeder-rfn-7013-0.webp",
+      "image_page_url": "https://www.ringfeder.com/products/locking-assemblies/rfn-7013.0/",
       "sources": [
         {
           "title": "RINGFEDER — Locking Assemblies",
@@ -1860,8 +1860,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 28500,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ringfeder-rfn-7013-1.webp",
+      "image_page_url": "https://www.ringfeder.com/products/locking-assemblies/rfn-7013.1/",
       "sources": [
         {
           "title": "RINGFEDER — Locking Assemblies",
@@ -1907,8 +1907,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 245000,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ringfeder-rfn-7014.webp",
+      "image_page_url": "https://www.ringfeder.com/products/locking-assemblies/rfn-7014/",
       "sources": [
         {
           "title": "RINGFEDER — Locking Assemblies",
@@ -1954,8 +1954,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 2500000,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ringfeder-rfn-7015-0.webp",
+      "image_page_url": "https://www.ringfeder.com/products/locking-assemblies/rfn-7015.0/",
       "sources": [
         {
           "title": "RINGFEDER — Locking Assemblies",
@@ -2001,8 +2001,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 903696,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ringfeder-rfn-7015-1.webp",
+      "image_page_url": "https://www.ringfeder.com/products/locking-assemblies/rfn-7015.1/",
       "sources": [
         {
           "title": "RINGFEDER — Locking Assemblies",
@@ -2048,8 +2048,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 1900,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ringfeder-rfn-7061.webp",
+      "image_page_url": "https://www.ringfeder.com/products/locking-assemblies/rfn-7061/",
       "sources": [
         {
           "title": "RINGFEDER — Locking Assemblies",
@@ -2095,8 +2095,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 23700,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ringfeder-rfn-7110.webp",
+      "image_page_url": "https://www.ringfeder.com/products/locking-assemblies/rfn-7110/",
       "sources": [
         {
           "title": "RINGFEDER — Locking Assemblies",
@@ -2142,8 +2142,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 1300000,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/ringfeder-rfn-7515.webp",
+      "image_page_url": "https://www.ringfeder.com/products/locking-assemblies/rfn-7515/",
       "sources": [
         {
           "title": "RINGFEDER — Locking Assemblies",
@@ -2189,8 +2189,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 2700000,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/reach-locking-device-01.webp",
+      "image_page_url": "https://www.reachmachinery.com/uploadfiles/2025/03/20250311153756930.pdf",
       "sources": [
         {
           "title": "REACH Machinery — Locking Devices catalogue (2025)",
@@ -2237,8 +2237,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 27305,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/reach-locking-device-02.webp",
+      "image_page_url": "https://www.reachmachinery.com/uploadfiles/2025/03/20250311153756930.pdf",
       "sources": [
         {
           "title": "REACH Machinery — Locking Devices catalogue (2025)",
@@ -2285,8 +2285,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 210805,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/reach-locking-device-03.webp",
+      "image_page_url": "https://www.reachmachinery.com/uploadfiles/2025/03/20250311153756930.pdf",
       "sources": [
         {
           "title": "REACH Machinery — Locking Devices catalogue (2025)",
@@ -2332,8 +2332,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 504878,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/reach-locking-device-04.webp",
+      "image_page_url": "https://www.reachmachinery.com/uploadfiles/2025/03/20250311153756930.pdf",
       "sources": [
         {
           "title": "REACH Machinery — Locking Devices catalogue (2025)",
@@ -2380,8 +2380,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 466307,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/reach-locking-device-19.webp",
+      "image_page_url": "https://www.reachmachinery.com/uploadfiles/2025/03/20250311153756930.pdf",
       "sources": [
         {
           "title": "REACH Machinery — Locking Devices catalogue (2025)",
@@ -2431,8 +2431,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 15500,
       "temp_min_c": -30,
       "temp_max_c": 85,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/etp-classic.webp",
+      "image_page_url": "https://www.etp.se/en/product/hub-shaft-connections/etp-classic--VP-PT-CLASSIC",
       "sources": [
         {
           "title": "ETP Transmission — ETP-CLASSIC",
@@ -2476,8 +2476,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 17000,
       "temp_min_c": -30,
       "temp_max_c": 85,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/etp-express.webp",
+      "image_page_url": "https://www.etp.se/en/product/hub-shaft-connections/etp-express--VP-PT-EXPRESS",
       "sources": [
         {
           "title": "ETP Transmission — ETP-EXPRESS",
@@ -2566,8 +2566,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 66,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/etp-mini.webp",
+      "image_page_url": "https://www.etp.se/en/product/hub-shaft-connections/etp-mini--VP-PT-MINI",
       "sources": [
         {
           "title": "ETP Transmission — ETP-MINI",
@@ -2611,8 +2611,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 1200,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/etp-power.webp",
+      "image_page_url": "https://www.etp.se/en/product/hub-shaft-connections/etp-power--VP-PT-POWER",
       "sources": [
         {
           "title": "ETP Transmission — ETP-POWER",
@@ -2656,8 +2656,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 32000,
       "temp_min_c": -30,
       "temp_max_c": 110,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/etp-techno.webp",
+      "image_page_url": "https://www.etp.se/en/product/hub-shaft-connections/etp-techno--VP-PT-TECHNO",
       "sources": [
         {
           "title": "ETP Transmission — ETP-TECHNO",
@@ -2706,8 +2706,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 231000,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-2500.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170209.html",
       "sources": [
         {
           "title": "MAV — MAV 2500 (trang sản phẩm của MAV trên DirectIndustry)",
@@ -2755,8 +2755,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 44300,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-4061l.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170221.html",
       "sources": [
         {
           "title": "MAV — MAV 4061 L (trang sản phẩm của MAV trên DirectIndustry)",
@@ -2805,8 +2805,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 1080,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-3505.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170229.html",
       "sources": [
         {
           "title": "MAV — MAV 3505 (trang sản phẩm của MAV trên DirectIndustry)",
@@ -2855,8 +2855,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 1470,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-3705.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170237.html",
       "sources": [
         {
           "title": "MAV — MAV 3705 (trang sản phẩm của MAV trên DirectIndustry)",
@@ -2905,8 +2905,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 8300,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-4005.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170245.html",
       "sources": [
         {
           "title": "MAV — MAV 4005 (trang sản phẩm của MAV trên DirectIndustry)",
@@ -2955,8 +2955,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 1800,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-306-series.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170261.html",
       "sources": [
         {
           "title": "MAV — MAV 3061 / 3062 / 3063 (trang sản phẩm của MAV trên DirectIndustry)",
@@ -3006,8 +3006,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 1380000,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-4071.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170263.html",
       "sources": [
         {
           "title": "MAV — MAV 4071 (trang sản phẩm của MAV trên DirectIndustry)",
@@ -3056,8 +3056,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 750000,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-1800.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170281.html",
       "sources": [
         {
           "title": "MAV — MAV 1800 (trang sản phẩm của MAV trên DirectIndustry)",
@@ -3106,8 +3106,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 30200,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-1071.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170289.html",
       "sources": [
         {
           "title": "MAV — MAV 1071 (trang sản phẩm của MAV trên DirectIndustry)",
@@ -3156,8 +3156,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 31700,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-1072.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170293.html",
       "sources": [
         {
           "title": "MAV — MAV 1072 (trang sản phẩm của MAV trên DirectIndustry)",
@@ -3207,8 +3207,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 1300,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-7107.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170301.html",
       "sources": [
         {
           "title": "MAV — MAV 7107 (trang sản phẩm của MAV trên DirectIndustry)",
@@ -3257,8 +3257,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 18600,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-3012.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170313.html",
       "sources": [
         {
           "title": "MAV — MAV 3012 (trang sản phẩm của MAV trên DirectIndustry)",
@@ -3308,8 +3308,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 81950,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-3022.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170333.html",
       "sources": [
         {
           "title": "MAV — MAV 3022 (trang sản phẩm của MAV trên DirectIndustry)",
@@ -3359,8 +3359,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 149400,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-3023.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170355.html",
       "sources": [
         {
           "title": "MAV — MAV 3023 (trang sản phẩm của MAV trên DirectIndustry)",
@@ -3411,8 +3411,8 @@ root.LOCKING_ASSEMBLY_DATA={
       "torque_max_nm": 2354000,
       "temp_min_c": null,
       "temp_max_c": null,
-      "image": null,
-      "image_page_url": null,
+      "image": "assets/locking-assembly/mav-6061.webp",
+      "image_page_url": "https://www.directindustry.com/prod/mav/product-19133-1170369.html",
       "sources": [
         {
           "title": "MAV — MAV 6061 (trang sản phẩm của MAV trên DirectIndustry)",
