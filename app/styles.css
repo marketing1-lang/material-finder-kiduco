@@ -1107,6 +1107,8 @@ label[for="pressure"] .stamp-letter {
 /* Chủ dự án 2026-11-17: thẻ sản phẩm không hiện nhãn tồn kho — hàng tồn kho nhận biết bằng viền xanh (.is-in-stock) và lọc ở cột trái.
    Nhãn "Đã duyệt" (review-badge) không phải tồn kho nên vẫn hiện. */
 .material-card .stock-badge:not(.review-badge) { display: none; }
+/* Phớt làm kín: mã hãng đã ngừng sản xuất vẫn hiện để tra cứu thay thế, kèm nhãn đỏ */
+.seal-status-badge { display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; color: #b3261e; background: #fce8e6; border: 1px solid #f4c7c3; white-space: nowrap; }
 /* Nút "Xuất PDF" do app/compare-pdf.js gắn vào đầu mọi hộp so sánh */
 .modal-heading .compare-pdf-button { margin-left: auto; margin-right: 8px; white-space: nowrap; }
 /* Bảng so sánh: mọi ô là chữ thường như nhau (bìa gasket trước đây hiện nhãn màu cho phân khúc / tồn kho) */

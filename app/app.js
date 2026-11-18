@@ -158,6 +158,7 @@
     spiral_wound_gasket:{global:'SPIRAL_WOUND_DATA',inputs:['Tiêu chuẩn','Kích thước','Kiểu kết cấu','Vật liệu','Cấp áp suất','Nhiệt độ','Môi chất','Hãng','Tồn kho'],note:'Danh mục gioăng xoắn kim loại theo tiêu chuẩn, kích thước, cấu tạo và vật liệu.'},
     coupling_insert:{global:'KTR_SPIDER_DATA',inputs:['Dòng và kích cỡ ROTEX','Độ cứng Shore','Mô-men danh định','Mô-men cực đại','Mức giảm chấn','Nhiệt độ','Đường kính trục','Tồn kho'],note:'Đối chiếu đệm KTR ROTEX theo kích cỡ, độ cứng và mô-men.'},
     cinchseal:{global:'CINCHSEAL_DATA',inputs:['Model','Thiết bị lắp','Vật liệu xử lý','Kết cấu','Purge','Nhiệt độ','Đường kính trục','Tồn kho'],note:'Dữ liệu model và giới hạn kỹ thuật CinchSeal.'},
+    seal:{global:'SEAL_DATA',inputs:['Đường kính trục','Nhiệt độ','Loại phớt','Áp suất','Vận tốc bề mặt','Vật liệu','Hãng','Tồn kho'],note:'Dữ liệu phớt dầu, phớt cơ khí, phớt thủy lực Garlock KLOZURE® / CHEVRON® / GARTHANE® và phớt khí nén gia công KIDUCO.'},
     bearing_isolator:{global:'BEARING_ISOLATOR_DATA',inputs:['Thiết bị lắp','Điều kiện cần bảo vệ','Bôi trơn','Kết cấu','Vật liệu','Đường kính trục và tốc độ','Nhiệt độ','Lệch tâm / dịch trục','Tiêu chuẩn'],note:'Dữ liệu 7 dòng Garlock KLOZURE® từ danh mục KIDUCO và tài liệu chính hãng.'},
     shaft_coupling:{global:'SHAFT_COUPLING_DATA',inputs:['Hãng và dòng','Loại khớp nối','Mô-men','Tốc độ','Sai lệch','Bôi trơn','Ứng dụng','Tồn kho'],note:'Dữ liệu khớp nối JAC, KTR và Kyushu Hasec.'}
   };
@@ -437,6 +438,7 @@
   let gearMotorFinder = null;
   let shaftCouplingFinder = null;
   let bearingIsolatorFinder = null;
+  let sealFinder = null;
   let glandPackingFinder = null;
   let spiralWoundFinder = null;
   const decoder=document.createElement('textarea');
@@ -1602,7 +1604,7 @@
      hiện bộ đầu vào tiêu chuẩn dự kiến; KHÔNG tạo sản phẩm giả để lấp chỗ. */
   function productLineStatus(line){
     if(line.status!=='active')return `${line.inputs.length} tiêu chí · Chưa dữ liệu`;
-    const sources={nozzle:'NOZZLE_DATA',coupling_insert:'KTR_SPIDER_DATA',cinchseal:'CINCHSEAL_DATA',gear_motor:'NARA_SAMYANG_DATA',shaft_coupling:'SHAFT_COUPLING_DATA',gland_packing:'GLAND_PACKING_DATA',spiral_wound_gasket:'SPIRAL_WOUND_DATA'};
+    const sources={nozzle:'NOZZLE_DATA',coupling_insert:'KTR_SPIDER_DATA',cinchseal:'CINCHSEAL_DATA',gear_motor:'NARA_SAMYANG_DATA',shaft_coupling:'SHAFT_COUPLING_DATA',gland_packing:'GLAND_PACKING_DATA',spiral_wound_gasket:'SPIRAL_WOUND_DATA',bearing_isolator:'BEARING_ISOLATOR_DATA',seal:'SEAL_DATA'};
     const count=sources[line.id]?window[sources[line.id]]?.products?.length:catalog.products.length;
     const unit=line.id==='nozzle'?'mã / biến thể':line.id==='coupling_insert'?'biến thể':'sản phẩm';
     return `${count||0} ${unit}`;
@@ -1629,7 +1631,7 @@
     if(returnFocus)toggle.focus({preventScroll:true});
   }
   function applyLine(){
-    const l=lineById(currentLine),empty=l.status!=='active',isPlanned=empty,isNozzle=l.id==='nozzle'&&!empty,isKtrSpider=l.id==='coupling_insert'&&!empty,isCinchSeal=l.id==='cinchseal'&&!empty,isGearMotor=l.id==='gear_motor'&&!empty,isShaftCoupling=l.id==='shaft_coupling'&&!empty,isBearingIsolator=l.id==='bearing_isolator'&&!empty,isGlandPacking=l.id==='gland_packing'&&!empty,isSpiralWound=l.id==='spiral_wound_gasket'&&!empty,isGasket=l.id==='gasket_sheet';
+    const l=lineById(currentLine),empty=l.status!=='active',isPlanned=empty,isNozzle=l.id==='nozzle'&&!empty,isKtrSpider=l.id==='coupling_insert'&&!empty,isCinchSeal=l.id==='cinchseal'&&!empty,isGearMotor=l.id==='gear_motor'&&!empty,isShaftCoupling=l.id==='shaft_coupling'&&!empty,isBearingIsolator=l.id==='bearing_isolator'&&!empty,isSeal=l.id==='seal'&&!empty,isGlandPacking=l.id==='gland_packing'&&!empty,isSpiralWound=l.id==='spiral_wound_gasket'&&!empty,isGasket=l.id==='gasket_sheet';
     currentLine=l.id;
     const toggle=$('productLineToggle');
     if(toggle)toggle.setAttribute('aria-label','Dòng sản phẩm: '+l.short);
@@ -1646,12 +1648,13 @@
     $('gearMotorFilters').hidden=!isGearMotor;$('gearMotorResults').hidden=!isGearMotor;
     $('shaftCouplingFilters').hidden=!isShaftCoupling;$('shaftCouplingResults').hidden=!isShaftCoupling;
     $('bearingIsolatorFilters').hidden=!isBearingIsolator;$('bearingIsolatorResults').hidden=!isBearingIsolator;
+    $('sealFilters').hidden=!isSeal;$('sealResults').hidden=!isSeal;
     $('glandPackingFilters').hidden=!isGlandPacking;$('glandPackingResults').hidden=!isGlandPacking;
     $('spiralWoundFilters').hidden=!isSpiralWound;$('spiralWoundResults').hidden=!isSpiralWound;
     $('plannedFilters').hidden=!isPlanned;
     if(isPlanned)renderPlannedFilters(l);
-    document.querySelector('.workspace').classList.toggle('is-nozzle',isNozzle||isKtrSpider||isCinchSeal||isGearMotor||isShaftCoupling||isGlandPacking||isSpiralWound||isBearingIsolator);
-    document.querySelector('.criteria-subtitle').textContent=isNozzle?'Lọc béc phun theo thông số catalogue của hãng':isKtrSpider?'Lọc đệm ROTEX theo kích cỡ, độ cứng, mô-men và điều kiện vận hành':isCinchSeal?'Lọc phớt CinchSeal theo thiết bị, vật liệu, nhiệt độ, kích thước và purge':isGearMotor?'Lọc động cơ hộp số Nara Samyang theo dòng, kiểu truyền động, công suất, tỉ số truyền và kiểu lắp':isShaftCoupling?'Lọc khớp nối trục JAC, KTR và Kyushu Hasec theo loại, mô-men, tốc độ và điều kiện lắp':isBearingIsolator?'Lọc phớt cách li ổ trục Garlock KLOZURE® theo thiết bị, điều kiện, bôi trơn, đường kính trục, tốc độ và nhiệt độ':isGlandPacking?'Lọc dây tết chèn theo STAMP (tiết diện, nhiệt độ, ứng dụng, môi chất, áp suất) và tốc độ trục':isSpiralWound?'Lọc gioăng xoắn theo tiêu chuẩn, kích thước, kết cấu, vật liệu và cấp áp suất':isGasket?'Lọc theo STAMP (độ dày, nhiệt độ, ứng dụng, môi chất, áp suất) và chứng chỉ':l.criteriaSubtitle||'Nhập yêu cầu lựa chọn sản phẩm';
+    document.querySelector('.workspace').classList.toggle('is-nozzle',isNozzle||isKtrSpider||isCinchSeal||isGearMotor||isShaftCoupling||isGlandPacking||isSpiralWound||isBearingIsolator||isSeal);
+    document.querySelector('.criteria-subtitle').textContent=isNozzle?'Lọc béc phun theo thông số catalogue của hãng':isKtrSpider?'Lọc đệm ROTEX theo kích cỡ, độ cứng, mô-men và điều kiện vận hành':isCinchSeal?'Lọc phớt CinchSeal theo thiết bị, vật liệu, nhiệt độ, kích thước và purge':isGearMotor?'Lọc động cơ hộp số Nara Samyang theo dòng, kiểu truyền động, công suất, tỉ số truyền và kiểu lắp':isShaftCoupling?'Lọc khớp nối trục JAC, KTR và Kyushu Hasec theo loại, mô-men, tốc độ và điều kiện lắp':isSeal?'Lọc phớt làm kín theo STAMP (đường kính trục, nhiệt độ, loại phớt, áp suất) và vận tốc bề mặt':isBearingIsolator?'Lọc phớt cách li ổ trục Garlock KLOZURE® theo thiết bị, điều kiện, bôi trơn, đường kính trục, tốc độ và nhiệt độ':isGlandPacking?'Lọc dây tết chèn theo STAMP (tiết diện, nhiệt độ, ứng dụng, môi chất, áp suất) và tốc độ trục':isSpiralWound?'Lọc gioăng xoắn theo tiêu chuẩn, kích thước, kết cấu, vật liệu và cấp áp suất':isGasket?'Lọc theo STAMP (độ dày, nhiệt độ, ứng dụng, môi chất, áp suất) và chứng chỉ':l.criteriaSubtitle||'Nhập yêu cầu lựa chọn sản phẩm';
     const tray=$('compareTray');if(tray&&!isGasket)tray.hidden=true;
     const resetButton=$('resetBtn');if(resetButton)resetButton.hidden=false;
     const adminButton=$('adminFab');if(adminButton)adminButton.hidden=!isGasket;
@@ -1673,6 +1676,8 @@
     else shaftCouplingFinder?.deactivate();
     if(isBearingIsolator){bearingIsolatorFinder?.activate();$('liveStatus').textContent=`Danh mục ${window.BEARING_ISOLATOR_DATA.products.length} dòng phớt cách li ổ trục Garlock KLOZURE®.`;}
     else bearingIsolatorFinder?.deactivate();
+    if(isSeal){sealFinder?.activate();$('liveStatus').textContent=`Danh mục ${window.SEAL_DATA.products.length} dòng phớt làm kín.`;}
+    else sealFinder?.deactivate();
     if(isGlandPacking){glandPackingFinder?.activate();$('liveStatus').textContent=`Danh mục ${window.GLAND_PACKING_DATA.products.length} sản phẩm dây tết chèn.`;}
     else glandPackingFinder?.deactivate();
     if(isSpiralWound){spiralWoundFinder?.activate();$('liveStatus').textContent=`Danh mục ${window.SPIRAL_WOUND_DATA.products.length} sản phẩm gioăng xoắn kim loại.`;}
@@ -1681,7 +1686,7 @@
     else if(isPlanned)$('liveStatus').textContent=l.short+': bộ tiêu chí đã sẵn sàng, chưa có dữ liệu catalogue.';
   }
   function closeCertificates(){/* no-op — popup removed, using <select> */}
-  function reset(){if(currentLine==='nozzle'){nozzleFinder?.reset();return;}if(currentLine==='coupling_insert'){ktrSpiderFinder?.reset();return;}if(currentLine==='cinchseal'){cinchSealFinder?.reset();return;}if(currentLine==='gear_motor'){gearMotorFinder?.reset();return;}if(currentLine==='shaft_coupling'){shaftCouplingFinder?.reset();return;}if(currentLine==='bearing_isolator'){bearingIsolatorFinder?.reset();return;}if(currentLine==='gland_packing'){glandPackingFinder?.reset();return;}if(currentLine==='spiral_wound_gasket'){spiralWoundFinder?.reset();return;}const activeLine=lineById(currentLine);if(activeLine.status!=='active'){plannedCriteriaState[currentLine]={};renderPlannedFilters(activeLine);renderPlannedPlaceholder(activeLine);$('liveStatus').textContent=activeLine.short+': đã xóa toàn bộ tiêu chí.';return;}searchText='';$('productSearch').value='';form.segment='all';form.brand='all';form.thickness=null;form.showRejected=false;form.application='';form.medium=null;form.temperature=null;form.pressure=null;form.certificate=[];form.tightness=null;form.stockStatus='all';form.stockCode='';step='stamp';update();}
+  function reset(){if(currentLine==='nozzle'){nozzleFinder?.reset();return;}if(currentLine==='coupling_insert'){ktrSpiderFinder?.reset();return;}if(currentLine==='cinchseal'){cinchSealFinder?.reset();return;}if(currentLine==='gear_motor'){gearMotorFinder?.reset();return;}if(currentLine==='shaft_coupling'){shaftCouplingFinder?.reset();return;}if(currentLine==='bearing_isolator'){bearingIsolatorFinder?.reset();return;}if(currentLine==='seal'){sealFinder?.reset();return;}if(currentLine==='gland_packing'){glandPackingFinder?.reset();return;}if(currentLine==='spiral_wound_gasket'){spiralWoundFinder?.reset();return;}const activeLine=lineById(currentLine);if(activeLine.status!=='active'){plannedCriteriaState[currentLine]={};renderPlannedFilters(activeLine);renderPlannedPlaceholder(activeLine);$('liveStatus').textContent=activeLine.short+': đã xóa toàn bộ tiêu chí.';return;}searchText='';$('productSearch').value='';form.segment='all';form.brand='all';form.thickness=null;form.showRejected=false;form.application='';form.medium=null;form.temperature=null;form.pressure=null;form.certificate=[];form.tightness=null;form.stockStatus='all';form.stockCode='';step='stamp';update();}
   function goStep(next){step=next;update();$('filterTitle').setAttribute('tabindex','-1');$('filterTitle').focus({preventScroll:true});document.querySelector('.filter-panel').scrollIntoView({block:'start',behavior:'smooth'});}
 
   function detailOverview(p){
@@ -2350,6 +2355,7 @@
   if(window.KTRSpiderFinder&&window.KTR_SPIDER_DATA)ktrSpiderFinder=window.KTRSpiderFinder.create({data:window.KTR_SPIDER_DATA,filters:$('couplingInsertFilters'),results:$('couplingInsertResults'),announce:message=>{$('liveStatus').textContent=message;}});
   if(window.CinchSealFinder&&window.CINCHSEAL_DATA)cinchSealFinder=window.CinchSealFinder.create({data:window.CINCHSEAL_DATA,filters:$('cinchSealFilters'),results:$('cinchSealResults'),announce:message=>{$('liveStatus').textContent=message;}});
   if(window.NaraSamyangFinder&&window.NARA_SAMYANG_DATA)gearMotorFinder=window.NaraSamyangFinder.create({data:window.NARA_SAMYANG_DATA,filters:$('gearMotorFilters'),results:$('gearMotorResults'),announce:message=>{$('liveStatus').textContent=message;}});
+  if(window.SealFinder&&window.SEAL_DATA)sealFinder=window.SealFinder.create({data:window.SEAL_DATA,filters:$('sealFilters'),results:$('sealResults'),announce:message=>{$('liveStatus').textContent=message;}});
   if(window.BearingIsolatorFinder&&window.BEARING_ISOLATOR_DATA)bearingIsolatorFinder=window.BearingIsolatorFinder.create({data:window.BEARING_ISOLATOR_DATA,filters:$('bearingIsolatorFilters'),results:$('bearingIsolatorResults'),announce:message=>{$('liveStatus').textContent=message;}});
   if(window.ShaftCouplingFinder&&window.SHAFT_COUPLING_DATA)shaftCouplingFinder=window.ShaftCouplingFinder.create({data:window.SHAFT_COUPLING_DATA,filters:$('shaftCouplingFilters'),results:$('shaftCouplingResults'),announce:message=>{$('liveStatus').textContent=message;}});
   if(window.GlandPackingFinder&&window.GLAND_PACKING_DATA)glandPackingFinder=window.GlandPackingFinder.create({data:window.GLAND_PACKING_DATA,filters:$('glandPackingFilters'),results:$('glandPackingResults'),announce:message=>{$('liveStatus').textContent=message;}});
