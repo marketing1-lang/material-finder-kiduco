@@ -13,7 +13,7 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 |---|---|---|---|---|
 | Tăng kích thước ảnh minh họa phớt trục quay CinchSeal cho cân đối với khung thẻ | Codex | xong | `app/styles.css`, `tools/test-cinchseal-image-ui.js`, `Material-Finder.html` | Giảm đệm riêng của ảnh từ 18 px xuống 8 px; không sửa dữ liệu sản phẩm |
 | Chuyển dữ liệu dây tết chèn sang `database/` | ChatGPT | xong | `database/catalogs/sealing/gland-packing/`, `tools/tests/database-foundation.test.js` | 17 sản phẩm; đã đưa hết về `needs-review` theo quyết định chủ dự án (Claude, Task 1) |
-| Chặn ổ trục (bearing isolator) trong `app/` | ChatGPT → **Claude** | đang làm (Claude) | `app/bearing-isolator-*.js` | Chủ dự án giao toàn bộ việc chuyển dữ liệu cho Claude (2026-11-17). ChatGPT không sửa `database/`, `tools/`, `app/*-data.*` cho tới khi có phân công mới. **2026-11-17: chủ dự án quyết định việc này vẫn do ChatGPT làm tiếp** — xem mục nhật ký "Chặn ổ trục: việc cần làm khi tiếp tục" **2026-11-18: chủ dự án yêu cầu Claude đưa dòng này vào app ("đưa vào đi"); Claude nhận lại việc, sửa `app/bearing-isolator-finder.js`, `app/app.js` (phần khởi tạo/kích hoạt), CSS, test.** |
+| Chặn ổ trục (bearing isolator) trong `app/` | ChatGPT → **Claude** | xong (Claude, 2026-11-18) | `app/bearing-isolator-*.js` | Chủ dự án giao toàn bộ việc chuyển dữ liệu cho Claude (2026-11-17). ChatGPT không sửa `database/`, `tools/`, `app/*-data.*` cho tới khi có phân công mới. **2026-11-17: chủ dự án quyết định việc này vẫn do ChatGPT làm tiếp** — xem mục nhật ký "Chặn ổ trục: việc cần làm khi tiếp tục" **2026-11-18: chủ dự án yêu cầu Claude đưa dòng này vào app ("đưa vào đi"); Claude nhận lại việc, sửa `app/bearing-isolator-finder.js`, `app/app.js` (phần khởi tạo/kích hoạt), CSS, test.** |
 | Dựng git, bảng phân việc, luật phối hợp | Claude | xong | `.gitignore`, `AGENTS.md`, `docs/coordination/`, `tools/tests/workspace-layout.test.js` | |
 | Kế hoạch giai đoạn 1 — chuyển dữ liệu | Claude | xong, đã duyệt | `docs/superpowers/plans/2026-11-17-giai-doan-1-chuyen-du-lieu.md` | |
 | Giai đoạn 1 — chuyển dữ liệu (thực hiện) | Claude | xong | `database/`, `tools/`, `app/*-data.*`, `app/app.js` (khối INVENTORY_DB) | Đã review, đã gộp vào `main` (2026-11-17) |
@@ -27,6 +27,13 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-18 · Claude (đưa phớt cách li ổ trục vào app)
+- Chủ dự án yêu cầu Claude đưa dòng này vào app ("đưa vào đi"), thay cho việc ChatGPT đang tạm dừng. Mục "Chặn ổ trục: việc cần làm khi tiếp tục" bên dưới đã được Claude làm xong.
+- `app/app.js`: thêm `ACTIVE_LINE_CONFIG.bearing_isolator`, khởi tạo `bearingIsolatorFinder`, bật/tắt khung lọc + kết quả, activate/deactivate, nút đặt lại, phụ đề cột tiêu chí. Dòng chuyển từ "planned" sang "active".
+- `app/bearing-isolator-finder.js`: ảnh thật của hãng thay hình vẽ (không có ảnh → để trống); bỏ nút "Xem chi tiết" trên thẻ (mở bằng ảnh / tên như các dòng khác); so sánh theo khuôn chung + "Thông tin bổ sung"; áp suất `null` → "Chưa công bố", 0 → "Áp suất khí quyển (ambient)"; thêm "Dải cỡ trục"; lọc đường kính trục theo `shaft_min_mm/shaft_max_mm` (dòng chưa công bố dải cỡ vẫn giữ); biểu tượng tìm kiếm `search-icon`.
+- Ảnh: 7 ảnh sản phẩm từ legacy.garlock.com (FLOOD-GARD lấy ở trang danh mục KLOZURE) → webp 480px trong `app/assets/bearing-isolator/` (~70 KB), database: `images[].file` + `specifications.image`; `build-standalone-html.js` nhúng thư mục này.
+- Test mới `tools/test-bearing-isolator-ui.js` (cổng 9339); thêm `bearing_isolator` vào `test-compare-uniform-ui.js`; `test-detail-images-ui.js` tự quét thêm 7 sản phẩm. Baseline cập nhật (chỉ BEARING_ISOLATOR_DATA, thêm `image`).
 
 ### 2026-11-18 · Claude (dữ liệu phớt cách li ổ trục)
 - Danh mục "Phớt Cách Li Ổ Trục" trên kiduco.com.vn chỉ có hãng Garlock, 7 dòng KLOZURE. Database trước đó có 5; đã thêm **PUR-GARD™** và **MICRO-TEC® II** (nguồn: trang KIDUCO, trang sản phẩm legacy.garlock.com, brochure PUR-GARD 2018, flyer MICRO-TEC II 2015, brochure họ sản phẩm 2017). Cả hai `needs-review`.

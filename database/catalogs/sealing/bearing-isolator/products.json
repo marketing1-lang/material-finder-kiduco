@@ -55,7 +55,8 @@
       "source_ids": [
         "kiduco-flood",
         "garlock-flood"
-      ]
+      ],
+      "image": "assets/bearing-isolator/garlock-flood-gard.webp"
     },
     "applications": [],
     "sources": [
@@ -74,7 +75,15 @@
       "order": 0
     },
     "notes": [],
-    "updatedAt": "2026-11-17"
+    "updatedAt": "2026-11-18",
+    "images": [
+      {
+        "file": "assets/bearing-isolator/garlock-flood-gard.webp",
+        "pageUrl": "https://legacy.garlock.com/en/products/klozure-bearing-isolators",
+        "title": "Ảnh sản phẩm trên web Garlock (FLOOD-GARD)",
+        "retrievedAt": "2026-11-18"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -152,7 +161,8 @@
         "garlock-family-brochure"
       ],
       "shaft_min_mm": 22.2,
-      "shaft_max_mm": 590.6
+      "shaft_max_mm": 590.6,
+      "image": "assets/bearing-isolator/garlock-guardian.webp"
     },
     "applications": [],
     "sources": [
@@ -178,7 +188,15 @@
       "Dải cỡ 22.2–590.6 mm theo brochure họ sản phẩm 2017, áp dụng cho cấu hình có bích tiêu chuẩn.",
       "Brochure 2017: tốc độ đến 60,9 m/s, trừ lỗ (bore) lớn hơn 11,5 in (292 mm) chỉ định mức 22,9 m/s (4.500 fpm)."
     ],
-    "updatedAt": "2026-11-18"
+    "updatedAt": "2026-11-18",
+    "images": [
+      {
+        "file": "assets/bearing-isolator/garlock-guardian.webp",
+        "pageUrl": "https://legacy.garlock.com/en/products/guardian",
+        "title": "Ảnh sản phẩm trên web Garlock (GUARDIAN)",
+        "retrievedAt": "2026-11-18"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -248,7 +266,8 @@
       "source_ids": [
         "kiduco-steel",
         "garlock-split"
-      ]
+      ],
+      "image": "assets/bearing-isolator/garlock-split-guardian.webp"
     },
     "applications": [],
     "sources": [
@@ -267,7 +286,15 @@
       "order": 2
     },
     "notes": [],
-    "updatedAt": "2026-11-17"
+    "updatedAt": "2026-11-18",
+    "images": [
+      {
+        "file": "assets/bearing-isolator/garlock-split-guardian.webp",
+        "pageUrl": "https://legacy.garlock.com/en/products/split-guardian-isolators",
+        "title": "Ảnh sản phẩm trên web Garlock (Split GUARDIAN)",
+        "retrievedAt": "2026-11-18"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -342,7 +369,8 @@
         "garlock-family-brochure"
       ],
       "shaft_min_mm": 22.2,
-      "shaft_max_mm": 279.4
+      "shaft_max_mm": 279.4,
+      "image": "assets/bearing-isolator/garlock-iso-gard.webp"
     },
     "applications": [],
     "sources": [
@@ -367,7 +395,15 @@
     "notes": [
       "Dải cỡ 22.2–279.4 mm theo brochure họ sản phẩm 2017, áp dụng cho cấu hình có bích tiêu chuẩn."
     ],
-    "updatedAt": "2026-11-18"
+    "updatedAt": "2026-11-18",
+    "images": [
+      {
+        "file": "assets/bearing-isolator/garlock-iso-gard.webp",
+        "pageUrl": "https://legacy.garlock.com/en/products/iso-gard-bearing-isolators",
+        "title": "Ảnh sản phẩm trên web Garlock (ISO-GARD)",
+        "retrievedAt": "2026-11-18"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -436,7 +472,8 @@
         "garlock-family-brochure"
       ],
       "shaft_min_mm": 22.2,
-      "shaft_max_mm": 152.4
+      "shaft_max_mm": 152.4,
+      "image": "assets/bearing-isolator/garlock-sgi.webp"
     },
     "applications": [],
     "sources": [
@@ -461,7 +498,15 @@
     "notes": [
       "Dải cỡ 22.2–152.4 mm theo brochure họ sản phẩm 2017, áp dụng cho cấu hình có bích tiêu chuẩn."
     ],
-    "updatedAt": "2026-11-18"
+    "updatedAt": "2026-11-18",
+    "images": [
+      {
+        "file": "assets/bearing-isolator/garlock-sgi.webp",
+        "pageUrl": "https://legacy.garlock.com/en/products/sgi-bearing-isolators",
+        "title": "Ảnh sản phẩm trên web Garlock (SGi)",
+        "retrievedAt": "2026-11-18"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -530,7 +575,8 @@
         "kiduco-pur",
         "garlock-pur",
         "garlock-pur-brochure"
-      ]
+      ],
+      "image": "assets/bearing-isolator/garlock-pur-gard.webp"
     },
     "applications": [],
     "sources": [
@@ -556,7 +602,15 @@
       "Áp suất: hãng ghi \"Ambient\" (áp suất môi trường), không phải phớt chịu áp.",
       "Trang và brochure Garlock không nêu nước sản xuất cho PUR-GARD."
     ],
-    "updatedAt": "2026-11-18"
+    "updatedAt": "2026-11-18",
+    "images": [
+      {
+        "file": "assets/bearing-isolator/garlock-pur-gard.webp",
+        "pageUrl": "https://legacy.garlock.com/en/products/pur-gard-fda-bearing-isolator",
+        "title": "Ảnh sản phẩm trên web Garlock (PUR-GARD)",
+        "retrievedAt": "2026-11-18"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -634,7 +688,8 @@
         "garlock-micro",
         "garlock-micro-flyer",
         "garlock-family-brochure"
-      ]
+      ],
+      "image": "assets/bearing-isolator/garlock-micro-tec-ii.webp"
     },
     "applications": [],
     "sources": [
@@ -666,6 +721,14 @@
       "Hãng không công bố áp suất làm việc cho MICRO-TEC II.",
       "Dải cỡ 22,2–590,6 mm và tốc độ 22,9 m/s theo brochure 2017, cấu hình có bích tiêu chuẩn."
     ],
-    "updatedAt": "2026-11-18"
+    "updatedAt": "2026-11-18",
+    "images": [
+      {
+        "file": "assets/bearing-isolator/garlock-micro-tec-ii.webp",
+        "pageUrl": "https://legacy.garlock.com/en/products/micro-tec-ii-bearing-isolators",
+        "title": "Ảnh sản phẩm trên web Garlock (MICRO-TEC II)",
+        "retrievedAt": "2026-11-18"
+      }
+    ]
   }
 ]

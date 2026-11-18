@@ -185,7 +185,8 @@ window.BEARING_ISOLATOR_DATA = {
       "source_ids": [
         "kiduco-flood",
         "garlock-flood"
-      ]
+      ],
+      "image": "assets/bearing-isolator/garlock-flood-gard.webp"
     },
     {
       "id": "garlock-guardian",
@@ -256,7 +257,8 @@ window.BEARING_ISOLATOR_DATA = {
         "garlock-family-brochure"
       ],
       "shaft_min_mm": 22.2,
-      "shaft_max_mm": 590.6
+      "shaft_max_mm": 590.6,
+      "image": "assets/bearing-isolator/garlock-guardian.webp"
     },
     {
       "id": "garlock-split-guardian",
@@ -319,7 +321,8 @@ window.BEARING_ISOLATOR_DATA = {
       "source_ids": [
         "kiduco-steel",
         "garlock-split"
-      ]
+      ],
+      "image": "assets/bearing-isolator/garlock-split-guardian.webp"
     },
     {
       "id": "garlock-iso-gard",
@@ -387,7 +390,8 @@ window.BEARING_ISOLATOR_DATA = {
         "garlock-family-brochure"
       ],
       "shaft_min_mm": 22.2,
-      "shaft_max_mm": 279.4
+      "shaft_max_mm": 279.4,
+      "image": "assets/bearing-isolator/garlock-iso-gard.webp"
     },
     {
       "id": "garlock-sgi",
@@ -449,7 +453,8 @@ window.BEARING_ISOLATOR_DATA = {
         "garlock-family-brochure"
       ],
       "shaft_min_mm": 22.2,
-      "shaft_max_mm": 152.4
+      "shaft_max_mm": 152.4,
+      "image": "assets/bearing-isolator/garlock-sgi.webp"
     },
     {
       "id": "garlock-pur-gard",
@@ -511,7 +516,8 @@ window.BEARING_ISOLATOR_DATA = {
         "kiduco-pur",
         "garlock-pur",
         "garlock-pur-brochure"
-      ]
+      ],
+      "image": "assets/bearing-isolator/garlock-pur-gard.webp"
     },
     {
       "id": "garlock-micro-tec-ii",
@@ -582,7 +588,8 @@ window.BEARING_ISOLATOR_DATA = {
         "garlock-micro",
         "garlock-micro-flyer",
         "garlock-family-brochure"
-      ]
+      ],
+      "image": "assets/bearing-isolator/garlock-micro-tec-ii.webp"
     }
   ]
 };
