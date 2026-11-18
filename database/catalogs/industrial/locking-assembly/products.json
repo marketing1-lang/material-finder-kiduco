@@ -638,6 +638,1731 @@
       "Dữ liệu ở mức dòng/model; cần đối chiếu catalogue hoặc configurator để chọn đúng SKU kích thước."
     ],
     "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-1061",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 1061",
+    "model": "MAV 1061",
+    "description": "Bộ khóa trục côn MAV 1061 — dải trục 14–400 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "series": "MAV Standard Series",
+      "brand": "MAV",
+      "model": "MAV 1061",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 14,
+      "shaft_max_mm": 400,
+      "torque_min_nm": 68,
+      "torque_max_nm": 378000,
+      "temp_min_c": -20,
+      "temp_max_c": 150,
+      "features": []
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV Standard Series catalogue — bảng MAV 1061 (trang 14)",
+        "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_14b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "MAV Standard Series catalogue — nhiệt độ làm việc chung (trang 13)",
+        "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
+      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-1062",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 1062",
+    "model": "MAV 1062",
+    "description": "Bộ khóa trục côn MAV 1062 — dải trục 14–400 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "series": "MAV Standard Series",
+      "brand": "MAV",
+      "model": "MAV 1062",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 14,
+      "shaft_max_mm": 400,
+      "torque_min_nm": 108,
+      "torque_max_nm": 503000,
+      "temp_min_c": -20,
+      "temp_max_c": 150,
+      "features": []
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV Standard Series catalogue — bảng MAV 1062 (trang 15)",
+        "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_15b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "MAV Standard Series catalogue — nhiệt độ làm việc chung (trang 13)",
+        "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
+      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-2005",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 2005",
+    "model": "MAV 2005",
+    "description": "Bộ khóa trục côn MAV 2005 — dải trục 18–440 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "series": "MAV Standard Series",
+      "brand": "MAV",
+      "model": "MAV 2005",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 18,
+      "shaft_max_mm": 440,
+      "torque_min_nm": 300,
+      "torque_max_nm": 562000,
+      "temp_min_c": -20,
+      "temp_max_c": 150,
+      "features": []
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV Standard Series catalogue — bảng MAV 2005 (trang 16–17)",
+        "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_17b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "MAV Standard Series catalogue — nhiệt độ làm việc chung (trang 13)",
+        "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
+      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-3003",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 3003",
+    "model": "MAV 3003",
+    "description": "Bộ khóa trục côn MAV 3003 — dải trục 6–500 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-taper-ring",
+      "series": "MAV Standard Series",
+      "brand": "MAV",
+      "model": "MAV 3003",
+      "configuration": "Cặp vòng côn trong/ngoài, không có vít; lực ép do chi tiết kẹp bên ngoài tạo ra",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 6,
+      "shaft_max_mm": 500,
+      "torque_min_nm": 3,
+      "torque_max_nm": 334000,
+      "temp_min_c": -20,
+      "temp_max_c": 150,
+      "features": [
+        "Thành phần: vòng trong và vòng ngoài"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV Standard Series catalogue — bảng MAV 3003 (trang 18–19)",
+        "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_19b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "MAV Standard Series catalogue — nhiệt độ làm việc chung (trang 13)",
+        "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-4061",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 4061",
+    "model": "MAV 4061",
+    "description": "Bộ khóa trục côn MAV 4061 — dải trục 24–600 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "series": "MAV Standard Series",
+      "brand": "MAV",
+      "model": "MAV 4061",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 24,
+      "shaft_max_mm": 600,
+      "torque_min_nm": 800,
+      "torque_max_nm": 1782000,
+      "temp_min_c": -20,
+      "temp_max_c": 150,
+      "features": []
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV Standard Series catalogue — bảng MAV 4061 (trang 20–21)",
+        "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_21b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "MAV Standard Series catalogue — nhiệt độ làm việc chung (trang 13)",
+        "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
+      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-1008",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 1008",
+    "model": "MAV 1008",
+    "description": "Bộ khóa trục côn MAV 1008 — dải trục 70–600 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "MAV Standard Series",
+      "brand": "MAV",
+      "model": "MAV 1008",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 70,
+      "shaft_max_mm": 600,
+      "torque_min_nm": 7300,
+      "torque_max_nm": 1247000,
+      "temp_min_c": -20,
+      "temp_max_c": 150,
+      "centering": "Tự định tâm",
+      "features": [
+        "Tải cao",
+        "Tự định tâm, tự hãm",
+        "Hai vòng đẩy với côn đơn",
+        "Dung sai trục h7–h11; lỗ moay-ơ H7–H11",
+        "Độ nhám bề mặt trục và lỗ moay-ơ Ra < 3,2 µm"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV Standard Series catalogue — bảng MAV 1008 (trang 22–23)",
+        "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_23b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "MAV Standard Series catalogue — nhiệt độ làm việc chung (trang 13)",
+        "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-5061",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 5061",
+    "model": "MAV 5061",
+    "description": "Bộ khóa trục côn MAV 5061 — dải trục 6–130 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "series": "MAV Standard Series",
+      "brand": "MAV",
+      "model": "MAV 5061",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 6,
+      "shaft_max_mm": 130,
+      "torque_min_nm": 21,
+      "torque_max_nm": 26200,
+      "temp_min_c": -20,
+      "temp_max_c": 150,
+      "features": []
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV Standard Series catalogue — bảng MAV 5061 (trang 24–25)",
+        "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_25b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "MAV Standard Series catalogue — nhiệt độ làm việc chung (trang 13)",
+        "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
+      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-6901",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 6901",
+    "model": "MAV 6901",
+    "description": "Bộ khóa trục côn MAV 6901 — dải trục 18–400 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "series": "MAV Standard Series",
+      "brand": "MAV",
+      "model": "MAV 6901",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 18,
+      "shaft_max_mm": 400,
+      "torque_min_nm": 510,
+      "torque_max_nm": 647000,
+      "temp_min_c": -20,
+      "temp_max_c": 150,
+      "features": []
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV Standard Series catalogue — bảng MAV 6901 (trang 26)",
+        "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_26b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "MAV Standard Series catalogue — nhiệt độ làm việc chung (trang 13)",
+        "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
+      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-6902",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 6902",
+    "model": "MAV 6902",
+    "description": "Bộ khóa trục côn MAV 6902 — dải trục 18–400 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "series": "MAV Standard Series",
+      "brand": "MAV",
+      "model": "MAV 6902",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 18,
+      "shaft_max_mm": 400,
+      "torque_min_nm": 310,
+      "torque_max_nm": 398000,
+      "temp_min_c": -20,
+      "temp_max_c": 150,
+      "features": []
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV Standard Series catalogue — bảng MAV 6902 (trang 27)",
+        "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_27b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "MAV Standard Series catalogue — nhiệt độ làm việc chung (trang 13)",
+        "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
+      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-6002",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 6002",
+    "model": "MAV 6002",
+    "description": "Bộ khóa trục côn MAV 6002 — dải trục 30–600 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "series": "MAV Standard Series",
+      "brand": "MAV",
+      "model": "MAV 6002",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 30,
+      "shaft_max_mm": 600,
+      "torque_min_nm": 950,
+      "torque_max_nm": 1071000,
+      "temp_min_c": -20,
+      "temp_max_c": 150,
+      "features": []
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV Standard Series catalogue — bảng MAV 6002 (trang 28–29)",
+        "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_29b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "MAV Standard Series catalogue — nhiệt độ làm việc chung (trang 13)",
+        "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
+      "Bảng catalogue tách mô-men theo hai phía (Mt1, Mt2) và tổng Mt; giá trị lưu là Mt tổng. Tên series đọc từ tiêu đề trang bị cắt — cần đối chiếu lại.",
+      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-6903",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 6903",
+    "model": "MAV 6903",
+    "description": "Bộ khóa trục côn MAV 6903 — dải trục 20–130 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "MAV Standard Series",
+      "brand": "MAV",
+      "model": "MAV 6903",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 20,
+      "shaft_max_mm": 130,
+      "torque_min_nm": 280,
+      "torque_max_nm": 19700,
+      "temp_min_c": -20,
+      "temp_max_c": 150,
+      "centering": "Tự định tâm",
+      "features": [
+        "Tải trung bình",
+        "Tự định tâm, tự hãm",
+        "Cố định vị trí moay-ơ theo trục khi siết",
+        "Côn đơn",
+        "Dùng để khóa dọc trục các chi tiết lân cận moay-ơ (ví dụ ổ lăn)"
+      ],
+      "axial_hub_shift": false
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV Standard Series catalogue — bảng MAV 6903 (trang 30–31)",
+        "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_31b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "MAV Standard Series catalogue — nhiệt độ làm việc chung (trang 13)",
+        "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-1261",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 1261",
+    "model": "MAV 1261",
+    "description": "Bộ khóa trục côn MAV 1261 — dải trục 15–50.8 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "series": "MAV Standard Series",
+      "brand": "MAV",
+      "model": "MAV 1261",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 15,
+      "shaft_max_mm": 50.8,
+      "torque_min_nm": 183,
+      "torque_max_nm": 1236,
+      "temp_min_c": -20,
+      "temp_max_c": 150,
+      "features": [
+        "Thay thế cho bạc côn keyless dạng đai ốc lục giác; dùng ít vít nhỏ thay vì cờ-lê lớn",
+        "Có kích thước hệ inch"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV Standard Series catalogue — bảng MAV 1261 (trang 32–33)",
+        "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_33b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "MAV Standard Series catalogue — nhiệt độ làm việc chung (trang 13)",
+        "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
+      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ringfeder-rfn-7003",
+    "categoryId": "locking-assembly",
+    "brandId": "ringfeder",
+    "name": "Bộ khóa trục côn RINGFEDER RfN 7003",
+    "model": "RfN 7003",
+    "description": "Bộ khóa trục côn RINGFEDER RfN 7003 — dải trục 19–400 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "RINGFEDER Locking Assemblies",
+      "brand": "RINGFEDER",
+      "model": "RfN 7003",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 19,
+      "shaft_max_mm": 400,
+      "torque_min_nm": 355,
+      "torque_max_nm": 512625,
+      "centering": "Tự định tâm",
+      "features": [
+        "Hai phần, côn đơn có rãnh xẻ, không mặt bích"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "RINGFEDER — Locking Assemblies",
+        "url": "https://www.ringfeder.com/products/locking-assemblies/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn RINGFEDER",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải d và mô-men lấy từ trang tổng hợp series của RINGFEDER; trang hãng ghi số theo kiểu châu Âu (ví dụ \"1,8 Mio.\" = 1.800.000 Nm). Cần chọn đúng cỡ trong catalogue."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ringfeder-rfn-7004",
+    "categoryId": "locking-assembly",
+    "brandId": "ringfeder",
+    "name": "Bộ khóa trục côn RINGFEDER RfN 7004",
+    "model": "RfN 7004",
+    "description": "Bộ khóa trục côn RINGFEDER RfN 7004 — dải trục 19–180 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "RINGFEDER Locking Assemblies",
+      "brand": "RINGFEDER",
+      "model": "RfN 7004",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 19,
+      "shaft_max_mm": 180,
+      "torque_min_nm": 530,
+      "torque_max_nm": 63903,
+      "centering": "Tự định tâm",
+      "features": [
+        "Bản mở rộng của RfN 7003 cho thiết kế moay-ơ tiết kiệm"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "RINGFEDER — Locking Assemblies",
+        "url": "https://www.ringfeder.com/products/locking-assemblies/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn RINGFEDER",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải d và mô-men lấy từ trang tổng hợp series của RINGFEDER; trang hãng ghi số theo kiểu châu Âu (ví dụ \"1,8 Mio.\" = 1.800.000 Nm). Cần chọn đúng cỡ trong catalogue."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ringfeder-rfn-7005",
+    "categoryId": "locking-assembly",
+    "brandId": "ringfeder",
+    "name": "Bộ khóa trục côn RINGFEDER RfN 7005",
+    "model": "RfN 7005",
+    "description": "Bộ khóa trục côn RINGFEDER RfN 7005 — dải trục 25–600 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "RINGFEDER Locking Assemblies",
+      "brand": "RINGFEDER",
+      "model": "RfN 7005",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 25,
+      "shaft_max_mm": 600,
+      "torque_min_nm": 649,
+      "torque_max_nm": 1800000,
+      "centering": "Tự định tâm",
+      "features": [
+        "Ba phần, có rãnh xẻ, cho mô-men truyền rất cao"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "RINGFEDER — Locking Assemblies",
+        "url": "https://www.ringfeder.com/products/locking-assemblies/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn RINGFEDER",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải d và mô-men lấy từ trang tổng hợp series của RINGFEDER; trang hãng ghi số theo kiểu châu Âu (ví dụ \"1,8 Mio.\" = 1.800.000 Nm). Cần chọn đúng cỡ trong catalogue."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ringfeder-rfn-7006",
+    "categoryId": "locking-assembly",
+    "brandId": "ringfeder",
+    "name": "Bộ khóa trục côn RINGFEDER RfN 7006",
+    "model": "RfN 7006",
+    "description": "Bộ khóa trục côn RINGFEDER RfN 7006 — dải trục 19–400 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "RINGFEDER Locking Assemblies",
+      "brand": "RINGFEDER",
+      "model": "RfN 7006",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 19,
+      "shaft_max_mm": 400,
+      "torque_min_nm": 270,
+      "torque_max_nm": 375945,
+      "centering": "Tự định tâm",
+      "features": [
+        "Hai phần, côn đơn có rãnh xẻ, có mặt bích"
+      ],
+      "axial_hub_shift": false
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "RINGFEDER — Locking Assemblies",
+        "url": "https://www.ringfeder.com/products/locking-assemblies/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn RINGFEDER",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải d và mô-men lấy từ trang tổng hợp series của RINGFEDER; trang hãng ghi số theo kiểu châu Âu (ví dụ \"1,8 Mio.\" = 1.800.000 Nm). Cần chọn đúng cỡ trong catalogue."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ringfeder-rfn-7007",
+    "categoryId": "locking-assembly",
+    "brandId": "ringfeder",
+    "name": "Bộ khóa trục côn RINGFEDER RfN 7007",
+    "model": "RfN 7007",
+    "description": "Bộ khóa trục côn RINGFEDER RfN 7007 — dải trục 19–200 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "RINGFEDER Locking Assemblies",
+      "brand": "RINGFEDER",
+      "model": "RfN 7007",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 19,
+      "shaft_max_mm": 200,
+      "torque_min_nm": 270,
+      "torque_max_nm": 48800,
+      "centering": "Tự định tâm",
+      "features": [
+        "Tương tự RfN 7004, cố định dọc trục moay-ơ bằng mặt bích nổi"
+      ],
+      "axial_hub_shift": false
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "RINGFEDER — Locking Assemblies",
+        "url": "https://www.ringfeder.com/products/locking-assemblies/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn RINGFEDER",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải d và mô-men lấy từ trang tổng hợp series của RINGFEDER; trang hãng ghi số theo kiểu châu Âu (ví dụ \"1,8 Mio.\" = 1.800.000 Nm). Cần chọn đúng cỡ trong catalogue."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ringfeder-rfn-7012",
+    "categoryId": "locking-assembly",
+    "brandId": "ringfeder",
+    "name": "Bộ khóa trục côn RINGFEDER RfN 7012",
+    "model": "RfN 7012",
+    "description": "Bộ khóa trục côn RINGFEDER RfN 7012 — dải trục 19–1000 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "series": "RINGFEDER Locking Assemblies",
+      "brand": "RINGFEDER",
+      "model": "RfN 7012",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 19,
+      "shaft_max_mm": 1000,
+      "torque_min_nm": 306,
+      "torque_max_nm": 2400000,
+      "features": [
+        "Series mảnh nhất cho không gian hẹp, lực và mô-men lớn"
+      ],
+      "axial_hub_shift": false
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "RINGFEDER — Locking Assemblies",
+        "url": "https://www.ringfeder.com/products/locking-assemblies/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn RINGFEDER",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải d và mô-men lấy từ trang tổng hợp series của RINGFEDER; trang hãng ghi số theo kiểu châu Âu (ví dụ \"1,8 Mio.\" = 1.800.000 Nm). Cần chọn đúng cỡ trong catalogue.",
+      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ringfeder-rfn-7012-2",
+    "categoryId": "locking-assembly",
+    "brandId": "ringfeder",
+    "name": "Bộ khóa trục côn RINGFEDER RfN 7012.2",
+    "model": "RfN 7012.2",
+    "description": "Bộ khóa trục côn RINGFEDER RfN 7012.2 — dải trục 130–800 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "series": "RINGFEDER Locking Assemblies",
+      "brand": "RINGFEDER",
+      "model": "RfN 7012.2",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 130,
+      "shaft_max_mm": 800,
+      "torque_min_nm": 12074,
+      "torque_max_nm": 1600000,
+      "features": [
+        "Cùng kích thước RfN 7012, tối ưu cho tải uốn lớn"
+      ],
+      "axial_hub_shift": false
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "RINGFEDER — Locking Assemblies",
+        "url": "https://www.ringfeder.com/products/locking-assemblies/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn RINGFEDER",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải d và mô-men lấy từ trang tổng hợp series của RINGFEDER; trang hãng ghi số theo kiểu châu Âu (ví dụ \"1,8 Mio.\" = 1.800.000 Nm). Cần chọn đúng cỡ trong catalogue.",
+      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ringfeder-rfn-7013-0",
+    "categoryId": "locking-assembly",
+    "brandId": "ringfeder",
+    "name": "Bộ khóa trục côn RINGFEDER RfN 7013.0",
+    "model": "RfN 7013.0",
+    "description": "Bộ khóa trục côn RINGFEDER RfN 7013.0 — dải trục 19–150 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "RINGFEDER Locking Assemblies",
+      "brand": "RINGFEDER",
+      "model": "RfN 7013.0",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 19,
+      "shaft_max_mm": 150,
+      "torque_min_nm": 285,
+      "torque_max_nm": 28500,
+      "centering": "Tự định tâm",
+      "features": [
+        "Độ bền tăng cường, phù hợp tốc độ quay cao và tải hướng kính"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "RINGFEDER — Locking Assemblies",
+        "url": "https://www.ringfeder.com/products/locking-assemblies/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn RINGFEDER",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải d và mô-men lấy từ trang tổng hợp series của RINGFEDER; trang hãng ghi số theo kiểu châu Âu (ví dụ \"1,8 Mio.\" = 1.800.000 Nm). Cần chọn đúng cỡ trong catalogue."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ringfeder-rfn-7013-1",
+    "categoryId": "locking-assembly",
+    "brandId": "ringfeder",
+    "name": "Bộ khóa trục côn RINGFEDER RfN 7013.1",
+    "model": "RfN 7013.1",
+    "description": "Bộ khóa trục côn RINGFEDER RfN 7013.1 — dải trục 19–150 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "RINGFEDER Locking Assemblies",
+      "brand": "RINGFEDER",
+      "model": "RfN 7013.1",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 19,
+      "shaft_max_mm": 150,
+      "torque_min_nm": 285,
+      "torque_max_nm": 28500,
+      "centering": "Tự định tâm",
+      "features": [
+        "Tương tự RfN 7013.0, thêm mặt bích cố định dọc trục moay-ơ"
+      ],
+      "axial_hub_shift": false
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "RINGFEDER — Locking Assemblies",
+        "url": "https://www.ringfeder.com/products/locking-assemblies/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn RINGFEDER",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải d và mô-men lấy từ trang tổng hợp series của RINGFEDER; trang hãng ghi số theo kiểu châu Âu (ví dụ \"1,8 Mio.\" = 1.800.000 Nm). Cần chọn đúng cỡ trong catalogue."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ringfeder-rfn-7014",
+    "categoryId": "locking-assembly",
+    "brandId": "ringfeder",
+    "name": "Bộ khóa trục côn RINGFEDER RfN 7014",
+    "model": "RfN 7014",
+    "description": "Bộ khóa trục côn RINGFEDER RfN 7014 — dải trục 60–300 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "RINGFEDER Locking Assemblies",
+      "brand": "RINGFEDER",
+      "model": "RfN 7014",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 60,
+      "shaft_max_mm": 300,
+      "torque_min_nm": 4130,
+      "torque_max_nm": 245000,
+      "centering": "Tự định tâm",
+      "features": [
+        "Côn dẹt kéo dài, truyền lực vòng lớn"
+      ],
+      "axial_hub_shift": false
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "RINGFEDER — Locking Assemblies",
+        "url": "https://www.ringfeder.com/products/locking-assemblies/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn RINGFEDER",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải d và mô-men lấy từ trang tổng hợp series của RINGFEDER; trang hãng ghi số theo kiểu châu Âu (ví dụ \"1,8 Mio.\" = 1.800.000 Nm). Cần chọn đúng cỡ trong catalogue."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ringfeder-rfn-7015-0",
+    "categoryId": "locking-assembly",
+    "brandId": "ringfeder",
+    "name": "Bộ khóa trục côn RINGFEDER RfN 7015.0",
+    "model": "RfN 7015.0",
+    "description": "Bộ khóa trục côn RINGFEDER RfN 7015.0 — dải trục 100–800 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "RINGFEDER Locking Assemblies",
+      "brand": "RINGFEDER",
+      "model": "RfN 7015.0",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 100,
+      "shaft_max_mm": 800,
+      "torque_min_nm": 14244,
+      "torque_max_nm": 2500000,
+      "centering": "Tự định tâm",
+      "features": [
+        "Truyền đồng thời mô-men, lực dọc trục và tải uốn rất cao"
+      ],
+      "axial_hub_shift": false
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "RINGFEDER — Locking Assemblies",
+        "url": "https://www.ringfeder.com/products/locking-assemblies/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn RINGFEDER",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải d và mô-men lấy từ trang tổng hợp series của RINGFEDER; trang hãng ghi số theo kiểu châu Âu (ví dụ \"1,8 Mio.\" = 1.800.000 Nm). Cần chọn đúng cỡ trong catalogue."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ringfeder-rfn-7015-1",
+    "categoryId": "locking-assembly",
+    "brandId": "ringfeder",
+    "name": "Bộ khóa trục côn RINGFEDER RfN 7015.1",
+    "model": "RfN 7015.1",
+    "description": "Bộ khóa trục côn RINGFEDER RfN 7015.1 — dải trục 100–800 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "RINGFEDER Locking Assemblies",
+      "brand": "RINGFEDER",
+      "model": "RfN 7015.1",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 100,
+      "shaft_max_mm": 800,
+      "torque_min_nm": 6575,
+      "torque_max_nm": 903696,
+      "centering": "Tự định tâm",
+      "features": [
+        "Tương tự RfN 7015.0, áp suất bề mặt cực thấp"
+      ],
+      "axial_hub_shift": false
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "RINGFEDER — Locking Assemblies",
+        "url": "https://www.ringfeder.com/products/locking-assemblies/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn RINGFEDER",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải d và mô-men lấy từ trang tổng hợp series của RINGFEDER; trang hãng ghi số theo kiểu châu Âu (ví dụ \"1,8 Mio.\" = 1.800.000 Nm). Cần chọn đúng cỡ trong catalogue."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ringfeder-rfn-7061",
+    "categoryId": "locking-assembly",
+    "brandId": "ringfeder",
+    "name": "Bộ khóa trục côn RINGFEDER RfN 7061",
+    "model": "RfN 7061",
+    "description": "Bộ khóa trục côn RINGFEDER RfN 7061 — dải trục 6–50 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "RINGFEDER Locking Assemblies",
+      "brand": "RINGFEDER",
+      "model": "RfN 7061",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 6,
+      "shaft_max_mm": 50,
+      "torque_min_nm": 6,
+      "torque_max_nm": 1900,
+      "centering": "Tự định tâm",
+      "features": [
+        "Hai phần, rất gọn cho trục đường kính nhỏ, áp suất bề mặt thấp"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "RINGFEDER — Locking Assemblies",
+        "url": "https://www.ringfeder.com/products/locking-assemblies/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn RINGFEDER",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải d và mô-men lấy từ trang tổng hợp series của RINGFEDER; trang hãng ghi số theo kiểu châu Âu (ví dụ \"1,8 Mio.\" = 1.800.000 Nm). Cần chọn đúng cỡ trong catalogue."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ringfeder-rfn-7110",
+    "categoryId": "locking-assembly",
+    "brandId": "ringfeder",
+    "name": "Bộ khóa trục côn RINGFEDER RfN 7110",
+    "model": "RfN 7110",
+    "description": "Bộ khóa trục côn RINGFEDER RfN 7110 — dải trục 8–130 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "RINGFEDER Locking Assemblies",
+      "brand": "RINGFEDER",
+      "model": "RfN 7110",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 8,
+      "shaft_max_mm": 130,
+      "torque_min_nm": 30,
+      "torque_max_nm": 23700,
+      "centering": "Tự định tâm",
+      "features": [
+        "Rất nhỏ gọn cho moay-ơ thành mỏng và không gian hẹp, áp suất bề mặt thấp"
+      ],
+      "axial_hub_shift": false
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "RINGFEDER — Locking Assemblies",
+        "url": "https://www.ringfeder.com/products/locking-assemblies/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn RINGFEDER",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải d và mô-men lấy từ trang tổng hợp series của RINGFEDER; trang hãng ghi số theo kiểu châu Âu (ví dụ \"1,8 Mio.\" = 1.800.000 Nm). Cần chọn đúng cỡ trong catalogue."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ringfeder-rfn-7515",
+    "categoryId": "locking-assembly",
+    "brandId": "ringfeder",
+    "name": "Bộ khóa trục côn RINGFEDER RfN 7515",
+    "model": "RfN 7515",
+    "description": "Bộ khóa trục côn RINGFEDER RfN 7515 — dải trục 60–640 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "RINGFEDER Locking Assemblies",
+      "brand": "RINGFEDER",
+      "model": "RfN 7515",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 60,
+      "shaft_max_mm": 640,
+      "torque_min_nm": 4299,
+      "torque_max_nm": 1300000,
+      "centering": "Tự định tâm",
+      "features": [
+        "Ba phần, tối ưu cho mô-men kết hợp tải dọc trục và hướng kính"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "RINGFEDER — Locking Assemblies",
+        "url": "https://www.ringfeder.com/products/locking-assemblies/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn RINGFEDER",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải d và mô-men lấy từ trang tổng hợp series của RINGFEDER; trang hãng ghi số theo kiểu châu Âu (ví dụ \"1,8 Mio.\" = 1.800.000 Nm). Cần chọn đúng cỡ trong catalogue."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "reach-locking-device-01",
+    "categoryId": "locking-assembly",
+    "brandId": "reach",
+    "name": "Bộ khóa trục côn REACH 01",
+    "model": "REACH 01",
+    "description": "Bộ khóa trục côn REACH 01 — dải trục 19–1000 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "series": "REACH Locking Devices",
+      "brand": "REACH",
+      "model": "REACH 01",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 19,
+      "shaft_max_mm": 1000,
+      "torque_min_nm": 298,
+      "torque_max_nm": 2700000,
+      "features": [],
+      "standards": [
+        "JB/T 7934 Z2"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "REACH Machinery — Locking Devices catalogue (2025)",
+        "url": "https://www.reachmachinery.com/uploadfiles/2025/03/20250311153756930.pdf",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn REACH",
+        "url": "https://www.kiduco.com.vn/khop-khoa-truc-reach-trung-quoc",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Giá trị đọc từ bảng dạng ảnh trong catalogue REACH; cần đối chiếu lại trước khi báo giá.",
+      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "reach-locking-device-02",
+    "categoryId": "locking-assembly",
+    "brandId": "reach",
+    "name": "Bộ khóa trục côn REACH 02",
+    "model": "REACH 02",
+    "description": "Bộ khóa trục côn REACH 02 — dải trục 8–150 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "series": "REACH Locking Devices",
+      "brand": "REACH",
+      "model": "REACH 02",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 8,
+      "shaft_max_mm": 150,
+      "torque_min_nm": 39,
+      "torque_max_nm": 27305,
+      "features": [],
+      "standards": [
+        "JB/T 7934 Z11"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "REACH Machinery — Locking Devices catalogue (2025)",
+        "url": "https://www.reachmachinery.com/uploadfiles/2025/03/20250311153756930.pdf",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn REACH",
+        "url": "https://www.kiduco.com.vn/khop-khoa-truc-reach-trung-quoc",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Giá trị đọc từ bảng dạng ảnh trong catalogue REACH; cần đối chiếu lại trước khi báo giá.",
+      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "reach-locking-device-03",
+    "categoryId": "locking-assembly",
+    "brandId": "reach",
+    "name": "Bộ khóa trục côn REACH 03",
+    "model": "REACH 03",
+    "description": "Bộ khóa trục côn REACH 03 — dải trục 8–440 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-taper-ring",
+      "series": "REACH Locking Devices",
+      "brand": "REACH",
+      "model": "REACH 03",
+      "configuration": "Phần tử vòng côn, không có vít",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 8,
+      "shaft_max_mm": 440,
+      "torque_min_nm": 4.2,
+      "torque_max_nm": 210805,
+      "features": [],
+      "standards": [
+        "JB/T 7934 Z1"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "REACH Machinery — Locking Devices catalogue (2025)",
+        "url": "https://www.reachmachinery.com/uploadfiles/2025/03/20250311153756930.pdf",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn REACH",
+        "url": "https://www.kiduco.com.vn/khop-khoa-truc-reach-trung-quoc",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Giá trị đọc từ bảng dạng ảnh trong catalogue REACH; cần đối chiếu lại trước khi báo giá."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "reach-locking-device-04",
+    "categoryId": "locking-assembly",
+    "brandId": "reach",
+    "name": "Bộ khóa trục côn REACH 04",
+    "model": "REACH 04",
+    "description": "Bộ khóa trục côn REACH 04 — dải trục 19–400 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "series": "REACH Locking Devices",
+      "brand": "REACH",
+      "model": "REACH 04",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 19,
+      "shaft_max_mm": 400,
+      "torque_min_nm": 307,
+      "torque_max_nm": 504878,
+      "features": [],
+      "standards": [
+        "JB/T 7934 Z3"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "REACH Machinery — Locking Devices catalogue (2025)",
+        "url": "https://www.reachmachinery.com/uploadfiles/2025/03/20250311153756930.pdf",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn REACH",
+        "url": "https://www.kiduco.com.vn/khop-khoa-truc-reach-trung-quoc",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Giá trị đọc từ bảng dạng ảnh trong catalogue REACH; cần đối chiếu lại trước khi báo giá.",
+      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "reach-locking-device-19",
+    "categoryId": "locking-assembly",
+    "brandId": "reach",
+    "name": "Bộ khóa trục côn REACH 19",
+    "model": "REACH 19",
+    "description": "Bộ khóa trục côn REACH 19 — dải trục 25–340 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "series": "REACH Locking Devices",
+      "brand": "REACH",
+      "model": "REACH 19",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 25,
+      "shaft_max_mm": 340,
+      "torque_min_nm": 799,
+      "torque_max_nm": 466307,
+      "features": [],
+      "standards": [
+        "JB/T 7934 Z12A"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "REACH Machinery — Locking Devices catalogue (2025)",
+        "url": "https://www.reachmachinery.com/uploadfiles/2025/03/20250311153756930.pdf",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn REACH",
+        "url": "https://www.kiduco.com.vn/khop-khoa-truc-reach-trung-quoc",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Giá trị đọc từ bảng dạng ảnh trong catalogue REACH; cần đối chiếu lại trước khi báo giá.",
+      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "etp-classic",
+    "categoryId": "locking-assembly",
+    "brandId": "etp",
+    "name": "Bạc khóa trục thủy lực ETP-CLASSIC",
+    "model": "ETP-CLASSIC",
+    "description": "Bạc khóa trục thủy lực ETP-CLASSIC — dải trục 15–100 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-hydraulic-sleeve",
+      "series": "ETP hydraulic hub-shaft connection",
+      "brand": "ETP",
+      "model": "ETP-CLASSIC",
+      "configuration": "Bạc khóa thủy lực (ống thép hai lớp chứa môi chất áp lực), siết bằng vít",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 15,
+      "shaft_max_mm": 100,
+      "torque_min_nm": 55,
+      "torque_max_nm": 15500,
+      "temp_min_c": -30,
+      "temp_max_c": 85,
+      "features": [
+        "Bạc thủy lực hai lớp thép tôi, áp suất bề mặt đều",
+        "Độ đảo 0,03–0,06 mm",
+        "Số lần lắp: 100 (loại R: 50)",
+        "Có bản thép không gỉ (type R) và bản ngắn (type S)"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "ETP Transmission — ETP-CLASSIC",
+        "url": "https://www.etp.se/en/product/hub-shaft-connections/etp-classic--VP-PT-CLASSIC",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn ETP",
+        "url": "https://www.kiduco.com.vn/khoa-truc-con-khoa-truc-thuy-luc-etp",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Số liệu lấy từ datasheet/trang sản phẩm ETP; series ETP-CLASSIC R không có bảng số riêng nên chưa tách bản ghi."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "etp-express",
+    "categoryId": "locking-assembly",
+    "brandId": "etp",
+    "name": "Bạc khóa trục thủy lực ETP-EXPRESS",
+    "model": "ETP-EXPRESS",
+    "description": "Bạc khóa trục thủy lực ETP-EXPRESS — dải trục 15–100 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-hydraulic-sleeve",
+      "series": "ETP hydraulic hub-shaft connection",
+      "brand": "ETP",
+      "model": "ETP-EXPRESS",
+      "configuration": "Bạc khóa thủy lực (ống thép hai lớp chứa môi chất áp lực), siết bằng vít",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 15,
+      "shaft_max_mm": 100,
+      "torque_min_nm": 46,
+      "torque_max_nm": 17000,
+      "temp_min_c": -30,
+      "temp_max_c": 85,
+      "features": []
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "ETP Transmission — ETP-EXPRESS",
+        "url": "https://www.etp.se/en/product/hub-shaft-connections/etp-express--VP-PT-EXPRESS",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn ETP",
+        "url": "https://www.kiduco.com.vn/khoa-truc-con-khoa-truc-thuy-luc-etp",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Số liệu lấy từ datasheet/trang sản phẩm ETP; series ETP-CLASSIC R không có bảng số riêng nên chưa tách bản ghi."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "etp-express-r",
+    "categoryId": "locking-assembly",
+    "brandId": "etp",
+    "name": "Bạc khóa trục thủy lực ETP-EXPRESS R",
+    "model": "ETP-EXPRESS R",
+    "description": "Bạc khóa trục thủy lực ETP-EXPRESS R — dải trục 15–80 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-hydraulic-sleeve",
+      "series": "ETP hydraulic hub-shaft connection",
+      "brand": "ETP",
+      "model": "ETP-EXPRESS R",
+      "configuration": "Bạc khóa thủy lực (ống thép hai lớp chứa môi chất áp lực), siết bằng vít",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 15,
+      "shaft_max_mm": 80,
+      "temp_min_c": -30,
+      "temp_max_c": 85,
+      "features": []
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "ETP Transmission — ETP-EXPRESS R",
+        "url": "https://www.etp.se/en/product/hub-shaft-connections/etp-express--VP-PT-EXPRESS",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn ETP",
+        "url": "https://www.kiduco.com.vn/khoa-truc-con-khoa-truc-thuy-luc-etp",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Số liệu lấy từ datasheet/trang sản phẩm ETP; series ETP-CLASSIC R không có bảng số riêng nên chưa tách bản ghi."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "etp-mini",
+    "categoryId": "locking-assembly",
+    "brandId": "etp",
+    "name": "Bạc khóa trục thủy lực ETP-MINI",
+    "model": "ETP-MINI",
+    "description": "Bạc khóa trục thủy lực ETP-MINI — dải trục 6–14 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-hydraulic-sleeve",
+      "series": "ETP hydraulic hub-shaft connection",
+      "brand": "ETP",
+      "model": "ETP-MINI",
+      "configuration": "Bạc khóa thủy lực (ống thép hai lớp chứa môi chất áp lực), siết bằng vít",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 6,
+      "shaft_max_mm": 14,
+      "torque_min_nm": 7,
+      "torque_max_nm": 66,
+      "features": []
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "ETP Transmission — ETP-MINI",
+        "url": "https://www.etp.se/en/product/hub-shaft-connections/etp-mini--VP-PT-MINI",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn ETP",
+        "url": "https://www.kiduco.com.vn/khoa-truc-con-khoa-truc-thuy-luc-etp",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Số liệu lấy từ datasheet/trang sản phẩm ETP; series ETP-CLASSIC R không có bảng số riêng nên chưa tách bản ghi."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "etp-power",
+    "categoryId": "locking-assembly",
+    "brandId": "etp",
+    "name": "Bạc khóa trục thủy lực ETP-POWER",
+    "model": "ETP-POWER",
+    "description": "Bạc khóa trục thủy lực ETP-POWER — dải trục 15–40 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-hydraulic-sleeve",
+      "series": "ETP hydraulic hub-shaft connection",
+      "brand": "ETP",
+      "model": "ETP-POWER",
+      "configuration": "Bạc khóa thủy lực (ống thép hai lớp chứa môi chất áp lực), siết bằng vít",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 15,
+      "shaft_max_mm": 40,
+      "torque_min_nm": 60,
+      "torque_max_nm": 1200,
+      "features": []
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "ETP Transmission — ETP-POWER",
+        "url": "https://www.etp.se/en/product/hub-shaft-connections/etp-power--VP-PT-POWER",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn ETP",
+        "url": "https://www.kiduco.com.vn/khoa-truc-con-khoa-truc-thuy-luc-etp",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Số liệu lấy từ datasheet/trang sản phẩm ETP; series ETP-CLASSIC R không có bảng số riêng nên chưa tách bản ghi."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "etp-techno",
+    "categoryId": "locking-assembly",
+    "brandId": "etp",
+    "name": "Bạc khóa trục thủy lực ETP-TECHNO",
+    "model": "ETP-TECHNO",
+    "description": "Bạc khóa trục thủy lực ETP-TECHNO — dải trục 15–130 mm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-hydraulic-sleeve",
+      "series": "ETP hydraulic hub-shaft connection",
+      "brand": "ETP",
+      "model": "ETP-TECHNO",
+      "configuration": "Bạc khóa thủy lực (ống thép hai lớp chứa môi chất áp lực), siết bằng vít",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "shaft_min_mm": 15,
+      "shaft_max_mm": 130,
+      "torque_min_nm": 50,
+      "torque_max_nm": 32000,
+      "temp_min_c": -30,
+      "temp_max_c": 110,
+      "features": []
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "ETP Transmission — ETP-TECHNO",
+        "url": "https://www.etp.se/en/product/hub-shaft-connections/etp-techno--VP-PT-TECHNO",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn ETP",
+        "url": "https://www.kiduco.com.vn/khoa-truc-con-khoa-truc-thuy-luc-etp",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Số liệu lấy từ datasheet/trang sản phẩm ETP; series ETP-CLASSIC R không có bảng số riêng nên chưa tách bản ghi."
+    ],
+    "updatedAt": "2026-11-18"
   }
 ]
-

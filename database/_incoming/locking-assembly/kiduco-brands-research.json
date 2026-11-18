@@ -1,0 +1,813 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "locking-assembly",
+  "researchedAt": "2026-11-18",
+  "scope": "Các hãng khóa trục côn KIDUCO đang bán: MAV, REACH, ETP, RINGFEDER",
+  "items": [
+    {
+      "id": "mav-1061",
+      "brandId": "mav",
+      "model": "MAV 1061",
+      "assemblyType": null,
+      "shaftMm": [
+        14,
+        400
+      ],
+      "torqueNm": [
+        68,
+        378000
+      ],
+      "tempC": [
+        -20,
+        150
+      ],
+      "sourceUrls": [
+        "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_14b.jpg",
+        "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-1062",
+      "brandId": "mav",
+      "model": "MAV 1062",
+      "assemblyType": null,
+      "shaftMm": [
+        14,
+        400
+      ],
+      "torqueNm": [
+        108,
+        503000
+      ],
+      "tempC": [
+        -20,
+        150
+      ],
+      "sourceUrls": [
+        "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_15b.jpg",
+        "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-2005",
+      "brandId": "mav",
+      "model": "MAV 2005",
+      "assemblyType": null,
+      "shaftMm": [
+        18,
+        440
+      ],
+      "torqueNm": [
+        300,
+        562000
+      ],
+      "tempC": [
+        -20,
+        150
+      ],
+      "sourceUrls": [
+        "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_17b.jpg",
+        "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-3003",
+      "brandId": "mav",
+      "model": "MAV 3003",
+      "assemblyType": "internal-taper-ring",
+      "shaftMm": [
+        6,
+        500
+      ],
+      "torqueNm": [
+        3,
+        334000
+      ],
+      "tempC": [
+        -20,
+        150
+      ],
+      "sourceUrls": [
+        "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_19b.jpg",
+        "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-4061",
+      "brandId": "mav",
+      "model": "MAV 4061",
+      "assemblyType": null,
+      "shaftMm": [
+        24,
+        600
+      ],
+      "torqueNm": [
+        800,
+        1782000
+      ],
+      "tempC": [
+        -20,
+        150
+      ],
+      "sourceUrls": [
+        "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_21b.jpg",
+        "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-1008",
+      "brandId": "mav",
+      "model": "MAV 1008",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": [
+        70,
+        600
+      ],
+      "torqueNm": [
+        7300,
+        1247000
+      ],
+      "tempC": [
+        -20,
+        150
+      ],
+      "sourceUrls": [
+        "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_23b.jpg",
+        "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-5061",
+      "brandId": "mav",
+      "model": "MAV 5061",
+      "assemblyType": null,
+      "shaftMm": [
+        6,
+        130
+      ],
+      "torqueNm": [
+        21,
+        26200
+      ],
+      "tempC": [
+        -20,
+        150
+      ],
+      "sourceUrls": [
+        "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_25b.jpg",
+        "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-6901",
+      "brandId": "mav",
+      "model": "MAV 6901",
+      "assemblyType": null,
+      "shaftMm": [
+        18,
+        400
+      ],
+      "torqueNm": [
+        510,
+        647000
+      ],
+      "tempC": [
+        -20,
+        150
+      ],
+      "sourceUrls": [
+        "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_26b.jpg",
+        "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-6902",
+      "brandId": "mav",
+      "model": "MAV 6902",
+      "assemblyType": null,
+      "shaftMm": [
+        18,
+        400
+      ],
+      "torqueNm": [
+        310,
+        398000
+      ],
+      "tempC": [
+        -20,
+        150
+      ],
+      "sourceUrls": [
+        "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_27b.jpg",
+        "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-6002",
+      "brandId": "mav",
+      "model": "MAV 6002",
+      "assemblyType": null,
+      "shaftMm": [
+        30,
+        600
+      ],
+      "torqueNm": [
+        950,
+        1071000
+      ],
+      "tempC": [
+        -20,
+        150
+      ],
+      "sourceUrls": [
+        "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_29b.jpg",
+        "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-6903",
+      "brandId": "mav",
+      "model": "MAV 6903",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": [
+        20,
+        130
+      ],
+      "torqueNm": [
+        280,
+        19700
+      ],
+      "tempC": [
+        -20,
+        150
+      ],
+      "sourceUrls": [
+        "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_31b.jpg",
+        "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-1261",
+      "brandId": "mav",
+      "model": "MAV 1261",
+      "assemblyType": null,
+      "shaftMm": [
+        15,
+        50.8
+      ],
+      "torqueNm": [
+        183,
+        1236
+      ],
+      "tempC": [
+        -20,
+        150
+      ],
+      "sourceUrls": [
+        "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_33b.jpg",
+        "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "ringfeder-rfn-7003",
+      "brandId": "ringfeder",
+      "model": "RfN 7003",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": [
+        19,
+        400
+      ],
+      "torqueNm": [
+        355,
+        512625
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.ringfeder.com/products/locking-assemblies/",
+        "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly"
+      ]
+    },
+    {
+      "id": "ringfeder-rfn-7004",
+      "brandId": "ringfeder",
+      "model": "RfN 7004",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": [
+        19,
+        180
+      ],
+      "torqueNm": [
+        530,
+        63903
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.ringfeder.com/products/locking-assemblies/",
+        "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly"
+      ]
+    },
+    {
+      "id": "ringfeder-rfn-7005",
+      "brandId": "ringfeder",
+      "model": "RfN 7005",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": [
+        25,
+        600
+      ],
+      "torqueNm": [
+        649,
+        1800000
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.ringfeder.com/products/locking-assemblies/",
+        "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly"
+      ]
+    },
+    {
+      "id": "ringfeder-rfn-7006",
+      "brandId": "ringfeder",
+      "model": "RfN 7006",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": [
+        19,
+        400
+      ],
+      "torqueNm": [
+        270,
+        375945
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.ringfeder.com/products/locking-assemblies/",
+        "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly"
+      ]
+    },
+    {
+      "id": "ringfeder-rfn-7007",
+      "brandId": "ringfeder",
+      "model": "RfN 7007",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": [
+        19,
+        200
+      ],
+      "torqueNm": [
+        270,
+        48800
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.ringfeder.com/products/locking-assemblies/",
+        "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly"
+      ]
+    },
+    {
+      "id": "ringfeder-rfn-7012",
+      "brandId": "ringfeder",
+      "model": "RfN 7012",
+      "assemblyType": null,
+      "shaftMm": [
+        19,
+        1000
+      ],
+      "torqueNm": [
+        306,
+        2400000
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.ringfeder.com/products/locking-assemblies/",
+        "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly"
+      ]
+    },
+    {
+      "id": "ringfeder-rfn-7012-2",
+      "brandId": "ringfeder",
+      "model": "RfN 7012.2",
+      "assemblyType": null,
+      "shaftMm": [
+        130,
+        800
+      ],
+      "torqueNm": [
+        12074,
+        1600000
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.ringfeder.com/products/locking-assemblies/",
+        "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly"
+      ]
+    },
+    {
+      "id": "ringfeder-rfn-7013-0",
+      "brandId": "ringfeder",
+      "model": "RfN 7013.0",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": [
+        19,
+        150
+      ],
+      "torqueNm": [
+        285,
+        28500
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.ringfeder.com/products/locking-assemblies/",
+        "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly"
+      ]
+    },
+    {
+      "id": "ringfeder-rfn-7013-1",
+      "brandId": "ringfeder",
+      "model": "RfN 7013.1",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": [
+        19,
+        150
+      ],
+      "torqueNm": [
+        285,
+        28500
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.ringfeder.com/products/locking-assemblies/",
+        "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly"
+      ]
+    },
+    {
+      "id": "ringfeder-rfn-7014",
+      "brandId": "ringfeder",
+      "model": "RfN 7014",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": [
+        60,
+        300
+      ],
+      "torqueNm": [
+        4130,
+        245000
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.ringfeder.com/products/locking-assemblies/",
+        "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly"
+      ]
+    },
+    {
+      "id": "ringfeder-rfn-7015-0",
+      "brandId": "ringfeder",
+      "model": "RfN 7015.0",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": [
+        100,
+        800
+      ],
+      "torqueNm": [
+        14244,
+        2500000
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.ringfeder.com/products/locking-assemblies/",
+        "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly"
+      ]
+    },
+    {
+      "id": "ringfeder-rfn-7015-1",
+      "brandId": "ringfeder",
+      "model": "RfN 7015.1",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": [
+        100,
+        800
+      ],
+      "torqueNm": [
+        6575,
+        903696
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.ringfeder.com/products/locking-assemblies/",
+        "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly"
+      ]
+    },
+    {
+      "id": "ringfeder-rfn-7061",
+      "brandId": "ringfeder",
+      "model": "RfN 7061",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": [
+        6,
+        50
+      ],
+      "torqueNm": [
+        6,
+        1900
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.ringfeder.com/products/locking-assemblies/",
+        "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly"
+      ]
+    },
+    {
+      "id": "ringfeder-rfn-7110",
+      "brandId": "ringfeder",
+      "model": "RfN 7110",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": [
+        8,
+        130
+      ],
+      "torqueNm": [
+        30,
+        23700
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.ringfeder.com/products/locking-assemblies/",
+        "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly"
+      ]
+    },
+    {
+      "id": "ringfeder-rfn-7515",
+      "brandId": "ringfeder",
+      "model": "RfN 7515",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": [
+        60,
+        640
+      ],
+      "torqueNm": [
+        4299,
+        1300000
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.ringfeder.com/products/locking-assemblies/",
+        "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly"
+      ]
+    },
+    {
+      "id": "reach-locking-device-01",
+      "brandId": "reach",
+      "model": "REACH 01",
+      "assemblyType": null,
+      "shaftMm": [
+        19,
+        1000
+      ],
+      "torqueNm": [
+        298,
+        2700000
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.reachmachinery.com/uploadfiles/2025/03/20250311153756930.pdf",
+        "https://www.kiduco.com.vn/khop-khoa-truc-reach-trung-quoc"
+      ]
+    },
+    {
+      "id": "reach-locking-device-02",
+      "brandId": "reach",
+      "model": "REACH 02",
+      "assemblyType": null,
+      "shaftMm": [
+        8,
+        150
+      ],
+      "torqueNm": [
+        39,
+        27305
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.reachmachinery.com/uploadfiles/2025/03/20250311153756930.pdf",
+        "https://www.kiduco.com.vn/khop-khoa-truc-reach-trung-quoc"
+      ]
+    },
+    {
+      "id": "reach-locking-device-03",
+      "brandId": "reach",
+      "model": "REACH 03",
+      "assemblyType": "internal-taper-ring",
+      "shaftMm": [
+        8,
+        440
+      ],
+      "torqueNm": [
+        4.2,
+        210805
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.reachmachinery.com/uploadfiles/2025/03/20250311153756930.pdf",
+        "https://www.kiduco.com.vn/khop-khoa-truc-reach-trung-quoc"
+      ]
+    },
+    {
+      "id": "reach-locking-device-04",
+      "brandId": "reach",
+      "model": "REACH 04",
+      "assemblyType": null,
+      "shaftMm": [
+        19,
+        400
+      ],
+      "torqueNm": [
+        307,
+        504878
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.reachmachinery.com/uploadfiles/2025/03/20250311153756930.pdf",
+        "https://www.kiduco.com.vn/khop-khoa-truc-reach-trung-quoc"
+      ]
+    },
+    {
+      "id": "reach-locking-device-19",
+      "brandId": "reach",
+      "model": "REACH 19",
+      "assemblyType": null,
+      "shaftMm": [
+        25,
+        340
+      ],
+      "torqueNm": [
+        799,
+        466307
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.reachmachinery.com/uploadfiles/2025/03/20250311153756930.pdf",
+        "https://www.kiduco.com.vn/khop-khoa-truc-reach-trung-quoc"
+      ]
+    },
+    {
+      "id": "etp-classic",
+      "brandId": "etp",
+      "model": "ETP-CLASSIC",
+      "assemblyType": "internal-hydraulic-sleeve",
+      "shaftMm": [
+        15,
+        100
+      ],
+      "torqueNm": [
+        55,
+        15500
+      ],
+      "tempC": [
+        -30,
+        85
+      ],
+      "sourceUrls": [
+        "https://www.etp.se/en/product/hub-shaft-connections/etp-classic--VP-PT-CLASSIC",
+        "https://www.kiduco.com.vn/khoa-truc-con-khoa-truc-thuy-luc-etp"
+      ]
+    },
+    {
+      "id": "etp-express",
+      "brandId": "etp",
+      "model": "ETP-EXPRESS",
+      "assemblyType": "internal-hydraulic-sleeve",
+      "shaftMm": [
+        15,
+        100
+      ],
+      "torqueNm": [
+        46,
+        17000
+      ],
+      "tempC": [
+        -30,
+        85
+      ],
+      "sourceUrls": [
+        "https://www.etp.se/en/product/hub-shaft-connections/etp-express--VP-PT-EXPRESS",
+        "https://www.kiduco.com.vn/khoa-truc-con-khoa-truc-thuy-luc-etp"
+      ]
+    },
+    {
+      "id": "etp-express-r",
+      "brandId": "etp",
+      "model": "ETP-EXPRESS R",
+      "assemblyType": "internal-hydraulic-sleeve",
+      "shaftMm": [
+        15,
+        80
+      ],
+      "torqueNm": null,
+      "tempC": [
+        -30,
+        85
+      ],
+      "sourceUrls": [
+        "https://www.etp.se/en/product/hub-shaft-connections/etp-express--VP-PT-EXPRESS",
+        "https://www.kiduco.com.vn/khoa-truc-con-khoa-truc-thuy-luc-etp"
+      ]
+    },
+    {
+      "id": "etp-mini",
+      "brandId": "etp",
+      "model": "ETP-MINI",
+      "assemblyType": "internal-hydraulic-sleeve",
+      "shaftMm": [
+        6,
+        14
+      ],
+      "torqueNm": [
+        7,
+        66
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.etp.se/en/product/hub-shaft-connections/etp-mini--VP-PT-MINI",
+        "https://www.kiduco.com.vn/khoa-truc-con-khoa-truc-thuy-luc-etp"
+      ]
+    },
+    {
+      "id": "etp-power",
+      "brandId": "etp",
+      "model": "ETP-POWER",
+      "assemblyType": "internal-hydraulic-sleeve",
+      "shaftMm": [
+        15,
+        40
+      ],
+      "torqueNm": [
+        60,
+        1200
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.etp.se/en/product/hub-shaft-connections/etp-power--VP-PT-POWER",
+        "https://www.kiduco.com.vn/khoa-truc-con-khoa-truc-thuy-luc-etp"
+      ]
+    },
+    {
+      "id": "etp-techno",
+      "brandId": "etp",
+      "model": "ETP-TECHNO",
+      "assemblyType": "internal-hydraulic-sleeve",
+      "shaftMm": [
+        15,
+        130
+      ],
+      "torqueNm": [
+        50,
+        32000
+      ],
+      "tempC": [
+        -30,
+        110
+      ],
+      "sourceUrls": [
+        "https://www.etp.se/en/product/hub-shaft-connections/etp-techno--VP-PT-TECHNO",
+        "https://www.kiduco.com.vn/khoa-truc-con-khoa-truc-thuy-luc-etp"
+      ]
+    }
+  ],
+  "pending": {
+    "mavNonStandardModels": {
+      "models": [
+        "2500",
+        "4061L",
+        "3505",
+        "3705",
+        "4005",
+        "3061",
+        "3062",
+        "3063",
+        "4071",
+        "1800",
+        "1071",
+        "1072",
+        "7107",
+        "3012",
+        "3022",
+        "3023",
+        "6061"
+      ],
+      "reason": "KIDUCO có bán nhưng không có trong catalogue MAV Standard Series; chưa có bảng kích thước/mô-men từ nguồn hãng nên chưa tạo bản ghi.",
+      "candidateSource": "Tờ hướng dẫn lắp Fenner/MAV: https://s3.amazonaws.com/www.motionusa.com/fenner/mav/locking_devices/<model>.pdf (chưa xác minh từng URL)"
+    },
+    "etpClassicR": "Không có bảng số riêng; dùng chung dữ liệu ETP-CLASSIC."
+  }
+}

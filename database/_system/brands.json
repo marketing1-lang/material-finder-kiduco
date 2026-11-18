@@ -113,5 +113,25 @@
     "id": "ningbo-sunwell",
     "label": "Ningbo Sunwell",
     "status": "known"
+  },
+  {
+    "id": "mav",
+    "label": "MAV",
+    "status": "known"
+  },
+  {
+    "id": "reach",
+    "label": "REACH",
+    "status": "known"
+  },
+  {
+    "id": "etp",
+    "label": "ETP",
+    "status": "known"
+  },
+  {
+    "id": "ringfeder",
+    "label": "RINGFEDER",
+    "status": "known"
   }
 ]

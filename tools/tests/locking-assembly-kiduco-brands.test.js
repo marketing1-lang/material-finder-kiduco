@@ -1,0 +1,58 @@
+'use strict';
+
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+
+const root = path.resolve(__dirname, '..', '..');
+const researchPath = path.join(root, 'database', '_incoming', 'locking-assembly', 'kiduco-brands-research.json');
+const catalogPath = path.join(root, 'database', 'catalogs', 'industrial', 'locking-assembly', 'products.json');
+const brandsPath = path.join(root, 'database', '_system', 'brands.json');
+
+const BRANDS = ['mav', 'reach', 'etp', 'ringfeder'];
+const EXPECTED_COUNTS = { mav: 12, ringfeder: 15, reach: 5, etp: 6 };
+const KIDUCO = /^https:\/\/www\.kiduco\.com\.vn\//;
+
+test('the four KIDUCO locking-assembly brands are registered', () => {
+  const brands = JSON.parse(fs.readFileSync(brandsPath, 'utf8'));
+  for (const id of BRANDS) assert.ok(brands.some(brand => brand.id === id), `${id} registered`);
+});
+
+test('KIDUCO brand records match the research inventory and carry sources', () => {
+  const research = JSON.parse(fs.readFileSync(researchPath, 'utf8'));
+  const products = JSON.parse(fs.readFileSync(catalogPath, 'utf8')).filter(product => BRANDS.includes(product.brandId));
+  const researchById = new Map(research.items.map(item => [item.id, item]));
+
+  assert.equal(research.categoryId, 'locking-assembly');
+  assert.equal(products.length, research.items.length);
+  for (const [brand, count] of Object.entries(EXPECTED_COUNTS)) {
+    assert.equal(products.filter(product => product.brandId === brand).length, count, `${brand} count`);
+  }
+
+  for (const product of products) {
+    const item = researchById.get(product.id);
+    const spec = product.specifications;
+    assert.ok(item, `${product.id}: in research inventory`);
+    assert.equal(product.status, 'needs-review', `${product.id}: needs review`);
+    assert.equal(product.categoryId, 'locking-assembly');
+    assert.ok(product.sources.some(source => KIDUCO.test(source.url)), `${product.id}: KIDUCO source`);
+    assert.ok(product.sources.some(source => !KIDUCO.test(source.url) && /^https:\/\//.test(source.url)), `${product.id}: manufacturer source`);
+    assert.deepEqual([spec.shaft_min_mm, spec.shaft_max_mm], item.shaftMm, `${product.id}: shaft range`);
+    assert.ok(spec.shaft_min_mm > 0 && spec.shaft_min_mm < spec.shaft_max_mm, `${product.id}: shaft order`);
+    if (item.torqueNm) {
+      assert.deepEqual([spec.torque_min_nm, spec.torque_max_nm], item.torqueNm, `${product.id}: torque range`);
+      assert.ok(spec.torque_min_nm > 0 && spec.torque_min_nm < spec.torque_max_nm, `${product.id}: torque order`);
+    } else {
+      assert.ok(!('torque_max_nm' in spec), `${product.id}: no invented torque`);
+    }
+  }
+
+  // Spot checks against the source tables.
+  const byId = new Map(products.map(product => [product.id, product.specifications]));
+  assert.equal(byId.get('mav-1061').torque_max_nm, 378000);
+  assert.equal(byId.get('ringfeder-rfn-7005').torque_max_nm, 1800000);
+  assert.equal(byId.get('ringfeder-rfn-7061').shaft_min_mm, 6);
+  assert.equal(byId.get('reach-locking-device-03').torque_min_nm, 4.2);
+  assert.equal(byId.get('etp-techno').temp_max_c, 110);
+});

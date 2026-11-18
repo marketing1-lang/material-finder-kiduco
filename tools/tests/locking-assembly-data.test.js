@@ -55,11 +55,13 @@ test('locking assembly research inventory covers the 14 selected CLAMPEX familie
 
 test('locking assembly catalog promotes every researched family without entering runtime', () => {
   const research = JSON.parse(fs.readFileSync(researchPath, 'utf8'));
-  const products = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
+  const allProducts = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
+  const products = allProducts.filter(product => product.brandId === 'ktr');
   const category = JSON.parse(fs.readFileSync(categoryPath, 'utf8'));
   const researchById = new Map(research.items.map(item => [item.id, item]));
 
   assert.equal(category.migrationStatus, 'partial');
+  assert.equal(new Set(allProducts.map(product => product.id)).size, allProducts.length, 'catalog ids are unique');
   assert.equal(products.length, 14, 'all researched families are promoted');
   assert.deepEqual(products.map(product => product.id).sort(), expectedIds);
   assert.equal(new Set(products.map(product => product.id)).size, products.length, 'product ids are unique');
