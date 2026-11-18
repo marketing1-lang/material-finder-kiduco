@@ -42,7 +42,7 @@
     "label": "Phớt làm kín (Seal)",
     "sourcePath": "phot-lam-kin-seal",
     "currentAppStatus": "planned",
-    "migrationStatus": "pending",
+    "migrationStatus": "partial",
     "displayWhenEmpty": true,
     "order": 4,
     "path": "catalogs/sealing/seal"

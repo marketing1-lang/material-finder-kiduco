@@ -1,2 +1,2093 @@
-[]
+[
+  {
+    "schemaVersion": 1,
+    "id": "garlock-model-21",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Model 21 Split Oil Seal",
+    "model": "21",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "21",
+      "configuration": "Phớt tách đôi, môi đơn, OD cao su",
+      "temp_min_c": -59,
+      "temp_max_c": 204,
+      "surface_speed_max_m_s": 5.1,
+      "applications": [
+        "Thiết bị quay tốc độ thấp",
+        "Bảo trì không tháo trục"
+      ]
+    },
+    "applications": [
+      "Thiết bị quay tốc độ thấp",
+      "Bảo trì không tháo trục"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Model 21 Split Oil Seal",
+        "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Model 21 Split Oil Seal",
+        "url": "https://www.kiduco.com.vn/phot-split-oil-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-model-23",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Model 23 Split Oil Seal",
+    "model": "23",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "23",
+      "configuration": "Phớt tách đôi, môi đơn, cần tấm chặn",
+      "temp_min_c": -59,
+      "temp_max_c": 204,
+      "surface_speed_max_m_s": 10.2,
+      "applications": [
+        "Thiết bị quay",
+        "Bảo trì không tháo trục"
+      ]
+    },
+    "applications": [
+      "Thiết bị quay",
+      "Bảo trì không tháo trục"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Model 23 Split Oil Seal",
+        "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Model 23 Split Oil Seal",
+        "url": "https://www.kiduco.com.vn/phot-split-oil-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-model-24",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Model 24 Oil Seal",
+    "model": "24",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "24",
+      "configuration": "Phớt dầu môi đơn",
+      "temp_min_c": -30,
+      "temp_max_c": 204,
+      "surface_speed_max_m_s": 5.1
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Model 24 Oil Seal",
+        "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Model 24 Oil Seal",
+        "url": "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-model-25",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Model 25 PTFE Split Seal",
+    "model": "25",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "25",
+      "configuration": "Phớt PTFE tách đôi hoặc nguyên khối, môi đơn",
+      "materials": [
+        "PTFE"
+      ],
+      "temp_min_c": -85,
+      "temp_max_c": 204,
+      "surface_speed_max_m_s": 5.1,
+      "applications": [
+        "Hóa chất",
+        "Môi trường yêu cầu PTFE"
+      ]
+    },
+    "applications": [
+      "Hóa chất",
+      "Môi trường yêu cầu PTFE"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Model 25 PTFE Split Seal",
+        "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Model 25 PTFE Split Seal",
+        "url": "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-model-26",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Model 26 Oil Seal",
+    "model": "26",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "26",
+      "configuration": "OD cao su gia cường, nguyên khối hoặc tách đôi, môi đơn",
+      "materials": [
+        "MILL-RIGHT® N",
+        "MILL-RIGHT® ES",
+        "MILL-RIGHT® V"
+      ],
+      "shaft_min_mm": 19.05,
+      "shaft_max_mm": 1524,
+      "temp_min_c": -30,
+      "temp_max_c": 204,
+      "pressure_max_bar": 0.4,
+      "surface_speed_max_m_s": 25.4,
+      "features": [
+        "Môi vát ngược hạn chế lật môi khi lắp",
+        "Lò xo ngón inox đúc trong môi"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Model 26 Oil Seal",
+        "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Model 26 Oil Seal",
+        "url": "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-model-26r1",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Model 26R1 Dual-Lip Oil Seal",
+    "model": "26R1",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "26R1",
+      "configuration": "OD cao su gia cường, môi kép có môi chắn bụi",
+      "materials": [
+        "MILL-RIGHT® N",
+        "MILL-RIGHT® ES",
+        "MILL-RIGHT® V"
+      ],
+      "shaft_min_mm": 19.05,
+      "shaft_max_mm": 1524,
+      "temp_min_c": -30,
+      "temp_max_c": 204,
+      "pressure_max_bar": 0.4,
+      "surface_speed_max_m_s": 25.4
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Model 26R1 Dual-Lip Oil Seal",
+        "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Model 26R1 Dual-Lip Oil Seal",
+        "url": "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-model-26hr",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Model 26HR High-Runout Oil Seal",
+    "model": "26HR",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "26HR",
+      "configuration": "OD cao su, thiết kế chịu độ đảo trục cao",
+      "materials": [
+        "MILL-RIGHT® N",
+        "MILL-RIGHT® ES",
+        "MILL-RIGHT® V"
+      ],
+      "features": [
+        "Có cấu hình nguyên khối và tách đôi"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Model 26HR High-Runout Oil Seal",
+        "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-model-53",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Model 53 General-Purpose Oil Seal",
+    "model": "53",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "53",
+      "configuration": "Phớt dầu đa dụng, vỏ kim loại",
+      "materials": [
+        "MILL-RIGHT® N",
+        "MILL-RIGHT® ES",
+        "MILL-RIGHT® V",
+        "Silicone"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Model 53 General-Purpose Oil Seal",
+        "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Model 53 General-Purpose Oil Seal",
+        "url": "https://www.kiduco.com.vn/san-pham-vat-lieu-lam-kin-garlock-trong-day-chuyen-san-xuat-thep",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-model-54",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Model 54 Oil Seal",
+    "model": "54",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "54",
+      "configuration": "Phớt dầu môi đơn",
+      "temp_max_c": 93,
+      "pressure_max_bar": 3.4,
+      "surface_speed_max_m_s": 5.1
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Model 54 Oil Seal",
+        "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Model 54 Oil Seal",
+        "url": "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-model-57",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Model 57 Oil Seal",
+    "model": "57",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "57",
+      "configuration": "Phớt dầu môi đơn kèm môi chắn bụi",
+      "materials": [
+        "MILL-RIGHT® N",
+        "MILL-RIGHT® ES",
+        "MILL-RIGHT® V"
+      ],
+      "temp_min_c": -30,
+      "temp_max_c": 204,
+      "pressure_max_bar": 0.48,
+      "surface_speed_max_m_s": 2.5
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Model 57 Oil Seal",
+        "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Model 57 Oil Seal",
+        "url": "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-model-58",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Model 58 THERMO-CERAM Oil Seal",
+    "model": "58",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "58",
+      "configuration": "Phớt tải nặng với môi THERMO-CERAM",
+      "materials": [
+        "THERMO-CERAM"
+      ],
+      "temp_min_c": -30,
+      "temp_max_c": 871,
+      "surface_speed_max_m_s": 2.5,
+      "applications": [
+        "Nhiệt độ rất cao"
+      ]
+    },
+    "applications": [
+      "Nhiệt độ rất cao"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Model 58 THERMO-CERAM Oil Seal",
+        "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Model 58 THERMO-CERAM Oil Seal",
+        "url": "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-model-59",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Model 59 Heavy-Duty Oil Seal",
+    "model": "59",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "59",
+      "configuration": "Vỏ kim loại tải nặng, môi đơn, môi vát ngược",
+      "materials": [
+        "MILL-RIGHT® N",
+        "MILL-RIGHT® ES",
+        "MILL-RIGHT® V"
+      ],
+      "temp_min_c": -30,
+      "temp_max_c": 204,
+      "pressure_max_bar": 0.48,
+      "surface_speed_max_m_s": 25.4,
+      "applications": [
+        "Nhà máy thép",
+        "Nhà máy giấy",
+        "Khai khoáng"
+      ]
+    },
+    "applications": [
+      "Nhà máy thép",
+      "Nhà máy giấy",
+      "Khai khoáng"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Model 59 Heavy-Duty Oil Seal",
+        "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Model 59 Heavy-Duty Oil Seal",
+        "url": "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-model-59g1",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Model 59G1 Heavy-Duty Oil Seal",
+    "model": "59G1",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "59G1",
+      "configuration": "Vỏ kim loại tải nặng, môi làm kín và môi chắn bụi GYLON®",
+      "materials": [
+        "MILL-RIGHT® N",
+        "MILL-RIGHT® ES",
+        "MILL-RIGHT® V",
+        "GYLON®"
+      ],
+      "temp_min_c": -30,
+      "temp_max_c": 204,
+      "pressure_max_bar": 0.48,
+      "surface_speed_max_m_s": 12.7
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Model 59G1 Heavy-Duty Oil Seal",
+        "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Model 59G1 Heavy-Duty Oil Seal",
+        "url": "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-model-63",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Model 63 Oil Seal",
+    "model": "63",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "63",
+      "configuration": "Vỏ kim loại; có cấu hình môi đơn, môi chắn bụi, tandem hoặc opposed",
+      "temp_min_c": -30,
+      "temp_max_c": 204,
+      "pressure_max_bar": 0.4
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Model 63 Oil Seal",
+        "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Model 63 Oil Seal",
+        "url": "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-model-64",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Model 64 Heavy-Duty Oil Seal",
+    "model": "64",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "64",
+      "configuration": "Vỏ kim loại tải nặng, môi đơn",
+      "materials": [
+        "MILL-RIGHT® N",
+        "MILL-RIGHT® ES",
+        "MILL-RIGHT® V",
+        "Silicone"
+      ],
+      "temp_min_c": -59,
+      "temp_max_c": 204,
+      "pressure_max_bar": 0.48,
+      "surface_speed_max_m_s": 35.6,
+      "applications": [
+        "Dịch vụ tải nặng, lỗ trục lớn"
+      ]
+    },
+    "applications": [
+      "Dịch vụ tải nặng, lỗ trục lớn"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Model 64 Heavy-Duty Oil Seal",
+        "url": "https://www.garlock.com/product/model-64",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Model 64 Heavy-Duty Oil Seal",
+        "url": "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-model-64g1",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Model 64G1 Heavy-Duty Oil Seal",
+    "model": "64G1",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "64G1",
+      "configuration": "Vỏ kim loại tải nặng, môi làm kín và môi chắn bụi GYLON®",
+      "materials": [
+        "MILL-RIGHT® N",
+        "MILL-RIGHT® ES",
+        "MILL-RIGHT® V",
+        "GYLON®"
+      ],
+      "temp_min_c": -30,
+      "temp_max_c": 204,
+      "pressure_max_bar": 0.48,
+      "surface_speed_max_m_s": 17.9
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Model 64G1 Heavy-Duty Oil Seal",
+        "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Model 64G1 Heavy-Duty Oil Seal",
+        "url": "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-model-87",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Model 87 Heavy-Duty Oil Seal",
+    "model": "87",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "87",
+      "configuration": "Phớt tải nặng vỏ kim loại có nút cao su",
+      "materials": [
+        "MILL-RIGHT® N",
+        "MILL-RIGHT® ES",
+        "MILL-RIGHT® V"
+      ],
+      "temp_min_c": -30,
+      "temp_max_c": 204,
+      "pressure_max_bar": 0.48,
+      "surface_speed_max_m_s": 25.4,
+      "features": [
+        "Khả năng chịu tốc độ và độ lệch/độ đảo cao"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Model 87 Heavy-Duty Oil Seal",
+        "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Model 87 Heavy-Duty Oil Seal",
+        "url": "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-model-88",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Model 88 Heavy-Duty Oil Seal",
+    "model": "88",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "88",
+      "configuration": "Phớt tải nặng vỏ kim loại có nút cao su",
+      "materials": [
+        "MILL-RIGHT® N",
+        "MILL-RIGHT® ES",
+        "MILL-RIGHT® V"
+      ],
+      "temp_max_c": 93,
+      "pressure_max_bar": 0.48,
+      "surface_speed_max_m_s": 25.4
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Model 88 Heavy-Duty Oil Seal",
+        "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Model 88 Heavy-Duty Oil Seal",
+        "url": "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-model-111",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Model 111 External Lip Oil Seal",
+    "model": "111",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "111",
+      "configuration": "External lip seal",
+      "materials": [
+        "MILL-RIGHT® N"
+      ],
+      "applications": [
+        "Làm kín bên ngoài trục"
+      ]
+    },
+    "applications": [
+      "Làm kín bên ngoài trục"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Model 111 External Lip Oil Seal",
+        "url": "https://www.garlock.com/catalog/products/bearing-protection/oil-seals/external-lip",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Model 111 External Lip Oil Seal",
+        "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-model-113",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Model 113 External Lip Oil Seal",
+    "model": "113",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "113",
+      "configuration": "External lip seal",
+      "materials": [
+        "MILL-RIGHT® N",
+        "MILL-RIGHT® V"
+      ],
+      "applications": [
+        "Làm kín bên ngoài trục"
+      ]
+    },
+    "applications": [
+      "Làm kín bên ngoài trục"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Model 113 External Lip Oil Seal",
+        "url": "https://www.garlock.com/catalog/products/bearing-protection/oil-seals/external-lip",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Model 113 External Lip Oil Seal",
+        "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-model-123",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Model 123 External Lip Oil Seal",
+    "model": "123",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "123",
+      "configuration": "External lip seal",
+      "materials": [
+        "MILL-RIGHT® N"
+      ],
+      "applications": [
+        "Làm kín bên ngoài trục"
+      ]
+    },
+    "applications": [
+      "Làm kín bên ngoài trục"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Model 123 External Lip Oil Seal",
+        "url": "https://www.garlock.com/catalog/products/bearing-protection/oil-seals/external-lip",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Model 123 External Lip Oil Seal",
+        "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-model-151",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Model 151 General-Purpose Composite Seal",
+    "model": "151",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "151",
+      "configuration": "Phớt composite đa dụng, nguyên khối hoặc tách đôi",
+      "materials": [
+        "NBR",
+        "HNBR",
+        "FKM"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Model 151 General-Purpose Composite Seal",
+        "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-model-154",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Model 154 General-Purpose Composite Seal",
+    "model": "154",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "154",
+      "configuration": "Phớt composite đa dụng, nguyên khối hoặc tách đôi",
+      "materials": [
+        "NBR",
+        "HNBR",
+        "FKM"
+      ],
+      "features": [
+        "Có biến thể 154M và 154R1 môi chắn bụi"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Model 154 General-Purpose Composite Seal",
+        "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-ps-i",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® P/S®-I (Model 61) PTFE Shaft Seal",
+    "model": "P/S®-I (61)",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "P/S®-I (61)",
+      "configuration": "Phớt trục PTFE/GYLON®",
+      "materials": [
+        "GYLON®",
+        "FKM gasket",
+        "316SS tùy cấu hình"
+      ],
+      "temp_min_c": -84,
+      "temp_max_c": 204,
+      "features": [
+        "Kháng hóa chất",
+        "Có khả năng chạy khô",
+        "Có cấu hình FDA, môi đơn, tandem và opposed"
+      ],
+      "applications": [
+        "Hóa chất",
+        "Thực phẩm",
+        "Trục quay"
+      ]
+    },
+    "applications": [
+      "Hóa chất",
+      "Thực phẩm",
+      "Trục quay"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® P/S®-I (Model 61) PTFE Shaft Seal",
+        "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® P/S®-I (Model 61) PTFE Shaft Seal",
+        "url": "https://www.kiduco.com.vn/5-ung-dung-dien-hinh-cua-ptfe-lip-seal-trong-cong-nghiep",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-model-62",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Model 62 Machined PTFE Seal",
+    "model": "62",
+    "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "oil-seal",
+      "seal_type": "Phớt dầu",
+      "brand": "Garlock",
+      "model": "62",
+      "configuration": "Phớt PTFE gia công",
+      "materials": [
+        "PTFE"
+      ],
+      "applications": [
+        "Hóa chất",
+        "Trục quay"
+      ]
+    },
+    "applications": [
+      "Hóa chất",
+      "Trục quay"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Model 62 Machined PTFE Seal",
+        "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-3d-cartridge",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® 3-D Cartridge Seal",
+    "model": "3-D Cartridge",
+    "description": "Dòng phớt cơ khí cho bơm, máy trộn, máy khuấy hoặc thiết bị quay, được tổng hợp theo model/cấu hình.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "mechanical-seal",
+      "seal_type": "Phớt cơ khí",
+      "brand": "Garlock",
+      "model": "3-D Cartridge",
+      "configuration": "Cartridge đa môi có khớp giãn nở 3-D",
+      "materials": [
+        "316SS",
+        "Alloy 20",
+        "PTFE",
+        "Chrome oxide"
+      ],
+      "shaft_min_mm": 25.4,
+      "temp_max_c": 148,
+      "pressure_max_bar": 10,
+      "surface_speed_max_m_s": 12.7,
+      "runout_max_mm": 25.4,
+      "axial_motion_mm": 25.4,
+      "features": [
+        "Chịu độ lệch tâm và lệch trục lớn"
+      ],
+      "applications": [
+        "Máy khuấy",
+        "Máy trộn"
+      ]
+    },
+    "applications": [
+      "Máy khuấy",
+      "Máy trộn"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® 3-D Cartridge Seal",
+        "url": "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® 3-D Cartridge Seal",
+        "url": "https://www.kiduco.com.vn/cartridge-mechanical-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-gmp-i",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® GMP-I Single Cartridge Seal",
+    "model": "GMP-I",
+    "description": "Dòng phớt cơ khí cho bơm, máy trộn, máy khuấy hoặc thiết bị quay, được tổng hợp theo model/cấu hình.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "mechanical-seal",
+      "seal_type": "Phớt cơ khí",
+      "brand": "Garlock",
+      "model": "GMP-I",
+      "configuration": "Phớt mặt đơn cartridge, tĩnh và cân bằng",
+      "materials": [
+        "316SS",
+        "Alloy 20",
+        "Silicon carbide",
+        "Carbon",
+        "Tungsten carbide",
+        "FKM",
+        "Hastelloy C"
+      ],
+      "applications": [
+        "Bơm ly tâm",
+        "Dịch vụ sạch",
+        "Môi chất mài mòn vừa"
+      ]
+    },
+    "applications": [
+      "Bơm ly tâm",
+      "Dịch vụ sạch",
+      "Môi chất mài mòn vừa"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® GMP-I Single Cartridge Seal",
+        "url": "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® GMP-I Single Cartridge Seal",
+        "url": "https://www.kiduco.com.vn/cartridge-mechanical-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-gmp-ii",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® GMP-II Double Cartridge Seal",
+    "model": "GMP-II",
+    "description": "Dòng phớt cơ khí cho bơm, máy trộn, máy khuấy hoặc thiết bị quay, được tổng hợp theo model/cấu hình.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "mechanical-seal",
+      "seal_type": "Phớt cơ khí",
+      "brand": "Garlock",
+      "model": "GMP-II",
+      "configuration": "Phớt mặt đôi cartridge, tĩnh và cân bằng",
+      "shaft_min_mm": 25.4,
+      "shaft_max_mm": 101.6,
+      "temp_max_c": 204,
+      "pressure_max_bar": 20,
+      "surface_speed_max_m_s": 25.4,
+      "vacuum_max_mm_hg": 711,
+      "features": [
+        "Dùng được với chất lỏng chắn có áp hoặc chất lỏng đệm không áp"
+      ],
+      "applications": [
+        "Bơm ly tâm",
+        "Dịch vụ áp suất và tốc độ cao"
+      ]
+    },
+    "applications": [
+      "Bơm ly tâm",
+      "Dịch vụ áp suất và tốc độ cao"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® GMP-II Double Cartridge Seal",
+        "url": "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® GMP-II Double Cartridge Seal",
+        "url": "https://www.kiduco.com.vn/cartridge-mechanical-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-ps-ii",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® P/S®-II Cartridge Seal",
+    "model": "P/S®-II",
+    "description": "Dòng phớt cơ khí cho bơm, máy trộn, máy khuấy hoặc thiết bị quay, được tổng hợp theo model/cấu hình.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "mechanical-seal",
+      "seal_type": "Phớt cơ khí",
+      "brand": "Garlock",
+      "model": "P/S®-II",
+      "configuration": "Cartridge đa môi GYLON®",
+      "materials": [
+        "316SS",
+        "GYLON®",
+        "FKM",
+        "Hastelloy C",
+        "Chrome oxide"
+      ],
+      "temp_max_c": 149,
+      "pressure_max_bar": 10,
+      "surface_speed_max_m_s": 12.7,
+      "runout_max_mm": 0.13,
+      "axial_motion_mm": 3.2,
+      "vacuum_max_mm_hg": 711,
+      "features": [
+        "Tốc độ chạy khô tối đa 3,5 m/s",
+        "Không khuyến nghị cho môi chất chứa hạt rắn"
+      ],
+      "applications": [
+        "Bơm chuyển dịch tích cực",
+        "Bơm ly tâm",
+        "Băng tải",
+        "Van quay"
+      ],
+      "media": [
+        "Môi chất đặc",
+        "Môi chất nhớt",
+        "Môi chất nhạy nhiệt"
+      ]
+    },
+    "applications": [
+      "Bơm chuyển dịch tích cực",
+      "Bơm ly tâm",
+      "Băng tải",
+      "Van quay"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® P/S®-II Cartridge Seal",
+        "url": "https://www.garlock.com/catalog/products/mechanical-seals/cartridge-seals/style-ps-ii",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® P/S®-II Cartridge Seal",
+        "url": "https://www.kiduco.com.vn/cartridge-mechanical-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-style-85",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Style 85 Cartridge Seal",
+    "model": "Style 85",
+    "description": "Dòng phớt cơ khí cho bơm, máy trộn, máy khuấy hoặc thiết bị quay, được tổng hợp theo model/cấu hình.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "mechanical-seal",
+      "seal_type": "Phớt cơ khí",
+      "brand": "Garlock",
+      "model": "Style 85",
+      "configuration": "Cartridge một hoặc nhiều môi",
+      "temp_min_c": -40,
+      "temp_max_c": 204,
+      "pressure_max_bar": 10,
+      "surface_speed_max_m_s": 9.1,
+      "runout_max_mm": 0.13,
+      "features": [
+        "Áp suất tối đa 5 bar khi không có tấm che",
+        "Tốc độ chạy khô tối đa 3,5 m/s"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Style 85 Cartridge Seal",
+        "url": "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Style 85 Cartridge Seal",
+        "url": "https://www.kiduco.com.vn/cartridge-mechanical-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-syntron-rp",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® SYNTRON® RP Mechanical Shaft Seal",
+    "model": "SYNTRON® RP",
+    "description": "Dòng phớt cơ khí cho bơm, máy trộn, máy khuấy hoặc thiết bị quay, được tổng hợp theo model/cấu hình.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "mechanical-seal",
+      "seal_type": "Phớt cơ khí",
+      "brand": "Garlock",
+      "model": "SYNTRON® RP",
+      "configuration": "Phớt cartridge đôi compact",
+      "materials": [
+        "316SS",
+        "Bronze",
+        "Carbon/Bronze",
+        "Hycar",
+        "Neoprene",
+        "FKM"
+      ],
+      "shaft_min_mm": 12.7,
+      "shaft_max_mm": 100.1,
+      "temp_min_c": -12,
+      "temp_max_c": 149,
+      "pressure_max_bar": 10,
+      "speed_max_rpm": 3600,
+      "applications": [
+        "Quạt công nghiệp",
+        "Nồi hấp",
+        "Trục chân vịt",
+        "Thiết bị đẩy hàng hải"
+      ],
+      "media": [
+        "Khí",
+        "Chất lỏng"
+      ]
+    },
+    "applications": [
+      "Quạt công nghiệp",
+      "Nồi hấp",
+      "Trục chân vịt",
+      "Thiết bị đẩy hàng hải"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® SYNTRON® RP Mechanical Shaft Seal",
+        "url": "https://www.garlock.com/catalog/products/mechanical-seals/cartridge-seals/style-syntron",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® SYNTRON® RP Mechanical Shaft Seal",
+        "url": "https://www.kiduco.com.vn/cartridge-mechanical-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-pk-seal",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® PK Component Seal",
+    "model": "PK",
+    "description": "Dòng phớt cơ khí cho bơm, máy trộn, máy khuấy hoặc thiết bị quay, được tổng hợp theo model/cấu hình.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "mechanical-seal",
+      "seal_type": "Phớt cơ khí",
+      "brand": "Garlock",
+      "model": "PK",
+      "configuration": "Component face seal",
+      "features": [
+        "Rotary và stationary tách rời"
+      ],
+      "applications": [
+        "Bơm ly tâm",
+        "Môi chất loãng"
+      ]
+    },
+    "applications": [
+      "Bơm ly tâm",
+      "Môi chất loãng"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® PK Component Seal",
+        "url": "https://legacy.garlock.com/en/products/klozure-mechanical-seals",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® PK Component Seal",
+        "url": "https://www.kiduco.com.vn/san-pham-vat-lieu-lam-kin-garlock-trong-day-chuyen-san-xuat-thep",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-gpa-slurry-seal",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® GPA Slurry Seal",
+    "model": "GPA",
+    "description": "Dòng phớt cơ khí cho bơm, máy trộn, máy khuấy hoặc thiết bị quay, được tổng hợp theo model/cấu hình.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "mechanical-seal",
+      "seal_type": "Phớt cơ khí",
+      "brand": "Garlock",
+      "model": "GPA",
+      "configuration": "Phớt cơ khí cho slurry",
+      "applications": [
+        "Bơm bùn",
+        "Môi chất mài mòn"
+      ]
+    },
+    "applications": [
+      "Bơm bùn",
+      "Môi chất mài mòn"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® GPA Slurry Seal",
+        "url": "https://legacy.garlock.com/en/products/klozure-mechanical-seals",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® GPA Slurry Seal",
+        "url": "https://www.kiduco.com.vn/san-pham-vat-lieu-lam-kin-garlock-trong-day-chuyen-san-xuat-thep",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-style-10",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Style 10 Rotary Component Seal",
+    "model": "Style 10",
+    "description": "Dòng phớt cơ khí cho bơm, máy trộn, máy khuấy hoặc thiết bị quay, được tổng hợp theo model/cấu hình.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "mechanical-seal",
+      "seal_type": "Phớt cơ khí",
+      "brand": "Garlock",
+      "model": "Style 10",
+      "configuration": "Rotary component seal",
+      "applications": [
+        "Bơm và thiết bị quay"
+      ]
+    },
+    "applications": [
+      "Bơm và thiết bị quay"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Style 10 Rotary Component Seal",
+        "url": "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Style 10 Rotary Component Seal",
+        "url": "https://www.kiduco.com.vn/phot-co-khi-mechanical-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-style-16",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Style 16 Outside-Mounted Component Seal",
+    "model": "Style 16",
+    "description": "Dòng phớt cơ khí cho bơm, máy trộn, máy khuấy hoặc thiết bị quay, được tổng hợp theo model/cấu hình.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "mechanical-seal",
+      "seal_type": "Phớt cơ khí",
+      "brand": "Garlock",
+      "model": "Style 16",
+      "configuration": "Outside-mounted component seal",
+      "applications": [
+        "Bơm và thiết bị quay"
+      ]
+    },
+    "applications": [
+      "Bơm và thiết bị quay"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Style 16 Outside-Mounted Component Seal",
+        "url": "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Style 16 Outside-Mounted Component Seal",
+        "url": "https://www.kiduco.com.vn/phot-co-khi-mechanical-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-style-60",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Style 60 Rotary Component Seal",
+    "model": "Style 60",
+    "description": "Dòng phớt cơ khí cho bơm, máy trộn, máy khuấy hoặc thiết bị quay, được tổng hợp theo model/cấu hình.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "mechanical-seal",
+      "seal_type": "Phớt cơ khí",
+      "brand": "Garlock",
+      "model": "Style 60",
+      "configuration": "Rotary component seal",
+      "applications": [
+        "Bơm và thiết bị quay"
+      ]
+    },
+    "applications": [
+      "Bơm và thiết bị quay"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Style 60 Rotary Component Seal",
+        "url": "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Style 60 Rotary Component Seal",
+        "url": "https://www.kiduco.com.vn/phot-co-khi-mechanical-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-style-65",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Style 65 High-Temperature Metal Bellows Rotary",
+    "model": "Style 65",
+    "description": "Dòng phớt cơ khí cho bơm, máy trộn, máy khuấy hoặc thiết bị quay, được tổng hợp theo model/cấu hình.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "mechanical-seal",
+      "seal_type": "Phớt cơ khí",
+      "brand": "Garlock",
+      "model": "Style 65",
+      "configuration": "High-temperature metal bellows rotary",
+      "applications": [
+        "Nhiệt độ cao",
+        "Bơm và thiết bị quay"
+      ]
+    },
+    "applications": [
+      "Nhiệt độ cao",
+      "Bơm và thiết bị quay"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Style 65 High-Temperature Metal Bellows Rotary",
+        "url": "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Style 65 High-Temperature Metal Bellows Rotary",
+        "url": "https://www.kiduco.com.vn/phot-co-khi-mechanical-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-style-80",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "KLOZURE® Style 80 Rotary Component Seal",
+    "model": "Style 80",
+    "description": "Dòng phớt cơ khí cho bơm, máy trộn, máy khuấy hoặc thiết bị quay, được tổng hợp theo model/cấu hình.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "mechanical-seal",
+      "seal_type": "Phớt cơ khí",
+      "brand": "Garlock",
+      "model": "Style 80",
+      "configuration": "Rotary component seal",
+      "applications": [
+        "Bơm và thiết bị quay"
+      ]
+    },
+    "applications": [
+      "Bơm và thiết bị quay"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — KLOZURE® Style 80 Rotary Component Seal",
+        "url": "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — KLOZURE® Style 80 Rotary Component Seal",
+        "url": "https://www.kiduco.com.vn/phot-co-khi-mechanical-seals",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-chevron-v-ring",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "Garlock CHEVRON® V-Ring Packing",
+    "model": "CHEVRON® V-Ring",
+    "description": "Dòng phớt cho thiết bị tịnh tiến thủy lực, piston, cần hoặc plunger.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "hydraulic-seal",
+      "seal_type": "Phớt thủy lực",
+      "brand": "Garlock",
+      "model": "CHEVRON® V-Ring",
+      "configuration": "Bộ V-ring nhiều môi, cơ chế bản lề tự đáp ứng áp suất",
+      "materials": [
+        "Vải gia cường/cao su",
+        "PTFE",
+        "Cao su đồng nhất"
+      ],
+      "features": [
+        "Dùng cho cả thủy lực và khí nén",
+        "Có bộ tách đôi để lắp nhanh"
+      ],
+      "applications": [
+        "Xi lanh thủy lực",
+        "Xi lanh khí nén",
+        "Piston",
+        "Cần",
+        "Plunger",
+        "Máy ép",
+        "Bơm chuyển dịch"
+      ]
+    },
+    "applications": [
+      "Xi lanh thủy lực",
+      "Xi lanh khí nén",
+      "Piston",
+      "Cần",
+      "Plunger",
+      "Máy ép",
+      "Bơm chuyển dịch"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — Garlock CHEVRON® V-Ring Packing",
+        "url": "https://legacy.garlock.com/en/products/chevron-v-ring-packing",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — Garlock CHEVRON® V-Ring Packing",
+        "url": "https://www.garlock.com/manuals/hydraulic-components-technical-manual",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-style-9220",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "GARTHANE™ Style 9220 Hydraulic U-Seal",
+    "model": "Style 9220",
+    "description": "Dòng phớt cho thiết bị tịnh tiến thủy lực, piston, cần hoặc plunger.",
+    "status": "deprecated",
+    "specifications": {
+      "seal_family": "hydraulic-seal",
+      "seal_type": "Phớt thủy lực",
+      "brand": "Garlock",
+      "model": "Style 9220",
+      "configuration": "U-Seal polyurethane 90 durometer",
+      "materials": [
+        "GARTHANE™ polyurethane"
+      ],
+      "pressure_max_bar": 242,
+      "surface_speed_max_m_s": 0.508,
+      "features": [
+        "Ngừng bán từ 2025-03-07"
+      ],
+      "applications": [
+        "Plunger",
+        "Piston",
+        "Ram",
+        "Rod",
+        "Wiper ring"
+      ]
+    },
+    "applications": [
+      "Plunger",
+      "Piston",
+      "Ram",
+      "Rod",
+      "Wiper ring"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — GARTHANE™ Style 9220 Hydraulic U-Seal",
+        "url": "https://www.garlock.com/product/style-9220",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — GARTHANE™ Style 9220 Hydraulic U-Seal",
+        "url": "https://www.garlock.com/manuals/hydraulic-components-technical-manual",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Garlock xác nhận sản phẩm ngừng bán từ 2025-03-07; giữ bản ghi để tra cứu lịch sử và tìm phương án thay thế."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-polytop-set",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "Garlock Polytop Engineered Set",
+    "model": "Polytop",
+    "description": "Dòng phớt cho thiết bị tịnh tiến thủy lực, piston, cần hoặc plunger.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "hydraulic-seal",
+      "seal_type": "Phớt thủy lực",
+      "brand": "Garlock",
+      "model": "Polytop",
+      "configuration": "Bộ kết hợp CHEVRON® V-ring và GARTHANE® U-Seal",
+      "features": [
+        "Kết hợp squeeze seal áp suất thấp và lip seal đáp ứng dao động áp suất"
+      ],
+      "applications": [
+        "Thiết bị thủy lực tịnh tiến"
+      ]
+    },
+    "applications": [
+      "Thiết bị thủy lực tịnh tiến"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — Garlock Polytop Engineered Set",
+        "url": "https://legacy.garlock.com/en/products/hydraulic-components",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — Garlock Polytop Engineered Set",
+        "url": "https://www.garlock.com/manuals/hydraulic-components-technical-manual",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-roll-balance-set",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "Garlock Roll Balance Set",
+    "model": "Roll Balance",
+    "description": "Dòng phớt cho thiết bị tịnh tiến thủy lực, piston, cần hoặc plunger.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "hydraulic-seal",
+      "seal_type": "Phớt thủy lực",
+      "brand": "Garlock",
+      "model": "Roll Balance",
+      "configuration": "Bộ CHEVRON® hoặc GARTHANE® kết hợp vòng cắt chéo",
+      "features": [
+        "Giảm tải bên",
+        "Hạn chế extrusion"
+      ],
+      "applications": [
+        "Cụm roll balance ngành kim loại"
+      ]
+    },
+    "applications": [
+      "Cụm roll balance ngành kim loại"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — Garlock Roll Balance Set",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock-Primary-Metals-Brochure-ISPM1-1.pdf",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — Garlock Roll Balance Set",
+        "url": "https://www.kiduco.com.vn/san-pham-vat-lieu-lam-kin-garlock-trong-day-chuyen-san-xuat-thep",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "garlock-sludge-pak",
+    "categoryId": "seal",
+    "brandId": "garlock",
+    "name": "Garlock SLUDGE-PAK® Hydraulic Packing Set",
+    "model": "SLUDGE-PAK®",
+    "description": "Dòng phớt cho thiết bị tịnh tiến thủy lực, piston, cần hoặc plunger.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "hydraulic-seal",
+      "seal_type": "Phớt thủy lực",
+      "brand": "Garlock",
+      "model": "SLUDGE-PAK®",
+      "configuration": "Bộ packing thủy lực kết hợp Style 8921-K, CHEVRON® 432 và U-Seal 9220",
+      "features": [
+        "Giảm ma sát và mài mòn",
+        "Hạn chế xước plunger"
+      ],
+      "applications": [
+        "Bơm bùn đứng",
+        "Xử lý nước thải"
+      ]
+    },
+    "applications": [
+      "Bơm bùn đứng",
+      "Xử lý nước thải"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — Garlock SLUDGE-PAK® Hydraulic Packing Set",
+        "url": "https://legacy.garlock.com/en/products/sludge-pak-packing",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — Garlock SLUDGE-PAK® Hydraulic Packing Set",
+        "url": "https://www.garlock.com/manuals/hydraulic-components-technical-manual",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kiduco-pneumatic-piston-seal",
+    "categoryId": "seal",
+    "brandId": "kiduco",
+    "name": "Phớt piston khí nén gia công theo yêu cầu KIDUCO",
+    "model": "Gia công theo bản vẽ",
+    "description": "Profile phớt khí nén gia công theo bản vẽ và điều kiện vận hành cụ thể.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "pneumatic-seal",
+      "seal_type": "Phớt khí nén",
+      "brand": "KIDUCO",
+      "model": "Gia công theo bản vẽ",
+      "configuration": "Phớt piston khí nén tùy chỉnh",
+      "materials": [
+        "NBR",
+        "EPDM",
+        "Silicone",
+        "FKM",
+        "CR",
+        "PU",
+        "PTFE"
+      ],
+      "features": [
+        "Gia công CNC, đúc khuôn, ép nhiệt hoặc tiện CNC theo yêu cầu"
+      ],
+      "applications": [
+        "Xi lanh khí nén",
+        "Máy móc công nghiệp"
+      ]
+    },
+    "applications": [
+      "Xi lanh khí nén",
+      "Máy móc công nghiệp"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — Phớt piston khí nén gia công theo yêu cầu KIDUCO",
+        "url": "https://www.kiduco.com.vn/gia-cong-gioang-phot",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — Phớt piston khí nén gia công theo yêu cầu KIDUCO",
+        "url": "https://www.kiduco.com.vn/phot-lam-kin-seal",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kiduco-pneumatic-rod-seal",
+    "categoryId": "seal",
+    "brandId": "kiduco",
+    "name": "Phớt cần khí nén gia công theo yêu cầu KIDUCO",
+    "model": "Gia công theo bản vẽ",
+    "description": "Profile phớt khí nén gia công theo bản vẽ và điều kiện vận hành cụ thể.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "pneumatic-seal",
+      "seal_type": "Phớt khí nén",
+      "brand": "KIDUCO",
+      "model": "Gia công theo bản vẽ",
+      "configuration": "Phớt cần khí nén tùy chỉnh",
+      "materials": [
+        "NBR",
+        "EPDM",
+        "Silicone",
+        "FKM",
+        "CR",
+        "PU",
+        "PTFE"
+      ],
+      "features": [
+        "Kích thước, hình dạng và vật liệu theo điều kiện vận hành"
+      ],
+      "applications": [
+        "Cần xi lanh khí nén",
+        "Máy móc công nghiệp"
+      ]
+    },
+    "applications": [
+      "Cần xi lanh khí nén",
+      "Máy móc công nghiệp"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — Phớt cần khí nén gia công theo yêu cầu KIDUCO",
+        "url": "https://www.kiduco.com.vn/gia-cong-gioang-phot",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — Phớt cần khí nén gia công theo yêu cầu KIDUCO",
+        "url": "https://www.kiduco.com.vn/phot-lam-kin-seal",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kiduco-pneumatic-o-ring",
+    "categoryId": "seal",
+    "brandId": "kiduco",
+    "name": "O-ring khí nén gia công theo yêu cầu KIDUCO",
+    "model": "Gia công theo bản vẽ",
+    "description": "Profile phớt khí nén gia công theo bản vẽ và điều kiện vận hành cụ thể.",
+    "status": "needs-review",
+    "specifications": {
+      "seal_family": "pneumatic-seal",
+      "seal_type": "Phớt khí nén",
+      "brand": "KIDUCO",
+      "model": "Gia công theo bản vẽ",
+      "configuration": "O-ring dùng trong hệ khí nén",
+      "materials": [
+        "NBR",
+        "EPDM",
+        "Silicone",
+        "FKM",
+        "CR",
+        "PU"
+      ],
+      "features": [
+        "Gia công theo kích thước và vật liệu yêu cầu"
+      ],
+      "applications": [
+        "Hệ thống khí nén",
+        "Thiết bị công nghiệp"
+      ]
+    },
+    "applications": [
+      "Hệ thống khí nén",
+      "Thiết bị công nghiệp"
+    ],
+    "sources": [
+      {
+        "title": "Nguồn chính — O-ring khí nén gia công theo yêu cầu KIDUCO",
+        "url": "https://www.kiduco.com.vn/gia-cong-gioang-phot",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "Nguồn đối chiếu — O-ring khí nén gia công theo yêu cầu KIDUCO",
+        "url": "https://www.kiduco.com.vn/phot-lam-kin-seal",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+    ],
+    "updatedAt": "2026-11-18"
+  }
+]
 

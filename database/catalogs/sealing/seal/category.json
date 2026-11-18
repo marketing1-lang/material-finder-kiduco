@@ -4,6 +4,6 @@
   "legacyId": "seal",
   "groupId": "sealing",
   "label": "Phớt làm kín (Seal)",
-  "migrationStatus": "pending"
+  "migrationStatus": "partial"
 }
 
