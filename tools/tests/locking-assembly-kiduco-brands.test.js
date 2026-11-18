@@ -11,7 +11,7 @@ const catalogPath = path.join(root, 'database', 'catalogs', 'industrial', 'locki
 const brandsPath = path.join(root, 'database', '_system', 'brands.json');
 
 const BRANDS = ['mav', 'reach', 'etp', 'ringfeder'];
-const EXPECTED_COUNTS = { mav: 12, ringfeder: 15, reach: 5, etp: 6 };
+const EXPECTED_COUNTS = { mav: 27, ringfeder: 15, reach: 5, etp: 6 };
 const KIDUCO = /^https:\/\/www\.kiduco\.com\.vn\//;
 
 test('the four KIDUCO locking-assembly brands are registered', () => {
@@ -38,8 +38,13 @@ test('KIDUCO brand records match the research inventory and carry sources', () =
     assert.equal(product.categoryId, 'locking-assembly');
     assert.ok(product.sources.some(source => KIDUCO.test(source.url)), `${product.id}: KIDUCO source`);
     assert.ok(product.sources.some(source => !KIDUCO.test(source.url) && /^https:\/\//.test(source.url)), `${product.id}: manufacturer source`);
-    assert.deepEqual([spec.shaft_min_mm, spec.shaft_max_mm], item.shaftMm, `${product.id}: shaft range`);
-    assert.ok(spec.shaft_min_mm > 0 && spec.shaft_min_mm < spec.shaft_max_mm, `${product.id}: shaft order`);
+    if (item.shaftMm) {
+      assert.deepEqual([spec.shaft_min_mm, spec.shaft_max_mm], item.shaftMm, `${product.id}: shaft range`);
+      assert.ok(spec.shaft_min_mm > 0 && spec.shaft_min_mm < spec.shaft_max_mm, `${product.id}: shaft order`);
+    } else {
+      assert.ok(!('shaft_min_mm' in spec) && !('shaft_max_mm' in spec), `${product.id}: no invented shaft range`);
+      assert.ok(product.notes.some(note => /đường kính trục/.test(note)), `${product.id}: missing shaft range is noted`);
+    }
     if (item.torqueNm) {
       assert.deepEqual([spec.torque_min_nm, spec.torque_max_nm], item.torqueNm, `${product.id}: torque range`);
       assert.ok(spec.torque_min_nm > 0 && spec.torque_min_nm < spec.torque_max_nm, `${product.id}: torque order`);
@@ -55,4 +60,6 @@ test('KIDUCO brand records match the research inventory and carry sources', () =
   assert.equal(byId.get('ringfeder-rfn-7061').shaft_min_mm, 6);
   assert.equal(byId.get('reach-locking-device-03').torque_min_nm, 4.2);
   assert.equal(byId.get('etp-techno').temp_max_c, 110);
+  assert.equal(byId.get('mav-6061').torque_max_nm, 2354000);
+  assert.equal(byId.get('mav-3505').assembly_type, 'internal-non-self-centering');
 });

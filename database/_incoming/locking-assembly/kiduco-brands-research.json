@@ -782,32 +782,250 @@
         "https://www.etp.se/en/product/hub-shaft-connections/etp-techno--VP-PT-TECHNO",
         "https://www.kiduco.com.vn/khoa-truc-con-khoa-truc-thuy-luc-etp"
       ]
+    },
+    {
+      "id": "mav-2500",
+      "brandId": "mav",
+      "model": "MAV 2500",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": null,
+      "torqueNm": [
+        3000,
+        231000
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.directindustry.com/prod/mav/product-19133-1170209.html",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-4061l",
+      "brandId": "mav",
+      "model": "MAV 4061 L",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": null,
+      "torqueNm": [
+        4600,
+        44300
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.directindustry.com/prod/mav/product-19133-1170221.html",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-3505",
+      "brandId": "mav",
+      "model": "MAV 3505",
+      "assemblyType": "internal-non-self-centering",
+      "shaftMm": null,
+      "torqueNm": [
+        40,
+        1080
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.directindustry.com/prod/mav/product-19133-1170229.html",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-3705",
+      "brandId": "mav",
+      "model": "MAV 3705",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": null,
+      "torqueNm": [
+        80,
+        1470
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.directindustry.com/prod/mav/product-19133-1170237.html",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-4005",
+      "brandId": "mav",
+      "model": "MAV 4005",
+      "assemblyType": "internal-non-self-centering",
+      "shaftMm": null,
+      "torqueNm": [
+        60,
+        8300
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.directindustry.com/prod/mav/product-19133-1170245.html",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-306-series",
+      "brandId": "mav",
+      "model": "MAV 3061 / 3062 / 3063",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": null,
+      "torqueNm": [
+        290,
+        1800
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.directindustry.com/prod/mav/product-19133-1170261.html",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-4071",
+      "brandId": "mav",
+      "model": "MAV 4071",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": null,
+      "torqueNm": [
+        14400,
+        1380000
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.directindustry.com/prod/mav/product-19133-1170263.html",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-1800",
+      "brandId": "mav",
+      "model": "MAV 1800",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": null,
+      "torqueNm": [
+        6700,
+        750000
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.directindustry.com/prod/mav/product-19133-1170281.html",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-1071",
+      "brandId": "mav",
+      "model": "MAV 1071",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": null,
+      "torqueNm": [
+        300,
+        30200
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.directindustry.com/prod/mav/product-19133-1170289.html",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-1072",
+      "brandId": "mav",
+      "model": "MAV 1072",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": null,
+      "torqueNm": [
+        510,
+        31700
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.directindustry.com/prod/mav/product-19133-1170293.html",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-7107",
+      "brandId": "mav",
+      "model": "MAV 7107",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": null,
+      "torqueNm": [
+        68,
+        1300
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.directindustry.com/prod/mav/product-19133-1170301.html",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-3012",
+      "brandId": "mav",
+      "model": "MAV 3012",
+      "assemblyType": null,
+      "shaftMm": null,
+      "torqueNm": [
+        20,
+        18600
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.directindustry.com/prod/mav/product-19133-1170313.html",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-3022",
+      "brandId": "mav",
+      "model": "MAV 3022",
+      "assemblyType": null,
+      "shaftMm": null,
+      "torqueNm": [
+        70,
+        81950
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.directindustry.com/prod/mav/product-19133-1170333.html",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-3023",
+      "brandId": "mav",
+      "model": "MAV 3023",
+      "assemblyType": null,
+      "shaftMm": null,
+      "torqueNm": [
+        1400,
+        149400
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.directindustry.com/prod/mav/product-19133-1170355.html",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
+    },
+    {
+      "id": "mav-6061",
+      "brandId": "mav",
+      "model": "MAV 6061",
+      "assemblyType": "internal-self-centering",
+      "shaftMm": null,
+      "torqueNm": [
+        226800,
+        2354000
+      ],
+      "tempC": null,
+      "sourceUrls": [
+        "https://www.directindustry.com/prod/mav/product-19133-1170369.html",
+        "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
+      ]
     }
   ],
   "pending": {
-    "mavNonStandardModels": {
-      "models": [
-        "2500",
-        "4061L",
-        "3505",
-        "3705",
-        "4005",
-        "3061",
-        "3062",
-        "3063",
-        "4071",
-        "1800",
-        "1071",
-        "1072",
-        "7107",
-        "3012",
-        "3022",
-        "3023",
-        "6061"
-      ],
-      "reason": "KIDUCO có bán nhưng không có trong catalogue MAV Standard Series; chưa có bảng kích thước/mô-men từ nguồn hãng nên chưa tạo bản ghi.",
-      "candidateSource": "Tờ hướng dẫn lắp Fenner/MAV: https://s3.amazonaws.com/www.motionusa.com/fenner/mav/locking_devices/<model>.pdf (chưa xác minh từng URL)"
-    },
-    "etpClassicR": "Không có bảng số riêng; dùng chung dữ liệu ETP-CLASSIC."
+    "etpClassicR": "Không có bảng số riêng; dùng chung dữ liệu ETP-CLASSIC.",
+    "mavShaftRanges": "Các mã MAV ngoài Standard Series (2500, 4061 L, 3505, 3705, 4005, 3061/3062/3063, 4071, 1800, 1071, 1072, 7107, 3012, 3022, 3023, 6061) chưa có dải đường kính trục từ nguồn hãng."
   }
 }

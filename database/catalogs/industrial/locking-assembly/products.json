@@ -2364,5 +2364,687 @@
       "Số liệu lấy từ datasheet/trang sản phẩm ETP; series ETP-CLASSIC R không có bảng số riêng nên chưa tách bản ghi."
     ],
     "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-2500",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 2500",
+    "model": "MAV 2500",
+    "description": "Bộ khóa trục côn MAV 2500 — mô-men truyền 3.000–231.000 Nm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "MAV",
+      "brand": "MAV",
+      "model": "MAV 2500",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "centering": "Tự định tâm",
+      "torque_min_nm": 3000,
+      "torque_max_nm": 231000,
+      "axial_hub_shift": false,
+      "features": [
+        "Khả năng mô-men trung bình–cao",
+        "Tự định tâm, tự hãm",
+        "Cố định dọc trục moay-ơ khi siết",
+        "Dung sai khuyến nghị: h9 / H9; độ nhám Ra ≤ 3,2 µm"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV — MAV 2500 (trang sản phẩm của MAV trên DirectIndustry)",
+        "url": "https://www.directindustry.com/prod/mav/product-19133-1170209.html",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải mô-men lấy từ trang sản phẩm MAV trên DirectIndustry; nguồn không ghi dải đường kính trục nên chưa điền — cần tra bảng kích thước MAV trước khi chọn cỡ."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-4061l",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 4061 L",
+    "model": "MAV 4061 L",
+    "description": "Bộ khóa trục côn MAV 4061 L — mô-men truyền 4.600–44.300 Nm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "MAV",
+      "brand": "MAV",
+      "model": "MAV 4061 L",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "centering": "Tự định tâm",
+      "torque_min_nm": 4600,
+      "torque_max_nm": 44300,
+      "axial_hub_shift": true,
+      "features": [
+        "Mô-men cao",
+        "Tự định tâm, tự hãm",
+        "Không cố định dọc trục moay-ơ khi siết"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV — MAV 4061 L (trang sản phẩm của MAV trên DirectIndustry)",
+        "url": "https://www.directindustry.com/prod/mav/product-19133-1170221.html",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải mô-men lấy từ trang sản phẩm MAV trên DirectIndustry; nguồn không ghi dải đường kính trục nên chưa điền — cần tra bảng kích thước MAV trước khi chọn cỡ."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-3505",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 3505",
+    "model": "MAV 3505",
+    "description": "Bộ khóa trục côn MAV 3505 — mô-men truyền 40–1.080 Nm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-non-self-centering",
+      "series": "MAV",
+      "brand": "MAV",
+      "model": "MAV 3505",
+      "configuration": "Bộ khóa lắp trong, không tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "centering": "Cần định tâm trực tiếp giữa trục và moay-ơ",
+      "torque_min_nm": 40,
+      "torque_max_nm": 1080,
+      "axial_hub_shift": true,
+      "features": [
+        "Mô-men thấp, áp suất tiếp xúc thấp",
+        "Không tự hãm, không tự định tâm",
+        "Không cố định dọc trục moay-ơ khi siết",
+        "Dung sai khuyến nghị: h8 / H8; độ nhám Ra ≤ 3,2 µm"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV — MAV 3505 (trang sản phẩm của MAV trên DirectIndustry)",
+        "url": "https://www.directindustry.com/prod/mav/product-19133-1170229.html",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải mô-men lấy từ trang sản phẩm MAV trên DirectIndustry; nguồn không ghi dải đường kính trục nên chưa điền — cần tra bảng kích thước MAV trước khi chọn cỡ."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-3705",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 3705",
+    "model": "MAV 3705",
+    "description": "Bộ khóa trục côn MAV 3705 — mô-men truyền 80–1.470 Nm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "MAV",
+      "brand": "MAV",
+      "model": "MAV 3705",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "centering": "Tự định tâm",
+      "torque_min_nm": 80,
+      "torque_max_nm": 1470,
+      "axial_hub_shift": true,
+      "features": [
+        "Mô-men thấp, áp suất tiếp xúc thấp",
+        "Tự định tâm, tự hãm",
+        "Không cố định dọc trục moay-ơ khi siết",
+        "Dung sai khuyến nghị: h8 / H8; độ nhám Ra ≤ 3,2 µm"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV — MAV 3705 (trang sản phẩm của MAV trên DirectIndustry)",
+        "url": "https://www.directindustry.com/prod/mav/product-19133-1170237.html",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải mô-men lấy từ trang sản phẩm MAV trên DirectIndustry; nguồn không ghi dải đường kính trục nên chưa điền — cần tra bảng kích thước MAV trước khi chọn cỡ."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-4005",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 4005",
+    "model": "MAV 4005",
+    "description": "Bộ khóa trục côn MAV 4005 — mô-men truyền 60–8.300 Nm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-non-self-centering",
+      "series": "MAV",
+      "brand": "MAV",
+      "model": "MAV 4005",
+      "configuration": "Bộ khóa lắp trong, không tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "centering": "Cần định tâm trực tiếp giữa trục và moay-ơ",
+      "torque_min_nm": 60,
+      "torque_max_nm": 8300,
+      "axial_hub_shift": false,
+      "features": [
+        "Mô-men thấp",
+        "Không tự hãm, không tự định tâm",
+        "Cố định dọc trục moay-ơ khi siết",
+        "Dung sai khuyến nghị: h8 / H8; độ nhám Ra ≤ 3,2 µm"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV — MAV 4005 (trang sản phẩm của MAV trên DirectIndustry)",
+        "url": "https://www.directindustry.com/prod/mav/product-19133-1170245.html",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải mô-men lấy từ trang sản phẩm MAV trên DirectIndustry; nguồn không ghi dải đường kính trục nên chưa điền — cần tra bảng kích thước MAV trước khi chọn cỡ."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-306-series",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 3061 / 3062 / 3063",
+    "model": "MAV 3061 / 3062 / 3063",
+    "description": "Bộ khóa trục côn MAV 3061 / 3062 / 3063 — mô-men truyền 290–1.800 Nm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "MAV",
+      "brand": "MAV",
+      "model": "MAV 3061 / 3062 / 3063",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "centering": "Tự định tâm",
+      "torque_min_nm": 290,
+      "torque_max_nm": 1800,
+      "axial_hub_shift": false,
+      "features": [
+        "Khả năng mô-men trung bình",
+        "Tự định tâm, tự hãm",
+        "Cố định dọc trục moay-ơ khi siết",
+        "Dung sai khuyến nghị: h8 / H8; độ nhám Ra ≤ 3,2 µm"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV — MAV 3061 / 3062 / 3063 (trang sản phẩm của MAV trên DirectIndustry)",
+        "url": "https://www.directindustry.com/prod/mav/product-19133-1170261.html",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải mô-men lấy từ trang sản phẩm MAV trên DirectIndustry; nguồn không ghi dải đường kính trục nên chưa điền — cần tra bảng kích thước MAV trước khi chọn cỡ.",
+      "Một bản ghi cho cả series 306 (3061, 3062, 3063) theo trang hãng."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-4071",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 4071",
+    "model": "MAV 4071",
+    "description": "Bộ khóa trục côn MAV 4071 — mô-men truyền 14.400–1.380.000 Nm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "MAV",
+      "brand": "MAV",
+      "model": "MAV 4071",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "centering": "Tự định tâm",
+      "torque_min_nm": 14400,
+      "torque_max_nm": 1380000,
+      "axial_hub_shift": false,
+      "features": [
+        "Khả năng mô-men trung bình–cao",
+        "Tự định tâm, tự hãm",
+        "Cố định dọc trục moay-ơ khi siết",
+        "Dung sai khuyến nghị: h8 / H8; độ nhám Ra ≤ 3,2 µm"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV — MAV 4071 (trang sản phẩm của MAV trên DirectIndustry)",
+        "url": "https://www.directindustry.com/prod/mav/product-19133-1170263.html",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải mô-men lấy từ trang sản phẩm MAV trên DirectIndustry; nguồn không ghi dải đường kính trục nên chưa điền — cần tra bảng kích thước MAV trước khi chọn cỡ."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-1800",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 1800",
+    "model": "MAV 1800",
+    "description": "Bộ khóa trục côn MAV 1800 — mô-men truyền 6.700–750.000 Nm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "MAV",
+      "brand": "MAV",
+      "model": "MAV 1800",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "centering": "Tự định tâm",
+      "torque_min_nm": 6700,
+      "torque_max_nm": 750000,
+      "axial_hub_shift": false,
+      "features": [
+        "Khả năng mô-men trung bình",
+        "Tự định tâm, tự hãm",
+        "Cố định dọc trục moay-ơ khi siết",
+        "Dung sai khuyến nghị: h8 / H8; độ nhám Ra ≤ 3,2 µm"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV — MAV 1800 (trang sản phẩm của MAV trên DirectIndustry)",
+        "url": "https://www.directindustry.com/prod/mav/product-19133-1170281.html",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải mô-men lấy từ trang sản phẩm MAV trên DirectIndustry; nguồn không ghi dải đường kính trục nên chưa điền — cần tra bảng kích thước MAV trước khi chọn cỡ."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-1071",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 1071",
+    "model": "MAV 1071",
+    "description": "Bộ khóa trục côn MAV 1071 — mô-men truyền 300–30.200 Nm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "MAV",
+      "brand": "MAV",
+      "model": "MAV 1071",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "centering": "Tự định tâm",
+      "torque_min_nm": 300,
+      "torque_max_nm": 30200,
+      "axial_hub_shift": false,
+      "features": [
+        "Khả năng mô-men trung bình",
+        "Tự định tâm, tự hãm",
+        "Cố định dọc trục moay-ơ khi siết",
+        "Dung sai khuyến nghị: h8 / H8; độ nhám Ra ≤ 3,2 µm"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV — MAV 1071 (trang sản phẩm của MAV trên DirectIndustry)",
+        "url": "https://www.directindustry.com/prod/mav/product-19133-1170289.html",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải mô-men lấy từ trang sản phẩm MAV trên DirectIndustry; nguồn không ghi dải đường kính trục nên chưa điền — cần tra bảng kích thước MAV trước khi chọn cỡ."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-1072",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 1072",
+    "model": "MAV 1072",
+    "description": "Bộ khóa trục côn MAV 1072 — mô-men truyền 510–31.700 Nm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "MAV",
+      "brand": "MAV",
+      "model": "MAV 1072",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "centering": "Tự định tâm",
+      "torque_min_nm": 510,
+      "torque_max_nm": 31700,
+      "axial_hub_shift": true,
+      "features": [
+        "Khả năng mô-men trung bình",
+        "Tự định tâm, tự hãm",
+        "Không cố định dọc trục moay-ơ khi siết",
+        "Dung sai khuyến nghị: h8 / H8; độ nhám Ra ≤ 3,2 µm"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV — MAV 1072 (trang sản phẩm của MAV trên DirectIndustry)",
+        "url": "https://www.directindustry.com/prod/mav/product-19133-1170293.html",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải mô-men lấy từ trang sản phẩm MAV trên DirectIndustry; nguồn không ghi dải đường kính trục nên chưa điền — cần tra bảng kích thước MAV trước khi chọn cỡ."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-7107",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 7107",
+    "model": "MAV 7107",
+    "description": "Bộ khóa trục côn MAV 7107 — mô-men truyền 68–1.300 Nm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "MAV",
+      "brand": "MAV",
+      "model": "MAV 7107",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "centering": "Tự định tâm",
+      "torque_min_nm": 68,
+      "torque_max_nm": 1300,
+      "axial_hub_shift": false,
+      "features": [
+        "Mô-men thấp, áp suất tiếp xúc thấp",
+        "Tự định tâm, tự hãm",
+        "Cố định dọc trục moay-ơ khi siết",
+        "Nếu moay-ơ dịch chuyển khi siết, mô-men và áp suất tăng 58%",
+        "Dung sai khuyến nghị: h8 / H8; độ nhám Ra ≤ 3,2 µm"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV — MAV 7107 (trang sản phẩm của MAV trên DirectIndustry)",
+        "url": "https://www.directindustry.com/prod/mav/product-19133-1170301.html",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải mô-men lấy từ trang sản phẩm MAV trên DirectIndustry; nguồn không ghi dải đường kính trục nên chưa điền — cần tra bảng kích thước MAV trước khi chọn cỡ."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-3012",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 3012",
+    "model": "MAV 3012",
+    "description": "Bộ khóa trục côn MAV 3012 — mô-men truyền 20–18.600 Nm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "series": "MAV",
+      "brand": "MAV",
+      "model": "MAV 3012",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "torque_min_nm": 20,
+      "torque_max_nm": 18600,
+      "features": [
+        "Cho moay-ơ hẹp (bánh xích, đĩa phanh)",
+        "Kết cấu 2 phần",
+        "Không tự hãm",
+        "Dung sai khuyến nghị: trục h9; độ nhám Ra ≤ 3,2 µm"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV — MAV 3012 (trang sản phẩm của MAV trên DirectIndustry)",
+        "url": "https://www.directindustry.com/prod/mav/product-19133-1170313.html",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải mô-men lấy từ trang sản phẩm MAV trên DirectIndustry; nguồn không ghi dải đường kính trục nên chưa điền — cần tra bảng kích thước MAV trước khi chọn cỡ.",
+      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-3022",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 3022",
+    "model": "MAV 3022",
+    "description": "Bộ khóa trục côn MAV 3022 — mô-men truyền 70–81.950 Nm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "series": "MAV",
+      "brand": "MAV",
+      "model": "MAV 3022",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "torque_min_nm": 70,
+      "torque_max_nm": 81950,
+      "features": [
+        "Cho moay-ơ hẹp (bánh xích, đĩa phanh)",
+        "Kết cấu 2 phần",
+        "Không tự hãm",
+        "Dung sai khuyến nghị: trục h9; độ nhám Ra ≤ 3,2 µm"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV — MAV 3022 (trang sản phẩm của MAV trên DirectIndustry)",
+        "url": "https://www.directindustry.com/prod/mav/product-19133-1170333.html",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải mô-men lấy từ trang sản phẩm MAV trên DirectIndustry; nguồn không ghi dải đường kính trục nên chưa điền — cần tra bảng kích thước MAV trước khi chọn cỡ.",
+      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-3023",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 3023",
+    "model": "MAV 3023",
+    "description": "Bộ khóa trục côn MAV 3023 — mô-men truyền 1.400–149.400 Nm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "series": "MAV",
+      "brand": "MAV",
+      "model": "MAV 3023",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "torque_min_nm": 1400,
+      "torque_max_nm": 149400,
+      "features": [
+        "Cho moay-ơ hẹp (bánh xích, đĩa phanh)",
+        "Kết cấu 2 phần",
+        "Không tự hãm",
+        "Dung sai khuyến nghị: trục h9; độ nhám Ra ≤ 3,2 µm"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV — MAV 3023 (trang sản phẩm của MAV trên DirectIndustry)",
+        "url": "https://www.directindustry.com/prod/mav/product-19133-1170355.html",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải mô-men lấy từ trang sản phẩm MAV trên DirectIndustry; nguồn không ghi dải đường kính trục nên chưa điền — cần tra bảng kích thước MAV trước khi chọn cỡ.",
+      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "mav-6061",
+    "categoryId": "locking-assembly",
+    "brandId": "mav",
+    "name": "Bộ khóa trục côn MAV 6061",
+    "model": "MAV 6061",
+    "description": "Bộ khóa trục côn MAV 6061 — mô-men truyền 226.800–2.354.000 Nm theo tài liệu hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "MAV",
+      "brand": "MAV",
+      "model": "MAV 6061",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "centering": "Tự định tâm",
+      "torque_min_nm": 226800,
+      "torque_max_nm": 2354000,
+      "features": [
+        "Khả năng mô-men rất cao",
+        "Tự định tâm, tự hãm",
+        "Hai vòng đẩy với côn đơn",
+        "Bulông lục giác chìm cấp bền 12.9",
+        "Dung sai khuyến nghị: h8 / H8; độ nhám Ra ≤ 3,2 µm"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "MAV — MAV 6061 (trang sản phẩm của MAV trên DirectIndustry)",
+        "url": "https://www.directindustry.com/prod/mav/product-19133-1170369.html",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KIDUCO — danh mục khóa trục côn MAV",
+        "url": "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dải mô-men lấy từ trang sản phẩm MAV trên DirectIndustry; nguồn không ghi dải đường kính trục nên chưa điền — cần tra bảng kích thước MAV trước khi chọn cỡ."
+    ],
+    "updatedAt": "2026-11-18"
   }
 ]
