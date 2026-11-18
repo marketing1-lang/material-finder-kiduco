@@ -33,6 +33,12 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
 
+### 2026-11-18 · Claude (build dữ liệu khóa trục côn lên app — chủ dự án cho phép sửa file trong việc của Codex)
+- Chạy `tools/build-locking-assembly-data.js` → `app/locking-assembly-data.js` có 67 sản phẩm (KTR 14, MAV 27, RINGFEDER 15, REACH 5, ETP 6).
+- Sửa 1 dòng `app/app.js` (`productLineStatus` → thêm `locking_assembly:'LOCKING_ASSEMBLY_DATA'`): trước đó menu ghi "231 sản phẩm" (số của gioăng tấm).
+- **Lỗi trong builder Codex đang sửa dở (`tools/build/build-standalone-html.js`, chưa commit):** vòng lặp `ensureTemplateScripts` duyệt ngược rồi chèn trước marker → các khối script bị **đảo ngược thứ tự** (app.js chạy trước data.js), app hỏng ("Cannot read properties of undefined (reading 'create')"). Test `tools/test-locking-assembly-build.js` của Codex đang báo đúng lỗi này. Claude **không sửa builder**; chỉ sắp lại thứ tự khối script trong `Material-Finder.html` (file sinh, gitignore) theo `app/index.template`. Codex cần sửa vòng lặp (duyệt xuôi, hoặc chèn sau marker) trước khi build lần sau.
+- Kiểm tra: `tools/tests` 48/48; `test-locking-assembly-ui` PASS (67), `test-compare-uniform-ui` PASS, `test-seal-ui` PASS; app không lỗi console. Không commit các file Codex đang sửa (`app/locking-assembly-finder.js`, builder, `tools/test-locking-assembly-*.js`).
+
 ### 2026-11-18 · Claude (thêm 15 bản ghi MAV ngoài Standard Series)
 - Theo yêu cầu chủ dự án ("thêm đi"): thêm MAV 2500, 4061 L, 3505, 3705, 4005, 306 series (3061/3062/3063 gộp 1 bản ghi như trang hãng), 4071, 1800, 1071, 1072, 7107, 3012, 3022, 3023, 6061 — `needs-review`, nguồn = trang sản phẩm MAV trên DirectIndustry + danh mục KIDUCO.
 - Có mô-men min/max, kiểu định tâm và cố định dọc trục moay-ơ theo mô tả hãng; **không có dải đường kính trục** (nguồn không ghi) → không điền `shaft_min_mm/shaft_max_mm`, có ghi chú. 3012/3022/3023 chưa gán kiểu khóa (nguồn không nêu định tâm).

@@ -1606,7 +1606,7 @@
      hiện bộ đầu vào tiêu chuẩn dự kiến; KHÔNG tạo sản phẩm giả để lấp chỗ. */
   function productLineStatus(line){
     if(line.status!=='active')return `${line.inputs.length} tiêu chí · Chưa dữ liệu`;
-    const sources={nozzle:'NOZZLE_DATA',coupling_insert:'KTR_SPIDER_DATA',cinchseal:'CINCHSEAL_DATA',gear_motor:'NARA_SAMYANG_DATA',shaft_coupling:'SHAFT_COUPLING_DATA',gland_packing:'GLAND_PACKING_DATA',spiral_wound_gasket:'SPIRAL_WOUND_DATA',bearing_isolator:'BEARING_ISOLATOR_DATA',seal:'SEAL_DATA'};
+    const sources={nozzle:'NOZZLE_DATA',coupling_insert:'KTR_SPIDER_DATA',cinchseal:'CINCHSEAL_DATA',gear_motor:'NARA_SAMYANG_DATA',shaft_coupling:'SHAFT_COUPLING_DATA',locking_assembly:'LOCKING_ASSEMBLY_DATA',gland_packing:'GLAND_PACKING_DATA',spiral_wound_gasket:'SPIRAL_WOUND_DATA',bearing_isolator:'BEARING_ISOLATOR_DATA',seal:'SEAL_DATA'};
     const count=sources[line.id]?window[sources[line.id]]?.products?.length:catalog.products.length;
     const unit=line.id==='nozzle'?'mã / biến thể':line.id==='coupling_insert'?'biến thể':'sản phẩm';
     return `${count||0} ${unit}`;
