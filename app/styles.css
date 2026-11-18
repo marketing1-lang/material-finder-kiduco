@@ -1396,6 +1396,11 @@ dialog::backdrop {
   max-height: 140px;
   object-fit: contain;
 }
+/* Khung hình của thẻ (.shaft-coupling-visual, min-height 190px) đặt lại trong khung ảnh chi tiết (cao 180px) thì phải co cho vừa,
+   nếu không ảnh tràn ra ngoài (gioăng xoắn). Khớp nối trục có khung chi tiết riêng (.shaft-coupling-detail-image) nên giữ nguyên. */
+.detail-sidebar-image:not(.shaft-coupling-detail-image) > .shaft-coupling-visual { width: 100%; height: 140px; max-height: 140px; min-height: 0; padding: 0; overflow: hidden; } /* 180px − 2 × 20px padding */
+.detail-sidebar-image:not(.shaft-coupling-detail-image) > .shaft-coupling-visual img,
+.detail-sidebar-image:not(.shaft-coupling-detail-image) > .shaft-coupling-visual svg { width: 100%; height: 140px; max-width: 100%; max-height: 140px; object-fit: contain; } /* khung bọc là grid: % chiều cao không áp dụng được, dùng số cố định */
 .detail-sidebar .primary-button {
   width: 100%;
   margin-top: 14px;

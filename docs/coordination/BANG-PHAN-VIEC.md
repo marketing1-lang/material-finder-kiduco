@@ -27,6 +27,12 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
 
+### 2026-11-18 · Claude (ảnh tràn khung trong hộp chi tiết)
+- Chủ dự án báo một số ảnh tràn khỏi khung khi mở chi tiết. Đã đo mọi sản phẩm ở mọi dòng (máy tính + điện thoại): chỉ gioăng xoắn bị (36/36).
+- Nguyên nhân: `spiral-wound-finder.js` đặt khung hình của thẻ `.shaft-coupling-visual` (min-height 190px, padding 18px, display grid) vào `.detail-sidebar-image` (cao 180px, padding 20px). Khớp nối trục không bị vì có `.shaft-coupling-detail-image` riêng.
+- Sửa bằng CSS chung trong `app/styles.css` (sau `.detail-sidebar-image img`): khung hình trong khung chi tiết cao cố định 140px, ảnh/SVG cao 140px + object-fit contain. Không sửa file finder.
+- Test mới `tools/test-detail-images-ui.js` (cổng 9338, chạy ~2–3 phút): mở chi tiết toàn bộ 631 sản phẩm ở 2 khổ màn hình, bắt lỗi nếu ảnh nhô ra khỏi khung.
+
 ### 2026-11-18 · Claude (mục "Thông tin bổ sung" trong bảng so sánh)
 - Khuôn chung `app/compare-table.js` có thêm tùy chọn `extra: p => [[nhãn, giá trị, {html|lines}?], …]` → mục cuối "N · Thông tin bổ sung" (hàng `.compare-extra-row`). Gộp nhãn của mọi sản phẩm, hàng chỉ hiện khi ít nhất một sản phẩm có dữ liệu, ô thiếu "—"; "Tài liệu hãng", ghi chú, lưu ý luôn ở cuối. Hàm phụ: `CompareTable.extraSection` (bìa gasket dùng trong `app.js`), `CompareTable.links` (danh sách tài liệu dạng liên kết).
 - Bìa gasket (mục 10): mô tả, màu, ngành ứng dụng (KLINGER industries / segment), ứng dụng, môi chất khuyến nghị/hạn chế, giới hạn vận hành khuyến nghị (Garlock), P×T theo độ dày (Garlock), điểm p–T 1/2/3 mm + ảnh đồ thị p–T (KLINGER), tóm tắt p–T (Frenzelit/catalogue), phiên bản TDS, tài liệu hãng (datasheet/MSDS/hạn lưu kho/tài liệu Frenzelit/manual Garlock kèm trang), ghi chú của hãng, lưu ý / dữ liệu còn thiếu.
