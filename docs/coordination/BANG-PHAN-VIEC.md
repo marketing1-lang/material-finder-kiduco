@@ -11,7 +11,7 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 | Việc | Ai làm | Trạng thái | File / thư mục sẽ sửa | Ghi chú |
 |---|---|---|---|---|
-| Bổ sung dữ liệu phớt dầu, phớt cơ khí, phớt thủy lực và khí nén | Codex | đang làm | `docs/superpowers/specs/2026-11-18-seal-data-design.md`, `docs/superpowers/plans/2026-11-18-seal-data.md`, `database/_incoming/seal/`, `database/catalogs/sealing/seal/`, `database/_system/categories.json`, `tools/tests/seal-data.test.js`, `tools/tests/database-foundation.test.js` | Chỉ database; tổng hợp theo dòng/model hoặc profile từ nguồn chính thức, `needs-review`; chưa đưa lên giao diện/runtime; đặt migration `partial` để không build vào app |
+| Bổ sung dữ liệu phớt dầu, phớt cơ khí, phớt thủy lực và khí nén | Codex | xong | `docs/superpowers/specs/2026-11-18-seal-data-design.md`, `docs/superpowers/plans/2026-11-18-seal-data.md`, `database/_incoming/seal/`, `database/catalogs/sealing/seal/`, `tools/tests/seal-data.test.js`, `tools/tests/database-foundation.test.js` | 46 bản ghi có nguồn; metadata category `partial`; chưa đưa lên giao diện/runtime |
 | Tăng kích thước ảnh minh họa phớt trục quay CinchSeal cho cân đối với khung thẻ | Codex | xong | `app/styles.css`, `tools/test-cinchseal-image-ui.js`, `Material-Finder.html` | Giảm đệm riêng của ảnh từ 18 px xuống 8 px; không sửa dữ liệu sản phẩm |
 | Chuyển dữ liệu dây tết chèn sang `database/` | ChatGPT | xong | `database/catalogs/sealing/gland-packing/`, `tools/tests/database-foundation.test.js` | 17 sản phẩm; đã đưa hết về `needs-review` theo quyết định chủ dự án (Claude, Task 1) |
 | Chặn ổ trục (bearing isolator) trong `app/` | ChatGPT → **Claude** | xong (Claude, 2026-11-18) | `app/bearing-isolator-*.js` | Chủ dự án giao toàn bộ việc chuyển dữ liệu cho Claude (2026-11-17). ChatGPT không sửa `database/`, `tools/`, `app/*-data.*` cho tới khi có phân công mới. **2026-11-17: chủ dự án quyết định việc này vẫn do ChatGPT làm tiếp** — xem mục nhật ký "Chặn ổ trục: việc cần làm khi tiếp tục" **2026-11-18: chủ dự án yêu cầu Claude đưa dòng này vào app ("đưa vào đi"); Claude nhận lại việc, sửa `app/bearing-isolator-finder.js`, `app/app.js` (phần khởi tạo/kích hoạt), CSS, test.** |
@@ -28,6 +28,12 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-18 · Codex (dữ liệu phớt làm kín)
+- Đã tổng hợp **46 bản ghi** cho category `seal`: 25 phớt dầu, 13 phớt cơ khí, 5 phớt thủy lực và 3 phớt khí nén. Inventory nguồn nằm tại `database/_incoming/seal/research.json`; catalog chuẩn nằm tại `database/catalogs/sealing/seal/products.json`.
+- Nguồn đối chiếu là các trang/tài liệu chính thức của Garlock và KIDUCO. 45 bản ghi để `needs-review`; GARTHANE™ Style 9220 để `deprecated` theo thông báo ngừng sản xuất ngày 2025-03-07.
+- Metadata category đặt `migrationStatus: "partial"`, vì vậy dữ liệu chưa tham gia build runtime. Không sửa `app/`, file `*-data.js` hay `Material-Finder.html`.
+- Kiểm tra bàn giao: `node --test tools/tests/*.test.js` đạt 44/44; `node tools/validators/validate-database.js` đạt với 684 sản phẩm; `git diff --check` sạch.
 
 ### 2026-11-18 · Claude (đưa phớt cách li ổ trục vào app)
 - Chủ dự án yêu cầu Claude đưa dòng này vào app ("đưa vào đi"), thay cho việc ChatGPT đang tạm dừng. Mục "Chặn ổ trục: việc cần làm khi tiếp tục" bên dưới đã được Claude làm xong.
