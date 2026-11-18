@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "locking-assembly",
+  "researchedAt": "2026-11-18",
+  "scope": "KTR CLAMPEX model families; dimensional SKUs are intentionally not expanded",
+  "items": [
+    {
+      "id": "ktr-clampex-ktr-100",
+      "name": "CLAMPEX® KTR 100",
+      "model": "KTR 100",
+      "assemblyType": "internal-non-self-centering",
+      "brandId": "ktr",
+      "torqueMinNm": 260,
+      "torqueMaxNm": 3017100,
+      "sourceUrls": [
+        "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-100/",
+        "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf"
+      ]
+    },
+    {
+      "id": "ktr-clampex-ktr-105",
+      "name": "CLAMPEX® KTR 105",
+      "model": "KTR 105",
+      "assemblyType": "internal-self-centering",
+      "brandId": "ktr",
+      "torqueMinNm": 5,
+      "torqueMaxNm": 1900,
+      "sourceUrls": [
+        "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-105/",
+        "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf"
+      ]
+    },
+    {
+      "id": "ktr-clampex-ktr-130",
+      "name": "CLAMPEX® KTR 130",
+      "model": "KTR 130",
+      "assemblyType": "internal-self-centering",
+      "brandId": "ktr",
+      "torqueMinNm": 10,
+      "torqueMaxNm": 2320,
+      "sourceUrls": [
+        "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-130/",
+        "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf"
+      ]
+    },
+    {
+      "id": "ktr-clampex-ktr-131",
+      "name": "CLAMPEX® KTR 131",
+      "model": "KTR 131",
+      "assemblyType": "internal-self-centering",
+      "brandId": "ktr",
+      "torqueMinNm": 10,
+      "torqueMaxNm": 836,
+      "sourceUrls": [
+        "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-131/",
+        "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf"
+      ]
+    },
+    {
+      "id": "ktr-clampex-ktr-150",
+      "name": "CLAMPEX® KTR 150",
+      "model": "KTR 150",
+      "assemblyType": "internal-non-self-centering",
+      "brandId": "ktr",
+      "torqueMinNm": 2,
+      "torqueMaxNm": 215000,
+      "sourceUrls": [
+        "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-150/",
+        "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf"
+      ]
+    },
+    {
+      "id": "ktr-clampex-ktr-200",
+      "name": "CLAMPEX® KTR 200",
+      "model": "KTR 200",
+      "assemblyType": "internal-self-centering",
+      "brandId": "ktr",
+      "torqueMinNm": 530,
+      "torqueMaxNm": 68000,
+      "sourceUrls": [
+        "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-200/",
+        "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf"
+      ]
+    },
+    {
+      "id": "ktr-clampex-ktr-201",
+      "name": "CLAMPEX® KTR 201",
+      "model": "KTR 201",
+      "assemblyType": "internal-self-centering",
+      "brandId": "ktr",
+      "torqueMinNm": 320,
+      "torqueMaxNm": 48800,
+      "sourceUrls": [
+        "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-201/",
+        "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf"
+      ]
+    },
+    {
+      "id": "ktr-clampex-ktr-203",
+      "name": "CLAMPEX® KTR 203",
+      "model": "KTR 203",
+      "assemblyType": "internal-self-centering",
+      "brandId": "ktr",
+      "torqueMinNm": 370,
+      "torqueMaxNm": 487000,
+      "sourceUrls": [
+        "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-203/",
+        "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf"
+      ]
+    },
+    {
+      "id": "ktr-clampex-ktr-206",
+      "name": "CLAMPEX® KTR 206",
+      "model": "KTR 206",
+      "assemblyType": "internal-self-centering",
+      "brandId": "ktr",
+      "torqueMaxNm": 342000,
+      "sourceUrls": [
+        "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-206/",
+        "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf"
+      ]
+    },
+    {
+      "id": "ktr-clampex-ktr-225",
+      "name": "CLAMPEX® KTR 225",
+      "model": "KTR 225",
+      "assemblyType": "internal-self-centering",
+      "brandId": "ktr",
+      "torqueMaxNm": 1796,
+      "sourceUrls": [
+        "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-225/",
+        "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf"
+      ]
+    },
+    {
+      "id": "ktr-clampex-ktr-250",
+      "name": "CLAMPEX® KTR 250",
+      "model": "KTR 250",
+      "assemblyType": "internal-self-centering",
+      "brandId": "ktr",
+      "torqueMaxNm": 25000,
+      "sourceUrls": [
+        "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-250/",
+        "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf"
+      ]
+    },
+    {
+      "id": "ktr-clampex-ktr-400",
+      "name": "CLAMPEX® KTR 400",
+      "model": "KTR 400",
+      "assemblyType": "internal-self-centering",
+      "brandId": "ktr",
+      "torqueMaxNm": 1640000,
+      "sourceUrls": [
+        "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-400/",
+        "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf"
+      ]
+    },
+    {
+      "id": "ktr-clampex-ktr-603",
+      "name": "CLAMPEX® KTR 603",
+      "model": "KTR 603",
+      "assemblyType": "external-shrink-disc",
+      "brandId": "ktr",
+      "torqueMinNm": 28,
+      "torqueMaxNm": 1460000,
+      "sourceUrls": [
+        "https://www.ktr.com/us/en/products/clampex-external-clamping-sets/clampex-ktr-603/",
+        "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf"
+      ]
+    },
+    {
+      "id": "ktr-clampex-ktr-620",
+      "name": "CLAMPEX® KTR 620",
+      "model": "KTR 620",
+      "assemblyType": "external-shrink-disc",
+      "brandId": "ktr",
+      "torqueMinNm": 70,
+      "torqueMaxNm": 7394000,
+      "sourceUrls": [
+        "https://www.ktr.com/us/en/products/clampex-external-clamping-sets/clampex-ktr-620/",
+        "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf"
+      ]
+    }
+  ]
+}
