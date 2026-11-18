@@ -1,2 +1,643 @@
-[]
+[
+  {
+    "schemaVersion": 1,
+    "id": "ktr-clampex-ktr-100",
+    "categoryId": "locking-assembly",
+    "brandId": "ktr",
+    "name": "CLAMPEX® KTR 100",
+    "model": "KTR 100",
+    "description": "Bộ khóa trục–moay-ơ lắp trong, không tự định tâm, truyền mô-men và lực dọc trục đồng thời.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-non-self-centering",
+      "series": "CLAMPEX",
+      "brand": "KTR",
+      "model": "KTR 100",
+      "configuration": "Bộ khóa lắp trong, không tự định tâm",
+      "centering": "Cần định tâm trực tiếp giữa trục và moay-ơ",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "torque_min_nm": 260,
+      "torque_max_nm": 3017100,
+      "axial_hub_shift": false,
+      "temp_min_c": -20,
+      "temp_max_c": 160,
+      "features": [
+        "Kết nối không độ rơ",
+        "Truyền đồng thời mô-men và lực dọc trục",
+        "Cho phép dung sai trục và moay-ơ lớn"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KTR — CLAMPEX® KTR 100",
+        "url": "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-100/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KTR Drive Technology Catalogue — CLAMPEX",
+        "url": "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu ở mức dòng/model; cần đối chiếu catalogue hoặc configurator để chọn đúng SKU kích thước."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ktr-clampex-ktr-105",
+    "categoryId": "locking-assembly",
+    "brandId": "ktr",
+    "name": "CLAMPEX® KTR 105",
+    "model": "KTR 105",
+    "description": "Bộ khóa trục–moay-ơ tự định tâm, kết cấu nhỏ gọn và không cần bảo trì.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "CLAMPEX",
+      "brand": "KTR",
+      "model": "KTR 105",
+      "configuration": "Bộ khóa lắp trong, tự định tâm, dạng nhỏ gọn",
+      "centering": "Tự định tâm; không cần định tâm bổ sung",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "torque_min_nm": 5,
+      "torque_max_nm": 1900,
+      "axial_hub_shift": true,
+      "features": [
+        "Kết cấu nhỏ gọn",
+        "Không cần định tâm bổ sung",
+        "Không cần bảo trì"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KTR — CLAMPEX® KTR 105",
+        "url": "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-105/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KTR Drive Technology Catalogue — CLAMPEX",
+        "url": "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu ở mức dòng/model; cần đối chiếu catalogue hoặc configurator để chọn đúng SKU kích thước."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ktr-clampex-ktr-130",
+    "categoryId": "locking-assembly",
+    "brandId": "ktr",
+    "name": "CLAMPEX® KTR 130",
+    "model": "KTR 130",
+    "description": "Bộ khóa trục–moay-ơ tự định tâm, siết bằng đai ốc kẹp trung tâm.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "CLAMPEX",
+      "brand": "KTR",
+      "model": "KTR 130",
+      "configuration": "Bộ khóa lắp trong với đai ốc kẹp trung tâm",
+      "centering": "Tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "torque_min_nm": 10,
+      "torque_max_nm": 2320,
+      "axial_hub_shift": true,
+      "temp_min_c": -20,
+      "temp_max_c": 160,
+      "features": [
+        "Siết bằng đai ốc kẹp trung tâm",
+        "Kết nối không độ rơ",
+        "Truyền mô-men bằng ma sát"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KTR — CLAMPEX® KTR 130",
+        "url": "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-130/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KTR Drive Technology Catalogue — CLAMPEX",
+        "url": "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu ở mức dòng/model; cần đối chiếu catalogue hoặc configurator để chọn đúng SKU kích thước."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ktr-clampex-ktr-131",
+    "categoryId": "locking-assembly",
+    "brandId": "ktr",
+    "name": "CLAMPEX® KTR 131",
+    "model": "KTR 131",
+    "description": "Bộ khóa trục–moay-ơ tự định tâm, siết bằng đai ốc kẹp trung tâm.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "CLAMPEX",
+      "brand": "KTR",
+      "model": "KTR 131",
+      "configuration": "Bộ khóa lắp trong với đai ốc kẹp trung tâm",
+      "centering": "Tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "torque_min_nm": 10,
+      "torque_max_nm": 836,
+      "axial_hub_shift": true,
+      "temp_min_c": -20,
+      "temp_max_c": 160,
+      "features": [
+        "Siết bằng đai ốc kẹp trung tâm",
+        "Kết nối không độ rơ",
+        "Truyền mô-men bằng ma sát"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KTR — CLAMPEX® KTR 131",
+        "url": "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-131/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KTR Drive Technology Catalogue — CLAMPEX",
+        "url": "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu ở mức dòng/model; cần đối chiếu catalogue hoặc configurator để chọn đúng SKU kích thước."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ktr-clampex-ktr-150",
+    "categoryId": "locking-assembly",
+    "brandId": "ktr",
+    "name": "CLAMPEX® KTR 150",
+    "model": "KTR 150",
+    "description": "Bộ khóa trục–moay-ơ không tự định tâm, có kích thước lắp đặt nhỏ và truyền được mô-men cùng lực dọc trục.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-non-self-centering",
+      "series": "CLAMPEX",
+      "brand": "KTR",
+      "model": "KTR 150",
+      "configuration": "Bộ khóa lắp trong, không tự định tâm",
+      "centering": "Cần định tâm trực tiếp giữa trục và moay-ơ",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "torque_min_nm": 2,
+      "torque_max_nm": 215000,
+      "temp_min_c": -20,
+      "temp_max_c": 160,
+      "features": [
+        "Kích thước lắp đặt nhỏ",
+        "Truyền đồng thời mô-men và lực dọc trục",
+        "Thiết kế kinh tế"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KTR — CLAMPEX® KTR 150",
+        "url": "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-150/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KTR Drive Technology Catalogue — CLAMPEX",
+        "url": "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu ở mức dòng/model; cần đối chiếu catalogue hoặc configurator để chọn đúng SKU kích thước."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ktr-clampex-ktr-200",
+    "categoryId": "locking-assembly",
+    "brandId": "ktr",
+    "name": "CLAMPEX® KTR 200",
+    "model": "KTR 200",
+    "description": "Bộ khóa trục–moay-ơ tự định tâm dành cho nhiều ứng dụng truyền động.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "CLAMPEX",
+      "brand": "KTR",
+      "model": "KTR 200",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "centering": "Tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "torque_min_nm": 530,
+      "torque_max_nm": 68000,
+      "axial_hub_shift": true,
+      "features": [
+        "Phạm vi ứng dụng rộng",
+        "Kết nối không độ rơ",
+        "Truyền mô-men bằng ma sát"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KTR — CLAMPEX® KTR 200",
+        "url": "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-200/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KTR Drive Technology Catalogue — CLAMPEX",
+        "url": "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu ở mức dòng/model; cần đối chiếu catalogue hoặc configurator để chọn đúng SKU kích thước."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ktr-clampex-ktr-201",
+    "categoryId": "locking-assembly",
+    "brandId": "ktr",
+    "name": "CLAMPEX® KTR 201",
+    "model": "KTR 201",
+    "description": "Bộ khóa trục–moay-ơ tự định tâm, lắp mà không làm dịch chuyển dọc trục moay-ơ.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "CLAMPEX",
+      "brand": "KTR",
+      "model": "KTR 201",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "centering": "Tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "torque_min_nm": 320,
+      "torque_max_nm": 48800,
+      "axial_hub_shift": false,
+      "features": [
+        "Không dịch chuyển dọc trục moay-ơ khi lắp",
+        "Phạm vi ứng dụng rộng",
+        "Kết nối không độ rơ"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KTR — CLAMPEX® KTR 201",
+        "url": "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-201/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KTR Drive Technology Catalogue — CLAMPEX",
+        "url": "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu ở mức dòng/model; cần đối chiếu catalogue hoặc configurator để chọn đúng SKU kích thước."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ktr-clampex-ktr-203",
+    "categoryId": "locking-assembly",
+    "brandId": "ktr",
+    "name": "CLAMPEX® KTR 203",
+    "model": "KTR 203",
+    "description": "Bộ khóa trục–moay-ơ tự định tâm, phương án nhỏ gọn hơn cho dòng KTR 200.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "CLAMPEX",
+      "brand": "KTR",
+      "model": "KTR 203",
+      "configuration": "Bộ khóa lắp trong, tự định tâm, dạng nhỏ gọn",
+      "centering": "Tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "torque_min_nm": 370,
+      "torque_max_nm": 487000,
+      "axial_hub_shift": true,
+      "features": [
+        "Phương án nhỏ gọn hơn KTR 200",
+        "Kết nối không độ rơ",
+        "Truyền mô-men bằng ma sát"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KTR — CLAMPEX® KTR 203",
+        "url": "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-203/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KTR Drive Technology Catalogue — CLAMPEX",
+        "url": "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu ở mức dòng/model; cần đối chiếu catalogue hoặc configurator để chọn đúng SKU kích thước."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ktr-clampex-ktr-206",
+    "categoryId": "locking-assembly",
+    "brandId": "ktr",
+    "name": "CLAMPEX® KTR 206",
+    "model": "KTR 206",
+    "description": "Bộ khóa trục–moay-ơ tự định tâm, phương án nhỏ gọn hơn cho dòng KTR 201 và không dịch chuyển dọc trục moay-ơ khi lắp.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "CLAMPEX",
+      "brand": "KTR",
+      "model": "KTR 206",
+      "configuration": "Bộ khóa lắp trong, tự định tâm, dạng nhỏ gọn",
+      "centering": "Tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "torque_max_nm": 342000,
+      "axial_hub_shift": false,
+      "features": [
+        "Phương án nhỏ gọn hơn KTR 201",
+        "Không dịch chuyển dọc trục moay-ơ khi lắp",
+        "Kết nối không độ rơ"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KTR — CLAMPEX® KTR 206",
+        "url": "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-206/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KTR Drive Technology Catalogue — CLAMPEX",
+        "url": "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Trang sản phẩm chỉ công bố mô-men tối đa ở cấp dòng.",
+      "Dữ liệu ở mức dòng/model; cần đối chiếu catalogue hoặc configurator để chọn đúng SKU kích thước."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ktr-clampex-ktr-225",
+    "categoryId": "locking-assembly",
+    "brandId": "ktr",
+    "name": "CLAMPEX® KTR 225",
+    "model": "KTR 225",
+    "description": "Bộ khóa trục–moay-ơ tự định tâm, lắp mà không làm dịch chuyển dọc trục moay-ơ.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "CLAMPEX",
+      "brand": "KTR",
+      "model": "KTR 225",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "centering": "Tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "torque_max_nm": 1796,
+      "axial_hub_shift": false,
+      "features": [
+        "Không dịch chuyển dọc trục moay-ơ khi lắp",
+        "Kết nối không độ rơ",
+        "Truyền mô-men bằng ma sát"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KTR — CLAMPEX® KTR 225",
+        "url": "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-225/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KTR Drive Technology Catalogue — CLAMPEX",
+        "url": "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Trang sản phẩm chỉ công bố mô-men tối đa ở cấp dòng.",
+      "Dữ liệu ở mức dòng/model; cần đối chiếu catalogue hoặc configurator để chọn đúng SKU kích thước."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ktr-clampex-ktr-250",
+    "categoryId": "locking-assembly",
+    "brandId": "ktr",
+    "name": "CLAMPEX® KTR 250",
+    "model": "KTR 250",
+    "description": "Bộ khóa trục–moay-ơ tự định tâm dành cho moay-ơ thành mỏng, không dịch chuyển dọc trục moay-ơ khi lắp.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "CLAMPEX",
+      "brand": "KTR",
+      "model": "KTR 250",
+      "configuration": "Bộ khóa lắp trong, tự định tâm cho moay-ơ thành mỏng",
+      "centering": "Tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "torque_max_nm": 25000,
+      "axial_hub_shift": false,
+      "features": [
+        "Phù hợp moay-ơ thành mỏng",
+        "Không dịch chuyển dọc trục moay-ơ khi lắp",
+        "Kết nối không độ rơ"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KTR — CLAMPEX® KTR 250",
+        "url": "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-250/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KTR Drive Technology Catalogue — CLAMPEX",
+        "url": "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Trang sản phẩm chỉ công bố mô-men tối đa ở cấp dòng.",
+      "Dữ liệu ở mức dòng/model; cần đối chiếu catalogue hoặc configurator để chọn đúng SKU kích thước."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ktr-clampex-ktr-400",
+    "categoryId": "locking-assembly",
+    "brandId": "ktr",
+    "name": "CLAMPEX® KTR 400",
+    "model": "KTR 400",
+    "description": "Bộ khóa trục–moay-ơ tự định tâm có khả năng truyền mô-men rất cao trong dòng CLAMPEX.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
+      "series": "CLAMPEX",
+      "brand": "KTR",
+      "model": "KTR 400",
+      "configuration": "Bộ khóa lắp trong, tự định tâm, hiệu suất cao",
+      "centering": "Tự định tâm",
+      "connection_type": "Trục–moay-ơ, lắp trong",
+      "torque_max_nm": 1640000,
+      "features": [
+        "Khả năng truyền mô-men rất cao",
+        "Kết nối không độ rơ",
+        "Truyền mô-men bằng ma sát"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KTR — CLAMPEX® KTR 400",
+        "url": "https://www.ktr.com/ch/en/products/clampex-internal-clamping-sets/clampex-ktr-400/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KTR Drive Technology Catalogue — CLAMPEX",
+        "url": "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Trang sản phẩm chỉ công bố mô-men tối đa ở cấp dòng.",
+      "Không ghi nhận axial_hub_shift vì nguồn tổng hợp có chú thích cần đối chiếu theo kích thước.",
+      "Dữ liệu ở mức dòng/model; cần đối chiếu catalogue hoặc configurator để chọn đúng SKU kích thước."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ktr-clampex-ktr-603",
+    "categoryId": "locking-assembly",
+    "brandId": "ktr",
+    "name": "CLAMPEX® KTR 603",
+    "model": "KTR 603",
+    "description": "Đĩa co ngoài ba phần dùng cho kết nối trục–trục rỗng, tự nhả khi nới vít.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "external-shrink-disc",
+      "series": "CLAMPEX",
+      "brand": "KTR",
+      "model": "KTR 603",
+      "configuration": "Đĩa co ngoài ba phần",
+      "centering": "Kẹp ngoài trục rỗng",
+      "connection_type": "Trục–trục rỗng, đĩa co ngoài",
+      "torque_min_nm": 28,
+      "torque_max_nm": 1460000,
+      "temp_min_c": -20,
+      "temp_max_c": 160,
+      "features": [
+        "Tự nhả khi nới vít",
+        "Kết nối không độ rơ",
+        "Không cần bảo trì",
+        "Truyền đồng thời mô-men và lực dọc trục"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KTR — CLAMPEX® KTR 603",
+        "url": "https://www.ktr.com/us/en/products/clampex-external-clamping-sets/clampex-ktr-603/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KTR Drive Technology Catalogue — CLAMPEX",
+        "url": "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu ở mức dòng/model; cần đối chiếu catalogue hoặc configurator để chọn đúng SKU kích thước."
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "ktr-clampex-ktr-620",
+    "categoryId": "locking-assembly",
+    "brandId": "ktr",
+    "name": "CLAMPEX® KTR 620",
+    "model": "KTR 620",
+    "description": "Đĩa co ngoài hai phần dùng cho kết nối trục–trục rỗng, truyền mô-men và lực dọc trục bằng ma sát.",
+    "status": "needs-review",
+    "specifications": {
+      "assembly_family": "locking-assembly",
+      "assembly_type": "external-shrink-disc",
+      "series": "CLAMPEX",
+      "brand": "KTR",
+      "model": "KTR 620",
+      "configuration": "Đĩa co ngoài hai phần",
+      "centering": "Kẹp ngoài trục rỗng",
+      "connection_type": "Trục–trục rỗng, đĩa co ngoài",
+      "torque_min_nm": 70,
+      "torque_max_nm": 7394000,
+      "temp_min_c": -20,
+      "temp_max_c": 160,
+      "features": [
+        "Kết nối không độ rơ",
+        "Không cần bảo trì",
+        "Truyền đồng thời mô-men và lực dọc trục"
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KTR — CLAMPEX® KTR 620",
+        "url": "https://www.ktr.com/us/en/products/clampex-external-clamping-sets/clampex-ktr-620/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "KTR Drive Technology Catalogue — CLAMPEX",
+        "url": "https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/kataloge/ktr-kat99dp01.pdf",
+        "accessedAt": "2026-11-18"
+      }
+    ],
+    "notes": [
+      "Dữ liệu ở mức dòng/model; cần đối chiếu catalogue hoặc configurator để chọn đúng SKU kích thước."
+    ],
+    "updatedAt": "2026-11-18"
+  }
+]
 

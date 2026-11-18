@@ -7,6 +7,8 @@ const path = require('node:path');
 
 const root = path.resolve(__dirname, '..', '..');
 const researchPath = path.join(root, 'database', '_incoming', 'locking-assembly', 'research.json');
+const catalogPath = path.join(root, 'database', 'catalogs', 'industrial', 'locking-assembly', 'products.json');
+const categoryPath = path.join(root, 'database', 'catalogs', 'industrial', 'locking-assembly', 'category.json');
 
 const expectedIds = [
   'ktr-clampex-ktr-100',
@@ -47,6 +49,54 @@ test('locking assembly research inventory covers the 14 selected CLAMPEX familie
     assert.ok(Array.isArray(item.sourceUrls) && item.sourceUrls.length > 0, `${item.id}: source URL`);
     for (const url of item.sourceUrls) {
       assert.match(url, /^https:\/\/www\.ktr\.com\//, `${item.id}: official KTR HTTPS source`);
+    }
+  }
+});
+
+test('locking assembly catalog promotes every researched family without entering runtime', () => {
+  const research = JSON.parse(fs.readFileSync(researchPath, 'utf8'));
+  const products = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
+  const category = JSON.parse(fs.readFileSync(categoryPath, 'utf8'));
+  const researchById = new Map(research.items.map(item => [item.id, item]));
+
+  assert.equal(category.migrationStatus, 'partial');
+  assert.equal(products.length, 14, 'all researched families are promoted');
+  assert.deepEqual(products.map(product => product.id).sort(), expectedIds);
+  assert.equal(new Set(products.map(product => product.id)).size, products.length, 'product ids are unique');
+  assert.ok(!products.some(product => product.id === 'ktr-clampex-ktr-700'), 'KTR 700 stays in shaft-coupling scope');
+
+  for (const product of products) {
+    const sourceItem = researchById.get(product.id);
+    assert.ok(sourceItem, `${product.id}: exists in research inventory`);
+    assert.equal(product.schemaVersion, 1, `${product.id}: schema version`);
+    assert.equal(product.categoryId, 'locking-assembly', `${product.id}: category`);
+    assert.equal(product.brandId, 'ktr', `${product.id}: brand`);
+    assert.equal(product.status, 'needs-review', `${product.id}: review status`);
+    assert.ok(!Object.hasOwn(product, 'legacy'), `${product.id}: must not enter runtime yet`);
+    assert.equal(product.specifications.assembly_type, sourceItem.assemblyType, `${product.id}: assembly type`);
+    assert.equal(product.specifications.model, sourceItem.model, `${product.id}: model`);
+    assert.ok(Array.isArray(product.applications), `${product.id}: applications array`);
+    assert.ok(Array.isArray(product.sources) && product.sources.length > 0, `${product.id}: sources`);
+
+    const researchedUrls = new Set(sourceItem.sourceUrls);
+    for (const source of product.sources) {
+      assert.match(source.url, /^https:\/\/www\.ktr\.com\//, `${product.id}: official KTR HTTPS source`);
+      assert.ok(researchedUrls.has(source.url), `${product.id}: source captured during research`);
+    }
+
+    const torqueMax = product.specifications.torque_max_nm;
+    assert.ok(Number.isFinite(torqueMax) && torqueMax > 0, `${product.id}: positive finite torque_max_nm`);
+    assert.equal(torqueMax, sourceItem.torqueMaxNm, `${product.id}: researched maximum torque`);
+    if (Object.hasOwn(product.specifications, 'torque_min_nm')) {
+      const torqueMin = product.specifications.torque_min_nm;
+      assert.ok(Number.isFinite(torqueMin) && torqueMin > 0, `${product.id}: positive finite torque_min_nm`);
+      assert.ok(torqueMin <= torqueMax, `${product.id}: torque range`);
+      assert.equal(torqueMin, sourceItem.torqueMinNm, `${product.id}: researched minimum torque`);
+    }
+    if (Object.hasOwn(product.specifications, 'temp_min_c') && Object.hasOwn(product.specifications, 'temp_max_c')) {
+      assert.ok(Number.isFinite(product.specifications.temp_min_c), `${product.id}: finite temp_min_c`);
+      assert.ok(Number.isFinite(product.specifications.temp_max_c), `${product.id}: finite temp_max_c`);
+      assert.ok(product.specifications.temp_min_c <= product.specifications.temp_max_c, `${product.id}: temperature range`);
     }
   }
 });
