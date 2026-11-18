@@ -11,7 +11,7 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 | Việc | Ai làm | Trạng thái | File / thư mục sẽ sửa | Ghi chú |
 |---|---|---|---|---|
-| Bổ sung dữ liệu khóa trục côn KTR CLAMPEX | Codex | đang làm | `docs/superpowers/specs/2026-11-18-locking-assembly-data-design.md`, `docs/superpowers/plans/2026-11-18-locking-assembly-data.md`, `database/_incoming/locking-assembly/`, `database/catalogs/industrial/locking-assembly/`, `tools/tests/locking-assembly-data.test.js`, `tools/tests/database-foundation.test.js` | Database-only; theo dòng/model KTR CLAMPEX, `needs-review`; chưa đưa lên giao diện/runtime |
+| Bổ sung dữ liệu khóa trục côn KTR CLAMPEX | Codex | xong | `docs/superpowers/specs/2026-11-18-locking-assembly-data-design.md`, `docs/superpowers/plans/2026-11-18-locking-assembly-data.md`, `database/_incoming/locking-assembly/`, `database/catalogs/industrial/locking-assembly/`, `tools/tests/locking-assembly-data.test.js`, `tools/tests/database-foundation.test.js` | 14 dòng/model có nguồn KTR; metadata `partial`; chưa đưa lên giao diện/runtime |
 | Bổ sung dữ liệu phớt dầu, phớt cơ khí, phớt thủy lực và khí nén | Codex | xong | `docs/superpowers/specs/2026-11-18-seal-data-design.md`, `docs/superpowers/plans/2026-11-18-seal-data.md`, `database/_incoming/seal/`, `database/catalogs/sealing/seal/`, `tools/tests/seal-data.test.js`, `tools/tests/database-foundation.test.js` | 46 bản ghi có nguồn; metadata category `partial`; chưa đưa lên giao diện/runtime |
 | Đưa dòng "Phớt làm kín" (seal) lên app | Claude | xong | `tools/build-seal-data.js` (mới), `app/seal-data.js` (sinh từ database), `app/seal-finder.js` (mới), `app/assets/seal/` (ảnh), `database/catalogs/sealing/seal/products.json` (chỉ thêm ảnh), `app/app.js`, `app/index.template`, `Material-Finder.html`, `app/styles.css`, `tools/test-seal-*.js` (mới), `tools/test-compare-uniform-ui.js` | Dữ liệu do Codex bàn giao (d7b5e28) |
 | Tăng kích thước ảnh minh họa phớt trục quay CinchSeal cho cân đối với khung thẻ | Codex | xong | `app/styles.css`, `tools/test-cinchseal-image-ui.js`, `Material-Finder.html` | Giảm đệm riêng của ảnh từ 18 px xuống 8 px; không sửa dữ liệu sản phẩm |
@@ -30,6 +30,12 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-18 · Codex (dữ liệu khóa trục côn KTR CLAMPEX)
+- Đã tổng hợp **14 bản ghi** cho category `locking-assembly`: 12 bộ khóa lắp trong KTR 100/105/130/131/150/200/201/203/206/225/250/400 và 2 đĩa co ngoài KTR 603/620. Inventory nguồn nằm tại `database/_incoming/locking-assembly/research.json`; catalog chuẩn nằm tại `database/catalogs/industrial/locking-assembly/products.json`.
+- Mỗi bản ghi ở mức dòng/model, dùng brand `ktr`, trạng thái `needs-review`, có URL trang sản phẩm và catalogue chính thức của KTR. KTR 700 không đưa vào vì là khớp nối trục cứng shaft-to-shaft, thuộc phạm vi `shaft-coupling`.
+- Metadata category đặt `migrationStatus: "partial"`; không thêm `legacy`, không sửa `app/`, file runtime hay `Material-Finder.html`. Khi làm giao diện lần sau cần chọn chi tiết SKU/kích thước từ catalogue hoặc configurator KTR.
+- Kiểm tra bàn giao: toàn bộ `tools/tests` đạt 46/46; validator đạt với 698 sản phẩm; hai commit dữ liệu Codex (`c07cbc4`, `1c0eec0`) không chứa file app/runtime và `git show --check` sạch.
 
 ### 2026-11-18 · Claude (dòng "Phớt làm kín" lên app)
 - Dữ liệu Codex bàn giao (d7b5e28, 46 bản ghi) nay hiện trong app. Dòng `seal` chuyển "planned" → "active".
