@@ -22,6 +22,7 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 | Thống nhất khuôn bảng so sánh các dòng | Claude | xong | `app/compare-table.js` (mới), `app/product-compare.js`, `app/nozzle-ui.js`, `app/ktr-spider-ui-extended.js`, `app/spiral-wound-finder.js`, `app/gland-packing-finder.js`, `app/app.js` (openComparison), `app/index.template`, `Material-Finder.html`, `tools/test-compare-uniform-ui.js` (mới) | |
 | So sánh cho phớt trục quay, động cơ hộp số, khớp nối trục | Claude | xong | `app/cinchseal-data.js` (chỉ phần code finder sau dòng dữ liệu), `app/nara-samyang-finder.js`, `app/shaft-coupling-finder.js`, `Material-Finder.html`, `tools/test-compare-uniform-ui.js` | Không đụng chặn ổ trục (việc ChatGPT đang tạm dừng) |
 | Mục "Thông tin bổ sung" trong bảng so sánh | Claude | xong | `app/compare-table.js`, `app/app.js` (openComparison), `app/gland-packing-finder.js`, `app/spiral-wound-finder.js`, `app/cinchseal-data.js` (phần code), `app/nara-samyang-finder.js`, `app/shaft-coupling-finder.js`, `app/styles.css`, `Material-Finder.html`, `tools/test-compare-uniform-ui.js` | |
+| Bổ sung dữ liệu phớt cách li ổ trục (PUR-GARD, MICRO-TEC II, dải cỡ trục) | Claude | đang làm | `database/catalogs/sealing/bearing-isolator/`, `app/bearing-isolator-data.js` (sinh từ database), `database/reports/migration/runtime-baseline.json`, `tools/tests/database-foundation.test.js`, `Material-Finder.html` | Chỉ dữ liệu; không sửa `app/bearing-isolator-finder.js` (việc ChatGPT) |
 
 ## Nhật ký bàn giao
 
