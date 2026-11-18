@@ -1,0 +1,469 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "seal",
+  "researchedAt": "2026-11-18",
+  "granularity": "product-model-or-technical-profile",
+  "notes": [
+    "Inventory nghiên cứu trước khi biên soạn vào catalog; không phải dữ liệu runtime.",
+    "Không nhập từng SKU kích thước. Thông số chưa có nguồn sẽ không được đưa vào catalog.",
+    "Garlock xác nhận Style 9220 ngừng bán từ 2025-03-07; catalog phải đánh dấu deprecated."
+  ],
+  "items": [
+    {
+      "id": "garlock-model-21",
+      "name": "KLOZURE® Model 21 Split Oil Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "https://www.kiduco.com.vn/phot-split-oil-seals"
+      ]
+    },
+    {
+      "id": "garlock-model-23",
+      "name": "KLOZURE® Model 23 Split Oil Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "https://www.kiduco.com.vn/phot-split-oil-seals"
+      ]
+    },
+    {
+      "id": "garlock-model-24",
+      "name": "KLOZURE® Model 24 Oil Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals"
+      ]
+    },
+    {
+      "id": "garlock-model-25",
+      "name": "KLOZURE® Model 25 PTFE Split Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals"
+      ]
+    },
+    {
+      "id": "garlock-model-26",
+      "name": "KLOZURE® Model 26 Oil Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals"
+      ]
+    },
+    {
+      "id": "garlock-model-26r1",
+      "name": "KLOZURE® Model 26R1 Dual-Lip Oil Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals"
+      ]
+    },
+    {
+      "id": "garlock-model-26hr",
+      "name": "KLOZURE® Model 26HR High-Runout Oil Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual"
+      ]
+    },
+    {
+      "id": "garlock-model-53",
+      "name": "KLOZURE® Model 53 General-Purpose Oil Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "https://www.kiduco.com.vn/san-pham-vat-lieu-lam-kin-garlock-trong-day-chuyen-san-xuat-thep"
+      ]
+    },
+    {
+      "id": "garlock-model-54",
+      "name": "KLOZURE® Model 54 Oil Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals"
+      ]
+    },
+    {
+      "id": "garlock-model-57",
+      "name": "KLOZURE® Model 57 Oil Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals"
+      ]
+    },
+    {
+      "id": "garlock-model-58",
+      "name": "KLOZURE® Model 58 THERMO-CERAM Oil Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals"
+      ]
+    },
+    {
+      "id": "garlock-model-59",
+      "name": "KLOZURE® Model 59 Heavy-Duty Oil Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals"
+      ]
+    },
+    {
+      "id": "garlock-model-59g1",
+      "name": "KLOZURE® Model 59G1 Heavy-Duty Oil Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals"
+      ]
+    },
+    {
+      "id": "garlock-model-63",
+      "name": "KLOZURE® Model 63 Oil Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals"
+      ]
+    },
+    {
+      "id": "garlock-model-64",
+      "name": "KLOZURE® Model 64 Heavy-Duty Oil Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://www.garlock.com/product/model-64",
+        "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals"
+      ]
+    },
+    {
+      "id": "garlock-model-64g1",
+      "name": "KLOZURE® Model 64G1 Heavy-Duty Oil Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals"
+      ]
+    },
+    {
+      "id": "garlock-model-87",
+      "name": "KLOZURE® Model 87 Heavy-Duty Oil Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals"
+      ]
+    },
+    {
+      "id": "garlock-model-88",
+      "name": "KLOZURE® Model 88 Heavy-Duty Oil Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "https://www.kiduco.com.vn/phot-chan-dau-heavy-duty-oil-seals"
+      ]
+    },
+    {
+      "id": "garlock-model-111",
+      "name": "KLOZURE® Model 111 External Lip Oil Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://www.garlock.com/catalog/products/bearing-protection/oil-seals/external-lip",
+        "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual"
+      ]
+    },
+    {
+      "id": "garlock-model-113",
+      "name": "KLOZURE® Model 113 External Lip Oil Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://www.garlock.com/catalog/products/bearing-protection/oil-seals/external-lip",
+        "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual"
+      ]
+    },
+    {
+      "id": "garlock-model-123",
+      "name": "KLOZURE® Model 123 External Lip Oil Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://www.garlock.com/catalog/products/bearing-protection/oil-seals/external-lip",
+        "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual"
+      ]
+    },
+    {
+      "id": "garlock-model-151",
+      "name": "KLOZURE® Model 151 General-Purpose Composite Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual"
+      ]
+    },
+    {
+      "id": "garlock-model-154",
+      "name": "KLOZURE® Model 154 General-Purpose Composite Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual"
+      ]
+    },
+    {
+      "id": "garlock-ps-i",
+      "name": "KLOZURE® P/S®-I (Model 61) PTFE Shaft Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
+        "https://www.kiduco.com.vn/5-ung-dung-dien-hinh-cua-ptfe-lip-seal-trong-cong-nghiep"
+      ]
+    },
+    {
+      "id": "garlock-model-62",
+      "name": "KLOZURE® Model 62 Machined PTFE Seal",
+      "sealType": "Phớt dầu",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual"
+      ]
+    },
+    {
+      "id": "garlock-3d-cartridge",
+      "name": "KLOZURE® 3-D Cartridge Seal",
+      "sealType": "Phớt cơ khí",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
+        "https://www.kiduco.com.vn/cartridge-mechanical-seals"
+      ]
+    },
+    {
+      "id": "garlock-gmp-i",
+      "name": "KLOZURE® GMP-I Single Cartridge Seal",
+      "sealType": "Phớt cơ khí",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
+        "https://www.kiduco.com.vn/cartridge-mechanical-seals"
+      ]
+    },
+    {
+      "id": "garlock-gmp-ii",
+      "name": "KLOZURE® GMP-II Double Cartridge Seal",
+      "sealType": "Phớt cơ khí",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
+        "https://www.kiduco.com.vn/cartridge-mechanical-seals"
+      ]
+    },
+    {
+      "id": "garlock-ps-ii",
+      "name": "KLOZURE® P/S®-II Cartridge Seal",
+      "sealType": "Phớt cơ khí",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://www.garlock.com/catalog/products/mechanical-seals/cartridge-seals/style-ps-ii",
+        "https://www.kiduco.com.vn/cartridge-mechanical-seals"
+      ]
+    },
+    {
+      "id": "garlock-style-85",
+      "name": "KLOZURE® Style 85 Cartridge Seal",
+      "sealType": "Phớt cơ khí",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
+        "https://www.kiduco.com.vn/cartridge-mechanical-seals"
+      ]
+    },
+    {
+      "id": "garlock-syntron-rp",
+      "name": "KLOZURE® SYNTRON® RP Mechanical Shaft Seal",
+      "sealType": "Phớt cơ khí",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://www.garlock.com/catalog/products/mechanical-seals/cartridge-seals/style-syntron",
+        "https://www.kiduco.com.vn/cartridge-mechanical-seals"
+      ]
+    },
+    {
+      "id": "garlock-pk-seal",
+      "name": "KLOZURE® PK Component Seal",
+      "sealType": "Phớt cơ khí",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/products/klozure-mechanical-seals",
+        "https://www.kiduco.com.vn/san-pham-vat-lieu-lam-kin-garlock-trong-day-chuyen-san-xuat-thep"
+      ]
+    },
+    {
+      "id": "garlock-gpa-slurry-seal",
+      "name": "KLOZURE® GPA Slurry Seal",
+      "sealType": "Phớt cơ khí",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/products/klozure-mechanical-seals",
+        "https://www.kiduco.com.vn/san-pham-vat-lieu-lam-kin-garlock-trong-day-chuyen-san-xuat-thep"
+      ]
+    },
+    {
+      "id": "garlock-style-10",
+      "name": "KLOZURE® Style 10 Rotary Component Seal",
+      "sealType": "Phớt cơ khí",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
+        "https://www.kiduco.com.vn/phot-co-khi-mechanical-seals"
+      ]
+    },
+    {
+      "id": "garlock-style-16",
+      "name": "KLOZURE® Style 16 Outside-Mounted Component Seal",
+      "sealType": "Phớt cơ khí",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
+        "https://www.kiduco.com.vn/phot-co-khi-mechanical-seals"
+      ]
+    },
+    {
+      "id": "garlock-style-60",
+      "name": "KLOZURE® Style 60 Rotary Component Seal",
+      "sealType": "Phớt cơ khí",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
+        "https://www.kiduco.com.vn/phot-co-khi-mechanical-seals"
+      ]
+    },
+    {
+      "id": "garlock-style-65",
+      "name": "KLOZURE® Style 65 High-Temperature Metal Bellows Rotary",
+      "sealType": "Phớt cơ khí",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
+        "https://www.kiduco.com.vn/phot-co-khi-mechanical-seals"
+      ]
+    },
+    {
+      "id": "garlock-style-80",
+      "name": "KLOZURE® Style 80 Rotary Component Seal",
+      "sealType": "Phớt cơ khí",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
+        "https://www.kiduco.com.vn/phot-co-khi-mechanical-seals"
+      ]
+    },
+    {
+      "id": "garlock-chevron-v-ring",
+      "name": "Garlock CHEVRON® V-Ring Packing",
+      "sealType": "Phớt thủy lực",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/products/chevron-v-ring-packing",
+        "https://www.garlock.com/manuals/hydraulic-components-technical-manual"
+      ]
+    },
+    {
+      "id": "garlock-style-9220",
+      "name": "GARTHANE™ Style 9220 Hydraulic U-Seal",
+      "sealType": "Phớt thủy lực",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://www.garlock.com/product/style-9220",
+        "https://www.garlock.com/manuals/hydraulic-components-technical-manual"
+      ]
+    },
+    {
+      "id": "garlock-polytop-set",
+      "name": "Garlock Polytop Engineered Set",
+      "sealType": "Phớt thủy lực",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/products/hydraulic-components",
+        "https://www.garlock.com/manuals/hydraulic-components-technical-manual"
+      ]
+    },
+    {
+      "id": "garlock-roll-balance-set",
+      "name": "Garlock Roll Balance Set",
+      "sealType": "Phớt thủy lực",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/sites/default/files/documents/en/Garlock-Primary-Metals-Brochure-ISPM1-1.pdf",
+        "https://www.kiduco.com.vn/san-pham-vat-lieu-lam-kin-garlock-trong-day-chuyen-san-xuat-thep"
+      ]
+    },
+    {
+      "id": "garlock-sludge-pak",
+      "name": "Garlock SLUDGE-PAK® Hydraulic Packing Set",
+      "sealType": "Phớt thủy lực",
+      "brandId": "garlock",
+      "sourceUrls": [
+        "https://legacy.garlock.com/en/products/sludge-pak-packing",
+        "https://www.garlock.com/manuals/hydraulic-components-technical-manual"
+      ]
+    },
+    {
+      "id": "kiduco-pneumatic-piston-seal",
+      "name": "Phớt piston khí nén gia công theo yêu cầu KIDUCO",
+      "sealType": "Phớt khí nén",
+      "brandId": "kiduco",
+      "sourceUrls": [
+        "https://www.kiduco.com.vn/gia-cong-gioang-phot",
+        "https://www.kiduco.com.vn/phot-lam-kin-seal"
+      ]
+    },
+    {
+      "id": "kiduco-pneumatic-rod-seal",
+      "name": "Phớt cần khí nén gia công theo yêu cầu KIDUCO",
+      "sealType": "Phớt khí nén",
+      "brandId": "kiduco",
+      "sourceUrls": [
+        "https://www.kiduco.com.vn/gia-cong-gioang-phot",
+        "https://www.kiduco.com.vn/phot-lam-kin-seal"
+      ]
+    },
+    {
+      "id": "kiduco-pneumatic-o-ring",
+      "name": "O-ring khí nén gia công theo yêu cầu KIDUCO",
+      "sealType": "Phớt khí nén",
+      "brandId": "kiduco",
+      "sourceUrls": [
+        "https://www.kiduco.com.vn/gia-cong-gioang-phot",
+        "https://www.kiduco.com.vn/phot-lam-kin-seal"
+      ]
+    }
+  ]
+}
