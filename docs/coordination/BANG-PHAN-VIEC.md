@@ -21,11 +21,18 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 | Xuất PDF bảng so sánh (mọi dòng) | Claude | xong | `app/compare-pdf.js` (mới), `app/index.template`, `Material-Finder.html`, `app/styles.css`, `tools/test-compare-pdf-ui.js` (mới) | |
 | Thống nhất khuôn bảng so sánh các dòng | Claude | xong | `app/compare-table.js` (mới), `app/product-compare.js`, `app/nozzle-ui.js`, `app/ktr-spider-ui-extended.js`, `app/spiral-wound-finder.js`, `app/gland-packing-finder.js`, `app/app.js` (openComparison), `app/index.template`, `Material-Finder.html`, `tools/test-compare-uniform-ui.js` (mới) | |
 | So sánh cho phớt trục quay, động cơ hộp số, khớp nối trục | Claude | xong | `app/cinchseal-data.js` (chỉ phần code finder sau dòng dữ liệu), `app/nara-samyang-finder.js`, `app/shaft-coupling-finder.js`, `Material-Finder.html`, `tools/test-compare-uniform-ui.js` | Không đụng chặn ổ trục (việc ChatGPT đang tạm dừng) |
-| Mục "Thông tin bổ sung" trong bảng so sánh | Claude | đang làm | `app/compare-table.js`, `app/app.js` (openComparison), `app/gland-packing-finder.js`, `app/spiral-wound-finder.js`, `app/cinchseal-data.js` (phần code), `app/nara-samyang-finder.js`, `app/shaft-coupling-finder.js`, `app/styles.css`, `Material-Finder.html`, `tools/test-compare-uniform-ui.js` | |
+| Mục "Thông tin bổ sung" trong bảng so sánh | Claude | xong | `app/compare-table.js`, `app/app.js` (openComparison), `app/gland-packing-finder.js`, `app/spiral-wound-finder.js`, `app/cinchseal-data.js` (phần code), `app/nara-samyang-finder.js`, `app/shaft-coupling-finder.js`, `app/styles.css`, `Material-Finder.html`, `tools/test-compare-uniform-ui.js` | |
 
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-18 · Claude (mục "Thông tin bổ sung" trong bảng so sánh)
+- Khuôn chung `app/compare-table.js` có thêm tùy chọn `extra: p => [[nhãn, giá trị, {html|lines}?], …]` → mục cuối "N · Thông tin bổ sung" (hàng `.compare-extra-row`). Gộp nhãn của mọi sản phẩm, hàng chỉ hiện khi ít nhất một sản phẩm có dữ liệu, ô thiếu "—"; "Tài liệu hãng", ghi chú, lưu ý luôn ở cuối. Hàm phụ: `CompareTable.extraSection` (bìa gasket dùng trong `app.js`), `CompareTable.links` (danh sách tài liệu dạng liên kết).
+- Bìa gasket (mục 10): mô tả, màu, ngành ứng dụng (KLINGER industries / segment), ứng dụng, môi chất khuyến nghị/hạn chế, giới hạn vận hành khuyến nghị (Garlock), P×T theo độ dày (Garlock), điểm p–T 1/2/3 mm + ảnh đồ thị p–T (KLINGER), tóm tắt p–T (Frenzelit/catalogue), phiên bản TDS, tài liệu hãng (datasheet/MSDS/hạn lưu kho/tài liệu Frenzelit/manual Garlock kèm trang), ghi chú của hãng, lưu ý / dữ liệu còn thiếu.
+- Các dòng khác: dây tết chèn (đặc điểm, ứng dụng, tiêu chuẩn, chất bôi trơn, nhiệt độ hơi, quy cách, ghi chú, tài liệu), gioăng xoắn (đặc điểm, ứng dụng, tiêu chuẩn, kiểu kết cấu có sẵn, môi chất, độ dày, quy cách, tài liệu), phớt trục quay (mô tả, tài liệu), động cơ hộp số (mô tả, tài liệu), khớp nối trục (mỗi dòng `technical_specs` thành một hàng, tài liệu). Béc phun / đệm khớp nối chưa có mục này (không thấy trường dư).
+- Link `klinger.co.at` trong "Tài liệu hãng" nhiều cái đã chết (đã ghi nhận trong `database/reports/verification/link-check.json`).
+- Test: `tools/test-compare-uniform-ui.js` kiểm tra mục bổ sung (cuối bảng, mọi hàng có dữ liệu, cặp KLINGER C-4240 vs Garlock 3500 đủ các hàng riêng); `test-spiral-compare-ui.js`, `test-gland-packing-ui.js` chỉ đếm dòng thông số cơ bản.
 
 ### 2026-11-17 · Codex (tăng kích thước ảnh minh họa phớt trục quay)
 - Giảm `padding` của `.cinchseal-card-image img` từ 18 px xuống 8 px; ảnh lớn hơn trong khung nhưng vẫn dùng `object-fit: contain`, không bị cắt và không ảnh hưởng các dòng sản phẩm khác.

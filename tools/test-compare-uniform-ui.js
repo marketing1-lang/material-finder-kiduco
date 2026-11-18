@@ -68,6 +68,18 @@ async function run() {
     expression: `(async () => {
       const wait = ms => new Promise(r => setTimeout(r, ms));
       const out = {};
+      // Mục "Thông tin bổ sung": vị trí và nội dung từng hàng (null nếu bảng không có mục này)
+      const readExtra = table => {
+        const rows = [...table.querySelectorAll('tbody tr')];
+        const headers = rows.filter(r => r.classList.contains('compare-section-header'));
+        const start = rows.findIndex(r => r.classList.contains('compare-section-header') && /· Thông tin bổ sung$/.test(r.textContent.trim()));
+        if (start < 0) return null;
+        const body = rows.slice(start + 1);
+        return {
+          isLast: headers[headers.length - 1] === rows[start],
+          rows: body.map(r => ({ label: r.querySelector('th')?.textContent.trim(), cells: [...r.querySelectorAll('td')].map(td => td.textContent.trim()), links: r.querySelectorAll('a[href^="http"]').length, images: r.querySelectorAll('img').length }))
+        };
+      };
       for (const line of ['gasket_sheet', 'spiral_wound_gasket', 'gland_packing', 'nozzle', 'coupling_insert', 'cinchseal', 'gear_motor', 'shaft_coupling']) {
         document.querySelector('[data-line-id="' + line + '"]').click(); await wait(500);
         const isCompare = el => el.offsetParent && el.closest('.material-card') && /So sánh/.test(el.textContent) && el.getAttribute('aria-pressed') !== 'true' && !el.classList.contains('selected');
@@ -95,20 +107,30 @@ async function run() {
           firstSection: sections[0], sectionCount: sections.length,
           sectionsNumbered: sections.every((s, i) => s.startsWith((i + 1) + ' · ')),
           identityFirst: identity[0], identityHasStock: identity.includes('Tình trạng tồn kho'),
-          pdfButton: !!d.querySelector('[data-compare-pdf]')
+          pdfButton: !!d.querySelector('[data-compare-pdf]'),
+          extra: readExtra(t)
         };
         d.querySelector('.modal-heading .icon-button')?.click(); await wait(100);
         result.closed = !d.open;
         out[line] = result;
         [...document.querySelectorAll('button')].find(b => b.offsetParent && b.closest('.compare-tray') && /Bỏ chọn/.test(b.textContent))?.click(); await wait(150);
       }
+
+      // Bìa gasket: KLINGERSIL C-4240 (id 3) với Garlock GYLON 3500 — hai hãng có nhiều thông tin riêng nhất.
+      document.querySelector('[data-line-id="gasket_sheet"]').click(); await wait(500);
+      document.getElementById('compareClear')?.click(); await wait(150);
+      for (const id of ['3', 'g-3500']) { document.querySelector('.material-card [data-compare="' + id + '"]').click(); await wait(200); }
+      document.getElementById('compareOpen').click(); await wait(400);
+      const pair = document.getElementById('compareDialog');
+      out.gasketPair = { heads: [...pair.querySelectorAll('table thead th')].slice(1).map(th => th.textContent.trim()), extra: readExtra(pair.querySelector('table')) };
+      pair.close();
       return out;
     })()`,
     awaitPromise: true,
     returnByValue: true
   });
   const r = evaluated.result.value;
-  assert.ok(r, JSON.stringify(evaluated.exceptionDetails || evaluated.result));
+  assert.ok(r && !evaluated.exceptionDetails, JSON.stringify(evaluated.exceptionDetails || evaluated.result).slice(0, 800));
   const titles = { gasket_sheet: 'So sánh gioăng tấm', spiral_wound_gasket: 'So sánh gioăng xoắn kim loại', gland_packing: 'So sánh dây tết chèn', nozzle: 'So sánh béc phun', coupling_insert: 'So sánh đệm khớp nối', cinchseal: 'So sánh phớt trục quay', gear_motor: 'So sánh động cơ hộp số', shaft_coupling: 'So sánh khớp nối trục' };
   const notes = new Set();
   for (const [line, title] of Object.entries(titles)) {
@@ -131,6 +153,35 @@ async function run() {
     notes.add(x.note.split('.')[0]);
   }
   assert.equal(notes.size, 1, 'every comparison starts with the same note');
+
+  // Mục "Thông tin bổ sung": nếu có thì nằm cuối, và hàng nào hiện ra cũng phải có dữ liệu ở ít nhất một sản phẩm.
+  for (const line of Object.keys(titles)) {
+    const extra = r[line].extra;
+    if (!extra) continue;
+    assert.equal(extra.isLast, true, `${line}: "Thông tin bổ sung" is the last section`);
+    assert.ok(extra.rows.length > 0, `${line}: "Thông tin bổ sung" has rows`);
+    for (const row of extra.rows) assert.ok(row.images > 0 || row.cells.some(cell => cell && cell !== '—'), `${line}: row "${row.label}" has data for at least one product`);
+  }
+  for (const line of ['gland_packing', 'spiral_wound_gasket', 'cinchseal', 'gear_motor', 'shaft_coupling']) {
+    assert.ok(r[line].extra, `${line}: has "Thông tin bổ sung"`);
+  }
+
+  const pair = r.gasketPair;
+  assert.deepEqual(pair.heads.map(h => /KLINGER/.test(h) ? 'KLINGER' : /GYLON|Garlock/i.test(h) ? 'Garlock' : h), ['KLINGER', 'Garlock']);
+  assert.ok(pair.extra, 'KLINGER vs Garlock: "Thông tin bổ sung" section exists');
+  const row = label => pair.extra.rows.find(x => x.label === label);
+  for (const label of ['Ngành ứng dụng', 'Điểm p–T đọc từ đồ thị (độ dày 2 mm)', 'Đồ thị p–T của hãng', 'Giới hạn vận hành khuyến nghị', 'P×T tối đa theo độ dày', 'Tài liệu hãng', 'Ghi chú của hãng']) {
+    assert.ok(row(label), `KLINGER vs Garlock: row "${label}"`);
+  }
+  assert.notEqual(row('Ngành ứng dụng').cells[0], '—', 'KLINGER industries listed');
+  assert.equal(row('Ngành ứng dụng').cells[1], '—', 'Garlock has no industries list');
+  assert.match(row('Điểm p–T đọc từ đồ thị (độ dày 2 mm)').cells[0], /°C.*bar/, 'KLINGER p–T points');
+  assert.equal(row('Đồ thị p–T của hãng').images, 1, 'KLINGER p–T chart image shown');
+  assert.match(row('Giới hạn vận hành khuyến nghị').cells[1], /°C|bar/, 'Garlock operating limits');
+  assert.match(row('P×T tối đa theo độ dày').cells[1], /mm/, 'Garlock P×T by thickness');
+  assert.ok(row('Tài liệu hãng').links >= 2, 'manufacturer documents are links');
+  const labels = pair.extra.rows.map(x => x.label);
+  assert.deepEqual(labels.slice(-2), ['Tài liệu hãng', 'Ghi chú của hãng'], 'documents and manufacturer notes close the section');
   socket.close();
   console.log('PASS every comparison table uses the same layout (gasket, spiral wound, gland packing, nozzle, coupling insert, rotary shaft seal, gear motor, shaft coupling)');
 }

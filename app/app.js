@@ -1822,6 +1822,38 @@
     }else{tbody+=`<tr><td colspan="${colCount}" style="text-align:center;color:var(--text-secondary)">Chưa có dữ liệu chỉ tiêu kỹ thuật</td></tr>`;}
     tbody+=secRow('9 · Chứng nhận và công bố đáp ứng');
     tbody+=row('Chứng nhận',(p,prof)=>prof.certifications.length?prof.certifications.map(c=>e(c.name+(c.org?' · '+c.org:''))).join('<br>'):'Chưa ghi nhận');
+    /* 10 · Thông tin bổ sung: thông tin riêng của từng hãng (KLINGER, Garlock, Frenzelit, catalogue…) chưa có ở 9 mục trên.
+       Hàng chỉ hiện khi ít nhất một sản phẩm có dữ liệu (app/compare-table.js). */
+    const ptPoints=points=>(points||[]).map(x=>({t:Number(x.key),p:Number(x.value)})).filter(x=>Number.isFinite(x.t)&&Number.isFinite(x.p)&&x.p>0).sort((a,b)=>a.t-b.t).map(x=>`${x.t} °C: ${x.p} bar`).join(' · ');
+    const gasketExtra=p=>{
+      const prof=profs[ps.indexOf(p)],l=p.limits||{},ptByTh=l.pt_by_thickness||l.pt_by_th;
+      const docs=[];
+      const du=p.document_urls||{};
+      [['pdf','Datasheet kỹ thuật'],['pdf_safety','Tài liệu an toàn (MSDS)'],['pdf_manual','Hướng dẫn lắp đặt'],['pdf_shelf','Hạn lưu kho']].forEach(([k,t])=>du[k]&&docs.push({title:t,url:du[k]}));
+      (p.documents||[]).forEach(d=>docs.push({title:d.title,url:d.url}));
+      (p.sources||[]).forEach(s=>docs.push({title:s.title||(s.revision?`Tài liệu kỹ thuật ${s.revision}`:'Tài liệu hãng'),url:s.url,page:s.printed_page||s.page}));
+      if(p.source_url)docs.push({title:`Trang sản phẩm ${p.brand}`,url:p.source_url});
+      const chart=p.brand==='KLINGER'&&(p.chart_image||p.local_assets?.chart_image)?image(p,'chart_image',false):'';
+      return [
+        ['Mô tả',p.description],
+        ['Màu sắc',p.color],
+        ['Ngành ứng dụng',(p.industries||[]).map(x=>decode(x.title)).concat(p.segment||[])],
+        ['Ứng dụng',p.applications],
+        ['Môi chất khuyến nghị / hạn chế',prof.chemical_compatibility.chemNotes,{lines:true}],
+        ['Giới hạn vận hành khuyến nghị',[l.temperature_operating_limit_c!=null?`Nhiệt độ ${l.temperature_operating_limit_c} °C`:'',l.pressure_operating_limit_bar!=null?`Áp suất ${l.pressure_operating_limit_bar} bar`:''].filter(Boolean)],
+        ['P×T tối đa theo độ dày',ptByTh?Object.entries(ptByTh).map(([th,v])=>`${th} mm: ${Number(v).toLocaleString('vi-VN')} bar·°C`):''],
+        ['Điểm p–T đọc từ đồ thị (độ dày 1 mm)',ptPoints(p.pt1mm)],
+        ['Điểm p–T đọc từ đồ thị (độ dày 2 mm)',ptPoints(p.pt2mm)],
+        ['Điểm p–T đọc từ đồ thị (độ dày 3 mm)',ptPoints(p.pt3mm)],
+        ['Đồ thị p–T của hãng',chart,{html:true}],
+        ['Tóm tắt đường cong p–T',p.pt_summary?.note||p.pt_envelope_status],
+        ['Phiên bản tài liệu',p.tds_revision||p.catalogue_label],
+        ['Tài liệu hãng',window.CompareTable.links(docs),{html:true}],
+        ['Ghi chú của hãng',p.notes,{lines:true}],
+        ['Lưu ý / dữ liệu còn thiếu',prof.data_sources.dataGaps,{lines:true}]
+      ];
+    };
+    tbody+=window.CompareTable.extraSection(ps,gasketExtra,10);
     $('compareTitle').textContent='So sánh gioăng tấm';
     $('compareContent').innerHTML=`<p class="detail-note">${e(window.CompareTable.NOTE)} Bảng không khẳng định tương đương hay thay thế trực tiếp.</p><div class="comparison-scroll"><table class="comparison-table"><thead>${hdr}</thead><tbody>${tbody}</tbody></table></div>`;
     $('compareDialog').showModal();

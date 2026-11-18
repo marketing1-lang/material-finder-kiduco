@@ -82,7 +82,7 @@ async function run() {
         trayVisible, trayText, selectedPressed,
         dialogOpen: !!dialog?.open,
         productColumns: table ? table.querySelectorAll('thead th').length - 1 : 0,
-        factRows: table ? table.querySelectorAll('tbody tr:not(.compare-section-header):not(.compare-image-row)').length : 0
+        factRows: table ? table.querySelectorAll('tbody tr:not(.compare-section-header):not(.compare-image-row):not(.compare-extra-row)').length : 0
       };
       dialog?.close();
       pick('gasket_sheet'); await wait(300);

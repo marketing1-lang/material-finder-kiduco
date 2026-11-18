@@ -94,7 +94,7 @@ async function run() {
           results.querySelector('.compare-tray [data-compare-open]').click(); await wait(200);
           const dialog = results.querySelector('dialog.comparison-dialog');
           const table = dialog?.querySelector('table');
-          compare = { buttons: compareButtons.length, dialogOpen: !!dialog?.open, columns: table ? table.querySelectorAll('thead th').length - 1 : 0, rows: table ? table.querySelectorAll('tbody tr:not(.compare-section-header):not(.compare-image-row)').length : 0 };
+          compare = { buttons: compareButtons.length, dialogOpen: !!dialog?.open, columns: table ? table.querySelectorAll('thead th').length - 1 : 0, rows: table ? table.querySelectorAll('tbody tr:not(.compare-section-header):not(.compare-image-row):not(.compare-extra-row)').length : 0 };
           dialog?.close(); results.querySelector('.compare-tray [data-compare-clear]').click();
         }
         return {

@@ -3,7 +3,7 @@
 
   /*
    * So sánh sản phẩm dùng chung cho các dòng dùng khung thẻ `material-card`.
-   *   const api = UniversalProductCompare.attach({ key, root, cards, products, title, name, brand, image, sections, note, announce });
+   *   const api = UniversalProductCompare.attach({ key, root, cards, products, title, name, brand, image, sections, note, extra, announce });
    *   sections/brand/image/note: xem khuôn chung app/compare-table.js (nhóm 1 luôn là "Nhận dạng").
    *   api.enhance()  — thêm nút "+ So sánh" vào `.card-actions` của mỗi thẻ (gọi lại sau mỗi lần vẽ thẻ)
    *   api.close()    — đóng hộp so sánh và ẩn khay khi rời dòng sản phẩm
@@ -21,7 +21,7 @@
     return null;
   }
 
-  function attach({ key, root: host, cards, products, title, name, brand, image, sections, note, facts = [], announce }) {
+  function attach({ key, root: host, cards, products, title, name, brand, image, sections, note, extra, facts = [], announce }) {
     instances.get(key)?.destroy();
     const byId = new Map(products.map((product) => [String(product.id), product]));
     const controller = new AbortController();
@@ -83,7 +83,7 @@
       dialog.innerHTML = root.CompareTable.render({
         titleId: `${key}CompareTitle`, title, closeAttr: 'data-compare-close', note,
         products: chosen, brand: brand || ((product) => product.brand), name, image,
-        sections: sections || [{ title: 'Thông số', rows: facts }]
+        sections: sections || [{ title: 'Thông số', rows: facts }], extra
       });
       dialog.showModal();
     }
