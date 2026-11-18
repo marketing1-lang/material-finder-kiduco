@@ -33,6 +33,12 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
 
+### 2026-11-18 · Claude (gán kiểu khóa cho dòng còn "Chưa công bố")
+- Theo mô tả trang sản phẩm hãng: MAV 1061, 1062, 4061, 5061, 6901, 6902, 6002, 1261 → tự định tâm; **MAV 2005 → không tự định tâm** (hãng ghi "not self-centering, self-releasing"); RfN 7012, 7012.2 → không tự định tâm. Thêm nguồn trang sản phẩm vào từng bản ghi. MAV 2005: trang DirectIndustry ghi Mt max 190.000 Nm khác bảng catalogue 562.000 Nm — giữ giá trị bảng, đã ghi chú.
+- Còn trống (nguồn không nêu định tâm, không suy luận): REACH 01/02/04/19, MAV 3012/3022/3023.
+- **Codex lưu ý:** Claude thêm 2 nhãn vào `TYPE_LABELS` trong `app/locking-assembly-finder.js` (`internal-taper-ring` → "Vòng côn lắp trong · không vít", `internal-hydraulic-sleeve` → "Bạc khóa thủy lực"). File này còn phần sửa dở của Codex nên Claude **không commit**; Codex commit giúp cùng phần của mình. `Material-Finder.html` đã build lại (thứ tự script đã sắp lại do lỗi builder nêu ở mục trước).
+- Kiểm tra: validator 751; `tools/tests` 48/48; `test-locking-assembly-ui` PASS (67); `test-compare-uniform-ui` PASS; app không lỗi console.
+
 ### 2026-11-18 · Claude (build dữ liệu khóa trục côn lên app — chủ dự án cho phép sửa file trong việc của Codex)
 - Chạy `tools/build-locking-assembly-data.js` → `app/locking-assembly-data.js` có 67 sản phẩm (KTR 14, MAV 27, RINGFEDER 15, REACH 5, ETP 6).
 - Sửa 1 dòng `app/app.js` (`productLineStatus` → thêm `locking_assembly:'LOCKING_ASSEMBLY_DATA'`): trước đó menu ghi "231 sản phẩm" (số của gioăng tấm).

@@ -701,13 +701,19 @@ root.LOCKING_ASSEMBLY_DATA={
       "brand": "MAV",
       "model": "MAV 1061",
       "series": "MAV Standard Series",
-      "assembly_type": "",
-      "configuration": "",
-      "centering": "",
+      "assembly_type": "internal-self-centering",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "centering": "Tự định tâm",
       "connection_type": "Trục–moay-ơ, lắp trong",
       "description": "Bộ khóa trục côn MAV 1061 — dải trục 14–400 mm theo tài liệu hãng.",
-      "axial_hub_shift": null,
-      "features": [],
+      "axial_hub_shift": false,
+      "features": [
+        "Tải trung bình",
+        "Tự định tâm, tự hãm",
+        "Cố định vị trí moay-ơ theo trục khi siết",
+        "Côn đơn",
+        "Dung sai trục h8, lỗ moay-ơ H8"
+      ],
       "materials": [],
       "standards": [],
       "applications": [],
@@ -729,6 +735,12 @@ root.LOCKING_ASSEMBLY_DATA={
           "page": null
         },
         {
+          "title": "MAV — MAV 1061 (trang sản phẩm của MAV trên DirectIndustry)",
+          "url": "https://www.directindustry.com/prod/mav/product-19133-1170111.html",
+          "document": null,
+          "page": null
+        },
+        {
           "title": "MAV Standard Series catalogue — nhiệt độ làm việc chung (trang 13)",
           "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
           "document": null,
@@ -743,7 +755,7 @@ root.LOCKING_ASSEMBLY_DATA={
       ],
       "notes": [
         "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
-        "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+        "Kiểu định tâm theo mô tả trên trang sản phẩm của hãng."
       ],
       "updated_at": "2026-11-18"
     },
@@ -753,13 +765,18 @@ root.LOCKING_ASSEMBLY_DATA={
       "brand": "MAV",
       "model": "MAV 1062",
       "series": "MAV Standard Series",
-      "assembly_type": "",
-      "configuration": "",
-      "centering": "",
+      "assembly_type": "internal-self-centering",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "centering": "Tự định tâm",
       "connection_type": "Trục–moay-ơ, lắp trong",
       "description": "Bộ khóa trục côn MAV 1062 — dải trục 14–400 mm theo tài liệu hãng.",
       "axial_hub_shift": null,
-      "features": [],
+      "features": [
+        "Tải trung bình",
+        "Tự định tâm, tự hãm",
+        "Côn đơn",
+        "Dung sai trục h8, lỗ moay-ơ H8"
+      ],
       "materials": [],
       "standards": [],
       "applications": [],
@@ -781,6 +798,12 @@ root.LOCKING_ASSEMBLY_DATA={
           "page": null
         },
         {
+          "title": "MAV — MAV 1062 (trang sản phẩm của MAV trên DirectIndustry)",
+          "url": "https://www.directindustry.com/prod/mav/product-19133-1170127.html",
+          "document": null,
+          "page": null
+        },
+        {
           "title": "MAV Standard Series catalogue — nhiệt độ làm việc chung (trang 13)",
           "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
           "document": null,
@@ -795,7 +818,7 @@ root.LOCKING_ASSEMBLY_DATA={
       ],
       "notes": [
         "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
-        "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+        "Kiểu định tâm theo mô tả trên trang sản phẩm của hãng."
       ],
       "updated_at": "2026-11-18"
     },
@@ -805,13 +828,19 @@ root.LOCKING_ASSEMBLY_DATA={
       "brand": "MAV",
       "model": "MAV 2005",
       "series": "MAV Standard Series",
-      "assembly_type": "",
-      "configuration": "",
-      "centering": "",
+      "assembly_type": "internal-non-self-centering",
+      "configuration": "Bộ khóa lắp trong, không tự định tâm",
+      "centering": "Cần định tâm trực tiếp giữa trục và moay-ơ",
       "connection_type": "Trục–moay-ơ, lắp trong",
       "description": "Bộ khóa trục côn MAV 2005 — dải trục 18–440 mm theo tài liệu hãng.",
-      "axial_hub_shift": null,
-      "features": [],
+      "axial_hub_shift": false,
+      "features": [
+        "Tải trung bình",
+        "Không tự định tâm, không tự hãm (tự nhả)",
+        "Cố định vị trí moay-ơ theo trục khi siết",
+        "Hai vòng đẩy côn kép, chiều dài dọc trục nhỏ",
+        "Dung sai trục h7–h11, lỗ moay-ơ H7–H11"
+      ],
       "materials": [],
       "standards": [],
       "applications": [],
@@ -833,6 +862,12 @@ root.LOCKING_ASSEMBLY_DATA={
           "page": null
         },
         {
+          "title": "MAV — MAV 2005 (trang sản phẩm của MAV trên DirectIndustry)",
+          "url": "https://www.directindustry.com/prod/mav/product-19133-1170131.html",
+          "document": null,
+          "page": null
+        },
+        {
           "title": "MAV Standard Series catalogue — nhiệt độ làm việc chung (trang 13)",
           "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
           "document": null,
@@ -847,7 +882,8 @@ root.LOCKING_ASSEMBLY_DATA={
       ],
       "notes": [
         "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
-        "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+        "Kiểu định tâm theo mô tả trên trang sản phẩm của hãng.",
+        "Trang sản phẩm DirectIndustry ghi Mt max 190.000 Nm, còn bảng catalogue (d tới 440 mm) ghi 562.000 Nm; giữ giá trị bảng catalogue, cần đối chiếu."
       ],
       "updated_at": "2026-11-18"
     },
@@ -910,13 +946,18 @@ root.LOCKING_ASSEMBLY_DATA={
       "brand": "MAV",
       "model": "MAV 4061",
       "series": "MAV Standard Series",
-      "assembly_type": "",
-      "configuration": "",
-      "centering": "",
+      "assembly_type": "internal-self-centering",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "centering": "Tự định tâm",
       "connection_type": "Trục–moay-ơ, lắp trong",
       "description": "Bộ khóa trục côn MAV 4061 — dải trục 24–600 mm theo tài liệu hãng.",
       "axial_hub_shift": null,
-      "features": [],
+      "features": [
+        "Tải cao",
+        "Tự định tâm, tự hãm",
+        "Hai vòng đẩy với côn đơn",
+        "Dung sai trục h8, lỗ moay-ơ H8"
+      ],
       "materials": [],
       "standards": [],
       "applications": [],
@@ -938,6 +979,12 @@ root.LOCKING_ASSEMBLY_DATA={
           "page": null
         },
         {
+          "title": "MAV — MAV 4061 (trang sản phẩm của MAV trên DirectIndustry)",
+          "url": "https://www.directindustry.com/prod/mav/product-19133-1170145.html",
+          "document": null,
+          "page": null
+        },
+        {
           "title": "MAV Standard Series catalogue — nhiệt độ làm việc chung (trang 13)",
           "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
           "document": null,
@@ -952,7 +999,7 @@ root.LOCKING_ASSEMBLY_DATA={
       ],
       "notes": [
         "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
-        "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+        "Kiểu định tâm theo mô tả trên trang sản phẩm của hãng."
       ],
       "updated_at": "2026-11-18"
     },
@@ -1019,13 +1066,19 @@ root.LOCKING_ASSEMBLY_DATA={
       "brand": "MAV",
       "model": "MAV 5061",
       "series": "MAV Standard Series",
-      "assembly_type": "",
-      "configuration": "",
-      "centering": "",
+      "assembly_type": "internal-self-centering",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "centering": "Tự định tâm",
       "connection_type": "Trục–moay-ơ, lắp trong",
       "description": "Bộ khóa trục côn MAV 5061 — dải trục 6–130 mm theo tài liệu hãng.",
-      "axial_hub_shift": null,
-      "features": [],
+      "axial_hub_shift": false,
+      "features": [
+        "Tải trung bình",
+        "Tự định tâm, tự hãm",
+        "Cố định vị trí moay-ơ theo trục khi siết",
+        "Côn đơn",
+        "Phù hợp moay-ơ thành mỏng"
+      ],
       "materials": [],
       "standards": [],
       "applications": [],
@@ -1047,6 +1100,12 @@ root.LOCKING_ASSEMBLY_DATA={
           "page": null
         },
         {
+          "title": "MAV — MAV 5061 (trang sản phẩm của MAV trên DirectIndustry)",
+          "url": "https://www.directindustry.com/prod/mav/product-19133-1170161.html",
+          "document": null,
+          "page": null
+        },
+        {
           "title": "MAV Standard Series catalogue — nhiệt độ làm việc chung (trang 13)",
           "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
           "document": null,
@@ -1061,7 +1120,7 @@ root.LOCKING_ASSEMBLY_DATA={
       ],
       "notes": [
         "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
-        "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+        "Kiểu định tâm theo mô tả trên trang sản phẩm của hãng."
       ],
       "updated_at": "2026-11-18"
     },
@@ -1071,13 +1130,19 @@ root.LOCKING_ASSEMBLY_DATA={
       "brand": "MAV",
       "model": "MAV 6901",
       "series": "MAV Standard Series",
-      "assembly_type": "",
-      "configuration": "",
-      "centering": "",
+      "assembly_type": "internal-self-centering",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "centering": "Tự định tâm",
       "connection_type": "Trục–moay-ơ, lắp trong",
       "description": "Bộ khóa trục côn MAV 6901 — dải trục 18–400 mm theo tài liệu hãng.",
       "axial_hub_shift": null,
-      "features": [],
+      "features": [
+        "Tải trung bình",
+        "Tự định tâm, tự hãm",
+        "Côn đơn",
+        "Chiều dài tiếp xúc lớn, áp suất tiếp xúc thấp",
+        "Dung sai trục h8, lỗ moay-ơ H8"
+      ],
       "materials": [],
       "standards": [],
       "applications": [],
@@ -1099,6 +1164,12 @@ root.LOCKING_ASSEMBLY_DATA={
           "page": null
         },
         {
+          "title": "MAV — MAV 6901 (trang sản phẩm của MAV trên DirectIndustry)",
+          "url": "https://www.directindustry.com/prod/mav/product-19133-1170173.html",
+          "document": null,
+          "page": null
+        },
+        {
           "title": "MAV Standard Series catalogue — nhiệt độ làm việc chung (trang 13)",
           "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
           "document": null,
@@ -1113,7 +1184,7 @@ root.LOCKING_ASSEMBLY_DATA={
       ],
       "notes": [
         "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
-        "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+        "Kiểu định tâm theo mô tả trên trang sản phẩm của hãng."
       ],
       "updated_at": "2026-11-18"
     },
@@ -1123,13 +1194,19 @@ root.LOCKING_ASSEMBLY_DATA={
       "brand": "MAV",
       "model": "MAV 6902",
       "series": "MAV Standard Series",
-      "assembly_type": "",
-      "configuration": "",
-      "centering": "",
+      "assembly_type": "internal-self-centering",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "centering": "Tự định tâm",
       "connection_type": "Trục–moay-ơ, lắp trong",
       "description": "Bộ khóa trục côn MAV 6902 — dải trục 18–400 mm theo tài liệu hãng.",
-      "axial_hub_shift": null,
-      "features": [],
+      "axial_hub_shift": false,
+      "features": [
+        "Tải trung bình",
+        "Tự định tâm, tự hãm",
+        "Cố định vị trí moay-ơ theo trục khi siết",
+        "Côn đơn, có vòng đệm (spacer)",
+        "Chiều dài tiếp xúc lớn, áp suất tiếp xúc thấp"
+      ],
       "materials": [],
       "standards": [],
       "applications": [],
@@ -1151,6 +1228,12 @@ root.LOCKING_ASSEMBLY_DATA={
           "page": null
         },
         {
+          "title": "MAV — MAV 6902 (trang sản phẩm của MAV trên DirectIndustry)",
+          "url": "https://www.directindustry.com/prod/mav/product-19133-1170177.html",
+          "document": null,
+          "page": null
+        },
+        {
           "title": "MAV Standard Series catalogue — nhiệt độ làm việc chung (trang 13)",
           "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
           "document": null,
@@ -1165,7 +1248,7 @@ root.LOCKING_ASSEMBLY_DATA={
       ],
       "notes": [
         "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
-        "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+        "Kiểu định tâm theo mô tả trên trang sản phẩm của hãng."
       ],
       "updated_at": "2026-11-18"
     },
@@ -1175,13 +1258,19 @@ root.LOCKING_ASSEMBLY_DATA={
       "brand": "MAV",
       "model": "MAV 6002",
       "series": "MAV Standard Series",
-      "assembly_type": "",
-      "configuration": "",
-      "centering": "",
+      "assembly_type": "internal-self-centering",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "centering": "Tự định tâm",
       "connection_type": "Trục–moay-ơ, lắp trong",
       "description": "Bộ khóa trục côn MAV 6002 — dải trục 30–600 mm theo tài liệu hãng.",
-      "axial_hub_shift": null,
-      "features": [],
+      "axial_hub_shift": false,
+      "features": [
+        "Tải cao",
+        "Tự định tâm, tự hãm",
+        "Cố định vị trí moay-ơ theo trục khi siết",
+        "Côn đơn với hai vòng ngoài, phù hợp mô-men uốn lớn",
+        "Dung sai trục h7–h11, lỗ moay-ơ H7–H11"
+      ],
       "materials": [],
       "standards": [],
       "applications": [],
@@ -1203,6 +1292,12 @@ root.LOCKING_ASSEMBLY_DATA={
           "page": null
         },
         {
+          "title": "MAV — MAV 6002 (trang sản phẩm của MAV trên DirectIndustry)",
+          "url": "https://www.directindustry.com/prod/mav/product-19133-1170181.html",
+          "document": null,
+          "page": null
+        },
+        {
           "title": "MAV Standard Series catalogue — nhiệt độ làm việc chung (trang 13)",
           "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
           "document": null,
@@ -1218,7 +1313,7 @@ root.LOCKING_ASSEMBLY_DATA={
       "notes": [
         "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
         "Bảng catalogue tách mô-men theo hai phía (Mt1, Mt2) và tổng Mt; giá trị lưu là Mt tổng. Tên series đọc từ tiêu đề trang bị cắt — cần đối chiếu lại.",
-        "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+        "Kiểu định tâm theo mô tả trên trang sản phẩm của hãng."
       ],
       "updated_at": "2026-11-18"
     },
@@ -1285,15 +1380,20 @@ root.LOCKING_ASSEMBLY_DATA={
       "brand": "MAV",
       "model": "MAV 1261",
       "series": "MAV Standard Series",
-      "assembly_type": "",
-      "configuration": "",
-      "centering": "",
+      "assembly_type": "internal-self-centering",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
+      "centering": "Tự định tâm",
       "connection_type": "Trục–moay-ơ, lắp trong",
       "description": "Bộ khóa trục côn MAV 1261 — dải trục 15–50.8 mm theo tài liệu hãng.",
-      "axial_hub_shift": null,
+      "axial_hub_shift": false,
       "features": [
         "Thay thế cho bạc côn keyless dạng đai ốc lục giác; dùng ít vít nhỏ thay vì cờ-lê lớn",
-        "Có kích thước hệ inch"
+        "Có kích thước hệ inch",
+        "Tải trung bình",
+        "Tự định tâm, tự hãm",
+        "Cố định vị trí moay-ơ theo trục khi siết",
+        "Côn đơn, vòng mạ kẽm",
+        "Lắp khô: vòng, trục, lỗ moay-ơ không dầu; vít bôi dầu"
       ],
       "materials": [],
       "standards": [],
@@ -1316,6 +1416,12 @@ root.LOCKING_ASSEMBLY_DATA={
           "page": null
         },
         {
+          "title": "MAV — MAV 1261 (trang sản phẩm của MAV trên DirectIndustry)",
+          "url": "https://www.directindustry.com/prod/mav/product-19133-1170197.html",
+          "document": null,
+          "page": null
+        },
+        {
           "title": "MAV Standard Series catalogue — nhiệt độ làm việc chung (trang 13)",
           "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
           "document": null,
@@ -1330,7 +1436,7 @@ root.LOCKING_ASSEMBLY_DATA={
       ],
       "notes": [
         "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
-        "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+        "Kiểu định tâm theo mô tả trên trang sản phẩm của hãng."
       ],
       "updated_at": "2026-11-18"
     },
@@ -1575,14 +1681,16 @@ root.LOCKING_ASSEMBLY_DATA={
       "brand": "RINGFEDER",
       "model": "RfN 7012",
       "series": "RINGFEDER Locking Assemblies",
-      "assembly_type": "",
-      "configuration": "",
-      "centering": "",
+      "assembly_type": "internal-non-self-centering",
+      "configuration": "Bộ khóa lắp trong, không tự định tâm",
+      "centering": "Cần định tâm trực tiếp giữa trục và moay-ơ",
       "connection_type": "Trục–moay-ơ, lắp trong",
       "description": "Bộ khóa trục côn RINGFEDER RfN 7012 — dải trục 19–1000 mm theo tài liệu hãng.",
       "axial_hub_shift": false,
       "features": [
-        "Series mảnh nhất cho không gian hẹp, lực và mô-men lớn"
+        "Series mảnh nhất cho không gian hẹp, lực và mô-men lớn",
+        "Vòng đẩy côn kép, côn tự nhả",
+        "Không tự định tâm — moay-ơ thường cần đoạn định tâm trước"
       ],
       "materials": [],
       "standards": [],
@@ -1605,6 +1713,12 @@ root.LOCKING_ASSEMBLY_DATA={
           "page": null
         },
         {
+          "title": "RINGFEDER — Locking Assembly RfN 7012",
+          "url": "https://www.ringfeder.com/products/locking-assemblies/rfn-7012/",
+          "document": null,
+          "page": null
+        },
+        {
           "title": "KIDUCO — danh mục khóa trục côn RINGFEDER",
           "url": "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly",
           "document": null,
@@ -1613,7 +1727,7 @@ root.LOCKING_ASSEMBLY_DATA={
       ],
       "notes": [
         "Dải d và mô-men lấy từ trang tổng hợp series của RINGFEDER; trang hãng ghi số theo kiểu châu Âu (ví dụ \"1,8 Mio.\" = 1.800.000 Nm). Cần chọn đúng cỡ trong catalogue.",
-        "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+        "Kiểu định tâm theo mô tả trên trang sản phẩm của hãng."
       ],
       "updated_at": "2026-11-18"
     },
@@ -1623,14 +1737,16 @@ root.LOCKING_ASSEMBLY_DATA={
       "brand": "RINGFEDER",
       "model": "RfN 7012.2",
       "series": "RINGFEDER Locking Assemblies",
-      "assembly_type": "",
-      "configuration": "",
-      "centering": "",
+      "assembly_type": "internal-non-self-centering",
+      "configuration": "Bộ khóa lắp trong, không tự định tâm",
+      "centering": "Cần định tâm trực tiếp giữa trục và moay-ơ",
       "connection_type": "Trục–moay-ơ, lắp trong",
       "description": "Bộ khóa trục côn RINGFEDER RfN 7012.2 — dải trục 130–800 mm theo tài liệu hãng.",
       "axial_hub_shift": false,
       "features": [
-        "Cùng kích thước RfN 7012, tối ưu cho tải uốn lớn"
+        "Cùng kích thước RfN 7012, tối ưu cho tải uốn lớn",
+        "Vòng đẩy côn kép, côn tự nhả",
+        "Không tự định tâm — moay-ơ thường cần đoạn định tâm trước"
       ],
       "materials": [],
       "standards": [],
@@ -1653,6 +1769,12 @@ root.LOCKING_ASSEMBLY_DATA={
           "page": null
         },
         {
+          "title": "RINGFEDER — Locking Assembly RfN 7012.2",
+          "url": "https://www.ringfeder.com/products/locking-assemblies/rfn-7012.2/",
+          "document": null,
+          "page": null
+        },
+        {
           "title": "KIDUCO — danh mục khóa trục côn RINGFEDER",
           "url": "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly",
           "document": null,
@@ -1661,7 +1783,7 @@ root.LOCKING_ASSEMBLY_DATA={
       ],
       "notes": [
         "Dải d và mô-men lấy từ trang tổng hợp series của RINGFEDER; trang hãng ghi số theo kiểu châu Âu (ví dụ \"1,8 Mio.\" = 1.800.000 Nm). Cần chọn đúng cỡ trong catalogue.",
-        "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+        "Kiểu định tâm theo mô tả trên trang sản phẩm của hãng."
       ],
       "updated_at": "2026-11-18"
     },

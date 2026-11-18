@@ -62,4 +62,7 @@ test('KIDUCO brand records match the research inventory and carry sources', () =
   assert.equal(byId.get('etp-techno').temp_max_c, 110);
   assert.equal(byId.get('mav-6061').torque_max_nm, 2354000);
   assert.equal(byId.get('mav-3505').assembly_type, 'internal-non-self-centering');
+  assert.equal(byId.get('mav-2005').assembly_type, 'internal-non-self-centering');
+  assert.equal(byId.get('mav-1061').assembly_type, 'internal-self-centering');
+  assert.equal(byId.get('ringfeder-rfn-7012').assembly_type, 'internal-non-self-centering');
 });

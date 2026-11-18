@@ -8,7 +8,7 @@
       "id": "mav-1061",
       "brandId": "mav",
       "model": "MAV 1061",
-      "assemblyType": null,
+      "assemblyType": "internal-self-centering",
       "shaftMm": [
         14,
         400
@@ -23,6 +23,7 @@
       ],
       "sourceUrls": [
         "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_14b.jpg",
+        "https://www.directindustry.com/prod/mav/product-19133-1170111.html",
         "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
         "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
       ]
@@ -31,7 +32,7 @@
       "id": "mav-1062",
       "brandId": "mav",
       "model": "MAV 1062",
-      "assemblyType": null,
+      "assemblyType": "internal-self-centering",
       "shaftMm": [
         14,
         400
@@ -46,6 +47,7 @@
       ],
       "sourceUrls": [
         "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_15b.jpg",
+        "https://www.directindustry.com/prod/mav/product-19133-1170127.html",
         "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
         "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
       ]
@@ -54,7 +56,7 @@
       "id": "mav-2005",
       "brandId": "mav",
       "model": "MAV 2005",
-      "assemblyType": null,
+      "assemblyType": "internal-non-self-centering",
       "shaftMm": [
         18,
         440
@@ -69,6 +71,7 @@
       ],
       "sourceUrls": [
         "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_17b.jpg",
+        "https://www.directindustry.com/prod/mav/product-19133-1170131.html",
         "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
         "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
       ]
@@ -100,7 +103,7 @@
       "id": "mav-4061",
       "brandId": "mav",
       "model": "MAV 4061",
-      "assemblyType": null,
+      "assemblyType": "internal-self-centering",
       "shaftMm": [
         24,
         600
@@ -115,6 +118,7 @@
       ],
       "sourceUrls": [
         "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_21b.jpg",
+        "https://www.directindustry.com/prod/mav/product-19133-1170145.html",
         "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
         "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
       ]
@@ -146,7 +150,7 @@
       "id": "mav-5061",
       "brandId": "mav",
       "model": "MAV 5061",
-      "assemblyType": null,
+      "assemblyType": "internal-self-centering",
       "shaftMm": [
         6,
         130
@@ -161,6 +165,7 @@
       ],
       "sourceUrls": [
         "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_25b.jpg",
+        "https://www.directindustry.com/prod/mav/product-19133-1170161.html",
         "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
         "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
       ]
@@ -169,7 +174,7 @@
       "id": "mav-6901",
       "brandId": "mav",
       "model": "MAV 6901",
-      "assemblyType": null,
+      "assemblyType": "internal-self-centering",
       "shaftMm": [
         18,
         400
@@ -184,6 +189,7 @@
       ],
       "sourceUrls": [
         "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_26b.jpg",
+        "https://www.directindustry.com/prod/mav/product-19133-1170173.html",
         "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
         "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
       ]
@@ -192,7 +198,7 @@
       "id": "mav-6902",
       "brandId": "mav",
       "model": "MAV 6902",
-      "assemblyType": null,
+      "assemblyType": "internal-self-centering",
       "shaftMm": [
         18,
         400
@@ -207,6 +213,7 @@
       ],
       "sourceUrls": [
         "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_27b.jpg",
+        "https://www.directindustry.com/prod/mav/product-19133-1170177.html",
         "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
         "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
       ]
@@ -215,7 +222,7 @@
       "id": "mav-6002",
       "brandId": "mav",
       "model": "MAV 6002",
-      "assemblyType": null,
+      "assemblyType": "internal-self-centering",
       "shaftMm": [
         30,
         600
@@ -230,6 +237,7 @@
       ],
       "sourceUrls": [
         "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_29b.jpg",
+        "https://www.directindustry.com/prod/mav/product-19133-1170181.html",
         "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
         "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
       ]
@@ -261,7 +269,7 @@
       "id": "mav-1261",
       "brandId": "mav",
       "model": "MAV 1261",
-      "assemblyType": null,
+      "assemblyType": "internal-self-centering",
       "shaftMm": [
         15,
         50.8
@@ -276,6 +284,7 @@
       ],
       "sourceUrls": [
         "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_33b.jpg",
+        "https://www.directindustry.com/prod/mav/product-19133-1170197.html",
         "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_13b.jpg",
         "https://www.kiduco.com.vn/thiet-bi-khop-khoa-truc-mav-standard-locking-devices-italy"
       ]
@@ -379,7 +388,7 @@
       "id": "ringfeder-rfn-7012",
       "brandId": "ringfeder",
       "model": "RfN 7012",
-      "assemblyType": null,
+      "assemblyType": "internal-non-self-centering",
       "shaftMm": [
         19,
         1000
@@ -391,6 +400,7 @@
       "tempC": null,
       "sourceUrls": [
         "https://www.ringfeder.com/products/locking-assemblies/",
+        "https://www.ringfeder.com/products/locking-assemblies/rfn-7012/",
         "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly"
       ]
     },
@@ -398,7 +408,7 @@
       "id": "ringfeder-rfn-7012-2",
       "brandId": "ringfeder",
       "model": "RfN 7012.2",
-      "assemblyType": null,
+      "assemblyType": "internal-non-self-centering",
       "shaftMm": [
         130,
         800
@@ -410,6 +420,7 @@
       "tempC": null,
       "sourceUrls": [
         "https://www.ringfeder.com/products/locking-assemblies/",
+        "https://www.ringfeder.com/products/locking-assemblies/rfn-7012.2/",
         "https://www.kiduco.com.vn/thiet-bi-khoa-truc-con-rut-ringfeder-germany-locking-assembly"
       ]
     },

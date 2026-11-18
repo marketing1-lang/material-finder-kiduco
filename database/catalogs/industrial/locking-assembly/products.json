@@ -650,9 +650,11 @@
     "status": "needs-review",
     "specifications": {
       "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
       "series": "MAV Standard Series",
       "brand": "MAV",
       "model": "MAV 1061",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
       "connection_type": "Trục–moay-ơ, lắp trong",
       "shaft_min_mm": 14,
       "shaft_max_mm": 400,
@@ -660,13 +662,26 @@
       "torque_max_nm": 378000,
       "temp_min_c": -20,
       "temp_max_c": 150,
-      "features": []
+      "features": [
+        "Tải trung bình",
+        "Tự định tâm, tự hãm",
+        "Cố định vị trí moay-ơ theo trục khi siết",
+        "Côn đơn",
+        "Dung sai trục h8, lỗ moay-ơ H8"
+      ],
+      "centering": "Tự định tâm",
+      "axial_hub_shift": false
     },
     "applications": [],
     "sources": [
       {
         "title": "MAV Standard Series catalogue — bảng MAV 1061 (trang 14)",
         "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_14b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "MAV — MAV 1061 (trang sản phẩm của MAV trên DirectIndustry)",
+        "url": "https://www.directindustry.com/prod/mav/product-19133-1170111.html",
         "accessedAt": "2026-11-18"
       },
       {
@@ -682,7 +697,7 @@
     ],
     "notes": [
       "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
-      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+      "Kiểu định tâm theo mô tả trên trang sản phẩm của hãng."
     ],
     "updatedAt": "2026-11-18"
   },
@@ -697,9 +712,11 @@
     "status": "needs-review",
     "specifications": {
       "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
       "series": "MAV Standard Series",
       "brand": "MAV",
       "model": "MAV 1062",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
       "connection_type": "Trục–moay-ơ, lắp trong",
       "shaft_min_mm": 14,
       "shaft_max_mm": 400,
@@ -707,13 +724,24 @@
       "torque_max_nm": 503000,
       "temp_min_c": -20,
       "temp_max_c": 150,
-      "features": []
+      "features": [
+        "Tải trung bình",
+        "Tự định tâm, tự hãm",
+        "Côn đơn",
+        "Dung sai trục h8, lỗ moay-ơ H8"
+      ],
+      "centering": "Tự định tâm"
     },
     "applications": [],
     "sources": [
       {
         "title": "MAV Standard Series catalogue — bảng MAV 1062 (trang 15)",
         "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_15b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "MAV — MAV 1062 (trang sản phẩm của MAV trên DirectIndustry)",
+        "url": "https://www.directindustry.com/prod/mav/product-19133-1170127.html",
         "accessedAt": "2026-11-18"
       },
       {
@@ -729,7 +757,7 @@
     ],
     "notes": [
       "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
-      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+      "Kiểu định tâm theo mô tả trên trang sản phẩm của hãng."
     ],
     "updatedAt": "2026-11-18"
   },
@@ -744,9 +772,11 @@
     "status": "needs-review",
     "specifications": {
       "assembly_family": "locking-assembly",
+      "assembly_type": "internal-non-self-centering",
       "series": "MAV Standard Series",
       "brand": "MAV",
       "model": "MAV 2005",
+      "configuration": "Bộ khóa lắp trong, không tự định tâm",
       "connection_type": "Trục–moay-ơ, lắp trong",
       "shaft_min_mm": 18,
       "shaft_max_mm": 440,
@@ -754,13 +784,26 @@
       "torque_max_nm": 562000,
       "temp_min_c": -20,
       "temp_max_c": 150,
-      "features": []
+      "features": [
+        "Tải trung bình",
+        "Không tự định tâm, không tự hãm (tự nhả)",
+        "Cố định vị trí moay-ơ theo trục khi siết",
+        "Hai vòng đẩy côn kép, chiều dài dọc trục nhỏ",
+        "Dung sai trục h7–h11, lỗ moay-ơ H7–H11"
+      ],
+      "centering": "Cần định tâm trực tiếp giữa trục và moay-ơ",
+      "axial_hub_shift": false
     },
     "applications": [],
     "sources": [
       {
         "title": "MAV Standard Series catalogue — bảng MAV 2005 (trang 16–17)",
         "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_17b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "MAV — MAV 2005 (trang sản phẩm của MAV trên DirectIndustry)",
+        "url": "https://www.directindustry.com/prod/mav/product-19133-1170131.html",
         "accessedAt": "2026-11-18"
       },
       {
@@ -776,7 +819,8 @@
     ],
     "notes": [
       "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
-      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+      "Kiểu định tâm theo mô tả trên trang sản phẩm của hãng.",
+      "Trang sản phẩm DirectIndustry ghi Mt max 190.000 Nm, còn bảng catalogue (d tới 440 mm) ghi 562.000 Nm; giữ giá trị bảng catalogue, cần đối chiếu."
     ],
     "updatedAt": "2026-11-18"
   },
@@ -841,9 +885,11 @@
     "status": "needs-review",
     "specifications": {
       "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
       "series": "MAV Standard Series",
       "brand": "MAV",
       "model": "MAV 4061",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
       "connection_type": "Trục–moay-ơ, lắp trong",
       "shaft_min_mm": 24,
       "shaft_max_mm": 600,
@@ -851,13 +897,24 @@
       "torque_max_nm": 1782000,
       "temp_min_c": -20,
       "temp_max_c": 150,
-      "features": []
+      "features": [
+        "Tải cao",
+        "Tự định tâm, tự hãm",
+        "Hai vòng đẩy với côn đơn",
+        "Dung sai trục h8, lỗ moay-ơ H8"
+      ],
+      "centering": "Tự định tâm"
     },
     "applications": [],
     "sources": [
       {
         "title": "MAV Standard Series catalogue — bảng MAV 4061 (trang 20–21)",
         "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_21b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "MAV — MAV 4061 (trang sản phẩm của MAV trên DirectIndustry)",
+        "url": "https://www.directindustry.com/prod/mav/product-19133-1170145.html",
         "accessedAt": "2026-11-18"
       },
       {
@@ -873,7 +930,7 @@
     ],
     "notes": [
       "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
-      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+      "Kiểu định tâm theo mô tả trên trang sản phẩm của hãng."
     ],
     "updatedAt": "2026-11-18"
   },
@@ -943,9 +1000,11 @@
     "status": "needs-review",
     "specifications": {
       "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
       "series": "MAV Standard Series",
       "brand": "MAV",
       "model": "MAV 5061",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
       "connection_type": "Trục–moay-ơ, lắp trong",
       "shaft_min_mm": 6,
       "shaft_max_mm": 130,
@@ -953,13 +1012,26 @@
       "torque_max_nm": 26200,
       "temp_min_c": -20,
       "temp_max_c": 150,
-      "features": []
+      "features": [
+        "Tải trung bình",
+        "Tự định tâm, tự hãm",
+        "Cố định vị trí moay-ơ theo trục khi siết",
+        "Côn đơn",
+        "Phù hợp moay-ơ thành mỏng"
+      ],
+      "centering": "Tự định tâm",
+      "axial_hub_shift": false
     },
     "applications": [],
     "sources": [
       {
         "title": "MAV Standard Series catalogue — bảng MAV 5061 (trang 24–25)",
         "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_25b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "MAV — MAV 5061 (trang sản phẩm của MAV trên DirectIndustry)",
+        "url": "https://www.directindustry.com/prod/mav/product-19133-1170161.html",
         "accessedAt": "2026-11-18"
       },
       {
@@ -975,7 +1047,7 @@
     ],
     "notes": [
       "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
-      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+      "Kiểu định tâm theo mô tả trên trang sản phẩm của hãng."
     ],
     "updatedAt": "2026-11-18"
   },
@@ -990,9 +1062,11 @@
     "status": "needs-review",
     "specifications": {
       "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
       "series": "MAV Standard Series",
       "brand": "MAV",
       "model": "MAV 6901",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
       "connection_type": "Trục–moay-ơ, lắp trong",
       "shaft_min_mm": 18,
       "shaft_max_mm": 400,
@@ -1000,13 +1074,25 @@
       "torque_max_nm": 647000,
       "temp_min_c": -20,
       "temp_max_c": 150,
-      "features": []
+      "features": [
+        "Tải trung bình",
+        "Tự định tâm, tự hãm",
+        "Côn đơn",
+        "Chiều dài tiếp xúc lớn, áp suất tiếp xúc thấp",
+        "Dung sai trục h8, lỗ moay-ơ H8"
+      ],
+      "centering": "Tự định tâm"
     },
     "applications": [],
     "sources": [
       {
         "title": "MAV Standard Series catalogue — bảng MAV 6901 (trang 26)",
         "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_26b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "MAV — MAV 6901 (trang sản phẩm của MAV trên DirectIndustry)",
+        "url": "https://www.directindustry.com/prod/mav/product-19133-1170173.html",
         "accessedAt": "2026-11-18"
       },
       {
@@ -1022,7 +1108,7 @@
     ],
     "notes": [
       "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
-      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+      "Kiểu định tâm theo mô tả trên trang sản phẩm của hãng."
     ],
     "updatedAt": "2026-11-18"
   },
@@ -1037,9 +1123,11 @@
     "status": "needs-review",
     "specifications": {
       "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
       "series": "MAV Standard Series",
       "brand": "MAV",
       "model": "MAV 6902",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
       "connection_type": "Trục–moay-ơ, lắp trong",
       "shaft_min_mm": 18,
       "shaft_max_mm": 400,
@@ -1047,13 +1135,26 @@
       "torque_max_nm": 398000,
       "temp_min_c": -20,
       "temp_max_c": 150,
-      "features": []
+      "features": [
+        "Tải trung bình",
+        "Tự định tâm, tự hãm",
+        "Cố định vị trí moay-ơ theo trục khi siết",
+        "Côn đơn, có vòng đệm (spacer)",
+        "Chiều dài tiếp xúc lớn, áp suất tiếp xúc thấp"
+      ],
+      "centering": "Tự định tâm",
+      "axial_hub_shift": false
     },
     "applications": [],
     "sources": [
       {
         "title": "MAV Standard Series catalogue — bảng MAV 6902 (trang 27)",
         "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_27b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "MAV — MAV 6902 (trang sản phẩm của MAV trên DirectIndustry)",
+        "url": "https://www.directindustry.com/prod/mav/product-19133-1170177.html",
         "accessedAt": "2026-11-18"
       },
       {
@@ -1069,7 +1170,7 @@
     ],
     "notes": [
       "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
-      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+      "Kiểu định tâm theo mô tả trên trang sản phẩm của hãng."
     ],
     "updatedAt": "2026-11-18"
   },
@@ -1084,9 +1185,11 @@
     "status": "needs-review",
     "specifications": {
       "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
       "series": "MAV Standard Series",
       "brand": "MAV",
       "model": "MAV 6002",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
       "connection_type": "Trục–moay-ơ, lắp trong",
       "shaft_min_mm": 30,
       "shaft_max_mm": 600,
@@ -1094,13 +1197,26 @@
       "torque_max_nm": 1071000,
       "temp_min_c": -20,
       "temp_max_c": 150,
-      "features": []
+      "features": [
+        "Tải cao",
+        "Tự định tâm, tự hãm",
+        "Cố định vị trí moay-ơ theo trục khi siết",
+        "Côn đơn với hai vòng ngoài, phù hợp mô-men uốn lớn",
+        "Dung sai trục h7–h11, lỗ moay-ơ H7–H11"
+      ],
+      "centering": "Tự định tâm",
+      "axial_hub_shift": false
     },
     "applications": [],
     "sources": [
       {
         "title": "MAV Standard Series catalogue — bảng MAV 6002 (trang 28–29)",
         "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_29b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "MAV — MAV 6002 (trang sản phẩm của MAV trên DirectIndustry)",
+        "url": "https://www.directindustry.com/prod/mav/product-19133-1170181.html",
         "accessedAt": "2026-11-18"
       },
       {
@@ -1117,7 +1233,7 @@
     "notes": [
       "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
       "Bảng catalogue tách mô-men theo hai phía (Mt1, Mt2) và tổng Mt; giá trị lưu là Mt tổng. Tên series đọc từ tiêu đề trang bị cắt — cần đối chiếu lại.",
-      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+      "Kiểu định tâm theo mô tả trên trang sản phẩm của hãng."
     ],
     "updatedAt": "2026-11-18"
   },
@@ -1188,9 +1304,11 @@
     "status": "needs-review",
     "specifications": {
       "assembly_family": "locking-assembly",
+      "assembly_type": "internal-self-centering",
       "series": "MAV Standard Series",
       "brand": "MAV",
       "model": "MAV 1261",
+      "configuration": "Bộ khóa lắp trong, tự định tâm",
       "connection_type": "Trục–moay-ơ, lắp trong",
       "shaft_min_mm": 15,
       "shaft_max_mm": 50.8,
@@ -1200,14 +1318,26 @@
       "temp_max_c": 150,
       "features": [
         "Thay thế cho bạc côn keyless dạng đai ốc lục giác; dùng ít vít nhỏ thay vì cờ-lê lớn",
-        "Có kích thước hệ inch"
-      ]
+        "Có kích thước hệ inch",
+        "Tải trung bình",
+        "Tự định tâm, tự hãm",
+        "Cố định vị trí moay-ơ theo trục khi siết",
+        "Côn đơn, vòng mạ kẽm",
+        "Lắp khô: vòng, trục, lỗ moay-ơ không dầu; vít bôi dầu"
+      ],
+      "centering": "Tự định tâm",
+      "axial_hub_shift": false
     },
     "applications": [],
     "sources": [
       {
         "title": "MAV Standard Series catalogue — bảng MAV 1261 (trang 32–33)",
         "url": "https://img.directindustry.com/pdf/repository_di/19133/mav-standard-series-397015_33b.jpg",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "MAV — MAV 1261 (trang sản phẩm của MAV trên DirectIndustry)",
+        "url": "https://www.directindustry.com/prod/mav/product-19133-1170197.html",
         "accessedAt": "2026-11-18"
       },
       {
@@ -1223,7 +1353,7 @@
     ],
     "notes": [
       "Dải đường kính trục và mô-men đọc thủ công từ bảng ảnh catalogue MAV (DirectIndustry); cần đối chiếu catalogue gốc trước khi báo giá.",
-      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+      "Kiểu định tâm theo mô tả trên trang sản phẩm của hãng."
     ],
     "updatedAt": "2026-11-18"
   },
@@ -1460,24 +1590,34 @@
     "status": "needs-review",
     "specifications": {
       "assembly_family": "locking-assembly",
+      "assembly_type": "internal-non-self-centering",
       "series": "RINGFEDER Locking Assemblies",
       "brand": "RINGFEDER",
       "model": "RfN 7012",
+      "configuration": "Bộ khóa lắp trong, không tự định tâm",
       "connection_type": "Trục–moay-ơ, lắp trong",
       "shaft_min_mm": 19,
       "shaft_max_mm": 1000,
       "torque_min_nm": 306,
       "torque_max_nm": 2400000,
       "features": [
-        "Series mảnh nhất cho không gian hẹp, lực và mô-men lớn"
+        "Series mảnh nhất cho không gian hẹp, lực và mô-men lớn",
+        "Vòng đẩy côn kép, côn tự nhả",
+        "Không tự định tâm — moay-ơ thường cần đoạn định tâm trước"
       ],
-      "axial_hub_shift": false
+      "axial_hub_shift": false,
+      "centering": "Cần định tâm trực tiếp giữa trục và moay-ơ"
     },
     "applications": [],
     "sources": [
       {
         "title": "RINGFEDER — Locking Assemblies",
         "url": "https://www.ringfeder.com/products/locking-assemblies/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "RINGFEDER — Locking Assembly RfN 7012",
+        "url": "https://www.ringfeder.com/products/locking-assemblies/rfn-7012/",
         "accessedAt": "2026-11-18"
       },
       {
@@ -1488,7 +1628,7 @@
     ],
     "notes": [
       "Dải d và mô-men lấy từ trang tổng hợp series của RINGFEDER; trang hãng ghi số theo kiểu châu Âu (ví dụ \"1,8 Mio.\" = 1.800.000 Nm). Cần chọn đúng cỡ trong catalogue.",
-      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+      "Kiểu định tâm theo mô tả trên trang sản phẩm của hãng."
     ],
     "updatedAt": "2026-11-18"
   },
@@ -1503,24 +1643,34 @@
     "status": "needs-review",
     "specifications": {
       "assembly_family": "locking-assembly",
+      "assembly_type": "internal-non-self-centering",
       "series": "RINGFEDER Locking Assemblies",
       "brand": "RINGFEDER",
       "model": "RfN 7012.2",
+      "configuration": "Bộ khóa lắp trong, không tự định tâm",
       "connection_type": "Trục–moay-ơ, lắp trong",
       "shaft_min_mm": 130,
       "shaft_max_mm": 800,
       "torque_min_nm": 12074,
       "torque_max_nm": 1600000,
       "features": [
-        "Cùng kích thước RfN 7012, tối ưu cho tải uốn lớn"
+        "Cùng kích thước RfN 7012, tối ưu cho tải uốn lớn",
+        "Vòng đẩy côn kép, côn tự nhả",
+        "Không tự định tâm — moay-ơ thường cần đoạn định tâm trước"
       ],
-      "axial_hub_shift": false
+      "axial_hub_shift": false,
+      "centering": "Cần định tâm trực tiếp giữa trục và moay-ơ"
     },
     "applications": [],
     "sources": [
       {
         "title": "RINGFEDER — Locking Assemblies",
         "url": "https://www.ringfeder.com/products/locking-assemblies/",
+        "accessedAt": "2026-11-18"
+      },
+      {
+        "title": "RINGFEDER — Locking Assembly RfN 7012.2",
+        "url": "https://www.ringfeder.com/products/locking-assemblies/rfn-7012.2/",
         "accessedAt": "2026-11-18"
       },
       {
@@ -1531,7 +1681,7 @@
     ],
     "notes": [
       "Dải d và mô-men lấy từ trang tổng hợp series của RINGFEDER; trang hãng ghi số theo kiểu châu Âu (ví dụ \"1,8 Mio.\" = 1.800.000 Nm). Cần chọn đúng cỡ trong catalogue.",
-      "Nguồn chưa nêu rõ kiểu định tâm; chưa gán kiểu khóa."
+      "Kiểu định tâm theo mô tả trên trang sản phẩm của hãng."
     ],
     "updatedAt": "2026-11-18"
   },
