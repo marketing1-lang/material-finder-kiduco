@@ -14,6 +14,7 @@ const { APP, SINGLE_HTML } = require('../lib/workspace-paths.js');
 
 const BLOCK_RE = /<(script|style)\b([^>]*data-inline-source="([^"?]+)(?:\?[^"]*)?"[^>]*)>([\s\S]*?)<\/\1>/gi;
 const MIME = { '.png': 'image/png', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg' };
+const STANDALONE_ONLY_SCRIPTS = new Set(['standalone-runtime.js', 'data-downloads.js']);
 
 // Ảnh nội bộ của gioăng xoắn và dây tết chèn (ảnh cắt từ PDF hãng) được nhúng base64 để file HTML tự chạy.
 const INLINE_IMAGE_FILES = { 'spiral-wound-data.js': 'spiral-wound', 'gland-packing-data.js': 'gland-packing', 'bearing-isolator-data.js': 'bearing-isolator', 'seal-data.js': 'seal' };
@@ -36,8 +37,41 @@ function bodyFor(file, appDir) {
   return body;
 }
 
-function syncStandalone(html, appDir = APP) {
-  return html.replace(BLOCK_RE, (_tag, kind, attrs, file) => `<${kind}${attrs}>\n${bodyFor(file, appDir)}\n</${kind}>`);
+function syncTemplateMarkup(html, template) {
+  const bodyContentStart = value => {
+    const body = value.search(/<body\b/i);
+    return body < 0 ? -1 : value.indexOf('>', body) + 1;
+  };
+  const templateStart = bodyContentStart(template);
+  const htmlStart = bodyContentStart(html);
+  const templateScripts = template.indexOf('<script src="standalone-runtime.js"', templateStart);
+  const htmlScripts = html.indexOf('<script data-standalone-runtime', htmlStart);
+  if ([templateStart, htmlStart, templateScripts, htmlScripts].some(index => index < 0)) throw new Error('Cannot locate standalone body markers');
+  return html.slice(0, htmlStart) + template.slice(templateStart, templateScripts) + html.slice(htmlScripts);
+}
+
+function ensureTemplateScripts(html, template, appDir) {
+  const sources = [...template.matchAll(/<script\b[^>]*\bsrc="([^"]+)"[^>]*><\/script>/gi)].map(match => match[1]);
+  for (const source of sources) {
+    const [file] = source.split('?');
+    if (STANDALONE_ONLY_SCRIPTS.has(file)) continue;
+    const escaped = file.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    if (new RegExp(`data-inline-source="${escaped}(?:\\?[^\"]*)?"`, 'i').test(html)) continue;
+    const appBlock = /<script\b[^>]*data-inline-source="app\.js(?:\?[^\"]*)?"[^>]*>/i.exec(html);
+    if (!appBlock) throw new Error(`Cannot insert inline source ${file}: app.js block not found`);
+    const block = `<script data-inline-source="${source}">\n${bodyFor(file, appDir)}\n</script>\n`;
+    html = html.slice(0, appBlock.index) + block + html.slice(appBlock.index);
+  }
+  return html;
+}
+
+function syncStandalone(html, appDir = APP, template = null) {
+  let result = html;
+  if (template) {
+    result = syncTemplateMarkup(result, template);
+    result = ensureTemplateScripts(result, template, appDir);
+  }
+  return result.replace(BLOCK_RE, (_tag, kind, attrs, file) => `<${kind}${attrs}>\n${bodyFor(file, appDir)}\n</${kind}>`);
 }
 
 function staleBlocks(html, appDir = APP) {
@@ -52,9 +86,10 @@ function staleBlocks(html, appDir = APP) {
 if (require.main === module) {
   const before = fs.readFileSync(SINGLE_HTML, 'utf8');
   const stale = staleBlocks(before);
-  const after = syncStandalone(before);
+  const template = fs.readFileSync(path.join(APP, 'index.template'), 'utf8');
+  const after = syncStandalone(before, APP, template);
   fs.writeFileSync(SINGLE_HTML, after, 'utf8');
   console.log(`Updated ${stale.length} inline block(s): ${stale.join(', ') || '(none)'}; ${Buffer.byteLength(after)} bytes`);
 }
 
-module.exports = { syncStandalone, staleBlocks };
+module.exports = { syncStandalone, staleBlocks, syncTemplateMarkup, ensureTemplateScripts };
