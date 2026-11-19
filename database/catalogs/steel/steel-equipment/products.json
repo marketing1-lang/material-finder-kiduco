@@ -13,13 +13,17 @@
       "evaluation_units": ["SH-D", "3SH-D"],
       "response_time_s": { "min": 0.1, "max": 2.5 },
       "signal_standard_deviation_mm": "< ±0.5",
-      "analog_output_ma": "4–20",
-      "communication": ["Profibus DP", "EtherNet/IP"],
-      "evaluation_unit_protection": "IP65"
+      "evaluation_unit_sh_d": {
+        "analog_output_ma": "4–20",
+        "communication": ["Profibus DP", "EtherNet/IP"],
+        "protection": "IP65"
+      }
     },
     "applications": ["Máy đúc liên tục slab", "Máy đúc liên tục thin slab", "Máy đúc bloom", "Máy đúc beam blank"],
     "sources": [
-      { "title": "VUHŽ Mold Level Measuring System", "url": "https://vuhz.cz/images/prospekty/mold_level.pdf", "page": 11, "revision": "11/2023", "accessedAt": "2026-11-19" }
+      { "title": "VUHŽ Mold Level Measuring System — Measurement Performance", "url": "https://vuhz.cz/images/prospekty/mold_level.pdf", "page": 2, "revision": "11/2023", "accessedAt": "2026-11-19" },
+      { "title": "VUHŽ Mold Level Measuring System — System Variants", "url": "https://vuhz.cz/images/prospekty/mold_level.pdf", "page": 3, "revision": "11/2023", "accessedAt": "2026-11-19" },
+      { "title": "VUHŽ Mold Level Measuring System — Evaluation Unit SH-D", "url": "https://vuhz.cz/images/prospekty/mold_level.pdf", "page": 11, "revision": "11/2023", "accessedAt": "2026-11-19" }
     ],
     "notes": ["Chỉ nhập các thông số ánh xạ rõ trong brochure; không tái dựng các dòng bảng có thứ tự trích xuất mơ hồ."],
     "updatedAt": "2026-11-19"
@@ -33,13 +37,21 @@
     "model": "Stopper Rod Drive",
     "description": "Cơ cấu truyền động vận hành stopper mechanism trên máy đúc liên tục.",
     "status": "needs-review",
-    "specifications": { "product_level": "engineered-system" },
+    "specifications": {
+      "product_level": "engineered-system",
+      "variants": [
+        { "type": "VUN4-0750/10", "continuous_force_n": 3756, "peak_force_n": 10000 },
+        { "type": "VUN4-0750/5", "continuous_force_n": 7512, "peak_force_n": 10000 },
+        { "type": "VUN4-0960/5", "continuous_force_n": 9483, "peak_force_n": 13400 },
+        { "type": "VUN4-1130/5", "continuous_force_n": 10837, "peak_force_n": 32740 }
+      ]
+    },
     "applications": ["Máy đúc liên tục"],
     "sources": [
-      { "title": "VUHŽ Stopper Rod Drive", "url": "https://vuhz.cz/images/prospekty/stopper.pdf", "accessedAt": "2026-11-19" },
+      { "title": "VUHŽ Stopper Rod Drive", "url": "https://vuhz.cz/images/prospekty/stopper.pdf", "page": 3, "accessedAt": "2026-11-19" },
       { "title": "VUHŽ Equipment for Continuous Casting and Metallurgy", "url": "https://vuhz.cz/images/prospekty/equipment.pdf", "page": 2, "revision": "11/2023", "accessedAt": "2026-11-19" }
     ],
-    "notes": ["Cấu hình được thiết kế theo máy đúc; nguồn công khai không nêu model hoặc dải tải chuẩn."],
+    "notes": ["Bốn kiểu VUN4 và lực liên tục/lực đỉnh được giữ theo từng kiểu trong bảng trang 3; cấu hình lắp đặt vẫn phụ thuộc máy đúc."],
     "updatedAt": "2026-11-19"
   },
   {
@@ -114,12 +126,17 @@
     "model": "Gas Regulation and Control",
     "description": "Hệ thống điều chỉnh và kiểm soát khí cho nhà máy thép và xưởng đúc.",
     "status": "needs-review",
-    "specifications": { "product_level": "engineered-system" },
+    "specifications": {
+      "product_level": "engineered-system",
+      "protection_gas": "argon",
+      "control_architecture": "Siemens PLC"
+    },
     "applications": ["Nhà máy thép", "Xưởng đúc kim loại đen", "Xưởng đúc kim loại màu"],
     "sources": [
-      { "title": "VUHŽ Equipment for Continuous Casting and Metallurgy", "url": "https://vuhz.cz/images/prospekty/equipment.pdf", "page": 2, "revision": "11/2023", "accessedAt": "2026-11-19" }
+      { "title": "VUHŽ Equipment for Continuous Casting and Metallurgy", "url": "https://vuhz.cz/images/prospekty/equipment.pdf", "page": 2, "revision": "11/2023", "accessedAt": "2026-11-19" },
+      { "title": "VUHŽ Gas Regulation Systems", "url": "https://www.vuhz.cz/en/single-purpose-machines/sortiment/steelworks/gas-regulation-systems", "accessedAt": "2026-11-19" }
     ],
-    "notes": ["Nguồn công khai không nêu loại khí, áp suất, lưu lượng hoặc kiến trúc điều khiển cụ thể."],
+    "notes": ["Trang hãng xác nhận bảo vệ dòng thép bằng argon và các chức năng điều tiết, chẩn đoán, truyền thông do PLC Siemens thực hiện; không công bố giới hạn áp suất hoặc lưu lượng chuẩn."],
     "updatedAt": "2026-11-19"
   },
   {

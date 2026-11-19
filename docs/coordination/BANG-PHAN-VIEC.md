@@ -49,7 +49,8 @@ Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việ
 - Thêm hãng `vuhz` và **10 bản ghi** `needs-review` vào `steel/steel-equipment`: đo mức thép lỏng trong khuôn, truyền động stopper rod, máy cấp dây/lõi dây, trạm MAWIS, kiểm tra purging plug, điều tiết khí, băng con lăn, sàn nguội, thép hình cán đặc biệt và trục cán giảm/cỡ đúc ly tâm. Category chuyển `pending` → `partial`.
 - Nguồn kỹ thuật dùng trang/brochure chính hãng `vuhz.cz`; KIDUCO chỉ làm nguồn cho bối cảnh đại diện VUHŽ tại Việt Nam, không làm nguồn thông số.
 - Giữ song song hai xung đột nguồn để review sau: máy cấp dây **1–2 strand** trên web hiện hành so với **1–6 strand** trong brochure 11/2023; khối lượng phôi cán tối đa **250 kg** trên web hiện hành so với **350 kg** trong brochure 11/2023. Không tự chọn một giá trị thay cho nguồn.
-- Không sửa app, runtime hay `Material-Finder.html`. Sau thay đổi: validator **907 sản phẩm / 36 hãng**; `database-foundation` **10/10**; toàn bộ `tools/tests` **76/76**.
+- Review độc lập đã hiệu chỉnh ba điểm theo nguồn hãng: giữ lực liên tục/lực đỉnh theo từng kiểu VUN4 của stopper drive; giới hạn thông số 4–20 mA, Profibus DP/EtherNet/IP và IP65 vào riêng bộ SH-D; bổ sung argon và PLC Siemens cho hệ điều tiết khí. Test nguồn chỉ chấp nhận đúng `vuhz.cz` hoặc subdomain của hãng.
+- Không sửa app, runtime hay `Material-Finder.html`. Sau review: validator **907 sản phẩm / 36 hãng**; `database-foundation` **10/10**; toàn bộ `tools/tests` **78/78**.
 
 ### 2026-11-19 · Claude (cân cột bảng kích thước trong hộp chi tiết)
 - Luật chung `.ps-body th { width: 36% }` (dành cho bảng 2 cột tên–giá trị) làm bảng nhiều cột bị lệch: cột đầu phình, cột số bị ép xuống dòng. Thêm luật riêng cho `.cable-config-table` và `.oxygen-config-table`: tiêu đề co theo nội dung, ô số không xuống dòng, bảng bọc trong `.wide-table-wrap` để cuộn ngang khi màn hình hẹp. Không đổi luật chung.
