@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "brandId": "evertz-hydrotechnik",
+  "brandLabel": "Evertz Hydrotechnik",
+  "categoryId": "steel-hydraulics-metallurgy",
+  "scope": "Water-hydraulic descaling and roll-cooling equipment for metallurgical rolling mills",
+  "status": "promoted-partial",
+  "accessedAt": "2026-11-19",
+  "officialHomeUrl": "https://www.evertz-hydro.com/en/",
+  "officialBrochureUrl": "https://www.evertz-hydro.com/fileadmin/evertz/PDFs/2020_EVERTZ_Produktbroschuere-HUETTENINDUSTRIE_WEB_2.0-en.pdf",
+  "officialDescalingUrl": "https://www.evertz-hydro.com/en/products-applications/descaling/descaling-systems/",
+  "officialRollCoolingUrl": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/roll-cooling-systems/",
+  "kiducoRepresentativeUrl": "https://www.kiduco.com.vn/kien-dung-kiduco-dai-dien-thuong-hieu-evertz-hydrotechnik",
+  "kiducoStockUrl": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/",
+  "decision": "Promote 17 named technologies and systems from Evertz Hydrotechnik official sources plus 10 exact part numbers published by KIDUCO. Keep all records needs-review; KIDUCO part-number values require an Evertz datasheet or manufacturer confirmation before selection.",
+  "excluded": [
+    "Evertz Group grinding, scarfing, mould and lifting products",
+    "Evertz Hydrotechnik show-fountain technology",
+    "Evertz Hydrotechnik driving-technology systems"
+  ],
+  "officialProducts": [
+    {
+      "model": "HP²duraseal",
+      "name": "Descaling valve technology",
+      "url": "https://www.evertz-hydro.com/en/products-applications/descaling/technology/"
+    },
+    {
+      "model": "HP²compact",
+      "name": "Compact descaling valve system",
+      "url": "https://www.evertz-hydro.com/en/products-applications/descaling/technology/"
+    },
+    {
+      "model": "HP²scaledown",
+      "name": "Energy-saving descaling technology",
+      "url": "https://www.evertz-hydro.com/en/products-applications/descaling/technology/"
+    },
+    {
+      "model": "EHT Min-Flow",
+      "name": "Minimum-flow pump-protection valve",
+      "url": "https://www.evertz-hydro.com/en/products-applications/descaling/technology/"
+    },
+    {
+      "model": "ESD Evertz Selective Descaling",
+      "name": "Selective descaling system",
+      "url": "https://www.evertz-hydro.com/en/products-applications/descaling/technology/"
+    },
+    {
+      "model": "System 01",
+      "name": "Descaling system with accumulator and HP centrifugal pumps",
+      "url": "https://www.evertz-hydro.com/en/products-applications/descaling/systems/"
+    },
+    {
+      "model": "System 02",
+      "name": "Direct descaling system with HP plunger pumps",
+      "url": "https://www.evertz-hydro.com/en/products-applications/descaling/systems/"
+    },
+    {
+      "model": "EHSd",
+      "name": "Electro-hydraulic directly controlled roll-cooling system",
+      "url": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/roll-cooling-systems/"
+    },
+    {
+      "model": "EPSd",
+      "name": "Electro-pneumatic directly controlled roll-cooling system",
+      "url": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/roll-cooling-systems/"
+    },
+    {
+      "model": "EPSr",
+      "name": "Electro-pneumatic remotely controlled roll-cooling system",
+      "url": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/roll-cooling-systems/"
+    },
+    {
+      "model": "Coolectro®",
+      "name": "Electrical spray-valve system",
+      "url": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/systems/"
+    },
+    {
+      "model": "Coolectro®PRO",
+      "name": "Electrical spray-valve system for contaminated media",
+      "url": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/systems/"
+    },
+    {
+      "model": "Phragmspray®",
+      "name": "Pneumatic diaphragm spray-valve system",
+      "url": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/systems/"
+    },
+    {
+      "model": "Phragmspray®PRO",
+      "name": "Directly controlled pneumatic diaphragm spray-valve system",
+      "url": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/systems/"
+    },
+    {
+      "model": "Pistonspray®",
+      "name": "Pneumatic piston spray-valve system",
+      "url": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/systems/"
+    },
+    {
+      "model": "Pistonspray®PRO",
+      "name": "Directly controlled pneumatic piston spray-valve system",
+      "url": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/systems/"
+    },
+    {
+      "model": "i-Jet®",
+      "name": "Flat spray nozzle",
+      "url": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/systems/"
+    }
+  ],
+  "kiducoPartNumbers": [
+    {
+      "model": "HE003255",
+      "name": "Piston for hydraulic valve DN16 2:1",
+      "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/"
+    },
+    {
+      "model": "HE010554",
+      "name": "Pressure nozzle",
+      "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/"
+    },
+    {
+      "model": "HE011628",
+      "name": "Nozzle head 37° DN16 2:1 G1/2",
+      "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/"
+    },
+    {
+      "model": "HE011629",
+      "name": "Nozzle head 41° DN16 2:1 G1/2",
+      "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/"
+    },
+    {
+      "model": "HE011654",
+      "name": "Nozzle head 24° DN16 2:1 G1/2",
+      "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/"
+    },
+    {
+      "model": "HE011655",
+      "name": "Nozzle head 37° DN16 2:1 G1/2",
+      "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/"
+    },
+    {
+      "model": "HE011656",
+      "name": "Nozzle head 41° DN16 2:1 G1/2",
+      "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/"
+    },
+    {
+      "model": "HE011657",
+      "name": "Nozzle head 27° DN16 2:1 G1/2",
+      "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/"
+    },
+    {
+      "model": "HV000025",
+      "name": "Seal and ring kit for hydraulic valve DN63 x PN400",
+      "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/"
+    },
+    {
+      "model": "SD008840",
+      "name": "Flat spray nozzle 30°, 79 L/min at 5 bar",
+      "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/"
+    }
+  ]
+}

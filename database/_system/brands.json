@@ -138,5 +138,10 @@
     "id": "beda",
     "label": "BEDA Oxygentechnik",
     "status": "known"
+  },
+  {
+    "id": "evertz-hydrotechnik",
+    "label": "Evertz Hydrotechnik",
+    "status": "known"
   }
 ]
