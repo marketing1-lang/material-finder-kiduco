@@ -11,7 +11,7 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 | Việc | Ai làm | Trạng thái | File / thư mục sẽ sửa | Ghi chú |
 |---|---|---|---|---|
-| Bổ sung dữ liệu Evertz Hydrotechnik cho ngành thép | Codex | đang làm | `docs/superpowers/specs/2026-11-19-evertz-hydrotechnik-data-design.md`, `docs/superpowers/plans/2026-11-19-evertz-hydrotechnik-data.md`, `database/_system/brands.json`, `database/_incoming/steel-hydraulics-metallurgy/`, `database/catalogs/steel/steel-hydraulics-metallurgy/`, `tools/tests/evertz-hydrotechnik-data.test.js`, `tools/tests/database-foundation.test.js` | Chỉ database, chưa đưa lên app; phạm vi: 17 dòng/hệ thống chính hãng và 10 mã phụ tùng KIDUCO công bố |
+| Bổ sung dữ liệu Evertz Hydrotechnik cho ngành thép | Codex | xong | `docs/superpowers/specs/2026-11-19-evertz-hydrotechnik-data-design.md`, `docs/superpowers/plans/2026-11-19-evertz-hydrotechnik-data.md`, `database/_system/brands.json`, `database/_incoming/steel-hydraulics-metallurgy/`, `database/catalogs/steel/steel-hydraulics-metallurgy/`, `tools/tests/evertz-hydrotechnik-data.test.js`, `tools/tests/database-foundation.test.js` | 27 bản ghi `needs-review`: 17 dòng/hệ thống chính hãng + 10 part number KIDUCO; chỉ database, chưa đưa lên app; commit dữ liệu `1525a05` |
 | Bổ sung dữ liệu thiết bị đốt oxy BEDA cho ngành thép | Codex | xong | `docs/superpowers/specs/2026-11-19-beda-oxygen-burning-data-design.md`, `docs/superpowers/plans/2026-11-19-beda-oxygen-burning-data.md`, `database/_system/brands.json`, `database/_incoming/oxygen-burning-equipment/`, `database/catalogs/steel/oxygen-burning-equipment/`, `tools/tests/beda-oxygen-burning-data.test.js`, `tools/tests/database-foundation.test.js` | 21 sản phẩm/dòng oxygen burning lance equipment có nguồn chính hãng BEDA; chỉ database, chưa đưa lên app; commit `3b27b0f` |
 | Xuất PDF theo mẫu văn bản KIDUCO (tài liệu kỹ thuật + bảng so sánh), mọi dòng | Claude | xong | `app/compare-pdf.js`, `app/assets/brand/` (mới), `tools/test-compare-pdf-ui.js`, `tools/build/build-standalone-html.js` (1 dòng `INLINE_IMAGE_FILES`), `Material-Finder.html` | Chủ dự án duyệt mẫu (12 vòng chỉnh); không sửa `app.js`/`index.template`/`styles.css` |
 | Đưa dòng khóa trục côn lên app và `Material-Finder.html` | Codex | tạm dừng | `docs/superpowers/specs/2026-11-18-locking-assembly-app-design.md`, `docs/superpowers/plans/2026-11-18-locking-assembly-app.md`, `tools/build-locking-assembly-data.js` (mới), `app/locking-assembly-data.js` (sinh từ database), `app/locking-assembly-finder.js` (mới), `app/app.js`, `app/index.template`, `app/styles.css`, `tools/build/build-standalone-html.js`, `tools/test-locking-assembly-*.js`, `tools/test-compare-uniform-ui.js`, `Material-Finder.html` | Chủ dự án dừng phần Codex vì Claude đã hoàn thiện; bốn file sửa dở của Codex giữ ngoài commit mới |
@@ -35,6 +35,12 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-19 · Codex (dữ liệu Evertz Hydrotechnik cho ngành thép)
+- Thêm hãng `evertz-hydrotechnik` và **27 bản ghi** `needs-review` vào category `steel-hydraulics-metallurgy`: 17 công nghệ/hệ thống chính hãng cho tẩy gỉ cao áp và làm mát trục cán, cùng 10 part number Evertz được KIDUCO công bố.
+- Inventory nghiên cứu nằm tại `database/_incoming/steel-hydraulics-metallurgy/evertz-hydrotechnik-research.json`; dữ liệu hãng và dữ liệu part number KIDUCO được tách thành hai lớp. Các giá trị của 10 part number chưa được xem là datasheet hãng và phải xác nhận với Evertz trước khi chọn hàng.
+- Category metadata chuyển `pending` → `partial`; chưa sửa runtime, app hoặc `Material-Finder.html`. Không đưa các mảng mài/scarfing/khuôn/nam châm của Evertz Group, đài phun hoặc driving technology vào lô này.
+- Kiểm tra bàn giao: validator đạt **799 sản phẩm / 29 hãng**; `database-foundation` **10/10**; toàn bộ `tools/tests` **60/60**.
 
 ### 2026-11-19 · Codex (dữ liệu thiết bị đốt oxy BEDA)
 - Thêm hãng `beda` (`BEDA Oxygentechnik`) và **21 bản ghi** `needs-review` vào category `oxygen-burning-equipment`: đầu giữ ống thổi, cuộn ống, thiết bị chống cháy ngược/xỉ hồi, ống nối dài an toàn, van tại ống thổi, ống mềm oxy, bộ điều áp, van khóa đường cấp, adapter và packed lances.
