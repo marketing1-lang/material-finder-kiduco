@@ -1645,6 +1645,19 @@ dialog::backdrop {
   color: var(--text-secondary);
   width: 36%;
 }
+/* Bảng nhiều cột (kích thước theo mã, cấu hình): cột co theo nội dung, số không xuống dòng, cuộn ngang khi hẹp */
+.profile-section-card .ps-body .wide-table-wrap {
+  overflow-x: auto;
+}
+.profile-section-card .ps-body .cable-config-table th,
+.profile-section-card .ps-body .oxygen-config-table th {
+  width: auto;
+  vertical-align: bottom;
+}
+.profile-section-card .ps-body .cable-config-table td,
+.profile-section-card .ps-body .oxygen-config-table td {
+  white-space: nowrap;
+}
 .profile-section-card .ps-gap {
   color: var(--g-yellow-text);
   font-weight: 600;

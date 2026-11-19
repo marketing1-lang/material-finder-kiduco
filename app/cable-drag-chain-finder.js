@@ -176,9 +176,9 @@ function create({data,filters,results,announce}){
   function configTable(p){
     const rows=configRows(p);if(!rows.length)return '';
     const keys=[...new Set(rows.flatMap(row=>Object.keys(row)))];
-    return `<table class="cable-config-table"><thead><tr>${keys.map(key=>`<th>${esc(CONFIG_LABELS[key]||key)}</th>`).join('')}</tr></thead><tbody>${rows.map(row=>`<tr>${keys.map(key=>`<td>${esc(row[key]||'—')}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+    return `<div class="wide-table-wrap"><table class="cable-config-table"><thead><tr>${keys.map(key=>`<th>${esc(CONFIG_LABELS[key]||key)}</th>`).join('')}</tr></thead><tbody>${rows.map(row=>`<tr>${keys.map(key=>`<td>${esc(row[key]||'—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
   }
-  const radiusTable=p=>p.radius_table.length?`<table class="cable-config-table"><thead><tr><th>Bán kính uốn R (mm)</th>${p.radius_table.map(r=>`<td>${esc(format(r.bending_radius_mm))}</td>`).join('')}</tr></thead><tbody><tr><th>H (mm)</th>${p.radius_table.map(r=>`<td>${esc(finite(r.h_mm)?format(r.h_mm):'—')}</td>`).join('')}</tr></tbody></table>`:'';
+  const radiusTable=p=>p.radius_table.length?`<div class="wide-table-wrap"><table class="cable-config-table"><thead><tr><th>Bán kính uốn R (mm)</th>${p.radius_table.map(r=>`<td>${esc(format(r.bending_radius_mm))}</td>`).join('')}</tr></thead><tbody><tr><th>H (mm)</th>${p.radius_table.map(r=>`<td>${esc(finite(r.h_mm)?format(r.h_mm):'—')}</td>`).join('')}</tr></tbody></table></div>`:'';
   const configLines=p=>configRows(p).map(row=>Object.entries(row).filter(([,v])=>v).map(([k,v])=>`${CONFIG_LABELS[k]||k}: ${v}`).join('; '));
   function renderDetail(p){
     const sources=p.sources.filter(s=>/^https?:\/\//.test(s.url||''));

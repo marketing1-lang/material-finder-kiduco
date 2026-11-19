@@ -11,6 +11,7 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 | Việc | Ai làm | Trạng thái | File / thư mục sẽ sửa | Ghi chú |
 |---|---|---|---|---|
+| Cân lại cột bảng kích thước/cấu hình trong hộp chi tiết (cáp xích, thiết bị oxy) | Claude | xong | `app/styles.css` (luật riêng cho `.cable-config-table`, `.oxygen-config-table`, `.wide-table-wrap`), `app/cable-drag-chain-finder.js`, `app/oxygen-burning-finder.js`, `Material-Finder.html` | Chủ dự án báo "phân bố kích cỡ chưa hợp lý" |
 | Bổ sung dữ liệu thiết bị ngành thép VUHŽ | Codex | đang làm | `docs/superpowers/specs/2026-11-19-vuhz-steel-equipment-data-design.md`, `docs/superpowers/plans/2026-11-19-vuhz-steel-equipment-data.md`, `database/_system/brands.json`, `database/_incoming/steel-equipment/`, `database/catalogs/steel/steel-equipment/`, `tools/tests/vuhz-steel-equipment-data.test.js`, `tools/tests/database-foundation.test.js` | Chỉ database, chưa đưa lên app; không đụng phần ảnh cáp xích Claude vừa hoàn tất |
 | Bổ sung ảnh cho dòng cáp xích công nghiệp | Claude | xong | `app/assets/cable-drag-chain/` (mới), `database/catalogs/industrial/cable-drag-chain/products.json` (chỉ thêm `images`), `app/cable-drag-chain-data.js` (sinh lại), `tools/build/build-standalone-html.js` (1 dòng `INLINE_IMAGE_FILES`), `tools/test-cable-drag-chain-*.js`, `tools/tests/cable-drag-chain-data.test.js`, `Material-Finder.html` | Chủ dự án yêu cầu "Bổ sung ảnh" |
 | Bổ sung dữ liệu khớp nối trục Cardan | Codex | xong | `docs/superpowers/specs/2026-11-19-cardan-shaft-data-design.md`, `docs/superpowers/plans/2026-11-19-cardan-shaft-data.md`, `database/_system/brands.json`, `database/_incoming/cardan-shaft/`, `database/catalogs/industrial/cardan-shaft/`, `tools/tests/cardan-shaft-data.test.js`, `tools/tests/database-foundation.test.js` | 17 dòng sản phẩm, 4 hãng; chỉ database, chưa đưa lên app; commit dữ liệu `fbd1eeb` |
@@ -42,6 +43,10 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-19 · Claude (cân cột bảng kích thước trong hộp chi tiết)
+- Luật chung `.ps-body th { width: 36% }` (dành cho bảng 2 cột tên–giá trị) làm bảng nhiều cột bị lệch: cột đầu phình, cột số bị ép xuống dòng. Thêm luật riêng cho `.cable-config-table` và `.oxygen-config-table`: tiêu đề co theo nội dung, ô số không xuống dòng, bảng bọc trong `.wide-table-wrap` để cuộn ngang khi màn hình hẹp. Không đổi luật chung.
+- Kiểm tra: `test-cable-drag-chain-ui`, `test-oxygen-burning-ui`, `test-compare-pdf-ui` đạt. `tools/tests` có 8 test VUHŽ đang đỏ do Codex vừa khóa contract (`8784d91`) trước khi nhập dữ liệu — không liên quan việc này.
 
 ### 2026-11-19 · Claude (ảnh dòng cáp xích công nghiệp)
 - 79/81 mã có ảnh (webp ≤600 px, `app/assets/cable-drag-chain/`, ~1,2 MB, nhúng vào HTML qua `INLINE_IMAGE_FILES`): 76 CKS lấy từ trang biến thể cks.com.tr; Kasin X678, xích cào, xích Caterpillar lấy từ trang sản phẩm KIDUCO (chọn ảnh không có băng rôn quảng cáo).

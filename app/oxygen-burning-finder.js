@@ -148,7 +148,7 @@ function create({data,filters,results,announce}){
   function configTable(rows){
     if(!rows.length)return '';
     const keys=[...new Set(rows.flatMap(row=>Object.keys(row)))];
-    return `<table class="oxygen-config-table"><thead><tr>${keys.map(key=>`<th>${esc(CONFIG_LABELS[key]||key)}</th>`).join('')}</tr></thead><tbody>${rows.map(row=>`<tr>${keys.map(key=>`<td>${esc(specValue(key,row[key])||'—')}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+    return `<div class="wide-table-wrap"><table class="oxygen-config-table"><thead><tr>${keys.map(key=>`<th>${esc(CONFIG_LABELS[key]||key)}</th>`).join('')}</tr></thead><tbody>${rows.map(row=>`<tr>${keys.map(key=>`<td>${esc(specValue(key,row[key])||'—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
   }
   const configLines=p=>p.configurations.map(row=>Object.entries(row).map(([key,value])=>`${CONFIG_LABELS[key]||key}: ${specValue(key,value)}`).join('; '));
   function renderDetail(p){
