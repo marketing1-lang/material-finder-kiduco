@@ -197,7 +197,7 @@
    */
   const LAYOUT = {
     portrait: { size: 'A4 portrait', side: 20, top: 19, header: [210.2, 12.42], footer: [212.4, 25.3], footerShift: -2.3, mark: [129.7, 213.5] },
-    landscape: { size: 'A4 landscape', side: 18, top: 19, header: [296.8, 12.73], footer: null, footerShift: 0, mark: [81.0, 133.4] }
+    landscape: { size: 'A4 landscape', side: 18, top: 19, header: [296.8, 12.73], footer: null, footerShift: 0, bottom: 8, mark: [81.0, 133.4] }
   };
   // Ảnh trong ô lề trang hiển thị theo kích thước gốc của ảnh → bọc PNG trong SVG có kích thước bằng mm để in đúng cỡ, sắc nét.
   const sized = (png, [w, h]) => 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(
@@ -212,7 +212,7 @@
     // (ngày, tiêu đề, đường dẫn file:///…, số trang) kể cả khi người dùng bật "Đầu trang và chân trang" trong hộp thoại in.
     const header = set ? `@top-center { content: url("${sized(set.header, L.header)}"); vertical-align: top; line-height: 0; font-size: 0; text-align: left; text-indent: -${L.side}mm; }` : '@top-center { content: ""; }';
     const footer = withFooter ? `@bottom-left { content: url("${sized(set.footer, L.footer)}"); vertical-align: bottom; line-height: 0; font-size: 0; text-align: left; text-indent: ${-L.side + L.footerShift}mm; }` : '@bottom-left { content: ""; }';
-    return `@page { size: ${L.size}; margin: ${L.top}mm ${L.side}mm ${withFooter ? L.footer[1] + 6 : 14}mm ${L.side}mm;
+    return `@page { size: ${L.size}; margin: ${L.top}mm ${L.side}mm ${withFooter ? L.footer[1] + 6 : (L.bottom || 14)}mm ${L.side}mm;
       ${header}
       ${footer}
       @top-left { content: ""; } @top-right { content: ""; } @bottom-center { content: ""; } @bottom-right { content: ""; } }
@@ -233,7 +233,7 @@
     const withFooter = Boolean(set && set.footer && L.footer);
     const paper = orientation === 'portrait' ? [210, 297] : [297, 210];
     const width = paper[0] - 2 * L.side;
-    const height = paper[1] - L.top - (withFooter ? L.footer[1] + 6 : 14);
+    const height = paper[1] - L.top - (withFooter ? L.footer[1] + 6 : (L.bottom || 14));
     return `(function () {
   var W = ${width}, H = ${height}, PAPER = ${paper[1]}, PX = 96 / 25.4, done = false;
   var each = function (list, fn) { Array.prototype.forEach.call(list, fn); };
