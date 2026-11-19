@@ -111,6 +111,7 @@ async function run() {
           cmpHead: [...body.querySelectorAll('table.kp-cmp thead th')].slice(1).map(th => th.textContent.trim()),
           cmpRows: body.querySelectorAll('table.kp-cmp tbody tr:not(.kp-group)').length,
           disclaimer: /tổng hợp từ catalogue/i.test(body.querySelector('.kp-disclaimer')?.textContent || ''),
+          paginate: /function paginate\\(\\)/.test(doc.html) && /PAPER \\/ 3/.test(doc.html),
           endBlock: !!body.querySelector('.kp-end > .kp-disclaimer') && (!body.querySelector('.kp-refs') || !!body.querySelector('.kp-end > .kp-refs')) && /\\.kp-end\\s*\\{[^}]*break-inside:\\s*avoid/.test(style.replace(/\\.kp-refs,\\s*/, ''))
         };
       };
@@ -173,6 +174,7 @@ async function run() {
     assert.ok(d.sections.length >= x.dialogSections, `${line}: every detail section printed`);
     assert.equal(d.disclaimer, true, `${line}: disclaimer`);
     assert.equal(d.endBlock, true, `${line}: references + note form one unbreakable block`);
+    assert.equal(d.paginate, true, `${line}: sections move to a new page unless too long or the gap would be ≥ 1/3 page`);
     assert.ok(d.refs.every(ref => /^https?:\/\//.test(ref.href) && !/^https?:/.test(ref.text)), `${line}: references are named links`);
     assert.match(d.filename, /^KIDUCO-Tai-lieu-ky-thuat-[A-Za-z0-9-]+-\d{8}$/, `${line}: detail file name`);
 
@@ -188,6 +190,7 @@ async function run() {
     assert.equal(c.internal, false, `${line}: comparison has no internal-only info`);
     assert.equal(c.controls, 0, `${line}: no controls in the comparison printout`);
     assert.equal(c.endBlock, true, `${line}: comparison references + note form one unbreakable block`);
+    assert.equal(c.paginate, true, `${line}: comparison groups follow the page-break rule`);
     assert.equal(c.cmpHead.length, x.heads.length, `${line}: every compared product is a column`);
     x.heads.forEach((name, i) => assert.ok(c.cmpHead[i].includes(name), `${line}: product ${name} in the header row`));
     assert.equal(c.cmpRows, x.expectedRows, `${line}: every (non-internal) comparison row printed`);

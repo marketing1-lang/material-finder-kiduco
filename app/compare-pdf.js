@@ -162,6 +162,8 @@
   tbody tr > th:first-child { width: 42%; background: #f0f0f0; font-weight: bold; }
   thead th, thead td { background: #e0e0e0; font-weight: bold; }
   tr { break-inside: avoid; }
+  h1, h2, h3, h4, .kp-pt-head, .kp-chem-note { break-after: avoid; }
+  .pt-curve-table-wrap { break-inside: avoid; }
   img { max-width: 100%; }
   .kp-chem-note { font-style: italic; }
   table.kp-chem { table-layout: fixed; font-size: 11.5pt; line-height: 1.25; }
@@ -215,6 +217,87 @@
       ${footer}
       @top-left { content: ""; } @top-right { content: ""; } @bottom-center { content: ""; } @bottom-right { content: ""; } }
     .kp-watermark { position: fixed; left: 50%; top: 50%; width: ${L.mark[0]}mm; height: ${L.mark[1]}mm; transform: translate(-50%, -50%); opacity: .18; z-index: -1; }`;
+  }
+
+  /*
+   * Chia trang cho các mục chính (chủ dự án quy định):
+   *   • mục (tài liệu kỹ thuật: .kp-section; bảng so sánh: nhóm tiêu chí tr.kp-group) bị ngắt giữa chừng → sang trang mới;
+   *   • TRỪ KHI mục dài hơn một trang (sang trang vẫn bị ngắt), hoặc nếu sang trang thì trang trước bỏ trống ≥ 1/3 chiều cao giấy.
+   * CSS không diễn đạt được quy tắc 1/3 nên trang in tự chạy đoạn script này khi đã tải xong ảnh: đo chiều cao từng mục
+   * theo đúng bề ngang vùng in, mô phỏng việc chia trang (tính cả hàng tiêu đề bảng lặp lại đầu mỗi trang) rồi gắn
+   * break-before: page vào những mục cần chuyển.
+   */
+  function paginateScript(orientation, brand) {
+    const L = LAYOUT[orientation];
+    const set = brand && brand[orientation];
+    const withFooter = Boolean(set && set.footer && L.footer);
+    const paper = orientation === 'portrait' ? [210, 297] : [297, 210];
+    const width = paper[0] - 2 * L.side;
+    const height = paper[1] - L.top - (withFooter ? L.footer[1] + 6 : 14);
+    return `(function () {
+  var W = ${width}, H = ${height}, PAPER = ${paper[1]}, PX = 96 / 25.4, done = false;
+  var each = function (list, fn) { Array.prototype.forEach.call(list, fn); };
+  // "Nguyên tử" in ấn: phần tử Chrome không cắt đôi (hàng bảng, đoạn văn, ảnh…). Mỗi nguyên tử nhớ chiều cao tiêu đề bảng
+  // (thead) sẽ được lặp lại nếu trang mới bắt đầu giữa bảng đó.
+  function atomsOf(el, repeat, out) {
+    if (el.matches('tr')) { out.push({ el: el, repeat: repeat }); return out; }
+    if (el.matches('table')) {
+      var head = el.tHead ? el.tHead.getBoundingClientRect().height : 0;
+      if (el.tHead) each(el.tHead.rows, function (tr) { out.push({ el: tr, repeat: repeat }); });
+      each(el.tBodies, function (tb) { each(tb.rows, function (tr) { out.push({ el: tr, repeat: head }); }); });
+      return out;
+    }
+    var big = el.querySelector('table, p, li, .kp-pt, img');
+    var keep = el.matches('.kp-pt, .kp-refs, .kp-end, .kp-disclaimer, .kp-card, .kp-hero, .kp-band, p, li, h1, h2, h3, h4, img');
+    if (!big || keep || !el.children.length) { out.push({ el: el, repeat: repeat }); return out; }
+    each(el.children, function (child) { atomsOf(child, repeat, out); });
+    return out;
+  }
+  function paginate() {
+    if (done) return; done = true;
+    var body = document.body, oldWidth = body.style.width;
+    body.style.width = W + 'mm';
+    // Đơn vị xét quy tắc: mục (.kp-section), khối cuối (.kp-end) hoặc nhóm tiêu chí của bảng so sánh (tr.kp-group và các hàng sau nó).
+    var units = [];
+    each(body.children, function (el) {
+      if (el.matches('.kp-watermark, script, style')) return;
+      if (el.matches('table.kp-cmp')) {
+        var head = el.tHead ? el.tHead.getBoundingClientRect().height : 0;
+        if (el.tHead) units.push({ kind: 'block', repeat: 0, atoms: [{ el: el.tHead, repeat: 0 }] });
+        var group = null;
+        each(el.tBodies[0].rows, function (tr) {
+          if (tr.classList.contains('kp-group') || !group) { group = { kind: 'group', el: tr, repeat: head, atoms: [] }; units.push(group); }
+          group.atoms.push({ el: tr, repeat: head });
+        });
+        return;
+      }
+      var kind = el.matches('.kp-end') ? 'end' : el.matches('.kp-section') ? 'section' : 'block';
+      units.push({ kind: kind, el: el, repeat: 0, atoms: atomsOf(el, 0, []) });
+    });
+    // Chiều cao mỗi nguyên tử = khoảng cách tới đầu nguyên tử kế tiếp (đã gồm lề giữa các phần tử).
+    var all = [];
+    units.forEach(function (u) { u.atoms.forEach(function (a) { a.top = a.el.getBoundingClientRect().top; all.push(a); }); });
+    var bottom = body.getBoundingClientRect().bottom;
+    all.forEach(function (a, i) { a.h = (i + 1 < all.length ? all[i + 1].top : bottom) - a.top; });
+    var Hpx = H * PX, maxGap = PAPER / 3 * PX, y = 0;
+    var flow = function (atoms) { atoms.forEach(function (a) { if (y + a.h > Hpx + 1 && y > a.repeat + 1) y = a.repeat + a.h; else y += a.h; }); };
+    units.forEach(function (u) {
+      var h = u.atoms.reduce(function (sum, a) { return sum + a.h; }, 0);
+      if (y + h <= Hpx + 1) { y += h; return; }
+      var gap = Hpx - y;
+      if (u.kind === 'end') { y = h; return; } // khối cuối luôn đi trọn (CSS break-inside: avoid)
+      if ((u.kind === 'section' || u.kind === 'group') && h <= Hpx - u.repeat && gap < maxGap) {
+        u.el.style.breakBefore = 'page';
+        u.el.setAttribute('data-kp-break', '');
+        y = u.repeat + h;
+        return;
+      }
+      flow(u.atoms);
+    });
+    body.style.width = oldWidth;
+  }
+  if (document.readyState === 'complete') paginate(); else window.addEventListener('load', paginate);
+})();`;
   }
 
 
@@ -271,6 +354,7 @@ ${band('Tài liệu kỹ thuật', docCode, date, brand)}
 ${data.sections.map((s) => `<section class="kp-section"><div class="kp-section-head">${esc(s.num)}. ${esc(s.title)}</div><div class="kp-section-body">${s.body.innerHTML}</div></section>`).join('\n')}
 <div class="kp-end">${refsBlock(data.docs, refNum)}
 <div class="kp-disclaimer">${esc(DISCLAIMER)}</div></div>
+<script>${paginateScript('portrait', brand)}<\/script>
 </body></html>`;
     return { html, filename: `KIDUCO-Tai-lieu-ky-thuat-${slug(data.title)}-${stamp(date)}` };
   }
@@ -367,6 +451,7 @@ ${data.products.map((p, i) => `<div class="kp-card"><div class="kp-photo">${p.im
 <p class="kp-legend">(*) Chỉ tiêu có giá trị khác nhau giữa các sản phẩm. Dấu “—”: hãng chưa công bố hoặc không áp dụng.</p>
 <div class="kp-end">${refsBlock(data.docs, data.groups.length + 1)}
 <div class="kp-disclaimer">${esc(DISCLAIMER)}</div></div>
+<script>${paginateScript('landscape', brand)}<\/script>
 </body></html>`;
     return { html, filename: `KIDUCO-So-sanh-${slug(line || data.heading)}-${stamp(date)}` };
   }

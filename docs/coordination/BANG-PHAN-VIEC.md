@@ -41,6 +41,12 @@ Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việ
 - Category metadata chuyển `pending` → `partial`; chưa sửa runtime, app hoặc `Material-Finder.html`. Các nhóm phun oxy, phun bột carbon, bảo vệ đầu đốt EAF, khuấy argon và robot giữ ống thổi chưa thuộc lô này.
 - Review độc lập đã đối chiếu đủ 21 trang hãng; bổ sung điều kiện theo từng biến thể cho SSD, RL, LF, DMX và bảng kỹ thuật đầy đủ của VKU-DE/VKF-DE. Kiểm tra bàn giao: validator đạt 772 sản phẩm / 28 hãng; `database-foundation` 10/10; test BEDA 6/6; toàn bộ `tools/tests` 55/55.
 
+### 2026-11-19 · Claude (PDF: quy tắc chia trang cho mục chính)
+- Quy tắc chủ dự án: mục chính (tài liệu kỹ thuật: `.kp-section`; bảng so sánh: nhóm tiêu chí `tr.kp-group`) bị ngắt giữa chừng → sang trang mới, **trừ khi** mục dài hơn một trang hoặc việc sang trang để lại khoảng trống ≥ 1/3 chiều cao giấy.
+- CSS không diễn đạt được quy tắc 1/3 → `paginateScript()` trong `app/compare-pdf.js` chèn vào trang in một script chạy khi tải xong ảnh: đo theo bề ngang vùng in (mm), mô phỏng chia trang đến từng "nguyên tử" (hàng bảng, đoạn, ảnh; tính cả `thead` lặp lại đầu trang) rồi gắn `break-before: page` (+ `data-kp-break`). Thêm: tiêu đề phụ `break-after: avoid`; `.pt-curve-table-wrap` không cắt.
+- Ca chủ dự án báo (so sánh C-4400/C-4300/C-4430): 6 → 5 trang, các nhóm 4/7/10 sang trang trọn; C-4300 tài liệu kỹ thuật 8 trang, mục 9 sang trang trọn, mục 5 (dài, sang trang sẽ trống > 1/3) giữ nguyên. Test `test-compare-pdf-ui` PASS 11 dòng. `Material-Finder.html` đã build lại.
+- Lưu ý khi sửa: script nằm trong template literal → viết `</script>` (builder từ chối chuỗi `</script` trong mã).
+
 ### 2026-11-19 · Claude (PDF: gộp tài liệu tham chiếu + ghi chú thành một khối)
 - `app/compare-pdf.js`: mục "Tài liệu tham chiếu của nhà sản xuất" và khung "Ghi chú" bọc chung `.kp-end` (`break-inside: avoid`) — nếu không đủ chỗ thì cả khối sang trang mới (tái hiện đúng ca chủ dự án báo: so sánh GYLON 3500 + Garlock 9800 → khối nằm trọn trang 4). Test `test-compare-pdf-ui` thêm kiểm tra; PASS 11 dòng. `Material-Finder.html` đã build lại.
 
