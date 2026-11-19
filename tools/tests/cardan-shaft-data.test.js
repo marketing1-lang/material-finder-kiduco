@@ -83,7 +83,7 @@ test('MAUD records retain official Cardan ranges without converting source units
 
 test('MAINA and Green Gear stay at product-family granularity with official steel context', () => {
   const maina = products.filter((product) => product.brandId === 'maina');
-  assert.deepEqual(maina.map((product) => product.model).sort(), ['Heavy Duty Series', 'HISHAFT', 'Standard Series', 'Tunnel Series']);
+  assert.deepEqual(maina.map((product) => product.model).sort(), ['Heavy Duty Series', 'HISHAFT', 'Standard Series', 'Tunnel Series'].sort());
   assert.deepEqual(maina.find((product) => product.model === 'Standard Series').specifications.rotation_diameter_mm, { min: 180, max: 620 });
   assert.equal(maina.find((product) => product.model === 'Heavy Duty Series').specifications.max_rotation_diameter_mm, 1300);
   assert.ok(maina.every((product) => product.sources.some((source) => new URL(source.url).hostname.endsWith('maina.it'))));

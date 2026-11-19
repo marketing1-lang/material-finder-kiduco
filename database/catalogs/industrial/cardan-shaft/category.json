@@ -4,6 +4,6 @@
   "legacyId": "cardan_shaft",
   "groupId": "industrial",
   "label": "Khớp nối Cardan",
-  "migrationStatus": "pending"
+  "migrationStatus": "partial"
 }
 

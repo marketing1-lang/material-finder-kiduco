@@ -153,5 +153,25 @@
     "id": "kasin",
     "label": "Kasin",
     "status": "known"
+  },
+  {
+    "id": "uj-tech",
+    "label": "UJ Tech",
+    "status": "known"
+  },
+  {
+    "id": "maud",
+    "label": "MAUD",
+    "status": "known"
+  },
+  {
+    "id": "maina",
+    "label": "MAINA",
+    "status": "known"
+  },
+  {
+    "id": "green-gear",
+    "label": "Green Gear Trasmissioni",
+    "status": "known"
   }
 ]

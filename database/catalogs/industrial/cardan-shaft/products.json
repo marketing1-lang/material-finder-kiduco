@@ -1,2 +1,318 @@
-[]
+[
+  {
+    "schemaVersion": 1,
+    "id": "uj-tech-ub-cvj",
+    "categoryId": "cardan-shaft",
+    "brandId": "uj-tech",
+    "name": "UJ Tech UB Type CVJ Universal Joint",
+    "model": "UB",
+    "description": "Dòng khớp nối đa năng đồng tốc CVJ của UJ Tech.",
+    "status": "needs-review",
+    "specifications": { "joint_type": "CVJ", "product_level": "family" },
+    "applications": ["Truyền động công nghiệp", "Công nghiệp ô tô", "Hàng hải"],
+    "sources": [
+      { "title": "Khớp Nối Cardan UJ Tech | KIDUCO", "url": "https://www.kiduco.com.vn/khop-noi-cardan-uj-tech", "accessedAt": "2026-11-19" },
+      { "title": "UJ TECH Brochure (EN - KR) — bản công khai qua bên thứ ba", "url": "https://es.scribd.com/document/608502171/1-2-UJ-TECH-Brochure-EN-KR", "accessedAt": "2026-11-19" }
+    ],
+    "notes": ["Brochure UJ Tech hiện được đối chiếu từ bản công khai qua bên thứ ba; cần catalogue hãng trực tiếp trước khi duyệt bảng cỡ chi tiết."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "uj-tech-up-cross-pin",
+    "categoryId": "cardan-shaft",
+    "brandId": "uj-tech",
+    "name": "UJ Tech UP Type Cross-pin Universal Joint",
+    "model": "UP",
+    "description": "Dòng khớp nối đa năng Cross-pin UP của UJ Tech, có bù chiều dài theo cấu hình đặt hàng.",
+    "status": "needs-review",
+    "specifications": { "joint_type": "cross-pin", "length_compensation": "Theo cấu hình đặt hàng", "product_level": "family" },
+    "applications": ["Truyền động công nghiệp", "Công nghiệp nặng"],
+    "sources": [
+      { "title": "Khớp Nối Cardan UJ Tech | KIDUCO", "url": "https://www.kiduco.com.vn/khop-noi-cardan-uj-tech", "accessedAt": "2026-11-19" },
+      { "title": "UJ TECH Brochure (EN - KR) — bản công khai qua bên thứ ba", "url": "https://es.scribd.com/document/608502171/1-2-UJ-TECH-Brochure-EN-KR", "accessedAt": "2026-11-19" }
+    ],
+    "notes": ["Brochure UJ Tech hiện được đối chiếu từ bản công khai qua bên thứ ba; cần catalogue hãng trực tiếp trước khi duyệt bảng cỡ chi tiết."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "uj-tech-ud-cross-pin",
+    "categoryId": "cardan-shaft",
+    "brandId": "uj-tech",
+    "name": "UJ Tech UD Type Cross-pin Universal Joint",
+    "model": "UD",
+    "description": "Dòng khớp nối đa năng Cross-pin UD của UJ Tech.",
+    "status": "needs-review",
+    "specifications": { "joint_type": "cross-pin", "product_level": "family" },
+    "applications": ["Truyền động công nghiệp", "Máy công nghiệp"],
+    "sources": [
+      { "title": "Khớp Nối Cardan UJ Tech | KIDUCO", "url": "https://www.kiduco.com.vn/khop-noi-cardan-uj-tech", "accessedAt": "2026-11-19" },
+      { "title": "UJ TECH Brochure (EN - KR) — bản công khai qua bên thứ ba", "url": "https://es.scribd.com/document/608502171/1-2-UJ-TECH-Brochure-EN-KR", "accessedAt": "2026-11-19" }
+    ],
+    "notes": ["Brochure UJ Tech hiện được đối chiếu từ bản công khai qua bên thứ ba; cần catalogue hãng trực tiếp trước khi duyệt bảng cỡ chi tiết."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "uj-tech-uc-cross-pin",
+    "categoryId": "cardan-shaft",
+    "brandId": "uj-tech",
+    "name": "UJ Tech UC Type Cross-pin Universal Joint",
+    "model": "UC",
+    "description": "Dòng khớp nối đa năng Cross-pin UC của UJ Tech.",
+    "status": "needs-review",
+    "specifications": { "joint_type": "cross-pin", "product_level": "family" },
+    "applications": ["Truyền động công nghiệp", "Máy công nghiệp"],
+    "sources": [
+      { "title": "Khớp Nối Cardan UJ Tech | KIDUCO", "url": "https://www.kiduco.com.vn/khop-noi-cardan-uj-tech", "accessedAt": "2026-11-19" },
+      { "title": "UJ TECH Brochure (EN - KR) — bản công khai qua bên thứ ba", "url": "https://es.scribd.com/document/608502171/1-2-UJ-TECH-Brochure-EN-KR", "accessedAt": "2026-11-19" }
+    ],
+    "notes": ["Brochure UJ Tech hiện được đối chiếu từ bản công khai qua bên thứ ba; cần catalogue hãng trực tiếp trước khi duyệt bảng cỡ chi tiết."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "uj-tech-ue-bearing",
+    "categoryId": "cardan-shaft",
+    "brandId": "uj-tech",
+    "name": "UJ Tech UE Type Bearing Universal Joint",
+    "model": "UE",
+    "description": "Dòng khớp nối đa năng Bearing UE của UJ Tech.",
+    "status": "needs-review",
+    "specifications": { "joint_type": "bearing", "product_level": "family" },
+    "applications": ["Nhà máy thép", "Đóng tàu", "Sản xuất giấy", "Máy công nghiệp"],
+    "sources": [
+      { "title": "Khớp Nối Cardan UJ Tech | KIDUCO", "url": "https://www.kiduco.com.vn/khop-noi-cardan-uj-tech", "accessedAt": "2026-11-19" },
+      { "title": "UJ TECH Brochure (EN - KR) — bản công khai qua bên thứ ba", "url": "https://es.scribd.com/document/608502171/1-2-UJ-TECH-Brochure-EN-KR", "accessedAt": "2026-11-19" }
+    ],
+    "notes": ["Brochure UJ Tech hiện được đối chiếu từ bản công khai qua bên thứ ba; cần catalogue hãng trực tiếp trước khi duyệt bảng cỡ chi tiết."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "uj-tech-uh-bearing",
+    "categoryId": "cardan-shaft",
+    "brandId": "uj-tech",
+    "name": "UJ Tech UH Type Bearing Universal Joint",
+    "model": "UH",
+    "description": "Dòng khớp nối đa năng Bearing UH của UJ Tech.",
+    "status": "needs-review",
+    "specifications": { "joint_type": "bearing", "product_level": "family" },
+    "applications": ["Nhà máy thép", "Đóng tàu", "Sản xuất giấy", "Máy công nghiệp"],
+    "sources": [
+      { "title": "Khớp Nối Cardan UJ Tech | KIDUCO", "url": "https://www.kiduco.com.vn/khop-noi-cardan-uj-tech", "accessedAt": "2026-11-19" },
+      { "title": "UJ TECH Brochure (EN - KR) — bản công khai qua bên thứ ba", "url": "https://es.scribd.com/document/608502171/1-2-UJ-TECH-Brochure-EN-KR", "accessedAt": "2026-11-19" }
+    ],
+    "notes": ["Brochure UJ Tech hiện được đối chiếu từ bản công khai qua bên thứ ba; cần catalogue hãng trực tiếp trước khi duyệt bảng cỡ chi tiết."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "uj-tech-uk-bearing",
+    "categoryId": "cardan-shaft",
+    "brandId": "uj-tech",
+    "name": "UJ Tech UK Type Bearing Universal Joint",
+    "model": "UK",
+    "description": "Dòng khớp nối đa năng Bearing UK của UJ Tech.",
+    "status": "needs-review",
+    "specifications": { "joint_type": "bearing", "product_level": "family" },
+    "applications": ["Nhà máy thép", "Đóng tàu", "Sản xuất giấy", "Máy công nghiệp"],
+    "sources": [
+      { "title": "Khớp Nối Cardan UJ Tech | KIDUCO", "url": "https://www.kiduco.com.vn/khop-noi-cardan-uj-tech", "accessedAt": "2026-11-19" },
+      { "title": "UJ TECH Brochure (EN - KR) — bản công khai qua bên thứ ba", "url": "https://es.scribd.com/document/608502171/1-2-UJ-TECH-Brochure-EN-KR", "accessedAt": "2026-11-19" }
+    ],
+    "notes": ["Brochure UJ Tech hiện được đối chiếu từ bản công khai qua bên thứ ba; cần catalogue hãng trực tiếp trước khi duyệt bảng cỡ chi tiết."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "uj-tech-ut-bearing",
+    "categoryId": "cardan-shaft",
+    "brandId": "uj-tech",
+    "name": "UJ Tech UT Type Bearing Universal Joint",
+    "model": "UT",
+    "description": "Dòng khớp nối đa năng Bearing UT của UJ Tech.",
+    "status": "needs-review",
+    "specifications": { "joint_type": "bearing", "product_level": "family" },
+    "applications": ["Nhà máy thép", "Đóng tàu", "Sản xuất giấy", "Máy công nghiệp"],
+    "sources": [
+      { "title": "Khớp Nối Cardan UJ Tech | KIDUCO", "url": "https://www.kiduco.com.vn/khop-noi-cardan-uj-tech", "accessedAt": "2026-11-19" },
+      { "title": "UJ TECH Brochure (EN - KR) — bản công khai qua bên thứ ba", "url": "https://es.scribd.com/document/608502171/1-2-UJ-TECH-Brochure-EN-KR", "accessedAt": "2026-11-19" }
+    ],
+    "notes": ["Brochure UJ Tech hiện được đối chiếu từ bản công khai qua bên thứ ba; cần catalogue hãng trực tiếp trước khi duyệt bảng cỡ chi tiết."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "uj-tech-ul-bearing",
+    "categoryId": "cardan-shaft",
+    "brandId": "uj-tech",
+    "name": "UJ Tech UL Type Bearing Universal Joint",
+    "model": "UL",
+    "description": "Dòng khớp nối đa năng Bearing UL của UJ Tech.",
+    "status": "needs-review",
+    "specifications": { "joint_type": "bearing", "product_level": "family" },
+    "applications": ["Nhà máy thép", "Đóng tàu", "Sản xuất giấy", "Máy công nghiệp"],
+    "sources": [
+      { "title": "Khớp Nối Cardan UJ Tech | KIDUCO", "url": "https://www.kiduco.com.vn/khop-noi-cardan-uj-tech", "accessedAt": "2026-11-19" },
+      { "title": "UJ TECH Brochure (EN - KR) — bản công khai qua bên thứ ba", "url": "https://es.scribd.com/document/608502171/1-2-UJ-TECH-Brochure-EN-KR", "accessedAt": "2026-11-19" }
+    ],
+    "notes": ["Brochure UJ Tech hiện được đối chiếu từ bản công khai qua bên thứ ba; cần catalogue hãng trực tiếp trước khi duyệt bảng cỡ chi tiết."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "maud-cardan-general-industrial",
+    "categoryId": "cardan-shaft",
+    "brandId": "maud",
+    "name": "MAUD Cardan Shaft for General Industrial",
+    "model": "General Industrial",
+    "description": "Trục Cardan công nghiệp dạng SWC, SWP hoặc SWZ, cho phép truyền mô-men giữa các trục không đồng trục và có chuyển vị dọc trục.",
+    "status": "needs-review",
+    "specifications": {
+      "product_family": "SWC/SWP/SWZ",
+      "turning_diameter_mm": { "min": 100, "max": 1320 },
+      "nominal_torque_knm": { "min": 2.5, "max": 13900 },
+      "type_codes": ["BH", "BF", "DH", "CH", "WH", "WF", "WD"]
+    },
+    "applications": ["Máy cán", "Máy giấy", "Máy công trình", "Thiết bị nâng chuyển", "Đầu máy và phương tiện", "Truyền động tàu thủy"],
+    "sources": [
+      { "title": "MAUD Cardan Shaft for General Industrial", "url": "https://shmaode.com/en/product/cross-shaft-universal-joint-90.html", "accessedAt": "2026-11-19" }
+    ],
+    "notes": ["Dải thông số là dải chung của dòng, không phải cấu hình đặt hàng cụ thể."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "maud-penetrable-cardan-shaft",
+    "categoryId": "cardan-shaft",
+    "brandId": "maud",
+    "name": "MAUD Penetrable Cardan Shaft",
+    "model": "Penetrable",
+    "description": "Trục Cardan xuyên dùng cho các máy cán cỡ vừa và nhỏ, kết cấu gọn và truyền động ổn định.",
+    "status": "needs-review",
+    "specifications": {
+      "turning_diameter_range_mm": "φ200/285–φ600/810",
+      "nominal_torque_knm": { "min": 36, "max": 1120 },
+      "max_axis_angle_deg": 10,
+      "stroke": "Theo thiết kế và chế tạo thực tế",
+      "type_codes": ["SWC-ZG", "SWC-FG"]
+    },
+    "applications": ["Máy cán cỡ vừa", "Máy cán cỡ nhỏ"],
+    "sources": [
+      { "title": "MAUD Penetrable Cardan Shaft", "url": "https://shmaode.com/en/product/cross-shaft-universal-joint-96.html", "accessedAt": "2026-11-19" }
+    ],
+    "notes": ["Giữ nguyên cách hãng biểu diễn cặp đường kính quay φ200/285 đến φ600/810."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "maud-cross-rolling-piercing-universal-shaft",
+    "categoryId": "cardan-shaft",
+    "brandId": "maud",
+    "name": "MAUD Universal Shaft for Cross Rolling Piercing Machine",
+    "model": "Cross Rolling Piercing",
+    "description": "Trục vạn năng thiết kế cho truyền động chính của máy cán xuyên chéo và dây chuyền cán ống.",
+    "status": "needs-review",
+    "specifications": { "design_basis": "Theo yêu cầu thiết bị", "product_level": "engineered-family" },
+    "applications": ["Máy cán xuyên chéo", "Dây chuyền cán ống", "Máy công nghiệp nặng tương tự"],
+    "sources": [
+      { "title": "MAUD Universal Shaft for Cross Rolling Piercing Machine", "url": "https://shmaode.com/en/product/non-standard-customized-products-95.html", "accessedAt": "2026-11-19" }
+    ],
+    "notes": ["Trang hãng không công bố bảng số kỹ thuật; cấu hình cần thiết kế theo yêu cầu."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "maina-universal-shaft-standard-series",
+    "categoryId": "cardan-shaft",
+    "brandId": "maina",
+    "name": "MAINA Universal Shafts — Standard Series",
+    "model": "Standard Series",
+    "description": "Họ trục vạn năng công nghiệp tiêu chuẩn của MAINA.",
+    "status": "needs-review",
+    "specifications": { "rotation_diameter_mm": { "min": 180, "max": 620 }, "product_level": "family" },
+    "applications": ["Truyền động công nghiệp", "Nhà máy cán"],
+    "sources": [
+      { "title": "MAINA Universal Shafts", "url": "https://www.maina.it/products/universal-shafts/", "accessedAt": "2026-11-19" },
+      { "title": "MAINA Universal Shafts Catalogue 250G", "url": "https://www.maina.it/wp-content/uploads/Maina_Universal_shafts.pdf", "revision": "250G", "accessedAt": "2026-11-19" }
+    ],
+    "notes": ["Một bản ghi đại diện cho họ sản phẩm; catalogue có nhiều series, type và size cần chọn theo tải, tốc độ, góc làm việc và tuổi thọ ổ lăn."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "maina-universal-shaft-tunnel-series",
+    "categoryId": "cardan-shaft",
+    "brandId": "maina",
+    "name": "MAINA Universal Shafts — Tunnel Series",
+    "model": "Tunnel Series",
+    "description": "Họ trục vạn năng dạng tunnel của MAINA.",
+    "status": "needs-review",
+    "specifications": { "rotation_diameter_mm": { "min": 180, "max": 620 }, "product_level": "family" },
+    "applications": ["Truyền động công nghiệp", "Nhà máy cán"],
+    "sources": [
+      { "title": "MAINA Universal Shafts", "url": "https://www.maina.it/products/universal-shafts/", "accessedAt": "2026-11-19" },
+      { "title": "MAINA Universal Shafts Catalogue 250G", "url": "https://www.maina.it/wp-content/uploads/Maina_Universal_shafts.pdf", "revision": "250G", "accessedAt": "2026-11-19" }
+    ],
+    "notes": ["Một bản ghi đại diện cho họ sản phẩm; không tách các cỡ catalogue thành sản phẩm độc lập."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "maina-universal-shaft-heavy-duty-series",
+    "categoryId": "cardan-shaft",
+    "brandId": "maina",
+    "name": "MAINA Universal Shafts — Heavy Duty Series",
+    "model": "Heavy Duty Series",
+    "description": "Họ trục vạn năng tải nặng của MAINA cho truyền động công nghiệp yêu cầu cao.",
+    "status": "needs-review",
+    "specifications": { "max_rotation_diameter_mm": 1300, "product_level": "family" },
+    "applications": ["Nhà máy cán", "Truyền động công nghiệp tải nặng"],
+    "sources": [
+      { "title": "MAINA Universal Shafts", "url": "https://www.maina.it/products/universal-shafts/", "accessedAt": "2026-11-19" },
+      { "title": "MAINA Universal Shafts Catalogue 250G", "url": "https://www.maina.it/wp-content/uploads/Maina_Universal_shafts.pdf", "revision": "250G", "accessedAt": "2026-11-19" }
+    ],
+    "notes": ["Đường kính quay tối đa là giới hạn tổng quan của họ Heavy Duty trên trang hãng."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "maina-universal-shaft-hishaft",
+    "categoryId": "cardan-shaft",
+    "brandId": "maina",
+    "name": "MAINA HISHAFT® Universal Shaft",
+    "model": "HISHAFT",
+    "description": "Họ truyền động trục vạn năng tăng cường của MAINA cho đường kính quay tiêu chuẩn với hiệu năng và tuổi thọ ổ lăn cao hơn.",
+    "status": "needs-review",
+    "specifications": { "series_type": "strengthened", "rotation_diameter_class": "standard", "product_level": "family" },
+    "applications": ["Nhà máy cán", "Truyền động công nghiệp tải nặng"],
+    "sources": [
+      { "title": "MAINA Universal Shafts", "url": "https://www.maina.it/products/universal-shafts/", "accessedAt": "2026-11-19" },
+      { "title": "MAINA Universal Shafts Catalogue 250G", "url": "https://www.maina.it/wp-content/uploads/Maina_Universal_shafts.pdf", "revision": "250G", "accessedAt": "2026-11-19" }
+    ],
+    "notes": ["Trang hãng mô tả tăng hiệu năng và tuổi thọ ổ lăn nhưng không công bố một hệ số tăng chung cho toàn họ."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "green-gear-universal-spindles",
+    "categoryId": "cardan-shaft",
+    "brandId": "green-gear",
+    "name": "Green Gear Universal Spindles",
+    "model": "Universal Spindles",
+    "description": "Dòng trục Cardan/universal spindle thiết kế theo yêu cầu cho truyền động công nghiệp, gồm các ứng dụng sắt thép tải nặng.",
+    "status": "needs-review",
+    "specifications": { "design_basis": "Tailor-made", "product_level": "family" },
+    "applications": ["Nhà máy sắt thép", "Khai khoáng", "Xử lý chất thải", "Nhà máy xi măng", "Vận tải", "Nhà máy giấy"],
+    "sources": [
+      { "title": "Green Gear Products", "url": "https://greengeartrasmissioni.com/en/products/", "accessedAt": "2026-11-19" },
+      { "title": "Green Gear Application Sectors", "url": "https://greengeartrasmissioni.com/en/application-sectors/", "accessedAt": "2026-11-19" },
+      { "title": "KIDUCO Cardan collection", "url": "https://www.kiduco.com.vn/collections/all/cardan", "accessedAt": "2026-11-19", "notes": "Xác nhận KIDUCO giới thiệu Trục Cardan Green Gear Universal Shafts." }
+    ],
+    "notes": ["Trang hãng không công bố dải kích thước chung; cần bản vẽ/cấu hình theo dự án trước khi lựa chọn."],
+    "updatedAt": "2026-11-19"
+  }
+]
 

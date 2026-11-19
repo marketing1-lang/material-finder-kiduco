@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "cardan-shaft",
+  "researchedAt": "2026-11-19",
+  "promotedRecordCount": 17,
+  "scope": "Dòng sản phẩm Cardan dùng trong công nghiệp nặng và nhà máy thép; chỉ database, chưa đưa lên giao diện.",
+  "brands": [
+    {
+      "brandId": "uj-tech",
+      "manufacturer": "UJ Tech",
+      "country": "Hàn Quốc",
+      "promotedModels": ["UB", "UP", "UD", "UC", "UE", "UH", "UK", "UT", "UL"],
+      "sources": [
+        {
+          "title": "Khớp Nối Cardan UJ Tech | KIDUCO",
+          "url": "https://www.kiduco.com.vn/khop-noi-cardan-uj-tech",
+          "accessedAt": "2026-11-19"
+        },
+        {
+          "title": "UJ TECH Brochure (EN - KR) — bản công khai qua bên thứ ba",
+          "url": "https://es.scribd.com/document/608502171/1-2-UJ-TECH-Brochure-EN-KR",
+          "accessedAt": "2026-11-19"
+        }
+      ],
+      "decision": "Chỉ quảng bá tên dòng và phân nhóm khớp; chưa nhập bảng cỡ chi tiết vì brochure công khai được lưu qua bên thứ ba."
+    },
+    {
+      "brandId": "maud",
+      "manufacturer": "Maud Transmission Machinery (Jiaxing) Co., Ltd.",
+      "promotedModels": ["General Industrial", "Penetrable", "Cross Rolling Piercing"],
+      "sources": [
+        {
+          "title": "MAUD Products",
+          "url": "https://www.shmaode.com/en/product/",
+          "accessedAt": "2026-11-19"
+        }
+      ],
+      "decision": "Chỉ chọn ba trang thuộc Cardan/universal shaft; loại gear spindle, gear coupling và diaphragm coupling."
+    },
+    {
+      "brandId": "maina",
+      "manufacturer": "MAINA Organi di Trasmissione S.p.A.",
+      "country": "Italy",
+      "promotedModels": ["Standard Series", "Tunnel Series", "Heavy Duty Series", "HISHAFT"],
+      "sources": [
+        {
+          "title": "MAINA Universal Shafts",
+          "url": "https://www.maina.it/products/universal-shafts/",
+          "accessedAt": "2026-11-19"
+        },
+        {
+          "title": "MAINA Universal Shafts Catalogue 250G",
+          "url": "https://www.maina.it/wp-content/uploads/Maina_Universal_shafts.pdf",
+          "accessedAt": "2026-11-19"
+        }
+      ],
+      "decision": "Nhập bốn họ do trang hãng công bố; không tách 26 format/cỡ thành sản phẩm độc lập."
+    },
+    {
+      "brandId": "green-gear",
+      "manufacturer": "Green Gear Trasmissioni S.r.l.",
+      "country": "Italy",
+      "promotedModels": ["Universal Spindles"],
+      "sources": [
+        {
+          "title": "Green Gear Products",
+          "url": "https://greengeartrasmissioni.com/en/products/",
+          "accessedAt": "2026-11-19"
+        },
+        {
+          "title": "Green Gear Application Sectors",
+          "url": "https://greengeartrasmissioni.com/en/application-sectors/",
+          "accessedAt": "2026-11-19"
+        },
+        {
+          "title": "Trục Cardan Green Gear trên KIDUCO",
+          "url": "https://www.kiduco.com.vn/collections/all/cardan",
+          "accessedAt": "2026-11-19"
+        }
+      ],
+      "decision": "Nhập dòng Universal Spindles ở cấp họ; chưa nhập GreenFlex GF vì trang hãng hiện tại không công bố tên này."
+    }
+  ],
+  "excluded": [
+    "MAUD Metal Diaphragm Coupling",
+    "MAUD GSL Gear Spindle",
+    "MAUD Gear Couplings",
+    "Green Gear gear/slipper spindles",
+    "WiCHMANN — dành cho lô nghiên cứu riêng"
+  ]
+}
