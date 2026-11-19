@@ -425,7 +425,9 @@ ${data.sections.map((s) => `<section class="kp-section"><div class="kp-section-h
   table.kp-cmp tr.kp-headrow th { background: #e0e0e0; font-weight: bold; vertical-align: bottom; }
   table.kp-cmp tr.kp-headrow small { display: block; font-weight: normal; font-size: 10.5pt; text-transform: uppercase; }
   table.kp-cmp tr.kp-headrow .kp-sub { display: block; font-weight: normal; font-style: italic; font-size: 10.5pt; }
-  table.kp-cmp .kp-head-img { height: 30mm; display: flex; align-items: center; justify-content: center; background: #fff; border: 0.5pt solid #bbb; margin: 0 0 5px; padding: 2px; }
+  table.kp-cmp .kp-head-img { height: 30mm; display: flex; align-items: center; justify-content: center; margin: 0 0 5px; }
+  /* Dòng ảnh + tên (trang 1): không khung lồng khung — nền trắng, không kẻ dọc, chỉ một đường kẻ đậm phía dưới. */
+  table.kp-cmp tr.kp-head-first th { background: #fff; border-top: 0; border-left: 0; border-right: 0; border-bottom: 1.2pt solid #000; }
   table.kp-cmp .kp-head-img img { max-height: 100%; max-width: 100%; object-fit: contain; }
   table.kp-cmp tr.kp-group td { background: #d9d9d9; font-weight: bold; text-transform: uppercase; font-size: 11.5pt; }
   table.kp-cmp tr.kp-group, table.kp-cmp tr.kp-headrow { break-after: avoid; }

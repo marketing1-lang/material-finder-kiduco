@@ -48,6 +48,9 @@ Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việ
 - Category metadata chuyển `pending` → `partial`; chưa sửa runtime, app hoặc `Material-Finder.html`. Các nhóm phun oxy, phun bột carbon, bảo vệ đầu đốt EAF, khuấy argon và robot giữ ống thổi chưa thuộc lô này.
 - Review độc lập đã đối chiếu đủ 21 trang hãng; bổ sung điều kiện theo từng biến thể cho SSD, RL, LF, DMX và bảng kỹ thuật đầy đủ của VKU-DE/VKF-DE. Kiểm tra bàn giao: validator đạt 772 sản phẩm / 28 hãng; `database-foundation` 10/10; test BEDA 6/6; toàn bộ `tools/tests` 55/55.
 
+### 2026-11-19 · Claude (PDF bảng so sánh: dòng ảnh + tên không khung)
+- Chủ dự án duyệt: dòng ảnh + tên ở trang 1 (`tr.kp-head-first`) bỏ viền ảnh, bỏ kẻ dọc/khung trên, nền trắng, chỉ giữ một đường kẻ đậm phía dưới. Bảng thông số và dòng tên lặp lại từ trang 2 giữ khung. `test-compare-pdf-ui` PASS 11 dòng; `Material-Finder.html` đã build lại.
+
 ### 2026-11-19 · Claude (PDF bảng so sánh: bỏ chữ "Tiêu chí kỹ thuật")
 - Ô đầu dòng tiêu đề cột (cả dòng có ảnh ở trang 1 và dòng lặp lại từ trang 2) để trống theo chủ dự án. `test-compare-pdf-ui` PASS 11 dòng; `Material-Finder.html` đã build lại.
 
