@@ -35,6 +35,9 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
 
+### 2026-11-19 · Claude (PDF: gộp tài liệu tham chiếu + ghi chú thành một khối)
+- `app/compare-pdf.js`: mục "Tài liệu tham chiếu của nhà sản xuất" và khung "Ghi chú" bọc chung `.kp-end` (`break-inside: avoid`) — nếu không đủ chỗ thì cả khối sang trang mới (tái hiện đúng ca chủ dự án báo: so sánh GYLON 3500 + Garlock 9800 → khối nằm trọn trang 4). Test `test-compare-pdf-ui` thêm kiểm tra; PASS 11 dòng. `Material-Finder.html` đã build lại.
+
 ### 2026-11-19 · Claude (PDF: chặn đầu/chân trang mặc định của trình duyệt)
 - Lỗi chủ dự án báo: bảng so sánh in ra có dòng `file:///…/Material-Finder.html#results` ở cuối trang — do người dùng bật "Đầu trang và chân trang" trong hộp thoại in Chrome và các ô lề trang còn trống (bảng so sánh không có chân trang).
 - Sửa `pageRules` trong `app/compare-pdf.js`: mọi ô lề không dùng (`@top-left`, `@top-right`, `@bottom-center`, `@bottom-right`, `@bottom-left` khi không có chân trang) khai báo `content: ""`. Kiểm chứng: in bật header/footer → trang đối chứng có ngày + `file:///`, PDF KIDUCO không có. Test `test-compare-pdf-ui` thêm kiểm tra này; PASS 11 dòng. `tools/tests` 49/49, compare-uniform PASS. `Material-Finder.html` đã build lại (sắp lại thứ tự script do lỗi builder Codex).

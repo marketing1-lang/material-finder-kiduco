@@ -181,7 +181,8 @@
   .kp-pt-zones p { margin: 0 0 4px; text-align: left; }
   .kp-pt-zones p b { font-style: normal; }
   .kp-disclaimer { border: 0.5pt solid #000; padding: 6px 9px; font-size: 11pt; font-style: italic; margin: 10px 0; break-inside: avoid; text-align: justify; }
-  .kp-refs { break-inside: avoid; page-break-inside: avoid; }
+  .kp-refs, .kp-end { break-inside: avoid; page-break-inside: avoid; }
+  .kp-end .kp-disclaimer { margin-bottom: 0; }
   .kp-refs ol { margin: 2px 0 0 20px; padding: 0; font-size: 11.5pt; }
   .kp-refs li { margin: 0 0 3px; }
   .kp-refs li a { color: #0b4f9c; text-decoration: underline; }
@@ -268,8 +269,8 @@ ${band('Tài liệu kỹ thuật', docCode, date, brand)}
 </section>
 <nav class="kp-toc"><b>Nội dung tài liệu</b><ol>${data.sections.map((s) => `<li>${esc(s.title)}</li>`).join('')}${data.docs.length ? '<li>Tài liệu tham chiếu của nhà sản xuất</li>' : ''}</ol></nav>
 ${data.sections.map((s) => `<section class="kp-section"><div class="kp-section-head">${esc(s.num)}. ${esc(s.title)}</div><div class="kp-section-body">${s.body.innerHTML}</div></section>`).join('\n')}
-${refsBlock(data.docs, refNum)}
-<div class="kp-disclaimer">${esc(DISCLAIMER)}</div>
+<div class="kp-end">${refsBlock(data.docs, refNum)}
+<div class="kp-disclaimer">${esc(DISCLAIMER)}</div></div>
 </body></html>`;
     return { html, filename: `KIDUCO-Tai-lieu-ky-thuat-${slug(data.title)}-${stamp(date)}` };
   }
@@ -364,8 +365,8 @@ ${data.products.map((p, i) => `<div class="kp-card"><div class="kp-photo">${p.im
 <thead><tr><th>Tiêu chí kỹ thuật</th>${data.products.map((p, i) => `<th><small>${letters[i]}. ${esc(p.brand)}</small>${esc(p.name)}</th>`).join('')}</tr></thead>
 <tbody>${body}</tbody></table>
 <p class="kp-legend">(*) Chỉ tiêu có giá trị khác nhau giữa các sản phẩm. Dấu “—”: hãng chưa công bố hoặc không áp dụng.</p>
-${refsBlock(data.docs, data.groups.length + 1)}
-<div class="kp-disclaimer">${esc(DISCLAIMER)}</div>
+<div class="kp-end">${refsBlock(data.docs, data.groups.length + 1)}
+<div class="kp-disclaimer">${esc(DISCLAIMER)}</div></div>
 </body></html>`;
     return { html, filename: `KIDUCO-So-sanh-${slug(line || data.heading)}-${stamp(date)}` };
   }
