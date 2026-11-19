@@ -17,7 +17,7 @@ const MIME = { '.png': 'image/png', '.webp': 'image/webp', '.svg': 'image/svg+xm
 const STANDALONE_ONLY_SCRIPTS = new Set(['standalone-runtime.js', 'data-downloads.js']);
 
 // Ảnh nội bộ của gioăng xoắn và dây tết chèn (ảnh cắt từ PDF hãng) được nhúng base64 để file HTML tự chạy.
-const INLINE_IMAGE_FILES = { 'spiral-wound-data.js': 'spiral-wound', 'gland-packing-data.js': 'gland-packing', 'bearing-isolator-data.js': 'bearing-isolator', 'seal-data.js': 'seal', 'locking-assembly-data.js': 'locking-assembly', 'compare-pdf.js': 'brand' };
+const INLINE_IMAGE_FILES = { 'spiral-wound-data.js': 'spiral-wound', 'gland-packing-data.js': 'gland-packing', 'bearing-isolator-data.js': 'bearing-isolator', 'seal-data.js': 'seal', 'locking-assembly-data.js': 'locking-assembly', 'compare-pdf.js': 'brand', 'oxygen-burning-data.js': 'oxygen-burning' };
 
 function inlineLocalImages(body, appDir, folder) {
   return body.replace(new RegExp(`assets/${folder}/[A-Za-z0-9._-]+`, 'g'), (assetPath) => {
