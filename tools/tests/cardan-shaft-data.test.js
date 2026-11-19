@@ -101,3 +101,22 @@ test('MAINA and Green Gear stay at product-family granularity with official stee
   assert.ok(greenGear.applications.includes('Nhà máy sắt thép'));
   assert.ok(greenGear.sources.some((source) => new URL(source.url).hostname === 'greengeartrasmissioni.com'));
 });
+
+// Bổ sung của Claude (2026-11-19): bảng thông số theo cỡ trích từ catalogue UJ Tech 2015, giữ nguyên chuỗi số như catalogue.
+test('UJ Tech size tables come from the 2015 catalogue and keep published values', () => {
+  const byModel = Object.fromEntries(products.filter((p) => p.brandId === 'uj-tech').map((p) => [p.model, p]));
+  const table = (model) => byModel[model].specifications.catalogue_size_table;
+  const value = (model, size, column) => table(model).rows.find((r) => r.size === size).values[column];
+  assert.deepEqual(['UL', 'UT', 'UK', 'UH', 'UE', 'UD', 'UP', 'UB'].map((m) => byModel[m].specifications.size_count), [11, 11, 9, 11, 7, 11, 11, 10]);
+  assert.equal(byModel.UC.specifications.catalogue_size_table, undefined, 'UC split-variant table not extracted');
+  assert.equal(value('UK', 'UK315', 'Tcs kNm'), '160');
+  assert.equal(value('UK', 'UK550', 'Lz (min.) mm'), '2035');
+  assert.equal(value('UL', 'UL150', 'S (tube) mm'), '89.1x7.6');
+  assert.equal(value('UH', 'UH750', 'Tcs kNm'), '2940');
+  assert.equal(value('UB', 'UB300', 'TD1 Nm'), '29,100');
+  assert.deepEqual(byModel.UT.specifications.functional_limit_torque_nm, { min: 2400, max: 320000 }, 'kNm converted to Nm only in the summary');
+  assert.deepEqual(byModel.UL.specifications.flange_diameter_mm, { min: 58, max: 200 });
+  assert.ok(!table('UK').columns.includes('Bearing mm'), 'misaligned merged-cell rows dropped');
+  assert.ok(byModel.UL.notes.some((n) => /UL75\(6h\)/.test(n)), 'merged UL75 cells explained');
+  assert.ok(Object.values(byModel).every((p) => p.sources.some((s) => /2015_ujtech_catalog/.test(s.url))));
+});
