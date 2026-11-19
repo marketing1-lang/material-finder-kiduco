@@ -28,4 +28,13 @@ assert.deepEqual(byModel['Phragmspray®'].limits.map((r) => r.switching_frequenc
 assert.equal(byModel['HP²duraseal'].spec.service_life_claim_multiplier, 5);
 assert.ok(!('equipment_type' in byModel.HE011628.spec) && !('nominal_size' in byModel.HE011628.spec), 'lifted fields not duplicated');
 
-console.log(`PASS steel hydraulics build: ${products.length} products, data in sync`);
+// Ảnh: 12 ảnh chính hãng trong app/assets/steel-hydraulics; mã phụ tùng KIDUCO và các mục không có ảnh riêng để trống.
+const path = require('node:path');
+const withImage = products.filter((p) => p.image);
+assert.equal(withImage.length, 12);
+assert.ok(withImage.every((p) => fs.existsSync(path.join(__dirname, '..', 'app', p.image))), 'image files exist');
+assert.ok(products.filter((p) => p.record_level === 'part-number').every((p) => p.image === null), 'no borrowed photos for part numbers');
+assert.equal(byModel['HP²duraseal'].image, null, 'manufacturer only shows a cut-away animation frame');
+assert.equal(byModel['Phragmspray®PRO'].image, byModel['Phragmspray®'].image, 'PRO shares the manufacturer photo');
+
+console.log(`PASS steel hydraulics build: ${products.length} products, ${withImage.length} photos, data in sync`);

@@ -32,6 +32,14 @@ const VALUE_TEXT={
   'Rolling oil':'Dầu cán','Emulsion':'Nhũ tương','Cold steel rolling':'Cán nguội thép','Hot aluminium rolling':'Cán nóng nhôm','Cold aluminium rolling':'Cán nguội nhôm',
   'Non-ferrous metal rolling':'Cán kim loại màu','Contaminated media':'Môi chất nhiễm bẩn','Heavily contaminated':'Nhiễm bẩn nặng','Metal':'Kim loại','Rubber':'Cao su',
   'High-pressure centrifugal pumps':'Bơm ly tâm cao áp','High-pressure plunger pumps':'Bơm piston cao áp','Multizonal on/off':'Bật/tắt theo nhiều vùng','Stepless':'Điều chỉnh vô cấp',
+  'Tight-sealing seat valve':'Van ghế kín khít','Soft-switching spool valve':'Van con trượt chuyển mạch êm','Soft-seat technology':'Công nghệ đế mềm',
+  'Anti-water-hammer design':'Thiết kế chống búa nước','Forged stainless steel':'Thép không gỉ rèn','Manual shut-off valve':'Van khóa tay','Prefilling device':'Thiết bị nạp trước',
+  'High-pressure centrifugal pump':'Bơm ly tâm cao áp','Multistage orifice':'Tiết lưu nhiều cấp','Length- and pressure-variable custom design':'Thiết kế riêng theo chiều dài và áp suất',
+  'Fully integrated electro-hydraulic valve technology':'Công nghệ van điện – thủy lực tích hợp hoàn toàn','Filter station':'Trạm lọc','Pump station':'Trạm bơm',
+  'Min-flow valve with pressure-reducing orifice':'Van lưu lượng tối thiểu kèm tiết lưu giảm áp','Descaling valve':'Van tẩy gỉ','Descaling ramp or selective descaling':'Giàn phun tẩy gỉ hoặc tẩy gỉ chọn vùng',
+  'Pump unloading valve':'Van xả tải bơm','Descaler with variable adjustment':'Bộ tẩy gỉ điều chỉnh được','Clean rolling oil':'Dầu cán sạch',
+  'Extremely contaminated media':'Môi chất nhiễm bẩn rất nặng','Multistage stainless steel':'Thép không gỉ nhiều tầng (multistage)','Stable and reproducible':'Ổn định, lặp lại được',
+  'Machined nozzle cover for tolerance-free positioning':'Nắp béc gia công cơ khí, định vị không dung sai',
   'Power':'Điện năng','Water':'Nước','Material':'Vật liệu','Current product page':'Trang sản phẩm hiện hành','Directly controlled systems':'Hệ điều khiển trực tiếp'
 };
 const SPEC_LABELS={

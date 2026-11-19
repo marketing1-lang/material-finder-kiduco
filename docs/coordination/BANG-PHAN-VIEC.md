@@ -11,7 +11,7 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 | Việc | Ai làm | Trạng thái | File / thư mục sẽ sửa | Ghi chú |
 |---|---|---|---|---|
-| Bổ sung ảnh cho dòng Evertz (thủy lực & bôi trơn luyện kim) | Claude | đang làm | `app/assets/steel-hydraulics/` (mới), `database/catalogs/steel/steel-hydraulics-metallurgy/products.json` (chỉ thêm `images`), `app/steel-hydraulics-data.js` (sinh lại), `tools/build/build-standalone-html.js` (1 dòng `INLINE_IMAGE_FILES`), `tools/test-steel-hydraulics-*.js`, `Material-Finder.html` | Chủ dự án yêu cầu "Bổ sung ảnh" |
+| Bổ sung ảnh cho dòng Evertz (thủy lực & bôi trơn luyện kim) | Claude | xong | `app/assets/steel-hydraulics/` (mới), `database/catalogs/steel/steel-hydraulics-metallurgy/products.json` (chỉ thêm `images`), `app/steel-hydraulics-data.js` (sinh lại), `tools/build/build-standalone-html.js` (1 dòng `INLINE_IMAGE_FILES`), `tools/test-steel-hydraulics-*.js`, `Material-Finder.html` | Chủ dự án yêu cầu "Bổ sung ảnh" |
 | Đưa dòng "Thiết bị thủy lực & Bôi trơn luyện kim" (Evertz, 27 mã) lên app | Claude | xong | `tools/build-steel-hydraulics-data.js` (mới), `app/steel-hydraulics-data.js` (sinh từ database), `app/steel-hydraulics-finder.js` (mới), `app/app.js` (khởi tạo/kích hoạt dòng), `app/index.template`, `app/styles.css` (nếu cần), `Material-Finder.html`, `tools/test-steel-hydraulics-*.js` (mới), `tools/test-compare-pdf-ui.js`, `tools/test-compare-uniform-ui.js` | Chủ dự án: "tiếp tục bổ sung dữ liệu của evertz"; dữ liệu do Codex bàn giao, không sửa database |
 | Cân lại cột bảng kích thước/cấu hình trong hộp chi tiết (cáp xích, thiết bị oxy) | Claude | xong | `app/styles.css` (luật riêng cho `.cable-config-table`, `.oxygen-config-table`, `.wide-table-wrap`), `app/cable-drag-chain-finder.js`, `app/oxygen-burning-finder.js`, `Material-Finder.html` | Chủ dự án báo "phân bố kích cỡ chưa hợp lý" |
 | Bổ sung dữ liệu thiết bị ngành thép VUHŽ | Codex | xong | `docs/superpowers/specs/2026-11-19-vuhz-steel-equipment-data-design.md`, `docs/superpowers/plans/2026-11-19-vuhz-steel-equipment-data.md`, `database/_system/brands.json`, `database/_incoming/steel-equipment/`, `database/catalogs/steel/steel-equipment/`, `tools/tests/vuhz-steel-equipment-data.test.js`, `tools/tests/database-foundation.test.js` | 10 dòng/hệ thống `needs-review`; chỉ database, chưa đưa lên app; commit dữ liệu `c281391` |
@@ -45,6 +45,12 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-19 · Claude (ảnh dòng Evertz)
+- 12/27 mã có ảnh chính hãng (webp, `app/assets/steel-hydraulics/`, ~190 KB, nhúng qua `INLINE_IMAGE_FILES`): HP²compact, EHT Min-Flow, ESD, System 01/02 (sơ đồ hệ thống của hãng), Coolectro, Coolectro PRO, Phragmspray (+PRO dùng chung ảnh), Pistonspray (+PRO dùng chung ảnh), i-Jet. Ảnh ghép theo đoạn văn đứng cạnh ảnh trên trang Evertz (ảnh không có alt).
+- Cố ý để trống: HP²duraseal (hãng chỉ có khung hình cắt dùng cho hiệu ứng), HP²scaledown (giải pháp, không có ảnh sản phẩm), EHSd/EPSd/EPSr (chỉ có một ảnh chung, không phân biệt được), 10 mã phụ tùng (trang tồn kho KIDUCO không có ảnh).
+- Database: chỉ chèn khối `images` vào 12 bản ghi, giữ nguyên định dạng của Codex. Giao diện: dịch thêm các giá trị chữ của hãng sang tiếng Việt.
+- Kiểm tra: `test-steel-hydraulics-build/ui` (12 thẻ có ảnh), `test-compare-pdf-ui`, `test-detail-images-ui` (1760 sản phẩm, không tràn khung), `tools/tests` 78/78 đạt.
 
 ### 2026-11-19 · Claude (đưa dòng Evertz lên app)
 - Đối chiếu nhanh dữ liệu Codex với trang hãng (pilot 8 W, pitch > 25 mm, 10 Hz, DN12/DN16 của Coolectro®PRO; tuổi thọ 5x của HP²duraseal): khớp. Không sửa database.

@@ -55,6 +55,7 @@ async function scenario() {
     planned: !!document.getElementById('linePlaceholder') && !document.getElementById('linePlaceholder').hidden,
     cardCount: cards().length,
     drawnVisuals: host.querySelectorAll('.material-image svg').length,
+    cardsWithPhoto: cards().filter(c => c.querySelector('.material-image img[src^="data:image/webp"]')).length,
     compareButtons: host.querySelectorAll('#hydraulicsCards [data-compare-id]').length,
     outline: [...filters.querySelectorAll('.criteria-group-title, .gland-field > span')].map(el => (el.matches('.criteria-group-title') ? '# ' : '') + el.textContent.replace(/\s+/g, ' ').trim()),
     familyOptions: [...document.getElementById('hydraulicsFamily').options].slice(1).map(o => o.textContent.trim()),
@@ -101,6 +102,7 @@ function check(r) {
   assert.equal(r.planned, false, 'line is active, not a placeholder');
   assert.equal(r.cardCount, 27, 'all 27 Evertz records shown');
   assert.equal(r.drawnVisuals, 0, 'no drawn illustrations');
+  assert.equal(r.cardsWithPhoto, 12, 'manufacturer photos embedded for 12 records');
   assert.equal(r.compareButtons, 27, 'every card has a compare button');
   assert.deepEqual(r.outline, ['# Điều kiện lựa chọn', 'Ứng dụng', 'Mức dữ liệu', 'Chủng loại', 'Cỡ van (DN)', 'Cách điều khiển van', '# Hãng và tồn kho', 'Hãng sản xuất', 'Tình trạng tồn kho'], 'criteria panel layout');
   assert.deepEqual(r.familyOptions, ['Tẩy gỉ cao áp (descaling) (7)', 'Làm mát trục cán (roll cooling) (10)', 'Làm mát dây chuyền cán (7)', 'Truyền động thủy lực (1)']);

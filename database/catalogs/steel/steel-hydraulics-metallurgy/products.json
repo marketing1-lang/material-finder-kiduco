@@ -55,7 +55,15 @@
       }
     ],
     "notes": ["Cụm chức năng và bố trí thực tế được thiết kế theo hệ thống; cần bản vẽ và dữ liệu chọn van của hãng."],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/steel-hydraulics/evertz-hydrotechnik-hp2-compact.webp",
+        "pageUrl": "https://www.evertz-hydro.com/en/products-applications/descaling/technology/",
+        "title": "Ảnh sản phẩm trên web Evertz Hydrotechnik",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -113,7 +121,15 @@
       }
     ],
     "notes": ["Độ lệch lưu lượng tối thiểu ≤5% là giá trị hãng công bố dựa trên tính toán và mô phỏng; cần tính toán theo bơm cụ thể."],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/steel-hydraulics/evertz-hydrotechnik-eht-min-flow.webp",
+        "pageUrl": "https://www.evertz-hydro.com/en/products-applications/descaling/technology/",
+        "title": "Ảnh sản phẩm trên web Evertz Hydrotechnik",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -142,7 +158,15 @@
       }
     ],
     "notes": ["Số vùng, số béc và cơ cấu điều chỉnh phụ thuộc phối liệu và dây chuyền; cần Evertz thiết kế theo dự án."],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/steel-hydraulics/evertz-hydrotechnik-esd-selective-descaling.webp",
+        "pageUrl": "https://www.evertz-hydro.com/en/products-applications/descaling/technology/",
+        "title": "Ảnh sản phẩm trên web Evertz Hydrotechnik",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -170,7 +194,15 @@
       }
     ],
     "notes": ["Đây là cấu trúc hệ thống tham khảo, không phải một cấu hình đặt hàng cố định."],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/steel-hydraulics/evertz-hydrotechnik-descaling-system-01.webp",
+        "pageUrl": "https://www.evertz-hydro.com/en/products-applications/descaling/systems/",
+        "title": "Sơ đồ hệ thống trên web Evertz Hydrotechnik",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -197,7 +229,15 @@
       }
     ],
     "notes": ["Trang hãng dùng cả cách gọi HP plunger pumps và HP piston pumps trong mô tả sơ đồ; cần xác nhận loại bơm theo dự án."],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/steel-hydraulics/evertz-hydrotechnik-descaling-system-02.webp",
+        "pageUrl": "https://www.evertz-hydro.com/en/products-applications/descaling/systems/",
+        "title": "Sơ đồ hệ thống trên web Evertz Hydrotechnik",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -310,7 +350,15 @@
       }
     ],
     "notes": ["Các tổ hợp ưu tiên trên trang hãng vẫn có thể thay đổi theo dự án; cần chọn van và pilot theo dữ liệu hệ thống."],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/steel-hydraulics/evertz-hydrotechnik-coolectro.webp",
+        "pageUrl": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/systems/",
+        "title": "Ảnh sản phẩm trên web Evertz Hydrotechnik",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -363,7 +411,15 @@
       "Công suất pilot 8 W trên trang hãng áp dụng cho pilot PRO có chức năng hạ công suất tích hợp.",
       "Nguồn hãng hiện hành và brochure 2020 công bố giới hạn pitch/tần số khác nhau; phải xác nhận cấu hình áp dụng với Evertz trước khi chọn hàng."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/steel-hydraulics/evertz-hydrotechnik-coolectro-pro.webp",
+        "pageUrl": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/systems/",
+        "title": "Ảnh sản phẩm trên web Evertz Hydrotechnik",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -415,7 +471,15 @@
       }
     ],
     "notes": ["Trang hãng hiện hành nêu 3 Hz còn brochure 2020 nêu 2 Hz cho cấu hình điều khiển trực tiếp; phải xác nhận phiên bản áp dụng với Evertz."],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/steel-hydraulics/evertz-hydrotechnik-phragmspray.webp",
+        "pageUrl": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/systems/",
+        "title": "Ảnh sản phẩm trên web Evertz Hydrotechnik",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -449,7 +513,15 @@
       }
     ],
     "notes": ["Cấu hình PRO trên trang hãng là hệ điều khiển trực tiếp; cần xác nhận pilot và bố trí cụ thể khi chọn hàng."],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/steel-hydraulics/evertz-hydrotechnik-phragmspray.webp",
+        "pageUrl": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/systems/",
+        "title": "Ảnh sản phẩm trên web Evertz Hydrotechnik",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -483,7 +555,15 @@
       }
     ],
     "notes": ["Tần số tối đa 5 Hz được hãng chú thích cho cấu hình điều khiển trực tiếp."],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/steel-hydraulics/evertz-hydrotechnik-pistonspray.webp",
+        "pageUrl": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/systems/",
+        "title": "Ảnh sản phẩm trên web Evertz Hydrotechnik",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -517,7 +597,15 @@
       }
     ],
     "notes": ["Công suất pilot 8 W trên trang hãng áp dụng cho pilot PRO có chức năng hạ công suất tích hợp."],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/steel-hydraulics/evertz-hydrotechnik-pistonspray.webp",
+        "pageUrl": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/systems/",
+        "title": "Ảnh sản phẩm trên web Evertz Hydrotechnik",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -544,7 +632,15 @@
       }
     ],
     "notes": ["Nguồn công khai chưa nêu mã đặt hàng, góc phun hoặc lưu lượng cho toàn bộ dải i-Jet; cần datasheet theo cấu hình."],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/steel-hydraulics/evertz-hydrotechnik-i-jet.webp",
+        "pageUrl": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/systems/",
+        "title": "Ảnh sản phẩm trên web Evertz Hydrotechnik",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,

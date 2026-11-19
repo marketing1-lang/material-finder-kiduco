@@ -83,7 +83,7 @@ root.STEEL_HYDRAULICS_DATA={
         ],
         "design_standard": "PED 2014/68/EU"
       },
-      "image": null,
+      "image": "assets/steel-hydraulics/evertz-hydrotechnik-hp2-compact.webp",
       "sources": [
         {
           "title": "Evertz Hydrotechnik — Descaling technology: HP²compact",
@@ -173,7 +173,7 @@ root.STEEL_HYDRAULICS_DATA={
         "pressure_reduction_element": "Multistage orifice",
         "design": "Length- and pressure-variable custom design"
       },
-      "image": null,
+      "image": "assets/steel-hydraulics/evertz-hydrotechnik-eht-min-flow.webp",
       "sources": [
         {
           "title": "Evertz Hydrotechnik — Descaling technology: EHT Min-Flow",
@@ -217,7 +217,7 @@ root.STEEL_HYDRAULICS_DATA={
         "valve_integration": "Fully integrated electro-hydraulic valve technology",
         "replaceable_wear_components": true
       },
-      "image": null,
+      "image": "assets/steel-hydraulics/evertz-hydrotechnik-esd-selective-descaling.webp",
       "sources": [
         {
           "title": "Evertz Hydrotechnik — Descaling technology: ESD",
@@ -263,7 +263,7 @@ root.STEEL_HYDRAULICS_DATA={
           "Descaling ramp or selective descaling"
         ]
       },
-      "image": null,
+      "image": "assets/steel-hydraulics/evertz-hydrotechnik-descaling-system-01.webp",
       "sources": [
         {
           "title": "Evertz Hydrotechnik — Descaling systems: System 01",
@@ -308,7 +308,7 @@ root.STEEL_HYDRAULICS_DATA={
           "Descaler with variable adjustment"
         ]
       },
-      "image": null,
+      "image": "assets/steel-hydraulics/evertz-hydrotechnik-descaling-system-02.webp",
       "sources": [
         {
           "title": "Evertz Hydrotechnik — Descaling systems: System 02",
@@ -474,7 +474,7 @@ root.STEEL_HYDRAULICS_DATA={
         "pilot_power_w": 2,
         "pwm_suitable": true
       },
-      "image": null,
+      "image": "assets/steel-hydraulics/evertz-hydrotechnik-coolectro.webp",
       "sources": [
         {
           "title": "Evertz Hydrotechnik — Roll cooling valve systems: Coolectro®",
@@ -534,7 +534,7 @@ root.STEEL_HYDRAULICS_DATA={
         "pilot_power_w": 8,
         "pwm_suitable": true
       },
-      "image": null,
+      "image": "assets/steel-hydraulics/evertz-hydrotechnik-coolectro-pro.webp",
       "sources": [
         {
           "title": "Evertz Hydrotechnik — Roll cooling valve systems: Coolectro®PRO",
@@ -604,7 +604,7 @@ root.STEEL_HYDRAULICS_DATA={
         "pilot_power_w": 2,
         "diaphragm_material": "Multistage stainless steel"
       },
-      "image": null,
+      "image": "assets/steel-hydraulics/evertz-hydrotechnik-phragmspray.webp",
       "sources": [
         {
           "title": "Evertz Hydrotechnik — Roll cooling valve systems: Phragmspray®",
@@ -660,7 +660,7 @@ root.STEEL_HYDRAULICS_DATA={
         "pilot_power_w": 8,
         "diaphragm_material": "Multistage stainless steel"
       },
-      "image": null,
+      "image": "assets/steel-hydraulics/evertz-hydrotechnik-phragmspray.webp",
       "sources": [
         {
           "title": "Evertz Hydrotechnik — Roll cooling valve systems: Phragmspray®PRO",
@@ -714,7 +714,7 @@ root.STEEL_HYDRAULICS_DATA={
         "switching_frequency_max_hz": 5,
         "pilot_power_w": 2
       },
-      "image": null,
+      "image": "assets/steel-hydraulics/evertz-hydrotechnik-pistonspray.webp",
       "sources": [
         {
           "title": "Evertz Hydrotechnik — Roll cooling valve systems: Pistonspray®",
@@ -767,7 +767,7 @@ root.STEEL_HYDRAULICS_DATA={
         "switching_frequency_max_hz": 5,
         "pilot_power_w": 8
       },
-      "image": null,
+      "image": "assets/steel-hydraulics/evertz-hydrotechnik-pistonspray.webp",
       "sources": [
         {
           "title": "Evertz Hydrotechnik — Roll cooling valve systems: Pistonspray®PRO",
@@ -807,7 +807,7 @@ root.STEEL_HYDRAULICS_DATA={
         "spray_pattern": "Stable and reproducible",
         "mounting_feature": "Machined nozzle cover for tolerance-free positioning"
       },
-      "image": null,
+      "image": "assets/steel-hydraulics/evertz-hydrotechnik-i-jet.webp",
       "sources": [
         {
           "title": "Evertz Hydrotechnik — Roll cooling systems: i-Jet® nozzle",
