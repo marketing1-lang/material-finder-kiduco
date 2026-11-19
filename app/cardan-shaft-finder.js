@@ -13,10 +13,11 @@ const format=value=>new Intl.NumberFormat('vi-VN',{maximumFractionDigits:2}).for
 
 const JOINT_LABELS={'bearing':'Khớp ổ lăn (bearing type)','cross-pin':'Khớp chốt chữ thập (cross-pin)','CVJ':'Khớp đồng tốc (CVJ)','':'Trục Cardan / trục vạn năng'};
 const jointLabel=value=>JOINT_LABELS[value||'']||value;
-const TORQUE_KIND={'functional-limit':'Mô-men giới hạn chức năng Tcs','td1':'Mô-men TD1 (catalogue UB)','nominal':'Mô-men danh định'};
-const FATIGUE_KIND={'fatigue':'Mô-men mỏi Tdw','td2':'Mô-men TD2 (catalogue UB)'};
+const TORQUE_KIND={'functional-limit':'Mô-men giới hạn chức năng Tcs','td1':'Mô-men TD1 (catalogue UB)','mk':'Mô-men định mức Mk (MAINA)','nominal':'Mô-men danh định'};
+const FATIGUE_KIND={'fatigue':'Mô-men mỏi Tdw','td2':'Mô-men TD2 (catalogue UB)','mdw':'Mô-men tải đổi chiều MDW (MAINA)'};
+const TORQUE_SHORT={'functional-limit':'Mô-men Tcs','td1':'Mô-men TD1','mk':'Mô-men Mk','nominal':'Mô-men danh định'};
 const DIAMETER_KIND={'flange':'Đường kính mặt bích A','turning':'Đường kính quay','rotation':'Đường kính quay','outer':'Đường kính D (catalogue)'};
-const SPEC_LABELS={product_family:'Dòng sản phẩm',type_codes:'Mã kiểu',turning_diameter_range_mm:'Cặp đường kính quay',stroke:'Hành trình',design_basis:'Cơ sở thiết kế',
+const SPEC_LABELS={product_family:'Dòng sản phẩm',type_codes:'Mã kiểu / kiểu trục',turning_diameter_range_mm:'Cặp đường kính quay',stroke:'Hành trình',design_basis:'Cơ sở thiết kế',
   series_type:'Kiểu series',rotation_diameter_class:'Cấp đường kính quay',length_compensation:'Có bù chiều dài'};
 const VALUE_TEXT={'strengthened':'Tăng cường','standard':'Tiêu chuẩn','Tailor-made':'Thiết kế theo yêu cầu'};
 function specValue(value){
@@ -90,7 +91,7 @@ function create({data,filters,results,announce}){
   const limit=(label,value)=>`<span class="limit-row"><span class="limit-lbl">${esc(label)}:</span><strong>${esc(value)}</strong></span>`;
   function renderCard(p){
     const facts=[];
-    if(p.torque.range)facts.push([p.torque.kind==='nominal'?'Mô-men danh định':p.torque.kind==='td1'?'Mô-men TD1':'Mô-men Tcs',torqueLabel(p)]);
+    if(p.torque.range)facts.push([TORQUE_SHORT[p.torque.kind],torqueLabel(p)]);
     if(p.angle_max_deg)facts.push(['Góc lệch tối đa',angleLabel(p)]);
     if(p.diameter.range)facts.push([DIAMETER_KIND[p.diameter.kind],diameterLabel(p)]);
     if(p.size_table&&facts.length<3)facts.push(['Số cỡ',sizesLabel(p)]);
@@ -110,7 +111,7 @@ function create({data,filters,results,announce}){
   function renderShell(cardsHtml,n){
     results.innerHTML=`<div class="results-header-container nozzle-tools"><div class="catalog-tools"><label for="cardanSearch">Tìm khớp nối Cardan</label><div class="search-input-wrap"><svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg><input id="cardanSearch" type="search" placeholder="Tìm UL150, UT225, SWC, MAINA..." value="${esc(state.query)}"></div><div class="matched-criteria-badge"><span class="matched-badge-text">Dòng phù hợp:</span><strong class="matched-badge-count" id="cardanResultCount">${n}</strong></div></div></div>
       <div class="materials-scroll-pane">
-        <div class="gland-safety-note"><strong>Lưu ý chọn Cardan:</strong> mỗi hãng công bố mô-men theo định nghĩa khác nhau (UJ Tech: Tcs giới hạn chức năng / Tdw mỏi; MAUD: danh định) — bộ lọc so với giá trị lớn nhất hãng công bố, phải kiểm tra lại hệ số làm việc và tuổi thọ ổ lăn theo catalogue. Dòng chưa công bố mô-men / góc lệch sẽ bị loại khi lọc theo giá trị đó. Dữ liệu đang chờ kỹ thuật KIDUCO duyệt.</div>
+        <div class="gland-safety-note"><strong>Lưu ý chọn Cardan:</strong> mỗi hãng công bố mô-men theo định nghĩa khác nhau (UJ Tech: Tcs giới hạn chức năng / Tdw mỏi; MAINA: Mk / MDSch / MDW; MAUD: danh định) — bộ lọc so với giá trị lớn nhất hãng công bố, phải kiểm tra lại hệ số làm việc và tuổi thọ ổ lăn theo catalogue. Dòng chưa công bố mô-men / góc lệch sẽ bị loại khi lọc theo giá trị đó. Dữ liệu đang chờ kỹ thuật KIDUCO duyệt.</div>
         <div id="cardanCards" class="material-grid nozzle-grid">${cardsHtml}</div>
         <div id="cardanEmpty" class="empty-state"${n?' hidden':''}><h3>Không có dòng phù hợp</h3><p>Hãy giảm mô-men hoặc góc lệch yêu cầu.</p><button type="button" class="primary-button" data-cardan-reset>Đặt lại bộ lọc</button></div>
       </div>
@@ -132,6 +133,8 @@ function create({data,filters,results,announce}){
     const rows=[];
     if(p.torque.range)rows.push([TORQUE_KIND[p.torque.kind],torqueLabel(p)]);
     if(p.fatigue_torque_nm)rows.push([FATIGUE_KIND[p.fatigue_kind],fatigueLabel(p)]);
+    if(p.pulsating_torque_nm)rows.push(['Mô-men tải xung MDSch (MAINA)',rangeText(p.pulsating_torque_nm,torqueText)]);
+    if(p.catalogue_series)rows.push(['Series trong catalogue',p.catalogue_series]);
     if(p.angle_max_deg)rows.push(['Góc lệch tối đa mỗi khớp',angleLabel(p)]);
     if(p.diameter.range)rows.push([DIAMETER_KIND[p.diameter.kind],diameterLabel(p)]);
     if(p.bore_diameter_mm)rows.push(['Đường kính lỗ d',rangeText(p.bore_diameter_mm,v=>`${format(v)} mm`)]);
@@ -143,7 +146,7 @@ function create({data,filters,results,announce}){
   function sizeTable(p){
     if(!p.size_table)return '';
     const cols=p.size_table.columns;
-    return `<div class="wide-table-wrap"><table class="cable-config-table"><thead><tr><th>Cỡ</th>${cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${p.size_table.rows.map(r=>`<tr><td><strong>${esc(r.size)}</strong></td>${cols.map(c=>`<td>${esc(r.values[c]??'—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="detail-note">Giữ nguyên ký hiệu và đơn vị của catalogue UJ Tech 2015 (trang PDF ${esc(p.size_table.page)}); "Customize" = theo thiết kế riêng.</p>`;
+    return `<div class="wide-table-wrap"><table class="cable-config-table"><thead><tr><th>Cỡ</th>${cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${p.size_table.rows.map(r=>`<tr><td><strong>${esc(r.size)}</strong></td>${cols.map(c=>`<td>${esc(r.values[c]??'—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="detail-note">Giữ nguyên ký hiệu và đơn vị của catalogue ${p.brand==='MAINA'?'MAINA 250G':'UJ Tech 2015'} (trang PDF ${esc(p.size_table.page)})${p.brand==='MAINA'?'':'; "Customize" = theo thiết kế riêng'}.</p>`;
   }
   const sizeLines=p=>p.size_table?p.size_table.rows.map(r=>`${r.size}: ${p.size_table.columns.slice(0,4).map(c=>`${c} ${r.values[c]??'—'}`).join('; ')}`):[];
   function renderDetail(p){

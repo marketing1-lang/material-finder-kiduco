@@ -18,15 +18,18 @@ const output = path.join(root, 'app', 'cardan-shaft-data.js');
 
 const LIFTED = new Set(['product_level', 'joint_type', 'size_count', 'catalogue_size_table', 'functional_limit_torque_nm', 'fatigue_torque_nm',
   'td1_torque_nm', 'td2_torque_nm', 'nominal_torque_knm', 'max_deflection_angle_deg', 'max_axis_angle_deg', 'flange_diameter_mm', 'swing_diameter_mm',
-  'outer_diameter_mm', 'bore_diameter_mm', 'turning_diameter_mm', 'rotation_diameter_mm', 'max_rotation_diameter_mm', 'max_speed_rpm']);
+  'outer_diameter_mm', 'bore_diameter_mm', 'turning_diameter_mm', 'rotation_diameter_mm', 'max_rotation_diameter_mm', 'max_speed_rpm',
+  'rating_torque_mk_knm', 'pulsating_torque_mdsch_knm', 'alternating_torque_mdw_knm', 'catalogue_series']);
 const range = (v, scale = 1) => (v && Number.isFinite(v.min) ? { min: v.min * scale, max: v.max * scale } : null);
 
-// Loại mô-men chính để lọc: ưu tiên mô-men giới hạn chức năng (UJ Tech), rồi TD1 (UB), rồi mô-men danh định (MAUD).
+// Loại mô-men chính để lọc: ưu tiên mô-men giới hạn chức năng (UJ Tech), rồi TD1 (UB), rồi Mk (MAINA), rồi mô-men danh định (MAUD).
 function torque(spec) {
   const tcs = range(spec.functional_limit_torque_nm);
   if (tcs) return { kind: 'functional-limit', range: tcs };
   const td1 = range(spec.td1_torque_nm);
   if (td1) return { kind: 'td1', range: td1 };
+  const mk = range(spec.rating_torque_mk_knm, 1000);
+  if (mk) return { kind: 'mk', range: mk };
   const nominal = range(spec.nominal_torque_knm, 1000);
   if (nominal) return { kind: 'nominal', range: nominal };
   return { kind: null, range: null };
@@ -60,8 +63,10 @@ function buildCardanShaftData({ write = true } = {}) {
       status: record.status,
       stock_status: 'Chưa xác nhận tồn kho',
       torque: torque(spec),
-      fatigue_torque_nm: range(spec.fatigue_torque_nm) || range(spec.td2_torque_nm),
-      fatigue_kind: spec.fatigue_torque_nm ? 'fatigue' : spec.td2_torque_nm ? 'td2' : null,
+      fatigue_torque_nm: range(spec.fatigue_torque_nm) || range(spec.td2_torque_nm) || range(spec.alternating_torque_mdw_knm, 1000),
+      fatigue_kind: spec.fatigue_torque_nm ? 'fatigue' : spec.td2_torque_nm ? 'td2' : spec.alternating_torque_mdw_knm ? 'mdw' : null,
+      pulsating_torque_nm: range(spec.pulsating_torque_mdsch_knm, 1000),
+      catalogue_series: spec.catalogue_series || '',
       angle_max_deg: angle,
       diameter: diameter(spec),
       bore_diameter_mm: range(spec.bore_diameter_mm),

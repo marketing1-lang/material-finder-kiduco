@@ -25,6 +25,8 @@ root.CARDAN_SHAFT_DATA={
         "max": 15800
       },
       "fatigue_kind": "td2",
+      "pulsating_torque_nm": null,
+      "catalogue_series": "",
       "angle_max_deg": {
         "min": 14,
         "max": 18
@@ -187,6 +189,8 @@ root.CARDAN_SHAFT_DATA={
       },
       "fatigue_torque_nm": null,
       "fatigue_kind": null,
+      "pulsating_torque_nm": null,
+      "catalogue_series": "",
       "angle_max_deg": null,
       "diameter": {
         "kind": "outer",
@@ -466,6 +470,8 @@ root.CARDAN_SHAFT_DATA={
         "max": 1419
       },
       "fatigue_kind": "fatigue",
+      "pulsating_torque_nm": null,
+      "catalogue_series": "",
       "angle_max_deg": {
         "min": 30,
         "max": 30
@@ -750,20 +756,911 @@ root.CARDAN_SHAFT_DATA={
       "status": "needs-review",
       "stock_status": "Chưa xác nhận tồn kho",
       "torque": {
-        "kind": null,
-        "range": null
+        "kind": "functional-limit",
+        "range": {
+          "min": 16,
+          "max": 15200
+        }
       },
-      "fatigue_torque_nm": null,
-      "fatigue_kind": null,
-      "angle_max_deg": null,
+      "fatigue_torque_nm": {
+        "min": 5,
+        "max": 5067
+      },
+      "fatigue_kind": "fatigue",
+      "pulsating_torque_nm": null,
+      "catalogue_series": "",
+      "angle_max_deg": {
+        "min": 30,
+        "max": 30
+      },
       "diameter": {
-        "kind": null,
-        "range": null
+        "kind": "outer",
+        "range": {
+          "min": 12,
+          "max": 100
+        }
       },
-      "bore_diameter_mm": null,
-      "max_speed_rpm": null,
-      "size_count": 0,
-      "size_table": null,
+      "bore_diameter_mm": {
+        "min": 6,
+        "max": 50
+      },
+      "max_speed_rpm": {
+        "min": 300,
+        "max": 2500
+      },
+      "size_count": 28,
+      "size_table": {
+        "page": 12,
+        "columns": [
+          "Allowable conditional variable",
+          "Max. Speed min¯¹",
+          "Tcs Nm",
+          "Tdw Nm",
+          "β (angle) °",
+          "d mm",
+          "D mm",
+          "LC mm",
+          "L mm",
+          "C mm",
+          "E mm",
+          "P mm",
+          "K mm",
+          "t mm",
+          "M mm",
+          "KC (Rubber) mm",
+          "DQ mm",
+          "EQ mm",
+          "I mm",
+          "R mm",
+          "JQ mm",
+          "KQ mm",
+          "tQ mm",
+          "Ts kg",
+          "Weight g"
+        ],
+        "rows": [
+          {
+            "size": "UC06-D12",
+            "values": {
+              "Allowable conditional variable": "32000",
+              "Max. Speed min¯¹": "2500",
+              "Tcs Nm": "16",
+              "Tdw Nm": "5",
+              "β (angle) °": "30",
+              "d mm": "6",
+              "D mm": "12",
+              "LC mm": "31",
+              "L mm": "15.5",
+              "C mm": "9",
+              "E mm": "4.5",
+              "P mm": "3",
+              "K mm": "-",
+              "t mm": "-",
+              "M mm": "3",
+              "KC (Rubber) mm": "-",
+              "DQ mm": "-",
+              "EQ mm": "-",
+              "I mm": "-",
+              "R mm": "-",
+              "JQ mm": "-",
+              "KQ mm": "-",
+              "tQ mm": "-",
+              "Ts kg": "530",
+              "Weight g": "15"
+            }
+          },
+          {
+            "size": "UC08-D15",
+            "values": {
+              "Allowable conditional variable": "48000",
+              "Max. Speed min¯¹": "2200",
+              "Tcs Nm": "35",
+              "Tdw Nm": "12",
+              "β (angle) °": "30",
+              "d mm": "8",
+              "D mm": "15",
+              "LC mm": "36",
+              "L mm": "18",
+              "C mm": "10",
+              "E mm": "5",
+              "P mm": "3.5",
+              "K mm": "-",
+              "t mm": "-",
+              "M mm": "3",
+              "KC (Rubber) mm": "25",
+              "DQ mm": "-",
+              "EQ mm": "-",
+              "I mm": "-",
+              "R mm": "-",
+              "JQ mm": "-",
+              "KQ mm": "-",
+              "tQ mm": "-",
+              "Ts kg": "784",
+              "Weight g": "30"
+            }
+          },
+          {
+            "size": "UC10-D19",
+            "values": {
+              "Allowable conditional variable": "80000",
+              "Max. Speed min¯¹": "2000",
+              "Tcs Nm": "83",
+              "Tdw Nm": "27",
+              "β (angle) °": "30",
+              "d mm": "10",
+              "D mm": "19",
+              "LC mm": "42",
+              "L mm": "21",
+              "C mm": "12",
+              "E mm": "6",
+              "P mm": "4.5",
+              "K mm": "3 (4)",
+              "t mm": "11.4 (11.5)",
+              "M mm": "5",
+              "KC (Rubber) mm": "32",
+              "DQ mm": "-",
+              "EQ mm": "-",
+              "I mm": "-",
+              "R mm": "-",
+              "JQ mm": "-",
+              "KQ mm": "-",
+              "tQ mm": "-",
+              "Ts kg": "1300",
+              "Weight g": "55"
+            }
+          },
+          {
+            "size": "UC10-D20",
+            "values": {
+              "Allowable conditional variable": "80000",
+              "Max. Speed min¯¹": "2000",
+              "Tcs Nm": "185",
+              "Tdw Nm": "62",
+              "β (angle) °": "30",
+              "d mm": "10",
+              "D mm": "20",
+              "LC mm": "68",
+              "L mm": "34",
+              "C mm": "23",
+              "E mm": "9",
+              "P mm": "-",
+              "K mm": "3 (4)",
+              "t mm": "11.4 (11.5)",
+              "M mm": "3",
+              "KC (Rubber) mm": "32",
+              "DQ mm": "-",
+              "EQ mm": "-",
+              "I mm": "-",
+              "R mm": "-",
+              "JQ mm": "-",
+              "KQ mm": "-",
+              "tQ mm": "-",
+              "Ts kg": "1450",
+              "Weight g": "130"
+            }
+          },
+          {
+            "size": "UC12-D23",
+            "values": {
+              "Allowable conditional variable": "121000",
+              "Max. Speed min¯¹": "1800",
+              "Tcs Nm": "140",
+              "Tdw Nm": "46",
+              "β (angle) °": "30",
+              "d mm": "12",
+              "D mm": "23",
+              "LC mm": "52",
+              "L mm": "26",
+              "C mm": "15",
+              "E mm": "7.5",
+              "P mm": "5",
+              "K mm": "4 (4)",
+              "t mm": "13.8 (13.5)",
+              "M mm": "5",
+              "KC (Rubber) mm": "35",
+              "DQ mm": "-",
+              "EQ mm": "-",
+              "I mm": "-",
+              "R mm": "-",
+              "JQ mm": "-",
+              "KQ mm": "-",
+              "tQ mm": "-",
+              "Ts kg": "2300",
+              "Weight g": "110"
+            }
+          },
+          {
+            "size": "UC12-D24",
+            "values": {
+              "Allowable conditional variable": "121000",
+              "Max. Speed min¯¹": "1800",
+              "Tcs Nm": "200",
+              "Tdw Nm": "67",
+              "β (angle) °": "30",
+              "d mm": "12",
+              "D mm": "24",
+              "LC mm": "84",
+              "L mm": "42",
+              "C mm": "29",
+              "E mm": "14",
+              "P mm": "-",
+              "K mm": "4 (4)",
+              "t mm": "13.8 (13.5)",
+              "M mm": "4",
+              "KC (Rubber) mm": "-",
+              "DQ mm": "-",
+              "EQ mm": "-",
+              "I mm": "-",
+              "R mm": "-",
+              "JQ mm": "-",
+              "KQ mm": "-",
+              "tQ mm": "-",
+              "Ts kg": "3300",
+              "Weight g": "200"
+            }
+          },
+          {
+            "size": "UC14-D26",
+            "values": {
+              "Allowable conditional variable": "151000",
+              "Max. Speed min¯¹": "1600",
+              "Tcs Nm": "200",
+              "Tdw Nm": "66",
+              "β (angle) °": "30",
+              "d mm": "14",
+              "D mm": "26",
+              "LC mm": "59",
+              "L mm": "29.5",
+              "C mm": "17",
+              "E mm": "8.5",
+              "P mm": "5.8",
+              "K mm": "5 (5)",
+              "t mm": "16.3 (16)",
+              "M mm": "6",
+              "KC (Rubber) mm": "40",
+              "DQ mm": "-",
+              "EQ mm": "-",
+              "I mm": "-",
+              "R mm": "-",
+              "JQ mm": "-",
+              "KQ mm": "-",
+              "tQ mm": "-",
+              "Ts kg": "2600",
+              "Weight g": "155"
+            }
+          },
+          {
+            "size": "UC14-D28",
+            "values": {
+              "Allowable conditional variable": "151000",
+              "Max. Speed min¯¹": "1600",
+              "Tcs Nm": "500",
+              "Tdw Nm": "167",
+              "β (angle) °": "30",
+              "d mm": "14",
+              "D mm": "28",
+              "LC mm": "94",
+              "L mm": "47",
+              "C mm": "31.5",
+              "E mm": "15",
+              "P mm": "-",
+              "K mm": "5 (5)",
+              "t mm": "16.3 (16)",
+              "M mm": "5",
+              "KC (Rubber) mm": "-",
+              "DQ mm": "-",
+              "EQ mm": "-",
+              "I mm": "-",
+              "R mm": "-",
+              "JQ mm": "-",
+              "KQ mm": "-",
+              "tQ mm": "-",
+              "Ts kg": "4700",
+              "Weight g": "400"
+            }
+          },
+          {
+            "size": "UC16-D30",
+            "values": {
+              "Allowable conditional variable": "200000",
+              "Max. Speed min¯¹": "1400",
+              "Tcs Nm": "310",
+              "Tdw Nm": "102",
+              "β (angle) °": "30",
+              "d mm": "16",
+              "D mm": "30",
+              "LC mm": "74",
+              "L mm": "37",
+              "C mm": "22",
+              "E mm": "11",
+              "P mm": "6.5",
+              "K mm": "5 (5)",
+              "t mm": "18.3 (18)",
+              "M mm": "6",
+              "KC (Rubber) mm": "46",
+              "DQ mm": "-",
+              "EQ mm": "-",
+              "I mm": "-",
+              "R mm": "-",
+              "JQ mm": "-",
+              "KQ mm": "-",
+              "tQ mm": "-",
+              "Ts kg": "3900",
+              "Weight g": "260"
+            }
+          },
+          {
+            "size": "UC16-D32",
+            "values": {
+              "Allowable conditional variable": "200000",
+              "Max. Speed min¯¹": "1400",
+              "Tcs Nm": "600",
+              "Tdw Nm": "200",
+              "β (angle) °": "30",
+              "d mm": "16",
+              "D mm": "32",
+              "LC mm": "104",
+              "L mm": "52",
+              "C mm": "34.5",
+              "E mm": "17",
+              "P mm": "-",
+              "K mm": "5 (5)",
+              "t mm": "18.3 (18)",
+              "M mm": "5",
+              "KC (Rubber) mm": "-",
+              "DQ mm": "-",
+              "EQ mm": "-",
+              "I mm": "-",
+              "R mm": "-",
+              "JQ mm": "-",
+              "KQ mm": "-",
+              "tQ mm": "-",
+              "Ts kg": "5480",
+              "Weight g": "520"
+            }
+          },
+          {
+            "size": "UC18-D33",
+            "values": {
+              "Allowable conditional variable": "232000",
+              "Max. Speed min¯¹": "1200",
+              "Tcs Nm": "400",
+              "Tdw Nm": "132",
+              "β (angle) °": "30",
+              "d mm": "18",
+              "D mm": "32",
+              "LC mm": "81",
+              "L mm": "40.5",
+              "C mm": "23.5",
+              "E mm": "11.75",
+              "P mm": "7",
+              "K mm": "6 (5)",
+              "t mm": "20.8 (20)",
+              "M mm": "6",
+              "KC (Rubber) mm": "52",
+              "DQ mm": "-",
+              "EQ mm": "-",
+              "I mm": "-",
+              "R mm": "-",
+              "JQ mm": "-",
+              "KQ mm": "-",
+              "tQ mm": "-",
+              "Ts kg": "4400",
+              "Weight g": "345"
+            }
+          },
+          {
+            "size": "UC18-D36",
+            "values": {
+              "Allowable conditional variable": "232000",
+              "Max. Speed min¯¹": "1200",
+              "Tcs Nm": "900",
+              "Tdw Nm": "300",
+              "β (angle) °": "30",
+              "d mm": "18",
+              "D mm": "36",
+              "LC mm": "120",
+              "L mm": "60",
+              "C mm": "40",
+              "E mm": "20",
+              "P mm": "-",
+              "K mm": "6 (5)",
+              "t mm": "20.8 (20)",
+              "M mm": "6",
+              "KC (Rubber) mm": "58",
+              "DQ mm": "-",
+              "EQ mm": "-",
+              "I mm": "-",
+              "R mm": "-",
+              "JQ mm": "-",
+              "KQ mm": "-",
+              "tQ mm": "-",
+              "Ts kg": "5940",
+              "Weight g": "700"
+            }
+          },
+          {
+            "size": "UC20-D36",
+            "values": {
+              "Allowable conditional variable": "273000",
+              "Max. Speed min¯¹": "1000",
+              "Tcs Nm": "530",
+              "Tdw Nm": "175",
+              "β (angle) °": "30",
+              "d mm": "20",
+              "D mm": "36",
+              "LC mm": "87",
+              "L mm": "43.5",
+              "C mm": "25",
+              "E mm": "12.5",
+              "P mm": "8",
+              "K mm": "6 (5)",
+              "t mm": "22.8 (22)",
+              "M mm": "6",
+              "KC (Rubber) mm": "58",
+              "DQ mm": "-",
+              "EQ mm": "-",
+              "I mm": "-",
+              "R mm": "-",
+              "JQ mm": "-",
+              "KQ mm": "-",
+              "tQ mm": "-",
+              "Ts kg": "5200",
+              "Weight g": "465"
+            }
+          },
+          {
+            "size": "UC20-D40",
+            "values": {
+              "Allowable conditional variable": "273000",
+              "Max. Speed min¯¹": "1000",
+              "Tcs Nm": "1200",
+              "Tdw Nm": "400",
+              "β (angle) °": "30",
+              "d mm": "20",
+              "D mm": "40",
+              "LC mm": "124",
+              "L mm": "62",
+              "C mm": "40",
+              "E mm": "20",
+              "P mm": "-",
+              "K mm": "6 (5)",
+              "t mm": "22.8 (22)",
+              "M mm": "6",
+              "KC (Rubber) mm": "-",
+              "DQ mm": "-",
+              "EQ mm": "-",
+              "I mm": "-",
+              "R mm": "-",
+              "JQ mm": "-",
+              "KQ mm": "-",
+              "tQ mm": "-",
+              "Ts kg": "8330",
+              "Weight g": "1060"
+            }
+          },
+          {
+            "size": "UC22-D40",
+            "values": {
+              "Allowable conditional variable": "344000",
+              "Max. Speed min¯¹": "900",
+              "Tcs Nm": "760",
+              "Tdw Nm": "251",
+              "β (angle) °": "30",
+              "d mm": "22",
+              "D mm": "39",
+              "LC mm": "94",
+              "L mm": "47",
+              "C mm": "27",
+              "E mm": "13.5",
+              "P mm": "9",
+              "K mm": "6 (7)",
+              "t mm": "24.8 (25)",
+              "M mm": "6",
+              "KC (Rubber) mm": "-",
+              "DQ mm": "-",
+              "EQ mm": "-",
+              "I mm": "-",
+              "R mm": "-",
+              "JQ mm": "-",
+              "KQ mm": "-",
+              "tQ mm": "-",
+              "Ts kg": "6800",
+              "Weight g": "630"
+            }
+          },
+          {
+            "size": "UC22-D44",
+            "values": {
+              "Allowable conditional variable": "344000",
+              "Max. Speed min¯¹": "900",
+              "Tcs Nm": "1440",
+              "Tdw Nm": "480",
+              "β (angle) °": "30",
+              "d mm": "22",
+              "D mm": "44",
+              "LC mm": "130",
+              "L mm": "65",
+              "C mm": "41",
+              "E mm": "20",
+              "P mm": "-",
+              "K mm": "6 (7)",
+              "t mm": "24.8 (25)",
+              "M mm": "6",
+              "KC (Rubber) mm": "68",
+              "DQ mm": "-",
+              "EQ mm": "-",
+              "I mm": "-",
+              "R mm": "-",
+              "JQ mm": "-",
+              "KQ mm": "-",
+              "tQ mm": "-",
+              "Ts kg": "9200",
+              "Weight g": "1300"
+            }
+          },
+          {
+            "size": "UC25-D44",
+            "values": {
+              "Allowable conditional variable": "406000",
+              "Max. Speed min¯¹": "800",
+              "Tcs Nm": "1000",
+              "Tdw Nm": "330",
+              "β (angle) °": "30",
+              "d mm": "25",
+              "D mm": "44",
+              "LC mm": "105",
+              "L mm": "52.5",
+              "C mm": "30",
+              "E mm": "15",
+              "P mm": "10",
+              "K mm": "8 (7)",
+              "t mm": "28.3 (28)",
+              "M mm": "8",
+              "KC (Rubber) mm": "68",
+              "DQ mm": "49",
+              "EQ mm": "15",
+              "I mm": "21.54",
+              "R mm": "4.4",
+              "JQ mm": "15",
+              "KQ mm": "7",
+              "tQ mm": "28",
+              "Ts kg": "8100",
+              "Weight g": "790"
+            }
+          },
+          {
+            "size": "UC25-D50",
+            "values": {
+              "Allowable conditional variable": "406000",
+              "Max. Speed min¯¹": "800",
+              "Tcs Nm": "2540",
+              "Tdw Nm": "847",
+              "β (angle) °": "30",
+              "d mm": "25",
+              "D mm": "50",
+              "LC mm": "140",
+              "L mm": "70",
+              "C mm": "43",
+              "E mm": "21",
+              "P mm": "-",
+              "K mm": "8 (7)",
+              "t mm": "28.3 (28)",
+              "M mm": "8",
+              "KC (Rubber) mm": "82",
+              "DQ mm": "50",
+              "EQ mm": "20.5",
+              "I mm": "23",
+              "R mm": "5",
+              "JQ mm": "22.5",
+              "KQ mm": "7",
+              "tQ mm": "28",
+              "Ts kg": "12190",
+              "Weight g": "1820"
+            }
+          },
+          {
+            "size": "UC30-D50",
+            "values": {
+              "Allowable conditional variable": "531000",
+              "Max. Speed min¯¹": "700",
+              "Tcs Nm": "1500",
+              "Tdw Nm": "495",
+              "β (angle) °": "30",
+              "d mm": "30",
+              "D mm": "49",
+              "LC mm": "122",
+              "L mm": "61",
+              "C mm": "35",
+              "E mm": "17.5",
+              "P mm": "11.5",
+              "K mm": "8 (7)",
+              "t mm": "33.3 (33)",
+              "M mm": "8",
+              "KC (Rubber) mm": "82",
+              "DQ mm": "56",
+              "EQ mm": "17.5",
+              "I mm": "26.95",
+              "R mm": "4.8",
+              "JQ mm": "17.5",
+              "KQ mm": "7",
+              "tQ mm": "33",
+              "Ts kg": "10000",
+              "Weight g": "1160"
+            }
+          },
+          {
+            "size": "UC30-D60",
+            "values": {
+              "Allowable conditional variable": "531000",
+              "Max. Speed min¯¹": "700",
+              "Tcs Nm": "3300",
+              "Tdw Nm": "1100",
+              "β (angle) °": "30",
+              "d mm": "30",
+              "D mm": "60",
+              "LC mm": "178",
+              "L mm": "89",
+              "C mm": "56",
+              "E mm": "28",
+              "P mm": "-",
+              "K mm": "8 (7)",
+              "t mm": "33.3 (33)",
+              "M mm": "10",
+              "KC (Rubber) mm": "-",
+              "DQ mm": "60",
+              "EQ mm": "25",
+              "I mm": "28",
+              "R mm": "5",
+              "JQ mm": "31",
+              "KQ mm": "7",
+              "tQ mm": "33",
+              "Ts kg": "17800",
+              "Weight g": "2800"
+            }
+          },
+          {
+            "size": "UC35-D60",
+            "values": {
+              "Allowable conditional variable": "711000",
+              "Max. Speed min¯¹": "600",
+              "Tcs Nm": "2400",
+              "Tdw Nm": "792",
+              "β (angle) °": "30",
+              "d mm": "35",
+              "D mm": "59",
+              "LC mm": "140",
+              "L mm": "70",
+              "C mm": "40",
+              "E mm": "20",
+              "P mm": "13",
+              "K mm": "10 (10)",
+              "t mm": "38.3 (38.5)",
+              "M mm": "10",
+              "KC (Rubber) mm": "-",
+              "DQ mm": "64",
+              "EQ mm": "20",
+              "I mm": "32",
+              "R mm": "4.8",
+              "JQ mm": "20",
+              "KQ mm": "10",
+              "tQ mm": "38.5",
+              "Ts kg": "14000",
+              "Weight g": "2255"
+            }
+          },
+          {
+            "size": "UC35-D70",
+            "values": {
+              "Allowable conditional variable": "711000",
+              "Max. Speed min¯¹": "600",
+              "Tcs Nm": "5300",
+              "Tdw Nm": "1767",
+              "β (angle) °": "30",
+              "d mm": "35",
+              "D mm": "70",
+              "LC mm": "200",
+              "L mm": "100",
+              "C mm": "62",
+              "E mm": "31",
+              "P mm": "-",
+              "K mm": "10 (10)",
+              "t mm": "38.3 (38.5)",
+              "M mm": "10",
+              "KC (Rubber) mm": "-",
+              "DQ mm": "70",
+              "EQ mm": "28",
+              "I mm": "32",
+              "R mm": "6",
+              "JQ mm": "34",
+              "KQ mm": "10",
+              "tQ mm": "38.5",
+              "Ts kg": "23698",
+              "Weight g": "4600"
+            }
+          },
+          {
+            "size": "UC40-D67",
+            "values": {
+              "Allowable conditional variable": "718000",
+              "Max. Speed min¯¹": "500",
+              "Tcs Nm": "3600",
+              "Tdw Nm": "1188",
+              "β (angle) °": "30",
+              "d mm": "40",
+              "D mm": "67",
+              "LC mm": "157",
+              "L mm": "78.5",
+              "C mm": "45",
+              "E mm": "22.5",
+              "P mm": "14.5",
+              "K mm": "12 (10)",
+              "t mm": "43.3 (43.5)",
+              "M mm": "10",
+              "KC (Rubber) mm": "-",
+              "DQ mm": "-",
+              "EQ mm": "-",
+              "I mm": "-",
+              "R mm": "-",
+              "JQ mm": "-",
+              "KQ mm": "-",
+              "tQ mm": "-",
+              "Ts kg": "18000",
+              "Weight g": "2730"
+            }
+          },
+          {
+            "size": "UC40-D80",
+            "values": {
+              "Allowable conditional variable": "718000",
+              "Max. Speed min¯¹": "500",
+              "Tcs Nm": "10000",
+              "Tdw Nm": "3333",
+              "β (angle) °": "30",
+              "d mm": "40",
+              "D mm": "80",
+              "LC mm": "228",
+              "L mm": "114",
+              "C mm": "70",
+              "E mm": "35",
+              "P mm": "-",
+              "K mm": "12 (10)",
+              "t mm": "43.3 (43.5)",
+              "M mm": "10",
+              "KC (Rubber) mm": "-",
+              "DQ mm": "-",
+              "EQ mm": "-",
+              "I mm": "-",
+              "R mm": "-",
+              "JQ mm": "-",
+              "KQ mm": "-",
+              "tQ mm": "-",
+              "Ts kg": "34125",
+              "Weight g": "7000"
+            }
+          },
+          {
+            "size": "UC45-D75",
+            "values": {
+              "Allowable conditional variable": "1150000",
+              "Max. Speed min¯¹": "400",
+              "Tcs Nm": "4800",
+              "Tdw Nm": "1584",
+              "β (angle) °": "30",
+              "d mm": "45",
+              "D mm": "75",
+              "LC mm": "176",
+              "L mm": "88",
+              "C mm": "50",
+              "E mm": "25",
+              "P mm": "16",
+              "K mm": "14 (12)",
+              "t mm": "48.8 (48.5)",
+              "M mm": "10",
+              "KC (Rubber) mm": "-",
+              "DQ mm": "-",
+              "EQ mm": "-",
+              "I mm": "-",
+              "R mm": "-",
+              "JQ mm": "-",
+              "KQ mm": "-",
+              "tQ mm": "-",
+              "Ts kg": "22000",
+              "Weight g": "4350"
+            }
+          },
+          {
+            "size": "UC45-D90",
+            "values": {
+              "Allowable conditional variable": "1150000",
+              "Max. Speed min¯¹": "400",
+              "Tcs Nm": "12600",
+              "Tdw Nm": "4200",
+              "β (angle) °": "30",
+              "d mm": "45",
+              "D mm": "90",
+              "LC mm": "250",
+              "L mm": "125",
+              "C mm": "76",
+              "E mm": "38",
+              "P mm": "-",
+              "K mm": "14 (12)",
+              "t mm": "48.8 (48.5)",
+              "M mm": "12",
+              "KC (Rubber) mm": "-",
+              "DQ mm": "-",
+              "EQ mm": "-",
+              "I mm": "-",
+              "R mm": "-",
+              "JQ mm": "-",
+              "KQ mm": "-",
+              "tQ mm": "-",
+              "Ts kg": "43130",
+              "Weight g": "10000"
+            }
+          },
+          {
+            "size": "UC50-D83",
+            "values": {
+              "Allowable conditional variable": "1400000",
+              "Max. Speed min¯¹": "300",
+              "Tcs Nm": "5800",
+              "Tdw Nm": "1914",
+              "β (angle) °": "30",
+              "d mm": "50",
+              "D mm": "83",
+              "LC mm": "191",
+              "L mm": "95.5",
+              "C mm": "55",
+              "E mm": "27.5",
+              "P mm": "17.5",
+              "K mm": "14 (12)",
+              "t mm": "53.8 (53.5)",
+              "M mm": "10",
+              "KC (Rubber) mm": "-",
+              "DQ mm": "-",
+              "EQ mm": "-",
+              "I mm": "-",
+              "R mm": "-",
+              "JQ mm": "-",
+              "KQ mm": "-",
+              "tQ mm": "-",
+              "Ts kg": "28000",
+              "Weight g": "5200"
+            }
+          },
+          {
+            "size": "UC50-D100",
+            "values": {
+              "Allowable conditional variable": "1400000",
+              "Max. Speed min¯¹": "300",
+              "Tcs Nm": "15200",
+              "Tdw Nm": "5067",
+              "β (angle) °": "30",
+              "d mm": "50",
+              "D mm": "100",
+              "LC mm": "270",
+              "L mm": "135",
+              "C mm": "80",
+              "E mm": "50",
+              "P mm": "-",
+              "K mm": "14 (12)",
+              "t mm": "53.8 (53.5)",
+              "M mm": "12",
+              "KC (Rubber) mm": "-",
+              "DQ mm": "-",
+              "EQ mm": "-",
+              "I mm": "-",
+              "R mm": "-",
+              "JQ mm": "-",
+              "KQ mm": "-",
+              "tQ mm": "-",
+              "Ts kg": "50978",
+              "Weight g": "13000"
+            }
+          }
+        ]
+      },
       "applications": [],
       "spec": {},
       "image": "assets/cardan-shaft/uj-tech-uc-cross-pin.webp",
@@ -778,12 +1675,12 @@ root.CARDAN_SHAFT_DATA={
           "title": "UJ TECH Catalogue",
           "url": "https://universaljoint.co.kr/pdf/2015_ujtech_catalog.pdf",
           "page": 12,
-          "notes": "Mục UC-TYPE."
+          "notes": "Mục UC-TYPE. Bảng theo cỡ đọc từ ảnh trang PDF 12–13 (đối chiếu chữ trích từ PDF)."
         }
       ],
       "notes": [
         "Ứng dụng theo từng dòng chưa được nguồn công bố riêng; không kế thừa các ngành ứng dụng được giới thiệu ở cấp công ty.",
-        "Catalogue UC-TYPE (trang PDF 12–13) chia mỗi cỡ thành hai biến thể và bảng kéo sang trang không tiêu đề; chưa trích bảng theo cỡ để tránh ghép sai — tra trực tiếp catalogue."
+        "Bảng UC (trang PDF 12–13): mỗi cỡ (d) có hai biến thể theo đường kính ngoài D; ô gộp theo cỡ (lưu lượng cho phép, tốc độ tối đa, d, K, t…) được ghi cho cả hai biến thể. Ts = tải kéo tĩnh (kg); K/KQ = bề rộng then, số trong ngoặc giữ nguyên như catalogue; Q = kiểu thay nhanh (Quick Change), KC = vỏ cao su. Catalogue yêu cầu xem \"Allowable Conditional Variables\" (trang 19) trước khi chọn."
       ],
       "updated_at": "2026-11-19"
     },
@@ -809,6 +1706,8 @@ root.CARDAN_SHAFT_DATA={
         "max": 1600
       },
       "fatigue_kind": "fatigue",
+      "pulsating_torque_nm": null,
+      "catalogue_series": "",
       "angle_max_deg": {
         "min": 25,
         "max": 25
@@ -1009,6 +1908,8 @@ root.CARDAN_SHAFT_DATA={
         "max": 1240000
       },
       "fatigue_kind": "fatigue",
+      "pulsating_torque_nm": null,
+      "catalogue_series": "",
       "angle_max_deg": {
         "min": 6,
         "max": 10
@@ -1274,6 +2175,8 @@ root.CARDAN_SHAFT_DATA={
         "max": 450000
       },
       "fatigue_kind": "fatigue",
+      "pulsating_torque_nm": null,
+      "catalogue_series": "",
       "angle_max_deg": {
         "min": 10,
         "max": 15
@@ -1635,6 +2538,8 @@ root.CARDAN_SHAFT_DATA={
         "max": 160000
       },
       "fatigue_kind": "fatigue",
+      "pulsating_torque_nm": null,
+      "catalogue_series": "",
       "angle_max_deg": {
         "min": 15,
         "max": 35
@@ -2068,6 +2973,8 @@ root.CARDAN_SHAFT_DATA={
         "max": 6500
       },
       "fatigue_kind": "fatigue",
+      "pulsating_torque_nm": null,
+      "catalogue_series": "",
       "angle_max_deg": {
         "min": 16,
         "max": 35
@@ -2487,6 +3394,8 @@ root.CARDAN_SHAFT_DATA={
       },
       "fatigue_torque_nm": null,
       "fatigue_kind": null,
+      "pulsating_torque_nm": null,
+      "catalogue_series": "",
       "angle_max_deg": null,
       "diameter": {
         "kind": "turning",
@@ -2552,6 +3461,8 @@ root.CARDAN_SHAFT_DATA={
       },
       "fatigue_torque_nm": null,
       "fatigue_kind": null,
+      "pulsating_torque_nm": null,
+      "catalogue_series": "",
       "angle_max_deg": {
         "min": null,
         "max": 10
@@ -2606,6 +3517,8 @@ root.CARDAN_SHAFT_DATA={
       },
       "fatigue_torque_nm": null,
       "fatigue_kind": null,
+      "pulsating_torque_nm": null,
+      "catalogue_series": "",
       "angle_max_deg": null,
       "diameter": {
         "kind": null,
@@ -2653,6 +3566,8 @@ root.CARDAN_SHAFT_DATA={
       },
       "fatigue_torque_nm": null,
       "fatigue_kind": null,
+      "pulsating_torque_nm": null,
+      "catalogue_series": "",
       "angle_max_deg": null,
       "diameter": {
         "kind": "rotation",
@@ -2706,6 +3621,8 @@ root.CARDAN_SHAFT_DATA={
       },
       "fatigue_torque_nm": null,
       "fatigue_kind": null,
+      "pulsating_torque_nm": null,
+      "catalogue_series": "",
       "angle_max_deg": null,
       "diameter": {
         "kind": "rotation",
@@ -2759,6 +3676,8 @@ root.CARDAN_SHAFT_DATA={
       },
       "fatigue_torque_nm": null,
       "fatigue_kind": null,
+      "pulsating_torque_nm": null,
+      "catalogue_series": "",
       "angle_max_deg": null,
       "diameter": {
         "kind": "rotation",
@@ -2807,27 +3726,118 @@ root.CARDAN_SHAFT_DATA={
       "status": "needs-review",
       "stock_status": "Chưa xác nhận tồn kho",
       "torque": {
-        "kind": null,
-        "range": null
+        "kind": "mk",
+        "range": {
+          "min": 264000,
+          "max": 1375000
+        }
       },
-      "fatigue_torque_nm": null,
-      "fatigue_kind": null,
-      "angle_max_deg": null,
+      "fatigue_torque_nm": {
+        "min": 143000,
+        "max": 725000
+      },
+      "fatigue_kind": "mdw",
+      "pulsating_torque_nm": {
+        "min": 204000,
+        "max": 1036000
+      },
+      "catalogue_series": "S",
+      "angle_max_deg": {
+        "min": 10,
+        "max": 10
+      },
       "diameter": {
-        "kind": null,
-        "range": null
+        "kind": "rotation",
+        "range": {
+          "min": 350,
+          "max": 550
+        }
       },
       "bore_diameter_mm": null,
       "max_speed_rpm": null,
-      "size_count": 0,
-      "size_table": null,
+      "size_count": 5,
+      "size_table": {
+        "page": 13,
+        "columns": [
+          "Mk kNm",
+          "MDSch kNm",
+          "MDW kNm",
+          "D mm",
+          "d mm",
+          "β°"
+        ],
+        "rows": [
+          {
+            "size": "S 35",
+            "values": {
+              "Mk kNm": "264",
+              "MDSch kNm": "204",
+              "MDW kNm": "143",
+              "D mm": "350",
+              "d mm": "280",
+              "β°": "10"
+            }
+          },
+          {
+            "size": "S 39",
+            "values": {
+              "Mk kNm": "389",
+              "MDSch kNm": "300",
+              "MDW kNm": "211",
+              "D mm": "390",
+              "d mm": "315",
+              "β°": "10"
+            }
+          },
+          {
+            "size": "S 44",
+            "values": {
+              "Mk kNm": "656",
+              "MDSch kNm": "496",
+              "MDW kNm": "347",
+              "D mm": "440",
+              "d mm": "340",
+              "β°": "10"
+            }
+          },
+          {
+            "size": "S 49",
+            "values": {
+              "Mk kNm": "884",
+              "MDSch kNm": "660",
+              "MDW kNm": "462",
+              "D mm": "490",
+              "d mm": "380",
+              "β°": "10"
+            }
+          },
+          {
+            "size": "S 55",
+            "values": {
+              "Mk kNm": "1375",
+              "MDSch kNm": "1036",
+              "MDW kNm": "725",
+              "D mm": "550",
+              "d mm": "440",
+              "β°": "10"
+            }
+          }
+        ]
+      },
       "applications": [
         "Nhà máy cán",
         "Truyền động công nghiệp tải nặng"
       ],
       "spec": {
         "series_type": "strengthened",
-        "rotation_diameter_class": "standard"
+        "rotation_diameter_class": "standard",
+        "type_codes": [
+          "SF - Telescopic shaft, medium length compensation (flange intermediate assembly)",
+          "SG - Fix length shaft, flange tubular design",
+          "SH - Fix length shaft, flange short design",
+          "SJ - Telescopic shaft, medium length compensation; series S flange joint roll side, series B weld joint pinion side, bigger rotation",
+          "SK - Flange joint"
+        ]
       },
       "image": null,
       "sources": [
@@ -2840,12 +3850,1045 @@ root.CARDAN_SHAFT_DATA={
         {
           "title": "MAINA Universal Shafts Catalogue 250G",
           "url": "https://www.maina.it/wp-content/uploads/Maina_Universal_shafts.pdf",
+          "page": 13,
+          "notes": "Series S (Table 4), trang catalogue mang logo HISHAFT; đọc từ ảnh scan trang PDF 13."
+        }
+      ],
+      "notes": [
+        "Trang hãng mô tả tăng hiệu năng và tuổi thọ ổ lăn nhưng không công bố một hệ số tăng chung cho toàn họ.",
+        "Thông số theo cỡ lấy từ Series S trong catalogue 250G (trang có logo HISHAFT). Chọn cỡ theo catalogue MAINA (Size selection): Td × SF < Mk; Td × KL < MDW với tải đổi chiều, < MDSch với tải xung; Tmax < Mk khi t > 1 s. Mk, MDSch, MDW đơn vị kNm."
+      ],
+      "updated_at": "2026-11-19"
+    },
+    {
+      "id": "maina-universal-shaft-series-a",
+      "name": "MAINA Universal Shafts — Series A",
+      "brand": "MAINA",
+      "model": "Series A",
+      "joint_type": "",
+      "product_level": "catalogue-series",
+      "description": "Series A trong catalogue trục vạn năng MAINA 250G (Table 1), kèm mô-men định mức và đường kính quay theo cỡ.",
+      "status": "needs-review",
+      "stock_status": "Chưa xác nhận tồn kho",
+      "torque": {
+        "kind": "mk",
+        "range": {
+          "min": 21000,
+          "max": 196000
+        }
+      },
+      "fatigue_torque_nm": {
+        "min": 10000,
+        "max": 103000
+      },
+      "fatigue_kind": "mdw",
+      "pulsating_torque_nm": {
+        "min": 15000,
+        "max": 156000
+      },
+      "catalogue_series": "A",
+      "angle_max_deg": {
+        "min": 15,
+        "max": 15
+      },
+      "diameter": {
+        "kind": "rotation",
+        "range": {
+          "min": 225,
+          "max": 435
+        }
+      },
+      "bore_diameter_mm": null,
+      "max_speed_rpm": null,
+      "size_count": 7,
+      "size_table": {
+        "page": 7,
+        "columns": [
+          "Mk kNm",
+          "MDSch kNm",
+          "MDW kNm",
+          "A mm",
+          "β°"
+        ],
+        "rows": [
+          {
+            "size": "A 18",
+            "values": {
+              "Mk kNm": "21",
+              "MDSch kNm": "15",
+              "MDW kNm": "10",
+              "A mm": "225",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "A 22",
+            "values": {
+              "Mk kNm": "40",
+              "MDSch kNm": "26",
+              "MDW kNm": "18",
+              "A mm": "250",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "A 25",
+            "values": {
+              "Mk kNm": "48",
+              "MDSch kNm": "38",
+              "MDW kNm": "24",
+              "A mm": "285",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "A 28",
+            "values": {
+              "Mk kNm": "71",
+              "MDSch kNm": "58",
+              "MDW kNm": "37",
+              "A mm": "315",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "A 31",
+            "values": {
+              "Mk kNm": "103",
+              "MDSch kNm": "85",
+              "MDW kNm": "54",
+              "A mm": "350",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "A 35",
+            "values": {
+              "Mk kNm": "146",
+              "MDSch kNm": "116",
+              "MDW kNm": "76",
+              "A mm": "390",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "A 39",
+            "values": {
+              "Mk kNm": "196",
+              "MDSch kNm": "156",
+              "MDW kNm": "103",
+              "A mm": "435",
+              "β°": "15"
+            }
+          }
+        ]
+      },
+      "applications": [],
+      "spec": {
+        "type_codes": [
+          "AA - Telescopic shaft, medium length compensation",
+          "AB - Telescopic shaft, short length compensation, short design",
+          "AC - Fix length shaft, tubular design",
+          "AD - Fix length shaft, short design",
+          "AE - Telescopic shaft, long length compensation",
+          "AH - Fix length shaft, flange short design"
+        ]
+      },
+      "image": null,
+      "sources": [
+        {
+          "title": "MAINA Universal Shafts Catalogue 250G",
+          "url": "https://www.maina.it/wp-content/uploads/Maina_Universal_shafts.pdf",
+          "page": 7,
+          "notes": "Table 1, đọc từ ảnh scan trang PDF 7 (rating torques, đường kính quay A, góc β, kiểu trục)."
+        },
+        {
+          "title": "MAINA Universal Shafts",
+          "url": "https://www.maina.it/products/universal-shafts/",
           "page": null,
           "notes": ""
         }
       ],
       "notes": [
-        "Trang hãng mô tả tăng hiệu năng và tuổi thọ ổ lăn nhưng không công bố một hệ số tăng chung cho toàn họ."
+        "Catalogue 250G chia theo series chữ cái (A, B, C, S, D-G, F-J, E-H); trang web MAINA nhóm thành Standard / Tunnel / Heavy Duty / HISHAFT nhưng không ghi series nào thuộc nhóm nào (trừ Series S mang logo HISHAFT), nên bản ghi series được giữ riêng, không gán vào nhóm web.",
+        "Chọn cỡ theo catalogue MAINA (Size selection): Td × SF < Mk; Td × KL < MDW với tải đổi chiều, < MDSch với tải xung; Tmax < Mk khi t > 1 s. Mk, MDSch, MDW đơn vị kNm.",
+        "Ứng dụng theo series chưa được nguồn công bố riêng."
+      ],
+      "updated_at": "2026-11-19"
+    },
+    {
+      "id": "maina-universal-shaft-series-b",
+      "name": "MAINA Universal Shafts — Series B",
+      "brand": "MAINA",
+      "model": "Series B",
+      "joint_type": "",
+      "product_level": "catalogue-series",
+      "description": "Series B trong catalogue trục vạn năng MAINA 250G (Table 2), kèm mô-men định mức và đường kính quay theo cỡ.",
+      "status": "needs-review",
+      "stock_status": "Chưa xác nhận tồn kho",
+      "torque": {
+        "kind": "mk",
+        "range": {
+          "min": 28000,
+          "max": 1500000
+        }
+      },
+      "fatigue_torque_nm": {
+        "min": 14000,
+        "max": 850000
+      },
+      "fatigue_kind": "mdw",
+      "pulsating_torque_nm": {
+        "min": 21000,
+        "max": 1288000
+      },
+      "catalogue_series": "B",
+      "angle_max_deg": {
+        "min": 15,
+        "max": 15
+      },
+      "diameter": {
+        "kind": "rotation",
+        "range": {
+          "min": 180,
+          "max": 620
+        }
+      },
+      "bore_diameter_mm": null,
+      "max_speed_rpm": null,
+      "size_count": 11,
+      "size_table": {
+        "page": 9,
+        "columns": [
+          "Mk kNm",
+          "MDSch kNm",
+          "MDW kNm",
+          "A mm",
+          "β°"
+        ],
+        "rows": [
+          {
+            "size": "B 18",
+            "values": {
+              "Mk kNm": "28",
+              "MDSch kNm": "21",
+              "MDW kNm": "14",
+              "A mm": "180",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "B 22",
+            "values": {
+              "Mk kNm": "56",
+              "MDSch kNm": "42",
+              "MDW kNm": "28",
+              "A mm": "225",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "B 25",
+            "values": {
+              "Mk kNm": "82",
+              "MDSch kNm": "62",
+              "MDW kNm": "41",
+              "A mm": "250",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "B 28",
+            "values": {
+              "Mk kNm": "122",
+              "MDSch kNm": "92",
+              "MDW kNm": "61",
+              "A mm": "285",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "B 31",
+            "values": {
+              "Mk kNm": "176",
+              "MDSch kNm": "133",
+              "MDW kNm": "88",
+              "A mm": "315",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "B 35",
+            "values": {
+              "Mk kNm": "238",
+              "MDSch kNm": "180",
+              "MDW kNm": "119",
+              "A mm": "350",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "B 39",
+            "values": {
+              "Mk kNm": "340",
+              "MDSch kNm": "258",
+              "MDW kNm": "170",
+              "A mm": "390",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "B 44",
+            "values": {
+              "Mk kNm": "546",
+              "MDSch kNm": "439",
+              "MDW kNm": "290",
+              "A mm": "440",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "B 49",
+            "values": {
+              "Mk kNm": "710",
+              "MDSch kNm": "583",
+              "MDW kNm": "385",
+              "A mm": "490",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "B 55",
+            "values": {
+              "Mk kNm": "1044",
+              "MDSch kNm": "876",
+              "MDW kNm": "578",
+              "A mm": "550",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "B 62",
+            "values": {
+              "Mk kNm": "1500",
+              "MDSch kNm": "1288",
+              "MDW kNm": "850",
+              "A mm": "620",
+              "β°": "15"
+            }
+          }
+        ]
+      },
+      "applications": [],
+      "spec": {
+        "type_codes": [
+          "BA - Telescopic shaft, medium length compensation",
+          "BB - Telescopic shaft, short design",
+          "BC - Fix length shaft, tubular design",
+          "BD - Fix length shaft, short design",
+          "BE - Telescopic shaft, long length compensation or high torsional stiffness or special arrangement",
+          "BF - Telescopic shaft, medium length compensation (flange intermediate assembly)",
+          "BG - Fix length shaft, flange tubular design",
+          "BH - Fix length shaft, flange short design",
+          "BJ - Telescopic shaft, long length compensation or high torsional stiffness or special arrangement (flange intermediate assembly)",
+          "BK - Flange joint"
+        ]
+      },
+      "image": null,
+      "sources": [
+        {
+          "title": "MAINA Universal Shafts Catalogue 250G",
+          "url": "https://www.maina.it/wp-content/uploads/Maina_Universal_shafts.pdf",
+          "page": 9,
+          "notes": "Table 2, đọc từ ảnh scan trang PDF 9 (rating torques, đường kính quay A, góc β, kiểu trục)."
+        },
+        {
+          "title": "MAINA Universal Shafts",
+          "url": "https://www.maina.it/products/universal-shafts/",
+          "page": null,
+          "notes": ""
+        }
+      ],
+      "notes": [
+        "Catalogue 250G chia theo series chữ cái (A, B, C, S, D-G, F-J, E-H); trang web MAINA nhóm thành Standard / Tunnel / Heavy Duty / HISHAFT nhưng không ghi series nào thuộc nhóm nào (trừ Series S mang logo HISHAFT), nên bản ghi series được giữ riêng, không gán vào nhóm web.",
+        "Chọn cỡ theo catalogue MAINA (Size selection): Td × SF < Mk; Td × KL < MDW với tải đổi chiều, < MDSch với tải xung; Tmax < Mk khi t > 1 s. Mk, MDSch, MDW đơn vị kNm.",
+        "Ứng dụng theo series chưa được nguồn công bố riêng."
+      ],
+      "updated_at": "2026-11-19"
+    },
+    {
+      "id": "maina-universal-shaft-series-c",
+      "name": "MAINA Universal Shafts — Series C",
+      "brand": "MAINA",
+      "model": "Series C",
+      "joint_type": "",
+      "product_level": "catalogue-series",
+      "description": "Series C trong catalogue trục vạn năng MAINA 250G (Table 3), kèm mô-men định mức và đường kính quay theo cỡ.",
+      "status": "needs-review",
+      "stock_status": "Chưa xác nhận tồn kho",
+      "torque": {
+        "kind": "mk",
+        "range": {
+          "min": 28000,
+          "max": 1500000
+        }
+      },
+      "fatigue_torque_nm": {
+        "min": 14000,
+        "max": 850000
+      },
+      "fatigue_kind": "mdw",
+      "pulsating_torque_nm": {
+        "min": 21000,
+        "max": 1288000
+      },
+      "catalogue_series": "C",
+      "angle_max_deg": {
+        "min": 15,
+        "max": 15
+      },
+      "diameter": {
+        "kind": "rotation",
+        "range": {
+          "min": 225,
+          "max": 680
+        }
+      },
+      "bore_diameter_mm": null,
+      "max_speed_rpm": null,
+      "size_count": 11,
+      "size_table": {
+        "page": 11,
+        "columns": [
+          "Mk kNm",
+          "MDSch kNm",
+          "MDW kNm",
+          "A mm",
+          "β°"
+        ],
+        "rows": [
+          {
+            "size": "C 18",
+            "values": {
+              "Mk kNm": "28",
+              "MDSch kNm": "21",
+              "MDW kNm": "14",
+              "A mm": "225",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "C 22",
+            "values": {
+              "Mk kNm": "56",
+              "MDSch kNm": "42",
+              "MDW kNm": "28",
+              "A mm": "250",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "C 25",
+            "values": {
+              "Mk kNm": "82",
+              "MDSch kNm": "62",
+              "MDW kNm": "41",
+              "A mm": "285",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "C 28",
+            "values": {
+              "Mk kNm": "122",
+              "MDSch kNm": "92",
+              "MDW kNm": "61",
+              "A mm": "315",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "C 31",
+            "values": {
+              "Mk kNm": "176",
+              "MDSch kNm": "133",
+              "MDW kNm": "88",
+              "A mm": "350",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "C 35",
+            "values": {
+              "Mk kNm": "238",
+              "MDSch kNm": "180",
+              "MDW kNm": "119",
+              "A mm": "390",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "C 39",
+            "values": {
+              "Mk kNm": "340",
+              "MDSch kNm": "258",
+              "MDW kNm": "170",
+              "A mm": "440",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "C 44",
+            "values": {
+              "Mk kNm": "546",
+              "MDSch kNm": "439",
+              "MDW kNm": "290",
+              "A mm": "490",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "C 49",
+            "values": {
+              "Mk kNm": "710",
+              "MDSch kNm": "583",
+              "MDW kNm": "385",
+              "A mm": "550",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "C 55",
+            "values": {
+              "Mk kNm": "1044",
+              "MDSch kNm": "876",
+              "MDW kNm": "578",
+              "A mm": "600",
+              "β°": "15"
+            }
+          },
+          {
+            "size": "C 62",
+            "values": {
+              "Mk kNm": "1500",
+              "MDSch kNm": "1288",
+              "MDW kNm": "850",
+              "A mm": "680",
+              "β°": "15"
+            }
+          }
+        ]
+      },
+      "applications": [],
+      "spec": {
+        "type_codes": [
+          "CA - Telescopic shaft, medium length compensation",
+          "CB - Telescopic shaft, short design",
+          "CC - Fix length shaft, tubular design",
+          "CD - Fix length shaft, short design",
+          "CE - Telescopic shaft, long length compensation or high torsional stiffness or special arrangement",
+          "CF - Telescopic shaft, medium length compensation (flange intermediate assembly)",
+          "CG - Fix length shaft, flange tubular design",
+          "CH - Fix length shaft, flange short design",
+          "CJ - Telescopic shaft, long length compensation or high torsional stiffness or special arrangement (flange intermediate assembly)",
+          "CK - Flange joint"
+        ]
+      },
+      "image": null,
+      "sources": [
+        {
+          "title": "MAINA Universal Shafts Catalogue 250G",
+          "url": "https://www.maina.it/wp-content/uploads/Maina_Universal_shafts.pdf",
+          "page": 11,
+          "notes": "Table 3, đọc từ ảnh scan trang PDF 11 (rating torques, đường kính quay A, góc β, kiểu trục)."
+        },
+        {
+          "title": "MAINA Universal Shafts",
+          "url": "https://www.maina.it/products/universal-shafts/",
+          "page": null,
+          "notes": ""
+        }
+      ],
+      "notes": [
+        "Catalogue 250G chia theo series chữ cái (A, B, C, S, D-G, F-J, E-H); trang web MAINA nhóm thành Standard / Tunnel / Heavy Duty / HISHAFT nhưng không ghi series nào thuộc nhóm nào (trừ Series S mang logo HISHAFT), nên bản ghi series được giữ riêng, không gán vào nhóm web.",
+        "Chọn cỡ theo catalogue MAINA (Size selection): Td × SF < Mk; Td × KL < MDW với tải đổi chiều, < MDSch với tải xung; Tmax < Mk khi t > 1 s. Mk, MDSch, MDW đơn vị kNm.",
+        "Ứng dụng theo series chưa được nguồn công bố riêng."
+      ],
+      "updated_at": "2026-11-19"
+    },
+    {
+      "id": "maina-universal-shaft-series-d-g",
+      "name": "MAINA Universal Shafts — Series D - G",
+      "brand": "MAINA",
+      "model": "Series D - G",
+      "joint_type": "",
+      "product_level": "catalogue-series",
+      "description": "Series D - G trong catalogue trục vạn năng MAINA 250G (Table 5), kèm mô-men định mức và đường kính quay theo cỡ.",
+      "status": "needs-review",
+      "stock_status": "Chưa xác nhận tồn kho",
+      "torque": {
+        "kind": "mk",
+        "range": {
+          "min": 1070000,
+          "max": 9470000
+        }
+      },
+      "fatigue_torque_nm": {
+        "min": 660000,
+        "max": 5860000
+      },
+      "fatigue_kind": "mdw",
+      "pulsating_torque_nm": {
+        "min": 960000,
+        "max": 8490000
+      },
+      "catalogue_series": "D - G",
+      "angle_max_deg": {
+        "min": 10,
+        "max": 15
+      },
+      "diameter": {
+        "kind": "rotation",
+        "range": {
+          "min": 600,
+          "max": 1300
+        }
+      },
+      "bore_diameter_mm": null,
+      "max_speed_rpm": null,
+      "size_count": 14,
+      "size_table": {
+        "page": 15,
+        "columns": [
+          "Mk kNm",
+          "MDSch kNm",
+          "MDW kNm",
+          "A mm (series D)",
+          "A mm (series G, larger flanges)",
+          "β°"
+        ],
+        "rows": [
+          {
+            "size": "D-G 60",
+            "values": {
+              "Mk kNm": "1070",
+              "MDSch kNm": "960",
+              "MDW kNm": "660",
+              "A mm (series D)": "600",
+              "A mm (series G, larger flanges)": "650",
+              "β°": "10÷15"
+            }
+          },
+          {
+            "size": "D-G 65",
+            "values": {
+              "Mk kNm": "1310",
+              "MDSch kNm": "1180",
+              "MDW kNm": "815",
+              "A mm (series D)": "650",
+              "A mm (series G, larger flanges)": "700",
+              "β°": "10÷15"
+            }
+          },
+          {
+            "size": "D-G 70",
+            "values": {
+              "Mk kNm": "1650",
+              "MDSch kNm": "1480",
+              "MDW kNm": "1020",
+              "A mm (series D)": "700",
+              "A mm (series G, larger flanges)": "750",
+              "β°": "10÷15"
+            }
+          },
+          {
+            "size": "D-G 75",
+            "values": {
+              "Mk kNm": "2040",
+              "MDSch kNm": "1830",
+              "MDW kNm": "1260",
+              "A mm (series D)": "750",
+              "A mm (series G, larger flanges)": "800",
+              "β°": "10÷15"
+            }
+          },
+          {
+            "size": "D-G 80",
+            "values": {
+              "Mk kNm": "2520",
+              "MDSch kNm": "2250",
+              "MDW kNm": "1550",
+              "A mm (series D)": "800",
+              "A mm (series G, larger flanges)": "850",
+              "β°": "10÷15"
+            }
+          },
+          {
+            "size": "D-G 85",
+            "values": {
+              "Mk kNm": "3010",
+              "MDSch kNm": "2740",
+              "MDW kNm": "1890",
+              "A mm (series D)": "850",
+              "A mm (series G, larger flanges)": "900",
+              "β°": "10÷15"
+            }
+          },
+          {
+            "size": "D-G 90",
+            "values": {
+              "Mk kNm": "3490",
+              "MDSch kNm": "3170",
+              "MDW kNm": "2185",
+              "A mm (series D)": "900",
+              "A mm (series G, larger flanges)": "950",
+              "β°": "10÷15"
+            }
+          },
+          {
+            "size": "D-G 95",
+            "values": {
+              "Mk kNm": "4170",
+              "MDSch kNm": "3800",
+              "MDW kNm": "2620",
+              "A mm (series D)": "950",
+              "A mm (series G, larger flanges)": "1000",
+              "β°": "10÷15"
+            }
+          },
+          {
+            "size": "D-G 100",
+            "values": {
+              "Mk kNm": "4850",
+              "MDSch kNm": "4360",
+              "MDW kNm": "3010",
+              "A mm (series D)": "1000",
+              "A mm (series G, larger flanges)": "1050",
+              "β°": "10÷15"
+            }
+          },
+          {
+            "size": "D-G 105",
+            "values": {
+              "Mk kNm": "5630",
+              "MDSch kNm": "5070",
+              "MDW kNm": "3495",
+              "A mm (series D)": "1050",
+              "A mm (series G, larger flanges)": "1100",
+              "β°": "10÷15"
+            }
+          },
+          {
+            "size": "D-G 110",
+            "values": {
+              "Mk kNm": "6400",
+              "MDSch kNm": "5770",
+              "MDW kNm": "3980",
+              "A mm (series D)": "1100",
+              "A mm (series G, larger flanges)": "1150",
+              "β°": "10÷15"
+            }
+          },
+          {
+            "size": "D-G 115",
+            "values": {
+              "Mk kNm": "7370",
+              "MDSch kNm": "6610",
+              "MDW kNm": "4560",
+              "A mm (series D)": "1150",
+              "A mm (series G, larger flanges)": "1200",
+              "β°": "10÷15"
+            }
+          },
+          {
+            "size": "D-G 120",
+            "values": {
+              "Mk kNm": "8370",
+              "MDSch kNm": "7510",
+              "MDW kNm": "5180",
+              "A mm (series D)": "1200",
+              "A mm (series G, larger flanges)": "1250",
+              "β°": "10÷15"
+            }
+          },
+          {
+            "size": "D-G 125",
+            "values": {
+              "Mk kNm": "9470",
+              "MDSch kNm": "8490",
+              "MDW kNm": "5860",
+              "A mm (series D)": "1250",
+              "A mm (series G, larger flanges)": "1300",
+              "β°": "10÷15"
+            }
+          }
+        ]
+      },
+      "applications": [],
+      "spec": {
+        "type_codes": [
+          "D… - standard flanges: DA, DC, DD, DL, DM, DF, DG, DH, DK",
+          "G… - larger flanges: GA, GC, GD, GL, GM, GF, GG, GH, GK"
+        ]
+      },
+      "image": null,
+      "sources": [
+        {
+          "title": "MAINA Universal Shafts Catalogue 250G",
+          "url": "https://www.maina.it/wp-content/uploads/Maina_Universal_shafts.pdf",
+          "page": 15,
+          "notes": "Table 5, đọc từ ảnh scan trang PDF 15 (rating torques, đường kính quay A, góc β, kiểu trục)."
+        },
+        {
+          "title": "MAINA Universal Shafts",
+          "url": "https://www.maina.it/products/universal-shafts/",
+          "page": null,
+          "notes": ""
+        }
+      ],
+      "notes": [
+        "Catalogue 250G chia theo series chữ cái (A, B, C, S, D-G, F-J, E-H); trang web MAINA nhóm thành Standard / Tunnel / Heavy Duty / HISHAFT nhưng không ghi series nào thuộc nhóm nào (trừ Series S mang logo HISHAFT), nên bản ghi series được giữ riêng, không gán vào nhóm web.",
+        "Chọn cỡ theo catalogue MAINA (Size selection): Td × SF < Mk; Td × KL < MDW với tải đổi chiều, < MDSch với tải xung; Tmax < Mk khi t > 1 s. Mk, MDSch, MDW đơn vị kNm.",
+        "Ứng dụng theo series chưa được nguồn công bố riêng.",
+        "Catalogue ghi chiều dài Lz/La chỉ để tham khảo; thân giữa Series D và G thiết kế theo yêu cầu, liên hệ MAINA để chọn."
+      ],
+      "updated_at": "2026-11-19"
+    },
+    {
+      "id": "maina-universal-shaft-series-f-j",
+      "name": "MAINA Universal Shafts — Series F - J",
+      "brand": "MAINA",
+      "model": "Series F - J",
+      "joint_type": "",
+      "product_level": "catalogue-series",
+      "description": "Series F - J trong catalogue trục vạn năng MAINA 250G (Table 6), kèm mô-men định mức và đường kính quay theo cỡ.",
+      "status": "needs-review",
+      "stock_status": "Chưa xác nhận tồn kho",
+      "torque": {
+        "kind": "mk",
+        "range": {
+          "min": 1410000,
+          "max": 12665000
+        }
+      },
+      "fatigue_torque_nm": {
+        "min": 875000,
+        "max": 7830000
+      },
+      "fatigue_kind": "mdw",
+      "pulsating_torque_nm": {
+        "min": 1270000,
+        "max": 11350000
+      },
+      "catalogue_series": "F - J",
+      "angle_max_deg": {
+        "min": 5,
+        "max": 10
+      },
+      "diameter": {
+        "kind": "rotation",
+        "range": {
+          "min": 600,
+          "max": 1300
+        }
+      },
+      "bore_diameter_mm": null,
+      "max_speed_rpm": null,
+      "size_count": 14,
+      "size_table": {
+        "page": 17,
+        "columns": [
+          "Mk kNm",
+          "MDSch kNm",
+          "MDW kNm",
+          "A mm (series F)",
+          "A mm (series J, larger flanges)",
+          "β°"
+        ],
+        "rows": [
+          {
+            "size": "F-J 60",
+            "values": {
+              "Mk kNm": "1410",
+              "MDSch kNm": "1270",
+              "MDW kNm": "875",
+              "A mm (series F)": "600",
+              "A mm (series J, larger flanges)": "650",
+              "β°": "5÷10"
+            }
+          },
+          {
+            "size": "F-J 65",
+            "values": {
+              "Mk kNm": "1750",
+              "MDSch kNm": "1580",
+              "MDW kNm": "1090",
+              "A mm (series F)": "650",
+              "A mm (series J, larger flanges)": "700",
+              "β°": "5÷10"
+            }
+          },
+          {
+            "size": "F-J 70",
+            "values": {
+              "Mk kNm": "2230",
+              "MDSch kNm": "2015",
+              "MDW kNm": "1390",
+              "A mm (series F)": "700",
+              "A mm (series J, larger flanges)": "750",
+              "β°": "5÷10"
+            }
+          },
+          {
+            "size": "F-J 75",
+            "values": {
+              "Mk kNm": "2720",
+              "MDSch kNm": "2465",
+              "MDW kNm": "1700",
+              "A mm (series F)": "750",
+              "A mm (series J, larger flanges)": "800",
+              "β°": "5÷10"
+            }
+          },
+          {
+            "size": "F-J 80",
+            "values": {
+              "Mk kNm": "3300",
+              "MDSch kNm": "2990",
+              "MDW kNm": "2060",
+              "A mm (series F)": "800",
+              "A mm (series J, larger flanges)": "850",
+              "β°": "5÷10"
+            }
+          },
+          {
+            "size": "F-J 85",
+            "values": {
+              "Mk kNm": "3980",
+              "MDSch kNm": "3590",
+              "MDW kNm": "2475",
+              "A mm (series F)": "850",
+              "A mm (series J, larger flanges)": "900",
+              "β°": "5÷10"
+            }
+          },
+          {
+            "size": "F-J 90",
+            "values": {
+              "Mk kNm": "4750",
+              "MDSch kNm": "4290",
+              "MDW kNm": "2960",
+              "A mm (series F)": "900",
+              "A mm (series J, larger flanges)": "950",
+              "β°": "5÷10"
+            }
+          },
+          {
+            "size": "F-J 95",
+            "values": {
+              "Mk kNm": "5530",
+              "MDSch kNm": "4925",
+              "MDW kNm": "3395",
+              "A mm (series F)": "950",
+              "A mm (series J, larger flanges)": "1000",
+              "β°": "5÷10"
+            }
+          },
+          {
+            "size": "F-J 100",
+            "values": {
+              "Mk kNm": "6500",
+              "MDSch kNm": "5910",
+              "MDW kNm": "4075",
+              "A mm (series F)": "1000",
+              "A mm (series J, larger flanges)": "1050",
+              "β°": "5÷10"
+            }
+          },
+          {
+            "size": "F-J 105",
+            "values": {
+              "Mk kNm": "7470",
+              "MDSch kNm": "6755",
+              "MDW kNm": "4660",
+              "A mm (series F)": "1050",
+              "A mm (series J, larger flanges)": "1100",
+              "β°": "5÷10"
+            }
+          },
+          {
+            "size": "F-J 110",
+            "values": {
+              "Mk kNm": "8630",
+              "MDSch kNm": "7735",
+              "MDW kNm": "5335",
+              "A mm (series F)": "1100",
+              "A mm (series J, larger flanges)": "1150",
+              "β°": "5÷10"
+            }
+          },
+          {
+            "size": "F-J 115",
+            "values": {
+              "Mk kNm": "9900",
+              "MDSch kNm": "8860",
+              "MDW kNm": "6110",
+              "A mm (series F)": "1150",
+              "A mm (series J, larger flanges)": "1200",
+              "β°": "5÷10"
+            }
+          },
+          {
+            "size": "F-J 120",
+            "values": {
+              "Mk kNm": "11200",
+              "MDSch kNm": "10040",
+              "MDW kNm": "6930",
+              "A mm (series F)": "1200",
+              "A mm (series J, larger flanges)": "1250",
+              "β°": "5÷10"
+            }
+          },
+          {
+            "size": "F-J 125",
+            "values": {
+              "Mk kNm": "12665",
+              "MDSch kNm": "11350",
+              "MDW kNm": "7830",
+              "A mm (series F)": "1250",
+              "A mm (series J, larger flanges)": "1300",
+              "β°": "5÷10"
+            }
+          }
+        ]
+      },
+      "applications": [],
+      "spec": {
+        "type_codes": [
+          "F… - standard flanges: FF, FG, FH, FK, FL, FM",
+          "J… - larger flanges: JF, JG, JH, JK, JL, JM"
+        ]
+      },
+      "image": null,
+      "sources": [
+        {
+          "title": "MAINA Universal Shafts Catalogue 250G",
+          "url": "https://www.maina.it/wp-content/uploads/Maina_Universal_shafts.pdf",
+          "page": 17,
+          "notes": "Table 6, đọc từ ảnh scan trang PDF 17 (rating torques, đường kính quay A, góc β, kiểu trục)."
+        },
+        {
+          "title": "MAINA Universal Shafts",
+          "url": "https://www.maina.it/products/universal-shafts/",
+          "page": null,
+          "notes": ""
+        }
+      ],
+      "notes": [
+        "Catalogue 250G chia theo series chữ cái (A, B, C, S, D-G, F-J, E-H); trang web MAINA nhóm thành Standard / Tunnel / Heavy Duty / HISHAFT nhưng không ghi series nào thuộc nhóm nào (trừ Series S mang logo HISHAFT), nên bản ghi series được giữ riêng, không gán vào nhóm web.",
+        "Chọn cỡ theo catalogue MAINA (Size selection): Td × SF < Mk; Td × KL < MDW với tải đổi chiều, < MDSch với tải xung; Tmax < Mk khi t > 1 s. Mk, MDSch, MDW đơn vị kNm.",
+        "Ứng dụng theo series chưa được nguồn công bố riêng.",
+        "Catalogue ghi chiều dài Lz/La chỉ để tham khảo; thân giữa Series F và J thiết kế theo yêu cầu, liên hệ MAINA để chọn."
       ],
       "updated_at": "2026-11-19"
     },
@@ -2865,6 +4908,8 @@ root.CARDAN_SHAFT_DATA={
       },
       "fatigue_torque_nm": null,
       "fatigue_kind": null,
+      "pulsating_torque_nm": null,
+      "catalogue_series": "",
       "angle_max_deg": null,
       "diameter": {
         "kind": null,

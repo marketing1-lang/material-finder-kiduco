@@ -21,7 +21,8 @@ const brands = readJson('database/_system/brands.json');
 const category = readJson('database/catalogs/industrial/cardan-shaft/category.json');
 const incoming = readJsonIfExists('database/_incoming/cardan-shaft/cardan-research.json', {});
 
-test('Cardan batch registers four verified manufacturers and 17 sourced families', () => {
+// 2026-11-19 (Claude): 17 → 22 bản ghi sau khi thêm 5 series từ catalogue MAINA 250G (chủ dự án yêu cầu đọc catalogue).
+test('Cardan batch registers four verified manufacturers and 22 sourced families', () => {
   const labels = Object.fromEntries(brands.map((brand) => [brand.id, brand.label]));
   assert.deepEqual(
     Object.fromEntries(['uj-tech', 'maud', 'maina', 'green-gear'].map((id) => [id, labels[id]])),
@@ -32,8 +33,8 @@ test('Cardan batch registers four verified manufacturers and 17 sourced families
       'green-gear': 'Green Gear Trasmissioni'
     }
   );
-  assert.equal(products.length, 17);
-  assert.equal(new Set(products.map((product) => product.id)).size, 17);
+  assert.equal(products.length, 22);
+  assert.equal(new Set(products.map((product) => product.id)).size, 22);
   assert.equal(category.migrationStatus, 'partial');
   for (const product of products) {
     assert.equal(product.categoryId, 'cardan-shaft', product.id);
@@ -42,7 +43,7 @@ test('Cardan batch registers four verified manufacturers and 17 sourced families
     assert.ok(product.sources.length > 0, product.id);
     assert.ok(product.sources.every((source) => source.accessedAt === '2026-11-19'), product.id);
   }
-  assert.equal(incoming.promotedRecordCount, 17);
+  assert.equal(incoming.promotedRecordCount, 22);
 });
 
 test('UJ Tech preserves the nine named families and their coupling classifications', () => {
@@ -91,7 +92,7 @@ test('MAUD records retain official Cardan ranges without converting source units
 
 test('MAINA and Green Gear stay at product-family granularity with official steel context', () => {
   const maina = products.filter((product) => product.brandId === 'maina');
-  assert.deepEqual(maina.map((product) => product.model).sort(), ['Heavy Duty Series', 'HISHAFT', 'Standard Series', 'Tunnel Series'].sort());
+  assert.deepEqual(maina.map((product) => product.model).sort(), ['Heavy Duty Series', 'HISHAFT', 'Standard Series', 'Tunnel Series', 'Series A', 'Series B', 'Series C', 'Series D - G', 'Series F - J'].sort());
   assert.deepEqual(maina.find((product) => product.model === 'Standard Series').specifications.rotation_diameter_mm, { min: 180, max: 620 });
   assert.equal(maina.find((product) => product.model === 'Heavy Duty Series').specifications.max_rotation_diameter_mm, 1300);
   assert.ok(maina.every((product) => product.sources.some((source) => new URL(source.url).hostname.endsWith('maina.it'))));
@@ -108,7 +109,11 @@ test('UJ Tech size tables come from the 2015 catalogue and keep published values
   const table = (model) => byModel[model].specifications.catalogue_size_table;
   const value = (model, size, column) => table(model).rows.find((r) => r.size === size).values[column];
   assert.deepEqual(['UL', 'UT', 'UK', 'UH', 'UE', 'UD', 'UP', 'UB'].map((m) => byModel[m].specifications.size_count), [11, 11, 9, 11, 7, 11, 11, 10]);
-  assert.equal(byModel.UC.specifications.catalogue_size_table, undefined, 'UC split-variant table not extracted');
+  assert.equal(byModel.UC.specifications.size_count, 28, 'UC: 14 sizes × two D variants, read from page images');
+  assert.equal(value('UC', 'UC10-D19', 'Tcs Nm'), '83');
+  assert.equal(value('UC', 'UC10-D20', 'Max. Speed min¯¹'), '2000', 'merged per-size cell copied to both variants');
+  assert.equal(value('UC', 'UC30-D60', 'DQ mm'), '60');
+  assert.equal(value('UC', 'UC50-D100', 'Weight g'), '13000');
   assert.equal(value('UK', 'UK315', 'Tcs kNm'), '160');
   assert.equal(value('UK', 'UK550', 'Lz (min.) mm'), '2035');
   assert.equal(value('UL', 'UL150', 'S (tube) mm'), '89.1x7.6');
@@ -119,4 +124,20 @@ test('UJ Tech size tables come from the 2015 catalogue and keep published values
   assert.ok(!table('UK').columns.includes('Bearing mm'), 'misaligned merged-cell rows dropped');
   assert.ok(byModel.UL.notes.some((n) => /UL75\(6h\)/.test(n)), 'merged UL75 cells explained');
   assert.ok(Object.values(byModel).every((p) => p.sources.some((s) => /2015_ujtech_catalog/.test(s.url))));
+});
+
+// Bổ sung của Claude (2026-11-19): bảng mô-men catalogue MAINA 250G (đọc từ ảnh scan).
+test('MAINA catalogue series keep rating torques per size and are not mapped to web groups', () => {
+  const byModel = Object.fromEntries(products.filter((p) => p.brandId === 'maina').map((p) => [p.model, p]));
+  const value = (model, size, column) => byModel[model].specifications.catalogue_size_table.rows.find((r) => r.size === size).values[column];
+  assert.equal(value('Series A', 'A 39', 'Mk kNm'), '196');
+  assert.equal(value('Series B', 'B 62', 'MDW kNm'), '850');
+  assert.equal(value('Series C', 'C 62', 'A mm'), '680');
+  assert.equal(value('Series D - G', 'D-G 125', 'Mk kNm'), '9470');
+  assert.equal(value('Series D - G', 'D-G 125', 'A mm (series G, larger flanges)'), '1300');
+  assert.equal(value('Series F - J', 'F-J 125', 'Mk kNm'), '12665');
+  assert.deepEqual(byModel.HISHAFT.specifications.rating_torque_mk_knm, { min: 264, max: 1375 }, 'HISHAFT = Series S (HISHAFT logo on the catalogue page)');
+  assert.equal(byModel['Standard Series'].specifications.catalogue_size_table, undefined, 'web groups are not given catalogue tables');
+  assert.ok(Object.values(byModel).filter((p) => p.specifications.catalogue_series).every((p) => p.sources.some((s) => s.page && /Maina_Universal_shafts.pdf/.test(s.url))));
+  assert.equal(products.some((p) => /series-e-h/.test(p.id)), false, 'Series E-H skipped (scan columns misaligned)');
 });

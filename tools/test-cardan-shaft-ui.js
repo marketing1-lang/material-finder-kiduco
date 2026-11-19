@@ -94,21 +94,21 @@ async function scenario() {
 }
 
 function check(r) {
-  assert.match(r.menuText, /17 sản phẩm/, `menu shows 17 products: ${r.menuText}`);
+  assert.match(r.menuText, /22 sản phẩm/, `menu shows 22 products: ${r.menuText}`);
   assert.equal(r.resultsVisible, true, 'results shown');
   assert.equal(r.filtersVisible, true, 'filters shown');
   assert.equal(r.planned, false, 'line is active, not a placeholder');
-  assert.equal(r.cardCount, 17, 'all 17 Cardan families shown');
+  assert.equal(r.cardCount, 22, 'all 22 Cardan families shown');
   assert.equal(r.cardsWithPhoto, 13, 'drawings / photos embedded for 13 families');
-  assert.equal(r.compareButtons, 17, 'every card has a compare button');
+  assert.equal(r.compareButtons, 22, 'every card has a compare button');
   assert.deepEqual(r.outline, ['# Điều kiện lựa chọn', 'Kiểu khớp / dòng', 'Mô-men cần truyền (Nm)', 'Góc lệch làm việc (°)', '# Hãng và tồn kho', 'Hãng sản xuất', 'Tình trạng tồn kho'], 'criteria panel layout');
-  assert.deepEqual(r.jointOptions, ['Khớp ổ lăn (bearing type) (5)', 'Khớp chốt chữ thập (cross-pin) (3)', 'Khớp đồng tốc (CVJ) (1)', 'Trục Cardan / trục vạn năng (8)']);
+  assert.deepEqual(r.jointOptions, ['Khớp ổ lăn (bearing type) (5)', 'Khớp chốt chữ thập (cross-pin) (3)', 'Khớp đồng tốc (CVJ) (1)', 'Trục Cardan / trục vạn năng (13)']);
   assert.equal(r.bearing, 5, 'five bearing-type UJ Tech families');
-  assert.equal(r.generic, 8, 'MAUD, MAINA and Green Gear shafts');
-  assert.deepEqual([...r.torque100k].sort(), ['MAUD Cardan Shaft for General Industrial', 'MAUD Penetrable Cardan Shaft', 'UJ Tech UH Type Bearing Universal Joint', 'UJ Tech UK Type Bearing Universal Joint', 'UJ Tech UT Type Bearing Universal Joint'], `100 kNm: ${r.torque100k}`);
-  assert.deepEqual([...r.angle20].sort(), ['UJ Tech UD Type Cross-pin Universal Joint', 'UJ Tech UE Type Bearing Universal Joint', 'UJ Tech UL Type Bearing Universal Joint', 'UJ Tech UT Type Bearing Universal Joint'], `20°: ${r.angle20}`);
+  assert.equal(r.generic, 13, 'MAUD, MAINA and Green Gear shafts');
+  assert.deepEqual([...r.torque100k].sort(), ['MAINA HISHAFT® Universal Shaft', 'MAINA Universal Shafts — Series A', 'MAINA Universal Shafts — Series B', 'MAINA Universal Shafts — Series C', 'MAINA Universal Shafts — Series D - G', 'MAINA Universal Shafts — Series F - J', 'MAUD Cardan Shaft for General Industrial', 'MAUD Penetrable Cardan Shaft', 'UJ Tech UH Type Bearing Universal Joint', 'UJ Tech UK Type Bearing Universal Joint', 'UJ Tech UT Type Bearing Universal Joint'], `100 kNm: ${r.torque100k}`);
+  assert.deepEqual([...r.angle20].sort(), ['UJ Tech UC Type Cross-pin Universal Joint', 'UJ Tech UD Type Cross-pin Universal Joint', 'UJ Tech UE Type Bearing Universal Joint', 'UJ Tech UL Type Bearing Universal Joint', 'UJ Tech UT Type Bearing Universal Joint'], `20°: ${r.angle20}`);
   assert.ok(r.searchUl150.length === 1 && /UL Type/.test(r.searchUl150[0]), `search by size finds UL: ${r.searchUl150}`);
-  assert.equal(r.afterReset, 17, 'reset shows everything again');
+  assert.equal(r.afterReset, 22, 'reset shows everything again');
   assert.equal(r.ut.open, true, 'detail opens');
   assert.equal(r.ut.frame, true, 'shared detail-dialog frame');
   assert.deepEqual(r.ut.sections, ['Nhận dạng', 'Thông số kỹ thuật', 'Bảng thông số theo cỡ (catalogue hãng)', 'Ứng dụng và ghi chú', 'Nguồn dữ liệu']);
@@ -160,7 +160,7 @@ async function run() {
   assert.ok(r && !evaluated.exceptionDetails, JSON.stringify(evaluated.exceptionDetails || evaluated.result).slice(0, 800));
   check(r);
   socket.close();
-  console.log('PASS cardan shaft line: 17 families, joint / torque / angle filters, detail with catalogue size table, compare, PDF buttons');
+  console.log('PASS cardan shaft line: 22 families, joint / torque / angle filters, detail with catalogue size table, compare, PDF buttons');
 }
 
 run()

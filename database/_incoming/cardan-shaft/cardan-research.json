@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "categoryId": "cardan-shaft",
   "researchedAt": "2026-11-19",
-  "promotedRecordCount": 17,
+  "promotedRecordCount": 22,
   "scope": "Dòng sản phẩm Cardan dùng trong công nghiệp nặng và nhà máy thép; chỉ database, chưa đưa lên giao diện.",
   "brands": [
     {
@@ -22,7 +22,8 @@
           "accessedAt": "2026-11-19"
         }
       ],
-      "decision": "Đối chiếu catalogue chính hãng; chỉ quảng bá tên dòng và phân nhóm khớp, chưa nhập bảng cỡ chi tiết. Không kế thừa các ngành ứng dụng cấp công ty xuống từng dòng."
+      "decision": "Đối chiếu catalogue chính hãng; chỉ quảng bá tên dòng và phân nhóm khớp, chưa nhập bảng cỡ chi tiết. Không kế thừa các ngành ứng dụng cấp công ty xuống từng dòng.",
+      "claudeAddition": "2026-11-19 (Claude): nhập bảng thông số theo cỡ từ catalogue 2015 vào cả 9 dòng (UC đọc từ ảnh trang PDF 12–13); bỏ các hàng có ô gộp/hai giá trị một ô ở UK, UE, UD, UP, UB."
     },
     {
       "brandId": "maud",
@@ -41,7 +42,17 @@
       "brandId": "maina",
       "manufacturer": "MAINA Organi di Trasmissione S.p.A.",
       "country": "Italy",
-      "promotedModels": ["Standard Series", "Tunnel Series", "Heavy Duty Series", "HISHAFT"],
+      "promotedModels": [
+        "Standard Series",
+        "Tunnel Series",
+        "Heavy Duty Series",
+        "HISHAFT",
+        "Series A",
+        "Series B",
+        "Series C",
+        "Series D - G",
+        "Series F - J"
+      ],
       "sources": [
         {
           "title": "MAINA Universal Shafts",
@@ -54,7 +65,8 @@
           "accessedAt": "2026-11-19"
         }
       ],
-      "decision": "Nhập bốn họ do trang hãng công bố; không tách 26 format/cỡ thành sản phẩm độc lập."
+      "decision": "Nhập bốn họ do trang hãng công bố; không tách 26 format/cỡ thành sản phẩm độc lập.",
+      "claudeAddition": "2026-11-19 (Claude): đọc ảnh scan catalogue 250G; thêm 5 bản ghi theo series catalogue (A, B, C, D-G, F-J) với mô-men Mk/MDSch/MDW, đường kính quay A và góc β theo cỡ; Series S (trang mang logo HISHAFT) gắn vào bản ghi HISHAFT. Không gán series vào nhóm Standard/Tunnel/Heavy Duty vì nguồn không nêu. Bỏ Series E-H do bản scan lệch cột (hàng Mk 11 giá trị cho 10 cỡ)."
     },
     {
       "brandId": "green-gear",

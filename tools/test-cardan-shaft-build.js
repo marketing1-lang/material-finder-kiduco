@@ -14,7 +14,7 @@ const products = result.data.products;
 const byModel = Object.fromEntries(products.map((p) => [p.model, p]));
 
 assert.equal(fs.readFileSync(result.output, 'utf8'), result.javascript, 'app/cardan-shaft-data.js is in sync with the database (run node tools/build-cardan-shaft-data.js)');
-assert.equal(products.length, 17, '9 UJ Tech + 3 MAUD + 4 MAINA + 1 Green Gear');
+assert.equal(products.length, 22, '9 UJ Tech + 3 MAUD + 9 MAINA (4 web groups + 5 catalogue series) + 1 Green Gear');
 assert.ok(products.every((p) => p.status === 'needs-review'), 'status carried over');
 assert.equal(products.filter((p) => p.brand === 'UJ Tech').length, 9, 'brand label from the registry');
 
@@ -22,11 +22,14 @@ assert.equal(products.filter((p) => p.brand === 'UJ Tech').length, 9, 'brand lab
 assert.deepEqual(byModel.UT.torque, { kind: 'functional-limit', range: { min: 2400, max: 320000 } });
 assert.equal(byModel.UB.torque.kind, 'td1');
 assert.deepEqual(byModel['General Industrial'].torque, { kind: 'nominal', range: { min: 2500, max: 13900000 } }, 'MAUD kNm → Nm only for filtering');
-assert.equal(byModel['Standard Series'].torque.range, null, 'MAINA publishes no torque on the web page');
 assert.deepEqual(byModel.UL.angle_max_deg, { min: 16, max: 35 });
 assert.equal(byModel.UK.diameter.kind, 'flange');
 assert.equal(byModel.UT.size_table.rows.length, 11);
-assert.equal(byModel.UC.size_table, null, 'UC table not extracted');
+assert.equal(byModel.UC.size_table.rows.length, 28, 'UC: 14 sizes × 2 D variants');
+assert.deepEqual(byModel['Series F - J'].torque, { kind: 'mk', range: { min: 1410000, max: 12665000 } }, 'MAINA Mk kNm → Nm for filtering');
+assert.equal(byModel['Series F - J'].fatigue_kind, 'mdw');
+assert.deepEqual(byModel.HISHAFT.angle_max_deg, { min: 10, max: 10 });
+assert.equal(byModel['Standard Series'].torque.range, null, 'web group keeps no catalogue torque');
 assert.ok(!('catalogue_size_table' in byModel.UT.spec), 'lifted fields not duplicated');
 
 // Ảnh: 13 ảnh (9 bản vẽ UJ Tech, 3 MAUD, 1 Green Gear); MAINA không có ảnh riêng từng series.
