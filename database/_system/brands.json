@@ -143,5 +143,15 @@
     "id": "evertz-hydrotechnik",
     "label": "Evertz Hydrotechnik",
     "status": "known"
+  },
+  {
+    "id": "cks",
+    "label": "CKS",
+    "status": "known"
+  },
+  {
+    "id": "kasin",
+    "label": "Kasin",
+    "status": "known"
   }
 ]

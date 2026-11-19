@@ -1,0 +1,662 @@
+{
+  "collectedAt": "2026-11-19",
+  "collectedBy": "claude",
+  "scope": "Cáp xích CKS (76 biến thể trên cks.com.tr) và xích tải Kasin đang bán trên kiduco.com.vn",
+  "cks": {
+    "site": "https://www.cks.com.tr/en",
+    "catalogue": "https://cks.com.tr/katalog.pdf",
+    "variants": [
+      {
+        "id": "cks-ck07-f",
+        "model": "CK07 F",
+        "url": "https://www.cks.com.tr/en/ck07-f-fixed-frame-plastic-light-cable-drag-chain",
+        "typeLine": "Fixed Frame , Plastic Light Serie",
+        "rows": 2,
+        "image": "https://cks.com.tr/storage/products/June2025/Pixgl132mnQjTaZ3GB2a.png"
+      },
+      {
+        "id": "cks-ck10-f",
+        "model": "CK10 F",
+        "url": "https://www.cks.com.tr/en/ck10-f-fixed-frame-plastic-light-cable-drag-chain",
+        "typeLine": "Fixed Frame , Plastic Light Serie",
+        "rows": 3,
+        "image": "https://cks.com.tr/storage/products/June2025/eJuc2XrAniyF0FLvCPnF.png"
+      },
+      {
+        "id": "cks-ck15-a",
+        "model": "CK15 A",
+        "url": "https://www.cks.com.tr/en/ck15-a-openable-from-inner-side-plastic-light-cable-drag-chain",
+        "typeLine": "Openable From Inner Side , Plastic Light Serie",
+        "rows": 4,
+        "image": "https://cks.com.tr/storage/products/June2025/C2n5zCk6QFyAMCbNIR82.png"
+      },
+      {
+        "id": "cks-ck15-b",
+        "model": "CK15 B",
+        "url": "https://www.cks.com.tr/en/ck15-b-openable-from-outside-plastic-light-cable-drag-chain",
+        "typeLine": "Openable From Outside , Plastic Light Serie",
+        "rows": 4,
+        "image": "https://cks.com.tr/storage/products/June2025/40xsPSBcWihbMZOKehPt.png"
+      },
+      {
+        "id": "cks-ck15-f",
+        "model": "CK15 F",
+        "url": "https://www.cks.com.tr/en/ck15-f-fixed-frame-plastic-light-cable-drag-chain",
+        "typeLine": "Fixed Frame , Plastic Light Serie",
+        "rows": 4,
+        "image": "https://cks.com.tr/storage/products/June2025/DkqExAwiNpC0va0ynzc8.png"
+      },
+      {
+        "id": "cks-ck18-a",
+        "model": "CK18 A",
+        "url": "https://www.cks.com.tr/en/ck18-a-openable-from-inner-side-plastic-light-cable-drag-chain",
+        "typeLine": "Openable From Inner Side , Plastic Light Serie",
+        "rows": 4,
+        "image": "https://cks.com.tr/storage/products/June2025/GdyEBAIexadMmMmhpIR7.png"
+      },
+      {
+        "id": "cks-ck18-b",
+        "model": "CK18 B",
+        "url": "https://www.cks.com.tr/en/ck18-b-openable-from-outside-plastic-light-cable-drag-chain",
+        "typeLine": "Openable From Outside , Plastic Light Serie",
+        "rows": 4,
+        "image": "https://cks.com.tr/storage/products/June2025/xAFDY0hbTK22x83xifXB.png"
+      },
+      {
+        "id": "cks-ck18-f",
+        "model": "CK18 F",
+        "url": "https://www.cks.com.tr/en/ck18-f-fixed-frame-plastic-light-cable-drag-chain",
+        "typeLine": "Fixed Frame , Plastic Light Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/T2jyrSkXtVJJ0CAv2WTn.png"
+      },
+      {
+        "id": "cks-ck20-f",
+        "model": "CK20 F",
+        "url": "https://www.cks.com.tr/en/ck20-f-fixed-frame-plastic-light-cable-drag-chain",
+        "typeLine": "Fixed Frame , Plastic Light Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/fHOU5NrWPGWabSKbzEa7.png"
+      },
+      {
+        "id": "cks-ck20-y",
+        "model": "CK20 Y",
+        "url": "https://www.cks.com.tr/en/ck20-y-half-covered-plastic-light-cable-drag-chain",
+        "typeLine": "Half Covered , Plastic Light Serie",
+        "rows": 4,
+        "image": "https://cks.com.tr/storage/products/June2025/9ir4I27AK04bRARHNNiI.png"
+      },
+      {
+        "id": "cks-ck24-a",
+        "model": "CK24 A",
+        "url": "https://www.cks.com.tr/en/ck24-a-openable-from-inner-side-plastic-light-cable-drag-chain",
+        "typeLine": "Openable From Inner Side , Plastic Light Serie",
+        "rows": 5,
+        "image": "https://cks.com.tr/storage/products/June2025/CaBeweuH2UelzycgCCF7.png"
+      },
+      {
+        "id": "cks-ck24-b",
+        "model": "CK24 B",
+        "url": "https://www.cks.com.tr/en/ck24-b-openable-from-outside-plastic-light-cable-drag-chain",
+        "typeLine": "Openable From Outside , Plastic Light Serie",
+        "rows": 5,
+        "image": "https://cks.com.tr/storage/products/June2025/wgmumCRhvLhxGR4ecQkZ.png"
+      },
+      {
+        "id": "cks-ck24-f",
+        "model": "CK24 F",
+        "url": "https://www.cks.com.tr/en/ck24-f-fixed-frame-plastic-light-cable-drag-chain",
+        "typeLine": "Fixed Frame , Plastic Light Serie",
+        "rows": 4,
+        "image": "https://cks.com.tr/storage/products/June2025/Gcjrb03Ud7KM1APxFkRv.png"
+      },
+      {
+        "id": "cks-ck34-a",
+        "model": "CK34 A",
+        "url": "https://www.cks.com.tr/en/ck34-a-open-frame-plastic-light-cable-drag-chain",
+        "typeLine": "Open Frame , Plastic Light Serie",
+        "rows": 6,
+        "image": "https://cks.com.tr/storage/products/July2025/mddqDrua9F2QiHLwk4uE.png"
+      },
+      {
+        "id": "cks-ck41-f",
+        "model": "CK41 F",
+        "url": "https://www.cks.com.tr/en/ck41-f-fixed-frame-plastic-light-cable-drag-chain",
+        "typeLine": "Fixed Frame , Plastic Light Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/pwnQ0skYDJLOUt4C3nwP.png"
+      },
+      {
+        "id": "cks-ck25-a",
+        "model": "CK25 A",
+        "url": "https://www.cks.com.tr/en/ck25-a-open-frame-plastic-medium-cable-drag-chain",
+        "typeLine": "Open Frame , Plastic Medium Serie",
+        "rows": 5,
+        "image": "https://cks.com.tr/storage/products/June2025/7Mc2p1ss6WbLEJAnxfS7.png"
+      },
+      {
+        "id": "cks-ck30-a",
+        "model": "CK30 A",
+        "url": "https://www.cks.com.tr/en/ck30-a-open-frame-plastic-medium-cable-drag-chain",
+        "typeLine": "Open Frame , Plastic Medium Serie",
+        "rows": 5,
+        "image": "https://cks.com.tr/storage/products/June2025/BlrmChmSuPM5uKQfNrY0.png"
+      },
+      {
+        "id": "cks-ck35-a",
+        "model": "CK35 A",
+        "url": "https://www.cks.com.tr/en/ck35-a-open-frame-plastic-medium-cable-drag-chain",
+        "typeLine": "Open Frame , Plastic Medium Serie",
+        "rows": 12,
+        "image": "https://cks.com.tr/storage/products/June2025/6stDa7BhPfCodVtU5DE4.png"
+      },
+      {
+        "id": "cks-ck35-k",
+        "model": "CK35 K",
+        "url": "https://www.cks.com.tr/en/ck35-k-closed-cover-plastic-medium-cable-drag-chain",
+        "typeLine": "Closed Cover , Plastic Medium Serie",
+        "rows": 5,
+        "image": "https://cks.com.tr/storage/products/June2025/1tNNeHlYcgDx5UuJAE1h.png"
+      },
+      {
+        "id": "cks-ck35-y",
+        "model": "CK35 Y",
+        "url": "https://www.cks.com.tr/en/ck35-y-half-covered-plastic-medium-cable-drag-chain",
+        "typeLine": "Half Covered , Plastic Medium Serie",
+        "rows": 5,
+        "image": "https://cks.com.tr/storage/products/June2025/rANeUFvVDoqae2kYdfRd.png"
+      },
+      {
+        "id": "cks-ck36-a",
+        "model": "CK36 A",
+        "url": "https://www.cks.com.tr/en/ck36-a-open-frame-plastic-medium-cable-drag-chain",
+        "typeLine": "Open Frame , Plastic Medium Serie",
+        "rows": 3,
+        "image": "https://cks.com.tr/storage/products/June2025/kQ7Y2YsZUnlmfGT8O8W7.png"
+      },
+      {
+        "id": "cks-ck42-a",
+        "model": "CK42 A",
+        "url": "https://www.cks.com.tr/en/ck42-a-open-frame-plastic-medium-cable-drag-chain",
+        "typeLine": "Open Frame , Plastic Medium Serie",
+        "rows": 12,
+        "image": "https://cks.com.tr/storage/products/June2025/hLzK2hYeaj8UzZGjg4bo.png"
+      },
+      {
+        "id": "cks-ck42-k",
+        "model": "CK42 K",
+        "url": "https://www.cks.com.tr/en/ck42-k-closed-cover-plastic-medium-cable-drag-chain",
+        "typeLine": "Closed Cover , Plastic Medium Serie",
+        "rows": 4,
+        "image": "https://cks.com.tr/storage/products/June2025/TPQVpxHOEuXE6q5NjcTH.png"
+      },
+      {
+        "id": "cks-ck42-y",
+        "model": "CK42 Y",
+        "url": "https://www.cks.com.tr/en/ck42-y-half-covered-plastic-medium-cable-drag-chain",
+        "typeLine": "Half Covered , Plastic Medium Serie",
+        "rows": 4,
+        "image": "https://cks.com.tr/storage/products/June2025/c1lAQDMgjqCIOWEAEd5c.png"
+      },
+      {
+        "id": "cks-ck40-a",
+        "model": "CK40 A",
+        "url": "https://www.cks.com.tr/en/ck40-a-open-frame-plastic-heavy-cable-drag-chain",
+        "typeLine": "Open Frame , Plastic Heavy Serie",
+        "rows": 7,
+        "image": "https://cks.com.tr/storage/products/July2025/HIi6v2SdsjSSLYD2w9V6.png"
+      },
+      {
+        "id": "cks-ck40-k",
+        "model": "CK40 K",
+        "url": "https://www.cks.com.tr/en/ck40-k-closed-cover-plastic-heavy-cable-drag-chain",
+        "typeLine": "Closed Cover , Plastic Heavy Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/July2025/HHCHUonGL3GbXRFQ8eOS.png"
+      },
+      {
+        "id": "cks-ck40-y",
+        "model": "CK40 Y",
+        "url": "https://www.cks.com.tr/en/ck40-y-half-covered-plastic-heavy-cable-drag-chain",
+        "typeLine": "Half Covered , Plastic Heavy Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/July2025/kUUy0N9yDlJ6Ej09t6jy.png"
+      },
+      {
+        "id": "cks-ck40-al",
+        "model": "CK40 AL",
+        "url": "https://www.cks.com.tr/en/ck40-al-aluminium-open-frame-plastic-heavy-cable-drag-chain",
+        "typeLine": "Aluminium Open Frame , Plastic Heavy Serie",
+        "rows": 4,
+        "image": "https://cks.com.tr/storage/products/July2025/Pb3YX6bIEDliaCBRjf5t.png"
+      },
+      {
+        "id": "cks-ck40-alk",
+        "model": "CK40 ALK",
+        "url": "https://www.cks.com.tr/en/ck40-alk-aluminium-closed-cover-plastic-heavy-cable-drag-chain",
+        "typeLine": "Aluminium Closed Cover , Plastic Heavy Serie",
+        "rows": 4,
+        "image": "https://cks.com.tr/storage/products/July2025/O2AtyilMonOOjuoQM2EZ.png"
+      },
+      {
+        "id": "cks-ck60-a",
+        "model": "CK60 A",
+        "url": "https://www.cks.com.tr/en/ck60-a-open-frame-plastic-heavy-cable-drag-chain",
+        "typeLine": "Open Frame , Plastic Heavy Serie",
+        "rows": 7,
+        "image": "https://cks.com.tr/storage/products/July2025/Mdj4Ha0s7tEoxB5TuoWO.png"
+      },
+      {
+        "id": "cks-ck60-k",
+        "model": "CK60 K",
+        "url": "https://www.cks.com.tr/en/ck60-k-closed-cover-plastic-heavy-cable-drag-chain",
+        "typeLine": "Closed Cover , Plastic Heavy Serie",
+        "rows": 3,
+        "image": "https://cks.com.tr/storage/products/July2025/T9GYobmCxL4v3RfSzfv8.png"
+      },
+      {
+        "id": "cks-ck60-y",
+        "model": "CK60 Y",
+        "url": "https://www.cks.com.tr/en/ck60-y-half-covered-plastic-heavy-cable-drag-chain",
+        "typeLine": "Half Covered , Plastic Heavy Serie",
+        "rows": 3,
+        "image": "https://cks.com.tr/storage/products/July2025/JiGLD80vXTW2KKXp8o6T.png"
+      },
+      {
+        "id": "cks-ck60-al",
+        "model": "CK60 AL",
+        "url": "https://www.cks.com.tr/en/ck60-al-aluminium-open-frame-plastic-heavy-cable-drag-chain",
+        "typeLine": "Aluminium Open Frame , Plastic Heavy Serie",
+        "rows": 4,
+        "image": "https://cks.com.tr/storage/products/July2025/dDVoAyGxVM2NclHczijD.png"
+      },
+      {
+        "id": "cks-ck60-alk",
+        "model": "CK60 ALK",
+        "url": "https://www.cks.com.tr/en/ck60-alk-aluminium-closed-cover-plastic-heavy-cable-drag-chain",
+        "typeLine": "Aluminium Closed Cover , Plastic Heavy Serie",
+        "rows": 4,
+        "image": "https://cks.com.tr/storage/products/July2025/BuC04wt5VMAhdirTPvve.png"
+      },
+      {
+        "id": "cks-ck60-1-al",
+        "model": "CK60 .1 AL",
+        "url": "https://www.cks.com.tr/en/ck60-1-al-aluminium-open-frame-plastic-heavy-cable-drag-chain",
+        "typeLine": "Aluminium Open Frame , Plastic Heavy Serie",
+        "rows": 5,
+        "image": "https://cks.com.tr/storage/products/July2025/yKAzFuce7VH3GzEfnSUy.png"
+      },
+      {
+        "id": "cks-ck80-a",
+        "model": "CK80 A",
+        "url": "https://www.cks.com.tr/en/ck80-a-openable-from-inner-side-plastic-heavy-cable-drag-chain",
+        "typeLine": "Openable From Inner Side , Plastic Heavy Serie",
+        "rows": 7,
+        "image": "https://cks.com.tr/storage/products/July2025/HBvnPgJIwrGOYVmDaM7d.png"
+      },
+      {
+        "id": "cks-ck80-al",
+        "model": "CK80 AL",
+        "url": "https://www.cks.com.tr/en/ck80-al-aluminium-open-frame-plastic-heavy-cable-drag-chain",
+        "typeLine": "Aluminium Open Frame , Plastic Heavy Serie",
+        "rows": 4,
+        "image": "https://cks.com.tr/storage/products/July2025/f0RJQEp9dYidygNEdCAa.png"
+      },
+      {
+        "id": "cks-ck80-1-al",
+        "model": "CK80 .1 AL",
+        "url": "https://www.cks.com.tr/en/ck80-1-al-aluminium-open-frame-plastic-heavy-cable-drag-chain",
+        "typeLine": "Aluminium Open Frame , Plastic Heavy Serie",
+        "rows": 5,
+        "image": "https://cks.com.tr/storage/products/July2025/B4Pi8A0UZC0Cwi9r0JTp.png"
+      },
+      {
+        "id": "cks-ck45-al",
+        "model": "CK45 AL",
+        "url": "https://www.cks.com.tr/en/ck45-al-aluminium-open-frame-plastic-ultra-heavy-cable-drag-chain",
+        "typeLine": "Aluminium Open Frame , Plastic Ultra Heavy Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/KM4UdiGR13GUgIPmIc1n.png"
+      },
+      {
+        "id": "cks-ck45-aly",
+        "model": "CK45 ALY",
+        "url": "https://www.cks.com.tr/en/ck45-aly-aluminium-half-covered-plastic-ultra-heavy-cable-drag-chain",
+        "typeLine": "Aluminium Half Covered , Plastic Ultra Heavy Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/OrPfmAxpSIOLgwfKbbGv.png"
+      },
+      {
+        "id": "cks-ck45-alk",
+        "model": "CK45 ALK",
+        "url": "https://www.cks.com.tr/en/ck45-alk-aluminium-closed-cover-plastic-ultra-heavy-cable-drag-chain",
+        "typeLine": "Aluminium Closed Cover , Plastic Ultra Heavy Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/dg8P7LKg9o3vNLaW2Sl3.png"
+      },
+      {
+        "id": "cks-ck45-b",
+        "model": "CK45 B",
+        "url": "https://www.cks.com.tr/en/ck45-b-special-designed-aluminium-plastic-ultra-heavy-cable-drag-chain",
+        "typeLine": "Special Designed Aluminium , Plastic Ultra Heavy Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/hUgVCB2TpsLENrJ4CkWv.png"
+      },
+      {
+        "id": "cks-ck62-al",
+        "model": "CK62 AL",
+        "url": "https://www.cks.com.tr/en/ck62-al-aluminium-open-frame-plastic-ultra-heavy-cable-drag-chain",
+        "typeLine": "Aluminium Open Frame , Plastic Ultra Heavy Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/XRjg2L56Ps1nXU85ea1s.png"
+      },
+      {
+        "id": "cks-ck62-aly",
+        "model": "CK62 ALY",
+        "url": "https://www.cks.com.tr/en/ck62-aly-aluminium-half-covered-plastic-ultra-heavy-cable-drag-chain",
+        "typeLine": "Aluminium Half Covered , Plastic Ultra Heavy Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/m2wwpd5WEpzUMWCZcxJx.png"
+      },
+      {
+        "id": "cks-ck62-alk",
+        "model": "CK62 ALK",
+        "url": "https://www.cks.com.tr/en/ck62-alk-aluminium-closed-cover-plastic-ultra-heavy-cable-drag-chain",
+        "typeLine": "Aluminium Closed Cover , Plastic Ultra Heavy Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/7eBV5v4ud9iKlMRrfVHh.png"
+      },
+      {
+        "id": "cks-ck62-b",
+        "model": "CK62 B",
+        "url": "https://www.cks.com.tr/en/ck62-b-special-designed-aluminium-plastic-ultra-heavy-cable-drag-chain",
+        "typeLine": "Special Designed Aluminium , Plastic Ultra Heavy Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/TJcY46o6yE9szKxsQPEN.png"
+      },
+      {
+        "id": "cks-ck75-al",
+        "model": "CK75 AL",
+        "url": "https://www.cks.com.tr/en/ck75-al-aluminium-open-frame-plastic-ultra-heavy-cable-drag-chain",
+        "typeLine": "Aluminium Open Frame , Plastic Ultra Heavy Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/guHweutqC0xjJyEORLeZ.png"
+      },
+      {
+        "id": "cks-ck75-aly",
+        "model": "CK75 ALY",
+        "url": "https://www.cks.com.tr/en/ck75-aly-aluminium-half-covered-plastic-ultra-heavy-cable-drag-chain",
+        "typeLine": "Aluminium Half Covered , Plastic Ultra Heavy Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/I1YEuxpsec8IWqH5PywL.png"
+      },
+      {
+        "id": "cks-ck75-alk",
+        "model": "CK75 ALK",
+        "url": "https://www.cks.com.tr/en/ck75-alk-aluminium-closed-cover-plastic-ultra-heavy-cable-drag-chain",
+        "typeLine": "Aluminium Closed Cover , Plastic Ultra Heavy Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/FH2sXboKwfK8jHPjyhhU.png"
+      },
+      {
+        "id": "cks-ck75-b",
+        "model": "CK75 B",
+        "url": "https://www.cks.com.tr/en/ck75-b-special-designed-aluminium-plastic-ultra-heavy-cable-drag-chain",
+        "typeLine": "Special Designed Aluminium , Plastic Ultra Heavy Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/4iKx5fcGS3WtKM8QMYCv.png"
+      },
+      {
+        "id": "cks-ck110-al",
+        "model": "CK110 AL",
+        "url": "https://www.cks.com.tr/en/ck110-al-aluminium-open-frame-plastic-ultra-heavy-cable-drag-chain",
+        "typeLine": "Aluminium Open Frame , Plastic Ultra Heavy Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/mqjAwPX6HpnilIBCnCAk.png"
+      },
+      {
+        "id": "cks-ck110-aly",
+        "model": "CK110 ALY",
+        "url": "https://www.cks.com.tr/en/ck110-aly-aluminium-half-covered-plastic-ultra-heavy-cable-drag-chain",
+        "typeLine": "Aluminium Half Covered , Plastic Ultra Heavy Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/Oc7MpJInIxnbzqqYWe3E.png"
+      },
+      {
+        "id": "cks-ck110-alk",
+        "model": "CK110 ALK",
+        "url": "https://www.cks.com.tr/en/ck110-alk-aluminium-closed-cover-plastic-ultra-heavy-cable-drag-chain",
+        "typeLine": "Aluminium Closed Cover , Plastic Ultra Heavy Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/SlGiCEW0Bd6xor6U3ItJ.png"
+      },
+      {
+        "id": "cks-ck110-b",
+        "model": "CK110 B",
+        "url": "https://www.cks.com.tr/en/ck110-b-special-designed-aluminium-plastic-ultra-heavy-cable-drag-chain",
+        "typeLine": "Special Designed Aluminium , Plastic Ultra Heavy Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/PW4enzXUOkmiOXcb1QnQ.png"
+      },
+      {
+        "id": "cks-cs22-a",
+        "model": "CS22 A",
+        "url": "https://www.cks.com.tr/en/cs22-a-open-frame-steel-cable-drag-chain",
+        "typeLine": "Open Frame , Steel Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/oAY0FZoufQV9v16XtDAl.png"
+      },
+      {
+        "id": "cks-cs22-b",
+        "model": "CS22 B",
+        "url": "https://www.cks.com.tr/en/cs22-b-special-designed-aluminium-steel-cable-drag-chain",
+        "typeLine": "Special Designed Aluminium , Steel Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/JL5Fkmw4xdntt2aKskNq.png"
+      },
+      {
+        "id": "cks-cs30-a",
+        "model": "CS30 A",
+        "url": "https://www.cks.com.tr/en/cs30-a-open-frame-steel-cable-drag-chain",
+        "typeLine": "Open Frame , Steel Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/O6gRZa7r18wl7BEdu4hr.png"
+      },
+      {
+        "id": "cks-cs30-k",
+        "model": "CS30 K",
+        "url": "https://www.cks.com.tr/en/cs30-k-closed-cover-steel-cable-drag-chain",
+        "typeLine": "Closed Cover , Steel Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/tagWGEcKcJewYWw5ZXKU.png"
+      },
+      {
+        "id": "cks-cs30-b",
+        "model": "CS30 B",
+        "url": "https://www.cks.com.tr/en/cs30-b-special-designed-aluminium-steel-cable-drag-chain",
+        "typeLine": "Special Designed Aluminium , Steel Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/ExkDNxjAHnQQq7HrvTpR.png"
+      },
+      {
+        "id": "cks-cs45-a",
+        "model": "CS45 A",
+        "url": "https://www.cks.com.tr/en/cs45-a-open-frame-steel-cable-drag-chain",
+        "typeLine": "Open Frame , Steel Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/B6J12ECTmdzIK4BpeMnh.png"
+      },
+      {
+        "id": "cks-cs45-k",
+        "model": "CS45 K",
+        "url": "https://www.cks.com.tr/en/cs45-k-closed-cover-steel-cable-drag-chain",
+        "typeLine": "Closed Cover , Steel Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/NHhSoDTQGJCAUxyhcGtf.png"
+      },
+      {
+        "id": "cks-cs45-b",
+        "model": "CS45 B",
+        "url": "https://www.cks.com.tr/en/cs45-b-special-designed-aluminium-steel-cable-drag-chain",
+        "typeLine": "Special Designed Aluminium , Steel Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/4ZC2yG4fsBysGrWe41aT.png"
+      },
+      {
+        "id": "cks-cs60-a",
+        "model": "CS60 A",
+        "url": "https://www.cks.com.tr/en/cs60-a-open-frame-steel-cable-drag-chain",
+        "typeLine": "Open Frame , Steel Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/uYlyGgyciAYXomJVZ0mV.png"
+      },
+      {
+        "id": "cks-cs60-k",
+        "model": "CS60 K",
+        "url": "https://www.cks.com.tr/en/cs60-k-closed-cover-steel-cable-drag-chain",
+        "typeLine": "Closed Cover , Steel Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/OluT3pkTZCjMHH1FdhVs.png"
+      },
+      {
+        "id": "cks-cs60-b",
+        "model": "CS60 B",
+        "url": "https://www.cks.com.tr/en/cs60-b-special-designed-aluminium-steel-cable-drag-chain",
+        "typeLine": "Special Designed Aluminium , Steel Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/JxZSf6PjlArIonDyW7IA.png"
+      },
+      {
+        "id": "cks-cs75-a",
+        "model": "CS75 A",
+        "url": "https://www.cks.com.tr/en/cs75-steel-open-frame-serie",
+        "typeLine": "Open Frame , Steel Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/FI3SCbn0ZLONIAH2V4Ec.png"
+      },
+      {
+        "id": "cks-cs75-k",
+        "model": "CS75 K",
+        "url": "https://www.cks.com.tr/en/cs75-k-closed-cover-steel-cable-drag-chain",
+        "typeLine": "Closed Cover , Steel Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/IvxDYpDM5w5ExBsxI1XO.png"
+      },
+      {
+        "id": "cks-cs75-b",
+        "model": "CS75 B",
+        "url": "https://www.cks.com.tr/en/cs75-b-special-designed-aluminium-steel-cable-drag-chain",
+        "typeLine": "Special Designed Aluminium , Steel Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/TQ00RRh3hP0IeI77RlxK.png"
+      },
+      {
+        "id": "cks-cs110-a",
+        "model": "CS110 A",
+        "url": "https://www.cks.com.tr/en/cs110-a-open-frame-steel-cable-drag-chain",
+        "typeLine": "Open Frame , Steel Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/x2ZlBnQOfMx10cXPNLyK.png"
+      },
+      {
+        "id": "cks-cs110-k",
+        "model": "CS110 K",
+        "url": "https://www.cks.com.tr/en/cs110-k-closed-cover-steel-cable-drag-chain",
+        "typeLine": "Closed Cover , Steel Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/3H3MZSZifJKeYCJWRKRZ.png"
+      },
+      {
+        "id": "cks-cs110-b",
+        "model": "CS110 B",
+        "url": "https://www.cks.com.tr/en/cs110-b-special-designed-aluminium-steel-cable-drag-chain",
+        "typeLine": "Special Designed Aluminium , Steel Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/7MZBo1RJcGEdbbNEL3w7.png"
+      },
+      {
+        "id": "cks-cs180-a",
+        "model": "CS180 A",
+        "url": "https://www.cks.com.tr/en/cs180-a-open-frame-steel-cable-drag-chain",
+        "typeLine": "Open Frame , Steel Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/pJXhgZ4nRw9WWP56dnhm.png"
+      },
+      {
+        "id": "cks-cs180-k",
+        "model": "CS180 K",
+        "url": "https://www.cks.com.tr/en/cs180-k-closed-cover-steel-cable-drag-chain",
+        "typeLine": "Closed Cover , Steel Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/qol8cLj9vPv6fZ7ML3VC.png"
+      },
+      {
+        "id": "cks-cs180-b",
+        "model": "CS180 B",
+        "url": "https://www.cks.com.tr/en/cs180-b-special-designed-aluminium-steel-cable-drag-chain",
+        "typeLine": "Special Designed Aluminium , Steel Serie",
+        "rows": 0,
+        "image": "https://cks.com.tr/storage/products/June2025/Jhrl8YZN2oOfkrMGXs1q.png"
+      },
+      {
+        "id": "cks-cs250-a",
+        "model": "CS250 A",
+        "url": "https://www.cks.com.tr/en/cs250-a-open-frame-steel-cable-drag-chain",
+        "typeLine": "Open Frame , Steel Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/18D1iyPCh2936ZEhWurP.png"
+      },
+      {
+        "id": "cks-cs250-b",
+        "model": "CS250 B",
+        "url": "https://www.cks.com.tr/en/cs250-b-special-designed-aluminium-steel-cable-drag-chain",
+        "typeLine": "Special Designed Aluminium , Steel Serie",
+        "rows": 1,
+        "image": "https://cks.com.tr/storage/products/June2025/heg7emxoXlsaz64nmGkY.png"
+      }
+    ]
+  },
+  "kasin": {
+    "manufacturer": "Kasin Industries (Shanghai) Co., Ltd.",
+    "site": "https://kasinchain.en.made-in-china.com",
+    "note": "kasinchain.com không truy cập được (2026-11-19); dùng gian hàng chính thức của hãng trên made-in-china.com.",
+    "kidCategory": "https://www.kiduco.com.vn/cap-xich-kasin",
+    "records": [
+      {
+        "id": "kasin-x348",
+        "sources": [
+          "https://kasinchain.en.made-in-china.com/product/hUXRsObGwwkS/China-Drop-Forged-Rivetless-Chain-X678-for-Overhead-Conveyor-Power-Free-Conveyor-Systems.html",
+          "https://www.kiduco.com.vn/xich-truyen-dong-ren-khong-dinh-tan-loai-x348-hang-kasin"
+        ]
+      },
+      {
+        "id": "kasin-x678",
+        "sources": [
+          "https://kasinchain.en.made-in-china.com/product/hUXRsObGwwkS/China-Drop-Forged-Rivetless-Chain-X678-for-Overhead-Conveyor-Power-Free-Conveyor-Systems.html",
+          "https://www.kiduco.com.vn/xich-truyen-dong-ren-khong-dinh-tan-loai-x678"
+        ]
+      },
+      {
+        "id": "kasin-drop-forged-scraper-chain",
+        "sources": [
+          "https://kasinchain.en.made-in-china.com/product/cpkrDgUEvOVn/China-Reliable-Heavy-Duty-Forged-Scraper-Chain-for-Industrial-Conveyors.html",
+          "https://www.kiduco.com.vn/xich-cao-duc-drop-forged-scraper-chain-kasin"
+        ]
+      },
+      {
+        "id": "kasin-bucket-elevator-chain-ne",
+        "sources": [
+          "https://kasinchain.en.made-in-china.com/product/pGirhKmOYSYg/China-Industrial-Strength-Kasin-Cement-Chain-Bucket-Elevator-Chain-300-300A-Models.html",
+          "https://www.kiduco.com.vn/xich-thang-tai-bucket-elevator"
+        ]
+      },
+      {
+        "id": "kasin-caterpillar-drive-chain",
+        "sources": [
+          "https://www.kiduco.com.vn/xich-truyen-dong-caterpillar-drive-chain-kasin",
+          "https://kasinchain.en.made-in-china.com/product/juqRkAnDImcQ/China-Complete-Overhead-Conveyor-Drive-Unit-for-X348-X458-X678-Drop-Forged-Rivetless-Chain-Power-Free-Driving-System-Made-in-China.html"
+        ]
+      }
+    ]
+  }
+}

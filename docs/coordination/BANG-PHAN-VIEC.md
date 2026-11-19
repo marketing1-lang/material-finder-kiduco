@@ -11,7 +11,7 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 | Việc | Ai làm | Trạng thái | File / thư mục sẽ sửa | Ghi chú |
 |---|---|---|---|---|
-| Bổ sung dữ liệu cáp xích công nghiệp (CKS + Kasin) | Claude | đang làm | `database/_system/brands.json` (thêm `cks`, `kasin` — chủ dự án duyệt 2026-11-19), `database/_incoming/cable-drag-chain/` (mới), `database/catalogs/industrial/cable-drag-chain/` (products.json, category.json), `tools/tests/cable-drag-chain-data.test.js` (mới), `tools/tests/database-foundation.test.js` (số sản phẩm/hãng) | Chỉ database; chưa đưa lên app |
+| Bổ sung dữ liệu cáp xích công nghiệp (CKS + Kasin) | Claude | xong | `database/_system/brands.json` (thêm `cks`, `kasin` — chủ dự án duyệt 2026-11-19), `database/_incoming/cable-drag-chain/` (mới), `database/catalogs/industrial/cable-drag-chain/` (products.json, category.json), `tools/tests/cable-drag-chain-data.test.js` (mới), `tools/tests/database-foundation.test.js` (số sản phẩm/hãng) | Chỉ database; chưa đưa lên app |
 | Đưa dòng "Thiết bị đốt oxy & An toàn oxy (BEDA)" lên app | Claude | xong | `tools/build-oxygen-burning-data.js` (mới), `app/oxygen-burning-data.js` (sinh từ database), `app/oxygen-burning-finder.js` (mới), `app/assets/oxygen-burning/` (ảnh), `database/catalogs/steel/oxygen-burning-equipment/products.json` (chỉ thêm `images`), `app/app.js` (khởi tạo/kích hoạt dòng), `app/index.template`, `Material-Finder.html`, `tools/build/build-standalone-html.js` (1 dòng `INLINE_IMAGE_FILES`), `tools/test-oxygen-burning-*.js` (mới), `tools/test-compare-pdf-ui.js`, `tools/test-compare-uniform-ui.js` | Chủ dự án yêu cầu "đưa lên app" |
 | Sửa 2 lỗi nhỏ dữ liệu BEDA (ứng dụng SSD, cấu hình ống LM) | Claude | xong | `database/catalogs/steel/oxygen-burning-equipment/products.json` (2 bản ghi SSD, LM), `tools/tests/beda-oxygen-burning-data.test.js` | Chủ dự án yêu cầu sau khi Claude kiểm tra dữ liệu BEDA của Codex |
 | Bổ sung dữ liệu Evertz Hydrotechnik cho ngành thép | Codex | xong | `docs/superpowers/specs/2026-11-19-evertz-hydrotechnik-data-design.md`, `docs/superpowers/plans/2026-11-19-evertz-hydrotechnik-data.md`, `database/_system/brands.json`, `database/_incoming/steel-hydraulics-metallurgy/`, `database/catalogs/steel/steel-hydraulics-metallurgy/`, `tools/tests/evertz-hydrotechnik-data.test.js`, `tools/tests/database-foundation.test.js` | 27 bản ghi `needs-review`: 17 dòng/hệ thống chính hãng + 10 part number KIDUCO; chỉ database, chưa đưa lên app; commit dữ liệu `1525a05` |
@@ -38,6 +38,13 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-19 · Claude (dữ liệu cáp xích công nghiệp CKS + Kasin)
+- Thêm hãng `cks`, `kasin` (chủ dự án duyệt) và **81 bản ghi** `needs-review` vào `industrial/cable-drag-chain`: 76 biến thể cáp xích CKS (5 dòng Light/Medium/Heavy/Ultra Heavy/Steel; nguồn: trang biến thể cks.com.tr + trang dòng KIDUCO) và 5 mục xích tải Kasin (X348, X678, xích cào rèn khuôn 19 mã, xích gầu tải dòng NE 8 mã, xích truyền động Caterpillar). Category `pending` → `partial`.
+- Nguồn Kasin là gian hàng chính thức của hãng trên made-in-china.com (kasinchain.com không truy cập được). Inventory: `database/_incoming/cable-drag-chain/cks-kasin-research.json`.
+- Ghi chú xung đột trong `notes`: KIDUCO ghi bước X678 = 102,4 mm, bảng hãng là 153,2 mm (102,4 là X458) → nên sửa trang KIDUCO; CK45 AL bán kính 400 (bảng kích thước) vs 450 (bảng H); CS180 B không có bảng; biến thể B không có chiều cao trong; dòng thép không công bố nhiệt độ. Ký hiệu kích thước bản vẽ Kasin (A, F, G…) giữ nguyên vì hãng không chú giải. Caterpillar Drive Chain chưa có thông số.
+- Kasin là xích tải (conveyor chain), không phải cáp xích dẫn cáp; đánh dấu `specifications.product_family: "conveyor-chain"` để tách khi lên app. Chưa đưa dòng này lên app, chưa có ảnh.
+- Kiểm tra: validator **880 sản phẩm / 31 hãng**; `database-foundation` + `cable-drag-chain-data` **15/15**; toàn bộ `tools/tests` **65/65**.
 
 ### 2026-11-19 · Codex (dữ liệu Evertz Hydrotechnik cho ngành thép)
 - Thêm hãng `evertz-hydrotechnik` và **27 bản ghi** `needs-review` vào category `steel-hydraulics-metallurgy`: 17 công nghệ/hệ thống chính hãng cho tẩy gỉ cao áp và làm mát trục cán, cùng 10 part number Evertz được KIDUCO công bố.
