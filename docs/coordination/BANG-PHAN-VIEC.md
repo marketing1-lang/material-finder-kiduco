@@ -11,7 +11,7 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 | Việc | Ai làm | Trạng thái | File / thư mục sẽ sửa | Ghi chú |
 |---|---|---|---|---|
-| Bổ sung dữ liệu khớp nối trục Cardan | Codex | đang làm | `docs/superpowers/specs/2026-11-19-cardan-shaft-data-design.md`, `docs/superpowers/plans/2026-11-19-cardan-shaft-data.md`, `database/_system/brands.json`, `database/_incoming/cardan-shaft/`, `database/catalogs/industrial/cardan-shaft/`, `tools/tests/cardan-shaft-data.test.js`, `tools/tests/database-foundation.test.js` | Chỉ database, chưa đưa lên app; không đụng các file cáp xích Claude đang làm |
+| Bổ sung dữ liệu khớp nối trục Cardan | Codex | xong | `docs/superpowers/specs/2026-11-19-cardan-shaft-data-design.md`, `docs/superpowers/plans/2026-11-19-cardan-shaft-data.md`, `database/_system/brands.json`, `database/_incoming/cardan-shaft/`, `database/catalogs/industrial/cardan-shaft/`, `tools/tests/cardan-shaft-data.test.js`, `tools/tests/database-foundation.test.js` | 17 dòng sản phẩm, 4 hãng; chỉ database, chưa đưa lên app; commit dữ liệu `fbd1eeb` |
 | Đưa dòng "Cáp xích công nghiệp" (CKS + Kasin) lên app | Claude | xong | `tools/build-cable-drag-chain-data.js` (mới), `app/cable-drag-chain-data.js` (sinh từ database), `app/cable-drag-chain-finder.js` (mới), `app/app.js` (khởi tạo/kích hoạt dòng), `app/index.template`, `Material-Finder.html`, `tools/test-cable-drag-chain-*.js` (mới), `tools/test-compare-pdf-ui.js`, `tools/test-compare-uniform-ui.js` | Chủ dự án yêu cầu "Đưa lên app"; chưa có ảnh |
 | Bổ sung dữ liệu cáp xích công nghiệp (CKS + Kasin) | Claude | xong | `database/_system/brands.json` (thêm `cks`, `kasin` — chủ dự án duyệt 2026-11-19), `database/_incoming/cable-drag-chain/` (mới), `database/catalogs/industrial/cable-drag-chain/` (products.json, category.json), `tools/tests/cable-drag-chain-data.test.js` (mới), `tools/tests/database-foundation.test.js` (số sản phẩm/hãng) | Chỉ database; chưa đưa lên app |
 | Đưa dòng "Thiết bị đốt oxy & An toàn oxy (BEDA)" lên app | Claude | xong | `tools/build-oxygen-burning-data.js` (mới), `app/oxygen-burning-data.js` (sinh từ database), `app/oxygen-burning-finder.js` (mới), `app/assets/oxygen-burning/` (ảnh), `database/catalogs/steel/oxygen-burning-equipment/products.json` (chỉ thêm `images`), `app/app.js` (khởi tạo/kích hoạt dòng), `app/index.template`, `Material-Finder.html`, `tools/build/build-standalone-html.js` (1 dòng `INLINE_IMAGE_FILES`), `tools/test-oxygen-burning-*.js` (mới), `tools/test-compare-pdf-ui.js`, `tools/test-compare-uniform-ui.js` | Chủ dự án yêu cầu "đưa lên app" |
@@ -40,6 +40,13 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-19 · Codex (dữ liệu khớp nối trục Cardan)
+- Thêm 4 hãng `uj-tech`, `maud`, `maina`, `green-gear` và **17 bản ghi** `needs-review` vào `industrial/cardan-shaft`: 9 dòng UJ Tech, 3 dòng MAUD, 4 họ MAINA và 1 dòng Green Gear Universal Spindles.
+- Inventory nghiên cứu nằm ở `database/_incoming/cardan-shaft/cardan-research.json`; category chuyển `pending` → `partial`. Chỉ lưu cấp dòng/họ sản phẩm, không biến từng cỡ catalogue thành sản phẩm độc lập.
+- UJ Tech được KIDUCO xác nhận phân phối tại Việt Nam; brochure kỹ thuật công khai hiện lấy qua bên thứ ba nên chưa quảng bá bảng cỡ chi tiết thành dữ liệu hãng đã duyệt. MAUD, MAINA và Green Gear có nguồn chính hãng. Đã loại khỏi phạm vi gear spindle, gear coupling, diaphragm coupling và GreenFlex GF chưa được trang hãng hiện tại xác nhận.
+- Chưa sửa app, runtime hay `Material-Finder.html`. WiCHMANN để dành cho lô nghiên cứu riêng nếu cần mở rộng.
+- Kiểm tra: validator **897 sản phẩm / 35 hãng**; `database-foundation` **10/10**; toàn bộ `tools/tests` **69/69**.
 
 ### 2026-11-19 · Claude (đưa dòng cáp xích công nghiệp lên app)
 - Dòng `cable_drag_chain` hoạt động trong app với **81 mã** (76 CKS + 5 Kasin); tên menu đổi thành "Cáp xích công nghiệp (Xích dẫn cáp, xích tải)". Builder `tools/build-cable-drag-chain-data.js` → `app/cable-drag-chain-data.js`; giao diện `app/cable-drag-chain-finder.js` (khuôn giống dòng oxy: lọc, thẻ, hộp chi tiết có nút PDF, so sánh chung).
