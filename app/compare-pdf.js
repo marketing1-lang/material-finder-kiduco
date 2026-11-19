@@ -402,7 +402,7 @@ ${data.sections.map((s) => `<section class="kp-section"><div class="kp-section-h
   .kp-ctitle h1 { margin: 0; font-size: 20pt; font-weight: bold; }
   .kp-ctitle span { font-size: 11.5pt; font-style: italic; }
   .kp-cards { display: grid; gap: 8px; margin: 0 0 12px; }
-  .kp-card { border: 0.5pt solid #555; display: grid; grid-template-columns: 32mm 1fr; gap: 8px; padding: 6px; break-inside: avoid; }
+  .kp-card { border: 0.5pt solid #555; display: grid; grid-template-columns: 32mm 1fr; gap: 8px; padding: 6px; break-inside: avoid; align-items: center; }
   .kp-card .kp-photo { min-height: 28mm; border: 0; padding: 0; }
   .kp-card .kp-photo img { max-height: 28mm; }
   .kp-card .kp-brand { font-size: 11pt; text-transform: uppercase; }
@@ -419,11 +419,6 @@ ${data.sections.map((s) => `<section class="kp-section"><div class="kp-section-h
   table.kp-cmp tr.kp-diff > th::after { content: " (*)"; font-weight: normal; }
   .kp-legend { font-size: 11pt; font-style: italic; margin: 4px 0 0; }
   `;
-
-  function cardFacts(data, index, max = 4) {
-    const pairs = data.groups.flatMap((g) => g.rows).map((r) => [r.label, (r.values[index] || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()]);
-    return pickFacts(pairs.filter(([, v]) => v.length <= 48), max);
-  }
 
   function buildComparison(data, { brand = null, date = new Date(), line = '' } = {}) {
     const letters = 'ABCDEFGH';
@@ -443,7 +438,7 @@ ${data.sections.map((s) => `<section class="kp-section"><div class="kp-section-h
 ${band('Bảng so sánh kỹ thuật', docCode, date, brand)}
 <section class="kp-cards" style="grid-template-columns: repeat(${Math.min(n, 4)}, 1fr)">
 ${data.products.map((p, i) => `<div class="kp-card"><div class="kp-photo">${p.image ? `<img src="${esc(p.image)}" alt="${esc(p.name)}">` : '<em>Chưa có ảnh</em>'}</div>
-<div><div class="kp-brand">${letters[i]}. ${esc(p.brand)}</div><div class="kp-name">${esc(p.name)}</div>${p.sub ? `<div class="kp-sub">${esc(p.sub)}</div>` : ''}<ul>${cardFacts(data, i).map((f) => `<li>${esc(f.label)}: <b>${esc(f.value)}</b></li>`).join('')}</ul></div></div>`).join('')}
+<div><div class="kp-brand">${letters[i]}. ${esc(p.brand)}</div><div class="kp-name">${esc(p.name)}</div>${p.sub ? `<div class="kp-sub">${esc(p.sub)}</div>` : ''}</div></div>`).join('')}
 </section>
 <table class="kp-cmp"><colgroup><col class="kp-label">${data.products.map(() => '<col>').join('')}</colgroup>
 <thead><tr><th>Tiêu chí kỹ thuật</th>${data.products.map((p, i) => `<th><small>${letters[i]}. ${esc(p.brand)}</small>${esc(p.name)}</th>`).join('')}</tr></thead>

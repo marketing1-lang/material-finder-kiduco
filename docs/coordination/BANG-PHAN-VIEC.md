@@ -41,6 +41,9 @@ Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việ
 - Category metadata chuyển `pending` → `partial`; chưa sửa runtime, app hoặc `Material-Finder.html`. Các nhóm phun oxy, phun bột carbon, bảo vệ đầu đốt EAF, khuấy argon và robot giữ ống thổi chưa thuộc lô này.
 - Review độc lập đã đối chiếu đủ 21 trang hãng; bổ sung điều kiện theo từng biến thể cho SSD, RL, LF, DMX và bảng kỹ thuật đầy đủ của VKU-DE/VKF-DE. Kiểm tra bàn giao: validator đạt 772 sản phẩm / 28 hãng; `database-foundation` 10/10; test BEDA 6/6; toàn bộ `tools/tests` 55/55.
 
+### 2026-11-19 · Claude (PDF bảng so sánh: thẻ sản phẩm chỉ còn ảnh + tên)
+- Theo chủ dự án: thẻ sản phẩm đầu bảng so sánh chỉ giữ ảnh, chữ cái A/B/C + hãng và tên sản phẩm; bỏ danh sách thông số (nhiệt độ, áp suất, độ dày, vật liệu) vì trùng với bảng. Xóa hàm `cardFacts` không còn dùng; canh giữa chữ theo chiều dọc. `test-compare-pdf-ui` PASS 11 dòng; `Material-Finder.html` đã build lại.
+
 ### 2026-11-19 · Claude (PDF: bảng so sánh tận dụng lề dưới)
 - Ca chủ dự án báo (so sánh C-4300/C-4400/C-4430): nhóm 7 "Quy cách sản phẩm" bị đẩy sang trang 3 dù trang 2 còn chỗ — đo được: trang 2 còn ~25 mm, nhóm 7 cần ~27,5 mm nên quy tắc chia trang chuyển trọn là đúng; khoảng trống lớn là do lề dưới 14 mm dù bảng so sánh đã bỏ chân trang.
 - Sửa: `LAYOUT.landscape.bottom = 8` (lề dưới bảng so sánh 14 → 8 mm), `pageRules` và `paginateScript` dùng chung giá trị này. Kết quả: nhóm 7 nằm lại trang 2. `test-compare-pdf-ui` PASS 11 dòng; `Material-Finder.html` đã build lại.
