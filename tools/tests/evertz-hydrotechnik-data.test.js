@@ -1,0 +1,148 @@
+'use strict';
+
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const test = require('node:test');
+
+const workspaceRoot = path.resolve(__dirname, '..', '..');
+
+function readJson(relativePath) {
+  return JSON.parse(fs.readFileSync(path.join(workspaceRoot, relativePath), 'utf8'));
+}
+
+const brands = readJson('database/_system/brands.json');
+const category = readJson('database/catalogs/steel/steel-hydraulics-metallurgy/category.json');
+const products = readJson('database/catalogs/steel/steel-hydraulics-metallurgy/products.json');
+
+const officialModels = [
+  'HP²duraseal',
+  'HP²compact',
+  'HP²scaledown',
+  'EHT Min-Flow',
+  'ESD Evertz Selective Descaling',
+  'System 01',
+  'System 02',
+  'EHSd',
+  'EPSd',
+  'EPSr',
+  'Coolectro®',
+  'Coolectro®PRO',
+  'Phragmspray®',
+  'Phragmspray®PRO',
+  'Pistonspray®',
+  'Pistonspray®PRO',
+  'i-Jet®'
+];
+
+const partNumbers = [
+  'HE003255',
+  'HE010554',
+  'HE011628',
+  'HE011629',
+  'HE011654',
+  'HE011655',
+  'HE011656',
+  'HE011657',
+  'HV000025',
+  'SD008840'
+];
+
+test('Evertz Hydrotechnik batch registers one unambiguous manufacturer and 27 records', () => {
+  assert.deepEqual(
+    brands.find((brand) => brand.id === 'evertz-hydrotechnik'),
+    { id: 'evertz-hydrotechnik', label: 'Evertz Hydrotechnik', status: 'known' }
+  );
+  assert.equal(category.migrationStatus, 'partial');
+  assert.equal(products.length, 27);
+  assert.equal(new Set(products.map((product) => product.id)).size, 27);
+  assert.deepEqual(
+    products.filter((product) => product.specifications.record_level === 'product-family').map((product) => product.model).sort(),
+    officialModels.toSorted()
+  );
+  assert.deepEqual(
+    products.filter((product) => product.specifications.record_level === 'part-number').map((product) => product.model).sort(),
+    partNumbers.toSorted()
+  );
+});
+
+test('every Evertz record stays reviewable, sourced and category-scoped', () => {
+  for (const product of products) {
+    assert.equal(product.schemaVersion, 1, product.id);
+    assert.equal(product.categoryId, 'steel-hydraulics-metallurgy', product.id);
+    assert.equal(product.brandId, 'evertz-hydrotechnik', product.id);
+    assert.equal(product.status, 'needs-review', product.id);
+    assert.ok(product.sources.length >= 1, product.id);
+    assert.ok(product.sources.every((source) => source.accessedAt === '2026-11-19'), product.id);
+  }
+});
+
+test('official Evertz product-family records use manufacturer sources and retain representative values', () => {
+  const official = products.filter((product) => product.specifications.record_level === 'product-family');
+  assert.equal(official.length, 17);
+  for (const product of official) {
+    assert.ok(
+      product.sources.some((source) => new URL(source.url).hostname === 'www.evertz-hydro.com'),
+      product.id
+    );
+  }
+
+  const byModel = Object.fromEntries(official.map((product) => [product.model, product]));
+  assert.equal(byModel['HP²compact'].specifications.body_material, 'Forged stainless steel');
+  assert.equal(byModel['HP²compact'].specifications.space_requirement_claim, '3x less');
+  assert.equal(byModel['HP²scaledown'].specifications.published_savings_percent, 50);
+  assert.deepEqual(byModel['HP²scaledown'].specifications.published_savings_scope, ['Power', 'Water', 'Material']);
+  assert.deepEqual(byModel['ESD Evertz Selective Descaling'].specifications.control_modes, ['Multizonal on/off', 'Stepless']);
+
+  assert.deepEqual(byModel['Coolectro®PRO'].specifications.nominal_sizes, ['DN12', 'DN16']);
+  assert.equal(byModel['Coolectro®PRO'].specifications.switching_frequency_max_hz, 10);
+  assert.equal(byModel['Coolectro®PRO'].specifications.pilot_power_w, 8);
+
+  assert.deepEqual(byModel['Phragmspray®'].specifications.nominal_sizes, ['DN16']);
+  assert.equal(byModel['Phragmspray®'].specifications.control_medium, 'Compressed air');
+  assert.equal(byModel['Phragmspray®'].specifications.switching_frequency_max_hz, 3);
+
+  assert.deepEqual(byModel['Pistonspray®PRO'].specifications.nominal_sizes, ['DN8', 'DN12', 'DN16', 'DN20']);
+  assert.equal(byModel['Pistonspray®PRO'].specifications.valve_ratio, '2:1');
+  assert.equal(byModel['Pistonspray®PRO'].specifications.pilot_power_w, 8);
+});
+
+test('KIDUCO part-number records retain exact identifiers and distributor-source limitations', () => {
+  const parts = products.filter((product) => product.specifications.record_level === 'part-number');
+  assert.equal(parts.length, 10);
+  for (const product of parts) {
+    assert.ok(product.sources.some((source) => new URL(source.url).hostname.endsWith('kiduco.vn')), product.id);
+    assert.match(product.notes.join(' '), /KIDUCO.*datasheet.*Evertz/i, product.id);
+  }
+
+  const byModel = Object.fromEntries(parts.map((product) => [product.model, product]));
+  const expectedAngles = {
+    HE011628: 37,
+    HE011629: 41,
+    HE011654: 24,
+    HE011655: 37,
+    HE011656: 41,
+    HE011657: 27
+  };
+  for (const [model, angle] of Object.entries(expectedAngles)) {
+    assert.equal(byModel[model].specifications.spray_angle_deg, angle, model);
+    assert.equal(byModel[model].specifications.nominal_size, 'DN16', model);
+    assert.equal(byModel[model].specifications.valve_ratio, '2:1', model);
+    assert.equal(byModel[model].specifications.connection, 'G1/2', model);
+  }
+
+  assert.equal(byModel.SD008840.specifications.spray_angle_deg, 30);
+  assert.equal(byModel.SD008840.specifications.flow_rate_l_min, 79);
+  assert.equal(byModel.SD008840.specifications.reference_pressure_bar, 5);
+});
+
+test('incoming Evertz inventory preserves both source layers', () => {
+  const research = readJson('database/_incoming/steel-hydraulics-metallurgy/evertz-hydrotechnik-research.json');
+  assert.equal(research.brandId, 'evertz-hydrotechnik');
+  assert.equal(research.categoryId, 'steel-hydraulics-metallurgy');
+  assert.equal(research.officialProducts.length, 17);
+  assert.equal(research.kiducoPartNumbers.length, 10);
+  assert.deepEqual(research.officialProducts.map((product) => product.model).sort(), officialModels.toSorted());
+  assert.deepEqual(research.kiducoPartNumbers.map((product) => product.model).sort(), partNumbers.toSorted());
+});
+
