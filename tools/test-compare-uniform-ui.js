@@ -80,7 +80,7 @@ async function run() {
           rows: body.map(r => ({ label: r.querySelector('th')?.textContent.trim(), cells: [...r.querySelectorAll('td')].map(td => td.textContent.trim()), links: r.querySelectorAll('a[href^="http"]').length, images: r.querySelectorAll('img').length }))
         };
       };
-      for (const line of ['gasket_sheet', 'spiral_wound_gasket', 'gland_packing', 'nozzle', 'coupling_insert', 'cinchseal', 'gear_motor', 'shaft_coupling', 'locking_assembly', 'bearing_isolator', 'seal', 'oxygen_burning_equipment', 'cable_drag_chain']) {
+      for (const line of ['gasket_sheet', 'spiral_wound_gasket', 'gland_packing', 'nozzle', 'coupling_insert', 'cinchseal', 'gear_motor', 'shaft_coupling', 'locking_assembly', 'bearing_isolator', 'seal', 'oxygen_burning_equipment', 'cable_drag_chain', 'steel_hydraulics_metallurgy']) {
         document.querySelector('[data-line-id="' + line + '"]').click(); await wait(500);
         const isCompare = el => el.offsetParent && el.closest('.material-card') && /So sánh/.test(el.textContent) && el.getAttribute('aria-pressed') !== 'true' && !el.classList.contains('selected');
         for (let k = 0; k < 2; k += 1) { const b = [...document.querySelectorAll('.material-card button')].filter(isCompare)[0]; if (!b) break; b.click(); await wait(200); }
@@ -131,7 +131,7 @@ async function run() {
   });
   const r = evaluated.result.value;
   assert.ok(r && !evaluated.exceptionDetails, JSON.stringify(evaluated.exceptionDetails || evaluated.result).slice(0, 800));
-  const titles = { gasket_sheet: 'So sánh gioăng tấm', spiral_wound_gasket: 'So sánh gioăng xoắn kim loại', gland_packing: 'So sánh dây tết chèn', nozzle: 'So sánh béc phun', coupling_insert: 'So sánh đệm khớp nối', cinchseal: 'So sánh phớt trục quay', gear_motor: 'So sánh động cơ hộp số', shaft_coupling: 'So sánh khớp nối trục', locking_assembly: 'So sánh khóa trục côn', bearing_isolator: 'So sánh phớt cách li ổ trục', seal: 'So sánh phớt làm kín', oxygen_burning_equipment: 'So sánh thiết bị đốt oxy', cable_drag_chain: 'So sánh cáp xích công nghiệp' };
+  const titles = { gasket_sheet: 'So sánh gioăng tấm', spiral_wound_gasket: 'So sánh gioăng xoắn kim loại', gland_packing: 'So sánh dây tết chèn', nozzle: 'So sánh béc phun', coupling_insert: 'So sánh đệm khớp nối', cinchseal: 'So sánh phớt trục quay', gear_motor: 'So sánh động cơ hộp số', shaft_coupling: 'So sánh khớp nối trục', locking_assembly: 'So sánh khóa trục côn', bearing_isolator: 'So sánh phớt cách li ổ trục', seal: 'So sánh phớt làm kín', oxygen_burning_equipment: 'So sánh thiết bị đốt oxy', cable_drag_chain: 'So sánh cáp xích công nghiệp', steel_hydraulics_metallurgy: 'So sánh thiết bị thủy lực luyện kim' };
   const notes = new Set();
   for (const [line, title] of Object.entries(titles)) {
     const x = r[line];
@@ -183,7 +183,7 @@ async function run() {
   const labels = pair.extra.rows.map(x => x.label);
   assert.deepEqual(labels.slice(-2), ['Tài liệu hãng', 'Ghi chú của hãng'], 'documents and manufacturer notes close the section');
   socket.close();
-  console.log('PASS every comparison table uses the same layout (gasket, spiral wound, gland packing, nozzle, coupling insert, rotary shaft seal, gear motor, shaft coupling, locking assembly, bearing isolator, seal, oxygen burning equipment, cable drag chain)');
+  console.log('PASS every comparison table uses the same layout (gasket, spiral wound, gland packing, nozzle, coupling insert, rotary shaft seal, gear motor, shaft coupling, locking assembly, bearing isolator, seal, oxygen burning equipment, cable drag chain, steel hydraulics)');
 }
 
 run()

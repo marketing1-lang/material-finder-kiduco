@@ -11,7 +11,7 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 | Việc | Ai làm | Trạng thái | File / thư mục sẽ sửa | Ghi chú |
 |---|---|---|---|---|
-| Đưa dòng "Thiết bị thủy lực & Bôi trơn luyện kim" (Evertz, 27 mã) lên app | Claude | đang làm | `tools/build-steel-hydraulics-data.js` (mới), `app/steel-hydraulics-data.js` (sinh từ database), `app/steel-hydraulics-finder.js` (mới), `app/app.js` (khởi tạo/kích hoạt dòng), `app/index.template`, `app/styles.css` (nếu cần), `Material-Finder.html`, `tools/test-steel-hydraulics-*.js` (mới), `tools/test-compare-pdf-ui.js`, `tools/test-compare-uniform-ui.js` | Chủ dự án: "tiếp tục bổ sung dữ liệu của evertz"; dữ liệu do Codex bàn giao, không sửa database |
+| Đưa dòng "Thiết bị thủy lực & Bôi trơn luyện kim" (Evertz, 27 mã) lên app | Claude | xong | `tools/build-steel-hydraulics-data.js` (mới), `app/steel-hydraulics-data.js` (sinh từ database), `app/steel-hydraulics-finder.js` (mới), `app/app.js` (khởi tạo/kích hoạt dòng), `app/index.template`, `app/styles.css` (nếu cần), `Material-Finder.html`, `tools/test-steel-hydraulics-*.js` (mới), `tools/test-compare-pdf-ui.js`, `tools/test-compare-uniform-ui.js` | Chủ dự án: "tiếp tục bổ sung dữ liệu của evertz"; dữ liệu do Codex bàn giao, không sửa database |
 | Cân lại cột bảng kích thước/cấu hình trong hộp chi tiết (cáp xích, thiết bị oxy) | Claude | xong | `app/styles.css` (luật riêng cho `.cable-config-table`, `.oxygen-config-table`, `.wide-table-wrap`), `app/cable-drag-chain-finder.js`, `app/oxygen-burning-finder.js`, `Material-Finder.html` | Chủ dự án báo "phân bố kích cỡ chưa hợp lý" |
 | Bổ sung dữ liệu thiết bị ngành thép VUHŽ | Codex | xong | `docs/superpowers/specs/2026-11-19-vuhz-steel-equipment-data-design.md`, `docs/superpowers/plans/2026-11-19-vuhz-steel-equipment-data.md`, `database/_system/brands.json`, `database/_incoming/steel-equipment/`, `database/catalogs/steel/steel-equipment/`, `tools/tests/vuhz-steel-equipment-data.test.js`, `tools/tests/database-foundation.test.js` | 10 dòng/hệ thống `needs-review`; chỉ database, chưa đưa lên app; commit dữ liệu `c281391` |
 | Bổ sung ảnh cho dòng cáp xích công nghiệp | Claude | xong | `app/assets/cable-drag-chain/` (mới), `database/catalogs/industrial/cable-drag-chain/products.json` (chỉ thêm `images`), `app/cable-drag-chain-data.js` (sinh lại), `tools/build/build-standalone-html.js` (1 dòng `INLINE_IMAGE_FILES`), `tools/test-cable-drag-chain-*.js`, `tools/tests/cable-drag-chain-data.test.js`, `Material-Finder.html` | Chủ dự án yêu cầu "Bổ sung ảnh" |
@@ -44,6 +44,13 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-19 · Claude (đưa dòng Evertz lên app)
+- Đối chiếu nhanh dữ liệu Codex với trang hãng (pilot 8 W, pitch > 25 mm, 10 Hz, DN12/DN16 của Coolectro®PRO; tuổi thọ 5x của HP²duraseal): khớp. Không sửa database.
+- Dòng `steel_hydraulics_metallurgy` hoạt động với **27 mã Evertz** (17 dòng/hệ thống chính hãng + 10 mã phụ tùng KIDUCO công bố). Builder `tools/build-steel-hydraulics-data.js` → `app/steel-hydraulics-data.js`; giao diện `app/steel-hydraulics-finder.js`.
+- Bộ lọc: ứng dụng (tẩy gỉ / làm mát trục cán / làm mát dây chuyền cán / truyền động thủy lực), mức dữ liệu (chính hãng / mã phụ tùng), chủng loại, cỡ van DN, cách điều khiển van. Hộp chi tiết giữ giới hạn pitch/tần số **theo từng nguồn** (trang hiện hành và brochure 2020) thành bảng riêng, không gộp; mã phụ tùng hiện ghi chú cần Evertz xác nhận.
+- 2 mã (HE010554, HV000025) không có `equipment_family` trong database nên không hiện khi lọc theo ứng dụng — đúng như nguồn, không suy đoán. Chưa có ảnh.
+- Kiểm tra: `test-steel-hydraulics-build/ui`, `test-compare-pdf-ui` (14 dòng), `test-compare-uniform-ui`, `test-detail-images-ui` (1760 sản phẩm) đạt; `tools/tests` 78/78; validator 907 sản phẩm.
 
 ### 2026-11-19 · Codex (dữ liệu thiết bị ngành thép VUHŽ)
 - Thêm hãng `vuhz` và **10 bản ghi** `needs-review` vào `steel/steel-equipment`: đo mức thép lỏng trong khuôn, truyền động stopper rod, máy cấp dây/lõi dây, trạm MAWIS, kiểm tra purging plug, điều tiết khí, băng con lăn, sàn nguội, thép hình cán đặc biệt và trục cán giảm/cỡ đúc ly tâm. Category chuyển `pending` → `partial`.
