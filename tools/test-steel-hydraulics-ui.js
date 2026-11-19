@@ -82,6 +82,10 @@ async function scenario() {
     makerFirst: d.querySelector('.detail-sidebar a.primary-button')?.getAttribute('href') || ''
   };
   d.querySelector('[data-hydraulics-close]').click(); await wait(100); out.coolectro.closed = !d.open;
+  d = await open(/HP²duraseal/);
+  out.duraseal = { sections: [...d.querySelectorAll('.profile-section-card > summary')].map(s => s.textContent.replace(/^\d+/, '').trim()), refRows: [...d.querySelectorAll('.oxygen-config-table tbody tr')].map(r => r.textContent.replace(/\s+/g, ' ').trim()), opening: cell(d, /Đặc tính mở van/) };
+  d.querySelector('[data-hydraulics-close]').click(); await wait(100);
+  d = await open(/Coolectro®PRO/); out.coolectroFlow = cell(d, /^Lưu lượng/); d.querySelector('[data-hydraulics-close]').click(); await wait(100);
   d = await open(/HE011628/);
   out.part = { level: cell(d, /^Mức dữ liệu$/), angle: cell(d, /Góc nghiêng/), primary: d.querySelector('.detail-sidebar a.primary-button')?.textContent.trim(), note: /đối chiếu datasheet/.test(d.textContent) };
   d.querySelector('[data-hydraulics-close]').click(); await wait(100);
@@ -126,6 +130,11 @@ function check(r) {
   assert.equal(r.coolectro.pdfButton, true, 'technical-document PDF button in the sidebar');
   assert.match(r.coolectro.makerFirst, /evertz-hydro\.com/, 'manufacturer page first');
   assert.equal(r.coolectro.closed, true, 'detail closes');
+  assert.deepEqual(r.duraseal.sections, ['Nhận dạng', 'Thông số kỹ thuật', 'Dự án tham chiếu của hãng', 'Ứng dụng và ghi chú', 'Nguồn dữ liệu']);
+  assert.equal(r.duraseal.refRows.length, 5, 'five manufacturer references');
+  assert.ok(r.duraseal.refRows.some(row => /Salzgitter/.test(row) && /PN 475/.test(row) && row.includes('400 / 200')), r.duraseal.refRows.join(' | '));
+  assert.match(r.duraseal.opening || '', /0–20 %: vùng nạp trước/);
+  assert.equal(r.coolectroFlow, '130', 'Coolectro PRO flow from brochure');
   assert.equal(r.part.level, 'Mã phụ tùng (KIDUCO công bố)');
   assert.equal(r.part.angle, '37');
   assert.equal(r.part.primary, 'Trang sản phẩm của hãng ↗', 'part shows the Evertz page first');

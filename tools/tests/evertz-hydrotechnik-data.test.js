@@ -174,3 +174,27 @@ test('incoming Evertz inventory preserves both source layers', () => {
   ]);
 });
 
+
+// Bổ sung của Claude (2026-11-19): thông số lấy từ brochure Evertz 2020, có số trang, không đổi giá trị cũ.
+test('brochure 2020 additions are cited with printed pages and keep earlier values', () => {
+  const brochure = 'https://www.evertz-hydro.com/fileadmin/evertz/PDFs/2020_EVERTZ_Produktbroschuere-HUETTENINDUSTRIE_WEB_2.0-en.pdf';
+  const byModel = Object.fromEntries(products.map((product) => [product.model, product]));
+  const cites = (model) => byModel[model].sources.find((source) => source.url === brochure);
+  assert.equal(byModel['Coolectro®'].specifications.flow_rate_l_min, 100);
+  assert.equal(byModel['Coolectro®PRO'].specifications.flow_rate_l_min, 130);
+  assert.equal(byModel['Phragmspray®'].specifications.flow_rate_l_min, 100);
+  assert.equal(byModel['Pistonspray®'].specifications.flow_rate_l_min, 100);
+  for (const model of ['Coolectro®', 'Coolectro®PRO', 'Phragmspray®', 'Pistonspray®']) assert.equal(cites(model).page, 37, `${model} flow from printed page 37`);
+  assert.equal(byModel['Phragmspray®PRO'].specifications.flow_rate_l_min, undefined, 'brochure gives no PRO figures');
+  assert.equal(byModel['HP²compact'].specifications.flange_connection_points, 2);
+  assert.equal(byModel['EHT Min-Flow'].specifications.amortization_claim_months_max, 12);
+  assert.equal(byModel['i-Jet®'].specifications.pitch_min_mm, 25);
+  assert.equal(byModel['HP²duraseal'].specifications.reference_installations.length, 5);
+  assert.deepEqual(byModel['HP²duraseal'].specifications.reference_installations.find((r) => /Salzgitter/.test(r.customer)).working_pressure_bar, [400, 200]);
+  assert.ok(byModel.EPSr.specifications.reference_installations.some((r) => r.country === 'Vietnam' && r.spray_valve === 'Pistonspray®'), 'Vietnam reference on EPSr');
+  assert.ok(products.filter((product) => product.specifications.reference_installations).every((product) => product.notes.some((note) => /không phải giới hạn/.test(note))), 'references flagged as examples');
+  // Giá trị Codex đã ghi vẫn giữ nguyên.
+  assert.equal(byModel['Coolectro®PRO'].specifications.pilot_power_w, 8);
+  assert.equal(byModel['HP²compact'].specifications.space_requirement_claim, '3x less');
+  assert.equal(products.filter((product) => product.sources.some((source) => source.url === brochure)).length, 15);
+});

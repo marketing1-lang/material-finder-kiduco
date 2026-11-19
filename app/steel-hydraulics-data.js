@@ -21,6 +21,61 @@ root.STEEL_HYDRAULICS_DATA={
       "spray_media": [],
       "processes": [],
       "limits": [],
+      "references": [
+        {
+          "customer": "Saarstahl",
+          "country": "Germany",
+          "application": "Billet descaling, fully automatic, variable motorized adjustment",
+          "design_pressure": "PN 250",
+          "working_pressure_bar": [
+            210
+          ],
+          "page": 24
+        },
+        {
+          "customer": "Salzgitter Mannesmann",
+          "country": "Germany",
+          "application": "Heavy plate mill, primary and secondary descaler",
+          "design_pressure": "PN 475",
+          "working_pressure_bar": [
+            400,
+            200
+          ],
+          "accumulator_capacity_l": 2000,
+          "page": 25
+        },
+        {
+          "customer": "Rotek Inc.",
+          "country": "USA",
+          "application": "Ring rolling mill, plug & play ring descaling",
+          "design_pressure": "PN 100",
+          "working_pressure_bar": [
+            90
+          ],
+          "accumulator_capacity_l": 2000,
+          "page": 26
+        },
+        {
+          "customer": "TATA Steel",
+          "country": "Netherlands",
+          "application": "Hot rolling mill, plug & play system, 5 descaling cassettes",
+          "design_pressure": "PN 320",
+          "working_pressure_bar": [
+            160
+          ],
+          "page": 27
+        },
+        {
+          "customer": "ThyssenKrupp Gerlach",
+          "country": "Germany",
+          "application": "Forging descaling, 7 s pulse, 24/7",
+          "design_pressure": "PN 350",
+          "working_pressure_bar": [
+            300
+          ],
+          "page": 27
+        }
+      ],
       "applications": [
         "Van tẩy gỉ cao áp trong dây chuyền cán nóng"
       ],
@@ -35,6 +90,17 @@ root.STEEL_HYDRAULICS_DATA={
           "Soft-seat technology",
           "Anti-water-hammer design",
           "CFD flow optimization"
+        ],
+        "construction": "Cartridge design in stainless steel; simple exchange",
+        "opening_characteristic": [
+          "0–20 %: prefilling zone",
+          "21–99 %: acceleration / prefilling zone",
+          "100 %: full opening"
+        ],
+        "safety_features": [
+          "3-fold safety: back-up ring, gasket and installation protection in one",
+          "Valve piston arranged in flow direction, led over guide rings",
+          "Wear-resistant valve seat"
         ]
       },
       "image": null,
@@ -44,10 +110,17 @@ root.STEEL_HYDRAULICS_DATA={
           "url": "https://www.evertz-hydro.com/en/products-applications/descaling/technology/",
           "page": null,
           "notes": ""
+        },
+        {
+          "title": "Evertz Hydrotechnik — Metallurgical industry product brochure (2020)",
+          "url": "https://www.evertz-hydro.com/fileadmin/evertz/PDFs/2020_EVERTZ_Produktbroschuere-HUETTENINDUSTRIE_WEB_2.0-en.pdf",
+          "page": 12,
+          "notes": "Trang in 12–13, 24–27: cấu tạo cartridge, đặc tính mở van, an toàn 3 lớp, dự án tham chiếu."
         }
       ],
       "notes": [
-        "Mức tăng tuổi thọ 5x là tuyên bố so sánh của hãng; điều kiện áp dụng phải được Evertz xác nhận cho từng hệ thống."
+        "Mức tăng tuổi thọ 5x là tuyên bố so sánh của hãng; điều kiện áp dụng phải được Evertz xác nhận cho từng hệ thống.",
+        "Dự án tham chiếu là ví dụ áp dụng do Evertz công bố trong brochure 2020 (áp suất thiết kế / làm việc của từng dự án), không phải giới hạn của sản phẩm."
       ],
       "updated_at": "2026-11-19"
     },
@@ -69,6 +142,41 @@ root.STEEL_HYDRAULICS_DATA={
       "spray_media": [],
       "processes": [],
       "limits": [],
+      "references": [
+        {
+          "customer": "Saarstahl",
+          "country": "Germany",
+          "application": "Billet descaling, fully automatic, variable motorized adjustment",
+          "design_pressure": "PN 250",
+          "working_pressure_bar": [
+            210
+          ],
+          "page": 24
+        },
+        {
+          "customer": "Salzgitter Mannesmann",
+          "country": "Germany",
+          "application": "Heavy plate mill, primary and secondary descaler",
+          "design_pressure": "PN 475",
+          "working_pressure_bar": [
+            400,
+            200
+          ],
+          "accumulator_capacity_l": 2000,
+          "page": 25
+        },
+        {
+          "customer": "Rotek Inc.",
+          "country": "USA",
+          "application": "Ring rolling mill, plug & play ring descaling",
+          "design_pressure": "PN 100",
+          "working_pressure_bar": [
+            90
+          ],
+          "accumulator_capacity_l": 2000,
+          "page": 26
+        }
+      ],
       "applications": [
         "Cụm van tẩy gỉ cho nhà máy mới hoặc cải tạo nơi không gian lắp đặt hạn chế"
       ],
@@ -81,7 +189,14 @@ root.STEEL_HYDRAULICS_DATA={
           "2/2-way valve",
           "Prefilling device"
         ],
-        "design_standard": "PED 2014/68/EU"
+        "design_standard": "PED 2014/68/EU",
+        "flange_connection_points": 2,
+        "interconnecting_piping": "None (all interconnecting holes inside the forged housing)",
+        "space_saving_claim": "More than 300 % space savings",
+        "illustrated_installation_length_m": {
+          "HP²compact": 1.2,
+          "Conventional design": 3.6
+        }
       },
       "image": "assets/steel-hydraulics/evertz-hydrotechnik-hp2-compact.webp",
       "sources": [
@@ -90,10 +205,17 @@ root.STEEL_HYDRAULICS_DATA={
           "url": "https://www.evertz-hydro.com/en/products-applications/descaling/technology/",
           "page": null,
           "notes": ""
+        },
+        {
+          "title": "Evertz Hydrotechnik — Metallurgical industry product brochure (2020)",
+          "url": "https://www.evertz-hydro.com/fileadmin/evertz/PDFs/2020_EVERTZ_Produktbroschuere-HUETTENINDUSTRIE_WEB_2.0-en.pdf",
+          "page": 14,
+          "notes": "Trang in 14–17, 24–26: số mặt bích, không ống nối, so sánh chiều dài lắp đặt 1,20 m / 3,60 m, dự án tham chiếu."
         }
       ],
       "notes": [
-        "Cụm chức năng và bố trí thực tế được thiết kế theo hệ thống; cần bản vẽ và dữ liệu chọn van của hãng."
+        "Cụm chức năng và bố trí thực tế được thiết kế theo hệ thống; cần bản vẽ và dữ liệu chọn van của hãng.",
+        "Dự án tham chiếu là ví dụ áp dụng do Evertz công bố trong brochure 2020 (áp suất thiết kế / làm việc của từng dự án), không phải giới hạn của sản phẩm."
       ],
       "updated_at": "2026-11-19"
     },
@@ -115,6 +237,18 @@ root.STEEL_HYDRAULICS_DATA={
       "spray_media": [],
       "processes": [],
       "limits": [],
+      "references": [
+        {
+          "customer": "TATA Steel",
+          "country": "Netherlands",
+          "application": "Hot rolling mill, plug & play system, 5 descaling cassettes",
+          "design_pressure": "PN 320",
+          "working_pressure_bar": [
+            160
+          ],
+          "page": 27
+        }
+      ],
       "applications": [
         "Tối ưu năng lượng và nước cho hệ thống tẩy gỉ của dây chuyền cán liên tục"
       ],
@@ -138,10 +272,17 @@ root.STEEL_HYDRAULICS_DATA={
           "url": "https://www.evertz-hydro.com/en/products-applications/descaling/technology/",
           "page": null,
           "notes": ""
+        },
+        {
+          "title": "Evertz Hydrotechnik — Metallurgical industry product brochure (2020)",
+          "url": "https://www.evertz-hydro.com/fileadmin/evertz/PDFs/2020_EVERTZ_Produktbroschuere-HUETTENINDUSTRIE_WEB_2.0-en.pdf",
+          "page": 18,
+          "notes": "Trang in 18, 27: mức tiết kiệm 50 % +X và dự án TATA Steel."
         }
       ],
       "notes": [
-        "Hãng mô tả mức tiết kiệm là 50% +X trong các chiến dịch cán dài; kết quả thực tế phụ thuộc cấu hình và chế độ vận hành."
+        "Hãng mô tả mức tiết kiệm là 50% +X trong các chiến dịch cán dài; kết quả thực tế phụ thuộc cấu hình và chế độ vận hành.",
+        "Dự án tham chiếu là ví dụ áp dụng do Evertz công bố trong brochure 2020 (áp suất thiết kế / làm việc của từng dự án), không phải giới hạn của sản phẩm."
       ],
       "updated_at": "2026-11-19"
     },
@@ -163,6 +304,7 @@ root.STEEL_HYDRAULICS_DATA={
       "spray_media": [],
       "processes": [],
       "limits": [],
+      "references": [],
       "applications": [
         "Bảo vệ bơm ly tâm cao áp trong hệ thống tẩy gỉ"
       ],
@@ -171,7 +313,8 @@ root.STEEL_HYDRAULICS_DATA={
         "minimum_flow_deviation_max_percent": 5,
         "valve_technology": "HP²duraseal",
         "pressure_reduction_element": "Multistage orifice",
-        "design": "Length- and pressure-variable custom design"
+        "design": "Length- and pressure-variable custom design",
+        "amortization_claim_months_max": 12
       },
       "image": "assets/steel-hydraulics/evertz-hydrotechnik-eht-min-flow.webp",
       "sources": [
@@ -180,6 +323,12 @@ root.STEEL_HYDRAULICS_DATA={
           "url": "https://www.evertz-hydro.com/en/products-applications/descaling/technology/",
           "page": null,
           "notes": ""
+        },
+        {
+          "title": "Evertz Hydrotechnik — Metallurgical industry product brochure (2020)",
+          "url": "https://www.evertz-hydro.com/fileadmin/evertz/PDFs/2020_EVERTZ_Produktbroschuere-HUETTENINDUSTRIE_WEB_2.0-en.pdf",
+          "page": 20,
+          "notes": "Trang in 20–21: hoàn vốn trong 12 tháng khi dùng theo thiết kế HP²scaledown."
         }
       ],
       "notes": [
@@ -205,6 +354,18 @@ root.STEEL_HYDRAULICS_DATA={
       "spray_media": [],
       "processes": [],
       "limits": [],
+      "references": [
+        {
+          "customer": "TATA Steel",
+          "country": "Netherlands",
+          "application": "Hot rolling mill, plug & play system, 5 descaling cassettes",
+          "design_pressure": "PN 320",
+          "working_pressure_bar": [
+            160
+          ],
+          "page": 27
+        }
+      ],
       "applications": [
         "Tẩy gỉ chọn vùng cho sản phẩm cán có bề rộng thay đổi"
       ],
@@ -215,7 +376,10 @@ root.STEEL_HYDRAULICS_DATA={
           "Stepless"
         ],
         "valve_integration": "Fully integrated electro-hydraulic valve technology",
-        "replaceable_wear_components": true
+        "replaceable_wear_components": true,
+        "nozzle_protection": "Fully encapsulated nozzles",
+        "spray_area_construction": "No welds in the impacted spray area",
+        "impact_control": "Constant impact due to height adjustment"
       },
       "image": "assets/steel-hydraulics/evertz-hydrotechnik-esd-selective-descaling.webp",
       "sources": [
@@ -224,10 +388,17 @@ root.STEEL_HYDRAULICS_DATA={
           "url": "https://www.evertz-hydro.com/en/products-applications/descaling/technology/",
           "page": null,
           "notes": ""
+        },
+        {
+          "title": "Evertz Hydrotechnik — Metallurgical industry product brochure (2020)",
+          "url": "https://www.evertz-hydro.com/fileadmin/evertz/PDFs/2020_EVERTZ_Produktbroschuere-HUETTENINDUSTRIE_WEB_2.0-en.pdf",
+          "page": 19,
+          "notes": "Trang in 19, 27: bảo vệ béc, kết cấu vùng phun, điều chỉnh chiều cao, dự án TATA Steel."
         }
       ],
       "notes": [
-        "Số vùng, số béc và cơ cấu điều chỉnh phụ thuộc phối liệu và dây chuyền; cần Evertz thiết kế theo dự án."
+        "Số vùng, số béc và cơ cấu điều chỉnh phụ thuộc phối liệu và dây chuyền; cần Evertz thiết kế theo dự án.",
+        "Dự án tham chiếu là ví dụ áp dụng do Evertz công bố trong brochure 2020 (áp suất thiết kế / làm việc của từng dự án), không phải giới hạn của sản phẩm."
       ],
       "updated_at": "2026-11-19"
     },
@@ -249,6 +420,7 @@ root.STEEL_HYDRAULICS_DATA={
       "spray_media": [],
       "processes": [],
       "limits": [],
+      "references": [],
       "applications": [
         "Hệ thống tẩy gỉ cao áp có bình tích áp cho dây chuyền cán"
       ],
@@ -261,6 +433,10 @@ root.STEEL_HYDRAULICS_DATA={
           "Min-flow valve with pressure-reducing orifice",
           "Descaling valve",
           "Descaling ramp or selective descaling"
+        ],
+        "brochure_additional_components": [
+          "Accumulator shut-off valve",
+          "High-pressure accumulator / accumulator unit"
         ]
       },
       "image": "assets/steel-hydraulics/evertz-hydrotechnik-descaling-system-01.webp",
@@ -270,6 +446,12 @@ root.STEEL_HYDRAULICS_DATA={
           "url": "https://www.evertz-hydro.com/en/products-applications/descaling/systems/",
           "page": null,
           "notes": ""
+        },
+        {
+          "title": "Evertz Hydrotechnik — Metallurgical industry product brochure (2020)",
+          "url": "https://www.evertz-hydro.com/fileadmin/evertz/PDFs/2020_EVERTZ_Produktbroschuere-HUETTENINDUSTRIE_WEB_2.0-en.pdf",
+          "page": 8,
+          "notes": "Trang in 8–9: sơ đồ hệ thống có thêm van khóa bình tích áp và cụm bình tích áp (04, 05)."
         }
       ],
       "notes": [
@@ -295,6 +477,7 @@ root.STEEL_HYDRAULICS_DATA={
       "spray_media": [],
       "processes": [],
       "limits": [],
+      "references": [],
       "applications": [
         "Tẩy gỉ trực tiếp bằng bơm piston/plunger cao áp"
       ],
@@ -315,6 +498,12 @@ root.STEEL_HYDRAULICS_DATA={
           "url": "https://www.evertz-hydro.com/en/products-applications/descaling/systems/",
           "page": null,
           "notes": ""
+        },
+        {
+          "title": "Evertz Hydrotechnik — Metallurgical industry product brochure (2020)",
+          "url": "https://www.evertz-hydro.com/fileadmin/evertz/PDFs/2020_EVERTZ_Produktbroschuere-HUETTENINDUSTRIE_WEB_2.0-en.pdf",
+          "page": 8,
+          "notes": "Trang in 8–9: sơ đồ hệ thống 01–07."
         }
       ],
       "notes": [
@@ -339,15 +528,88 @@ root.STEEL_HYDRAULICS_DATA={
       "activation": [
         "Directly controlled"
       ],
-      "spray_media": [],
+      "spray_media": [
+        "Rolling oil"
+      ],
       "processes": [],
       "limits": [],
+      "references": [
+        {
+          "customer": "Aluminium cold rolling mill (6Hi)",
+          "country": "Thailand",
+          "application": "5-rowed spray bar: roll cooling, gap lubrication, cool & hot edge, entry side",
+          "spray_valve": "Coolectro®",
+          "pitch_mm": [
+            26,
+            52
+          ],
+          "page": 40
+        },
+        {
+          "customer": "Copper rolling mill (6Hi)",
+          "country": "China",
+          "application": "4 spray bars + terminal box: roll cooling & gap lubrication, entry & exit side",
+          "spray_valve": "Coolectro®",
+          "pitch_mm": [
+            52,
+            104
+          ],
+          "page": 40
+        }
+      ],
       "applications": [
         "Làm mát trục cán chọn vùng",
         "Bôi trơn khe cán",
         "Làm mát dải trước hoặc sau giá cán"
       ],
-      "spec": {},
+      "spec": {
+        "spray_valve": "Coolectro®",
+        "pilot_valve_location": "Implemented in spray bar body (fully enclosed system with separate E-chamber)",
+        "electrical_connection": "Electric cable harness i-Con® / E-plug IP68",
+        "control_cabinet": "Compact control cabinet",
+        "control_cabinet_protocols": [
+          "PROFIBUS",
+          "PROFINET",
+          "Ethernet",
+          "EtherCAT",
+          "Customer-specific"
+        ],
+        "response": "Extremely short response time",
+        "pwm_suitable": true,
+        "pilot_circuit_filter": "Filter for internal medium, e.g. 25 µm",
+        "spray_bar_body_options": [
+          "Solid material",
+          "Welded profile",
+          "Profile (semi-finished)",
+          "Steel / stainless steel / aluminium"
+        ],
+        "medium_connection_options": [
+          "Standard flange (SAE, FA, DIN-ISO, ANSI, etc.)",
+          "Threads",
+          "Hole pattern",
+          "Welded special solutions"
+        ],
+        "spray_bar_rows": [
+          "1-rowed",
+          "2-rowed",
+          "3-rowed"
+        ],
+        "spray_valve_to_nozzle_ratios": [
+          "1:1",
+          "1:2",
+          "1:3"
+        ],
+        "optional_features": [
+          "Liquid sensor",
+          "Magnetic separator",
+          "Cable break monitoring",
+          "Pressure measurement",
+          "Temperature measurement",
+          "Automatic drainage",
+          "Worst case pipe filter"
+        ],
+        "multi_chamber_design": "Different spray pressures and temperatures in one multi-chamber spray bar"
+      },
       "image": null,
       "sources": [
         {
@@ -355,10 +617,17 @@ root.STEEL_HYDRAULICS_DATA={
           "url": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/roll-cooling-systems/",
           "page": null,
           "notes": ""
+        },
+        {
+          "title": "Evertz Hydrotechnik — Metallurgical industry product brochure (2020)",
+          "url": "https://www.evertz-hydro.com/fileadmin/evertz/PDFs/2020_EVERTZ_Produktbroschuere-HUETTENINDUSTRIE_WEB_2.0-en.pdf",
+          "page": 34,
+          "notes": "Trang in 34–41: cấu hình hệ thống, tủ điều khiển, kết nối, tùy chọn giàn phun và dự án tham chiếu."
         }
       ],
       "notes": [
-        "EHSd là kiến trúc hệ thống; môi chất, số hàng béc và kiểu van được cấu hình theo ứng dụng."
+        "EHSd là kiến trúc hệ thống; môi chất, số hàng béc và kiểu van được cấu hình theo ứng dụng.",
+        "Dự án tham chiếu là ví dụ áp dụng do Evertz công bố trong brochure 2020 (áp suất thiết kế / làm việc của từng dự án), không phải giới hạn của sản phẩm."
       ],
       "updated_at": "2026-11-19"
     },
@@ -382,12 +651,79 @@ root.STEEL_HYDRAULICS_DATA={
       "spray_media": [],
       "processes": [],
       "limits": [],
+      "references": [
+        {
+          "customer": "Aluminium hot strip mill 1+1+5 (4Hi)",
+          "country": "China",
+          "application": "Roll cooling & gap lubrication, entry & exit side; 8 + 18 spray bars EPSd",
+          "spray_valve": "Phragmspray®",
+          "pitch_mm": [
+            50
+          ],
+          "page": 41
+        },
+        {
+          "customer": "Aluminium finishing mill HFM (4Hi)",
+          "country": "Croatia",
+          "application": "3-rowed spray bar for roll cooling, entry & exit side (solid design)",
+          "spray_valve": "Phragmspray®",
+          "pitch_mm": [
+            75
+          ],
+          "page": 41
+        }
+      ],
       "applications": [
         "Làm mát trục cán chọn vùng",
         "Bôi trơn khe cán",
         "Làm mát dải trước hoặc sau giá cán"
       ],
-      "spec": {},
+      "spec": {
+        "electrical_connection": "i-Con® electrical plug IP68",
+        "pilot_circuit_filter": "Compressed air filter",
+        "control_cabinet": "Compact pneumatic control cabinet",
+        "control_cabinet_protocols": [
+          "PROFIBUS",
+          "PROFINET",
+          "Ethernet",
+          "EtherCAT",
+          "Customer-specific"
+        ],
+        "response": "Extremely short response time",
+        "dirt_tolerance": "Reliable even with large amounts of dirt",
+        "spray_bar_body_options": [
+          "Solid material",
+          "Welded profile",
+          "Profile (semi-finished)",
+          "Steel / stainless steel / aluminium"
+        ],
+        "medium_connection_options": [
+          "Standard flange (SAE, FA, DIN-ISO, ANSI, etc.)",
+          "Threads",
+          "Hole pattern",
+          "Welded special solutions"
+        ],
+        "spray_bar_rows": [
+          "1-rowed",
+          "2-rowed",
+          "3-rowed"
+        ],
+        "spray_valve_to_nozzle_ratios": [
+          "1:1",
+          "1:2",
+          "1:3"
+        ],
+        "optional_features": [
+          "Liquid sensor",
+          "Magnetic separator",
+          "Cable break monitoring",
+          "Pressure measurement",
+          "Temperature measurement",
+          "Automatic drainage",
+          "Worst case pipe filter"
+        ],
+        "multi_chamber_design": "Different spray pressures and temperatures in one multi-chamber spray bar"
+      },
       "image": null,
       "sources": [
         {
@@ -395,10 +731,18 @@ root.STEEL_HYDRAULICS_DATA={
           "url": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/roll-cooling-systems/",
           "page": null,
           "notes": ""
+        },
+        {
+          "title": "Evertz Hydrotechnik — Metallurgical industry product brochure (2020)",
+          "url": "https://www.evertz-hydro.com/fileadmin/evertz/PDFs/2020_EVERTZ_Produktbroschuere-HUETTENINDUSTRIE_WEB_2.0-en.pdf",
+          "page": 34,
+          "notes": "Trang in 34–41: cấu hình hệ thống, tủ điều khiển, kết nối, tùy chọn giàn phun và dự án tham chiếu."
         }
       ],
       "notes": [
-        "EPSd là kiến trúc hệ thống; cần xác nhận loại van, áp suất và bố trí giàn phun theo dự án."
+        "EPSd là kiến trúc hệ thống; cần xác nhận loại van, áp suất và bố trí giàn phun theo dự án.",
+        "Hai dòng \"short response time / reliable with large amounts of dirt\" gán cho EPSd và \"ECO system / largest amounts of dirt\" gán cho EPSr theo thứ tự trình bày ở brochure trang 35; cần Evertz xác nhận nếu dùng làm tiêu chí chọn.",
+        "Dự án tham chiếu là ví dụ áp dụng do Evertz công bố trong brochure 2020 (áp suất thiết kế / làm việc của từng dự án), không phải giới hạn của sản phẩm."
       ],
       "updated_at": "2026-11-19"
     },
@@ -422,10 +766,78 @@ root.STEEL_HYDRAULICS_DATA={
       "spray_media": [],
       "processes": [],
       "limits": [],
+      "references": [
+        {
+          "customer": "Strip & intermediate mill cooling (ECO design)",
+          "country": "China",
+          "application": "14 + 12 spray bars EPSr ECO",
+          "spray_valve": "Phragmspray®",
+          "pitch_mm": [
+            100
+          ],
+          "page": 41
+        },
+        {
+          "customer": "Steel cold reversing mill, 2 stands (4Hi)",
+          "country": "Vietnam",
+          "application": "Spray frame for roll cooling & gap lubrication, entry & exit side (ECO design)",
+          "spray_valve": "Pistonspray®",
+          "pitch_mm": [
+            52,
+            85
+          ],
+          "page": 41
+        }
+      ],
       "applications": [
         "Làm mát trục cán chọn vùng với cụm điều khiển từ xa"
       ],
-      "spec": {},
+      "spec": {
+        "pilot_valve_location": "Placed externally in control cabinet",
+        "pneumatic_connection": "Hose bundles MK7 / MK31",
+        "control_cabinet": "Compact pneumatic control cabinet",
+        "control_cabinet_protocols": [
+          "PROFIBUS",
+          "PROFINET",
+          "Ethernet",
+          "EtherCAT",
+          "Customer-specific"
+        ],
+        "dirt_tolerance": "Reliable even with largest amounts of dirt",
+        "eco_version": "Also available as ECO system",
+        "spray_bar_body_options": [
+          "Solid material",
+          "Welded profile",
+          "Profile (semi-finished)",
+          "Steel / stainless steel / aluminium"
+        ],
+        "medium_connection_options": [
+          "Standard flange (SAE, FA, DIN-ISO, ANSI, etc.)",
+          "Threads",
+          "Hole pattern",
+          "Welded special solutions"
+        ],
+        "spray_bar_rows": [
+          "1-rowed",
+          "2-rowed",
+          "3-rowed"
+        ],
+        "spray_valve_to_nozzle_ratios": [
+          "1:1",
+          "1:2",
+          "1:3"
+        ],
+        "optional_features": [
+          "Liquid sensor",
+          "Magnetic separator",
+          "Cable break monitoring",
+          "Pressure measurement",
+          "Temperature measurement",
+          "Automatic drainage",
+          "Worst case pipe filter"
+        ],
+        "multi_chamber_design": "Different spray pressures and temperatures in one multi-chamber spray bar"
+      },
       "image": null,
       "sources": [
         {
@@ -433,10 +845,17 @@ root.STEEL_HYDRAULICS_DATA={
           "url": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/roll-cooling-systems/",
           "page": null,
           "notes": ""
+        },
+        {
+          "title": "Evertz Hydrotechnik — Metallurgical industry product brochure (2020)",
+          "url": "https://www.evertz-hydro.com/fileadmin/evertz/PDFs/2020_EVERTZ_Produktbroschuere-HUETTENINDUSTRIE_WEB_2.0-en.pdf",
+          "page": 34,
+          "notes": "Trang in 34–41: cấu hình hệ thống, tủ điều khiển, kết nối, tùy chọn giàn phun và dự án tham chiếu."
         }
       ],
       "notes": [
-        "EPSr là kiến trúc hệ thống; cần xác nhận bó ống, tủ điều khiển và cấu hình van theo dự án."
+        "EPSr là kiến trúc hệ thống; cần xác nhận bó ống, tủ điều khiển và cấu hình van theo dự án.",
+        "Dự án tham chiếu là ví dụ áp dụng do Evertz công bố trong brochure 2020 (áp suất thiết kế / làm việc của từng dự án), không phải giới hạn của sản phẩm."
       ],
       "updated_at": "2026-11-19"
     },
@@ -464,6 +883,7 @@ root.STEEL_HYDRAULICS_DATA={
         "Non-ferrous metal rolling"
       ],
       "limits": [],
+      "references": [],
       "applications": [
         "Điều khiển chọn vùng dầu cán cho cán nguội nhôm và kim loại màu"
       ],
@@ -472,7 +892,14 @@ root.STEEL_HYDRAULICS_DATA={
         "pitch_min_exclusive_mm": 25,
         "switching_frequency_max_hz": 10,
         "pilot_power_w": 2,
-        "pwm_suitable": true
+        "pwm_suitable": true,
+        "flow_rate_l_min": 100,
+        "flow_rate_medium": "Rolling oil",
+        "brochure_spray_media": [
+          "Rolling oil",
+          "Kerosene"
+        ],
+        "dynamic_area_seals": "Without gaskets in dynamic areas"
       },
       "image": "assets/steel-hydraulics/evertz-hydrotechnik-coolectro.webp",
       "sources": [
@@ -481,10 +908,17 @@ root.STEEL_HYDRAULICS_DATA={
           "url": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/systems/",
           "page": null,
           "notes": ""
+        },
+        {
+          "title": "Evertz Hydrotechnik — Metallurgical industry product brochure (2020)",
+          "url": "https://www.evertz-hydro.com/fileadmin/evertz/PDFs/2020_EVERTZ_Produktbroschuere-HUETTENINDUSTRIE_WEB_2.0-en.pdf",
+          "page": 37,
+          "notes": "Trang in 37: lưu lượng 100 l/min (dầu cán), môi chất dầu cán / kerosene."
         }
       ],
       "notes": [
-        "Các tổ hợp ưu tiên trên trang hãng vẫn có thể thay đổi theo dự án; cần chọn van và pilot theo dữ liệu hệ thống."
+        "Các tổ hợp ưu tiên trên trang hãng vẫn có thể thay đổi theo dự án; cần chọn van và pilot theo dữ liệu hệ thống.",
+        "Lưu lượng lấy từ brochure Evertz 2020 (trang 37); brochure không ghi áp suất ứng với lưu lượng này."
       ],
       "updated_at": "2026-11-19"
     },
@@ -525,6 +959,7 @@ root.STEEL_HYDRAULICS_DATA={
           "qualifier": ""
         }
       ],
+      "references": [],
       "applications": [
         "Điều khiển chọn vùng làm mát trục cán nguội thép",
         "Làm mát trục cán nóng nhôm"
@@ -532,7 +967,12 @@ root.STEEL_HYDRAULICS_DATA={
       "spec": {
         "spray_medium_condition": "Contaminated media",
         "pilot_power_w": 8,
-        "pwm_suitable": true
+        "pwm_suitable": true,
+        "flow_rate_l_min": 130,
+        "brochure_spray_media": [
+          "Emulsion"
+        ],
+        "dynamic_area_seals": "Without gaskets in dynamic areas"
       },
       "image": "assets/steel-hydraulics/evertz-hydrotechnik-coolectro-pro.webp",
       "sources": [
@@ -546,12 +986,13 @@ root.STEEL_HYDRAULICS_DATA={
           "title": "Evertz Hydrotechnik — Metallurgical industry product brochure",
           "url": "https://www.evertz-hydro.com/fileadmin/evertz/PDFs/2020_EVERTZ_Produktbroschuere-HUETTENINDUSTRIE_WEB_2.0-en.pdf",
           "page": 37,
-          "notes": "Printed page 37; pitch and switching-frequency limits differ from the current product page."
+          "notes": "Printed page 37; pitch and switching-frequency limits differ from the current product page. Trang in 37: lưu lượng 130 l/min, môi chất nhũ tương."
         }
       ],
       "notes": [
         "Công suất pilot 8 W trên trang hãng áp dụng cho pilot PRO có chức năng hạ công suất tích hợp.",
-        "Nguồn hãng hiện hành và brochure 2020 công bố giới hạn pitch/tần số khác nhau; phải xác nhận cấu hình áp dụng với Evertz trước khi chọn hàng."
+        "Nguồn hãng hiện hành và brochure 2020 công bố giới hạn pitch/tần số khác nhau; phải xác nhận cấu hình áp dụng với Evertz trước khi chọn hàng.",
+        "Lưu lượng lấy từ brochure Evertz 2020 (trang 37); brochure không ghi áp suất ứng với lưu lượng này."
       ],
       "updated_at": "2026-11-19"
     },
@@ -594,6 +1035,7 @@ root.STEEL_HYDRAULICS_DATA={
           "qualifier": "Directly controlled systems"
         }
       ],
+      "references": [],
       "applications": [
         "Làm mát trục cán nguội thép với môi chất nhiễm bẩn",
         "Làm mát trục cán nóng nhôm"
@@ -602,7 +1044,12 @@ root.STEEL_HYDRAULICS_DATA={
         "spray_medium_condition": "Extremely contaminated media",
         "pitch_min_exclusive_mm": 50,
         "pilot_power_w": 2,
-        "diaphragm_material": "Multistage stainless steel"
+        "diaphragm_material": "Multistage stainless steel",
+        "flow_rate_l_min": 100,
+        "brochure_spray_media": [
+          "Heavily polluted emulsion"
+        ],
+        "seal_principle": "Multi-stage stainless steel membrane as hermetic gasket"
       },
       "image": "assets/steel-hydraulics/evertz-hydrotechnik-phragmspray.webp",
       "sources": [
@@ -616,11 +1063,12 @@ root.STEEL_HYDRAULICS_DATA={
           "title": "Evertz Hydrotechnik — Metallurgical industry product brochure",
           "url": "https://www.evertz-hydro.com/fileadmin/evertz/PDFs/2020_EVERTZ_Produktbroschuere-HUETTENINDUSTRIE_WEB_2.0-en.pdf",
           "page": 37,
-          "notes": "Printed page 37; direct-control switching limit differs from the current product page."
+          "notes": "Printed page 37; direct-control switching limit differs from the current product page. Trang in 37: lưu lượng 100 l/min, màng thép không gỉ nhiều tầng làm gioăng kín."
         }
       ],
       "notes": [
-        "Trang hãng hiện hành nêu 3 Hz còn brochure 2020 nêu 2 Hz cho cấu hình điều khiển trực tiếp; phải xác nhận phiên bản áp dụng với Evertz."
+        "Trang hãng hiện hành nêu 3 Hz còn brochure 2020 nêu 2 Hz cho cấu hình điều khiển trực tiếp; phải xác nhận phiên bản áp dụng với Evertz.",
+        "Lưu lượng lấy từ brochure Evertz 2020 (trang 37); brochure không ghi áp suất ứng với lưu lượng này."
       ],
       "updated_at": "2026-11-19"
     },
@@ -649,6 +1097,7 @@ root.STEEL_HYDRAULICS_DATA={
         "Cold steel rolling"
       ],
       "limits": [],
+      "references": [],
       "applications": [
         "Làm mát trục cán nguội thép với môi chất nhiễm bẩn",
         "Làm mát trục cán nóng nhôm"
@@ -705,6 +1154,7 @@ root.STEEL_HYDRAULICS_DATA={
         "Cold steel rolling"
       ],
       "limits": [],
+      "references": [],
       "applications": [
         "Làm mát trục cán bằng nhũ tương với điều khiển khí nén từ xa hoặc trực tiếp"
       ],
@@ -712,7 +1162,17 @@ root.STEEL_HYDRAULICS_DATA={
         "valve_ratio": "2:1",
         "pitch_min_exclusive_mm": 50,
         "switching_frequency_max_hz": 5,
-        "pilot_power_w": 2
+        "pilot_power_w": 2,
+        "flow_rate_l_min": 100,
+        "brochure_spray_media": [
+          "Emulsion",
+          "Rolling oil"
+        ],
+        "brochure_control_medium": "Compressed air / internal medium",
+        "suitable_for": [
+          "Systems with low working pressure (spray medium)",
+          "Systems with low control pressure (compressed air)"
+        ]
       },
       "image": "assets/steel-hydraulics/evertz-hydrotechnik-pistonspray.webp",
       "sources": [
@@ -721,10 +1181,17 @@ root.STEEL_HYDRAULICS_DATA={
           "url": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/systems/",
           "page": null,
           "notes": ""
+        },
+        {
+          "title": "Evertz Hydrotechnik — Metallurgical industry product brochure (2020)",
+          "url": "https://www.evertz-hydro.com/fileadmin/evertz/PDFs/2020_EVERTZ_Produktbroschuere-HUETTENINDUSTRIE_WEB_2.0-en.pdf",
+          "page": 37,
+          "notes": "Trang in 37: lưu lượng 100 l/min, môi chất, môi chất điều khiển, hệ áp thấp."
         }
       ],
       "notes": [
-        "Tần số tối đa 5 Hz được hãng chú thích cho cấu hình điều khiển trực tiếp."
+        "Tần số tối đa 5 Hz được hãng chú thích cho cấu hình điều khiển trực tiếp.",
+        "Lưu lượng lấy từ brochure Evertz 2020 (trang 37); brochure không ghi áp suất ứng với lưu lượng này."
       ],
       "updated_at": "2026-11-19"
     },
@@ -758,6 +1225,7 @@ root.STEEL_HYDRAULICS_DATA={
         "Cold steel rolling"
       ],
       "limits": [],
+      "references": [],
       "applications": [
         "Làm mát trục cán bằng nhũ tương với điều khiển khí nén trực tiếp"
       ],
@@ -799,13 +1267,16 @@ root.STEEL_HYDRAULICS_DATA={
       "spray_media": [],
       "processes": [],
       "limits": [],
+      "references": [],
       "applications": [
         "Làm mát trục cán chọn vùng",
         "Điều khiển độ phẳng dải cán"
       ],
       "spec": {
         "spray_pattern": "Stable and reproducible",
-        "mounting_feature": "Machined nozzle cover for tolerance-free positioning"
+        "mounting_feature": "Machined nozzle cover for tolerance-free positioning",
+        "pitch_min_mm": 25,
+        "pitch_condition": "≥ 25 mm at 1:1 control; variable number of rows"
       },
       "image": "assets/steel-hydraulics/evertz-hydrotechnik-i-jet.webp",
       "sources": [
@@ -814,6 +1285,12 @@ root.STEEL_HYDRAULICS_DATA={
           "url": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/systems/",
           "page": null,
           "notes": ""
+        },
+        {
+          "title": "Evertz Hydrotechnik — Metallurgical industry product brochure (2020)",
+          "url": "https://www.evertz-hydro.com/fileadmin/evertz/PDFs/2020_EVERTZ_Produktbroschuere-HUETTENINDUSTRIE_WEB_2.0-en.pdf",
+          "page": 38,
+          "notes": "Trang in 38: bước ≥ 25 mm khi điều khiển 1:1."
         }
       ],
       "notes": [
@@ -839,6 +1316,7 @@ root.STEEL_HYDRAULICS_DATA={
       "spray_media": [],
       "processes": [],
       "limits": [],
+      "references": [],
       "applications": [
         "Truyền động thủy lực dầu"
       ],
@@ -877,6 +1355,7 @@ root.STEEL_HYDRAULICS_DATA={
       "spray_media": [],
       "processes": [],
       "limits": [],
+      "references": [],
       "applications": [
         "Béc phun áp lực cho thiết bị Evertz Hydrotechnik"
       ],
@@ -917,6 +1396,7 @@ root.STEEL_HYDRAULICS_DATA={
       ],
       "processes": [],
       "limits": [],
+      "references": [],
       "applications": [
         "Làm mát dây chuyền cán bằng dầu cán"
       ],
@@ -967,6 +1447,7 @@ root.STEEL_HYDRAULICS_DATA={
       ],
       "processes": [],
       "limits": [],
+      "references": [],
       "applications": [
         "Làm mát dây chuyền cán bằng dầu cán"
       ],
@@ -1017,6 +1498,7 @@ root.STEEL_HYDRAULICS_DATA={
       ],
       "processes": [],
       "limits": [],
+      "references": [],
       "applications": [
         "Làm mát dây chuyền cán bằng dầu cán"
       ],
@@ -1067,6 +1549,7 @@ root.STEEL_HYDRAULICS_DATA={
       ],
       "processes": [],
       "limits": [],
+      "references": [],
       "applications": [
         "Làm mát dây chuyền cán bằng dầu cán"
       ],
@@ -1117,6 +1600,7 @@ root.STEEL_HYDRAULICS_DATA={
       ],
       "processes": [],
       "limits": [],
+      "references": [],
       "applications": [
         "Làm mát dây chuyền cán bằng dầu cán"
       ],
@@ -1167,6 +1651,7 @@ root.STEEL_HYDRAULICS_DATA={
       ],
       "processes": [],
       "limits": [],
+      "references": [],
       "applications": [
         "Làm mát dây chuyền cán bằng dầu cán"
       ],
@@ -1213,6 +1698,7 @@ root.STEEL_HYDRAULICS_DATA={
       "spray_media": [],
       "processes": [],
       "limits": [],
+      "references": [],
       "applications": [
         "Bảo dưỡng van thủy lực Evertz DN63 x PN400"
       ],
@@ -1264,6 +1750,7 @@ root.STEEL_HYDRAULICS_DATA={
       ],
       "processes": [],
       "limits": [],
+      "references": [],
       "applications": [
         "Làm mát dây chuyền cán bằng dầu cán"
       ],

@@ -28,6 +28,12 @@ assert.deepEqual(byModel['Phragmspray®'].limits.map((r) => r.switching_frequenc
 assert.equal(byModel['HP²duraseal'].spec.service_life_claim_multiplier, 5);
 assert.ok(!('equipment_type' in byModel.HE011628.spec) && !('nominal_size' in byModel.HE011628.spec), 'lifted fields not duplicated');
 
+// Brochure 2020: lưu lượng van, dự án tham chiếu tách khỏi phần thông số.
+assert.equal(byModel['Coolectro®PRO'].spec.flow_rate_l_min, 130);
+assert.equal(byModel['HP²duraseal'].references.length, 5);
+assert.equal(products.filter((p) => p.references.length).length, 7, 'seven records with manufacturer references');
+assert.ok(!('reference_installations' in byModel['HP²duraseal'].spec), 'references lifted out of spec');
+
 // Ảnh: 12 ảnh chính hãng trong app/assets/steel-hydraulics; mã phụ tùng KIDUCO và các mục không có ảnh riêng để trống.
 const path = require('node:path');
 const withImage = products.filter((p) => p.image);

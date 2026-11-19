@@ -1658,6 +1658,14 @@ dialog::backdrop {
 .profile-section-card .ps-body .oxygen-config-table td {
   white-space: nowrap;
 }
+/* Bảng dự án tham chiếu: cột chữ dài (ứng dụng) được xuống dòng, cột số giữ trên một dòng */
+.profile-section-card .ps-body .reference-table td {
+  white-space: normal;
+  min-width: 64px;
+}
+.profile-section-card .ps-body .reference-table td:nth-child(3) {
+  min-width: 220px;
+}
 .profile-section-card .ps-gap {
   color: var(--g-yellow-text);
   font-weight: 600;

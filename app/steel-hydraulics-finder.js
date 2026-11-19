@@ -40,6 +40,29 @@ const VALUE_TEXT={
   'Pump unloading valve':'Van xả tải bơm','Descaler with variable adjustment':'Bộ tẩy gỉ điều chỉnh được','Clean rolling oil':'Dầu cán sạch',
   'Extremely contaminated media':'Môi chất nhiễm bẩn rất nặng','Multistage stainless steel':'Thép không gỉ nhiều tầng (multistage)','Stable and reproducible':'Ổn định, lặp lại được',
   'Machined nozzle cover for tolerance-free positioning':'Nắp béc gia công cơ khí, định vị không dung sai',
+  'Cartridge design in stainless steel; simple exchange':'Kiểu cartridge thép không gỉ, thay nhanh','0–20 %: prefilling zone':'0–20 %: vùng nạp trước',
+  '21–99 %: acceleration / prefilling zone':'21–99 %: vùng tăng tốc / nạp trước','100 %: full opening':'100 %: mở hoàn toàn',
+  '3-fold safety: back-up ring, gasket and installation protection in one':'An toàn 3 lớp: vòng chặn, gioăng và bảo vệ lắp đặt trong một chi tiết',
+  'Valve piston arranged in flow direction, led over guide rings':'Piston van đặt theo chiều dòng chảy, dẫn hướng bằng vòng dẫn','Wear-resistant valve seat':'Đế van chịu mài mòn',
+  'None (all interconnecting holes inside the forged housing)':'Không có (mọi lỗ nối nằm trong thân rèn)','More than 300 % space savings':'Tiết kiệm diện tích hơn 300 %',
+  'Conventional design':'Thiết kế thông thường','Fully encapsulated nozzles':'Béc được bọc kín hoàn toàn','No welds in the impacted spray area':'Không có mối hàn trong vùng chịu tia phun',
+  'Constant impact due to height adjustment':'Lực đập ổn định nhờ điều chỉnh chiều cao','Accumulator shut-off valve':'Van khóa bình tích áp',
+  'High-pressure accumulator / accumulator unit':'Bình tích áp cao áp / cụm tích áp',
+  'Implemented in spray bar body (fully enclosed system with separate E-chamber)':'Đặt trong thân giàn phun (hệ kín hoàn toàn, có khoang điện riêng)',
+  'Placed externally in control cabinet':'Đặt bên ngoài, trong tủ điều khiển','Electric cable harness i-Con® / E-plug IP68':'Bó cáp điện i-Con® / đầu cắm E-plug IP68',
+  'i-Con® electrical plug IP68':'Đầu cắm điện i-Con® IP68','Hose bundles MK7 / MK31':'Bó ống khí MK7 / MK31','Compact control cabinet':'Tủ điều khiển gọn',
+  'Compact pneumatic control cabinet':'Tủ điều khiển khí nén gọn','Customer-specific':'Theo yêu cầu khách hàng','Extremely short response time':'Thời gian đáp ứng cực ngắn',
+  'Filter for internal medium, e.g. 25 µm':'Lọc môi chất nội bộ, ví dụ 25 µm','Compressed air filter':'Lọc khí nén','Reliable even with large amounts of dirt':'Tin cậy ngay cả khi nhiều cặn bẩn',
+  'Reliable even with largest amounts of dirt':'Tin cậy ngay cả khi rất nhiều cặn bẩn','Also available as ECO system':'Có phiên bản ECO',
+  'Solid material':'Phôi đặc','Welded profile':'Thép hình hàn','Profile (semi-finished)':'Thép hình (bán thành phẩm)','Steel / stainless steel / aluminium':'Thép / thép không gỉ / nhôm',
+  'Standard flange (SAE, FA, DIN-ISO, ANSI, etc.)':'Mặt bích tiêu chuẩn (SAE, FA, DIN-ISO, ANSI…)','Threads':'Ren','Hole pattern':'Mẫu lỗ bắt','Welded special solutions':'Giải pháp hàn đặc biệt',
+  '1-rowed':'1 hàng','2-rowed':'2 hàng','3-rowed':'3 hàng','Liquid sensor':'Cảm biến chất lỏng','Magnetic separator':'Bộ tách từ','Cable break monitoring':'Giám sát đứt cáp',
+  'Pressure measurement':'Đo áp suất','Temperature measurement':'Đo nhiệt độ','Automatic drainage':'Xả tự động','Worst case pipe filter':'Lọc đường ống dự phòng (worst case)',
+  'Different spray pressures and temperatures in one multi-chamber spray bar':'Nhiều áp suất và nhiệt độ phun trên cùng một giàn nhiều khoang',
+  'Kerosene':'Dầu hỏa (kerosene)','Without gaskets in dynamic areas':'Không có gioăng ở vùng chuyển động','Heavily polluted emulsion':'Nhũ tương nhiễm bẩn nặng',
+  'Multi-stage stainless steel membrane as hermetic gasket':'Màng thép không gỉ nhiều tầng làm gioăng kín tuyệt đối','Compressed air / internal medium':'Khí nén / môi chất nội bộ',
+  'Systems with low working pressure (spray medium)':'Hệ có áp suất làm việc thấp (môi chất phun)','Systems with low control pressure (compressed air)':'Hệ có áp suất điều khiển thấp (khí nén)',
+  '≥ 25 mm at 1:1 control; variable number of rows':'≥ 25 mm khi điều khiển 1:1; số hàng thay đổi được',
   'Power':'Điện năng','Water':'Nước','Material':'Vật liệu','Current product page':'Trang sản phẩm hiện hành','Directly controlled systems':'Hệ điều khiển trực tiếp'
 };
 const SPEC_LABELS={
@@ -52,14 +75,24 @@ const SPEC_LABELS={
   pitch_min_exclusive_mm:'Bước van lớn hơn (mm)',switching_frequency_max_hz:'Tần số đóng cắt tối đa (Hz)',pilot_power_w:'Công suất van pilot (W)',pwm_suitable:'Dùng được điều khiển PWM',
   diaphragm_material:'Vật liệu màng',valve_ratio:'Tỷ lệ van',spray_pattern:'Kiểu tia phun',mounting_feature:'Đặc điểm lắp đặt',compatible_valve:'Dùng cho van',
   inclination_angle_deg:'Góc nghiêng (°)',connection:'Đầu nối',kit_quantity:'Số chi tiết trong bộ',materials:'Vật liệu',spray_angle_deg:'Góc phun (°)',
-  flow_rate_l_min:'Lưu lượng (L/phút)',reference_pressure_bar:'Áp suất tham chiếu lưu lượng (bar)'
+  flow_rate_l_min:'Lưu lượng (L/phút)',reference_pressure_bar:'Áp suất tham chiếu lưu lượng (bar)',
+  // Bổ sung từ brochure Evertz 2020
+  construction:'Kết cấu',opening_characteristic:'Đặc tính mở van',safety_features:'An toàn và dẫn hướng',flange_connection_points:'Số điểm nối mặt bích',
+  interconnecting_piping:'Đường ống nối giữa các van',space_saving_claim:'Tiết kiệm diện tích (hãng)',illustrated_installation_length_m:'Chiều dài lắp đặt minh họa (m)',
+  amortization_claim_months_max:'Thời gian hoàn vốn theo hãng (tháng, tối đa)',nozzle_protection:'Bảo vệ béc',spray_area_construction:'Kết cấu vùng phun',impact_control:'Duy trì lực đập tia',
+  brochure_additional_components:'Thành phần bổ sung (brochure)',spray_valve:'Van phun dùng trong hệ',pilot_valve_location:'Vị trí van pilot',electrical_connection:'Kết nối điện',
+  pneumatic_connection:'Kết nối khí nén',control_cabinet:'Tủ điều khiển',control_cabinet_protocols:'Giao thức tủ điều khiển',response:'Đáp ứng',pilot_circuit_filter:'Lọc mạch pilot',
+  dirt_tolerance:'Chịu bẩn',eco_version:'Phiên bản ECO',spray_bar_body_options:'Thân giàn phun',medium_connection_options:'Kết nối môi chất',spray_bar_rows:'Số hàng béc',
+  spray_valve_to_nozzle_ratios:'Tỷ lệ van phun : béc',optional_features:'Tùy chọn giàn phun',multi_chamber_design:'Thiết kế nhiều khoang',flow_rate_medium:'Môi chất ứng với lưu lượng',
+  brochure_spray_media:'Môi chất phun (brochure)',dynamic_area_seals:'Gioăng vùng chuyển động',seal_principle:'Nguyên lý làm kín',brochure_control_medium:'Môi chất điều khiển (brochure)',
+  suitable_for:'Phù hợp cho',pitch_min_mm:'Bước tối thiểu (mm)',pitch_condition:'Điều kiện bước'
 };
 function specValue(key,value){
   if(value==null||value==='')return '';
   if(typeof value==='boolean')return value?'Có':'Không';
   if(typeof value==='number')return format(value);
   if(Array.isArray(value))return value.map(item=>specValue(key,item)).join(' · ');
-  if(typeof value==='object')return Object.entries(value).map(([k,v])=>`${SPEC_LABELS[k]||k}: ${specValue(k,v)}`).join('; ');
+  if(typeof value==='object')return Object.entries(value).map(([k,v])=>`${SPEC_LABELS[k]||VALUE_TEXT[k]||k}: ${specValue(k,v)}`).join('; ');
   return VALUE_TEXT[value]||String(value);
 }
 const vi=values=>values.map(v=>VALUE_TEXT[v]||v);
@@ -186,6 +219,16 @@ function create({data,filters,results,announce}){
     return rows;
   }
   const limitsTable=p=>p.limits.length?`<div class="wide-table-wrap"><table class="oxygen-config-table"><thead><tr><th>Nguồn</th><th>Bước van lớn hơn (mm)</th><th>Tần số đóng cắt tối đa (Hz)</th><th>Áp dụng cho</th></tr></thead><tbody>${p.limits.map(r=>`<tr><td>${esc(sourceLabel(r.source))}</td><td>${esc(finite(r.pitch_min_exclusive_mm)?format(r.pitch_min_exclusive_mm):'—')}</td><td>${esc(finite(r.switching_frequency_max_hz)?format(r.switching_frequency_max_hz):'—')}</td><td>${esc(VALUE_TEXT[r.qualifier]||r.qualifier||'—')}</td></tr>`).join('')}</tbody></table></div>`:'';
+  // Dự án tham chiếu hãng công bố: chỉ hiện cột có dữ liệu.
+  const REF_COLUMNS=[['customer','Dự án / khách hàng'],['country','Quốc gia'],['application','Ứng dụng'],['design_pressure','Áp suất thiết kế'],['working_pressure_bar','Áp suất làm việc (bar)'],['accumulator_capacity_l','Bình tích áp (l)'],['spray_valve','Van phun'],['pitch_mm','Bước van (mm)'],['page','Trang brochure']];
+  const COUNTRY={Germany:'Đức',USA:'Mỹ',Netherlands:'Hà Lan',Thailand:'Thái Lan',China:'Trung Quốc',Croatia:'Croatia',Vietnam:'Việt Nam'};
+  const refCell=(key,value)=>value==null||value===''?'—':key==='country'?(COUNTRY[value]||value):Array.isArray(value)?value.map(v=>typeof v==='number'?format(v):v).join(' / '):typeof value==='number'?format(value):String(value);
+  function referencesTable(p){
+    if(!p.references.length)return '';
+    const cols=REF_COLUMNS.filter(([key])=>p.references.some(r=>r[key]!=null&&r[key]!==''));
+    return `<div class="wide-table-wrap"><table class="oxygen-config-table reference-table"><thead><tr>${cols.map(([,label])=>`<th>${esc(label)}</th>`).join('')}</tr></thead><tbody>${p.references.map(r=>`<tr>${cols.map(([key])=>`<td>${esc(refCell(key,r[key]))}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="detail-note">Ví dụ áp dụng do Evertz công bố trong brochure 2020; áp suất là của từng dự án, không phải giới hạn sản phẩm.</p>`;
+  }
+  const referenceLines=p=>p.references.map(r=>[r.customer,COUNTRY[r.country]||r.country,r.design_pressure,r.working_pressure_bar?`${r.working_pressure_bar.join(' / ')} bar`:'',r.spray_valve,r.pitch_mm?`bước ${r.pitch_mm.join(' / ')} mm`:''].filter(Boolean).join(' · '));
   const sourceLabel=s=>VALUE_TEXT[s]||String(s).replace(/^2020 product brochure, printed page (\d+)$/,'Brochure 2020, trang $1');
   const limitLines=p=>p.limits.map(r=>`${sourceLabel(r.source)}: ${[finite(r.pitch_min_exclusive_mm)?`bước > ${format(r.pitch_min_exclusive_mm)} mm`:'',finite(r.switching_frequency_max_hz)?`đến ${format(r.switching_frequency_max_hz)} Hz`:''].filter(Boolean).join(', ')}`);
   function renderDetail(p){
@@ -209,6 +252,7 @@ function create({data,filters,results,announce}){
           ${section(++n,'Nhận dạng',table([['Hãng sản xuất',p.brand],['Ứng dụng',familyLabel(p.family)],['Chủng loại',typeLabel(p.equipment_type)],['Mức dữ liệu',levelLabel(p.record_level)],['Model / mã',p.model],['Mô tả',p.description||NA],['Tình trạng tồn kho',p.stock_status],['Trạng thái dữ liệu',statusLabel(p)]]),true)}
           ${section(++n,'Thông số kỹ thuật',specRows(p).length?table(specRows(p)):`<p class="detail-note">Nguồn chưa công bố thông số kỹ thuật cho mục này.</p>`,true)}
           ${p.limits.length?section(++n,'Giới hạn hãng công bố theo từng nguồn',limitsTable(p),true):''}
+          ${p.references.length?section(++n,'Dự án tham chiếu của hãng',referencesTable(p),true):''}
           ${section(++n,'Ứng dụng và ghi chú',table([['Ứng dụng',listOr(p.applications)]])+p.notes.map(note=>`<p class="detail-note">${esc(note)}</p>`).join(''),true)}
           ${section(++n,'Nguồn dữ liệu',`<ul class="gland-source-list">${ordered.map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}${s.page?` (trang ${esc(s.page)})`:''} ↗</a>${s.notes?`<br><small>${esc(s.notes)}</small>`:''}</li>`).join('')}</ul>`,false)}
         </section>
@@ -248,7 +292,7 @@ function create({data,filters,results,announce}){
         {title:'Nhận dạng',rows:[['Hãng sản xuất',p=>p.brand],['Ứng dụng',p=>familyLabel(p.family)],['Chủng loại',p=>typeLabel(p.equipment_type)],['Mức dữ liệu',p=>levelLabel(p.record_level)],['Model / mã',p=>p.model],['Tình trạng tồn kho',p=>p.stock_status],['Trạng thái dữ liệu',statusLabel]]},
         {title:'Thông số chính',rows:[['Cỡ van (DN)',p=>listOr(p.nominal_sizes,'—')],['Môi chất điều khiển',p=>specValue('',p.control_medium)||'—'],['Kiểu điều khiển',p=>listOr(vi(p.activation),'—')],['Môi chất phun',p=>listOr(vi(p.spray_media),'—')],['Quá trình cán',p=>listOr(vi(p.processes),'—')],['Giới hạn theo nguồn',p=>listOr(limitLines(p),'—')]]},
         {title:'Ứng dụng',rows:[['Ứng dụng',p=>listOr(p.applications)]]}],
-      extra:p=>[['Mô tả',p.description],...Object.entries(p.spec).map(([k,v])=>[SPEC_LABELS[k]||k,specValue(k,v)]).filter(([,v])=>v!==''),['Tài liệu',root.CompareTable.links(p.sources),{html:true}],['Ghi chú',p.notes,{lines:true}]],
+      extra:p=>[['Mô tả',p.description],...Object.entries(p.spec).map(([k,v])=>[SPEC_LABELS[k]||k,specValue(k,v)]).filter(([,v])=>v!==''),['Dự án tham chiếu của hãng',referenceLines(p),{lines:true}],['Tài liệu',root.CompareTable.links(p.sources),{html:true}],['Ghi chú',p.notes,{lines:true}]],
       announce})||null;
   }
   return {catalog:data,activate(){initialize();active=true;renderFilters();render();if(!compareApi)attachCompare();/* gắn sau lần vẽ khung đầu tiên, để khay so sánh không bị xóa */},deactivate(){active=false;compareApi?.close();const d=results.querySelector?.('#hydraulicsDetailDialog');if(d?.open)d.close();},reset,get active(){return active;}};

@@ -17,7 +17,7 @@ const output = path.join(root, 'app', 'steel-hydraulics-data.js');
 
 // Các trường đã đưa ra ngoài (khỏi phần "thông số khác") để không lặp trong hộp chi tiết.
 const LIFTED = new Set(['record_level', 'equipment_family', 'equipment_type', 'nominal_sizes', 'nominal_size', 'control_medium', 'activation',
-  'spray_medium', 'target_processes', 'published_limits', 'published_switching_limits', 'data_authority']);
+  'spray_medium', 'target_processes', 'published_limits', 'published_switching_limits', 'data_authority', 'reference_installations']);
 const list = (value) => (Array.isArray(value) ? value : value == null || value === '' ? [] : [value]);
 const unique = (values) => [...new Set(values.filter((value) => value != null && value !== ''))];
 const dnOrder = (value) => Number(String(value).replace(/\D+/g, '')) || 0;
@@ -53,6 +53,8 @@ function buildSteelHydraulicsData({ write = true } = {}) {
       spray_media: list(spec.spray_medium),
       processes: list(spec.target_processes),
       limits,
+      // Dự án tham chiếu hãng công bố (brochure 2020): ví dụ áp dụng, không phải giới hạn sản phẩm.
+      references: list(spec.reference_installations),
       applications: Array.isArray(record.applications) ? record.applications : [],
       spec: Object.fromEntries(Object.entries(spec).filter(([key]) => !LIFTED.has(key))),
       image: image ? (image.file || image.url || null) : null,
