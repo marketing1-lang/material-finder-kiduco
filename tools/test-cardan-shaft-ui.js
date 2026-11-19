@@ -74,8 +74,14 @@ async function scenario() {
     open: d.open, frame: d.classList.contains('detail-dialog'),
     sections: [...d.querySelectorAll('.profile-section-card > summary')].map(s => s.textContent.replace(/^\d+/, '').trim()),
     tcs: cell(d, /giới hạn chức năng/), angle: cell(d, /Góc lệch/),
-    sizeRows: d.querySelectorAll('.cable-config-table tbody tr').length,
-    ut225: [...[...d.querySelectorAll('.cable-config-table tbody tr')].find(r => /UT225/.test(r.textContent))?.querySelectorAll('td') || []].map(td => td.textContent.trim()).join(' | '),
+    // Bảng dạng catalogue: thông số theo hàng, cỡ theo cột.
+    sizeRows: d.querySelectorAll('.cardan-size-table thead th').length - 1,
+    ut225: (() => {
+      const heads = [...d.querySelectorAll('.cardan-size-table thead th')].map(th => th.textContent.trim());
+      const col = heads.indexOf('UT225');
+      const cellOf = label => [...d.querySelectorAll('.cardan-size-table tbody tr')].find(tr => tr.querySelector('th')?.textContent.trim() === label)?.children[col]?.textContent.trim();
+      return col < 0 ? '' : ['UT225', cellOf('β (angle) °'), cellOf('S (tube) mm'), cellOf('A (flange) mm')].join(' | ');
+    })(),
     pdfButton: !!d.querySelector('.detail-sidebar [data-detail-pdf]'),
     primary: d.querySelector('.detail-sidebar a.primary-button')?.textContent.trim()
   };
@@ -115,7 +121,7 @@ function check(r) {
   assert.equal(r.ut.tcs, '2.400 Nm – 320 kNm');
   assert.equal(r.ut.angle, '15° – 35°');
   assert.equal(r.ut.sizeRows, 11, 'eleven UT sizes');
-  assert.ok(r.ut.ut225.startsWith('UT225 | ') && r.ut.ut225.includes(' | 35 | ') && r.ut.ut225.includes(' | 145x10 | '), r.ut.ut225);
+  assert.equal(r.ut.ut225, 'UT225 | 24 | 145x10 | 225', 'UT225 column: β 24°, tube 145x10, flange 225');
   assert.equal(r.ut.pdfButton, true, 'technical-document PDF button in the sidebar');
   assert.equal(r.ut.primary, 'Catalogue hãng (PDF) ↗', 'manufacturer catalogue first, KIDUCO page after');
   assert.equal(r.ut.closed, true, 'detail closes');

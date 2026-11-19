@@ -17,7 +17,7 @@ const TORQUE_KIND={'functional-limit':'Mô-men giới hạn chức năng Tcs','t
 const FATIGUE_KIND={'fatigue':'Mô-men mỏi Tdw','td2':'Mô-men TD2 (catalogue UB)','mdw':'Mô-men tải đổi chiều MDW (MAINA)'};
 const TORQUE_SHORT={'functional-limit':'Mô-men Tcs','td1':'Mô-men TD1','mk':'Mô-men Mk','nominal':'Mô-men danh định'};
 const DIAMETER_KIND={'flange':'Đường kính mặt bích A','turning':'Đường kính quay','rotation':'Đường kính quay','outer':'Đường kính D (catalogue)'};
-const SPEC_LABELS={product_family:'Dòng sản phẩm',type_codes:'Mã kiểu / kiểu trục',turning_diameter_range_mm:'Cặp đường kính quay',stroke:'Hành trình',design_basis:'Cơ sở thiết kế',
+const SPEC_LABELS={product_family:'Dòng sản phẩm',type_codes:'Mã kiểu / kiểu trục',type_designations:'Giải nghĩa mã kiểu',turning_diameter_range_mm:'Cặp đường kính quay',stroke:'Hành trình',design_basis:'Cơ sở thiết kế',
   series_type:'Kiểu series',rotation_diameter_class:'Cấp đường kính quay',length_compensation:'Có bù chiều dài'};
 const VALUE_TEXT={'strengthened':'Tăng cường','standard':'Tiêu chuẩn','Tailor-made':'Thiết kế theo yêu cầu'};
 function specValue(value){
@@ -135,6 +135,8 @@ function create({data,filters,results,announce}){
     if(p.fatigue_torque_nm)rows.push([FATIGUE_KIND[p.fatigue_kind],fatigueLabel(p)]);
     if(p.pulsating_torque_nm)rows.push(['Mô-men tải xung MDSch (MAINA)',rangeText(p.pulsating_torque_nm,torqueText)]);
     if(p.catalogue_series)rows.push(['Series trong catalogue',p.catalogue_series]);
+    if(p.length_compensation_mm)rows.push(['Hành trình bù La (theo cỡ / kiểu)',rangeText(p.length_compensation_mm,v=>`${format(v)} mm`)]);
+    if(p.max_shaft_length_mm)rows.push(['Chiều dài trục lớn nhất (Lz/Lf lim)',rangeText(p.max_shaft_length_mm,v=>`${format(v)} mm`)]);
     if(p.angle_max_deg)rows.push(['Góc lệch tối đa mỗi khớp',angleLabel(p)]);
     if(p.diameter.range)rows.push([DIAMETER_KIND[p.diameter.kind],diameterLabel(p)]);
     if(p.bore_diameter_mm)rows.push(['Đường kính lỗ d',rangeText(p.bore_diameter_mm,v=>`${format(v)} mm`)]);
@@ -145,8 +147,11 @@ function create({data,filters,results,announce}){
   }
   function sizeTable(p){
     if(!p.size_table)return '';
-    const cols=p.size_table.columns;
-    return `<div class="wide-table-wrap"><table class="cable-config-table"><thead><tr><th>Cỡ</th>${cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${p.size_table.rows.map(r=>`<tr><td><strong>${esc(r.size)}</strong></td>${cols.map(c=>`<td>${esc(r.values[c]??'—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="detail-note">Giữ nguyên ký hiệu và đơn vị của catalogue ${p.brand==='MAINA'?'MAINA 250G':'UJ Tech 2015'} (trang PDF ${esc(p.size_table.page)})${p.brand==='MAINA'?'':'; "Customize" = theo thiết kế riêng'}.</p>`;
+    const cols=p.size_table.columns,rows=p.size_table.rows;
+    const body=rows.length<=16
+      ?`<table class="cable-config-table cardan-size-table transposed"><thead><tr><th>Thông số / Cỡ</th>${rows.map(r=>`<th>${esc(r.size)}</th>`).join('')}</tr></thead><tbody>${cols.map(c=>`<tr><th>${esc(c)}</th>${rows.map(r=>`<td>${esc(r.values[c]??'—')}</td>`).join('')}</tr>`).join('')}</tbody></table>`
+      :`<table class="cable-config-table cardan-size-table"><thead><tr><th>Cỡ</th>${cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr><td><strong>${esc(r.size)}</strong></td>${cols.map(c=>`<td>${esc(r.values[c]??'—')}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+    return `<div class="wide-table-wrap">${body}</div><p class="detail-note">Giữ nguyên ký hiệu và đơn vị của catalogue ${p.brand==='MAINA'?'MAINA 250G':'UJ Tech 2015'} (trang PDF ${esc(p.size_table.page)})${p.brand==='MAINA'?'':'; "Customize" = theo thiết kế riêng'}.</p>`;
   }
   const sizeLines=p=>p.size_table?p.size_table.rows.map(r=>`${r.size}: ${p.size_table.columns.slice(0,4).map(c=>`${c} ${r.values[c]??'—'}`).join('; ')}`):[];
   function renderDetail(p){

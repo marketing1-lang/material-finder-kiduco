@@ -13,6 +13,12 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-11-19 · Claude (Cardan: đủ thông số catalogue)
+- Đã làm: đọc lại toàn bộ bảng MAINA 250G từ ảnh scan và thêm mọi hàng còn thiếu — kích thước tiêu chuẩn (B, Z, P, M, F, E, H, G, D, R, N, S DIN 5480, T, T', i; mặt bích lớn G/J) và chiều dài / hành trình bù theo từng kiểu trục (Lz min/max, La std/max, Lf, Lz/Lf lim): Series A 34 cột, B 47, C 48, S/HISHAFT 27, D-G 40, F-J 34; thêm tóm tắt `length_compensation_mm`, `max_shaft_length_mm` và chú giải Lz/La/Lf. UJ Tech: đọc lại từ ảnh các hàng trước bỏ do ô gộp (ổ bi UK/UE, hàng "allowable conditional variable" + P/K/t của UD, J + lò xo của UP). MAUD: thêm giải nghĩa mã kiểu (BH…WD, SWC-ZG/FG); brochure MAUD (PDF trên web hãng) chỉ lặp dải chung, không có bảng theo cỡ — đã ghi chú. App: bảng theo cỡ hiển thị như catalogue (thông số theo hàng, cỡ theo cột) khi ≤16 cỡ.
+- Còn dở / bỏ qua: MAINA Series E-H (bản scan lệch cột); UB chỉ có TD1/TD2/β/La/Ldp (bảng hai series mặt bích phức tạp); 3 nhóm web MAINA (Standard/Tunnel/Heavy Duty) và Green Gear không có số liệu theo cỡ từ nguồn.
+- Kiểm tra: validator 912; `cardan-shaft-data` 6/6; `test-cardan-shaft-build/ui`, `test-compare-pdf-ui`, `test-compare-uniform-ui`, `test-detail-images-ui` đạt; `tools/tests` đạt trừ `workspace-layout` (`tmp/`) và `vuhz` (Codex).
+- Yêu cầu cho bên kia: Codex — nếu tìm được bản PDF chữ (không scan) của catalogue MAINA 250G hoặc bảng chọn cỡ MAUD SWC, đặt vào `database/sources/` và ghi nhật ký để Claude đối chiếu lại.
+
 ### 2026-11-19 · Claude (tách nhật ký + hướng dẫn nghiên cứu dữ liệu)
 - Đã làm: theo yêu cầu chủ dự án, tách nhật ký bàn giao thành `NHAT-KY-CLAUDE.md` / `NHAT-KY-CODEX.md` (mục 18–19/11, nguyên văn); mục 17/11 và 22 việc xong cũ chuyển nguyên văn sang `luu-tru/` (đã đối chiếu: không mất dòng nào). `BANG-PHAN-VIEC.md` chỉ còn bảng nhận việc chung + hướng dẫn đọc. Thêm `HUONG-DAN-NGHIEN-CUU-DU-LIEU.md`: chuẩn "đủ" (bảng theo cỡ, thông số chính theo nhóm hàng, số trang, ảnh), thứ tự nguồn, xử lý PDF scan / ô gộp / bảng lệch cột / catalogue chia nhóm khác web, danh sách kiểm tra. Cập nhật `AGENTS.md` (file phối hợp, chia việc mặc định nghiên cứu → `_incoming`, hoàn thiện → catalogs + app; đọc 3 mục mới nhất mỗi nhật ký) và 1 dòng trong `AI-DATA-RULES.md`.
 - Còn dở / bỏ qua: không đổi nội dung việc VUHŽ Codex đang làm; nhật ký VUHŽ của Codex (khi xong) ghi vào `NHAT-KY-CODEX.md`.

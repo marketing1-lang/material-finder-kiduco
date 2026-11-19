@@ -19,7 +19,8 @@ const output = path.join(root, 'app', 'cardan-shaft-data.js');
 const LIFTED = new Set(['product_level', 'joint_type', 'size_count', 'catalogue_size_table', 'functional_limit_torque_nm', 'fatigue_torque_nm',
   'td1_torque_nm', 'td2_torque_nm', 'nominal_torque_knm', 'max_deflection_angle_deg', 'max_axis_angle_deg', 'flange_diameter_mm', 'swing_diameter_mm',
   'outer_diameter_mm', 'bore_diameter_mm', 'turning_diameter_mm', 'rotation_diameter_mm', 'max_rotation_diameter_mm', 'max_speed_rpm',
-  'rating_torque_mk_knm', 'pulsating_torque_mdsch_knm', 'alternating_torque_mdw_knm', 'catalogue_series']);
+  'rating_torque_mk_knm', 'pulsating_torque_mdsch_knm', 'alternating_torque_mdw_knm', 'catalogue_series',
+  'length_compensation_mm', 'max_shaft_length_mm']);
 const range = (v, scale = 1) => (v && Number.isFinite(v.min) ? { min: v.min * scale, max: v.max * scale } : null);
 
 // Loại mô-men chính để lọc: ưu tiên mô-men giới hạn chức năng (UJ Tech), rồi TD1 (UB), rồi Mk (MAINA), rồi mô-men danh định (MAUD).
@@ -67,6 +68,8 @@ function buildCardanShaftData({ write = true } = {}) {
       fatigue_kind: spec.fatigue_torque_nm ? 'fatigue' : spec.td2_torque_nm ? 'td2' : spec.alternating_torque_mdw_knm ? 'mdw' : null,
       pulsating_torque_nm: range(spec.pulsating_torque_mdsch_knm, 1000),
       catalogue_series: spec.catalogue_series || '',
+      length_compensation_mm: range(spec.length_compensation_mm),
+      max_shaft_length_mm: range(spec.max_shaft_length_mm),
       angle_max_deg: angle,
       diameter: diameter(spec),
       bore_diameter_mm: range(spec.bore_diameter_mm),

@@ -1658,6 +1658,11 @@ dialog::backdrop {
 .profile-section-card .ps-body .oxygen-config-table td {
   white-space: nowrap;
 }
+/* Bảng theo cỡ dạng catalogue (thông số theo hàng, cỡ theo cột): cột tên thông số không xuống dòng */
+.profile-section-card .ps-body .cardan-size-table.transposed tbody th {
+  white-space: nowrap;
+  font-weight: 600;
+}
 /* Bảng dự án tham chiếu: cột chữ dài (ứng dụng) được xuống dòng, cột số giữ trên một dòng */
 .profile-section-card .ps-body .reference-table td {
   white-space: normal;

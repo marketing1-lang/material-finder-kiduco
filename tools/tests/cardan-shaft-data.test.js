@@ -121,7 +121,9 @@ test('UJ Tech size tables come from the 2015 catalogue and keep published values
   assert.equal(value('UB', 'UB300', 'TD1 Nm'), '29,100');
   assert.deepEqual(byModel.UT.specifications.functional_limit_torque_nm, { min: 2400, max: 320000 }, 'kNm converted to Nm only in the summary');
   assert.deepEqual(byModel.UL.specifications.flange_diameter_mm, { min: 58, max: 200 });
-  assert.ok(!table('UK').columns.includes('Bearing mm'), 'misaligned merged-cell rows dropped');
+  assert.equal(value('UK', 'UK250', 'Bearing mm'), 'Ø95x244x138', 'merged-cell rows re-read from page images');
+  assert.equal(value('UD', 'UD40', 't mm'), '43.3 (43.5)');
+  assert.equal(value('UP', 'UP50', 'Coil spring'), 'ID65*Ø4*13*210L');
   assert.ok(byModel.UL.notes.some((n) => /UL75\(6h\)/.test(n)), 'merged UL75 cells explained');
   assert.ok(Object.values(byModel).every((p) => p.sources.some((s) => /2015_ujtech_catalog/.test(s.url))));
 });
@@ -140,4 +142,12 @@ test('MAINA catalogue series keep rating torques per size and are not mapped to 
   assert.equal(byModel['Standard Series'].specifications.catalogue_size_table, undefined, 'web groups are not given catalogue tables');
   assert.ok(Object.values(byModel).filter((p) => p.specifications.catalogue_series).every((p) => p.sources.some((s) => s.page && /Maina_Universal_shafts.pdf/.test(s.url))));
   assert.equal(products.some((p) => /series-e-h/.test(p.id)), false, 'Series E-H skipped (scan columns misaligned)');
+  // Bảng đầy đủ: kích thước tiêu chuẩn + chiều dài / hành trình bù.
+  assert.equal(value('Series B', 'B 62', 'BJ Lz max mm'), '4910');
+  assert.equal(value('Series C', 'C 62', "T' mm"), '508');
+  assert.equal(value('Series D - G', 'D-G 125', 'S'), '1030x20');
+  assert.equal(value('Series F - J', 'F-J 125', 'S'), '1080x20');
+  assert.equal(value('Series A', 'A 39', 'AE Lz lim mm'), '7170');
+  assert.deepEqual(byModel['Series B'].specifications.max_shaft_length_mm, { min: 3280, max: 11300 });
+  assert.equal(byModel.HISHAFT.specifications.catalogue_size_table.columns.length, 27);
 });
