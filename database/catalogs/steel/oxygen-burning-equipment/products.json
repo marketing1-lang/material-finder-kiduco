@@ -30,7 +30,10 @@
         "accessedAt": "2026-11-19"
       }
     ],
-    "notes": ["Dữ liệu ở mức dòng/model; phải xác nhận cỡ ống thổi và đầu nối trước khi chọn hàng."],
+    "notes": [
+      "Dữ liệu ở mức dòng/model; phải xác nhận cỡ ống thổi và đầu nối trước khi chọn hàng.",
+      "BEDA yêu cầu phải dùng đầu giữ B cùng thiết bị chống cháy ngược hoặc chống xỉ hồi."
+    ],
     "updatedAt": "2026-11-19"
   },
   {
@@ -153,7 +156,10 @@
       ],
       "features": ["Tổn thất áp suất thấp", "Lắp trực tiếp sau đầu giữ ống thổi"]
     },
-    "applications": ["Bảo vệ hệ thống ống thổi oxy có áp suất nguồn thấp hoặc yêu cầu lưu lượng cao"],
+    "applications": [
+      "Bảo vệ hệ thống ống thổi oxy",
+      "Cỡ 6 mm–1/2 in khi áp suất nguồn thấp hoặc cần lưu lượng oxy cao"
+    ],
     "sources": [
       {
         "title": "BEDA — O₂ slag return safety device (RL)",
@@ -201,7 +207,7 @@
     "brandId": "beda",
     "name": "BEDA O₂ Quick Shut Valve SSD",
     "model": "SSD",
-    "description": "Van đóng nhanh tại ống thổi oxy, tự đóng khi nhả cần theo nguyên lý dead-man valve và mở tăng dần khi ép cần có lò xo.",
+    "description": "Van đóng nhanh tại ống thổi oxy, tự đóng khi nhả cần theo nguyên lý dead-man valve; phiên bản tiêu chuẩn mở tăng dần khi ép cần có lò xo.",
     "status": "needs-review",
     "specifications": {
       "equipment_family": "oxygen-burning-lance-equipment",
@@ -211,7 +217,9 @@
       "lance_pipe_range": ["6 mm–1/2 in", "1/2 in", "3/4 in"],
       "connection_options": ["G 3/4", "G 1"],
       "valve_action": "Quick shut, spring-loaded lever",
-      "features": ["Tự đóng khi nhả cần", "Thân monoblock", "Dẫn hướng cần chống mở ngoài kiểm soát"]
+      "progressive_opening": "standard-variants-only",
+      "large_bore_progressive_opening": false,
+      "features": ["Tự đóng khi nhả cần", "Mở tăng dần ở phiên bản tiêu chuẩn", "Thân monoblock", "Dẫn hướng cần chống mở ngoài kiểm soát"]
     },
     "applications": ["Điều khiển và đóng nhanh oxy tại ống thổi"],
     "sources": [
@@ -221,7 +229,7 @@
         "accessedAt": "2026-11-19"
       }
     ],
-    "notes": ["BEDA có biến thể đường kính trong lớn hơn cho ống 1/2 in và 3/4 in; cần xác nhận khi chọn hàng."],
+    "notes": ["BEDA có biến thể đường kính trong lớn hơn cho ống 1/2 in và 3/4 in để tăng lưu lượng oxy; các biến thể này không có chức năng mở tăng dần."],
     "updatedAt": "2026-11-19"
   },
   {
@@ -301,12 +309,15 @@
       "model": "LF",
       "working_pressure_max_bar": 30,
       "burst_pressure_bar": 150,
-      "hose_length_options_m": [10, 13, 15, 20, 25, 30, 40],
-      "inside_diameter_options_mm": [9, 13, 19, 25],
-      "connection_options": ["G 3/4", "G 1", "G 1 1/4"],
       "core_material": "NEOPRENE",
       "cover": "Double glass fibre braid, hot vulcanized",
-      "features": ["Khó cháy và tự dập lửa", "Chịu nhiệt và mài mòn", "Đầu phía ống thổi bằng thép không gỉ có chống gập"]
+      "configurations": [
+        {"lance_pipe_range": "6 mm–1/4 in", "inside_diameter_mm": 9, "hose_length_options_m": [10, 13, 15, 20, 25, 30, 40], "connection": "G 3/4"},
+        {"lance_pipe_range": "3/8–1/2 in", "inside_diameter_mm": 13, "hose_length_options_m": [10, 13, 15, 20, 25, 30, 40], "connection": "G 3/4"},
+        {"lance_pipe_range": "1/2–3/4 in", "inside_diameter_mm": 19, "hose_length_options_m": [10, 13, 15, 20, 25, 30, 40], "connection": "G 1"},
+        {"lance_pipe_range": "1 in", "inside_diameter_mm": 25, "hose_length_options_m": [10, 13, 15, 20], "connection": "G 1 1/4"}
+      ],
+      "features": ["Lõi NEOPRENE khó cháy và tự dập lửa", "Lớp bọc chịu nhiệt và mài mòn", "Đầu phía ống thổi bằng thép không gỉ có chống gập"]
     },
     "applications": ["Dẫn oxy từ cuộn ống đến ống thổi"],
     "sources": [
@@ -339,7 +350,7 @@
       "connection_options": ["G 3/4", "G 1"],
       "core_material": "NEOPRENE",
       "cover": "Metal braiding",
-      "features": ["Khó cháy và tự dập lửa", "Độ mềm dẻo cao", "Đầu phía ống thổi bằng thép không gỉ có chống gập"]
+      "features": ["Lõi NEOPRENE khó cháy và tự dập lửa", "Độ mềm dẻo cao", "Đầu phía ống thổi bằng thép không gỉ có chống gập"]
     },
     "applications": ["Dẫn oxy từ cuộn ống đến ống thổi trong môi trường cần bảo vệ cơ học"],
     "sources": [
@@ -400,8 +411,11 @@
       "input_pressure_max_bar": 40,
       "output_pressure_range_bar": [3, 16],
       "recommended_working_pressure_range_bar": [4, 12],
-      "capacity_options_nm3_h": [400, 2000],
-      "connection_options": ["G 3/4", "G 1", "G 1 1/4"],
+      "configurations": [
+        {"lance_pipe_range": "6 mm–1/2 in", "capacity_nm3_h": 400, "connection": "G 3/4"},
+        {"lance_pipe_range": "1/2–3/4 in", "capacity_nm3_h": 400, "connection": "G 1"},
+        {"lance_pipe_range": "3/4–1 in", "capacity_nm3_h": 2000, "connection": "G 1 1/4"}
+      ],
       "features": ["Có lọc", "Hai đồng hồ áp suất", "Điều chỉnh được dưới áp", "Kết cấu điều khiển không dùng màng"]
     },
     "applications": ["Giảm và ổn định áp suất cấp oxy cho hệ thống ống thổi"],
@@ -548,16 +562,24 @@
     "brandId": "beda",
     "name": "BEDA O₂ Supply-Line Shut-Off Valve VKU-DE",
     "model": "VKU-DE",
-    "description": "Van khóa đường cấp oxy có chức năng xả áp và đầu nối dạng đai ốc.",
+    "description": "Van khóa đường cấp oxy có đầu nối dạng đai ốc, tự xả áp ống mềm phía ống thổi khi đóng.",
     "status": "needs-review",
     "specifications": {
       "equipment_family": "oxygen-burning-lance-equipment",
       "equipment_type": "supply-line-shut-off-valve",
       "model": "VKU-DE",
+      "working_pressure_max_bar": 40,
+      "turns_to_open_close": 5,
+      "seal_material": "Viton",
       "connection_type": "Screwed cap",
-      "pressure_discharge": true
+      "pressure_discharge": true,
+      "pressure_discharge_target": "lance-side-hose",
+      "configurations": [
+        {"lance_pipe_range": "6 mm–1/2 in", "inside_diameter_mm": 15, "connection_a1": "G 3/4", "connection_a2": "G 3/4"},
+        {"lance_pipe_range": "3/4", "inside_diameter_mm": 20, "connection_a1": "G 1", "connection_a2": "G 1"}
+      ]
     },
-    "applications": ["Khóa và xả áp đường cấp oxy"],
+    "applications": ["Khóa đường cấp oxy và tự xả áp ống mềm phía ống thổi khi van đóng"],
     "sources": [
       {
         "title": "BEDA — Shut-off valve at O₂ supply line with pressure discharge and screwed cap (VKU-DE)",
@@ -565,7 +587,7 @@
         "accessedAt": "2026-11-19"
       }
     ],
-    "notes": ["Trang hãng không cung cấp đủ bảng thông số trong dữ liệu đã thu thập; giữ ở mức nhận diện model và cần đối chiếu trực tiếp BEDA."],
+    "notes": ["Dữ liệu ở mức dòng/model; chọn cỡ ống, đường kính trong và đầu nối theo từng hàng cấu hình của BEDA."],
     "updatedAt": "2026-11-19"
   },
   {
@@ -575,16 +597,24 @@
     "brandId": "beda",
     "name": "BEDA O₂ Supply-Line Shut-Off Valve VKF-DE",
     "model": "VKF-DE",
-    "description": "Van khóa đường cấp oxy có chức năng xả áp và đầu nối mặt bích.",
+    "description": "Van khóa đường cấp oxy có đầu nối mặt bích, tự xả áp ống mềm phía ống thổi khi đóng.",
     "status": "needs-review",
     "specifications": {
       "equipment_family": "oxygen-burning-lance-equipment",
       "equipment_type": "supply-line-shut-off-valve",
       "model": "VKF-DE",
+      "working_pressure_max_bar": 40,
+      "turns_to_open_close": 5,
+      "seal_material": "Viton",
       "connection_type": "Flange",
-      "pressure_discharge": true
+      "pressure_discharge": true,
+      "pressure_discharge_target": "lance-side-hose",
+      "configurations": [
+        {"lance_pipe_range": "6 mm–1/2 in", "inside_diameter_mm": 15, "connection_a2": "G 3/4", "flange_dn_mm": 20},
+        {"lance_pipe_range": "3/4", "inside_diameter_mm": 20, "connection_a2": "G 1", "flange_dn_mm": 25}
+      ]
     },
-    "applications": ["Khóa và xả áp đường cấp oxy"],
+    "applications": ["Khóa đường cấp oxy và tự xả áp ống mềm phía ống thổi khi van đóng"],
     "sources": [
       {
         "title": "BEDA — Shut-off valve at O₂ supply line with pressure discharge and flange (VKF-DE)",
@@ -592,7 +622,7 @@
         "accessedAt": "2026-11-19"
       }
     ],
-    "notes": ["Trang hãng không cung cấp đủ bảng thông số trong dữ liệu đã thu thập; giữ ở mức nhận diện model và cần đối chiếu trực tiếp BEDA."],
+    "notes": ["Dữ liệu ở mức dòng/model; chọn cỡ ống, đường kính trong, đầu nối và mặt bích theo từng hàng cấu hình của BEDA."],
     "updatedAt": "2026-11-19"
   },
   {

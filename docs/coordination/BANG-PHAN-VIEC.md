@@ -37,9 +37,9 @@ Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việ
 
 ### 2026-11-19 · Codex (dữ liệu thiết bị đốt oxy BEDA)
 - Thêm hãng `beda` (`BEDA Oxygentechnik`) và **21 bản ghi** `needs-review` vào category `oxygen-burning-equipment`: đầu giữ ống thổi, cuộn ống, thiết bị chống cháy ngược/xỉ hồi, ống nối dài an toàn, van tại ống thổi, ống mềm oxy, bộ điều áp, van khóa đường cấp, adapter và packed lances.
-- Mỗi bản ghi có trang sản phẩm chính hãng `beda.com`; inventory nghiên cứu nằm tại `database/_incoming/oxygen-burning-equipment/beda-research.json`. Chỉ chép thông số hãng công bố; VKU-DE, VKF-DE và Adapter giữ dữ liệu tối thiểu vì nguồn web chưa có đủ bảng kỹ thuật.
+- Mỗi bản ghi có trang sản phẩm chính hãng `beda.com`; inventory nghiên cứu nằm tại `database/_incoming/oxygen-burning-equipment/beda-research.json`. Chỉ chép thông số hãng công bố; Adapter giữ dữ liệu tối thiểu vì nguồn web chưa có đủ bảng kỹ thuật.
 - Category metadata chuyển `pending` → `partial`; chưa sửa runtime, app hoặc `Material-Finder.html`. Các nhóm phun oxy, phun bột carbon, bảo vệ đầu đốt EAF, khuấy argon và robot giữ ống thổi chưa thuộc lô này.
-- Kiểm tra bàn giao: validator đạt 772 sản phẩm / 28 hãng; `database-foundation` 10/10; test BEDA 4/4; toàn bộ `tools/tests` 53/53.
+- Review độc lập đã đối chiếu đủ 21 trang hãng; bổ sung điều kiện theo từng biến thể cho SSD, RL, LF, DMX và bảng kỹ thuật đầy đủ của VKU-DE/VKF-DE. Kiểm tra bàn giao: validator đạt 772 sản phẩm / 28 hãng; `database-foundation` 10/10; test BEDA 6/6; toàn bộ `tools/tests` 55/55.
 
 ### 2026-11-19 · Claude (PDF: gộp tài liệu tham chiếu + ghi chú thành một khối)
 - `app/compare-pdf.js`: mục "Tài liệu tham chiếu của nhà sản xuất" và khung "Ghi chú" bọc chung `.kp-end` (`break-inside: avoid`) — nếu không đủ chỗ thì cả khối sang trang mới (tái hiện đúng ca chủ dự án báo: so sánh GYLON 3500 + Garlock 9800 → khối nằm trọn trang 4). Test `test-compare-pdf-ui` thêm kiểm tra; PASS 11 dòng. `Material-Finder.html` đã build lại.

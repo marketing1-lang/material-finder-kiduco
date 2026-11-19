@@ -65,7 +65,49 @@ test('representative BEDA safety and flow limits retain the manufacturer values'
   assert.equal(byModel.DMX.specifications.input_pressure_max_bar, 40);
   assert.deepEqual(byModel.DMX.specifications.output_pressure_range_bar, [3, 16]);
   assert.deepEqual(byModel.DMX.specifications.recommended_working_pressure_range_bar, [4, 12]);
-  assert.deepEqual(byModel.DMX.specifications.capacity_options_nm3_h, [400, 2000]);
+});
+
+test('BEDA operating conditions remain attached to the exact variant that supports them', () => {
+  const byModel = Object.fromEntries(products.map((product) => [product.model, product]));
+
+  assert.match(byModel.B.notes.join(' '), /phải dùng.*chống cháy ngược.*chống xỉ hồi/i);
+  assert.match(byModel.RL.applications.join(' '), /6 mm.*1\/2 in.*áp suất nguồn thấp/i);
+
+  assert.equal(byModel.SSD.specifications.progressive_opening, 'standard-variants-only');
+  assert.equal(byModel.SSD.specifications.large_bore_progressive_opening, false);
+
+  assert.match(byModel.LF.specifications.features.join(' '), /lõi NEOPRENE.*khó cháy.*tự dập lửa/i);
+  assert.match(byModel.LM.specifications.features.join(' '), /lõi NEOPRENE.*khó cháy.*tự dập lửa/i);
+
+  const lfId25 = byModel.LF.specifications.configurations.find((row) => row.inside_diameter_mm === 25);
+  assert.deepEqual(lfId25.hose_length_options_m, [10, 13, 15, 20]);
+  assert.deepEqual(byModel.DMX.specifications.configurations, [
+    { lance_pipe_range: '6 mm–1/2 in', capacity_nm3_h: 400, connection: 'G 3/4' },
+    { lance_pipe_range: '1/2–3/4 in', capacity_nm3_h: 400, connection: 'G 1' },
+    { lance_pipe_range: '3/4–1 in', capacity_nm3_h: 2000, connection: 'G 1 1/4' }
+  ]);
+});
+
+test('BEDA DE valves describe downstream hose relief and retain published valve limits', () => {
+  const byModel = Object.fromEntries(products.map((product) => [product.model, product]));
+
+  for (const model of ['VKU-DE', 'VKF-DE']) {
+    const specifications = byModel[model].specifications;
+    assert.equal(specifications.working_pressure_max_bar, 40, model);
+    assert.equal(specifications.turns_to_open_close, 5, model);
+    assert.equal(specifications.seal_material, 'Viton', model);
+    assert.equal(specifications.pressure_discharge_target, 'lance-side-hose', model);
+    assert.match(byModel[model].description, /xả áp ống mềm phía ống thổi khi đóng/i, model);
+  }
+
+  assert.deepEqual(byModel['VKU-DE'].specifications.configurations, [
+    { lance_pipe_range: '6 mm–1/2 in', inside_diameter_mm: 15, connection_a1: 'G 3/4', connection_a2: 'G 3/4' },
+    { lance_pipe_range: '3/4', inside_diameter_mm: 20, connection_a1: 'G 1', connection_a2: 'G 1' }
+  ]);
+  assert.deepEqual(byModel['VKF-DE'].specifications.configurations, [
+    { lance_pipe_range: '6 mm–1/2 in', inside_diameter_mm: 15, connection_a2: 'G 3/4', flange_dn_mm: 20 },
+    { lance_pipe_range: '3/4', inside_diameter_mm: 20, connection_a2: 'G 1', flange_dn_mm: 25 }
+  ]);
 });
 
 test('incoming BEDA inventory preserves the official 21-page research trail', () => {
