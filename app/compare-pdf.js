@@ -248,10 +248,17 @@
       return out;
     }
     var big = el.querySelector('table, p, li, .kp-pt, img');
-    var keep = el.matches('.kp-pt, .kp-refs, .kp-end, .kp-disclaimer, .kp-card, .kp-hero, .kp-band, p, li, h1, h2, h3, h4, img');
+    var keep = el.matches('.kp-pt, .kp-refs, .kp-end, .kp-disclaimer, .kp-hero, .kp-band, p, li, h1, h2, h3, h4, img');
     if (!big || keep || !el.children.length) { out.push({ el: el, repeat: repeat }); return out; }
     each(el.children, function (child) { atomsOf(child, repeat, out); });
     return out;
+  }
+  // Sang trang tại hàng "row": với bảng so sánh thì chèn dòng tiêu đề chỉ có tên (tpl) ngay trước, ngắt trang trước dòng đó.
+  function newPage(row, tpl) {
+    var at = row;
+    if (tpl) { at = tpl.cloneNode(true); row.parentNode.insertBefore(at, row); }
+    at.style.breakBefore = 'page';
+    at.setAttribute('data-kp-break', '');
   }
   function paginate() {
     if (done) return; done = true;
@@ -262,12 +269,22 @@
     each(body.children, function (el) {
       if (el.matches('.kp-watermark, script, style')) return;
       if (el.matches('table.kp-cmp')) {
-        var head = el.tHead ? el.tHead.getBoundingClientRect().height : 0;
-        if (el.tHead) units.push({ kind: 'block', repeat: 0, atoms: [{ el: el.tHead, repeat: 0 }] });
+        var rows = Array.prototype.slice.call(el.tBodies[0].rows);
+        var first = rows[0], tpl = null, head = 0;
+        if (first && first.classList.contains('kp-headrow')) {
+          tpl = first.cloneNode(true);
+          tpl.classList.remove('kp-head-first'); tpl.classList.add('kp-head-repeat');
+          each(tpl.querySelectorAll('.kp-head-img'), function (x) { x.remove(); });
+          first.parentNode.insertBefore(tpl, first.nextSibling);
+          head = tpl.getBoundingClientRect().height;
+          tpl.remove();
+          units.push({ kind: 'block', repeat: 0, atoms: [{ el: first, repeat: 0 }] });
+          rows = rows.slice(1);
+        }
         var group = null;
-        each(el.tBodies[0].rows, function (tr) {
-          if (tr.classList.contains('kp-group') || !group) { group = { kind: 'group', el: tr, repeat: head, atoms: [] }; units.push(group); }
-          group.atoms.push({ el: tr, repeat: head });
+        rows.forEach(function (tr) {
+          if (tr.classList.contains('kp-group') || !group) { group = { kind: 'group', el: tr, repeat: head, tpl: tpl, atoms: [] }; units.push(group); }
+          group.atoms.push({ el: tr, repeat: head, tpl: tpl });
         });
         return;
       }
@@ -279,16 +296,20 @@
     units.forEach(function (u) { u.atoms.forEach(function (a) { a.top = a.el.getBoundingClientRect().top; all.push(a); }); });
     var bottom = body.getBoundingClientRect().bottom;
     all.forEach(function (a, i) { a.h = (i + 1 < all.length ? all[i + 1].top : bottom) - a.top; });
-    var Hpx = H * PX, maxGap = PAPER / 3 * PX, y = 0;
-    var flow = function (atoms) { atoms.forEach(function (a) { if (y + a.h > Hpx + 1 && y > a.repeat + 1) y = a.repeat + a.h; else y += a.h; }); };
+    // Chừa 3 px an toàn: mô phỏng luôn sang trang sớm hơn (không muộn hơn) Chrome.
+    var Hpx = H * PX - 3, maxGap = PAPER / 3 * PX, y = 0;
+    var flow = function (atoms) {
+      atoms.forEach(function (a) {
+        if (y + a.h > Hpx && y > a.repeat + 1) { if (a.tpl) newPage(a.el, a.tpl); y = a.repeat + a.h; } else y += a.h;
+      });
+    };
     units.forEach(function (u) {
       var h = u.atoms.reduce(function (sum, a) { return sum + a.h; }, 0);
-      if (y + h <= Hpx + 1) { y += h; return; }
+      if (y + h <= Hpx) { y += h; return; }
       var gap = Hpx - y;
       if (u.kind === 'end') { y = h; return; } // khối cuối luôn đi trọn (CSS break-inside: avoid)
       if ((u.kind === 'section' || u.kind === 'group') && h <= Hpx - u.repeat && gap < maxGap) {
-        u.el.style.breakBefore = 'page';
-        u.el.setAttribute('data-kp-break', '');
+        newPage(u.el, u.tpl);
         y = u.repeat + h;
         return;
       }
@@ -398,34 +419,27 @@ ${data.sections.map((s) => `<section class="kp-section"><div class="kp-section-h
   }
 
   const COMPARE_CSS = `
-  .kp-ctitle { margin: 0 0 8px; }
-  .kp-ctitle h1 { margin: 0; font-size: 20pt; font-weight: bold; }
-  .kp-ctitle span { font-size: 11.5pt; font-style: italic; }
-  .kp-cards { display: grid; gap: 8px; margin: 0 0 12px; }
-  .kp-card { border: 0.5pt solid #555; display: grid; grid-template-columns: 32mm 1fr; gap: 8px; padding: 6px; break-inside: avoid; align-items: center; }
-  .kp-card .kp-photo { min-height: 28mm; border: 0; padding: 0; }
-  .kp-card .kp-photo img { max-height: 28mm; }
-  .kp-card .kp-brand { font-size: 11pt; text-transform: uppercase; }
-  .kp-card .kp-name { font-weight: bold; font-size: 13pt; line-height: 1.2; margin: 1px 0 3px; }
-  .kp-card .kp-sub { font-size: 11pt; font-style: italic; }
-  .kp-card ul { margin: 3px 0 0; padding: 0; list-style: none; font-size: 11pt; line-height: 1.3; }
-  .kp-card li b { font-weight: bold; }
   table.kp-cmp { table-layout: fixed; font-size: 11.5pt; }
   table.kp-cmp tbody tr > th:first-child { width: auto; }
   table.kp-cmp col.kp-label { width: 22%; }
-  table.kp-cmp thead th small { display: block; font-weight: normal; font-size: 10.5pt; text-transform: uppercase; }
+  table.kp-cmp tr.kp-headrow th { background: #e0e0e0; font-weight: bold; vertical-align: bottom; }
+  table.kp-cmp tr.kp-headrow small { display: block; font-weight: normal; font-size: 10.5pt; text-transform: uppercase; }
+  table.kp-cmp tr.kp-headrow .kp-sub { display: block; font-weight: normal; font-style: italic; font-size: 10.5pt; }
+  table.kp-cmp .kp-head-img { height: 30mm; display: flex; align-items: center; justify-content: center; background: #fff; border: 0.5pt solid #bbb; margin: 0 0 5px; padding: 2px; }
+  table.kp-cmp .kp-head-img img { max-height: 100%; max-width: 100%; object-fit: contain; }
   table.kp-cmp tr.kp-group td { background: #d9d9d9; font-weight: bold; text-transform: uppercase; font-size: 11.5pt; }
-  table.kp-cmp tr.kp-group { break-after: avoid; }
+  table.kp-cmp tr.kp-group, table.kp-cmp tr.kp-headrow { break-after: avoid; }
   table.kp-cmp tr.kp-diff > th::after { content: " (*)"; font-weight: normal; }
   .kp-legend { font-size: 11pt; font-style: italic; margin: 4px 0 0; }
   `;
 
+  // Bảng so sánh: KHÔNG dùng <thead> (Chrome lặp nguyên thead ở mọi trang). Dòng tiêu đề có ảnh sản phẩm là hàng đầu của bảng
+  // (chỉ ở trang 1); khi sang trang, script chia trang chèn dòng tiêu đề chỉ có tên (bản sao bỏ ảnh).
   function buildComparison(data, { brand = null, date = new Date(), line = '' } = {}) {
-    const letters = 'ABCDEFGH';
     const docCode = `KDC-CMP-${slug(line || data.heading).toUpperCase().slice(0, 24)}-${stamp(date)}`;
     const n = data.products.length;
-    const rowCount = data.groups.reduce((s, g) => s + g.rows.length, 0);
     const norm = (v) => v.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
+    const head = `<tr class="kp-headrow kp-head-first"><th>Tiêu chí kỹ thuật</th>${data.products.map((p) => `<th>${p.image ? `<div class="kp-head-img"><img src="${esc(p.image)}" alt="${esc(p.name)}"></div>` : ''}<small>${esc(p.brand)}</small>${esc(p.name)}${p.sub ? `<span class="kp-sub">${esc(p.sub)}</span>` : ''}</th>`).join('')}</tr>`;
     const body = data.groups.map((g, gi) => `<tr class="kp-group"><td colspan="${n + 1}">${gi + 1}. ${esc(g.title)}</td></tr>` +
       g.rows.map((r) => {
         const filled = r.values.map(norm).filter((v) => v && v !== '—');
@@ -436,13 +450,9 @@ ${data.sections.map((s) => `<section class="kp-section"><div class="kp-section-h
 <title>${esc(`KIDUCO — Bảng so sánh kỹ thuật — ${data.heading}`)}</title>
 <style>${pageRules('landscape', brand)}${BASE_CSS}${DATASHEET_CSS}${COMPARE_CSS}</style></head><body>
 ${band('Bảng so sánh kỹ thuật', docCode, date, brand)}
-<section class="kp-cards" style="grid-template-columns: repeat(${Math.min(n, 4)}, 1fr)">
-${data.products.map((p, i) => `<div class="kp-card"><div class="kp-photo">${p.image ? `<img src="${esc(p.image)}" alt="${esc(p.name)}">` : '<em>Chưa có ảnh</em>'}</div>
-<div><div class="kp-brand">${letters[i]}. ${esc(p.brand)}</div><div class="kp-name">${esc(p.name)}</div>${p.sub ? `<div class="kp-sub">${esc(p.sub)}</div>` : ''}</div></div>`).join('')}
-</section>
 <table class="kp-cmp"><colgroup><col class="kp-label">${data.products.map(() => '<col>').join('')}</colgroup>
-<thead><tr><th>Tiêu chí kỹ thuật</th>${data.products.map((p, i) => `<th><small>${letters[i]}. ${esc(p.brand)}</small>${esc(p.name)}</th>`).join('')}</tr></thead>
-<tbody>${body}</tbody></table>
+<tbody>${head}
+${body}</tbody></table>
 <p class="kp-legend">(*) Chỉ tiêu có giá trị khác nhau giữa các sản phẩm. Dấu “—”: hãng chưa công bố hoặc không áp dụng.</p>
 <div class="kp-end">${refsBlock(data.docs, data.groups.length + 1)}
 <div class="kp-disclaimer">${esc(DISCLAIMER)}</div></div>

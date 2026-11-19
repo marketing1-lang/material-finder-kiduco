@@ -108,8 +108,12 @@ async function run() {
           chemNames: [...body.querySelectorAll('table.kp-chem tbody td:nth-child(2) b, table.kp-chem tbody td:nth-child(5) b')].map(b => b.textContent.trim()),
           ptZones: body.querySelectorAll('.kp-pt-zones p').length,
           ptImage: !!body.querySelector('.kp-pt-img img'),
-          cmpHead: [...body.querySelectorAll('table.kp-cmp thead th')].slice(1).map(th => th.textContent.trim()),
-          cmpRows: body.querySelectorAll('table.kp-cmp tbody tr:not(.kp-group)').length,
+          cmpHead: [...body.querySelectorAll('table.kp-cmp tr.kp-head-first th')].slice(1).map(th => th.textContent.trim()),
+          cmpRows: body.querySelectorAll('table.kp-cmp tbody tr:not(.kp-group):not(.kp-headrow)').length,
+          cmpThead: !!body.querySelector('table.kp-cmp thead'),
+          cmpHeadImages: body.querySelectorAll('table.kp-cmp tr.kp-head-first .kp-head-img img').length,
+          cmpCards: !!body.querySelector('.kp-cards, .kp-card'),
+          cmpLetters: [...body.querySelectorAll('table.kp-cmp tr.kp-head-first small')].some(s => /^[A-H]\\.\\s/.test(s.textContent.trim())),
           disclaimer: /tổng hợp từ catalogue/i.test(body.querySelector('.kp-disclaimer')?.textContent || ''),
           paginate: /function paginate\\(\\)/.test(doc.html) && /PAPER \\/ 3/.test(doc.html),
           endBlock: !!body.querySelector('.kp-end > .kp-disclaimer') && (!body.querySelector('.kp-refs') || !!body.querySelector('.kp-end > .kp-refs')) && /\\.kp-end\\s*\\{[^}]*break-inside:\\s*avoid/.test(style.replace(/\\.kp-refs,\\s*/, ''))
@@ -141,7 +145,8 @@ async function run() {
 
         out[id] = {
           detailButton: detailButton?.textContent.trim(), dialogTitle, dialogSections, detail: det ? read(det) : null,
-          compareButton: cmpButton?.textContent.trim(), heads, expectedRows, compare: cmpDoc ? read(cmpDoc) : null
+          compareButton: cmpButton?.textContent.trim(), heads, expectedRows, compare: cmpDoc ? read(cmpDoc) : null,
+          dialogImages: cmp ? cmp.querySelectorAll('.compare-image-row img').length : 0
         };
       }
       out.requestedHasButton = !!document.querySelector('#requestedDialog [data-compare-pdf]');
@@ -192,6 +197,10 @@ async function run() {
     assert.equal(c.endBlock, true, `${line}: comparison references + note form one unbreakable block`);
     assert.equal(c.paginate, true, `${line}: comparison groups follow the page-break rule`);
     assert.equal(c.cmpHead.length, x.heads.length, `${line}: every compared product is a column`);
+    assert.equal(c.cmpThead, false, `${line}: no <thead> (Chrome would repeat the photo header on every page)`);
+    assert.equal(c.cmpHeadImages, x.dialogImages, `${line}: product photos sit above the names in the first header row`);
+    assert.equal(c.cmpCards, false, `${line}: no separate product cards`);
+    assert.equal(c.cmpLetters, false, `${line}: no A/B/C letters`);
     x.heads.forEach((name, i) => assert.ok(c.cmpHead[i].includes(name), `${line}: product ${name} in the header row`));
     assert.equal(c.cmpRows, x.expectedRows, `${line}: every (non-internal) comparison row printed`);
     assert.match(c.filename, /^KIDUCO-So-sanh-[A-Za-z0-9-]+-\d{8}$/, `${line}: comparison file name`);
