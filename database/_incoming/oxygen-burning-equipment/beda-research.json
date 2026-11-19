@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "brandId": "beda",
+  "brandLabel": "BEDA Oxygentechnik",
+  "categoryId": "oxygen-burning-equipment",
+  "scope": "Oxygen burning lance equipment",
+  "status": "promoted-partial",
+  "accessedAt": "2026-11-19",
+  "officialProductListUrl": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/products/",
+  "steelIndustryUrl": "https://beda.com/en/industries/steel-industry",
+  "decision": "Promote one needs-review record per official BEDA product line; exclude oxygen injection, EAF burner safety, ladle stirring and robot lance holder from this batch.",
+  "products": [
+    {
+      "model": "B",
+      "name": "O₂ lance holder",
+      "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/o2-lance-holder-b"
+    },
+    {
+      "model": "TX-12",
+      "name": "Hose-reels for 1 hose",
+      "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/hose-reels-for-1-hose-tx-12"
+    },
+    {
+      "model": "BNF",
+      "name": "O₂ lance holder with lever lock",
+      "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/o2-lance-holder-with-lever-lock-bnf"
+    },
+    {
+      "model": "RB",
+      "name": "O₂ backfire safety device",
+      "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/o2-backfire-safety-device-rb"
+    },
+    {
+      "model": "RL",
+      "name": "O₂ slag return safety device",
+      "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/o2-slag-return-safety-device-rl"
+    },
+    {
+      "model": "SI",
+      "name": "O₂ safety extension tube",
+      "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/o2-safety-extension-tube-si"
+    },
+    {
+      "model": "SSD",
+      "name": "O₂ quick shut valve at the lance",
+      "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/o2-quick-shut-valve-at-the-lance-ssd"
+    },
+    {
+      "model": "VH",
+      "name": "O₂ hand valve at the lance, 1/2 turn",
+      "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/o2-hand-valve-at-the-lance-1-2-turnvh"
+    },
+    {
+      "model": "VK",
+      "name": "O₂ hand valve at the lance, 5 turns",
+      "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/o2-hand-valve-at-the-lance-5-turns-vk"
+    },
+    {
+      "model": "LF",
+      "name": "Security O₂ lance hose with glass fibre cover",
+      "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/security-o2-lance-hose-with-glass-fibre-cover-lf"
+    },
+    {
+      "model": "LM",
+      "name": "Security O₂ lance hose with metal braiding",
+      "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/security-o2-lance-hose-with-metal-braiding-lm"
+    },
+    {
+      "model": "ZF / ZM",
+      "name": "Connecting hose between hose-reel and supply-line",
+      "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/connecting-hose-between-hose-reel-and-supply-line-zf-zm"
+    },
+    {
+      "model": "DMX",
+      "name": "O₂ pressure regulator",
+      "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/o2-pressure-regulator-dmx"
+    },
+    {
+      "model": "VHXF",
+      "name": "Shut-off valve at O₂ supply line with flange",
+      "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/shut-off-valve-at-o2-supply-line-with-flange-vhxf"
+    },
+    {
+      "model": "VHXU",
+      "name": "Shut-off valve at O₂ supply line",
+      "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/shut-off-valve-at-o2-supply-line-vhxu"
+    },
+    {
+      "model": "VKXU",
+      "name": "Shut-off valve at O₂ supply line with screwed cap",
+      "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/shut-off-valve-at-o2-supply-line-with-screwed-cap-vkxu"
+    },
+    {
+      "model": "VKXF",
+      "name": "Shut-off valve at O₂ supply line with flange",
+      "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/shut-off-valve-at-o2-supply-line-with-flange-vkxf"
+    },
+    {
+      "model": "VKU-DE",
+      "name": "Shut-off valve at O₂ supply line with pressure discharge and screwed cap",
+      "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/shut-off-valve-at-o2-supply-line-with-pressure-discharge-with-screwed-cap-vku-de"
+    },
+    {
+      "model": "VKF-DE",
+      "name": "Shut-off valve at O₂ supply line with pressure discharge and flange",
+      "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/shut-off-valve-at-o2-supply-line-with-pressure-discharge-with-flange-vkf-de"
+    },
+    {
+      "model": "Adapter",
+      "name": "Adapter",
+      "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/adapter-1"
+    },
+    {
+      "model": "Packed lances",
+      "name": "Packed lances",
+      "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/packed-lances"
+    }
+  ]
+}

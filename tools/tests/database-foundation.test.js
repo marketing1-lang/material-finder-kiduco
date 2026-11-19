@@ -102,7 +102,7 @@ test('validator accepts the checked-in database and current catalog total', () =
   const result = runValidator(databaseRoot);
   assert.equal(result.status, 0, `${result.stdout}\n${result.stderr}`);
   assert.match(result.stdout, /37 categories/);
-  assert.match(result.stdout, / 751 products/);
+  assert.match(result.stdout, / 772 products/);
 });
 
 test('validator rejects a product without a source', (t) => {
@@ -146,11 +146,11 @@ test('validator rejects a product placed in the wrong category', (t) => {
 });
 
 
-test('registry contains the three approved new brands', () => {
+test('registry contains the approved added brands', () => {
   const brands = readJson(path.join(databaseRoot, '_system', 'brands.json'));
   const ids = brands.map((brand) => brand.id);
-  assert.equal(brands.length, 27);
-  for (const id of ['champion', 'kukil-innot', 'ningbo-sunwell']) assert.ok(ids.includes(id), id);
+  assert.equal(brands.length, 28);
+  for (const id of ['champion', 'kukil-innot', 'ningbo-sunwell', 'beda']) assert.ok(ids.includes(id), id);
 });
 
 test('every gland packing record is needs-review', () => {

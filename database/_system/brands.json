@@ -133,5 +133,10 @@
     "id": "ringfeder",
     "label": "RINGFEDER",
     "status": "known"
+  },
+  {
+    "id": "beda",
+    "label": "BEDA Oxygentechnik",
+    "status": "known"
   }
 ]

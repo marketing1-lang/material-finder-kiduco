@@ -1,2 +1,655 @@
-[]
+[
+  {
+    "schemaVersion": 1,
+    "id": "beda-o2-lance-holder-b",
+    "categoryId": "oxygen-burning-equipment",
+    "brandId": "beda",
+    "name": "BEDA O₂ Lance Holder B",
+    "model": "B",
+    "description": "Đầu giữ ống thổi oxy có đầu kẹp xoay, ổ bi, chấu kẹp và gioăng NEOPRENE để giữ và làm kín ống thổi.",
+    "status": "needs-review",
+    "specifications": {
+      "equipment_family": "oxygen-burning-lance-equipment",
+      "equipment_type": "lance-holder",
+      "model": "B",
+      "working_pressure_max_bar": 40,
+      "lance_pipe_outer_diameter_mm": [6, 8, 10, 13.5, 17, 21.5, 27, 34],
+      "connection_options": ["G 3/4", "G 1", "G 1 1/4"],
+      "seal_material": "NEOPRENE",
+      "features": [
+        "Đầu kẹp xoay có ổ bi",
+        "Chấu kẹp giữ ống và ngăn ống xoay ngoài kiểm soát",
+        "Dùng được với đầu ống trơn hoặc có ren"
+      ]
+    },
+    "applications": ["Hệ thống ống thổi oxy trong nhà máy thép"],
+    "sources": [
+      {
+        "title": "BEDA — O₂ lance holder (B)",
+        "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/o2-lance-holder-b",
+        "accessedAt": "2026-11-19"
+      }
+    ],
+    "notes": ["Dữ liệu ở mức dòng/model; phải xác nhận cỡ ống thổi và đầu nối trước khi chọn hàng."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "beda-hose-reel-tx-12",
+    "categoryId": "oxygen-burning-equipment",
+    "brandId": "beda",
+    "name": "BEDA Hose Reel TX-12",
+    "model": "TX-12",
+    "description": "Cuộn ống một đường có cơ cấu tự thu, kết cấu thép chịu tải và khớp quay dùng cho oxy cùng các môi chất công nghiệp được BEDA liệt kê.",
+    "status": "needs-review",
+    "specifications": {
+      "equipment_family": "oxygen-burning-lance-equipment",
+      "equipment_type": "hose-reel",
+      "model": "TX-12",
+      "working_pressure_max_bar": 40,
+      "supported_media": ["Oxygen", "Air", "Water", "Argon", "Nitrogen", "Oil", "Natural gas", "Propane", "Butane"],
+      "connection_options": ["G 1/2", "G 3/4"],
+      "features": [
+        "Cơ cấu tự thu ống bằng lò xo",
+        "Ổ bi chống bụi và không cần bảo trì",
+        "Các phần dẫn môi chất bằng đồng thau, đồng hoặc thép không gỉ"
+      ]
+    },
+    "applications": ["Thu và dẫn ống oxy cho hệ thống ống thổi trong nhà máy thép"],
+    "sources": [
+      {
+        "title": "BEDA — Hose-reels for 1 hose (TX-12)",
+        "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/hose-reels-for-1-hose-tx-12",
+        "accessedAt": "2026-11-19"
+      }
+    ],
+    "notes": ["BEDA yêu cầu nối nguồn oxy với khớp quay bằng ống mềm, không dùng đường ống cứng."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "beda-o2-lance-holder-bnf",
+    "categoryId": "oxygen-burning-equipment",
+    "brandId": "beda",
+    "name": "BEDA O₂ Lance Holder BNF",
+    "model": "BNF",
+    "description": "Đầu giữ ống thổi oxy khóa bằng cần gạt, tự bù dung sai đường kính ống và dùng được cho vận hành tay hoặc trên cơ cấu thao tác.",
+    "status": "needs-review",
+    "specifications": {
+      "equipment_family": "oxygen-burning-lance-equipment",
+      "equipment_type": "lance-holder",
+      "model": "BNF",
+      "working_pressure_max_bar": 40,
+      "lance_pipe_outer_diameter_mm": [6, 8, 10, 13.5, 17, 21.5, 27],
+      "connection_options": ["G 3/4", "G 1", "G 1 1/4"],
+      "body_material": "Stainless steel",
+      "seal_material": "NEOPRENE",
+      "operation": ["Manual", "Manipulator"],
+      "features": ["Khóa/mở nhanh bằng cần gạt", "Kẹp chống xoay", "Tự bù dung sai đường kính ống"]
+    },
+    "applications": ["Hệ thống ống thổi oxy vận hành tay hoặc bằng cơ cấu thao tác"],
+    "sources": [
+      {
+        "title": "BEDA — O₂ lance holder with lever lock (BNF)",
+        "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/o2-lance-holder-with-lever-lock-bnf",
+        "accessedAt": "2026-11-19"
+      }
+    ],
+    "notes": ["BEDA yêu cầu dùng cùng thiết bị chống cháy ngược hoặc chống xỉ hồi."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "beda-o2-backfire-safety-device-rb",
+    "categoryId": "oxygen-burning-equipment",
+    "brandId": "beda",
+    "name": "BEDA O₂ Backfire Safety Device RB",
+    "model": "RB",
+    "description": "Thiết bị an toàn oxy lắp ngay sau đầu giữ ống thổi, đóng dòng khi quá nhiệt/cháy ngược/xỉ hồi và ngăn khí hồi về ống mềm.",
+    "status": "needs-review",
+    "specifications": {
+      "equipment_family": "oxygen-burning-lance-equipment",
+      "equipment_type": "backfire-safety-device",
+      "model": "RB",
+      "working_pressure_max_bar": 40,
+      "lance_pipe_outer_diameter_mm": [6, 8, 10, 13.5, 17, 21.5],
+      "connections": ["G 3/4 inlet", "G 3/4 outlet"],
+      "safety_functions": [
+        "Đóng khi bức xạ nhiệt cao, cháy ngược hoặc xỉ hồi",
+        "Ngăn dòng khí hồi về ống mềm",
+        "Dừng dòng oxy khi ống thổi lắp không đúng"
+      ]
+    },
+    "applications": ["Bảo vệ hệ thống ống thổi oxy trong nhà máy thép"],
+    "sources": [
+      {
+        "title": "BEDA — O₂ backfire safety device (RB)",
+        "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/o2-backfire-safety-device-rb",
+        "accessedAt": "2026-11-19"
+      }
+    ],
+    "notes": ["Thiết bị không thay thế van điều khiển tại ống thổi."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "beda-o2-slag-return-safety-device-rl",
+    "categoryId": "oxygen-burning-equipment",
+    "brandId": "beda",
+    "name": "BEDA O₂ Slag Return Safety Device RL",
+    "model": "RL",
+    "description": "Thiết bị chống xỉ hồi có van điều khiển theo nhiệt độ, dùng thay thế thiết bị chống cháy ngược khi cần tổn thất áp suất thấp và lưu lượng oxy cao.",
+    "status": "needs-review",
+    "specifications": {
+      "equipment_family": "oxygen-burning-lance-equipment",
+      "equipment_type": "slag-return-safety-device",
+      "model": "RL",
+      "working_pressure_max_bar": 40,
+      "lance_pipe_range": ["6 mm–1/2 in", "3/4 in", "1 in"],
+      "connection_options": ["G 3/4", "G 1", "G 1 1/4"],
+      "safety_functions": [
+        "Đóng khi nhiệt cực cao hoặc xỉ hồi",
+        "Ngăn dòng khí hồi về ống mềm"
+      ],
+      "features": ["Tổn thất áp suất thấp", "Lắp trực tiếp sau đầu giữ ống thổi"]
+    },
+    "applications": ["Bảo vệ hệ thống ống thổi oxy có áp suất nguồn thấp hoặc yêu cầu lưu lượng cao"],
+    "sources": [
+      {
+        "title": "BEDA — O₂ slag return safety device (RL)",
+        "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/o2-slag-return-safety-device-rl",
+        "accessedAt": "2026-11-19"
+      }
+    ],
+    "notes": ["Thiết bị không thay thế van điều khiển tại ống thổi."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "beda-o2-safety-extension-tube-si",
+    "categoryId": "oxygen-burning-equipment",
+    "brandId": "beda",
+    "name": "BEDA O₂ Safety Extension Tube SI",
+    "model": "SI",
+    "description": "Ống nối dài an toàn oxy bảo vệ tay người vận hành, có bản tiêu chuẩn thẳng và tùy chọn uốn theo yêu cầu.",
+    "status": "needs-review",
+    "specifications": {
+      "equipment_family": "oxygen-burning-lance-equipment",
+      "equipment_type": "safety-extension-tube",
+      "model": "SI",
+      "working_pressure_max_bar": 40,
+      "materials": ["Copper", "Stainless steel"],
+      "published_length_options_mm": [300, 400, 500, 600, 700, 1000],
+      "connection_options": ["G 3/4", "G 1", "G 1 1/4"],
+      "features": ["Bản tiêu chuẩn thẳng", "Có thể đặt bản uốn 90° hoặc góc khác"]
+    },
+    "applications": ["Tăng khoảng cách và bảo vệ tay người vận hành ống thổi oxy"],
+    "sources": [
+      {
+        "title": "BEDA — O₂ safety extension tube (SI)",
+        "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/o2-safety-extension-tube-si",
+        "accessedAt": "2026-11-19"
+      }
+    ],
+    "notes": ["Chiều dài tiêu chuẩn phụ thuộc vật liệu và cỡ ống thổi; cần đối chiếu bảng hãng khi chọn cấu hình."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "beda-o2-quick-shut-valve-ssd",
+    "categoryId": "oxygen-burning-equipment",
+    "brandId": "beda",
+    "name": "BEDA O₂ Quick Shut Valve SSD",
+    "model": "SSD",
+    "description": "Van đóng nhanh tại ống thổi oxy, tự đóng khi nhả cần theo nguyên lý dead-man valve và mở tăng dần khi ép cần có lò xo.",
+    "status": "needs-review",
+    "specifications": {
+      "equipment_family": "oxygen-burning-lance-equipment",
+      "equipment_type": "lance-valve",
+      "model": "SSD",
+      "working_pressure_max_bar": 40,
+      "lance_pipe_range": ["6 mm–1/2 in", "1/2 in", "3/4 in"],
+      "connection_options": ["G 3/4", "G 1"],
+      "valve_action": "Quick shut, spring-loaded lever",
+      "features": ["Tự đóng khi nhả cần", "Thân monoblock", "Dẫn hướng cần chống mở ngoài kiểm soát"]
+    },
+    "applications": ["Điều khiển và đóng nhanh oxy tại ống thổi"],
+    "sources": [
+      {
+        "title": "BEDA — O₂ quick shut valve at the lance (SSD)",
+        "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/o2-quick-shut-valve-at-the-lance-ssd",
+        "accessedAt": "2026-11-19"
+      }
+    ],
+    "notes": ["BEDA có biến thể đường kính trong lớn hơn cho ống 1/2 in và 3/4 in; cần xác nhận khi chọn hàng."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "beda-o2-hand-valve-vh",
+    "categoryId": "oxygen-burning-equipment",
+    "brandId": "beda",
+    "name": "BEDA O₂ Hand Valve VH",
+    "model": "VH",
+    "description": "Van tay tiêu chuẩn tại ống thổi oxy, đóng/mở nhanh bằng nửa vòng và có điều khiển theo cấp.",
+    "status": "needs-review",
+    "specifications": {
+      "equipment_family": "oxygen-burning-lance-equipment",
+      "equipment_type": "lance-valve",
+      "model": "VH",
+      "working_pressure_max_bar": 40,
+      "turns_to_open_close": 0.5,
+      "lance_pipe_range": ["6 mm–1/2 in", "1/2–3/4 in"],
+      "connection_options": ["G 3/4", "G 1"],
+      "seal_material": "Viton",
+      "features": ["Van piston", "Tay quay đồng thau chống va đập", "Thân monoblock"]
+    },
+    "applications": ["Điều khiển oxy tại ống thổi"],
+    "sources": [
+      {
+        "title": "BEDA — O₂ hand valve at the lance, 1/2 turn (VH)",
+        "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/o2-hand-valve-at-the-lance-1-2-turnvh",
+        "accessedAt": "2026-11-19"
+      }
+    ],
+    "notes": ["Dữ liệu ở mức dòng/model; chọn đầu nối theo cỡ ống thổi."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "beda-o2-hand-valve-vk",
+    "categoryId": "oxygen-burning-equipment",
+    "brandId": "beda",
+    "name": "BEDA O₂ Hand Valve VK",
+    "model": "VK",
+    "description": "Van tay tại ống thổi oxy đóng/mở bằng năm vòng, dùng khi cần điều chỉnh lưu lượng tinh.",
+    "status": "needs-review",
+    "specifications": {
+      "equipment_family": "oxygen-burning-lance-equipment",
+      "equipment_type": "lance-valve",
+      "model": "VK",
+      "working_pressure_max_bar": 40,
+      "turns_to_open_close": 5,
+      "lance_pipe_range": ["6 mm–1/2 in", "1/2–3/4 in", "3/4–1 in"],
+      "connection_options": ["G 3/4", "G 1", "G 1 1/4"],
+      "seal_material": "Viton",
+      "features": ["Van piston", "Điều chỉnh theo cấp", "Tay quay đồng thau có vành bảo vệ"]
+    },
+    "applications": ["Điều chỉnh tinh oxy tại ống thổi"],
+    "sources": [
+      {
+        "title": "BEDA — O₂ hand valve at the lance, 5 turns (VK)",
+        "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/o2-hand-valve-at-the-lance-5-turns-vk",
+        "accessedAt": "2026-11-19"
+      }
+    ],
+    "notes": ["Không hoán đổi với loại VKU vì hướng dòng khác nhau."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "beda-o2-lance-hose-lf",
+    "categoryId": "oxygen-burning-equipment",
+    "brandId": "beda",
+    "name": "BEDA Security O₂ Lance Hose LF",
+    "model": "LF",
+    "description": "Ống mềm an toàn oxy lõi NEOPRENE tự dập lửa, gia cường sợi dệt và bọc hai lớp sợi thủy tinh lưu hóa nóng.",
+    "status": "needs-review",
+    "specifications": {
+      "equipment_family": "oxygen-burning-lance-equipment",
+      "equipment_type": "oxygen-lance-hose",
+      "model": "LF",
+      "working_pressure_max_bar": 30,
+      "burst_pressure_bar": 150,
+      "hose_length_options_m": [10, 13, 15, 20, 25, 30, 40],
+      "inside_diameter_options_mm": [9, 13, 19, 25],
+      "connection_options": ["G 3/4", "G 1", "G 1 1/4"],
+      "core_material": "NEOPRENE",
+      "cover": "Double glass fibre braid, hot vulcanized",
+      "features": ["Khó cháy và tự dập lửa", "Chịu nhiệt và mài mòn", "Đầu phía ống thổi bằng thép không gỉ có chống gập"]
+    },
+    "applications": ["Dẫn oxy từ cuộn ống đến ống thổi"],
+    "sources": [
+      {
+        "title": "BEDA — Security O₂ lance hose with glass fibre cover (LF)",
+        "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/security-o2-lance-hose-with-glass-fibre-cover-lf",
+        "accessedAt": "2026-11-19"
+      }
+    ],
+    "notes": ["Tùy chọn chiều dài tối đa phụ thuộc đường kính trong; cần đối chiếu bảng hãng cho từng cấu hình."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "beda-o2-lance-hose-lm",
+    "categoryId": "oxygen-burning-equipment",
+    "brandId": "beda",
+    "name": "BEDA Security O₂ Lance Hose LM",
+    "model": "LM",
+    "description": "Ống mềm an toàn oxy lõi NEOPRENE tự dập lửa, gia cường nhiều lớp sợi và bọc lưới kim loại chống mài mòn.",
+    "status": "needs-review",
+    "specifications": {
+      "equipment_family": "oxygen-burning-lance-equipment",
+      "equipment_type": "oxygen-lance-hose",
+      "model": "LM",
+      "working_pressure_max_bar": 30,
+      "burst_pressure_bar": 150,
+      "hose_length_options_m": [10, 13, 15, 20, 25, 30, 40],
+      "inside_diameter_options_mm": [9, 13, 19],
+      "connection_options": ["G 3/4", "G 1"],
+      "core_material": "NEOPRENE",
+      "cover": "Metal braiding",
+      "features": ["Khó cháy và tự dập lửa", "Độ mềm dẻo cao", "Đầu phía ống thổi bằng thép không gỉ có chống gập"]
+    },
+    "applications": ["Dẫn oxy từ cuộn ống đến ống thổi trong môi trường cần bảo vệ cơ học"],
+    "sources": [
+      {
+        "title": "BEDA — Security O₂ lance hose with metal braiding (LM)",
+        "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/security-o2-lance-hose-with-metal-braiding-lm",
+        "accessedAt": "2026-11-19"
+      }
+    ],
+    "notes": ["Dữ liệu ở mức dòng/model; chọn đường kính trong, chiều dài và đầu nối theo hệ thống."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "beda-connecting-hose-zf-zm",
+    "categoryId": "oxygen-burning-equipment",
+    "brandId": "beda",
+    "name": "BEDA Connecting Hose ZF / ZM",
+    "model": "ZF / ZM",
+    "description": "Ống mềm nối cuộn ống với đường cấp; ZF dùng bọc sợi thủy tinh kép lưu hóa, ZM dùng bọc lưới kim loại.",
+    "status": "needs-review",
+    "specifications": {
+      "equipment_family": "oxygen-burning-lance-equipment",
+      "equipment_type": "connecting-hose",
+      "model": "ZF / ZM",
+      "working_pressure_max_bar": 30,
+      "burst_pressure_bar": 150,
+      "hose_length_options_m": [1, 2, 3, 5],
+      "inside_diameter_options_mm": [9, 13, 19, 25],
+      "connection_options": ["G 3/4", "G 1", "G 1 1/4"],
+      "core_material": "NEOPRENE",
+      "cover_options": ["ZF: double glass fibre", "ZM: metal braiding"]
+    },
+    "applications": ["Nối mềm giữa cuộn ống và đường cấp oxy"],
+    "sources": [
+      {
+        "title": "BEDA — Connecting hose between hose-reel and supply-line (ZF / ZM)",
+        "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/connecting-hose-between-hose-reel-and-supply-line-zf-zm",
+        "accessedAt": "2026-11-19"
+      }
+    ],
+    "notes": ["BEDA yêu cầu dùng ống mềm giữa đường cấp và cuộn ống, không nối bằng đường ống cứng."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "beda-o2-pressure-regulator-dmx",
+    "categoryId": "oxygen-burning-equipment",
+    "brandId": "beda",
+    "name": "BEDA O₂ Pressure Regulator DMX",
+    "model": "DMX",
+    "description": "Bộ điều áp oxy có lọc và hai đồng hồ cho áp suất đầu vào/đầu ra, điều chỉnh được khi đang có áp.",
+    "status": "needs-review",
+    "specifications": {
+      "equipment_family": "oxygen-burning-lance-equipment",
+      "equipment_type": "pressure-regulator",
+      "model": "DMX",
+      "input_pressure_max_bar": 40,
+      "output_pressure_range_bar": [3, 16],
+      "recommended_working_pressure_range_bar": [4, 12],
+      "capacity_options_nm3_h": [400, 2000],
+      "connection_options": ["G 3/4", "G 1", "G 1 1/4"],
+      "features": ["Có lọc", "Hai đồng hồ áp suất", "Điều chỉnh được dưới áp", "Kết cấu điều khiển không dùng màng"]
+    },
+    "applications": ["Giảm và ổn định áp suất cấp oxy cho hệ thống ống thổi"],
+    "sources": [
+      {
+        "title": "BEDA — O₂ pressure regulator (DMX)",
+        "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/o2-pressure-regulator-dmx",
+        "accessedAt": "2026-11-19"
+      }
+    ],
+    "notes": ["Công suất 400 hoặc 2000 Nm³/h phụ thuộc cỡ ống thổi và đầu nối; cần đối chiếu bảng hãng."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "beda-o2-shut-off-valve-vhxf",
+    "categoryId": "oxygen-burning-equipment",
+    "brandId": "beda",
+    "name": "BEDA O₂ Supply-Line Shut-Off Valve VHXF",
+    "model": "VHXF",
+    "description": "Van khóa đường cấp oxy dạng mặt bích, thân monoblock và đóng/mở nhanh bằng nửa vòng.",
+    "status": "needs-review",
+    "specifications": {
+      "equipment_family": "oxygen-burning-lance-equipment",
+      "equipment_type": "supply-line-shut-off-valve",
+      "model": "VHXF",
+      "working_pressure_max_bar": 40,
+      "turns_to_open_close": 0.5,
+      "inside_diameter_options_mm": [15, 20, 25],
+      "connection_options": ["G 3/4", "G 1", "G 1 1/4"],
+      "flange_dn_options_mm": [20, 25],
+      "seal_material": "Viton",
+      "features": ["Van piston", "Tay quay đồng thau", "Điều khiển theo cấp"]
+    },
+    "applications": ["Khóa đường cấp oxy cho hệ thống ống thổi"],
+    "sources": [
+      {
+        "title": "BEDA — Shut-off valve at O₂ supply line with flange (VHXF)",
+        "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/shut-off-valve-at-o2-supply-line-with-flange-vhxf",
+        "accessedAt": "2026-11-19"
+      }
+    ],
+    "notes": ["Chọn đường kính trong, đầu nối và mặt bích theo cỡ ống thổi."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "beda-o2-shut-off-valve-vhxu",
+    "categoryId": "oxygen-burning-equipment",
+    "brandId": "beda",
+    "name": "BEDA O₂ Supply-Line Shut-Off Valve VHXU",
+    "model": "VHXU",
+    "description": "Van khóa đường cấp oxy dùng đầu nối ren, thân monoblock và đóng/mở nhanh bằng nửa vòng.",
+    "status": "needs-review",
+    "specifications": {
+      "equipment_family": "oxygen-burning-lance-equipment",
+      "equipment_type": "supply-line-shut-off-valve",
+      "model": "VHXU",
+      "working_pressure_max_bar": 40,
+      "turns_to_open_close": 0.5,
+      "inside_diameter_options_mm": [15, 20, 25],
+      "connection_options": ["G 3/4", "G 1", "G 1 1/4"],
+      "seal_material": "Viton",
+      "features": ["Van piston", "Tay quay đồng thau", "Điều khiển theo cấp"]
+    },
+    "applications": ["Khóa đường cấp oxy cho hệ thống ống thổi"],
+    "sources": [
+      {
+        "title": "BEDA — Shut-off valve at O₂ supply line (VHXU)",
+        "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/shut-off-valve-at-o2-supply-line-vhxu",
+        "accessedAt": "2026-11-19"
+      }
+    ],
+    "notes": ["Chọn đường kính trong và đầu nối theo cỡ ống thổi."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "beda-o2-shut-off-valve-vkxu",
+    "categoryId": "oxygen-burning-equipment",
+    "brandId": "beda",
+    "name": "BEDA O₂ Supply-Line Shut-Off Valve VKXU",
+    "model": "VKXU",
+    "description": "Van khóa đường cấp oxy có đai ốc nối, điều chỉnh tinh và đóng/mở bằng ba vòng theo dữ liệu trang hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "equipment_family": "oxygen-burning-lance-equipment",
+      "equipment_type": "supply-line-shut-off-valve",
+      "model": "VKXU",
+      "working_pressure_max_bar": 40,
+      "turns_to_open_close": 3,
+      "inside_diameter_options_mm": [15, 20, 25],
+      "connection_options": ["G 3/4", "G 1", "G 1 1/4"],
+      "seal_material": "Viton",
+      "features": ["Van piston", "Điều chỉnh tinh", "Tay quay đồng thau có vành bảo vệ"]
+    },
+    "applications": ["Khóa và điều chỉnh đường cấp oxy"],
+    "sources": [
+      {
+        "title": "BEDA — Shut-off valve at O₂ supply line with screwed cap (VKXU)",
+        "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/shut-off-valve-at-o2-supply-line-with-screwed-cap-vkxu",
+        "accessedAt": "2026-11-19"
+      }
+    ],
+    "notes": ["Số vòng đóng/mở được giữ theo trang sản phẩm BEDA hiện hành; cần xác nhận lại khi báo giá."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "beda-o2-shut-off-valve-vkxf",
+    "categoryId": "oxygen-burning-equipment",
+    "brandId": "beda",
+    "name": "BEDA O₂ Supply-Line Shut-Off Valve VKXF",
+    "model": "VKXF",
+    "description": "Van khóa đường cấp oxy dạng mặt bích, điều chỉnh tinh và đóng/mở bằng ba vòng theo dữ liệu trang hãng.",
+    "status": "needs-review",
+    "specifications": {
+      "equipment_family": "oxygen-burning-lance-equipment",
+      "equipment_type": "supply-line-shut-off-valve",
+      "model": "VKXF",
+      "working_pressure_max_bar": 40,
+      "turns_to_open_close": 3,
+      "inside_diameter_options_mm": [15, 20, 25],
+      "connection_options": ["G 3/4", "G 1", "G 1 1/4"],
+      "flange_dn_options_mm": [20, 25],
+      "seal_material": "Viton",
+      "features": ["Van piston", "Điều chỉnh tinh", "Tay quay đồng thau có vành bảo vệ"]
+    },
+    "applications": ["Khóa và điều chỉnh đường cấp oxy"],
+    "sources": [
+      {
+        "title": "BEDA — Shut-off valve at O₂ supply line with flange (VKXF)",
+        "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/shut-off-valve-at-o2-supply-line-with-flange-vkxf",
+        "accessedAt": "2026-11-19"
+      }
+    ],
+    "notes": ["Số vòng đóng/mở được giữ theo trang sản phẩm BEDA hiện hành; cần xác nhận lại khi báo giá."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "beda-o2-shut-off-valve-vku-de",
+    "categoryId": "oxygen-burning-equipment",
+    "brandId": "beda",
+    "name": "BEDA O₂ Supply-Line Shut-Off Valve VKU-DE",
+    "model": "VKU-DE",
+    "description": "Van khóa đường cấp oxy có chức năng xả áp và đầu nối dạng đai ốc.",
+    "status": "needs-review",
+    "specifications": {
+      "equipment_family": "oxygen-burning-lance-equipment",
+      "equipment_type": "supply-line-shut-off-valve",
+      "model": "VKU-DE",
+      "connection_type": "Screwed cap",
+      "pressure_discharge": true
+    },
+    "applications": ["Khóa và xả áp đường cấp oxy"],
+    "sources": [
+      {
+        "title": "BEDA — Shut-off valve at O₂ supply line with pressure discharge and screwed cap (VKU-DE)",
+        "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/shut-off-valve-at-o2-supply-line-with-pressure-discharge-with-screwed-cap-vku-de",
+        "accessedAt": "2026-11-19"
+      }
+    ],
+    "notes": ["Trang hãng không cung cấp đủ bảng thông số trong dữ liệu đã thu thập; giữ ở mức nhận diện model và cần đối chiếu trực tiếp BEDA."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "beda-o2-shut-off-valve-vkf-de",
+    "categoryId": "oxygen-burning-equipment",
+    "brandId": "beda",
+    "name": "BEDA O₂ Supply-Line Shut-Off Valve VKF-DE",
+    "model": "VKF-DE",
+    "description": "Van khóa đường cấp oxy có chức năng xả áp và đầu nối mặt bích.",
+    "status": "needs-review",
+    "specifications": {
+      "equipment_family": "oxygen-burning-lance-equipment",
+      "equipment_type": "supply-line-shut-off-valve",
+      "model": "VKF-DE",
+      "connection_type": "Flange",
+      "pressure_discharge": true
+    },
+    "applications": ["Khóa và xả áp đường cấp oxy"],
+    "sources": [
+      {
+        "title": "BEDA — Shut-off valve at O₂ supply line with pressure discharge and flange (VKF-DE)",
+        "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/shut-off-valve-at-o2-supply-line-with-pressure-discharge-with-flange-vkf-de",
+        "accessedAt": "2026-11-19"
+      }
+    ],
+    "notes": ["Trang hãng không cung cấp đủ bảng thông số trong dữ liệu đã thu thập; giữ ở mức nhận diện model và cần đối chiếu trực tiếp BEDA."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "beda-adapter",
+    "categoryId": "oxygen-burning-equipment",
+    "brandId": "beda",
+    "name": "BEDA Oxygen Lance Adapter",
+    "model": "Adapter",
+    "description": "Đầu chuyển cho hệ thống thiết bị ống thổi oxy BEDA.",
+    "status": "needs-review",
+    "specifications": {
+      "equipment_family": "oxygen-burning-lance-equipment",
+      "equipment_type": "adapter",
+      "model": "Adapter"
+    },
+    "applications": ["Kết nối các phần tử trong hệ thống ống thổi oxy"],
+    "sources": [
+      {
+        "title": "BEDA — Adapter",
+        "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/adapter-1",
+        "accessedAt": "2026-11-19"
+      }
+    ],
+    "notes": ["Nguồn hiện có chỉ xác nhận dòng sản phẩm; cần BEDA xác nhận kích thước và kiểu nối cho từng cấu hình."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "beda-packed-lances",
+    "categoryId": "oxygen-burning-equipment",
+    "brandId": "beda",
+    "name": "BEDA Packed Lances",
+    "model": "Packed lances",
+    "description": "Ống thổi thép nhồi thanh thép, dùng oxy để đốt và cắt vật liệu kim loại hoặc phi kim.",
+    "status": "needs-review",
+    "specifications": {
+      "equipment_family": "oxygen-burning-lance-equipment",
+      "equipment_type": "packed-lance",
+      "model": "Packed lances",
+      "lance_pipe_sizes_inch": ["1/4", "3/8", "1/2"],
+      "outside_diameter_options_mm": [13.5, 17, 21.5],
+      "lance_length_options_m": [3, 6],
+      "packed_length_options_m": [2.6, 3, 6],
+      "temperature_peak_description_c": ">2500",
+      "materials_cut": ["Iron", "Alloyed steel scrap", "Slag", "Refractory", "Concrete", "Natural stone"]
+    },
+    "applications": ["Cắt sắt và thép phế hợp kim", "Cắt xỉ và vật liệu chịu lửa", "Cắt bê tông và đá tự nhiên"],
+    "sources": [
+      {
+        "title": "BEDA — Packed lances",
+        "url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/packed-lances",
+        "accessedAt": "2026-11-19"
+      }
+    ],
+    "notes": ["Một số biến thể được nhồi 100% chiều dài, hai đầu có ren và một đầu có măng-sông; cần xác nhận biến thể đặt hàng."],
+    "updatedAt": "2026-11-19"
+  }
+]
 
