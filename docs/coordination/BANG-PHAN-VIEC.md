@@ -11,6 +11,7 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 | Việc | Ai làm | Trạng thái | File / thư mục sẽ sửa | Ghi chú |
 |---|---|---|---|---|
+| Sửa 2 lỗi nhỏ dữ liệu BEDA (ứng dụng SSD, cấu hình ống LM) | Claude | xong | `database/catalogs/steel/oxygen-burning-equipment/products.json` (2 bản ghi SSD, LM), `tools/tests/beda-oxygen-burning-data.test.js` | Chủ dự án yêu cầu sau khi Claude kiểm tra dữ liệu BEDA của Codex |
 | Bổ sung dữ liệu Evertz Hydrotechnik cho ngành thép | Codex | xong | `docs/superpowers/specs/2026-11-19-evertz-hydrotechnik-data-design.md`, `docs/superpowers/plans/2026-11-19-evertz-hydrotechnik-data.md`, `database/_system/brands.json`, `database/_incoming/steel-hydraulics-metallurgy/`, `database/catalogs/steel/steel-hydraulics-metallurgy/`, `tools/tests/evertz-hydrotechnik-data.test.js`, `tools/tests/database-foundation.test.js` | 27 bản ghi `needs-review`: 17 dòng/hệ thống chính hãng + 10 part number KIDUCO; chỉ database, chưa đưa lên app; commit dữ liệu `1525a05` |
 | Bổ sung dữ liệu thiết bị đốt oxy BEDA cho ngành thép | Codex | xong | `docs/superpowers/specs/2026-11-19-beda-oxygen-burning-data-design.md`, `docs/superpowers/plans/2026-11-19-beda-oxygen-burning-data.md`, `database/_system/brands.json`, `database/_incoming/oxygen-burning-equipment/`, `database/catalogs/steel/oxygen-burning-equipment/`, `tools/tests/beda-oxygen-burning-data.test.js`, `tools/tests/database-foundation.test.js` | 21 sản phẩm/dòng oxygen burning lance equipment có nguồn chính hãng BEDA; chỉ database, chưa đưa lên app; commit `3b27b0f` |
 | Xuất PDF theo mẫu văn bản KIDUCO (tài liệu kỹ thuật + bảng so sánh), mọi dòng | Claude | xong | `app/compare-pdf.js`, `app/assets/brand/` (mới), `tools/test-compare-pdf-ui.js`, `tools/build/build-standalone-html.js` (1 dòng `INLINE_IMAGE_FILES`), `Material-Finder.html` | Chủ dự án duyệt mẫu (12 vòng chỉnh); không sửa `app.js`/`index.template`/`styles.css` |
@@ -41,6 +42,11 @@ Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việ
 - Inventory nghiên cứu nằm tại `database/_incoming/steel-hydraulics-metallurgy/evertz-hydrotechnik-research.json`; dữ liệu hãng và dữ liệu part number KIDUCO được tách thành hai lớp. Các giá trị của 10 part number chưa được xem là datasheet hãng và phải xác nhận với Evertz trước khi chọn hàng.
 - Category metadata chuyển `pending` → `partial`; chưa sửa runtime, app hoặc `Material-Finder.html`. Không đưa các mảng mài/scarfing/khuôn/nam châm của Evertz Group, đài phun hoặc driving technology vào lô này.
 - Kiểm tra bàn giao: validator đạt **799 sản phẩm / 29 hãng**; `database-foundation` **10/10**; toàn bộ `tools/tests` **60/60**.
+
+### 2026-11-19 · Claude (kiểm tra + sửa nhỏ dữ liệu BEDA của Codex)
+- Kiểm tra dữ liệu BEDA (commit `3b27b0f`, `b500eb6`, `9180a94`): 21 bản ghi `needs-review`, nguồn beda.com; đối chiếu từng số liệu SSD, DMX, VKF-DE, LM với trang hãng — khớp; Adapter đúng là trang hãng không công bố thông số.
+- Sửa theo yêu cầu chủ dự án (chỉ 2 bản ghi, giữ nguyên định dạng file): **SSD** thêm ứng dụng hãng ghi rõ "Tapping of sliding gate EAF"; **LM** thay hai danh sách rời `inside_diameter_options_mm`/`connection_options` bằng `configurations` ghép cỡ ống ↔ ID ↔ đầu nối như bảng hãng (cùng kiểu LF), giữ `hose_length_options_m`.
+- Test `beda-oxygen-burning-data.test.js` thêm 2 kiểm tra. Validator 799 sản phẩm / 29 hãng; BEDA 6/6; `database-foundation` 10/10; `tools/tests` 60/60. Chưa có ảnh BEDA, chưa lên app.
 
 ### 2026-11-19 · Codex (dữ liệu thiết bị đốt oxy BEDA)
 - Thêm hãng `beda` (`BEDA Oxygentechnik`) và **21 bản ghi** `needs-review` vào category `oxygen-burning-equipment`: đầu giữ ống thổi, cuộn ống, thiết bị chống cháy ngược/xỉ hồi, ống nối dài an toàn, van tại ống thổi, ống mềm oxy, bộ điều áp, van khóa đường cấp, adapter và packed lances.

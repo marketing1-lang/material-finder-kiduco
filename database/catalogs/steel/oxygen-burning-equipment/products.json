@@ -221,7 +221,7 @@
       "large_bore_progressive_opening": false,
       "features": ["Tự đóng khi nhả cần", "Mở tăng dần ở phiên bản tiêu chuẩn", "Thân monoblock", "Dẫn hướng cần chống mở ngoài kiểm soát"]
     },
-    "applications": ["Điều khiển và đóng nhanh oxy tại ống thổi"],
+    "applications": ["Điều khiển và đóng nhanh oxy tại ống thổi", "Mở lỗ ra thép (tapping) ở lò điện hồ quang có cửa trượt (sliding gate EAF)"],
     "sources": [
       {
         "title": "BEDA — O₂ quick shut valve at the lance (SSD)",
@@ -346,8 +346,11 @@
       "working_pressure_max_bar": 30,
       "burst_pressure_bar": 150,
       "hose_length_options_m": [10, 13, 15, 20, 25, 30, 40],
-      "inside_diameter_options_mm": [9, 13, 19],
-      "connection_options": ["G 3/4", "G 1"],
+      "configurations": [
+        {"lance_pipe_range": "6 mm–1/4 in", "inside_diameter_mm": 9, "hose_length_options_m": [10, 13, 15, 20, 25, 30, 40], "connection": "G 3/4"},
+        {"lance_pipe_range": "3/8–1/2 in", "inside_diameter_mm": 13, "hose_length_options_m": [10, 13, 15, 20, 25, 30, 40], "connection": "G 3/4"},
+        {"lance_pipe_range": "1/2–3/4 in", "inside_diameter_mm": 19, "hose_length_options_m": [10, 13, 15, 20, 25, 30, 40], "connection": "G 1"}
+      ],
       "core_material": "NEOPRENE",
       "cover": "Metal braiding",
       "features": ["Lõi NEOPRENE khó cháy và tự dập lửa", "Độ mềm dẻo cao", "Đầu phía ống thổi bằng thép không gỉ có chống gập"]

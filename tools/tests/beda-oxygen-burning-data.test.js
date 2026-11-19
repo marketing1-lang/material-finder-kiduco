@@ -75,9 +75,17 @@ test('BEDA operating conditions remain attached to the exact variant that suppor
 
   assert.equal(byModel.SSD.specifications.progressive_opening, 'standard-variants-only');
   assert.equal(byModel.SSD.specifications.large_bore_progressive_opening, false);
+  // Trang hãng SSD ghi ứng dụng cụ thể: "Tapping of sliding gate EAF".
+  assert.match(byModel.SSD.applications.join(' '), /tapping.*sliding gate EAF/i);
 
   assert.match(byModel.LF.specifications.features.join(' '), /lõi NEOPRENE.*khó cháy.*tự dập lửa/i);
   assert.match(byModel.LM.specifications.features.join(' '), /lõi NEOPRENE.*khó cháy.*tự dập lửa/i);
+
+  // LM: đường kính trong luôn đi kèm cỡ ống và đầu nối tương ứng (bảng hãng), không tách thành danh sách rời.
+  assert.deepEqual(byModel.LM.specifications.configurations.map((row) => [row.lance_pipe_range, row.inside_diameter_mm, row.connection]), [
+    ['6 mm–1/4 in', 9, 'G 3/4'], ['3/8–1/2 in', 13, 'G 3/4'], ['1/2–3/4 in', 19, 'G 1']
+  ]);
+  assert.ok(!('inside_diameter_options_mm' in byModel.LM.specifications) && !('connection_options' in byModel.LM.specifications), 'LM: no unpaired option lists');
 
   const lfId25 = byModel.LF.specifications.configurations.find((row) => row.inside_diameter_mm === 25);
   assert.deepEqual(lfId25.hose_length_options_m, [10, 13, 15, 20]);
