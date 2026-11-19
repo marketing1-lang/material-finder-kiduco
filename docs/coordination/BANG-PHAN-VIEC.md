@@ -35,6 +35,10 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
 
+### 2026-11-19 · Claude (PDF: chặn đầu/chân trang mặc định của trình duyệt)
+- Lỗi chủ dự án báo: bảng so sánh in ra có dòng `file:///…/Material-Finder.html#results` ở cuối trang — do người dùng bật "Đầu trang và chân trang" trong hộp thoại in Chrome và các ô lề trang còn trống (bảng so sánh không có chân trang).
+- Sửa `pageRules` trong `app/compare-pdf.js`: mọi ô lề không dùng (`@top-left`, `@top-right`, `@bottom-center`, `@bottom-right`, `@bottom-left` khi không có chân trang) khai báo `content: ""`. Kiểm chứng: in bật header/footer → trang đối chứng có ngày + `file:///`, PDF KIDUCO không có. Test `test-compare-pdf-ui` thêm kiểm tra này; PASS 11 dòng. `tools/tests` 49/49, compare-uniform PASS. `Material-Finder.html` đã build lại (sắp lại thứ tự script do lỗi builder Codex).
+
 ### 2026-11-18 · Claude (xuất PDF theo mẫu văn bản KIDUCO)
 - `app/compare-pdf.js` viết lại: (1) hộp so sánh → nút "Xuất PDF" → **BẢNG SO SÁNH KỸ THUẬT** A4 ngang; (2) mọi hộp chi tiết (`dialog.detail-dialog` có `.profile-section-card`) → nút "Xuất PDF tài liệu kỹ thuật" trong `.detail-sidebar` → **TÀI LIỆU KỸ THUẬT** A4 dọc. API: `ComparePdf.exportDialog / exportDetail / print / buildDatasheet / buildComparison` (alias `window.KiducoPdf`).
 - Trình bày do chủ dự án duyệt: băng đầu/chân trang + watermark từ mẫu Word `VN_WORD_PORTRAIL`/`VN_WORD_LANDSCAPE` (ảnh trong `app/assets/brand/`, băng đầu trang đã cắt phần nền thừa); Times New Roman 13pt, nội dung đen/xám; không số trang; bảng so sánh không chân trang; bỏ thông tin nội bộ (phân khúc, tồn kho, trạng thái dữ liệu/xác minh); bảng hóa chất chỉ còn hóa chất phù hợp, sắp ABC; biểu đồ p–T lớn + chú thích vùng; tài liệu tham chiếu là tên có gắn link, mục này không bị ngắt trang.

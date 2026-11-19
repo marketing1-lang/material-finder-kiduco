@@ -205,11 +205,17 @@
     const set = brand && brand[orientation];
     const withFooter = Boolean(set && set.footer && L.footer);
     // Lề trái = lề phải để ảnh băng (canh từ mép vùng nội dung, lùi lại bằng text-indent âm) phủ đúng mép giấy.
+    // Mọi ô lề không dùng đều khai báo nội dung rỗng: Chrome sẽ không chèn đầu/chân trang mặc định của trình duyệt
+    // (ngày, tiêu đề, đường dẫn file:///…, số trang) kể cả khi người dùng bật "Đầu trang và chân trang" trong hộp thoại in.
+    const header = set ? `@top-center { content: url("${sized(set.header, L.header)}"); vertical-align: top; line-height: 0; font-size: 0; text-align: left; text-indent: -${L.side}mm; }` : '@top-center { content: ""; }';
+    const footer = withFooter ? `@bottom-left { content: url("${sized(set.footer, L.footer)}"); vertical-align: bottom; line-height: 0; font-size: 0; text-align: left; text-indent: ${-L.side + L.footerShift}mm; }` : '@bottom-left { content: ""; }';
     return `@page { size: ${L.size}; margin: ${L.top}mm ${L.side}mm ${withFooter ? L.footer[1] + 6 : 14}mm ${L.side}mm;
-      ${set ? `@top-center { content: url("${sized(set.header, L.header)}"); vertical-align: top; line-height: 0; font-size: 0; text-align: left; text-indent: -${L.side}mm; }` : ''}
-      ${withFooter ? `@bottom-left { content: url("${sized(set.footer, L.footer)}"); vertical-align: bottom; line-height: 0; font-size: 0; text-align: left; text-indent: ${-L.side + L.footerShift}mm; }` : ''} }
+      ${header}
+      ${footer}
+      @top-left { content: ""; } @top-right { content: ""; } @bottom-center { content: ""; } @bottom-right { content: ""; } }
     .kp-watermark { position: fixed; left: 50%; top: 50%; width: ${L.mark[0]}mm; height: ${L.mark[1]}mm; transform: translate(-50%, -50%); opacity: .18; z-index: -1; }`;
   }
+
 
 
   function band(doctype, docCode, date, brand) {

@@ -96,7 +96,8 @@ async function run() {
           docNumber: /^Số: KDC-/.test(body.querySelector('.kp-band .kp-doc')?.textContent.trim() || ''),
           portrait: /size:\\s*A4 portrait/.test(style), landscape: /size:\\s*A4 landscape/.test(style),
           headerImage: /@top-center\\s*\\{\\s*content:\\s*url\\("data:image\\/svg\\+xml/.test(style) && /data%3Aimage%2Fpng%3Bbase64|data:image\\/png;base64/.test(style),
-          footer: /@bottom-left/.test(style), pageNumber: /counter\\(page/.test(style),
+          footer: /@bottom-left\\s*\\{\\s*content:\\s*url\\(/.test(style), pageNumber: /counter\\(page/.test(style),
+          browserSlotsBlocked: ['top-left', 'top-right', 'bottom-center', 'bottom-right'].every(slot => new RegExp('@' + slot + '\\\\s*\\\\{\\\\s*content:\\\\s*""').test(style)) && /@top-center\\s*\\{\\s*content:/.test(style) && /@bottom-left\\s*\\{\\s*content:/.test(style),
           watermark: !!body.querySelector('img.kp-watermark'),
           font: /Times New Roman/.test(style),
           internal: INTERNAL.test(body.textContent),
@@ -163,6 +164,7 @@ async function run() {
     assert.equal(d.footer, true, `${line}: footer banner`);
     assert.equal(d.watermark, true, `${line}: watermark`);
     assert.equal(d.pageNumber, false, `${line}: no page number`);
+    assert.equal(d.browserSlotsBlocked, true, `${line}: browser header/footer (date, file:/// URL, page) cannot print`);
     assert.equal(d.font, true, `${line}: Times New Roman`);
     assert.equal(d.internal, false, `${line}: no internal-only info`);
     assert.equal(d.controls, 0, `${line}: no controls in the printout`);
@@ -180,6 +182,7 @@ async function run() {
     assert.equal(c.headerImage, true, `${line}: comparison header banner`);
     assert.equal(c.footer, false, `${line}: comparison has no footer`);
     assert.equal(c.pageNumber, false, `${line}: comparison has no page number`);
+    assert.equal(c.browserSlotsBlocked, true, `${line}: comparison: browser header/footer (file:/// URL) cannot print`);
     assert.equal(c.internal, false, `${line}: comparison has no internal-only info`);
     assert.equal(c.controls, 0, `${line}: no controls in the comparison printout`);
     assert.equal(c.cmpHead.length, x.heads.length, `${line}: every compared product is a column`);
