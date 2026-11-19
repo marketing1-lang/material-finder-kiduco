@@ -42,6 +42,9 @@ Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việ
 - Category metadata chuyển `pending` → `partial`; chưa sửa runtime, app hoặc `Material-Finder.html`. Các nhóm phun oxy, phun bột carbon, bảo vệ đầu đốt EAF, khuấy argon và robot giữ ống thổi chưa thuộc lô này.
 - Review độc lập đã đối chiếu đủ 21 trang hãng; bổ sung điều kiện theo từng biến thể cho SSD, RL, LF, DMX và bảng kỹ thuật đầy đủ của VKU-DE/VKF-DE. Kiểm tra bàn giao: validator đạt 772 sản phẩm / 28 hãng; `database-foundation` 10/10; test BEDA 6/6; toàn bộ `tools/tests` 55/55.
 
+### 2026-11-19 · Claude (PDF bảng so sánh: bỏ chữ "Tiêu chí kỹ thuật")
+- Ô đầu dòng tiêu đề cột (cả dòng có ảnh ở trang 1 và dòng lặp lại từ trang 2) để trống theo chủ dự án. `test-compare-pdf-ui` PASS 11 dòng; `Material-Finder.html` đã build lại.
+
 ### 2026-11-19 · Claude (PDF bảng so sánh: ảnh sản phẩm trên tên ở dòng tiêu đề, chỉ trang 1)
 - Theo chủ dự án: bỏ hàng thẻ sản phẩm và chữ A/B/C/D; ảnh đặt ngay trên tên trong dòng tiêu đề cột ở trang 1; từ trang 2 dòng tiêu đề chỉ có hãng + tên.
 - Cách làm: bảng `.kp-cmp` **không dùng `<thead>`** (Chrome lặp nguyên thead mọi trang); dòng tiêu đề có ảnh là hàng đầu `tr.kp-headrow.kp-head-first`. `paginateScript` đo chiều cao dòng tiêu đề không ảnh, mô phỏng chia trang (chừa 3 px để luôn ngắt sớm hơn Chrome) và tại mỗi chỗ sang trang trong bảng chèn bản sao dòng tiêu đề không ảnh (`tr.kp-head-repeat`, `break-before: page`).

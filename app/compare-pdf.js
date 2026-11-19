@@ -439,7 +439,7 @@ ${data.sections.map((s) => `<section class="kp-section"><div class="kp-section-h
     const docCode = `KDC-CMP-${slug(line || data.heading).toUpperCase().slice(0, 24)}-${stamp(date)}`;
     const n = data.products.length;
     const norm = (v) => v.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
-    const head = `<tr class="kp-headrow kp-head-first"><th>Tiêu chí kỹ thuật</th>${data.products.map((p) => `<th>${p.image ? `<div class="kp-head-img"><img src="${esc(p.image)}" alt="${esc(p.name)}"></div>` : ''}<small>${esc(p.brand)}</small>${esc(p.name)}${p.sub ? `<span class="kp-sub">${esc(p.sub)}</span>` : ''}</th>`).join('')}</tr>`;
+    const head = `<tr class="kp-headrow kp-head-first"><th></th>${data.products.map((p) => `<th>${p.image ? `<div class="kp-head-img"><img src="${esc(p.image)}" alt="${esc(p.name)}"></div>` : ''}<small>${esc(p.brand)}</small>${esc(p.name)}${p.sub ? `<span class="kp-sub">${esc(p.sub)}</span>` : ''}</th>`).join('')}</tr>`;
     const body = data.groups.map((g, gi) => `<tr class="kp-group"><td colspan="${n + 1}">${gi + 1}. ${esc(g.title)}</td></tr>` +
       g.rows.map((r) => {
         const filled = r.values.map(norm).filter((v) => v && v !== '—');
