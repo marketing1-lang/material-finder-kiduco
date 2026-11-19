@@ -13,6 +13,30 @@
   "kiducoRepresentativeUrl": "https://www.kiduco.com.vn/kien-dung-kiduco-dai-dien-thuong-hieu-evertz-hydrotechnik",
   "kiducoStockUrl": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/",
   "decision": "Promote 17 named technologies and systems from Evertz Hydrotechnik official sources plus 10 exact part numbers published by KIDUCO. Keep all records needs-review; KIDUCO part-number values require an Evertz datasheet or manufacturer confirmation before selection.",
+  "sourceConflicts": [
+    {
+      "model": "Coolectro®PRO",
+      "currentProductPage": {
+        "pitch_min_exclusive_mm": 25,
+        "switching_frequency_max_hz": 10
+      },
+      "brochurePrintedPage37": {
+        "pitch_min_exclusive_mm": 50,
+        "switching_frequency_max_hz": 5
+      }
+    },
+    {
+      "model": "Phragmspray®",
+      "currentProductPage": {
+        "switching_frequency_max_hz": 3,
+        "qualifier": "Directly controlled systems"
+      },
+      "brochurePrintedPage37": {
+        "switching_frequency_max_hz": 2,
+        "qualifier": "Directly controlled systems"
+      }
+    }
+  ],
   "excluded": [
     "Evertz Group grinding, scarfing, mould and lifting products",
     "Evertz Hydrotechnik show-fountain technology",
@@ -108,7 +132,7 @@
   "kiducoPartNumbers": [
     {
       "model": "HE003255",
-      "name": "Piston for hydraulic valve DN16 2:1",
+      "name": "Piston for hydraulic valve DN16 2:1, oil-hydraulic transmission",
       "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/"
     },
     {
@@ -118,32 +142,32 @@
     },
     {
       "model": "HE011628",
-      "name": "Nozzle head 37° DN16 2:1 G1/2",
+      "name": "Nozzle head, inclination 37°, DN16 2:1 G1/2",
       "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/"
     },
     {
       "model": "HE011629",
-      "name": "Nozzle head 41° DN16 2:1 G1/2",
+      "name": "Nozzle head, inclination 41°, DN16 2:1 G1/2",
       "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/"
     },
     {
       "model": "HE011654",
-      "name": "Nozzle head 24° DN16 2:1 G1/2",
+      "name": "Nozzle head, inclination 24°, DN16 2:1 G1/2",
       "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/"
     },
     {
       "model": "HE011655",
-      "name": "Nozzle head 37° DN16 2:1 G1/2",
+      "name": "Nozzle head, inclination 37°, DN16 2:1 G1/2",
       "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/"
     },
     {
       "model": "HE011656",
-      "name": "Nozzle head 41° DN16 2:1 G1/2",
+      "name": "Nozzle head, inclination 41°, DN16 2:1 G1/2",
       "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/"
     },
     {
       "model": "HE011657",
-      "name": "Nozzle head 27° DN16 2:1 G1/2",
+      "name": "Nozzle head, inclination 27°, DN16 2:1 G1/2",
       "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/"
     },
     {
@@ -153,7 +177,7 @@
     },
     {
       "model": "SD008840",
-      "name": "Flat spray nozzle 30°, 79 L/min at 5 bar",
+      "name": "Flat spray nozzle 30°, 79 L/min at 5 bar, rolling-line cooling",
       "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/"
     }
   ]

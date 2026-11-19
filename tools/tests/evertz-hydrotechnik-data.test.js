@@ -95,12 +95,20 @@ test('official Evertz product-family records use manufacturer sources and retain
   assert.deepEqual(byModel['ESD Evertz Selective Descaling'].specifications.control_modes, ['Multizonal on/off', 'Stepless']);
 
   assert.deepEqual(byModel['Coolectro®PRO'].specifications.nominal_sizes, ['DN12', 'DN16']);
-  assert.equal(byModel['Coolectro®PRO'].specifications.switching_frequency_max_hz, 10);
   assert.equal(byModel['Coolectro®PRO'].specifications.pilot_power_w, 8);
+  assert.deepEqual(byModel['Coolectro®PRO'].specifications.published_limits, [
+    { source: 'Current product page', pitch_min_exclusive_mm: 25, switching_frequency_max_hz: 10 },
+    { source: '2020 product brochure, printed page 37', pitch_min_exclusive_mm: 50, switching_frequency_max_hz: 5 }
+  ]);
+  assert.ok(byModel['Coolectro®PRO'].sources.some((source) => source.page === 37));
 
   assert.deepEqual(byModel['Phragmspray®'].specifications.nominal_sizes, ['DN16']);
   assert.equal(byModel['Phragmspray®'].specifications.control_medium, 'Compressed air');
-  assert.equal(byModel['Phragmspray®'].specifications.switching_frequency_max_hz, 3);
+  assert.deepEqual(byModel['Phragmspray®'].specifications.published_switching_limits, [
+    { source: 'Current product page', max_hz: 3, qualifier: 'Directly controlled systems' },
+    { source: '2020 product brochure, printed page 37', max_hz: 2, qualifier: 'Directly controlled systems' }
+  ]);
+  assert.ok(byModel['Phragmspray®'].sources.some((source) => source.page === 37));
 
   assert.deepEqual(byModel['Pistonspray®PRO'].specifications.nominal_sizes, ['DN8', 'DN12', 'DN16', 'DN20']);
   assert.equal(byModel['Pistonspray®PRO'].specifications.valve_ratio, '2:1');
@@ -125,15 +133,23 @@ test('KIDUCO part-number records retain exact identifiers and distributor-source
     HE011657: 27
   };
   for (const [model, angle] of Object.entries(expectedAngles)) {
-    assert.equal(byModel[model].specifications.spray_angle_deg, angle, model);
+    assert.equal(byModel[model].specifications.inclination_angle_deg, angle, model);
+    assert.equal(byModel[model].specifications.spray_angle_deg, undefined, model);
     assert.equal(byModel[model].specifications.nominal_size, 'DN16', model);
     assert.equal(byModel[model].specifications.valve_ratio, '2:1', model);
     assert.equal(byModel[model].specifications.connection, 'G1/2', model);
+    assert.equal(byModel[model].specifications.equipment_family, 'rolling-line-cooling', model);
+    assert.deepEqual(byModel[model].applications, ['Làm mát dây chuyền cán bằng dầu cán'], model);
   }
+
+  assert.equal(byModel.HE003255.specifications.equipment_family, 'hydraulic-transmission');
+  assert.deepEqual(byModel.HE003255.applications, ['Truyền động thủy lực dầu']);
 
   assert.equal(byModel.SD008840.specifications.spray_angle_deg, 30);
   assert.equal(byModel.SD008840.specifications.flow_rate_l_min, 79);
   assert.equal(byModel.SD008840.specifications.reference_pressure_bar, 5);
+  assert.equal(byModel.SD008840.specifications.equipment_family, 'rolling-line-cooling');
+  assert.deepEqual(byModel.SD008840.applications, ['Làm mát dây chuyền cán bằng dầu cán']);
 });
 
 test('incoming Evertz inventory preserves both source layers', () => {
@@ -144,5 +160,17 @@ test('incoming Evertz inventory preserves both source layers', () => {
   assert.equal(research.kiducoPartNumbers.length, 10);
   assert.deepEqual(research.officialProducts.map((product) => product.model).sort(), officialModels.toSorted());
   assert.deepEqual(research.kiducoPartNumbers.map((product) => product.model).sort(), partNumbers.toSorted());
+  assert.deepEqual(research.sourceConflicts, [
+    {
+      model: 'Coolectro®PRO',
+      currentProductPage: { pitch_min_exclusive_mm: 25, switching_frequency_max_hz: 10 },
+      brochurePrintedPage37: { pitch_min_exclusive_mm: 50, switching_frequency_max_hz: 5 }
+    },
+    {
+      model: 'Phragmspray®',
+      currentProductPage: { switching_frequency_max_hz: 3, qualifier: 'Directly controlled systems' },
+      brochurePrintedPage37: { switching_frequency_max_hz: 2, qualifier: 'Directly controlled systems' }
+    }
+  ]);
 });
 

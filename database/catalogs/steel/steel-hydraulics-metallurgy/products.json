@@ -329,8 +329,18 @@
       "spray_medium_condition": "Contaminated media",
       "control_medium": "Electrical only",
       "nominal_sizes": ["DN12", "DN16"],
-      "pitch_min_exclusive_mm": 25,
-      "switching_frequency_max_hz": 10,
+      "published_limits": [
+        {
+          "source": "Current product page",
+          "pitch_min_exclusive_mm": 25,
+          "switching_frequency_max_hz": 10
+        },
+        {
+          "source": "2020 product brochure, printed page 37",
+          "pitch_min_exclusive_mm": 50,
+          "switching_frequency_max_hz": 5
+        }
+      ],
       "pilot_power_w": 8,
       "pwm_suitable": true
     },
@@ -340,9 +350,19 @@
         "title": "Evertz Hydrotechnik — Roll cooling valve systems: Coolectro®PRO",
         "url": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/systems/",
         "accessedAt": "2026-11-19"
+      },
+      {
+        "title": "Evertz Hydrotechnik — Metallurgical industry product brochure",
+        "url": "https://www.evertz-hydro.com/fileadmin/evertz/PDFs/2020_EVERTZ_Produktbroschuere-HUETTENINDUSTRIE_WEB_2.0-en.pdf",
+        "page": 37,
+        "accessedAt": "2026-11-19",
+        "notes": "Printed page 37; pitch and switching-frequency limits differ from the current product page."
       }
     ],
-    "notes": ["Công suất pilot 8 W trên trang hãng áp dụng cho pilot PRO có chức năng hạ công suất tích hợp."],
+    "notes": [
+      "Công suất pilot 8 W trên trang hãng áp dụng cho pilot PRO có chức năng hạ công suất tích hợp.",
+      "Nguồn hãng hiện hành và brochure 2020 công bố giới hạn pitch/tần số khác nhau; phải xác nhận cấu hình áp dụng với Evertz trước khi chọn hàng."
+    ],
     "updatedAt": "2026-11-19"
   },
   {
@@ -364,7 +384,18 @@
       "activation": ["Directly controlled", "Remotely controlled"],
       "nominal_sizes": ["DN16"],
       "pitch_min_exclusive_mm": 50,
-      "switching_frequency_max_hz": 3,
+      "published_switching_limits": [
+        {
+          "source": "Current product page",
+          "max_hz": 3,
+          "qualifier": "Directly controlled systems"
+        },
+        {
+          "source": "2020 product brochure, printed page 37",
+          "max_hz": 2,
+          "qualifier": "Directly controlled systems"
+        }
+      ],
       "pilot_power_w": 2,
       "diaphragm_material": "Multistage stainless steel"
     },
@@ -374,9 +405,16 @@
         "title": "Evertz Hydrotechnik — Roll cooling valve systems: Phragmspray®",
         "url": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/systems/",
         "accessedAt": "2026-11-19"
+      },
+      {
+        "title": "Evertz Hydrotechnik — Metallurgical industry product brochure",
+        "url": "https://www.evertz-hydro.com/fileadmin/evertz/PDFs/2020_EVERTZ_Produktbroschuere-HUETTENINDUSTRIE_WEB_2.0-en.pdf",
+        "page": 37,
+        "accessedAt": "2026-11-19",
+        "notes": "Printed page 37; direct-control switching limit differs from the current product page."
       }
     ],
-    "notes": ["Tần số chuyển mạch tối đa 3 Hz được hãng chú thích cho cấu hình điều khiển trực tiếp."],
+    "notes": ["Trang hãng hiện hành nêu 3 Hz còn brochure 2020 nêu 2 Hz cho cấu hình điều khiển trực tiếp; phải xác nhận phiên bản áp dụng với Evertz."],
     "updatedAt": "2026-11-19"
   },
   {
@@ -515,28 +553,22 @@
     "brandId": "evertz-hydrotechnik",
     "name": "Evertz Hydraulic Valve Piston HE003255",
     "model": "HE003255",
-    "description": "Piston cho van thủy lực DN16 tỷ lệ 2:1, được KIDUCO công bố trong danh sách sản phẩm tồn kho.",
+    "description": "Piston cho van thủy lực DN16 tỷ lệ 2:1 dùng trong truyền động thủy lực dầu, được KIDUCO công bố trong danh sách sản phẩm tồn kho.",
     "status": "needs-review",
     "specifications": {
       "record_level": "part-number",
-      "equipment_family": "roll-cooling",
+      "equipment_family": "hydraulic-transmission",
       "equipment_type": "hydraulic-valve-piston",
       "compatible_valve": "DN16 2:1",
       "data_authority": "KIDUCO stock listing"
     },
-    "applications": ["Phụ tùng van thủy lực trong hệ thống làm mát trục cán"],
+    "applications": ["Truyền động thủy lực dầu"],
     "sources": [
       {
         "title": "KIDUCO — Sản phẩm tồn kho: Evertz HE003255",
         "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/",
         "accessedAt": "2026-11-19",
         "notes": "Nguồn cho part number và mô tả DN16 2:1."
-      },
-      {
-        "title": "Evertz Hydrotechnik — Roll cooling valve systems",
-        "url": "https://www.evertz-hydro.com/en/products-applications/roll-cooling/systems/",
-        "accessedAt": "2026-11-19",
-        "notes": "Nguồn hãng xác nhận bối cảnh van piston 2:1; không xác nhận riêng part number HE003255."
       }
     ],
     "notes": ["Thông số part number này lấy từ danh sách tồn kho KIDUCO; cần đối chiếu datasheet hoặc xác nhận của Evertz Hydrotechnik trước khi chọn hàng."],
@@ -575,26 +607,26 @@
     "brandId": "evertz-hydrotechnik",
     "name": "Evertz Nozzle Head HE011628",
     "model": "HE011628",
-    "description": "Đầu béc góc 37° cho van DN16 tỷ lệ 2:1, đầu nối G1/2, được KIDUCO liệt kê cho làm mát trục bằng dầu cán.",
+    "description": "Đầu béc có góc nghiêng 37° cho van DN16 tỷ lệ 2:1, đầu nối G1/2, được KIDUCO liệt kê cho làm mát dây chuyền cán bằng dầu.",
     "status": "needs-review",
     "specifications": {
       "record_level": "part-number",
-      "equipment_family": "roll-cooling",
+      "equipment_family": "rolling-line-cooling",
       "equipment_type": "nozzle-head",
-      "spray_angle_deg": 37,
+      "inclination_angle_deg": 37,
       "nominal_size": "DN16",
       "valve_ratio": "2:1",
       "connection": "G1/2",
       "spray_medium": "Rolling oil",
       "data_authority": "KIDUCO stock listing"
     },
-    "applications": ["Làm mát trục cán bằng dầu cán"],
+    "applications": ["Làm mát dây chuyền cán bằng dầu cán"],
     "sources": [
       {
         "title": "KIDUCO — Sản phẩm tồn kho: Evertz HE011628",
         "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/",
         "accessedAt": "2026-11-19",
-        "notes": "Nguồn cho part number, góc 37°, DN16, tỷ lệ 2:1, G1/2 và ứng dụng."
+        "notes": "Nguồn cho part number, góc nghiêng 37°, DN16, tỷ lệ 2:1, G1/2 và ứng dụng."
       },
       {
         "title": "Evertz Hydrotechnik — Roll cooling systems",
@@ -613,26 +645,26 @@
     "brandId": "evertz-hydrotechnik",
     "name": "Evertz Nozzle Head HE011629",
     "model": "HE011629",
-    "description": "Đầu béc góc 41° cho van DN16 tỷ lệ 2:1, đầu nối G1/2, được KIDUCO liệt kê cho làm mát trục bằng dầu cán.",
+    "description": "Đầu béc có góc nghiêng 41° cho van DN16 tỷ lệ 2:1, đầu nối G1/2, được KIDUCO liệt kê cho làm mát dây chuyền cán bằng dầu.",
     "status": "needs-review",
     "specifications": {
       "record_level": "part-number",
-      "equipment_family": "roll-cooling",
+      "equipment_family": "rolling-line-cooling",
       "equipment_type": "nozzle-head",
-      "spray_angle_deg": 41,
+      "inclination_angle_deg": 41,
       "nominal_size": "DN16",
       "valve_ratio": "2:1",
       "connection": "G1/2",
       "spray_medium": "Rolling oil",
       "data_authority": "KIDUCO stock listing"
     },
-    "applications": ["Làm mát trục cán bằng dầu cán"],
+    "applications": ["Làm mát dây chuyền cán bằng dầu cán"],
     "sources": [
       {
         "title": "KIDUCO — Sản phẩm tồn kho: Evertz HE011629",
         "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/",
         "accessedAt": "2026-11-19",
-        "notes": "Nguồn cho part number, góc 41°, DN16, tỷ lệ 2:1, G1/2 và ứng dụng."
+        "notes": "Nguồn cho part number, góc nghiêng 41°, DN16, tỷ lệ 2:1, G1/2 và ứng dụng."
       },
       {
         "title": "Evertz Hydrotechnik — Roll cooling systems",
@@ -651,26 +683,26 @@
     "brandId": "evertz-hydrotechnik",
     "name": "Evertz Nozzle Head HE011654",
     "model": "HE011654",
-    "description": "Đầu béc góc 24° cho van DN16 tỷ lệ 2:1, đầu nối G1/2, được KIDUCO liệt kê cho làm mát trục bằng dầu cán.",
+    "description": "Đầu béc có góc nghiêng 24° cho van DN16 tỷ lệ 2:1, đầu nối G1/2, được KIDUCO liệt kê cho làm mát dây chuyền cán bằng dầu.",
     "status": "needs-review",
     "specifications": {
       "record_level": "part-number",
-      "equipment_family": "roll-cooling",
+      "equipment_family": "rolling-line-cooling",
       "equipment_type": "nozzle-head",
-      "spray_angle_deg": 24,
+      "inclination_angle_deg": 24,
       "nominal_size": "DN16",
       "valve_ratio": "2:1",
       "connection": "G1/2",
       "spray_medium": "Rolling oil",
       "data_authority": "KIDUCO stock listing"
     },
-    "applications": ["Làm mát trục cán bằng dầu cán"],
+    "applications": ["Làm mát dây chuyền cán bằng dầu cán"],
     "sources": [
       {
         "title": "KIDUCO — Sản phẩm tồn kho: Evertz HE011654",
         "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/",
         "accessedAt": "2026-11-19",
-        "notes": "Nguồn cho part number, góc 24°, DN16, tỷ lệ 2:1, G1/2 và ứng dụng."
+        "notes": "Nguồn cho part number, góc nghiêng 24°, DN16, tỷ lệ 2:1, G1/2 và ứng dụng."
       },
       {
         "title": "Evertz Hydrotechnik — Roll cooling systems",
@@ -689,26 +721,26 @@
     "brandId": "evertz-hydrotechnik",
     "name": "Evertz Nozzle Head HE011655",
     "model": "HE011655",
-    "description": "Đầu béc góc 37° cho van DN16 tỷ lệ 2:1, đầu nối G1/2, được KIDUCO liệt kê cho làm mát trục bằng dầu cán.",
+    "description": "Đầu béc có góc nghiêng 37° cho van DN16 tỷ lệ 2:1, đầu nối G1/2, được KIDUCO liệt kê cho làm mát dây chuyền cán bằng dầu.",
     "status": "needs-review",
     "specifications": {
       "record_level": "part-number",
-      "equipment_family": "roll-cooling",
+      "equipment_family": "rolling-line-cooling",
       "equipment_type": "nozzle-head",
-      "spray_angle_deg": 37,
+      "inclination_angle_deg": 37,
       "nominal_size": "DN16",
       "valve_ratio": "2:1",
       "connection": "G1/2",
       "spray_medium": "Rolling oil",
       "data_authority": "KIDUCO stock listing"
     },
-    "applications": ["Làm mát trục cán bằng dầu cán"],
+    "applications": ["Làm mát dây chuyền cán bằng dầu cán"],
     "sources": [
       {
         "title": "KIDUCO — Sản phẩm tồn kho: Evertz HE011655",
         "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/",
         "accessedAt": "2026-11-19",
-        "notes": "Nguồn cho part number, góc 37°, DN16, tỷ lệ 2:1, G1/2 và ứng dụng."
+        "notes": "Nguồn cho part number, góc nghiêng 37°, DN16, tỷ lệ 2:1, G1/2 và ứng dụng."
       },
       {
         "title": "Evertz Hydrotechnik — Roll cooling systems",
@@ -727,26 +759,26 @@
     "brandId": "evertz-hydrotechnik",
     "name": "Evertz Nozzle Head HE011656",
     "model": "HE011656",
-    "description": "Đầu béc góc 41° cho van DN16 tỷ lệ 2:1, đầu nối G1/2, được KIDUCO liệt kê cho làm mát trục bằng dầu cán.",
+    "description": "Đầu béc có góc nghiêng 41° cho van DN16 tỷ lệ 2:1, đầu nối G1/2, được KIDUCO liệt kê cho làm mát dây chuyền cán bằng dầu.",
     "status": "needs-review",
     "specifications": {
       "record_level": "part-number",
-      "equipment_family": "roll-cooling",
+      "equipment_family": "rolling-line-cooling",
       "equipment_type": "nozzle-head",
-      "spray_angle_deg": 41,
+      "inclination_angle_deg": 41,
       "nominal_size": "DN16",
       "valve_ratio": "2:1",
       "connection": "G1/2",
       "spray_medium": "Rolling oil",
       "data_authority": "KIDUCO stock listing"
     },
-    "applications": ["Làm mát trục cán bằng dầu cán"],
+    "applications": ["Làm mát dây chuyền cán bằng dầu cán"],
     "sources": [
       {
         "title": "KIDUCO — Sản phẩm tồn kho: Evertz HE011656",
         "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/",
         "accessedAt": "2026-11-19",
-        "notes": "Nguồn cho part number, góc 41°, DN16, tỷ lệ 2:1, G1/2 và ứng dụng."
+        "notes": "Nguồn cho part number, góc nghiêng 41°, DN16, tỷ lệ 2:1, G1/2 và ứng dụng."
       },
       {
         "title": "Evertz Hydrotechnik — Roll cooling systems",
@@ -765,26 +797,26 @@
     "brandId": "evertz-hydrotechnik",
     "name": "Evertz Nozzle Head HE011657",
     "model": "HE011657",
-    "description": "Đầu béc góc 27° cho van DN16 tỷ lệ 2:1, đầu nối G1/2, được KIDUCO liệt kê cho làm mát trục bằng dầu cán.",
+    "description": "Đầu béc có góc nghiêng 27° cho van DN16 tỷ lệ 2:1, đầu nối G1/2, được KIDUCO liệt kê cho làm mát dây chuyền cán bằng dầu.",
     "status": "needs-review",
     "specifications": {
       "record_level": "part-number",
-      "equipment_family": "roll-cooling",
+      "equipment_family": "rolling-line-cooling",
       "equipment_type": "nozzle-head",
-      "spray_angle_deg": 27,
+      "inclination_angle_deg": 27,
       "nominal_size": "DN16",
       "valve_ratio": "2:1",
       "connection": "G1/2",
       "spray_medium": "Rolling oil",
       "data_authority": "KIDUCO stock listing"
     },
-    "applications": ["Làm mát trục cán bằng dầu cán"],
+    "applications": ["Làm mát dây chuyền cán bằng dầu cán"],
     "sources": [
       {
         "title": "KIDUCO — Sản phẩm tồn kho: Evertz HE011657",
         "url": "https://kiduco.vn/san-pham/san-pham-ton-kho-tai-kien-dung/",
         "accessedAt": "2026-11-19",
-        "notes": "Nguồn cho part number, góc 27°, DN16, tỷ lệ 2:1, G1/2 và ứng dụng."
+        "notes": "Nguồn cho part number, góc nghiêng 27°, DN16, tỷ lệ 2:1, G1/2 và ứng dụng."
       },
       {
         "title": "Evertz Hydrotechnik — Roll cooling systems",
@@ -838,11 +870,11 @@
     "brandId": "evertz-hydrotechnik",
     "name": "Evertz Flat Spray Nozzle SD008840",
     "model": "SD008840",
-    "description": "Béc phun dẹt góc 30°, lưu lượng 79 L/min tại 5 bar, được KIDUCO liệt kê cho làm mát trục bằng dầu cán.",
+    "description": "Béc phun dẹt góc 30°, lưu lượng 79 L/min tại 5 bar, được KIDUCO liệt kê cho làm mát dây chuyền cán bằng dầu.",
     "status": "needs-review",
     "specifications": {
       "record_level": "part-number",
-      "equipment_family": "roll-cooling",
+      "equipment_family": "rolling-line-cooling",
       "equipment_type": "flat-spray-nozzle",
       "spray_angle_deg": 30,
       "flow_rate_l_min": 79,
@@ -850,7 +882,7 @@
       "spray_medium": "Rolling oil",
       "data_authority": "KIDUCO stock listing"
     },
-    "applications": ["Làm mát trục cán bằng dầu cán"],
+    "applications": ["Làm mát dây chuyền cán bằng dầu cán"],
     "sources": [
       {
         "title": "KIDUCO — Sản phẩm tồn kho: Evertz SD008840",
