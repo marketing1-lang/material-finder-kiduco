@@ -1,2 +1,212 @@
-[]
+[
+  {
+    "schemaVersion": 1,
+    "id": "vuhz-electromagnetic-mold-level-measuring-system",
+    "categoryId": "steel-equipment",
+    "brandId": "vuhz",
+    "name": "VUHŽ Electromagnetic Mold Level Measuring System",
+    "model": "MLM System",
+    "description": "Hệ thống đo mức thép lỏng bằng nguyên lý điện từ cho khuôn máy đúc liên tục slab, thin slab, bloom và beam blank.",
+    "status": "needs-review",
+    "specifications": {
+      "measurement_principle": "electromagnetic",
+      "evaluation_units": ["SH-D", "3SH-D"],
+      "response_time_s": { "min": 0.1, "max": 2.5 },
+      "signal_standard_deviation_mm": "< ±0.5",
+      "analog_output_ma": "4–20",
+      "communication": ["Profibus DP", "EtherNet/IP"],
+      "evaluation_unit_protection": "IP65"
+    },
+    "applications": ["Máy đúc liên tục slab", "Máy đúc liên tục thin slab", "Máy đúc bloom", "Máy đúc beam blank"],
+    "sources": [
+      { "title": "VUHŽ Mold Level Measuring System", "url": "https://vuhz.cz/images/prospekty/mold_level.pdf", "page": 11, "revision": "11/2023", "accessedAt": "2026-11-19" }
+    ],
+    "notes": ["Chỉ nhập các thông số ánh xạ rõ trong brochure; không tái dựng các dòng bảng có thứ tự trích xuất mơ hồ."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "vuhz-stopper-rod-drive",
+    "categoryId": "steel-equipment",
+    "brandId": "vuhz",
+    "name": "VUHŽ Stopper Rod Drive",
+    "model": "Stopper Rod Drive",
+    "description": "Cơ cấu truyền động vận hành stopper mechanism trên máy đúc liên tục.",
+    "status": "needs-review",
+    "specifications": { "product_level": "engineered-system" },
+    "applications": ["Máy đúc liên tục"],
+    "sources": [
+      { "title": "VUHŽ Stopper Rod Drive", "url": "https://vuhz.cz/images/prospekty/stopper.pdf", "accessedAt": "2026-11-19" },
+      { "title": "VUHŽ Equipment for Continuous Casting and Metallurgy", "url": "https://vuhz.cz/images/prospekty/equipment.pdf", "page": 2, "revision": "11/2023", "accessedAt": "2026-11-19" }
+    ],
+    "notes": ["Cấu hình được thiết kế theo máy đúc; nguồn công khai không nêu model hoặc dải tải chuẩn."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "vuhz-wire-and-cored-wire-feeders",
+    "categoryId": "steel-equipment",
+    "brandId": "vuhz",
+    "name": "VUHŽ Wire and Cored Wire Feeders",
+    "model": "Wire Feeders",
+    "description": "Bộ cấp dây cho khử oxy chính xác bằng dây nhôm và cấp các loại cored wire vào thép hoặc gang.",
+    "status": "needs-review",
+    "specifications": {
+      "wire_diameter_mm": { "min": 8, "max": 16 },
+      "strands_current_web": { "min": 1, "max": 2 },
+      "strands_brochure_2023": { "min": 1, "max": 6 },
+      "control_options": ["remote PLC", "computer"]
+    },
+    "applications": ["Khử oxy bằng dây nhôm", "Bổ sung chất khử oxy", "Bổ sung chất biến tính", "Bổ sung nguyên tố hợp kim"],
+    "sources": [
+      { "title": "VUHŽ Wire Feeders", "url": "https://www.vuhz.cz/en/single-purpose-machines/sortiment/foundries/wire-feeders", "accessedAt": "2026-11-19", "notes": "Trang web hiện tại nêu một hoặc hai strand." },
+      { "title": "VUHŽ Wire Feeders and Treatment Stations", "url": "https://vuhz.cz/images/prospekty/podavace.pdf", "page": 3, "revision": "11/2023", "accessedAt": "2026-11-19", "notes": "Brochure nêu một đến sáu strand." }
+    ],
+    "notes": ["Nguồn hãng mâu thuẫn: trang web hiện tại nêu 1–2 strand, brochure 11/2023 nêu 1–6 strand; cần VUHŽ xác nhận cấu hình cung cấp hiện hành."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "vuhz-mawis-treatment-station",
+    "categoryId": "steel-equipment",
+    "brandId": "vuhz",
+    "name": "VUHŽ MAWIS Treatment Station",
+    "model": "MAWIS",
+    "description": "Trạm Magnesium Wire Injection System sản xuất gang cầu theo mẻ bằng cách phun cored wire vào thùng rót trong buồng kín có hút khí.",
+    "status": "needs-review",
+    "specifications": {
+      "process": "cored wire injection",
+      "operation": "batch",
+      "process_chamber": "closed and exhausted",
+      "control": "PLC with cored-wire dosing calculation"
+    },
+    "applications": ["Sản xuất gang cầu trong thùng rót"],
+    "sources": [
+      { "title": "VUHŽ MAWIS Treatment Station", "url": "https://www.vuhz.cz/jednoucelove-stroje/sortiment/zarizeni-pro-slevarny/modifikacni-pracoviste", "accessedAt": "2026-11-19" },
+      { "title": "VUHŽ Wire Feeders and Treatment Stations", "url": "https://vuhz.cz/images/prospekty/podavace.pdf", "page": 3, "revision": "11/2023", "accessedAt": "2026-11-19" }
+    ],
+    "notes": ["Kích thước trạm phụ thuộc khối lượng gang xử lý trong thùng rót; nguồn không công bố dải chuẩn."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "vuhz-purging-plug-testing-equipment",
+    "categoryId": "steel-equipment",
+    "brandId": "vuhz",
+    "name": "VUHŽ Purging Plug Testing Equipment",
+    "model": "Purging Plug Testing",
+    "description": "Thiết bị kiểm tra purging plug cho các cơ sở luyện kim và đúc.",
+    "status": "needs-review",
+    "specifications": { "product_level": "engineered-system" },
+    "applications": ["Nhà máy thép", "Xưởng đúc kim loại đen", "Xưởng đúc kim loại màu"],
+    "sources": [
+      { "title": "VUHŽ Equipment for Continuous Casting and Metallurgy", "url": "https://vuhz.cz/images/prospekty/equipment.pdf", "page": 2, "revision": "11/2023", "accessedAt": "2026-11-19" }
+    ],
+    "notes": ["Nguồn công khai xác nhận dòng thiết bị nhưng không công bố model hoặc giới hạn thử."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "vuhz-gas-regulation-control-systems",
+    "categoryId": "steel-equipment",
+    "brandId": "vuhz",
+    "name": "VUHŽ Gas Regulation and Control Systems",
+    "model": "Gas Regulation and Control",
+    "description": "Hệ thống điều chỉnh và kiểm soát khí cho nhà máy thép và xưởng đúc.",
+    "status": "needs-review",
+    "specifications": { "product_level": "engineered-system" },
+    "applications": ["Nhà máy thép", "Xưởng đúc kim loại đen", "Xưởng đúc kim loại màu"],
+    "sources": [
+      { "title": "VUHŽ Equipment for Continuous Casting and Metallurgy", "url": "https://vuhz.cz/images/prospekty/equipment.pdf", "page": 2, "revision": "11/2023", "accessedAt": "2026-11-19" }
+    ],
+    "notes": ["Nguồn công khai không nêu loại khí, áp suất, lưu lượng hoặc kiến trúc điều khiển cụ thể."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "vuhz-roller-conveyors-rolling-mills",
+    "categoryId": "steel-equipment",
+    "brandId": "vuhz",
+    "name": "VUHŽ Roller Conveyors for Rolling Mills",
+    "model": "Roller Conveyors",
+    "description": "Băng con lăn chế tạo theo yêu cầu cho dây chuyền cán.",
+    "status": "needs-review",
+    "specifications": { "design_basis": "customer-specific", "product_level": "engineered-system" },
+    "applications": ["Nhà máy cán"],
+    "sources": [
+      { "title": "VUHŽ Tool Shop", "url": "https://www.vuhz.cz/images/prospekty/nastrojarna.pdf", "accessedAt": "2026-11-19" }
+    ],
+    "notes": ["Thiết kế theo tài liệu của VUHŽ hoặc tài liệu do khách hàng cung cấp; nguồn không nêu dải kích thước."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "vuhz-cooling-beds-rolling-mills",
+    "categoryId": "steel-equipment",
+    "brandId": "vuhz",
+    "name": "VUHŽ Cooling Beds for Rolling Mills",
+    "model": "Cooling Beds",
+    "description": "Giàn nguội chế tạo theo yêu cầu cho dây chuyền cán.",
+    "status": "needs-review",
+    "specifications": { "design_basis": "customer-specific", "product_level": "engineered-system" },
+    "applications": ["Nhà máy cán"],
+    "sources": [
+      { "title": "VUHŽ Tool Shop", "url": "https://www.vuhz.cz/images/prospekty/nastrojarna.pdf", "accessedAt": "2026-11-19" }
+    ],
+    "notes": ["Thiết kế theo tài liệu của VUHŽ hoặc tài liệu do khách hàng cung cấp; nguồn không nêu dải kích thước."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "vuhz-special-rolled-sections",
+    "categoryId": "steel-equipment",
+    "brandId": "vuhz",
+    "name": "VUHŽ Special Rolled Sections",
+    "model": "Special Rolled Sections",
+    "description": "Profile thép cán nóng đặc biệt có độ chính xác kích thước cao, dùng làm bán thành phẩm để gia công hoặc tạo hình tiếp.",
+    "status": "needs-review",
+    "specifications": {
+      "meter_mass_kg_per_m": { "min": 3, "max": 30 },
+      "meter_mass_by_agreement_kg_per_m": { "min": 1.5, "max": 30 },
+      "max_piece_mass_current_web_kg": 250,
+      "max_piece_mass_brochure_2023_kg": 350,
+      "max_section_width_mm": 160,
+      "min_section_thickness_mm": 4,
+      "straightened_rod_length_mm": { "min": 3000, "max": 12000 },
+      "max_straightness_deviation_percent": 0.15,
+      "rolled_materials": ["carbon steel", "engineering steel", "free-cutting steel", "bearing steel", "stainless steel", "special steel"]
+    },
+    "applications": ["Bán thành phẩm gia công cơ khí", "Bán thành phẩm tạo hình"],
+    "sources": [
+      { "title": "VUHŽ Special Rolled Sections — Production Possibilities", "url": "https://vuhz.cz/en/special-rolled-sections/production-possibilities", "accessedAt": "2026-11-19", "notes": "Trang web hiện tại nêu khối lượng một chi tiết tối đa 250 kg." },
+      { "title": "VUHŽ Special Rolled Sections Brochure", "url": "https://vuhz.cz/images/prospekty/valcovna.pdf", "page": 2, "revision": "11/2023", "accessedAt": "2026-11-19", "notes": "Brochure nêu khối lượng một chi tiết tối đa 350 kg." }
+    ],
+    "notes": ["Nguồn hãng mâu thuẫn: trang web hiện tại nêu tối đa 250 kg, brochure 11/2023 nêu tối đa 350 kg; cần VUHŽ xác nhận trước khi chọn hàng.", "VUHŽ nêu các giới hạn sản xuất là giá trị định hướng và phụ thuộc hình dạng yêu cầu."],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "vuhz-centrifugal-reduction-sizing-rolls",
+    "categoryId": "steel-equipment",
+    "brandId": "vuhz",
+    "name": "VUHŽ Centrifugally Cast Reduction and Sizing Rolls",
+    "model": "Reduction and Sizing Rolls",
+    "description": "Trục cán giảm và định cỡ đúc ly tâm cho các dây chuyền cán ống.",
+    "status": "needs-review",
+    "specifications": {
+      "construction": ["monolayer", "double-layer"],
+      "main_diameter_series_mm": { "min": 220, "max": 900 },
+      "max_tube_diameter_mm": 500,
+      "working_layer": "special cast iron according to customer requirements",
+      "machining": ["rough machined", "machined to customer requirements"]
+    },
+    "applications": ["Máy cán giảm", "Máy cán định cỡ", "Máy cán ống liền mạch", "Máy cán ống hàn"],
+    "sources": [
+      { "title": "VUHŽ Reduction Rolls", "url": "https://vuhz.cz/en/centrifugal-casts/product-range/reduction-rolls", "accessedAt": "2026-11-19" },
+      { "title": "VUHŽ Centrifugal Casting", "url": "https://www.vuhz.cz/pdf/slevarna.pdf", "accessedAt": "2026-11-19" }
+    ],
+    "notes": ["Dải đường kính là main dimensional series của dòng; lớp làm việc và gia công theo yêu cầu khách hàng."],
+    "updatedAt": "2026-11-19"
+  }
+]
 

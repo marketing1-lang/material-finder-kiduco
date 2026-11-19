@@ -4,6 +4,6 @@
   "legacyId": "steel_equipment",
   "groupId": "steel",
   "label": "Thiết bị và phụ tùng ngành thép khác",
-  "migrationStatus": "pending"
+  "migrationStatus": "partial"
 }
 

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "brandId": "vuhz",
+  "categoryId": "steel-equipment",
+  "researchedAt": "2026-11-19",
+  "promotedRecordCount": 10,
+  "scope": "Thiết bị và dòng sản phẩm VUHŽ gắn trực tiếp với đúc liên tục, luyện kim thứ cấp, cán thép và đúc ly tâm.",
+  "promotedModels": [
+    "MLM System",
+    "Stopper Rod Drive",
+    "Wire Feeders",
+    "MAWIS",
+    "Purging Plug Testing",
+    "Gas Regulation and Control",
+    "Roller Conveyors",
+    "Cooling Beds",
+    "Special Rolled Sections",
+    "Reduction and Sizing Rolls"
+  ],
+  "officialSources": [
+    {
+      "title": "VUHŽ Equipment for Continuous Casting and Metallurgy",
+      "url": "https://vuhz.cz/images/prospekty/equipment.pdf",
+      "revision": "11/2023",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "title": "VUHŽ Mold Level Measuring System",
+      "url": "https://vuhz.cz/images/prospekty/mold_level.pdf",
+      "revision": "11/2023",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "title": "VUHŽ Stopper Rod Drive",
+      "url": "https://vuhz.cz/images/prospekty/stopper.pdf",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "title": "VUHŽ Wire Feeders and Treatment Stations",
+      "url": "https://vuhz.cz/images/prospekty/podavace.pdf",
+      "revision": "11/2023",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "title": "VUHŽ Tool Shop",
+      "url": "https://www.vuhz.cz/images/prospekty/nastrojarna.pdf",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "title": "VUHŽ Special Rolled Sections",
+      "url": "https://vuhz.cz/images/prospekty/valcovna.pdf",
+      "revision": "11/2023",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "title": "VUHŽ Centrifugal Casting",
+      "url": "https://www.vuhz.cz/pdf/slevarna.pdf",
+      "accessedAt": "2026-11-19"
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "field": "Wire Feeders — number of strands",
+      "currentWeb": "1–2",
+      "brochure112023": "1–6",
+      "decision": "Giữ cả hai giá trị, đánh dấu needs-review và yêu cầu hãng xác nhận cấu hình hiện hành."
+    },
+    {
+      "field": "Special Rolled Sections — maximum piece mass",
+      "currentWeb": "250 kg",
+      "brochure112023": "350 kg",
+      "decision": "Giữ cả hai giá trị; không chọn một giá trị làm giới hạn đặt hàng."
+    }
+  ],
+  "kiducoContext": {
+    "role": "Vietnam representative context only",
+    "url": "https://www.kiduco.com.vn/kien-dung-kiduco-dai-dien-thuong-hieu-vuhz-tai-viet-nam",
+    "accessedAt": "2026-11-19",
+    "notes": "Trang thương hiệu VUHZ của KIDUCO hiện chưa có sản phẩm/SKU; không dùng làm nguồn thông số kỹ thuật."
+  },
+  "excluded": [
+    "PVD, PACVD and CVD coating services",
+    "Material testing and anodization services",
+    "Tool and mould manufacturing/repair",
+    "Automotive hinge profiles",
+    "Food and feed processing rolls"
+  ]
+}

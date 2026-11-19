@@ -173,5 +173,10 @@
     "id": "green-gear",
     "label": "Green Gear Trasmissioni",
     "status": "known"
+  },
+  {
+    "id": "vuhz",
+    "label": "VUHŽ",
+    "status": "known"
   }
 ]
