@@ -1,6 +1,7 @@
 # Quy định bắt buộc khi AI bổ sung dữ liệu
 
 1. Đọc `AGENTS.md`, `database/README.md` và file này trước khi sửa.
+   Khi tìm / bổ sung dữ liệu một dòng sản phẩm, đọc thêm `docs/coordination/HUONG-DAN-NGHIEN-CUU-DU-LIEU.md` (chuẩn "đủ": bảng theo cỡ, thông số chính, số trang, ảnh).
 2. Không sửa trực tiếp `Material-Finder.html` hoặc bất kỳ file sinh tự động nào.
 3. Không sửa dữ liệu runtime cũ trong `app/` khi nhiệm vụ chỉ yêu cầu bổ sung database mới.
 4. Dữ liệu mới phải bắt đầu trong `database/_incoming`.

@@ -1,0 +1,53 @@
+# Nhật ký bàn giao — Codex/ChatGPT
+
+Chỉ Codex/ChatGPT ghi vào file này. Claude ghi vào `NHAT-KY-CLAUDE.md`.
+Bảng việc chung: `BANG-PHAN-VIEC.md`. Mục cũ hơn 2 ngày chuyển sang `luu-tru/`.
+
+Mẫu một mục (mới nhất ở trên cùng):
+
+```
+### YYYY-MM-DD · <AI> (<tên việc ngắn>)
+- Đã làm: …
+- Còn dở / bỏ qua và lý do: …
+- Kiểm tra: lệnh đã chạy và kết quả.
+- Yêu cầu cho bên kia: … (ghi "không" nếu không có)
+```
+
+### 2026-11-19 · Codex (dữ liệu thiết bị ngành thép VUHŽ)
+- Thêm hãng `vuhz` và **10 bản ghi** `needs-review` vào `steel/steel-equipment`: đo mức thép lỏng trong khuôn, truyền động stopper rod, máy cấp dây/lõi dây, trạm MAWIS, kiểm tra purging plug, điều tiết khí, băng con lăn, sàn nguội, thép hình cán đặc biệt và trục cán giảm/cỡ đúc ly tâm. Category chuyển `pending` → `partial`.
+- Nguồn kỹ thuật dùng trang/brochure chính hãng `vuhz.cz`; KIDUCO chỉ làm nguồn cho bối cảnh đại diện VUHŽ tại Việt Nam, không làm nguồn thông số.
+- Giữ song song hai xung đột nguồn để review sau: máy cấp dây **1–2 strand** trên web hiện hành so với **1–6 strand** trong brochure 11/2023; khối lượng phôi cán tối đa **250 kg** trên web hiện hành so với **350 kg** trong brochure 11/2023. Không tự chọn một giá trị thay cho nguồn.
+- Review độc lập đã hiệu chỉnh ba điểm theo nguồn hãng: giữ lực liên tục/lực đỉnh theo từng kiểu VUN4 của stopper drive; giới hạn thông số 4–20 mA, Profibus DP/EtherNet/IP và IP65 vào riêng bộ SH-D; bổ sung argon và PLC Siemens cho hệ điều tiết khí. Test nguồn chỉ chấp nhận đúng `vuhz.cz` hoặc subdomain của hãng.
+- Không sửa app, runtime hay `Material-Finder.html`. Sau review: validator **907 sản phẩm / 36 hãng**; `database-foundation` **10/10**; toàn bộ `tools/tests` **78/78**.
+
+### 2026-11-19 · Codex (dữ liệu khớp nối trục Cardan)
+- Thêm 4 hãng `uj-tech`, `maud`, `maina`, `green-gear` và **17 bản ghi** `needs-review` vào `industrial/cardan-shaft`: 9 dòng UJ Tech, 3 dòng MAUD, 4 họ MAINA và 1 dòng Green Gear Universal Spindles.
+- Inventory nghiên cứu nằm ở `database/_incoming/cardan-shaft/cardan-research.json`; category chuyển `pending` → `partial`. Chỉ lưu cấp dòng/họ sản phẩm, không biến từng cỡ catalogue thành sản phẩm độc lập.
+- UJ Tech được KIDUCO xác nhận phân phối tại Việt Nam và đã đối chiếu catalogue chính hãng tại `universaljoint.co.kr`; ứng dụng cấp công ty không được gán xuống từng dòng khi chưa có nguồn riêng. MAUD, MAINA và Green Gear có nguồn chính hãng. Đã loại khỏi phạm vi gear spindle, gear coupling, diaphragm coupling và GreenFlex GF chưa được trang hãng hiện tại xác nhận.
+- Chưa sửa app, runtime hay `Material-Finder.html`. WiCHMANN để dành cho lô nghiên cứu riêng nếu cần mở rộng.
+- Kiểm tra: validator **897 sản phẩm / 35 hãng**; `database-foundation` **10/10**; toàn bộ `tools/tests` **69/69**.
+
+### 2026-11-19 · Codex (dữ liệu Evertz Hydrotechnik cho ngành thép)
+- Thêm hãng `evertz-hydrotechnik` và **27 bản ghi** `needs-review` vào category `steel-hydraulics-metallurgy`: 17 công nghệ/hệ thống chính hãng cho tẩy gỉ cao áp và làm mát trục cán, cùng 10 part number Evertz được KIDUCO công bố.
+- Inventory nghiên cứu nằm tại `database/_incoming/steel-hydraulics-metallurgy/evertz-hydrotechnik-research.json`; dữ liệu hãng và dữ liệu part number KIDUCO được tách thành hai lớp. Các giá trị của 10 part number chưa được xem là datasheet hãng và phải xác nhận với Evertz trước khi chọn hàng.
+- Review độc lập đã sửa ba điểm độ trung thực nguồn: giữ song song giới hạn Coolectro®PRO/Phragmspray® khác nhau giữa web và brochure 2020; đổi sáu giá trị HE từ `spray angle` sang đúng `inclination angle`; đưa HE003255 về truyền động thủy lực dầu và bảy béc về làm mát dây chuyền cán theo đúng cách KIDUCO mô tả.
+- Category metadata chuyển `pending` → `partial`; chưa sửa runtime, app hoặc `Material-Finder.html`. Không đưa các mảng mài/scarfing/khuôn/nam châm của Evertz Group, đài phun hoặc driving technology vào lô này.
+- Kiểm tra bàn giao: validator đạt **799 sản phẩm / 29 hãng**; `database-foundation` **10/10**; toàn bộ `tools/tests` **60/60**.
+
+### 2026-11-19 · Codex (dữ liệu thiết bị đốt oxy BEDA)
+- Thêm hãng `beda` (`BEDA Oxygentechnik`) và **21 bản ghi** `needs-review` vào category `oxygen-burning-equipment`: đầu giữ ống thổi, cuộn ống, thiết bị chống cháy ngược/xỉ hồi, ống nối dài an toàn, van tại ống thổi, ống mềm oxy, bộ điều áp, van khóa đường cấp, adapter và packed lances.
+- Mỗi bản ghi có trang sản phẩm chính hãng `beda.com`; inventory nghiên cứu nằm tại `database/_incoming/oxygen-burning-equipment/beda-research.json`. Chỉ chép thông số hãng công bố; Adapter giữ dữ liệu tối thiểu vì nguồn web chưa có đủ bảng kỹ thuật.
+- Category metadata chuyển `pending` → `partial`; chưa sửa runtime, app hoặc `Material-Finder.html`. Các nhóm phun oxy, phun bột carbon, bảo vệ đầu đốt EAF, khuấy argon và robot giữ ống thổi chưa thuộc lô này.
+- Review độc lập đã đối chiếu đủ 21 trang hãng; bổ sung điều kiện theo từng biến thể cho SSD, RL, LF, DMX và bảng kỹ thuật đầy đủ của VKU-DE/VKF-DE. Kiểm tra bàn giao: validator đạt 772 sản phẩm / 28 hãng; `database-foundation` 10/10; test BEDA 6/6; toàn bộ `tools/tests` 55/55.
+
+### 2026-11-18 · Codex (dữ liệu khóa trục côn KTR CLAMPEX)
+- Đã tổng hợp **14 bản ghi** cho category `locking-assembly`: 12 bộ khóa lắp trong KTR 100/105/130/131/150/200/201/203/206/225/250/400 và 2 đĩa co ngoài KTR 603/620. Inventory nguồn nằm tại `database/_incoming/locking-assembly/research.json`; catalog chuẩn nằm tại `database/catalogs/industrial/locking-assembly/products.json`.
+- Mỗi bản ghi ở mức dòng/model, dùng brand `ktr`, trạng thái `needs-review`, có URL trang sản phẩm và catalogue chính thức của KTR. KTR 700 không đưa vào vì là khớp nối trục cứng shaft-to-shaft, thuộc phạm vi `shaft-coupling`.
+- Metadata category đặt `migrationStatus: "partial"`; không thêm `legacy`, không sửa `app/`, file runtime hay `Material-Finder.html`. Khi làm giao diện lần sau cần chọn chi tiết SKU/kích thước từ catalogue hoặc configurator KTR.
+- Kiểm tra bàn giao: toàn bộ `tools/tests` đạt 46/46; validator đạt với 698 sản phẩm; hai commit dữ liệu Codex (`c07cbc4`, `1c0eec0`) không chứa file app/runtime và `git show --check` sạch.
+
+### 2026-11-18 · Codex (dữ liệu phớt làm kín)
+- Đã tổng hợp **46 bản ghi** cho category `seal`: 25 phớt dầu, 13 phớt cơ khí, 5 phớt thủy lực và 3 phớt khí nén. Inventory nguồn nằm tại `database/_incoming/seal/research.json`; catalog chuẩn nằm tại `database/catalogs/sealing/seal/products.json`.
+- Nguồn đối chiếu là các trang/tài liệu chính thức của Garlock và KIDUCO. 45 bản ghi để `needs-review`; GARTHANE™ Style 9220 để `deprecated` theo thông báo ngừng sản xuất ngày 2025-03-07.
+- Metadata category đặt `migrationStatus: "partial"`, vì vậy dữ liệu chưa tham gia build runtime. Không sửa `app/`, file `*-data.js` hay `Material-Finder.html`.
+- Kiểm tra bàn giao: `node --test tools/tests/*.test.js` đạt 44/44; `node tools/validators/validate-database.js` đạt với 684 sản phẩm; `git diff --check` sạch.

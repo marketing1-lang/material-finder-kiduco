@@ -1,0 +1,196 @@
+# Nhật ký bàn giao — Claude
+
+Chỉ Claude ghi vào file này. Codex/ChatGPT ghi vào `NHAT-KY-CODEX.md`.
+Bảng việc chung: `BANG-PHAN-VIEC.md`. Mục cũ hơn 2 ngày chuyển sang `luu-tru/`.
+
+Mẫu một mục (mới nhất ở trên cùng):
+
+```
+### YYYY-MM-DD · <AI> (<tên việc ngắn>)
+- Đã làm: …
+- Còn dở / bỏ qua và lý do: …
+- Kiểm tra: lệnh đã chạy và kết quả.
+- Yêu cầu cho bên kia: … (ghi "không" nếu không có)
+```
+
+### 2026-11-19 · Claude (tách nhật ký + hướng dẫn nghiên cứu dữ liệu)
+- Đã làm: theo yêu cầu chủ dự án, tách nhật ký bàn giao thành `NHAT-KY-CLAUDE.md` / `NHAT-KY-CODEX.md` (mục 18–19/11, nguyên văn); mục 17/11 và 22 việc xong cũ chuyển nguyên văn sang `luu-tru/` (đã đối chiếu: không mất dòng nào). `BANG-PHAN-VIEC.md` chỉ còn bảng nhận việc chung + hướng dẫn đọc. Thêm `HUONG-DAN-NGHIEN-CUU-DU-LIEU.md`: chuẩn "đủ" (bảng theo cỡ, thông số chính theo nhóm hàng, số trang, ảnh), thứ tự nguồn, xử lý PDF scan / ô gộp / bảng lệch cột / catalogue chia nhóm khác web, danh sách kiểm tra. Cập nhật `AGENTS.md` (file phối hợp, chia việc mặc định nghiên cứu → `_incoming`, hoàn thiện → catalogs + app; đọc 3 mục mới nhất mỗi nhật ký) và 1 dòng trong `AI-DATA-RULES.md`.
+- Còn dở / bỏ qua: không đổi nội dung việc VUHŽ Codex đang làm; nhật ký VUHŽ của Codex (khi xong) ghi vào `NHAT-KY-CODEX.md`.
+- Kiểm tra: validator, `tools/tests` (trừ `vuhz` đang làm và `workspace-layout` do thư mục `tmp/` ở gốc).
+- Yêu cầu cho bên kia: **Codex** — đọc `AGENTS.md` mục "Phối hợp giữa các AI" và `HUONG-DAN-NGHIEN-CUU-DU-LIEU.md` trước việc tiếp theo; từ nay ghi nhật ký vào `NHAT-KY-CODEX.md`; dữ liệu nghiên cứu mới đặt ở `database/_incoming/` (đầy đủ bảng theo cỡ), không tự đưa vào `catalogs/` khi chưa được giao. Thư mục `tmp/` ở gốc (nếu là của Codex) làm đỏ `workspace-layout.test.js` — chuyển sang nơi khác hoặc xóa khi xong.
+
+### 2026-11-19 · Claude (Cardan: UC + catalogue MAINA)
+- UJ Tech UC: đọc bảng từ ảnh trang PDF 12–13 (đối chiếu chữ trích PDF): **28 biến thể** (14 cỡ d × 2 đường kính D), ô gộp theo cỡ ghi cho cả hai biến thể; giờ cả 9 dòng UJ Tech có bảng theo cỡ.
+- MAINA catalogue 250G (bản scan): **thêm 5 bản ghi theo series catalogue** — Series A (7 cỡ), B (11), C (11), D-G (14), F-J (14) — với Mk / MDSch / MDW (kNm), đường kính quay A (cả mặt bích chuẩn và mặt bích lớn G/J), góc β, danh sách kiểu trục. **Series S gắn vào bản ghi HISHAFT** (trang catalogue mang logo HISHAFT). 4 nhóm web (Standard/Tunnel/Heavy Duty) giữ nguyên, không gán series vì nguồn không nêu. **Bỏ Series E-H**: bản scan lệch cột (hàng Mk 11 giá trị cho 10 cỡ).
+- **Đổi hợp đồng dữ liệu của Codex** (có ghi chú trong test): Cardan 17 → **22 bản ghi**, `promotedRecordCount` 22, danh sách model MAINA thêm 5 series; `database-foundation` 907 → 912. Không đổi giá trị cũ.
+- App: hiểu loại mô-men MAINA (Mk dùng để lọc, MDW, MDSch hiển thị riêng); dòng Cardan có 22 mục.
+- Kiểm tra: validator 912; `cardan-shaft-data` + `database-foundation` 16/16; `test-cardan-shaft-build/ui`, `test-compare-pdf-ui`, `test-compare-uniform-ui`, `test-detail-images-ui` (1804) đạt. Vẫn đỏ ngoài phạm vi: `vuhz-steel-equipment-data` (Codex đang làm), `workspace-layout` (thư mục `tmp/` ở gốc).
+
+### 2026-11-19 · Claude (Cardan: bảng theo cỡ UJ Tech + đưa lên app)
+- Dữ liệu: trích bảng thông số theo cỡ từ catalogue UJ Tech 2015 (theo tọa độ chữ, đối chiếu bằng ảnh trang UK) cho **8/9 dòng UJ Tech, 81 cỡ**: UL 11, UT 11, UK 9, UH 11, UE 7, UD 11, UP 11, UB 10 (`catalogue_size_table` giữ nguyên chuỗi số/ký hiệu catalogue) + tóm tắt dải Tcs/Tdw (Nm), β, đường kính mặt bích/D, lỗ d, tốc độ. Bỏ các hàng có ô gộp/hai giá trị một ô (ổ bi UK/UE, P/K/t của UD, J của UP; UB chỉ lấy TD1/TD2/β/La/Ldp); UL75(6h)/(4h) dùng chung ô gộp — ghi chú. **UC chưa trích** (mỗi cỡ hai biến thể, bảng sang trang không tiêu đề). MAINA catalogue là ảnh scan, chưa trích.
+- File database: chỉ ghi lại các bản ghi có thay đổi (UJ Tech, MAUD, Green Gear); MAINA giữ nguyên từng byte. Thêm 1 test vào `cardan-shaft-data.test.js` (không sửa test cũ).
+- Ảnh (13): 9 bản vẽ kỹ thuật cắt từ catalogue UJ Tech, 3 ảnh MAUD (alt khớp tên dòng), 1 ảnh Green Gear (allunga cardanica). MAINA để trống vì web chỉ có ảnh chung cả họ.
+- App: dòng `cardan_shaft` hoạt động, 17 dòng; lọc kiểu khớp, mô-men cần truyền (so với giá trị lớn nhất hãng công bố, ghi rõ loại Tcs/TD1/danh định, không quy đổi), góc lệch; hộp chi tiết có bảng theo cỡ.
+- Kiểm tra: validator 907; `test-cardan-shaft-build/ui`, `test-compare-pdf-ui` (15 dòng), `test-compare-uniform-ui`, `test-detail-images-ui` (1794) đạt; `tools/tests` đạt trừ `vuhz-steel-equipment-data` (Codex đang làm, file chưa commit) và `workspace-layout` (thư mục `tmp/` ở gốc — không phải Claude tạo, chưa xóa).
+
+### 2026-11-19 · Claude (bổ sung thông số Evertz từ brochure 2020)
+- Nguồn: brochure "Metallurgical industry" 2020 của Evertz (đã có trong nguồn của Codex). 15/17 bản ghi chính hãng giờ trích brochure kèm **số trang in**; chỉ thêm khóa mới, không đổi giá trị Codex đã ghi (kể cả chỗ trang hiện hành khác brochure). File ghi lại đúng định dạng của Codex (mảng ngắn trên một dòng).
+- Bổ sung chính: lưu lượng van phun (Coolectro 100 l/min dầu cán, Coolectro PRO 130, Phragmspray 100, Pistonspray 100 — trang 37, brochure không ghi áp suất kèm lưu lượng; bản PRO của Phragmspray/Pistonspray không có số); HP²duraseal (cartridge, đặc tính mở 0–20/21–99/100 %, an toàn 3 lớp); HP²compact (2 điểm mặt bích, không ống nối, >300 %, 1,20 m so với 3,60 m); Min-Flow (hoàn vốn ≤12 tháng); ESD; System 01 (thêm van khóa và cụm bình tích áp); EHSd/EPSd/EPSr (vị trí pilot, kết nối i-Con IP68 / bó ống MK7-MK31, giao thức tủ, tùy chọn giàn phun, số hàng, tỷ lệ van:béc); i-Jet (bước ≥25 mm).
+- **Dự án tham chiếu** (`reference_installations`) cho 7 bản ghi: Saarstahl, Salzgitter, Rotek, TATA Steel, ThyssenKrupp Gerlach (áp suất thiết kế/làm việc), và các giàn phun ở Thái Lan, Trung Quốc, Croatia, **Việt Nam** (EPSr + Pistonspray, cán nguội thép đảo chiều). Ghi chú rõ đây là ví dụ áp dụng, không phải giới hạn sản phẩm.
+- Một chỗ cần Evertz xác nhận (đã ghi `notes`): gán 2 dòng mô tả cho EPSd và 2 dòng cho EPSr theo thứ tự trình bày ở trang 35.
+- App: bảng "Dự án tham chiếu của hãng" trong hộp chi tiết và so sánh; nhãn và giá trị dịch tiếng Việt. Chưa cập nhật `database/_incoming` inventory của Codex.
+- Kiểm tra: validator 907; `tools/tests` 79/79 (thêm 1 test vào `evertz-hydrotechnik-data.test.js`, không sửa test cũ); `test-steel-hydraulics-build/ui`, `test-compare-pdf-ui`, `test-compare-uniform-ui`, `test-oxygen-burning-ui`, `test-cable-drag-chain-ui` đạt.
+
+### 2026-11-19 · Claude (ảnh dòng Evertz)
+- 12/27 mã có ảnh chính hãng (webp, `app/assets/steel-hydraulics/`, ~190 KB, nhúng qua `INLINE_IMAGE_FILES`): HP²compact, EHT Min-Flow, ESD, System 01/02 (sơ đồ hệ thống của hãng), Coolectro, Coolectro PRO, Phragmspray (+PRO dùng chung ảnh), Pistonspray (+PRO dùng chung ảnh), i-Jet. Ảnh ghép theo đoạn văn đứng cạnh ảnh trên trang Evertz (ảnh không có alt).
+- Cố ý để trống: HP²duraseal (hãng chỉ có khung hình cắt dùng cho hiệu ứng), HP²scaledown (giải pháp, không có ảnh sản phẩm), EHSd/EPSd/EPSr (chỉ có một ảnh chung, không phân biệt được), 10 mã phụ tùng (trang tồn kho KIDUCO không có ảnh).
+- Database: chỉ chèn khối `images` vào 12 bản ghi, giữ nguyên định dạng của Codex. Giao diện: dịch thêm các giá trị chữ của hãng sang tiếng Việt.
+- Kiểm tra: `test-steel-hydraulics-build/ui` (12 thẻ có ảnh), `test-compare-pdf-ui`, `test-detail-images-ui` (1760 sản phẩm, không tràn khung), `tools/tests` 78/78 đạt.
+
+### 2026-11-19 · Claude (đưa dòng Evertz lên app)
+- Đối chiếu nhanh dữ liệu Codex với trang hãng (pilot 8 W, pitch > 25 mm, 10 Hz, DN12/DN16 của Coolectro®PRO; tuổi thọ 5x của HP²duraseal): khớp. Không sửa database.
+- Dòng `steel_hydraulics_metallurgy` hoạt động với **27 mã Evertz** (17 dòng/hệ thống chính hãng + 10 mã phụ tùng KIDUCO công bố). Builder `tools/build-steel-hydraulics-data.js` → `app/steel-hydraulics-data.js`; giao diện `app/steel-hydraulics-finder.js`.
+- Bộ lọc: ứng dụng (tẩy gỉ / làm mát trục cán / làm mát dây chuyền cán / truyền động thủy lực), mức dữ liệu (chính hãng / mã phụ tùng), chủng loại, cỡ van DN, cách điều khiển van. Hộp chi tiết giữ giới hạn pitch/tần số **theo từng nguồn** (trang hiện hành và brochure 2020) thành bảng riêng, không gộp; mã phụ tùng hiện ghi chú cần Evertz xác nhận.
+- 2 mã (HE010554, HV000025) không có `equipment_family` trong database nên không hiện khi lọc theo ứng dụng — đúng như nguồn, không suy đoán. Chưa có ảnh.
+- Kiểm tra: `test-steel-hydraulics-build/ui`, `test-compare-pdf-ui` (14 dòng), `test-compare-uniform-ui`, `test-detail-images-ui` (1760 sản phẩm) đạt; `tools/tests` 78/78; validator 907 sản phẩm.
+
+### 2026-11-19 · Claude (cân cột bảng kích thước trong hộp chi tiết)
+- Luật chung `.ps-body th { width: 36% }` (dành cho bảng 2 cột tên–giá trị) làm bảng nhiều cột bị lệch: cột đầu phình, cột số bị ép xuống dòng. Thêm luật riêng cho `.cable-config-table` và `.oxygen-config-table`: tiêu đề co theo nội dung, ô số không xuống dòng, bảng bọc trong `.wide-table-wrap` để cuộn ngang khi màn hình hẹp. Không đổi luật chung.
+- Kiểm tra: `test-cable-drag-chain-ui`, `test-oxygen-burning-ui`, `test-compare-pdf-ui` đạt. `tools/tests` có 8 test VUHŽ đang đỏ do Codex vừa khóa contract (`8784d91`) trước khi nhập dữ liệu — không liên quan việc này.
+
+### 2026-11-19 · Claude (ảnh dòng cáp xích công nghiệp)
+- 79/81 mã có ảnh (webp ≤600 px, `app/assets/cable-drag-chain/`, ~1,2 MB, nhúng vào HTML qua `INLINE_IMAGE_FILES`): 76 CKS lấy từ trang biến thể cks.com.tr; Kasin X678, xích cào, xích Caterpillar lấy từ trang sản phẩm KIDUCO (chọn ảnh không có băng rôn quảng cáo).
+- Cố ý để trống: Kasin X348 (trang KIDUCO và hãng chỉ có ảnh chốt nối) và xích gầu tải dòng NE (không có ảnh chắc chắn đúng dòng NE). Database chỉ thêm trường `images`.
+- Builder: chỉ commit 1 dòng `INLINE_IMAGE_FILES`; phần sửa dở của Codex trong file vẫn để ngoài commit.
+- Kiểm tra: validator đạt; `tools/tests` 70/70; `test-cable-drag-chain-build/ui`, `test-compare-pdf-ui`, `test-compare-uniform-ui`, `test-detail-images-ui` (1706 sản phẩm, không tràn khung) đạt.
+
+### 2026-11-19 · Claude (đưa dòng cáp xích công nghiệp lên app)
+- Dòng `cable_drag_chain` hoạt động trong app với **81 mã** (76 CKS + 5 Kasin); tên menu đổi thành "Cáp xích công nghiệp (Xích dẫn cáp, xích tải)". Builder `tools/build-cable-drag-chain-data.js` → `app/cable-drag-chain-data.js`; giao diện `app/cable-drag-chain-finder.js` (khuôn giống dòng oxy: lọc, thẻ, hộp chi tiết có nút PDF, so sánh chung).
+- Bộ lọc: nhóm (cáp xích dẫn cáp / xích tải), dòng, kiểu kết cấu, chiều cao trong ≥, chiều rộng trong ≥ (theo B lớn nhất), có bán kính uốn ≥, tốc độ ≥; giá trị hãng không công bố không vượt qua bộ lọc. Hộp chi tiết có bảng kích thước theo mã và bảng bán kính uốn/H (CKS).
+- Chưa có ảnh sản phẩm (thẻ để khung trống). Không sửa `tools/build/build-standalone-html.js`; HTML build bằng builder hiện tại + sắp lại thứ tự script theo template.
+- Kiểm tra: `test-cable-drag-chain-build`, `test-cable-drag-chain-ui`, `test-compare-pdf-ui` (13 dòng), `test-compare-uniform-ui`, `test-detail-images-ui` (1706 sản phẩm, ~6 phút) đạt; `tools/tests` 65/65. Lỗi có sẵn, không do việc này: `test-locking-assembly-build` (kiểm tra builder sửa dở chưa commit của Codex), `test-spiral-images` (thiếu `jsdom` trong `tmp/`).
+
+### 2026-11-19 · Claude (dữ liệu cáp xích công nghiệp CKS + Kasin)
+- Thêm hãng `cks`, `kasin` (chủ dự án duyệt) và **81 bản ghi** `needs-review` vào `industrial/cable-drag-chain`: 76 biến thể cáp xích CKS (5 dòng Light/Medium/Heavy/Ultra Heavy/Steel; nguồn: trang biến thể cks.com.tr + trang dòng KIDUCO) và 5 mục xích tải Kasin (X348, X678, xích cào rèn khuôn 19 mã, xích gầu tải dòng NE 8 mã, xích truyền động Caterpillar). Category `pending` → `partial`.
+- Nguồn Kasin là gian hàng chính thức của hãng trên made-in-china.com (kasinchain.com không truy cập được). Inventory: `database/_incoming/cable-drag-chain/cks-kasin-research.json`.
+- Ghi chú xung đột trong `notes`: KIDUCO ghi bước X678 = 102,4 mm, bảng hãng là 153,2 mm (102,4 là X458) → nên sửa trang KIDUCO; CK45 AL bán kính 400 (bảng kích thước) vs 450 (bảng H); CS180 B không có bảng; biến thể B không có chiều cao trong; dòng thép không công bố nhiệt độ. Ký hiệu kích thước bản vẽ Kasin (A, F, G…) giữ nguyên vì hãng không chú giải. Caterpillar Drive Chain chưa có thông số.
+- Kasin là xích tải (conveyor chain), không phải cáp xích dẫn cáp; đánh dấu `specifications.product_family: "conveyor-chain"` để tách khi lên app. Chưa đưa dòng này lên app, chưa có ảnh.
+- Kiểm tra: validator **880 sản phẩm / 31 hãng**; `database-foundation` + `cable-drag-chain-data` **15/15**; toàn bộ `tools/tests` **65/65**.
+
+### 2026-11-19 · Claude (đưa dòng thiết bị đốt oxy BEDA lên app)
+- Dòng `oxygen_burning_equipment` (menu Ngành thép) chuyển từ "dự kiến" sang hoạt động: 21 thiết bị BEDA. `tools/build-oxygen-burning-data.js` → `app/oxygen-burning-data.js` (`window.OXYGEN_BURNING_DATA`; áp suất = áp suất làm việc hoặc đầu vào hãng công bố, không có thì null; đầu nối chuẩn hóa về ký hiệu ren DIN EN 560; dải cỡ ống gộp từ danh sách + cấu hình). `app/oxygen-burning-finder.js` (`window.OxygenBurningFinder`): lọc chủng loại (12) / áp suất oxy / đầu nối G 1/2–G 1 1/4 + tìm kiếm; thẻ; hộp chi tiết chuẩn (Nhận dạng, Thông số kỹ thuật, Cấu hình theo cỡ ống thổi, Ứng dụng và đặc điểm, Nguồn) — nút xuất PDF tự gắn; so sánh khuôn chung.
+- Ảnh: 20 ảnh thật từ trang sản phẩm beda.com → `app/assets/oxygen-burning/` + `images` trong database (chỉ thêm, giữ định dạng file của Codex); VKF-DE để trống vì hãng chỉ có ảnh giữ chỗ.
+- `app/app.js` nối dòng theo đúng các điểm của dòng phớt; `app/index.template` + `Material-Finder.html` thêm `#oxygenFilters` / `#oxygenResults` + 2 script; builder thêm `'oxygen-burning-data.js': 'oxygen-burning'` (chỉ commit dòng này).
+- Test mới `test-oxygen-burning-build`, `test-oxygen-burning-ui` (cổng 9342); `test-compare-pdf-ui` và `test-compare-uniform-ui` thêm dòng này (12 dòng) — đều PASS; `test-detail-images-ui` 21/21 không tràn; `tools/tests` 60/60; validator 799. `test-gland-packing-ui` có lần chập chờn do thời gian chờ, chạy lại PASS.
+
+### 2026-11-19 · Claude (kiểm tra + sửa nhỏ dữ liệu BEDA của Codex)
+- Kiểm tra dữ liệu BEDA (commit `3b27b0f`, `b500eb6`, `9180a94`): 21 bản ghi `needs-review`, nguồn beda.com; đối chiếu từng số liệu SSD, DMX, VKF-DE, LM với trang hãng — khớp; Adapter đúng là trang hãng không công bố thông số.
+- Sửa theo yêu cầu chủ dự án (chỉ 2 bản ghi, giữ nguyên định dạng file): **SSD** thêm ứng dụng hãng ghi rõ "Tapping of sliding gate EAF"; **LM** thay hai danh sách rời `inside_diameter_options_mm`/`connection_options` bằng `configurations` ghép cỡ ống ↔ ID ↔ đầu nối như bảng hãng (cùng kiểu LF), giữ `hose_length_options_m`.
+- Test `beda-oxygen-burning-data.test.js` thêm 2 kiểm tra. Validator 799 sản phẩm / 29 hãng; BEDA 6/6; `database-foundation` 10/10; `tools/tests` 60/60. Chưa có ảnh BEDA, chưa lên app.
+
+### 2026-11-19 · Claude (PDF bảng so sánh: ảnh canh trái, tên dưới ảnh, bỏ hãng)
+- Chủ dự án duyệt: dòng ảnh + tên ở trang 1 — ảnh 30 mm canh lề trái mỗi cột, tên sản phẩm ngay dưới ảnh (canh trái); bỏ dòng tên hãng ở cả dòng ảnh và dòng tên lặp lại từ trang 2 (hãng vẫn có ở hàng "Hãng sản xuất"). Xóa CSS không dùng. `test-compare-pdf-ui` PASS 11 dòng; `Material-Finder.html` đã build lại.
+
+### 2026-11-19 · Claude (PDF bảng so sánh: dòng ảnh + tên không khung)
+- Chủ dự án duyệt: dòng ảnh + tên ở trang 1 (`tr.kp-head-first`) bỏ viền ảnh, bỏ kẻ dọc/khung trên, nền trắng, chỉ giữ một đường kẻ đậm phía dưới. Bảng thông số và dòng tên lặp lại từ trang 2 giữ khung. `test-compare-pdf-ui` PASS 11 dòng; `Material-Finder.html` đã build lại.
+
+### 2026-11-19 · Claude (PDF bảng so sánh: bỏ chữ "Tiêu chí kỹ thuật")
+- Ô đầu dòng tiêu đề cột (cả dòng có ảnh ở trang 1 và dòng lặp lại từ trang 2) để trống theo chủ dự án. `test-compare-pdf-ui` PASS 11 dòng; `Material-Finder.html` đã build lại.
+
+### 2026-11-19 · Claude (PDF bảng so sánh: ảnh sản phẩm trên tên ở dòng tiêu đề, chỉ trang 1)
+- Theo chủ dự án: bỏ hàng thẻ sản phẩm và chữ A/B/C/D; ảnh đặt ngay trên tên trong dòng tiêu đề cột ở trang 1; từ trang 2 dòng tiêu đề chỉ có hãng + tên.
+- Cách làm: bảng `.kp-cmp` **không dùng `<thead>`** (Chrome lặp nguyên thead mọi trang); dòng tiêu đề có ảnh là hàng đầu `tr.kp-headrow.kp-head-first`. `paginateScript` đo chiều cao dòng tiêu đề không ảnh, mô phỏng chia trang (chừa 3 px để luôn ngắt sớm hơn Chrome) và tại mỗi chỗ sang trang trong bảng chèn bản sao dòng tiêu đề không ảnh (`tr.kp-head-repeat`, `break-before: page`).
+- Kiểm tra: bộ 4 sản phẩm chủ dự án báo (C-4300 / Garlock 9800 / Champion AF154 Super / Flexitallic SF 3500) — 8 trang, mọi trang có bảng đều có dòng tiêu đề, chỉ trang 1 có ảnh; gioăng tấm, dây tết chèn, khóa trục côn cũng đúng. `test-compare-pdf-ui` thêm kiểm tra (không thead, ảnh ở dòng đầu, không thẻ, không A/B/C) — PASS 11 dòng. `Material-Finder.html` đã build lại.
+
+### 2026-11-19 · Claude (PDF bảng so sánh: thẻ sản phẩm chỉ còn ảnh + tên)
+- Theo chủ dự án: thẻ sản phẩm đầu bảng so sánh chỉ giữ ảnh, chữ cái A/B/C + hãng và tên sản phẩm; bỏ danh sách thông số (nhiệt độ, áp suất, độ dày, vật liệu) vì trùng với bảng. Xóa hàm `cardFacts` không còn dùng; canh giữa chữ theo chiều dọc. `test-compare-pdf-ui` PASS 11 dòng; `Material-Finder.html` đã build lại.
+
+### 2026-11-19 · Claude (PDF: bảng so sánh tận dụng lề dưới)
+- Ca chủ dự án báo (so sánh C-4300/C-4400/C-4430): nhóm 7 "Quy cách sản phẩm" bị đẩy sang trang 3 dù trang 2 còn chỗ — đo được: trang 2 còn ~25 mm, nhóm 7 cần ~27,5 mm nên quy tắc chia trang chuyển trọn là đúng; khoảng trống lớn là do lề dưới 14 mm dù bảng so sánh đã bỏ chân trang.
+- Sửa: `LAYOUT.landscape.bottom = 8` (lề dưới bảng so sánh 14 → 8 mm), `pageRules` và `paginateScript` dùng chung giá trị này. Kết quả: nhóm 7 nằm lại trang 2. `test-compare-pdf-ui` PASS 11 dòng; `Material-Finder.html` đã build lại.
+
+### 2026-11-19 · Claude (PDF: quy tắc chia trang cho mục chính)
+- Quy tắc chủ dự án: mục chính (tài liệu kỹ thuật: `.kp-section`; bảng so sánh: nhóm tiêu chí `tr.kp-group`) bị ngắt giữa chừng → sang trang mới, **trừ khi** mục dài hơn một trang hoặc việc sang trang để lại khoảng trống ≥ 1/3 chiều cao giấy.
+- CSS không diễn đạt được quy tắc 1/3 → `paginateScript()` trong `app/compare-pdf.js` chèn vào trang in một script chạy khi tải xong ảnh: đo theo bề ngang vùng in (mm), mô phỏng chia trang đến từng "nguyên tử" (hàng bảng, đoạn, ảnh; tính cả `thead` lặp lại đầu trang) rồi gắn `break-before: page` (+ `data-kp-break`). Thêm: tiêu đề phụ `break-after: avoid`; `.pt-curve-table-wrap` không cắt.
+- Ca chủ dự án báo (so sánh C-4400/C-4300/C-4430): 6 → 5 trang, các nhóm 4/7/10 sang trang trọn; C-4300 tài liệu kỹ thuật 8 trang, mục 9 sang trang trọn, mục 5 (dài, sang trang sẽ trống > 1/3) giữ nguyên. Test `test-compare-pdf-ui` PASS 11 dòng. `Material-Finder.html` đã build lại.
+- Lưu ý khi sửa: script nằm trong template literal → viết `</script>` (builder từ chối chuỗi `</script` trong mã).
+
+### 2026-11-19 · Claude (PDF: gộp tài liệu tham chiếu + ghi chú thành một khối)
+- `app/compare-pdf.js`: mục "Tài liệu tham chiếu của nhà sản xuất" và khung "Ghi chú" bọc chung `.kp-end` (`break-inside: avoid`) — nếu không đủ chỗ thì cả khối sang trang mới (tái hiện đúng ca chủ dự án báo: so sánh GYLON 3500 + Garlock 9800 → khối nằm trọn trang 4). Test `test-compare-pdf-ui` thêm kiểm tra; PASS 11 dòng. `Material-Finder.html` đã build lại.
+
+### 2026-11-19 · Claude (PDF: chặn đầu/chân trang mặc định của trình duyệt)
+- Lỗi chủ dự án báo: bảng so sánh in ra có dòng `file:///…/Material-Finder.html#results` ở cuối trang — do người dùng bật "Đầu trang và chân trang" trong hộp thoại in Chrome và các ô lề trang còn trống (bảng so sánh không có chân trang).
+- Sửa `pageRules` trong `app/compare-pdf.js`: mọi ô lề không dùng (`@top-left`, `@top-right`, `@bottom-center`, `@bottom-right`, `@bottom-left` khi không có chân trang) khai báo `content: ""`. Kiểm chứng: in bật header/footer → trang đối chứng có ngày + `file:///`, PDF KIDUCO không có. Test `test-compare-pdf-ui` thêm kiểm tra này; PASS 11 dòng. `tools/tests` 49/49, compare-uniform PASS. `Material-Finder.html` đã build lại (sắp lại thứ tự script do lỗi builder Codex).
+
+### 2026-11-18 · Claude (xuất PDF theo mẫu văn bản KIDUCO)
+- `app/compare-pdf.js` viết lại: (1) hộp so sánh → nút "Xuất PDF" → **BẢNG SO SÁNH KỸ THUẬT** A4 ngang; (2) mọi hộp chi tiết (`dialog.detail-dialog` có `.profile-section-card`) → nút "Xuất PDF tài liệu kỹ thuật" trong `.detail-sidebar` → **TÀI LIỆU KỸ THUẬT** A4 dọc. API: `ComparePdf.exportDialog / exportDetail / print / buildDatasheet / buildComparison` (alias `window.KiducoPdf`).
+- Trình bày do chủ dự án duyệt: băng đầu/chân trang + watermark từ mẫu Word `VN_WORD_PORTRAIL`/`VN_WORD_LANDSCAPE` (ảnh trong `app/assets/brand/`, băng đầu trang đã cắt phần nền thừa); Times New Roman 13pt, nội dung đen/xám; không số trang; bảng so sánh không chân trang; bỏ thông tin nội bộ (phân khúc, tồn kho, trạng thái dữ liệu/xác minh); bảng hóa chất chỉ còn hóa chất phù hợp, sắp ABC; biểu đồ p–T lớn + chú thích vùng; tài liệu tham chiếu là tên có gắn link, mục này không bị ngắt trang.
+- Builder: thêm `'compare-pdf.js': 'brand'` vào `INLINE_IMAGE_FILES` (chỉ commit dòng này; phần sửa dở của Codex trong builder vẫn chưa commit). `Material-Finder.html` đã build + sắp lại thứ tự script (lỗi builder Codex vẫn còn).
+- **Lưu ý cho người sửa sau:** đừng viết chuỗi `assets/brand/<tên>` trong chú thích của `compare-pdf.js` — builder sẽ coi là ảnh cần nhúng.
+- Kiểm tra: `test-compare-pdf-ui` PASS trên 11 dòng (chi tiết + so sánh, in PDF thật dọc/ngang); `tools/tests` 49/49; validator 751; compare-uniform, detail-images (1502), locking, seal, gland, bearing isolator, spiral đều PASS.
+
+### 2026-11-18 · Claude (ảnh thực tế cho khóa trục côn)
+- 66/67 bản ghi có ảnh `app/assets/locking-assembly/<id>.webp` (≤600 px, tổng ~1,3 MB) + `images[]` trong database (pageUrl = trang hãng): MAV 27 (trang sản phẩm MAV trên DirectIndustry), RINGFEDER 15 (ringfeder.com), KTR 14 (ktr.com — chỉ thêm `images`, không đổi dữ liệu khác của bản ghi Codex), ETP 5 (etp.se), REACH 5 (cắt từ catalogue PDF REACH, trang 6/8/9/11/24). ETP-EXPRESS R để trống (hãng không có ảnh riêng).
+- Builder: thêm `'locking-assembly-data.js': 'locking-assembly'` vào `INLINE_IMAGE_FILES` để ảnh nhúng base64 vào `Material-Finder.html`. Commit chỉ đúng dòng này (qua patch vào index); phần sửa dở của Codex trong builder vẫn chưa commit. HTML đã build và sắp lại thứ tự script.
+- Test: thêm kiểm tra ảnh trong `locking-assembly-kiduco-brands.test.js`; `tools/tests` 49/49; UI khóa trục côn PASS; bảng so sánh PASS.
+
+### 2026-11-18 · Claude (gán kiểu khóa cho dòng còn "Chưa công bố")
+- Theo mô tả trang sản phẩm hãng: MAV 1061, 1062, 4061, 5061, 6901, 6902, 6002, 1261 → tự định tâm; **MAV 2005 → không tự định tâm** (hãng ghi "not self-centering, self-releasing"); RfN 7012, 7012.2 → không tự định tâm. Thêm nguồn trang sản phẩm vào từng bản ghi. MAV 2005: trang DirectIndustry ghi Mt max 190.000 Nm khác bảng catalogue 562.000 Nm — giữ giá trị bảng, đã ghi chú.
+- Còn trống (nguồn không nêu định tâm, không suy luận): REACH 01/02/04/19, MAV 3012/3022/3023.
+- **Codex lưu ý:** Claude thêm 2 nhãn vào `TYPE_LABELS` trong `app/locking-assembly-finder.js` (`internal-taper-ring` → "Vòng côn lắp trong · không vít", `internal-hydraulic-sleeve` → "Bạc khóa thủy lực"). File này còn phần sửa dở của Codex nên Claude **không commit**; Codex commit giúp cùng phần của mình. `Material-Finder.html` đã build lại (thứ tự script đã sắp lại do lỗi builder nêu ở mục trước).
+- Kiểm tra: validator 751; `tools/tests` 48/48; `test-locking-assembly-ui` PASS (67); `test-compare-uniform-ui` PASS; app không lỗi console.
+
+### 2026-11-18 · Claude (build dữ liệu khóa trục côn lên app — chủ dự án cho phép sửa file trong việc của Codex)
+- Chạy `tools/build-locking-assembly-data.js` → `app/locking-assembly-data.js` có 67 sản phẩm (KTR 14, MAV 27, RINGFEDER 15, REACH 5, ETP 6).
+- Sửa 1 dòng `app/app.js` (`productLineStatus` → thêm `locking_assembly:'LOCKING_ASSEMBLY_DATA'`): trước đó menu ghi "231 sản phẩm" (số của gioăng tấm).
+- **Lỗi trong builder Codex đang sửa dở (`tools/build/build-standalone-html.js`, chưa commit):** vòng lặp `ensureTemplateScripts` duyệt ngược rồi chèn trước marker → các khối script bị **đảo ngược thứ tự** (app.js chạy trước data.js), app hỏng ("Cannot read properties of undefined (reading 'create')"). Test `tools/test-locking-assembly-build.js` của Codex đang báo đúng lỗi này. Claude **không sửa builder**; chỉ sắp lại thứ tự khối script trong `Material-Finder.html` (file sinh, gitignore) theo `app/index.template`. Codex cần sửa vòng lặp (duyệt xuôi, hoặc chèn sau marker) trước khi build lần sau.
+- Kiểm tra: `tools/tests` 48/48; `test-locking-assembly-ui` PASS (67), `test-compare-uniform-ui` PASS, `test-seal-ui` PASS; app không lỗi console. Không commit các file Codex đang sửa (`app/locking-assembly-finder.js`, builder, `tools/test-locking-assembly-*.js`).
+
+### 2026-11-18 · Claude (thêm 15 bản ghi MAV ngoài Standard Series)
+- Theo yêu cầu chủ dự án ("thêm đi"): thêm MAV 2500, 4061 L, 3505, 3705, 4005, 306 series (3061/3062/3063 gộp 1 bản ghi như trang hãng), 4071, 1800, 1071, 1072, 7107, 3012, 3022, 3023, 6061 — `needs-review`, nguồn = trang sản phẩm MAV trên DirectIndustry + danh mục KIDUCO.
+- Có mô-men min/max, kiểu định tâm và cố định dọc trục moay-ơ theo mô tả hãng; **không có dải đường kính trục** (nguồn không ghi) → không điền `shaft_min_mm/shaft_max_mm`, có ghi chú. 3012/3022/3023 chưa gán kiểu khóa (nguồn không nêu định tâm).
+- Validator OK 751 sản phẩm; test database 14/14; toàn bộ `tools/tests` 47/48 — vẫn chỉ lỗi `standalone-html` do `app/locking-assembly-finder.js` của Codex chưa commit/build. Codex cần chạy lại builder dữ liệu khóa trục côn.
+
+### 2026-11-18 · Claude (4 hãng khóa trục côn KIDUCO đang bán)
+- Thêm hãng `mav`, `reach`, `etp`, `ringfeder` vào `database/_system/brands.json` (chủ dự án duyệt).
+- Thêm **38 bản ghi** `needs-review` vào `database/catalogs/industrial/locking-assembly/products.json` (không sửa 14 bản ghi KTR): MAV Standard Series 12 series (1061, 1062, 2005, 3003, 4061, 1008, 5061, 6901, 6902, 6002, 6903, 1261), RINGFEDER 15 series RfN, REACH 01/02/03/04/19, ETP CLASSIC/EXPRESS/EXPRESS R/MINI/POWER/TECHNO. Mỗi bản ghi có `shaft_min_mm/shaft_max_mm`, mô-men (trừ ETP-EXPRESS R), nhiệt độ khi nguồn nêu; nguồn gồm tài liệu hãng + trang danh mục KIDUCO. Inventory: `database/_incoming/locking-assembly/kiduco-brands-research.json`.
+- **Kiểu khóa mới** (Codex cần thêm nhãn trong `TYPE_LABELS` của finder): `internal-taper-ring` (MAV 3003, REACH 03 — vòng côn không vít), `internal-hydraulic-sleeve` (ETP — bạc thủy lực). Bản ghi nguồn không nêu rõ định tâm thì **không gán** `assembly_type` (MAV 1061/1062/2005/4061/5061/6901/6902/6002/1261, RfN 7012/7012.2, REACH 01/02/04/19) — có ghi chú trong `notes`.
+- Số liệu MAV và REACH đọc thủ công từ bảng ảnh catalogue → cần đối chiếu trước khi báo giá. Tên series MAV 6002 đọc từ tiêu đề trang bị cắt, cần xác nhận.
+- Còn dở: 17 mã MAV KIDUCO bán nhưng không có trong catalogue chuẩn (2500, 4061L, 3505, 3705, 4005, 3061/3062/3063, 4071, 1800, 1071, 1072, 7107, 3012, 3022, 3023, 6061) — chưa có bảng số từ nguồn hãng nên chưa tạo bản ghi (ghi ở mục `pending` của inventory).
+- Test: `locking-assembly-data.test.js` nay chỉ kiểm 14 bản ghi KTR (lọc theo brand); thêm `locking-assembly-kiduco-brands.test.js`. Validator OK 736 sản phẩm / 27 hãng; `database-foundation` 10/10. Toàn bộ `tools/tests` 47/48 — lỗi duy nhất là `standalone-html` do `app/locking-assembly-finder.js` Codex đang sửa dở chưa build, không thuộc commit này. **Codex cần chạy lại builder `tools/build-locking-assembly-data.js`** để runtime có dữ liệu 4 hãng.
+
+### 2026-11-18 · Claude (dòng "Phớt làm kín" lên app)
+- Dữ liệu Codex bàn giao (d7b5e28, 46 bản ghi) nay hiện trong app. Dòng `seal` chuyển "planned" → "active".
+- Bộ build mới `tools/build-seal-data.js`: `database/catalogs/sealing/seal/products.json` → `app/seal-data.js` (`window.SEAL_DATA`), một chiều, giữ null cho giá trị hãng không công bố. Không dùng `tools/migration` (category vẫn `migrationStatus: "partial"` như Codex đặt).
+- Finder mới `app/seal-finder.js` (`window.SealFinder`): cột tiêu chí "Điều kiện làm việc · STAMP + tốc độ" (đường kính trục, nhiệt độ, loại phớt, áp suất, vận tốc bề mặt) → "Yêu cầu bổ sung" (vật liệu) → "Hãng và tồn kho". Giới hạn null không lọt bộ lọc; đường kính trục chỉ loại khi hãng có dải cỡ. Mã `deprecated` (GARTHANE 9220) vẫn hiện, có nhãn đỏ `.seal-status-badge` "Ngừng sản xuất". Hộp chi tiết khung `detail-dialog` 4 mục; so sánh theo khuôn chung + "Thông tin bổ sung".
+- Ảnh: 34/46 mã có ảnh riêng trên legacy.garlock.com (trang danh mục heavy-duty / general-purpose / specialty / PTFE / component / cartridge / CHEVRON / GARTHANE / POLYTOP / SLUDGE-PAK) → webp trong `app/assets/seal/` (~234 KB), database thêm `images[]` (file + pageUrl). 12 mã không có ảnh riêng (Model 21, 26R1, 26HR, 59G1, 62, 151, 154, PS-I, Roll Balance, 3 mã khí nén KIDUCO) → để trống. CHEVRON V-ring dùng ảnh Style 433 của trang CHEVRON.
+- `app/app.js`: thêm `ACTIVE_LINE_CONFIG.seal`, `sealFinder`, bật/tắt khung, activate/deactivate, reset; sửa `productLineStatus` thiếu `bearing_isolator` (menu từng hiện 231 thay vì 7) và thêm `seal`. Khung `#sealFilters` / `#sealResults` thêm vào cả `app/index.template` và `Material-Finder.html`.
+- Test mới: `tools/test-seal-build.js`, `tools/test-seal-ui.js` (cổng 9340); `test-compare-uniform-ui.js` gồm 10 dòng; `test-detail-images-ui.js` quét thêm 46 mã (0 tràn).
+- **Cho Codex / bên sau:** khi sửa `database/catalogs/sealing/seal/products.json`, chạy `node tools/build-seal-data.js` rồi `node tools/build/build-standalone-html.js` để app cập nhật.
+
+### 2026-11-18 · Claude (đưa phớt cách li ổ trục vào app)
+- Chủ dự án yêu cầu Claude đưa dòng này vào app ("đưa vào đi"), thay cho việc ChatGPT đang tạm dừng. Mục "Chặn ổ trục: việc cần làm khi tiếp tục" bên dưới đã được Claude làm xong.
+- `app/app.js`: thêm `ACTIVE_LINE_CONFIG.bearing_isolator`, khởi tạo `bearingIsolatorFinder`, bật/tắt khung lọc + kết quả, activate/deactivate, nút đặt lại, phụ đề cột tiêu chí. Dòng chuyển từ "planned" sang "active".
+- `app/bearing-isolator-finder.js`: ảnh thật của hãng thay hình vẽ (không có ảnh → để trống); bỏ nút "Xem chi tiết" trên thẻ (mở bằng ảnh / tên như các dòng khác); so sánh theo khuôn chung + "Thông tin bổ sung"; áp suất `null` → "Chưa công bố", 0 → "Áp suất khí quyển (ambient)"; thêm "Dải cỡ trục"; lọc đường kính trục theo `shaft_min_mm/shaft_max_mm` (dòng chưa công bố dải cỡ vẫn giữ); biểu tượng tìm kiếm `search-icon`.
+- Ảnh: 7 ảnh sản phẩm từ legacy.garlock.com (FLOOD-GARD lấy ở trang danh mục KLOZURE) → webp 480px trong `app/assets/bearing-isolator/` (~70 KB), database: `images[].file` + `specifications.image`; `build-standalone-html.js` nhúng thư mục này.
+- Test mới `tools/test-bearing-isolator-ui.js` (cổng 9339); thêm `bearing_isolator` vào `test-compare-uniform-ui.js`; `test-detail-images-ui.js` tự quét thêm 7 sản phẩm. Baseline cập nhật (chỉ BEARING_ISOLATOR_DATA, thêm `image`).
+
+### 2026-11-18 · Claude (dữ liệu phớt cách li ổ trục)
+- Danh mục "Phớt Cách Li Ổ Trục" trên kiduco.com.vn chỉ có hãng Garlock, 7 dòng KLOZURE. Database trước đó có 5; đã thêm **PUR-GARD™** và **MICRO-TEC® II** (nguồn: trang KIDUCO, trang sản phẩm legacy.garlock.com, brochure PUR-GARD 2018, flyer MICRO-TEC II 2015, brochure họ sản phẩm 2017). Cả hai `needs-review`.
+- Bổ sung trường mới `shaft_min_mm` / `shaft_max_mm` (dải cỡ trục, cấu hình có bích) cho GUARDIAN 22,2–590,6, SGi 22,2–152,4, ISO-GARD 22,2–279,4, MICRO-TEC II 22,2–590,6 mm (brochure 2017). FLOOD-GARD, Split GUARDIAN, PUR-GARD: hãng không nêu → không có trường này.
+- MICRO-TEC II: `pressure_max_bar: null` (hãng không công bố); mâu thuẫn nhiệt độ min (-34 °C flyer 2015 / -30 °C brochure 2017) ghi trong `notes`. PUR-GARD: `origin: "Chưa công bố"`, áp suất "Ambient" → 0.
+- Đã dựng lại `app/bearing-isolator-data.js` từ database (`build-runtime-data.js --global BEARING_ISOLATOR_DATA`) và cập nhật baseline (chỉ `BEARING_ISOLATOR_DATA` đổi). Test đếm sản phẩm: 638 (database-foundation), 7 (runtime-parity).
+- **Cho ChatGPT (finder chặn ổ trục):** `app/bearing-isolator-finder.js` chưa dùng `shaft_min_mm/shaft_max_mm` và cần chịu được `pressure_max_bar: null`. Claude không sửa file finder.
+
+### 2026-11-18 · Claude (ảnh tràn khung trong hộp chi tiết)
+- Chủ dự án báo một số ảnh tràn khỏi khung khi mở chi tiết. Đã đo mọi sản phẩm ở mọi dòng (máy tính + điện thoại): chỉ gioăng xoắn bị (36/36).
+- Nguyên nhân: `spiral-wound-finder.js` đặt khung hình của thẻ `.shaft-coupling-visual` (min-height 190px, padding 18px, display grid) vào `.detail-sidebar-image` (cao 180px, padding 20px). Khớp nối trục không bị vì có `.shaft-coupling-detail-image` riêng.
+- Sửa bằng CSS chung trong `app/styles.css` (sau `.detail-sidebar-image img`): khung hình trong khung chi tiết cao cố định 140px, ảnh/SVG cao 140px + object-fit contain. Không sửa file finder.
+- Test mới `tools/test-detail-images-ui.js` (cổng 9338, chạy ~2–3 phút): mở chi tiết toàn bộ 631 sản phẩm ở 2 khổ màn hình, bắt lỗi nếu ảnh nhô ra khỏi khung.
+
+### 2026-11-18 · Claude (mục "Thông tin bổ sung" trong bảng so sánh)
+- Khuôn chung `app/compare-table.js` có thêm tùy chọn `extra: p => [[nhãn, giá trị, {html|lines}?], …]` → mục cuối "N · Thông tin bổ sung" (hàng `.compare-extra-row`). Gộp nhãn của mọi sản phẩm, hàng chỉ hiện khi ít nhất một sản phẩm có dữ liệu, ô thiếu "—"; "Tài liệu hãng", ghi chú, lưu ý luôn ở cuối. Hàm phụ: `CompareTable.extraSection` (bìa gasket dùng trong `app.js`), `CompareTable.links` (danh sách tài liệu dạng liên kết).
+- Bìa gasket (mục 10): mô tả, màu, ngành ứng dụng (KLINGER industries / segment), ứng dụng, môi chất khuyến nghị/hạn chế, giới hạn vận hành khuyến nghị (Garlock), P×T theo độ dày (Garlock), điểm p–T 1/2/3 mm + ảnh đồ thị p–T (KLINGER), tóm tắt p–T (Frenzelit/catalogue), phiên bản TDS, tài liệu hãng (datasheet/MSDS/hạn lưu kho/tài liệu Frenzelit/manual Garlock kèm trang), ghi chú của hãng, lưu ý / dữ liệu còn thiếu.
+- Các dòng khác: dây tết chèn (đặc điểm, ứng dụng, tiêu chuẩn, chất bôi trơn, nhiệt độ hơi, quy cách, ghi chú, tài liệu), gioăng xoắn (đặc điểm, ứng dụng, tiêu chuẩn, kiểu kết cấu có sẵn, môi chất, độ dày, quy cách, tài liệu), phớt trục quay (mô tả, tài liệu), động cơ hộp số (mô tả, tài liệu), khớp nối trục (mỗi dòng `technical_specs` thành một hàng, tài liệu). Béc phun / đệm khớp nối chưa có mục này (không thấy trường dư).
+- Link `klinger.co.at` trong "Tài liệu hãng" nhiều cái đã chết (đã ghi nhận trong `database/reports/verification/link-check.json`).
+- Test: `tools/test-compare-uniform-ui.js` kiểm tra mục bổ sung (cuối bảng, mọi hàng có dữ liệu, cặp KLINGER C-4240 vs Garlock 3500 đủ các hàng riêng); `test-spiral-compare-ui.js`, `test-gland-packing-ui.js` chỉ đếm dòng thông số cơ bản.

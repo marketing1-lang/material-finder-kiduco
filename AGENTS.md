@@ -12,6 +12,7 @@ Phải đọc theo thứ tự:
 2. `database/_system/rules/AI-DATA-RULES.md`
 3. `database/_system/rules/DATA-WORKFLOW.md`
 4. Registry và schema liên quan trong `database/_system`
+5. Khi tìm / bổ sung dữ liệu một dòng sản phẩm: `docs/coordination/HUONG-DAN-NGHIEN-CUU-DU-LIEU.md` (chuẩn "đủ", thứ tự nguồn, xử lý bảng scan / ô gộp / ảnh, danh sách kiểm tra trước khi báo xong)
 
 ## Nguồn dữ liệu chuẩn
 
@@ -38,12 +39,22 @@ Phải đọc theo thứ tự:
 
 ## Phối hợp giữa các AI
 
-Nhiều AI (Claude, ChatGPT/Codex, …) cùng làm trong thư mục này. Các AI không liên lạc trực tiếp được với nhau; phối hợp qua `docs/coordination/BANG-PHAN-VIEC.md` và lịch sử git. Chủ dự án quyết định cuối cùng.
+Nhiều AI (Claude, ChatGPT/Codex, …) cùng làm trong thư mục này. Các AI không liên lạc trực tiếp được với nhau; phối hợp qua các file trong `docs/coordination/` và lịch sử git. Chủ dự án quyết định cuối cùng.
+
+File phối hợp:
+
+- `docs/coordination/BANG-PHAN-VIEC.md` — **bảng nhận việc chung** (một chỗ duy nhất): ai đang làm gì, file nào đang bị giữ.
+- `docs/coordination/NHAT-KY-CLAUDE.md` — nhật ký bàn giao của Claude (chỉ Claude ghi).
+- `docs/coordination/NHAT-KY-CODEX.md` — nhật ký bàn giao của Codex/ChatGPT (chỉ Codex/ChatGPT ghi).
+- `docs/coordination/HUONG-DAN-NGHIEN-CUU-DU-LIEU.md` — chuẩn nghiên cứu và bóc tách dữ liệu.
+- `docs/coordination/luu-tru/` — việc xong và nhật ký cũ.
+
+Chia việc mặc định (trừ khi chủ dự án giao khác): AI nghiên cứu (thường là Codex) tìm nguồn và bóc tách **đầy đủ** vào `database/_incoming/`; AI hoàn thiện (thường là Claude) kiểm tra, đưa vào `database/catalogs/`, lên app và viết test giao diện. Chi tiết trong file hướng dẫn nghiên cứu.
 
 Trước khi sửa bất kỳ file nào:
 
 1. Chạy `git status` và `git log --oneline -10` để xem trạng thái và việc vừa làm.
-2. Đọc `docs/coordination/BANG-PHAN-VIEC.md`.
+2. Đọc `docs/coordination/BANG-PHAN-VIEC.md`, rồi **3 mục mới nhất** của `NHAT-KY-CLAUDE.md` và **3 mục mới nhất** của `NHAT-KY-CODEX.md` (chú ý dòng "Yêu cầu cho bên kia").
 3. Không sửa file/thư mục đang nằm trong một việc `đang làm` của AI khác. Nếu bắt buộc phải sửa, dừng lại và hỏi chủ dự án.
 4. Ghi việc mình định làm vào bảng: tên AI, trạng thái `đang làm`, danh sách file/thư mục sẽ sửa.
 
@@ -51,7 +62,8 @@ Khi làm xong một bước có thể kiểm tra được (không đợi xong c�
 
 1. Chạy các lệnh kiểm tra bắt buộc bên dưới (nếu có đụng database).
 2. Commit ngay, chỉ gồm file của bước đó. Mở đầu message bằng tên AI, ví dụ `[claude] ...` hoặc `[codex] ...`.
-3. Cập nhật trạng thái trong bảng và thêm một mục vào "Nhật ký bàn giao": đã làm gì, còn dở gì, bên sau cần biết gì.
+3. Cập nhật trạng thái trong bảng và thêm một mục lên **đầu** nhật ký của mình theo mẫu trong file: đã làm gì, còn dở / bỏ qua gì, kiểm tra gì, **yêu cầu cho bên kia**.
+4. Bảng chỉ giữ việc chưa xong và khoảng 10 việc xong gần nhất; nhật ký chỉ giữ khoảng 2 ngày gần nhất. Phần cũ hơn chuyển nguyên văn sang `docs/coordination/luu-tru/`.
 
 Không được: `git push --force`, `git reset --hard`, xóa nhánh, viết lại lịch sử, hoặc commit thay đổi của AI khác vào commit của mình mà không ghi rõ.
 
