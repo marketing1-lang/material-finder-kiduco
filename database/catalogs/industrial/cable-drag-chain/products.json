@@ -79,7 +79,15 @@
     "notes": [
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck07-f.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck07-f-fixed-frame-plastic-light-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -174,7 +182,15 @@
     "notes": [
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck10-f.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck10-f-fixed-frame-plastic-light-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -291,7 +307,15 @@
     "notes": [
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck15-a.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck15-a-openable-from-inner-side-plastic-light-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -408,7 +432,15 @@
     "notes": [
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck15-b.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck15-b-openable-from-outside-plastic-light-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -525,7 +557,15 @@
     "notes": [
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck15-f.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck15-f-fixed-frame-plastic-light-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -644,7 +684,15 @@
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
       "Danh sách bán kính uốn trong bảng kích thước (38, 75, 100 mm) khác bảng bán kính uốn/H trên cùng trang (38 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck18-a.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck18-a-openable-from-inner-side-plastic-light-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -763,7 +811,15 @@
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
       "Danh sách bán kính uốn trong bảng kích thước (38, 75, 100 mm) khác bảng bán kính uốn/H trên cùng trang (38 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck18-b.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck18-b-openable-from-outside-plastic-light-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -837,7 +893,15 @@
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
       "Danh sách bán kính uốn trong bảng kích thước (38, 75, 100 mm) khác bảng bán kính uốn/H trên cùng trang (38 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck18-f.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck18-f-fixed-frame-plastic-light-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -906,7 +970,15 @@
     "notes": [
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck20-f.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck20-f-fixed-frame-plastic-light-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -1014,7 +1086,15 @@
     "notes": [
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck20-y.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck20-y-half-covered-plastic-light-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -1165,7 +1245,15 @@
     "notes": [
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck24-a.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck24-a-openable-from-inner-side-plastic-light-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -1316,7 +1404,15 @@
     "notes": [
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck24-b.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck24-b-openable-from-outside-plastic-light-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -1451,7 +1547,15 @@
     "notes": [
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck24-f.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck24-f-fixed-frame-plastic-light-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -1629,7 +1733,15 @@
     "notes": [
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck34-a.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck34-a-open-frame-plastic-light-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -1698,7 +1810,15 @@
     "notes": [
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck41-f.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck41-f-fixed-frame-plastic-light-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -1849,7 +1969,15 @@
     "notes": [
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck25-a.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck25-a-open-frame-plastic-medium-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -2000,7 +2128,15 @@
     "notes": [
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck30-a.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck30-a-open-frame-plastic-medium-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -2280,7 +2416,15 @@
     "notes": [
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck35-a.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck35-a-open-frame-plastic-medium-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -2434,7 +2578,15 @@
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
       "Danh sách bán kính uốn trong bảng kích thước (75, 100, 125, 150 mm) khác bảng bán kính uốn/H trên cùng trang (50, 75, 100, 125, 150 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck35-k.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck35-k-closed-cover-plastic-medium-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -2588,7 +2740,15 @@
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
       "Danh sách bán kính uốn trong bảng kích thước (75, 100, 125, 150 mm) khác bảng bán kính uốn/H trên cùng trang (50, 75, 100, 125, 150 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck35-y.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck35-y-half-covered-plastic-medium-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -2691,7 +2851,15 @@
     "notes": [
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck36-a.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck36-a-open-frame-plastic-medium-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -2985,7 +3153,15 @@
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
       "Danh sách bán kính uốn trong bảng kích thước (75, 100, 125, 150, 200, 250 mm) khác bảng bán kính uốn/H trên cùng trang (75, 100, 150, 200, 250 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck42-a.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck42-a-open-frame-plastic-medium-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -3125,7 +3301,15 @@
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
       "Danh sách bán kính uốn trong bảng kích thước (100, 150, 200, 250 mm) khác bảng bán kính uốn/H trên cùng trang (75, 100, 150, 200, 250 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck42-k.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck42-k-closed-cover-plastic-medium-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -3265,7 +3449,15 @@
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
       "Danh sách bán kính uốn trong bảng kích thước (100, 150, 200, 250 mm) khác bảng bán kính uốn/H trên cùng trang (75, 100, 150, 200, 250 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck42-y.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck42-y-half-covered-plastic-medium-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -3484,7 +3676,15 @@
     "notes": [
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck40-a.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck40-a-open-frame-plastic-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -3586,7 +3786,15 @@
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
       "Danh sách bán kính uốn trong bảng kích thước (125, 150, 200, 250, 300 mm) khác bảng bán kính uốn/H trên cùng trang (75, 100, 125, 150, 200, 250, 300 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck40-k.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck40-k-closed-cover-plastic-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -3688,7 +3896,15 @@
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
       "Danh sách bán kính uốn trong bảng kích thước (125, 150, 200, 250, 300 mm) khác bảng bán kính uốn/H trên cùng trang (75, 100, 125, 150, 200, 250, 300 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck40-y.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck40-y-half-covered-plastic-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -3850,7 +4066,15 @@
     "notes": [
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck40-al.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck40-al-aluminium-open-frame-plastic-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -4003,7 +4227,15 @@
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
       "Danh sách bán kính uốn trong bảng kích thước (125, 150, 200, 250, 300 mm) khác bảng bán kính uốn/H trên cùng trang (75, 100, 125, 150, 200, 250, 300 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck40-alk.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck40-alk-aluminium-closed-cover-plastic-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -4198,7 +4430,15 @@
     "notes": [
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck60-a.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck60-a-open-frame-plastic-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -4322,7 +4562,15 @@
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
       "Danh sách bán kính uốn trong bảng kích thước (150, 200, 250, 300 mm) khác bảng bán kính uốn/H trên cùng trang (100, 150, 200, 250, 300 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck60-k.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck60-k-closed-cover-plastic-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -4446,7 +4694,15 @@
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
       "Danh sách bán kính uốn trong bảng kích thước (150, 200, 250, 300 mm) khác bảng bán kính uốn/H trên cùng trang (100, 150, 200, 250, 300 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck60-y.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck60-y-half-covered-plastic-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -4590,7 +4846,15 @@
     "notes": [
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck60-al.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck60-al-aluminium-open-frame-plastic-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -4730,7 +4994,15 @@
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
       "Danh sách bán kính uốn trong bảng kích thước (150, 200, 250, 300 mm) khác bảng bán kính uốn/H trên cùng trang (100, 150, 200, 250, 300 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck60-alk.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck60-alk-aluminium-closed-cover-plastic-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -4898,7 +5170,15 @@
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
       "Danh sách bán kính uốn trong bảng kích thước (100, 125, 150, 200, 250, 300 mm) khác bảng bán kính uốn/H trên cùng trang (100, 150, 200, 250, 300 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck60-1-al.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck60-1-al-aluminium-open-frame-plastic-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -5081,7 +5361,15 @@
     "notes": [
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck80-a.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck80-a-openable-from-inner-side-plastic-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -5216,7 +5504,15 @@
     "notes": [
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck80-al.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck80-al-aluminium-open-frame-plastic-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -5367,7 +5663,15 @@
     "notes": [
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck80-1-al.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck80-1-al-aluminium-open-frame-plastic-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -5480,7 +5784,15 @@
       "Hãng không công bố khối lượng (kg/m).",
       "Danh sách bán kính uốn trong bảng kích thước (75, 100, 150, 200, 250, 300, 400 mm) khác bảng bán kính uốn/H trên cùng trang (75, 100, 150, 200, 250, 300, 450 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck45-al.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck45-al-aluminium-open-frame-plastic-ultra-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -5587,7 +5899,15 @@
       "Hãng không công bố khối lượng (kg/m).",
       "Danh sách bán kính uốn trong bảng kích thước (200, 250, 300, 450 mm) khác bảng bán kính uốn/H trên cùng trang (75, 100, 150, 200, 250, 300, 450 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck45-aly.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck45-aly-aluminium-half-covered-plastic-ultra-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -5694,7 +6014,15 @@
       "Hãng không công bố khối lượng (kg/m).",
       "Danh sách bán kính uốn trong bảng kích thước (200, 250, 300, 450 mm) khác bảng bán kính uốn/H trên cùng trang (75, 100, 150, 200, 250, 300, 450 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck45-alk.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck45-alk-aluminium-closed-cover-plastic-ultra-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -5807,7 +6135,15 @@
       "Hãng không công bố chiều cao trong (ô \"-\").",
       "Hãng không công bố khối lượng (kg/m)."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck45-b.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck45-b-special-designed-aluminium-plastic-ultra-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -5919,7 +6255,15 @@
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
       "Hãng không công bố khối lượng (kg/m)."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck62-al.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck62-al-aluminium-open-frame-plastic-ultra-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -6028,7 +6372,15 @@
       "Hãng không công bố khối lượng (kg/m).",
       "Danh sách bán kính uốn trong bảng kích thước (200, 250, 300, 350, 450 mm) khác bảng bán kính uốn/H trên cùng trang (100, 150, 200, 250, 300, 350, 450 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck62-aly.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck62-aly-aluminium-half-covered-plastic-ultra-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -6137,7 +6489,15 @@
       "Hãng không công bố khối lượng (kg/m).",
       "Danh sách bán kính uốn trong bảng kích thước (200, 250, 300, 350, 450 mm) khác bảng bán kính uốn/H trên cùng trang (100, 150, 200, 250, 300, 350, 450 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck62-alk.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck62-alk-aluminium-closed-cover-plastic-ultra-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -6250,7 +6610,15 @@
       "Hãng không công bố chiều cao trong (ô \"-\").",
       "Hãng không công bố khối lượng (kg/m)."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck62-b.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck62-b-special-designed-aluminium-plastic-ultra-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -6353,7 +6721,15 @@
       "Hãng không công bố khối lượng (kg/m).",
       "Danh sách bán kính uốn trong bảng kích thước (150, 200, 250, 300, 350, 450 mm) khác bảng bán kính uốn/H trên cùng trang (150, 200, 250, 300, 350 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck75-al.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck75-al-aluminium-open-frame-plastic-ultra-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -6454,7 +6830,15 @@
       "Hãng không công bố khối lượng (kg/m).",
       "Danh sách bán kính uốn trong bảng kích thước (200, 250, 300, 350, 450 mm) khác bảng bán kính uốn/H trên cùng trang (150, 200, 250, 300, 350 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck75-aly.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck75-aly-aluminium-half-covered-plastic-ultra-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -6555,7 +6939,15 @@
       "Hãng không công bố khối lượng (kg/m).",
       "Danh sách bán kính uốn trong bảng kích thước (200, 250, 300, 350, 450 mm) khác bảng bán kính uốn/H trên cùng trang (150, 200, 250, 300, 350 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck75-alk.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck75-alk-aluminium-closed-cover-plastic-ultra-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -6659,7 +7051,15 @@
       "Hãng không công bố khối lượng (kg/m).",
       "Danh sách bán kính uốn trong bảng kích thước (150, 200, 250, 300, 350, 450 mm) khác bảng bán kính uốn/H trên cùng trang (150, 200, 250, 300, 350 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck75-b.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck75-b-special-designed-aluminium-plastic-ultra-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -6747,7 +7147,15 @@
       "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
       "Hãng không công bố khối lượng (kg/m)."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck110-al.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck110-al-aluminium-open-frame-plastic-ultra-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -6834,7 +7242,15 @@
       "Hãng không công bố khối lượng (kg/m).",
       "Danh sách bán kính uốn trong bảng kích thước (300, 600 mm) khác bảng bán kính uốn/H trên cùng trang (200, 300, 600 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck110-aly.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck110-aly-aluminium-half-covered-plastic-ultra-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -6921,7 +7337,15 @@
       "Hãng không công bố khối lượng (kg/m).",
       "Danh sách bán kính uốn trong bảng kích thước (300, 600 mm) khác bảng bán kính uốn/H trên cùng trang (200, 300, 600 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck110-alk.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck110-alk-aluminium-closed-cover-plastic-ultra-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -7010,7 +7434,15 @@
       "Hãng không công bố chiều cao trong (ô \"-\").",
       "Hãng không công bố khối lượng (kg/m)."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-ck110-b.webp",
+        "pageUrl": "https://www.cks.com.tr/en/ck110-b-special-designed-aluminium-plastic-ultra-heavy-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -7087,7 +7519,15 @@
       "Hãng không công bố khối lượng (kg/m).",
       "Hãng không công bố nhiệt độ làm việc cho dòng thép."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-cs22-a.webp",
+        "pageUrl": "https://www.cks.com.tr/en/cs22-a-open-frame-steel-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -7165,7 +7605,15 @@
       "Hãng không công bố khối lượng (kg/m).",
       "Hãng không công bố nhiệt độ làm việc cho dòng thép."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-cs22-b.webp",
+        "pageUrl": "https://www.cks.com.tr/en/cs22-b-special-designed-aluminium-steel-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -7248,7 +7696,15 @@
       "Hãng không công bố khối lượng (kg/m).",
       "Hãng không công bố nhiệt độ làm việc cho dòng thép."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-cs30-a.webp",
+        "pageUrl": "https://www.cks.com.tr/en/cs30-a-open-frame-steel-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -7330,7 +7786,15 @@
       "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
       "Danh sách bán kính uốn trong bảng kích thước (150 mm) khác bảng bán kính uốn/H trên cùng trang (75, 150 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-cs30-k.webp",
+        "pageUrl": "https://www.cks.com.tr/en/cs30-k-closed-cover-steel-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -7414,7 +7878,15 @@
       "Hãng không công bố khối lượng (kg/m).",
       "Hãng không công bố nhiệt độ làm việc cho dòng thép."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-cs30-b.webp",
+        "pageUrl": "https://www.cks.com.tr/en/cs30-b-special-designed-aluminium-steel-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -7515,7 +7987,15 @@
       "Hãng không công bố khối lượng (kg/m).",
       "Hãng không công bố nhiệt độ làm việc cho dòng thép."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-cs45-a.webp",
+        "pageUrl": "https://www.cks.com.tr/en/cs45-a-open-frame-steel-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -7613,7 +8093,15 @@
       "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
       "Danh sách bán kính uốn trong bảng kích thước (150, 200, 250 mm) khác bảng bán kính uốn/H trên cùng trang (75, 100, 150, 200, 250 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-cs45-k.webp",
+        "pageUrl": "https://www.cks.com.tr/en/cs45-k-closed-cover-steel-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -7715,7 +8203,15 @@
       "Hãng không công bố khối lượng (kg/m).",
       "Hãng không công bố nhiệt độ làm việc cho dòng thép."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-cs45-b.webp",
+        "pageUrl": "https://www.cks.com.tr/en/cs45-b-special-designed-aluminium-steel-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -7822,7 +8318,15 @@
       "Hãng không công bố khối lượng (kg/m).",
       "Hãng không công bố nhiệt độ làm việc cho dòng thép."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-cs60-a.webp",
+        "pageUrl": "https://www.cks.com.tr/en/cs60-a-open-frame-steel-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -7926,7 +8430,15 @@
       "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
       "Danh sách bán kính uốn trong bảng kích thước (200, 250, 300, 400 mm) khác bảng bán kính uốn/H trên cùng trang (100, 150, 200, 250, 300, 400 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-cs60-k.webp",
+        "pageUrl": "https://www.cks.com.tr/en/cs60-k-closed-cover-steel-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -8034,7 +8546,15 @@
       "Hãng không công bố khối lượng (kg/m).",
       "Hãng không công bố nhiệt độ làm việc cho dòng thép."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-cs60-b.webp",
+        "pageUrl": "https://www.cks.com.tr/en/cs60-b-special-designed-aluminium-steel-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -8135,7 +8655,15 @@
       "Hãng không công bố khối lượng (kg/m).",
       "Hãng không công bố nhiệt độ làm việc cho dòng thép."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-cs75-a.webp",
+        "pageUrl": "https://www.cks.com.tr/en/cs75-steel-open-frame-serie",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -8235,7 +8763,15 @@
       "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
       "Danh sách bán kính uốn trong bảng kích thước (200, 250, 300, 450 mm) khác bảng bán kính uốn/H trên cùng trang (150, 200, 250, 300, 450 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-cs75-k.webp",
+        "pageUrl": "https://www.cks.com.tr/en/cs75-k-closed-cover-steel-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -8337,7 +8873,15 @@
       "Hãng không công bố khối lượng (kg/m).",
       "Hãng không công bố nhiệt độ làm việc cho dòng thép."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-cs75-b.webp",
+        "pageUrl": "https://www.cks.com.tr/en/cs75-b-special-designed-aluminium-steel-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -8456,7 +9000,15 @@
       "Hãng không công bố khối lượng (kg/m).",
       "Hãng không công bố nhiệt độ làm việc cho dòng thép."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-cs110-a.webp",
+        "pageUrl": "https://www.cks.com.tr/en/cs110-a-open-frame-steel-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -8570,7 +9122,15 @@
       "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
       "Danh sách bán kính uốn trong bảng kích thước (400, 500, 600, 800, 1000 mm) khác bảng bán kính uốn/H trên cùng trang (250, 300, 350, 400, 500, 600, 800, 1000 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-cs110-k.webp",
+        "pageUrl": "https://www.cks.com.tr/en/cs110-k-closed-cover-steel-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -8690,7 +9250,15 @@
       "Hãng không công bố khối lượng (kg/m).",
       "Hãng không công bố nhiệt độ làm việc cho dòng thép."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-cs110-b.webp",
+        "pageUrl": "https://www.cks.com.tr/en/cs110-b-special-designed-aluminium-steel-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -8808,7 +9376,15 @@
       "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
       "Danh sách bán kính uốn trong bảng kích thước (400, 500, 600, 700, 900, 1100, 1400 mm) khác bảng bán kính uốn/H trên cùng trang (400, 500, 600, 700, 800, 900, 1100, 1400 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-cs180-a.webp",
+        "pageUrl": "https://www.cks.com.tr/en/cs180-a-open-frame-steel-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -8926,7 +9502,15 @@
       "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
       "Danh sách bán kính uốn trong bảng kích thước (400, 500, 600, 700, 900, 1100, 1400 mm) khác bảng bán kính uốn/H trên cùng trang (400, 500, 600, 700, 800, 900, 1100, 1400 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-cs180-k.webp",
+        "pageUrl": "https://www.cks.com.tr/en/cs180-k-closed-cover-steel-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -9009,7 +9593,15 @@
       "Trang hãng không công bố bảng kích thước cho mã này; cần catalogue CKS để bổ sung.",
       "Hãng không công bố nhiệt độ làm việc cho dòng thép."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-cs180-b.webp",
+        "pageUrl": "https://www.cks.com.tr/en/cs180-b-special-designed-aluminium-steel-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -9121,7 +9713,15 @@
       "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
       "Danh sách bán kính uốn trong bảng kích thước (500, 600, 700, 900, 1100, 1400 mm) khác bảng bán kính uốn/H trên cùng trang (500, 600, 700, 800, 900, 1100, 1400 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-cs250-a.webp",
+        "pageUrl": "https://www.cks.com.tr/en/cs250-a-open-frame-steel-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -9234,7 +9834,15 @@
       "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
       "Danh sách bán kính uốn trong bảng kích thước (500, 600, 700, 900, 1100, 1400 mm) khác bảng bán kính uốn/H trên cùng trang (500, 600, 700, 800, 900, 1100, 1400 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/cks-cs250-b.webp",
+        "pageUrl": "https://www.cks.com.tr/en/cs250-b-special-designed-aluminium-steel-cable-drag-chain",
+        "title": "Ảnh sản phẩm trên web CKS",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -9337,7 +9945,15 @@
       "Vật liệu thép SCR440 lấy theo trang KIDUCO; trang hãng chỉ ghi rèn khuôn, nhiệt luyện.",
       "Trang KIDUCO ghi bước xích 102,4 mm, khác bảng hãng (153,2 mm; 102,4 mm là bước của X458). Giữ theo hãng, cần sửa trang KIDUCO."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/kasin-x678.webp",
+        "pageUrl": "https://www.kiduco.com.vn/xich-truyen-dong-ren-khong-dinh-tan-loai-x678",
+        "title": "Ảnh sản phẩm trên trang KIDUCO",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -9621,7 +10237,15 @@
       "Cột vật liệu trong bảng hãng là ô gộp liệt kê 40Cr, 20MnCr5, 20CrMnTi, 42CrMo4; không gán vật liệu riêng cho từng mã.",
       "Hãng ghi tải trọng đứt phụ thuộc vật liệu xích nên không công bố trị số; KIDUCO gọi là \"xích cào đúc\" nhưng hãng mô tả là rèn khuôn (drop forged)."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/kasin-drop-forged-scraper-chain.webp",
+        "pageUrl": "https://www.kiduco.com.vn/xich-cao-duc-drop-forged-scraper-chain-kasin",
+        "title": "Ảnh sản phẩm trên trang KIDUCO",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -9835,6 +10459,14 @@
     "notes": [
       "Cả KIDUCO và trang hãng chưa công bố thông số kỹ thuật (bước, tải trọng, kích thước); cần catalogue Kasin."
     ],
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-19",
+    "images": [
+      {
+        "file": "assets/cable-drag-chain/kasin-caterpillar-drive-chain.webp",
+        "pageUrl": "https://www.kiduco.com.vn/xich-truyen-dong-caterpillar-drive-chain-kasin",
+        "title": "Ảnh sản phẩm trên trang KIDUCO",
+        "retrievedAt": "2026-11-19"
+      }
+    ]
   }
 ]

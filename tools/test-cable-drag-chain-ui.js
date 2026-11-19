@@ -54,6 +54,7 @@ async function scenario() {
     planned: !!document.getElementById('linePlaceholder') && !document.getElementById('linePlaceholder').hidden,
     cardCount: cards().length,
     drawnVisuals: host.querySelectorAll('.material-image svg').length,
+    cardsWithPhoto: cards().filter(c => c.querySelector('.material-image img[src^="data:image/webp"]')).length,
     compareButtons: host.querySelectorAll('#cableCards [data-compare-id]').length,
     outline: [...filters.querySelectorAll('.criteria-group-title, .gland-field > span')].map(el => (el.matches('.criteria-group-title') ? '# ' : '') + el.textContent.replace(/\s+/g, ' ').trim()),
     familyOptions: [...document.getElementById('cableFamily').options].slice(1).map(o => o.textContent.trim())
@@ -133,6 +134,7 @@ async function run() {
   assert.equal(r.planned, false, 'line is active, not a placeholder');
   assert.equal(r.cardCount, 81, 'all 81 records shown');
   assert.equal(r.drawnVisuals, 0, 'no drawn illustrations');
+  assert.equal(r.cardsWithPhoto, 79, 'photos embedded for 79 records');
   assert.equal(r.compareButtons, 81, 'every card has a compare button');
   assert.deepEqual(r.outline, ['# Loại xích', 'Nhóm sản phẩm', 'Dòng / loại xích', 'Kiểu kết cấu', '# Điều kiện lắp đặt (cáp xích dẫn cáp)', 'Chiều cao trong cần có (mm)', 'Chiều rộng trong cần có (mm)', 'Bán kính uốn tối thiểu (mm)', 'Tốc độ di chuyển (m/s)', '# Hãng và tồn kho', 'Hãng sản xuất', 'Tình trạng tồn kho'], 'criteria panel layout');
   assert.deepEqual(r.familyOptions, ['Cáp xích dẫn cáp (76)', 'Xích tải (5)']);

@@ -60,6 +60,15 @@ test('Kasin rivetless chains follow the manufacturer table', () => {
   assert.equal(byId['kasin-caterpillar-drive-chain'].specifications.pitch_mm, undefined, 'no invented specs');
 });
 
+test('79 manufacturer/KIDUCO photos stored locally; X348 and bucket NE have none', () => {
+  const withImage = products.filter((p) => Array.isArray(p.images) && p.images.length);
+  assert.equal(withImage.length, 79);
+  assert.ok(withImage.every((p) => fs.existsSync(path.join(root, 'app', p.images[0].file)) && p.images[0].pageUrl.startsWith('https://')));
+  assert.ok(cks.every((p) => p.images && p.images[0].pageUrl === p.sources[0].url), 'CKS photo from the variant page');
+  assert.equal(byId['kasin-x348'].images, undefined, 'KIDUCO only shows master pins for X348');
+  assert.equal(byId['kasin-bucket-elevator-chain-ne'].images, undefined, 'no photo confirmed for the NE series');
+});
+
 test('category is partially migrated and brands are registered', () => {
   assert.equal(read('database/catalogs/industrial/cable-drag-chain/category.json').migrationStatus, 'partial');
   const ids = read('database/_system/brands.json').map((b) => b.id);

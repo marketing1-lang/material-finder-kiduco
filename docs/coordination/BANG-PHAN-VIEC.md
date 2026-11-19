@@ -11,7 +11,7 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 | Việc | Ai làm | Trạng thái | File / thư mục sẽ sửa | Ghi chú |
 |---|---|---|---|---|
-| Bổ sung ảnh cho dòng cáp xích công nghiệp | Claude | đang làm | `app/assets/cable-drag-chain/` (mới), `database/catalogs/industrial/cable-drag-chain/products.json` (chỉ thêm `images`), `app/cable-drag-chain-data.js` (sinh lại), `tools/build/build-standalone-html.js` (1 dòng `INLINE_IMAGE_FILES`), `tools/test-cable-drag-chain-*.js`, `tools/tests/cable-drag-chain-data.test.js`, `Material-Finder.html` | Chủ dự án yêu cầu "Bổ sung ảnh" |
+| Bổ sung ảnh cho dòng cáp xích công nghiệp | Claude | xong | `app/assets/cable-drag-chain/` (mới), `database/catalogs/industrial/cable-drag-chain/products.json` (chỉ thêm `images`), `app/cable-drag-chain-data.js` (sinh lại), `tools/build/build-standalone-html.js` (1 dòng `INLINE_IMAGE_FILES`), `tools/test-cable-drag-chain-*.js`, `tools/tests/cable-drag-chain-data.test.js`, `Material-Finder.html` | Chủ dự án yêu cầu "Bổ sung ảnh" |
 | Bổ sung dữ liệu khớp nối trục Cardan | Codex | xong | `docs/superpowers/specs/2026-11-19-cardan-shaft-data-design.md`, `docs/superpowers/plans/2026-11-19-cardan-shaft-data.md`, `database/_system/brands.json`, `database/_incoming/cardan-shaft/`, `database/catalogs/industrial/cardan-shaft/`, `tools/tests/cardan-shaft-data.test.js`, `tools/tests/database-foundation.test.js` | 17 dòng sản phẩm, 4 hãng; chỉ database, chưa đưa lên app; commit dữ liệu `fbd1eeb` |
 | Đưa dòng "Cáp xích công nghiệp" (CKS + Kasin) lên app | Claude | xong | `tools/build-cable-drag-chain-data.js` (mới), `app/cable-drag-chain-data.js` (sinh từ database), `app/cable-drag-chain-finder.js` (mới), `app/app.js` (khởi tạo/kích hoạt dòng), `app/index.template`, `Material-Finder.html`, `tools/test-cable-drag-chain-*.js` (mới), `tools/test-compare-pdf-ui.js`, `tools/test-compare-uniform-ui.js` | Chủ dự án yêu cầu "Đưa lên app"; chưa có ảnh |
 | Bổ sung dữ liệu cáp xích công nghiệp (CKS + Kasin) | Claude | xong | `database/_system/brands.json` (thêm `cks`, `kasin` — chủ dự án duyệt 2026-11-19), `database/_incoming/cable-drag-chain/` (mới), `database/catalogs/industrial/cable-drag-chain/` (products.json, category.json), `tools/tests/cable-drag-chain-data.test.js` (mới), `tools/tests/database-foundation.test.js` (số sản phẩm/hãng) | Chỉ database; chưa đưa lên app |
@@ -41,6 +41,12 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-19 · Claude (ảnh dòng cáp xích công nghiệp)
+- 79/81 mã có ảnh (webp ≤600 px, `app/assets/cable-drag-chain/`, ~1,2 MB, nhúng vào HTML qua `INLINE_IMAGE_FILES`): 76 CKS lấy từ trang biến thể cks.com.tr; Kasin X678, xích cào, xích Caterpillar lấy từ trang sản phẩm KIDUCO (chọn ảnh không có băng rôn quảng cáo).
+- Cố ý để trống: Kasin X348 (trang KIDUCO và hãng chỉ có ảnh chốt nối) và xích gầu tải dòng NE (không có ảnh chắc chắn đúng dòng NE). Database chỉ thêm trường `images`.
+- Builder: chỉ commit 1 dòng `INLINE_IMAGE_FILES`; phần sửa dở của Codex trong file vẫn để ngoài commit.
+- Kiểm tra: validator đạt; `tools/tests` 70/70; `test-cable-drag-chain-build/ui`, `test-compare-pdf-ui`, `test-compare-uniform-ui`, `test-detail-images-ui` (1706 sản phẩm, không tràn khung) đạt.
 
 ### 2026-11-19 · Codex (dữ liệu khớp nối trục Cardan)
 - Thêm 4 hãng `uj-tech`, `maud`, `maina`, `green-gear` và **17 bản ghi** `needs-review` vào `industrial/cardan-shaft`: 9 dòng UJ Tech, 3 dòng MAUD, 4 họ MAINA và 1 dòng Green Gear Universal Spindles.

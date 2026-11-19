@@ -70,7 +70,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 12,
         "outer_width_max_mm": 21
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck07-f.webp",
       "sources": [
         {
           "title": "CKS — CK07 F Fixed Frame Plastic Light Cable Drag Chain",
@@ -168,7 +168,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 16,
         "outer_width_max_mm": 36
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck10-f.webp",
       "sources": [
         {
           "title": "CKS — CK10 F Fixed Frame Plastic Light Cable Drag Chain",
@@ -288,7 +288,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 24,
         "outer_width_max_mm": 50
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck15-a.webp",
       "sources": [
         {
           "title": "CKS — CK15 A Openable From Inner Side Plastic Light Cable Drag Chain",
@@ -408,7 +408,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 25,
         "outer_width_max_mm": 50
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck15-b.webp",
       "sources": [
         {
           "title": "CKS — CK15 B Openable From Outside Plastic Light Cable Drag Chain",
@@ -528,7 +528,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 25,
         "outer_width_max_mm": 50
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck15-f.webp",
       "sources": [
         {
           "title": "CKS — CK15 F Fixed Frame Plastic Light Cable Drag Chain",
@@ -649,7 +649,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 37,
         "outer_width_max_mm": 72
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck18-a.webp",
       "sources": [
         {
           "title": "CKS — CK18 A Openable From Inner Side Plastic Light Cable Drag Chain",
@@ -771,7 +771,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 37,
         "outer_width_max_mm": 72
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck18-b.webp",
       "sources": [
         {
           "title": "CKS — CK18 B Openable From Outside Plastic Light Cable Drag Chain",
@@ -848,7 +848,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 37,
         "outer_width_max_mm": 37
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck18-f.webp",
       "sources": [
         {
           "title": "CKS — CK18 F Fixed Frame Plastic Light Cable Drag Chain",
@@ -921,7 +921,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 37,
         "outer_width_max_mm": 37
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck20-f.webp",
       "sources": [
         {
           "title": "CKS — CK20 F Fixed Frame Plastic Light Cable Drag Chain",
@@ -1032,7 +1032,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 37,
         "outer_width_max_mm": 72
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck20-y.webp",
       "sources": [
         {
           "title": "CKS — CK20 Y Half Covered Plastic Light Cable Drag Chain",
@@ -1186,7 +1186,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 38,
         "outer_width_max_mm": 93
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck24-a.webp",
       "sources": [
         {
           "title": "CKS — CK24 A Openable From Inner Side Plastic Light Cable Drag Chain",
@@ -1340,7 +1340,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 38,
         "outer_width_max_mm": 93
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck24-b.webp",
       "sources": [
         {
           "title": "CKS — CK24 B Openable From Outside Plastic Light Cable Drag Chain",
@@ -1478,7 +1478,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 31,
         "outer_width_max_mm": 73
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck24-f.webp",
       "sources": [
         {
           "title": "CKS — CK24 F Fixed Frame Plastic Light Cable Drag Chain",
@@ -1659,7 +1659,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 43,
         "outer_width_max_mm": 118
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck34-a.webp",
       "sources": [
         {
           "title": "CKS — CK34 A Open Frame Plastic Light Cable Drag Chain",
@@ -1731,7 +1731,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 36,
         "outer_width_max_mm": 36
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck41-f.webp",
       "sources": [
         {
           "title": "CKS — CK41 F Fixed Frame Plastic Light Cable Drag Chain",
@@ -1885,7 +1885,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 62,
         "outer_width_max_mm": 122
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck25-a.webp",
       "sources": [
         {
           "title": "CKS — CK25 A Open Frame Plastic Medium Cable Drag Chain",
@@ -2039,7 +2039,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 62,
         "outer_width_max_mm": 122
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck30-a.webp",
       "sources": [
         {
           "title": "CKS — CK30 A Open Frame Plastic Medium Cable Drag Chain",
@@ -2322,7 +2322,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 62,
         "outer_width_max_mm": 224
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck35-a.webp",
       "sources": [
         {
           "title": "CKS — CK35 A Open Frame Plastic Medium Cable Drag Chain",
@@ -2478,7 +2478,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 62,
         "outer_width_max_mm": 147
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck35-k.webp",
       "sources": [
         {
           "title": "CKS — CK35 K Closed Cover Plastic Medium Cable Drag Chain",
@@ -2635,7 +2635,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 62,
         "outer_width_max_mm": 147
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck35-y.webp",
       "sources": [
         {
           "title": "CKS — CK35 Y Half Covered Plastic Medium Cable Drag Chain",
@@ -2742,7 +2742,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 75,
         "outer_width_max_mm": 125
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck36-a.webp",
       "sources": [
         {
           "title": "CKS — CK36 A Open Frame Plastic Medium Cable Drag Chain",
@@ -3038,7 +3038,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 65,
         "outer_width_max_mm": 227
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck42-a.webp",
       "sources": [
         {
           "title": "CKS — CK42 A Open Frame Plastic Medium Cable Drag Chain",
@@ -3181,7 +3181,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 77,
         "outer_width_max_mm": 152
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck42-k.webp",
       "sources": [
         {
           "title": "CKS — CK42 K Closed Cover Plastic Medium Cable Drag Chain",
@@ -3324,7 +3324,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 77,
         "outer_width_max_mm": 152
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck42-y.webp",
       "sources": [
         {
           "title": "CKS — CK42 Y Half Covered Plastic Medium Cable Drag Chain",
@@ -3547,7 +3547,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 108,
         "outer_width_max_mm": 228
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck40-a.webp",
       "sources": [
         {
           "title": "CKS — CK40 A Open Frame Plastic Heavy Cable Drag Chain",
@@ -3651,7 +3651,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 128,
         "outer_width_max_mm": 128
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck40-k.webp",
       "sources": [
         {
           "title": "CKS — CK40 K Closed Cover Plastic Heavy Cable Drag Chain",
@@ -3756,7 +3756,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 128,
         "outer_width_max_mm": 128
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck40-y.webp",
       "sources": [
         {
           "title": "CKS — CK40 Y Half Covered Plastic Heavy Cable Drag Chain",
@@ -3922,7 +3922,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 278,
         "outer_width_max_mm": 528
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck40-al.webp",
       "sources": [
         {
           "title": "CKS — CK40 AL Aluminium Open Frame Plastic Heavy Cable Drag Chain",
@@ -4077,7 +4077,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 278,
         "outer_width_max_mm": 528
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck40-alk.webp",
       "sources": [
         {
           "title": "CKS — CK40 ALK Aluminium Closed Cover Plastic Heavy Cable Drag Chain",
@@ -4276,7 +4276,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 112,
         "outer_width_max_mm": 232
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck60-a.webp",
       "sources": [
         {
           "title": "CKS — CK60 A Open Frame Plastic Heavy Cable Drag Chain",
@@ -4402,7 +4402,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 132,
         "outer_width_max_mm": 232
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck60-k.webp",
       "sources": [
         {
           "title": "CKS — CK60 K Closed Cover Plastic Heavy Cable Drag Chain",
@@ -4529,7 +4529,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 132,
         "outer_width_max_mm": 232
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck60-y.webp",
       "sources": [
         {
           "title": "CKS — CK60 Y Half Covered Plastic Heavy Cable Drag Chain",
@@ -4677,7 +4677,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 282,
         "outer_width_max_mm": 532
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck60-al.webp",
       "sources": [
         {
           "title": "CKS — CK60 AL Aluminium Open Frame Plastic Heavy Cable Drag Chain",
@@ -4819,7 +4819,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 282,
         "outer_width_max_mm": 532
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck60-alk.webp",
       "sources": [
         {
           "title": "CKS — CK60 ALK Aluminium Closed Cover Plastic Heavy Cable Drag Chain",
@@ -4990,7 +4990,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 232,
         "outer_width_max_mm": 532
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck60-1-al.webp",
       "sources": [
         {
           "title": "CKS — CK60 .1 AL Aluminium Open Frame Plastic Heavy Cable Drag Chain",
@@ -5177,7 +5177,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 112,
         "outer_width_max_mm": 232
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck80-a.webp",
       "sources": [
         {
           "title": "CKS — CK80 A Openable From Inner Side Plastic Heavy Cable Drag Chain",
@@ -5315,7 +5315,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 282,
         "outer_width_max_mm": 532
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck80-al.webp",
       "sources": [
         {
           "title": "CKS — CK80 AL Aluminium Open Frame Plastic Heavy Cable Drag Chain",
@@ -5469,7 +5469,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 232,
         "outer_width_max_mm": 532
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck80-1-al.webp",
       "sources": [
         {
           "title": "CKS — CK80 .1 AL Aluminium Open Frame Plastic Heavy Cable Drag Chain",
@@ -5583,7 +5583,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 118,
         "outer_width_max_mm": 638
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck45-al.webp",
       "sources": [
         {
           "title": "CKS — CK45 AL Aluminium Open Frame Plastic Ultra Heavy Cable Drag Chain",
@@ -5693,7 +5693,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 118,
         "outer_width_max_mm": 638
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck45-aly.webp",
       "sources": [
         {
           "title": "CKS — CK45 ALY Aluminium Half Covered Plastic Ultra Heavy Cable Drag Chain",
@@ -5803,7 +5803,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 118,
         "outer_width_max_mm": 638
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck45-alk.webp",
       "sources": [
         {
           "title": "CKS — CK45 ALK Aluminium Closed Cover Plastic Ultra Heavy Cable Drag Chain",
@@ -5919,7 +5919,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 118,
         "outer_width_max_mm": 638
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck45-b.webp",
       "sources": [
         {
           "title": "CKS — CK45 B Special Designed Aluminium Plastic Ultra Heavy Cable Drag Chain",
@@ -6035,7 +6035,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 123,
         "outer_width_max_mm": 643
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck62-al.webp",
       "sources": [
         {
           "title": "CKS — CK62 AL Aluminium Open Frame Plastic Ultra Heavy Cable Drag Chain",
@@ -6146,7 +6146,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 123,
         "outer_width_max_mm": 643
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck62-aly.webp",
       "sources": [
         {
           "title": "CKS — CK62 ALY Aluminium Half Covered Plastic Ultra Heavy Cable Drag Chain",
@@ -6258,7 +6258,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 123,
         "outer_width_max_mm": 643
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck62-alk.webp",
       "sources": [
         {
           "title": "CKS — CK62 ALK Aluminium Closed Cover Plastic Ultra Heavy Cable Drag Chain",
@@ -6374,7 +6374,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 123,
         "outer_width_max_mm": 643
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck62-b.webp",
       "sources": [
         {
           "title": "CKS — CK62 B Special Designed Aluminium Plastic Ultra Heavy Cable Drag Chain",
@@ -6480,7 +6480,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 151,
         "outer_width_max_mm": 851
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck75-al.webp",
       "sources": [
         {
           "title": "CKS — CK75 AL Aluminium Open Frame Plastic Ultra Heavy Cable Drag Chain",
@@ -6584,7 +6584,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 143,
         "outer_width_max_mm": 843
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck75-aly.webp",
       "sources": [
         {
           "title": "CKS — CK75 ALY Aluminium Half Covered Plastic Ultra Heavy Cable Drag Chain",
@@ -6688,7 +6688,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 143,
         "outer_width_max_mm": 843
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck75-alk.webp",
       "sources": [
         {
           "title": "CKS — CK75 ALK Aluminium Closed Cover Plastic Ultra Heavy Cable Drag Chain",
@@ -6794,7 +6794,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 143,
         "outer_width_max_mm": 843
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck75-b.webp",
       "sources": [
         {
           "title": "CKS — CK75 B Special Designed Aluminium Plastic Ultra Heavy Cable Drag Chain",
@@ -6887,7 +6887,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 264,
         "outer_width_max_mm": 864
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck110-al.webp",
       "sources": [
         {
           "title": "CKS — CK110 AL Aluminium Open Frame Plastic Ultra Heavy Cable Drag Chain",
@@ -6976,7 +6976,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 264,
         "outer_width_max_mm": 864
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck110-aly.webp",
       "sources": [
         {
           "title": "CKS — CK110 ALY Aluminium Half Covered Plastic Ultra Heavy Cable Drag Chain",
@@ -7066,7 +7066,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 264,
         "outer_width_max_mm": 864
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck110-alk.webp",
       "sources": [
         {
           "title": "CKS — CK110 ALK Aluminium Closed Cover Plastic Ultra Heavy Cable Drag Chain",
@@ -7158,7 +7158,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 264,
         "outer_width_max_mm": 864
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-ck110-b.webp",
       "sources": [
         {
           "title": "CKS — CK110 B Special Designed Aluminium Plastic Ultra Heavy Cable Drag Chain",
@@ -7238,7 +7238,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 65,
         "outer_width_max_mm": 415
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-cs22-a.webp",
       "sources": [
         {
           "title": "CKS — CS22 A Open Frame Steel Cable Drag Chain",
@@ -7318,7 +7318,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 65,
         "outer_width_max_mm": 415
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-cs22-b.webp",
       "sources": [
         {
           "title": "CKS — CS22 B Special Designed Aluminium Steel Cable Drag Chain",
@@ -7405,7 +7405,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 66,
         "outer_width_max_mm": 516
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-cs30-a.webp",
       "sources": [
         {
           "title": "CKS — CS30 A Open Frame Steel Cable Drag Chain",
@@ -7489,7 +7489,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 66,
         "outer_width_max_mm": 516
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-cs30-k.webp",
       "sources": [
         {
           "title": "CKS — CS30 K Closed Cover Steel Cable Drag Chain",
@@ -7576,7 +7576,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 66,
         "outer_width_max_mm": 516
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-cs30-b.webp",
       "sources": [
         {
           "title": "CKS — CS30 B Special Designed Aluminium Steel Cable Drag Chain",
@@ -7681,7 +7681,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 102,
         "outer_width_max_mm": 622
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-cs45-a.webp",
       "sources": [
         {
           "title": "CKS — CS45 A Open Frame Steel Cable Drag Chain",
@@ -7781,7 +7781,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 102,
         "outer_width_max_mm": 622
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-cs45-k.webp",
       "sources": [
         {
           "title": "CKS — CS45 K Closed Cover Steel Cable Drag Chain",
@@ -7886,7 +7886,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 102,
         "outer_width_max_mm": 622
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-cs45-b.webp",
       "sources": [
         {
           "title": "CKS — CS45 B Special Designed Aluminium Steel Cable Drag Chain",
@@ -7997,7 +7997,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 102,
         "outer_width_max_mm": 622
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-cs60-a.webp",
       "sources": [
         {
           "title": "CKS — CS60 A Open Frame Steel Cable Drag Chain",
@@ -8103,7 +8103,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 102,
         "outer_width_max_mm": 622
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-cs60-k.webp",
       "sources": [
         {
           "title": "CKS — CS60 K Closed Cover Steel Cable Drag Chain",
@@ -8214,7 +8214,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 102,
         "outer_width_max_mm": 622
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-cs60-b.webp",
       "sources": [
         {
           "title": "CKS — CS60 B Special Designed Aluminium Steel Cable Drag Chain",
@@ -8319,7 +8319,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 132,
         "outer_width_max_mm": 832
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-cs75-a.webp",
       "sources": [
         {
           "title": "CKS — CS75 Steel Open Frame Serie",
@@ -8421,7 +8421,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 132,
         "outer_width_max_mm": 832
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-cs75-k.webp",
       "sources": [
         {
           "title": "CKS — CS75 K Closed Cover Steel Cable Drag Chain",
@@ -8526,7 +8526,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 132,
         "outer_width_max_mm": 832
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-cs75-b.webp",
       "sources": [
         {
           "title": "CKS — CS75 B Special Designed Aluminium Steel Cable Drag Chain",
@@ -8649,7 +8649,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 232,
         "outer_width_max_mm": 1032
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-cs110-a.webp",
       "sources": [
         {
           "title": "CKS — CS110 A Open Frame Steel Cable Drag Chain",
@@ -8765,7 +8765,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 232,
         "outer_width_max_mm": 1032
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-cs110-k.webp",
       "sources": [
         {
           "title": "CKS — CS110 K Closed Cover Steel Cable Drag Chain",
@@ -8888,7 +8888,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 232,
         "outer_width_max_mm": 1032
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-cs110-b.webp",
       "sources": [
         {
           "title": "CKS — CS110 B Special Designed Aluminium Steel Cable Drag Chain",
@@ -9009,7 +9009,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 295,
         "outer_width_max_mm": 1545
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-cs180-a.webp",
       "sources": [
         {
           "title": "CKS — CS180 A Open Frame Steel Cable Drag Chain",
@@ -9130,7 +9130,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 295,
         "outer_width_max_mm": 1545
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-cs180-k.webp",
       "sources": [
         {
           "title": "CKS — CS180 K Closed Cover Steel Cable Drag Chain",
@@ -9217,7 +9217,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": null,
         "outer_width_max_mm": null
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-cs180-b.webp",
       "sources": [
         {
           "title": "CKS — CS180 B Special Designed Aluminium Steel Cable Drag Chain",
@@ -9331,7 +9331,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 295,
         "outer_width_max_mm": 1545
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-cs250-a.webp",
       "sources": [
         {
           "title": "CKS — CS250 A Open Frame Steel Cable Drag Chain",
@@ -9446,7 +9446,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "outer_width_min_mm": 295,
         "outer_width_max_mm": 1545
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/cks-cs250-b.webp",
       "sources": [
         {
           "title": "CKS — CS250 B Special Designed Aluminium Steel Cable Drag Chain",
@@ -9578,7 +9578,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "tensile_strength_avg_kn": 320,
         "weight_kg_m_approx": 9.5
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/kasin-x678.webp",
       "sources": [
         {
           "title": "Kasin — Drop Forged Rivetless Chain X678 (bảng thông số dòng X/S)",
@@ -9870,7 +9870,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         ],
         "surface_treatment": "Phun bi (shot blasting)"
       },
-      "image": null,
+      "image": "assets/cable-drag-chain/kasin-drop-forged-scraper-chain.webp",
       "sources": [
         {
           "title": "Kasin — Reliable Heavy-Duty Forged Scraper Chain (bảng Technical Data)",
@@ -10113,7 +10113,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         "Lắp ráp ô tô, nhà máy sơn, đóng gói"
       ],
       "spec": {},
-      "image": null,
+      "image": "assets/cable-drag-chain/kasin-caterpillar-drive-chain.webp",
       "sources": [
         {
           "title": "KIDUCO — Xích truyền động Caterpillar Drive Chain Kasin",

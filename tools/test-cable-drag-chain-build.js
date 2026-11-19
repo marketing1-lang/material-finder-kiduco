@@ -6,6 +6,7 @@
  */
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
+const path = require('node:path');
 const { buildCableDragChainData } = require('./build-cable-drag-chain-data.js');
 
 const result = buildCableDragChainData({ write: false });
@@ -31,4 +32,10 @@ assert.equal(byId['kasin-bucket-elevator-chain-ne'].tensile_strength_max_kn, 980
 assert.equal(byId['kasin-caterpillar-drive-chain'].pitch_min_mm, null, 'no invented specs');
 assert.ok(!('inner_height_mm' in byId['cks-ck40-a'].spec) && !('configurations' in byId['cks-ck40-a'].spec), 'lifted fields not duplicated');
 
-console.log(`PASS cable drag chain build: ${products.length} products, data in sync`);
+// Ảnh: 79 ảnh lưu trong app/assets/cable-drag-chain (nhúng vào HTML khi build).
+const withImage = products.filter((p) => p.image);
+assert.equal(withImage.length, 79);
+assert.ok(withImage.every((p) => fs.existsSync(path.join(__dirname, '..', 'app', p.image))), 'image files exist');
+assert.equal(byId['kasin-x348'].image, null);
+
+console.log(`PASS cable drag chain build: ${products.length} products, ${withImage.length} photos, data in sync`);
