@@ -11,7 +11,7 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 
 | Việc | Ai làm | Trạng thái | File / thư mục sẽ sửa | Ghi chú |
 |---|---|---|---|---|
-| Bổ sung dữ liệu thiết bị đốt oxy BEDA cho ngành thép | Codex | đang làm | `docs/superpowers/specs/2026-11-19-beda-oxygen-burning-data-design.md`, `docs/superpowers/plans/2026-11-19-beda-oxygen-burning-data.md`, `database/_system/brands.json`, `database/_incoming/oxygen-burning-equipment/`, `database/catalogs/steel/oxygen-burning-equipment/`, `tools/tests/beda-oxygen-burning-data.test.js`, `tools/tests/database-foundation.test.js` | Lô 1: 21 sản phẩm/dòng oxygen burning lance equipment từ trang chính hãng BEDA; chỉ database, chưa đưa lên app |
+| Bổ sung dữ liệu thiết bị đốt oxy BEDA cho ngành thép | Codex | xong | `docs/superpowers/specs/2026-11-19-beda-oxygen-burning-data-design.md`, `docs/superpowers/plans/2026-11-19-beda-oxygen-burning-data.md`, `database/_system/brands.json`, `database/_incoming/oxygen-burning-equipment/`, `database/catalogs/steel/oxygen-burning-equipment/`, `tools/tests/beda-oxygen-burning-data.test.js`, `tools/tests/database-foundation.test.js` | 21 sản phẩm/dòng oxygen burning lance equipment có nguồn chính hãng BEDA; chỉ database, chưa đưa lên app; commit `3b27b0f` |
 | Xuất PDF theo mẫu văn bản KIDUCO (tài liệu kỹ thuật + bảng so sánh), mọi dòng | Claude | xong | `app/compare-pdf.js`, `app/assets/brand/` (mới), `tools/test-compare-pdf-ui.js`, `tools/build/build-standalone-html.js` (1 dòng `INLINE_IMAGE_FILES`), `Material-Finder.html` | Chủ dự án duyệt mẫu (12 vòng chỉnh); không sửa `app.js`/`index.template`/`styles.css` |
 | Đưa dòng khóa trục côn lên app và `Material-Finder.html` | Codex | tạm dừng | `docs/superpowers/specs/2026-11-18-locking-assembly-app-design.md`, `docs/superpowers/plans/2026-11-18-locking-assembly-app.md`, `tools/build-locking-assembly-data.js` (mới), `app/locking-assembly-data.js` (sinh từ database), `app/locking-assembly-finder.js` (mới), `app/app.js`, `app/index.template`, `app/styles.css`, `tools/build/build-standalone-html.js`, `tools/test-locking-assembly-*.js`, `tools/test-compare-uniform-ui.js`, `Material-Finder.html` | Chủ dự án dừng phần Codex vì Claude đã hoàn thiện; bốn file sửa dở của Codex giữ ngoài commit mới |
 | Bổ sung dữ liệu khóa trục côn KTR CLAMPEX | Codex | xong | `docs/superpowers/specs/2026-11-18-locking-assembly-data-design.md`, `docs/superpowers/plans/2026-11-18-locking-assembly-data.md`, `database/_incoming/locking-assembly/`, `database/catalogs/industrial/locking-assembly/`, `tools/tests/locking-assembly-data.test.js`, `tools/tests/database-foundation.test.js` | 14 dòng/model có nguồn KTR; metadata `partial`; chưa đưa lên giao diện/runtime |
@@ -34,6 +34,12 @@ Trạng thái: `chờ` · `đang làm` · `xong` · `tạm dừng`
 ## Nhật ký bàn giao
 
 Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việc còn dở · điều bên sau cần biết.
+
+### 2026-11-19 · Codex (dữ liệu thiết bị đốt oxy BEDA)
+- Thêm hãng `beda` (`BEDA Oxygentechnik`) và **21 bản ghi** `needs-review` vào category `oxygen-burning-equipment`: đầu giữ ống thổi, cuộn ống, thiết bị chống cháy ngược/xỉ hồi, ống nối dài an toàn, van tại ống thổi, ống mềm oxy, bộ điều áp, van khóa đường cấp, adapter và packed lances.
+- Mỗi bản ghi có trang sản phẩm chính hãng `beda.com`; inventory nghiên cứu nằm tại `database/_incoming/oxygen-burning-equipment/beda-research.json`. Chỉ chép thông số hãng công bố; VKU-DE, VKF-DE và Adapter giữ dữ liệu tối thiểu vì nguồn web chưa có đủ bảng kỹ thuật.
+- Category metadata chuyển `pending` → `partial`; chưa sửa runtime, app hoặc `Material-Finder.html`. Các nhóm phun oxy, phun bột carbon, bảo vệ đầu đốt EAF, khuấy argon và robot giữ ống thổi chưa thuộc lô này.
+- Kiểm tra bàn giao: validator đạt 772 sản phẩm / 28 hãng; `database-foundation` 10/10; test BEDA 4/4; toàn bộ `tools/tests` 53/53.
 
 ### 2026-11-19 · Claude (PDF: gộp tài liệu tham chiếu + ghi chú thành một khối)
 - `app/compare-pdf.js`: mục "Tài liệu tham chiếu của nhà sản xuất" và khung "Ghi chú" bọc chung `.kp-end` (`break-inside: avoid`) — nếu không đủ chỗ thì cả khối sang trang mới (tái hiện đúng ca chủ dự án báo: so sánh GYLON 3500 + Garlock 9800 → khối nằm trọn trang 4). Test `test-compare-pdf-ui` thêm kiểm tra; PASS 11 dòng. `Material-Finder.html` đã build lại.
