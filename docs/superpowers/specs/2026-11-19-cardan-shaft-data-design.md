@@ -28,11 +28,11 @@ Bổ sung lô dữ liệu Cardan đầu tiên vào danh mục `industrial/cardan
 
 Mỗi bản ghi đại diện cho một dòng hoặc họ sản phẩm do hãng đặt tên. `specifications` giữ nguyên cấp độ và đơn vị của nguồn: dữ liệu tổng quan UJ Tech chỉ mô tả kiểu khớp; dữ liệu MAUD chứa dải đường kính quay và mô-men khi trang hãng công bố; MAINA chỉ ghi các dải kích thước tổng quan cho từng họ; Green Gear không có số kỹ thuật công khai nên chỉ ghi loại sản phẩm và đặc tính ứng dụng được hãng nêu.
 
-Nguồn KIDUCO xác nhận tên dòng UJ Tech và quan hệ phân phối tại Việt Nam. Catalogue UJ Tech được dùng để xác nhận phân nhóm Bearing/Cross-pin/CVJ và ký hiệu kỹ thuật; do bản công khai tìm thấy qua bên thứ ba, các số kỹ thuật chi tiết không được quảng bá thành dữ liệu hãng đã duyệt. Các dòng MAUD, MAINA và Green Gear phải có ít nhất một nguồn chính hãng.
+Nguồn KIDUCO xác nhận tên dòng UJ Tech và quan hệ phân phối tại Việt Nam. Catalogue chính hãng UJ Tech tại `universaljoint.co.kr` được dùng để xác nhận phân nhóm Bearing/Cross-pin/CVJ và ký hiệu kỹ thuật. Ứng dụng được giới thiệu ở cấp công ty không được gán xuống từng dòng nếu không có nguồn riêng. Các dòng MAUD, MAINA và Green Gear phải có ít nhất một nguồn chính hãng.
 
 ## Nguồn chuẩn
 
-- Trang Cardan UJ Tech của KIDUCO và brochure UJ Tech công khai.
+- Trang Cardan UJ Tech của KIDUCO và catalogue chính hãng UJ Tech tại `universaljoint.co.kr`.
 - Trang sản phẩm chính hãng MAUD tại `shmaode.com`.
 - Trang Universal Shafts và catalogue 250G chính hãng MAINA tại `maina.it`.
 - Trang Products/Application Sectors chính hãng Green Gear tại `greengeartrasmissioni.com` và trang sản phẩm KIDUCO.

@@ -9,12 +9,12 @@
     "description": "Dòng khớp nối đa năng đồng tốc CVJ của UJ Tech.",
     "status": "needs-review",
     "specifications": { "joint_type": "CVJ", "product_level": "family" },
-    "applications": ["Truyền động công nghiệp", "Công nghiệp ô tô", "Hàng hải"],
+    "applications": [],
     "sources": [
       { "title": "Khớp Nối Cardan UJ Tech | KIDUCO", "url": "https://www.kiduco.com.vn/khop-noi-cardan-uj-tech", "accessedAt": "2026-11-19" },
-      { "title": "UJ TECH Brochure (EN - KR) — bản công khai qua bên thứ ba", "url": "https://es.scribd.com/document/608502171/1-2-UJ-TECH-Brochure-EN-KR", "accessedAt": "2026-11-19" }
+      { "title": "UJ TECH Catalogue", "url": "https://universaljoint.co.kr/pdf/2015_ujtech_catalog.pdf", "page": 15, "accessedAt": "2026-11-19", "notes": "Mục UB-TYPE." }
     ],
-    "notes": ["Brochure UJ Tech hiện được đối chiếu từ bản công khai qua bên thứ ba; cần catalogue hãng trực tiếp trước khi duyệt bảng cỡ chi tiết."],
+    "notes": ["Ứng dụng theo từng dòng chưa được nguồn công bố riêng; không kế thừa các ngành ứng dụng được giới thiệu ở cấp công ty."],
     "updatedAt": "2026-11-19"
   },
   {
@@ -24,15 +24,15 @@
     "brandId": "uj-tech",
     "name": "UJ Tech UP Type Cross-pin Universal Joint",
     "model": "UP",
-    "description": "Dòng khớp nối đa năng Cross-pin UP của UJ Tech, có bù chiều dài theo cấu hình đặt hàng.",
+    "description": "Dòng khớp nối đa năng Cross-pin UP của UJ Tech, có cơ cấu bù chiều dài.",
     "status": "needs-review",
-    "specifications": { "joint_type": "cross-pin", "length_compensation": "Theo cấu hình đặt hàng", "product_level": "family" },
-    "applications": ["Truyền động công nghiệp", "Công nghiệp nặng"],
+    "specifications": { "joint_type": "cross-pin", "length_compensation": true, "product_level": "family" },
+    "applications": [],
     "sources": [
       { "title": "Khớp Nối Cardan UJ Tech | KIDUCO", "url": "https://www.kiduco.com.vn/khop-noi-cardan-uj-tech", "accessedAt": "2026-11-19" },
-      { "title": "UJ TECH Brochure (EN - KR) — bản công khai qua bên thứ ba", "url": "https://es.scribd.com/document/608502171/1-2-UJ-TECH-Brochure-EN-KR", "accessedAt": "2026-11-19" }
+      { "title": "UJ TECH Catalogue", "url": "https://universaljoint.co.kr/pdf/2015_ujtech_catalog.pdf", "page": 14, "accessedAt": "2026-11-19", "notes": "Mục UP-TYPE; L là chiều dài nén đặt hàng, La là hành trình bù theo cỡ." }
     ],
-    "notes": ["Brochure UJ Tech hiện được đối chiếu từ bản công khai qua bên thứ ba; cần catalogue hãng trực tiếp trước khi duyệt bảng cỡ chi tiết."],
+    "notes": ["Ứng dụng theo từng dòng chưa được nguồn công bố riêng; không kế thừa các ngành ứng dụng được giới thiệu ở cấp công ty."],
     "updatedAt": "2026-11-19"
   },
   {
@@ -45,12 +45,12 @@
     "description": "Dòng khớp nối đa năng Cross-pin UD của UJ Tech.",
     "status": "needs-review",
     "specifications": { "joint_type": "cross-pin", "product_level": "family" },
-    "applications": ["Truyền động công nghiệp", "Máy công nghiệp"],
+    "applications": [],
     "sources": [
       { "title": "Khớp Nối Cardan UJ Tech | KIDUCO", "url": "https://www.kiduco.com.vn/khop-noi-cardan-uj-tech", "accessedAt": "2026-11-19" },
-      { "title": "UJ TECH Brochure (EN - KR) — bản công khai qua bên thứ ba", "url": "https://es.scribd.com/document/608502171/1-2-UJ-TECH-Brochure-EN-KR", "accessedAt": "2026-11-19" }
+      { "title": "UJ TECH Catalogue", "url": "https://universaljoint.co.kr/pdf/2015_ujtech_catalog.pdf", "page": 13, "accessedAt": "2026-11-19", "notes": "Mục UD-TYPE." }
     ],
-    "notes": ["Brochure UJ Tech hiện được đối chiếu từ bản công khai qua bên thứ ba; cần catalogue hãng trực tiếp trước khi duyệt bảng cỡ chi tiết."],
+    "notes": ["Ứng dụng theo từng dòng chưa được nguồn công bố riêng; không kế thừa các ngành ứng dụng được giới thiệu ở cấp công ty."],
     "updatedAt": "2026-11-19"
   },
   {
@@ -63,12 +63,12 @@
     "description": "Dòng khớp nối đa năng Cross-pin UC của UJ Tech.",
     "status": "needs-review",
     "specifications": { "joint_type": "cross-pin", "product_level": "family" },
-    "applications": ["Truyền động công nghiệp", "Máy công nghiệp"],
+    "applications": [],
     "sources": [
       { "title": "Khớp Nối Cardan UJ Tech | KIDUCO", "url": "https://www.kiduco.com.vn/khop-noi-cardan-uj-tech", "accessedAt": "2026-11-19" },
-      { "title": "UJ TECH Brochure (EN - KR) — bản công khai qua bên thứ ba", "url": "https://es.scribd.com/document/608502171/1-2-UJ-TECH-Brochure-EN-KR", "accessedAt": "2026-11-19" }
+      { "title": "UJ TECH Catalogue", "url": "https://universaljoint.co.kr/pdf/2015_ujtech_catalog.pdf", "page": 12, "accessedAt": "2026-11-19", "notes": "Mục UC-TYPE." }
     ],
-    "notes": ["Brochure UJ Tech hiện được đối chiếu từ bản công khai qua bên thứ ba; cần catalogue hãng trực tiếp trước khi duyệt bảng cỡ chi tiết."],
+    "notes": ["Ứng dụng theo từng dòng chưa được nguồn công bố riêng; không kế thừa các ngành ứng dụng được giới thiệu ở cấp công ty."],
     "updatedAt": "2026-11-19"
   },
   {
@@ -81,12 +81,12 @@
     "description": "Dòng khớp nối đa năng Bearing UE của UJ Tech.",
     "status": "needs-review",
     "specifications": { "joint_type": "bearing", "product_level": "family" },
-    "applications": ["Nhà máy thép", "Đóng tàu", "Sản xuất giấy", "Máy công nghiệp"],
+    "applications": [],
     "sources": [
       { "title": "Khớp Nối Cardan UJ Tech | KIDUCO", "url": "https://www.kiduco.com.vn/khop-noi-cardan-uj-tech", "accessedAt": "2026-11-19" },
-      { "title": "UJ TECH Brochure (EN - KR) — bản công khai qua bên thứ ba", "url": "https://es.scribd.com/document/608502171/1-2-UJ-TECH-Brochure-EN-KR", "accessedAt": "2026-11-19" }
+      { "title": "UJ TECH Catalogue", "url": "https://universaljoint.co.kr/pdf/2015_ujtech_catalog.pdf", "page": 11, "accessedAt": "2026-11-19", "notes": "Mục UE-TYPE." }
     ],
-    "notes": ["Brochure UJ Tech hiện được đối chiếu từ bản công khai qua bên thứ ba; cần catalogue hãng trực tiếp trước khi duyệt bảng cỡ chi tiết."],
+    "notes": ["Ứng dụng theo từng dòng chưa được nguồn công bố riêng; không kế thừa các ngành ứng dụng được giới thiệu ở cấp công ty."],
     "updatedAt": "2026-11-19"
   },
   {
@@ -99,12 +99,12 @@
     "description": "Dòng khớp nối đa năng Bearing UH của UJ Tech.",
     "status": "needs-review",
     "specifications": { "joint_type": "bearing", "product_level": "family" },
-    "applications": ["Nhà máy thép", "Đóng tàu", "Sản xuất giấy", "Máy công nghiệp"],
+    "applications": [],
     "sources": [
       { "title": "Khớp Nối Cardan UJ Tech | KIDUCO", "url": "https://www.kiduco.com.vn/khop-noi-cardan-uj-tech", "accessedAt": "2026-11-19" },
-      { "title": "UJ TECH Brochure (EN - KR) — bản công khai qua bên thứ ba", "url": "https://es.scribd.com/document/608502171/1-2-UJ-TECH-Brochure-EN-KR", "accessedAt": "2026-11-19" }
+      { "title": "UJ TECH Catalogue", "url": "https://universaljoint.co.kr/pdf/2015_ujtech_catalog.pdf", "page": 10, "accessedAt": "2026-11-19", "notes": "Mục UH-TYPE." }
     ],
-    "notes": ["Brochure UJ Tech hiện được đối chiếu từ bản công khai qua bên thứ ba; cần catalogue hãng trực tiếp trước khi duyệt bảng cỡ chi tiết."],
+    "notes": ["Ứng dụng theo từng dòng chưa được nguồn công bố riêng; không kế thừa các ngành ứng dụng được giới thiệu ở cấp công ty."],
     "updatedAt": "2026-11-19"
   },
   {
@@ -117,12 +117,12 @@
     "description": "Dòng khớp nối đa năng Bearing UK của UJ Tech.",
     "status": "needs-review",
     "specifications": { "joint_type": "bearing", "product_level": "family" },
-    "applications": ["Nhà máy thép", "Đóng tàu", "Sản xuất giấy", "Máy công nghiệp"],
+    "applications": [],
     "sources": [
       { "title": "Khớp Nối Cardan UJ Tech | KIDUCO", "url": "https://www.kiduco.com.vn/khop-noi-cardan-uj-tech", "accessedAt": "2026-11-19" },
-      { "title": "UJ TECH Brochure (EN - KR) — bản công khai qua bên thứ ba", "url": "https://es.scribd.com/document/608502171/1-2-UJ-TECH-Brochure-EN-KR", "accessedAt": "2026-11-19" }
+      { "title": "UJ TECH Catalogue", "url": "https://universaljoint.co.kr/pdf/2015_ujtech_catalog.pdf", "page": 8, "accessedAt": "2026-11-19", "notes": "Mục UK-TYPE." }
     ],
-    "notes": ["Brochure UJ Tech hiện được đối chiếu từ bản công khai qua bên thứ ba; cần catalogue hãng trực tiếp trước khi duyệt bảng cỡ chi tiết."],
+    "notes": ["Ứng dụng theo từng dòng chưa được nguồn công bố riêng; không kế thừa các ngành ứng dụng được giới thiệu ở cấp công ty."],
     "updatedAt": "2026-11-19"
   },
   {
@@ -135,12 +135,12 @@
     "description": "Dòng khớp nối đa năng Bearing UT của UJ Tech.",
     "status": "needs-review",
     "specifications": { "joint_type": "bearing", "product_level": "family" },
-    "applications": ["Nhà máy thép", "Đóng tàu", "Sản xuất giấy", "Máy công nghiệp"],
+    "applications": [],
     "sources": [
       { "title": "Khớp Nối Cardan UJ Tech | KIDUCO", "url": "https://www.kiduco.com.vn/khop-noi-cardan-uj-tech", "accessedAt": "2026-11-19" },
-      { "title": "UJ TECH Brochure (EN - KR) — bản công khai qua bên thứ ba", "url": "https://es.scribd.com/document/608502171/1-2-UJ-TECH-Brochure-EN-KR", "accessedAt": "2026-11-19" }
+      { "title": "UJ TECH Catalogue", "url": "https://universaljoint.co.kr/pdf/2015_ujtech_catalog.pdf", "page": 6, "accessedAt": "2026-11-19", "notes": "Mục UT-TYPE." }
     ],
-    "notes": ["Brochure UJ Tech hiện được đối chiếu từ bản công khai qua bên thứ ba; cần catalogue hãng trực tiếp trước khi duyệt bảng cỡ chi tiết."],
+    "notes": ["Ứng dụng theo từng dòng chưa được nguồn công bố riêng; không kế thừa các ngành ứng dụng được giới thiệu ở cấp công ty."],
     "updatedAt": "2026-11-19"
   },
   {
@@ -153,12 +153,12 @@
     "description": "Dòng khớp nối đa năng Bearing UL của UJ Tech.",
     "status": "needs-review",
     "specifications": { "joint_type": "bearing", "product_level": "family" },
-    "applications": ["Nhà máy thép", "Đóng tàu", "Sản xuất giấy", "Máy công nghiệp"],
+    "applications": [],
     "sources": [
       { "title": "Khớp Nối Cardan UJ Tech | KIDUCO", "url": "https://www.kiduco.com.vn/khop-noi-cardan-uj-tech", "accessedAt": "2026-11-19" },
-      { "title": "UJ TECH Brochure (EN - KR) — bản công khai qua bên thứ ba", "url": "https://es.scribd.com/document/608502171/1-2-UJ-TECH-Brochure-EN-KR", "accessedAt": "2026-11-19" }
+      { "title": "UJ TECH Catalogue", "url": "https://universaljoint.co.kr/pdf/2015_ujtech_catalog.pdf", "page": 4, "accessedAt": "2026-11-19", "notes": "Mục UL-TYPE." }
     ],
-    "notes": ["Brochure UJ Tech hiện được đối chiếu từ bản công khai qua bên thứ ba; cần catalogue hãng trực tiếp trước khi duyệt bảng cỡ chi tiết."],
+    "notes": ["Ứng dụng theo từng dòng chưa được nguồn công bố riêng; không kế thừa các ngành ứng dụng được giới thiệu ở cấp công ty."],
     "updatedAt": "2026-11-19"
   },
   {

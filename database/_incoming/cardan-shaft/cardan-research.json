@@ -17,12 +17,12 @@
           "accessedAt": "2026-11-19"
         },
         {
-          "title": "UJ TECH Brochure (EN - KR) — bản công khai qua bên thứ ba",
-          "url": "https://es.scribd.com/document/608502171/1-2-UJ-TECH-Brochure-EN-KR",
+          "title": "UJ TECH Catalogue",
+          "url": "https://universaljoint.co.kr/pdf/2015_ujtech_catalog.pdf",
           "accessedAt": "2026-11-19"
         }
       ],
-      "decision": "Chỉ quảng bá tên dòng và phân nhóm khớp; chưa nhập bảng cỡ chi tiết vì brochure công khai được lưu qua bên thứ ba."
+      "decision": "Đối chiếu catalogue chính hãng; chỉ quảng bá tên dòng và phân nhóm khớp, chưa nhập bảng cỡ chi tiết. Không kế thừa các ngành ứng dụng cấp công ty xuống từng dòng."
     },
     {
       "brandId": "maud",

@@ -44,7 +44,7 @@ Mới nhất ở trên. Mỗi mục: ngày giờ · ai · đã làm gì · việ
 ### 2026-11-19 · Codex (dữ liệu khớp nối trục Cardan)
 - Thêm 4 hãng `uj-tech`, `maud`, `maina`, `green-gear` và **17 bản ghi** `needs-review` vào `industrial/cardan-shaft`: 9 dòng UJ Tech, 3 dòng MAUD, 4 họ MAINA và 1 dòng Green Gear Universal Spindles.
 - Inventory nghiên cứu nằm ở `database/_incoming/cardan-shaft/cardan-research.json`; category chuyển `pending` → `partial`. Chỉ lưu cấp dòng/họ sản phẩm, không biến từng cỡ catalogue thành sản phẩm độc lập.
-- UJ Tech được KIDUCO xác nhận phân phối tại Việt Nam; brochure kỹ thuật công khai hiện lấy qua bên thứ ba nên chưa quảng bá bảng cỡ chi tiết thành dữ liệu hãng đã duyệt. MAUD, MAINA và Green Gear có nguồn chính hãng. Đã loại khỏi phạm vi gear spindle, gear coupling, diaphragm coupling và GreenFlex GF chưa được trang hãng hiện tại xác nhận.
+- UJ Tech được KIDUCO xác nhận phân phối tại Việt Nam và đã đối chiếu catalogue chính hãng tại `universaljoint.co.kr`; ứng dụng cấp công ty không được gán xuống từng dòng khi chưa có nguồn riêng. MAUD, MAINA và Green Gear có nguồn chính hãng. Đã loại khỏi phạm vi gear spindle, gear coupling, diaphragm coupling và GreenFlex GF chưa được trang hãng hiện tại xác nhận.
 - Chưa sửa app, runtime hay `Material-Finder.html`. WiCHMANN để dành cho lô nghiên cứu riêng nếu cần mở rộng.
 - Kiểm tra: validator **897 sản phẩm / 35 hãng**; `database-foundation` **10/10**; toàn bộ `tools/tests` **69/69**.
 

@@ -64,8 +64,16 @@ test('UJ Tech preserves the nine named families and their coupling classificatio
   );
   for (const product of uj) {
     assert.ok(product.sources.some((source) => source.url.includes('kiduco.com.vn')), product.id);
-    assert.ok(product.notes.some((note) => note.includes('bản công khai qua bên thứ ba')), product.id);
+    assert.ok(product.sources.some((source) => source.url === 'https://universaljoint.co.kr/pdf/2015_ujtech_catalog.pdf'), product.id);
+    assert.deepEqual(product.applications, [], `${product.id} must not inherit company-wide sectors`);
   }
+  const up = uj.find((product) => product.model === 'UP');
+  assert.equal(up.specifications.length_compensation, true);
+  assert.doesNotMatch(up.description, /đặt hàng/i);
+  const officialCatalogue = incoming.brands
+    .find((brand) => brand.brandId === 'uj-tech')
+    .sources.find((source) => source.title.includes('Catalogue'));
+  assert.equal(officialCatalogue.url, 'https://universaljoint.co.kr/pdf/2015_ujtech_catalog.pdf');
 });
 
 test('MAUD records retain official Cardan ranges without converting source units', () => {
