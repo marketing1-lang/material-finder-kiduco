@@ -106,8 +106,8 @@
       ['bearing_isolator', 'Phớt cách li ổ trục (Bearing Isolators)', 'phot-cach-li-o-truc-bearing-isolators'],
       ['v_packing', 'Phớt xếp PTFE chữ V (V-Packing Seal)', 'phot-xep-ptfe-chu-v-v-packing-seal'],
       ['sealant_flange_protection', 'Keo làm kín & Bọc bảo vệ mặt bích', 'keo-lam-kin-va-boc-bao-ve-mat-bich'],
-      ['metallic_gasket', 'Gioăng kim loại & Bán kim loại (RTJ, Kammprofile, Jacketed)', 'gioang-kim-loai'],
-      ['custom_gasket_service', 'Gia công gioăng phớt theo yêu cầu', 'gia-cong-gioang-dem']
+      ['metallic_gasket', 'Gioăng kim loại & Bán kim loại (RTJ, Kammprofile, Jacketed)', 'gioang-kim-loai']
+      // 'custom_gasket_service' (gia công gioăng phớt) là dịch vụ, không đưa vào app tra cứu / so sánh kỹ thuật.
     ],
     industrial: [
       ['coupling_insert', 'Giảm chấn, đệm hoa mai, đệm cao su', 'giam-chan-dem-hoa-mai-dem-cao-su-cho-khop-noi'],
@@ -144,14 +144,14 @@
     coupling_insert:'Giảm chấn / Đệm hoa mai', cinchseal:'Phớt trục quay',
     bearing_isolator:'Phớt cách li ổ trục', v_packing:'Phớt xếp PTFE chữ V',
     sealant_flange_protection:'Keo & Bọc bảo vệ bích', metallic_gasket:'Gioăng kim loại & RTJ',
-    custom_gasket_service:'Gia công gioăng phớt', cable_drag_chain:'Cáp xích công nghiệp',
+    cable_drag_chain:'Cáp xích & xích tải',
     bushing:'Bạc lót tự bôi trơn', industrial_valve:'Van công nghiệp', chemical_pump:'Bơm hóa chất',
     rubber_diaphragm:'Màng cao su kỹ thuật', industrial_gauge:'Thước đo & Thiết bị đo',
     dust_suppression:'Phun sương dập bụi', fiber_tape:'Băng vải chịu nhiệt',
     insulation_rope:'Dây thừng chịu nhiệt', insulation_sleeve:'Ống bảo ôn Firesleeve',
     oxygen_cutting_nozzle:'Béc cắt phôi thép', descaling_nozzle:'Béc tẩy gỉ phôi thép',
-    oxygen_burning_equipment:'Thiết bị đốt oxy', steel_lifting_clamping:'Thiết bị nâng hạ kẹp phôi',
-    steel_hydraulics_metallurgy:'Thủy lực & Bôi trơn thép'
+    oxygen_burning_equipment:'Thiết bị đốt & phun oxy', steel_lifting_clamping:'Thiết bị nâng hạ kẹp phôi',
+    steel_hydraulics_metallurgy:'Tẩy gỉ & làm mát trục cán', steel_equipment:'Đúc liên tục & lò thép'
   };
   const ACTIVE_LINE_CONFIG = {
     gland_packing:{global:'GLAND_PACKING_DATA',inputs:['Môi chất vận hành','Nhiệt độ','Áp suất van / bơm','Vận tốc trục','Dải pH','Tiết diện dây','Hãng','Ứng dụng','Tồn kho'],note:'17 dòng dây tết chèn KLINGER, Chesterton, TEADIT và VALQUA.'},
@@ -179,13 +179,35 @@
       });
     }
   }
+  /* Menu danh mục (công cụ nội bộ tra / so sánh kỹ thuật): tên ngắn thống nhất theo cách gọi trên kiduco.vn,
+     nhóm theo chức năng kỹ thuật, mục chưa có dữ liệu gom xuống cuối mỗi nhóm. ID dòng giữ nguyên. */
+  const MENU_LABELS={
+    gasket_sheet:'Gioăng tấm (phi kim loại)',spiral_wound_gasket:'Gioăng xoắn kim loại',metallic_gasket:'Gioăng kim loại RTJ, Kammprofile, bọc kim loại',
+    gland_packing:'Dây tết chèn',seal:'Phớt làm kín (dầu, cơ khí, thủy lực)',cinchseal:'Phớt trục quay',bearing_isolator:'Phớt cách li ổ trục',
+    v_packing:'Phớt xếp PTFE chữ V',sealant_flange_protection:'Keo làm kín & bọc bảo vệ mặt bích',
+    shaft_coupling:'Khớp nối trục',coupling_insert:'Đệm giảm chấn khớp nối',locking_assembly:'Khóa trục côn',cardan_shaft:'Khớp nối Cardan',
+    gear_motor:'Động cơ & hộp số giảm tốc',cable_drag_chain:'Cáp xích & xích tải',bushing:'Bạc lót tự bôi trơn',
+    nozzle:'Béc phun làm mát',dust_suppression:'Hệ thống phun sương dập bụi',industrial_valve:'Van công nghiệp',chemical_pump:'Bơm hóa chất',
+    rubber_diaphragm:'Màng cao su (màng bơm)',rotary_joint:'Khớp nối xoay',expansion_joint:'Khớp nối giãn nở',industrial_gauge:'Thước đo mức & thiết bị đo',
+    heat_resistant_fabric:'Vải chịu nhiệt & chống cháy',fiber_tape:'Băng vải chịu nhiệt',insulation_rope:'Dây thừng chịu nhiệt',
+    insulation_sleeve:'Ống bảo ôn chịu nhiệt',sight_glass:'Kính quan sát chịu nhiệt',insulation_jacket:'Áo cách nhiệt van & bích',
+    oxygen_burning_equipment:'Thiết bị đốt & phun oxy (BEDA)',steel_hydraulics_metallurgy:'Tẩy gỉ & làm mát trục cán (Evertz)',
+    steel_equipment:'Thiết bị đúc liên tục & lò thép (VUHŽ)',descaling_nozzle:'Béc phun tẩy gỉ phôi thép',
+    steel_lifting_clamping:'Thiết bị nâng hạ & kẹp phôi (THLE)',oxygen_cutting_nozzle:'Béc cắt phôi thép (CCM)'
+  };
+  // Nhóm con trong một nhóm lớn (chỉ nhóm dài mới chia).
+  const LINE_SUBGROUPS={
+    sealing:[['Gioăng',['gasket_sheet','spiral_wound_gasket','metallic_gasket']],['Dây tết chèn & phớt',['gland_packing','seal','cinchseal','bearing_isolator','v_packing']],['Keo & bảo vệ mặt bích',['sealant_flange_protection']]],
+    industrial:[['Truyền động',['shaft_coupling','coupling_insert','locking_assembly','cardan_shaft','gear_motor','cable_drag_chain','bushing']],['Lưu chất & quy trình',['nozzle','dust_suppression','industrial_valve','chemical_pump','rubber_diaphragm','rotary_joint','expansion_joint']],['Đo lường',['industrial_gauge']]]
+  };
   const PRODUCT_LINE_ORDER={
-    sealing:['gasket_sheet','gland_packing','spiral_wound_gasket','seal','cinchseal','bearing_isolator','v_packing','sealant_flange_protection','metallic_gasket','custom_gasket_service'],
-    industrial:['coupling_insert','shaft_coupling','locking_assembly','cardan_shaft','rotary_joint','expansion_joint','nozzle','gear_motor','cable_drag_chain','bushing','industrial_valve','chemical_pump','rubber_diaphragm','industrial_gauge','dust_suppression'],
+    sealing:['gasket_sheet','spiral_wound_gasket','metallic_gasket','gland_packing','seal','cinchseal','bearing_isolator','v_packing','sealant_flange_protection'],
+    industrial:['shaft_coupling','coupling_insert','locking_assembly','cardan_shaft','gear_motor','cable_drag_chain','bushing','nozzle','dust_suppression','industrial_valve','chemical_pump','rubber_diaphragm','rotary_joint','expansion_joint','industrial_gauge'],
     insulation:['heat_resistant_fabric','fiber_tape','insulation_rope','insulation_sleeve','sight_glass','insulation_jacket'],
-    steel:['oxygen_cutting_nozzle','descaling_nozzle','oxygen_burning_equipment','steel_lifting_clamping','steel_hydraulics_metallurgy','steel_equipment']
+    steel:['oxygen_burning_equipment','steel_hydraulics_metallurgy','steel_equipment','descaling_nozzle','steel_lifting_clamping','oxygen_cutting_nozzle']
   };
   PRODUCT_LINES.sort((a,b)=>PRODUCT_GROUPS.findIndex(group=>group.id===a.group)-PRODUCT_GROUPS.findIndex(group=>group.id===b.group)||(PRODUCT_LINE_ORDER[a.group]||[]).indexOf(a.id)-(PRODUCT_LINE_ORDER[b.group]||[]).indexOf(b.id));
+  PRODUCT_LINES.forEach(line=>{if(MENU_LABELS[line.id])line.menuLabel=MENU_LABELS[line.id];});
 
   const plannedField=(key,label,placeholder,options=[])=>({key,label,placeholder,options});
   const commonBrand=()=>plannedField('brand','Hãng sản xuất','Nhập hoặc chọn hãng sản xuất');
@@ -1616,20 +1638,29 @@
     if(line.status!=='active')return `${line.inputs.length} tiêu chí · Chưa dữ liệu`;
     const sources={nozzle:'NOZZLE_DATA',coupling_insert:'KTR_SPIDER_DATA',cinchseal:'CINCHSEAL_DATA',gear_motor:'NARA_SAMYANG_DATA',shaft_coupling:'SHAFT_COUPLING_DATA',locking_assembly:'LOCKING_ASSEMBLY_DATA',gland_packing:'GLAND_PACKING_DATA',spiral_wound_gasket:'SPIRAL_WOUND_DATA',bearing_isolator:'BEARING_ISOLATOR_DATA',seal:'SEAL_DATA',oxygen_burning_equipment:'OXYGEN_BURNING_DATA',cable_drag_chain:'CABLE_DRAG_CHAIN_DATA',steel_hydraulics_metallurgy:'STEEL_HYDRAULICS_DATA',cardan_shaft:'CARDAN_SHAFT_DATA'};
     const count=sources[line.id]?window[sources[line.id]]?.products?.length:catalog.products.length;
-    const unit=line.id==='nozzle'?'mã / biến thể':line.id==='coupling_insert'?'biến thể':'sản phẩm';
-    return `${count||0} ${unit}`;
+    return `${count||0} mã`;
   }
   function renderProductLineMenu(){
     const groups=$('productLineGroups');if(!groups)return;
-    groups.innerHTML=PRODUCT_GROUPS.map(group=>{
-      const lines=PRODUCT_LINES.filter(line=>line.group===group.id);
-      return `<section class="product-line-group" aria-labelledby="line-group-${group.id}">
-        <h2 id="line-group-${group.id}">${escape(group.label)}</h2>
-        <div class="product-line-options">${lines.map(line=>`<button type="button" class="product-line-option" data-line-id="${line.id}" aria-pressed="false">
+    const option=line=>`<button type="button" class="product-line-option" data-line-id="${line.id}" aria-pressed="false">
           <span class="product-line-option-name">${escape(line.menuLabel||line.short)}</span>
           <small class="product-line-option-status${line.status==='active'?' has-data':''}">${productLineStatus(line)}</small>
           <span class="product-line-check" aria-hidden="true">✓</span>
-        </button>`).join('')}</div>
+        </button>`;
+    groups.innerHTML=PRODUCT_GROUPS.map(group=>{
+      const lines=PRODUCT_LINES.filter(line=>line.group===group.id);
+      const active=lines.filter(line=>line.status==='active'),planned=lines.filter(line=>line.status!=='active');
+      const subgroups=LINE_SUBGROUPS[group.id];
+      // Mục có dữ liệu: chia nhóm con (nếu có); nhóm con không có mục nào có dữ liệu thì không hiện tiêu đề.
+      const activeHtml=subgroups
+        ?subgroups.map(([title,ids])=>{const items=active.filter(line=>ids.includes(line.id));return items.length?`<p class="product-line-subgroup">${escape(title)}</p>${items.map(option).join('')}`:'';}).join('')
+        :active.map(option).join('');
+      // Mục chưa có dữ liệu: gom thành một khối thu gọn ở cuối nhóm (vẫn chọn được để xem bộ tiêu chí dự kiến).
+      const plannedHtml=planned.length?`<details class="product-line-planned"><summary><span class="product-line-planned-title">Chưa có dữ liệu (${planned.length})</span><span class="product-line-planned-names">${escape(planned.map(line=>line.menuLabel||line.short).join(' · '))}</span></summary><div class="product-line-options">${planned.map(option).join('')}</div></details>`:'';
+      return `<section class="product-line-group" aria-labelledby="line-group-${group.id}">
+        <h2 id="line-group-${group.id}">${escape(group.label)}</h2>
+        <div class="product-line-options">${activeHtml}</div>
+        ${plannedHtml}
         ${group.id==='steel'?'<p class="product-line-group-note">CEBA · LECHLER · BEDA · EVERTZ HYDROTECHNIK · THLE · GEGA ALPINE METAL TECH · VUHZ</p>':''}
       </section>`;
     }).join('');
@@ -1649,6 +1680,8 @@
     document.querySelectorAll('[data-line-id]').forEach(button=>{
       button.setAttribute('aria-pressed',String(button.dataset.lineId===currentLine));
     });
+    // Dòng đang chọn nằm trong khối "Chưa có dữ liệu" thì mở khối đó.
+    document.querySelectorAll('.product-line-planned').forEach(details=>{if(details.querySelector('[aria-pressed="true"]'))details.open=true;});
     const show=(sel,on)=>{const el=typeof sel==='string'?document.querySelector(sel):sel;if(el)el.style.display=on?'':'none';};
     show('.segment-field',isGasket);show('.brand-field',isGasket);show('#filterForm',isGasket);
     show('.results-header-container',isGasket);show('.catalog-tools',isGasket);show('#materialsPane',isGasket);

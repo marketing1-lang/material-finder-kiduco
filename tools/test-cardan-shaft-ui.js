@@ -100,7 +100,7 @@ async function scenario() {
 }
 
 function check(r) {
-  assert.match(r.menuText, /22 sản phẩm/, `menu shows 22 products: ${r.menuText}`);
+  assert.match(r.menuText, /22 mã/, `menu shows 22 records: ${r.menuText}`);
   assert.equal(r.resultsVisible, true, 'results shown');
   assert.equal(r.filtersVisible, true, 'filters shown');
   assert.equal(r.planned, false, 'line is active, not a placeholder');

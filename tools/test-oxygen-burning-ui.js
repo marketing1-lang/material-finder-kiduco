@@ -123,7 +123,7 @@ async function run() {
   });
   const r = evaluated.result.value;
   assert.ok(r && !evaluated.exceptionDetails, JSON.stringify(evaluated.exceptionDetails || evaluated.result).slice(0, 800));
-  assert.match(r.menuText, /21 sản phẩm/, `menu shows 21 products: ${r.menuText}`);
+  assert.match(r.menuText, /21 mã/, `menu shows 21 records: ${r.menuText}`);
   assert.equal(r.resultsVisible, true, 'results shown');
   assert.equal(r.filtersVisible, true, 'filters shown');
   assert.equal(r.planned, false, 'line is active, not a placeholder');
