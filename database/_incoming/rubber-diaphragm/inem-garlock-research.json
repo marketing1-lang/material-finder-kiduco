@@ -1,0 +1,236 @@
+{
+  "schemaVersion": "1.0.0",
+  "researchedAt": "2026-11-20",
+  "status": "needs-review",
+  "scope": {
+    "categoryId": "rubber-diaphragm",
+    "manufacturers": [
+      "INEM",
+      "Garlock"
+    ],
+    "purpose": "Hồ sơ nghiên cứu nguồn để kiểm duyệt và đưa vào catalog ở bước sau; chưa phải dữ liệu runtime.",
+    "exclusions": [
+      "Không sửa registry, catalog, app hoặc Material-Finder.html.",
+      "Hãng bơm tương thích chỉ là thuộc tính tương thích, không phải hãng sản phẩm.",
+      "Dịch vụ gia công theo yêu cầu của KIDUCO không được coi là model khi nhà sản xuất chưa xác định."
+    ]
+  },
+  "registryRecommendations": [
+    {
+      "manufacturer": "Garlock",
+      "existingBrandId": "garlock",
+      "action": "reuse"
+    },
+    {
+      "manufacturer": "INEM",
+      "proposedBrandId": "inem",
+      "action": "add-during-promotion",
+      "status": "not-added-by-research"
+    }
+  ],
+  "commercialRelationships": [
+    {
+      "id": "kiduco-inem-representative",
+      "manufacturer": "INEM",
+      "relationship": "KIDUCO công bố là đại diện thương hiệu INEM tại Việt Nam.",
+      "sourceUrl": "https://www.kiduco.com.vn/kien-dung-kiduco-dai-dien-thuong-hieu-inem-tai-viet-nam",
+      "accessedAt": "2026-11-20",
+      "dataAuthority": "KIDUCO commercial relationship"
+    },
+    {
+      "id": "kiduco-garlock-representative",
+      "manufacturer": "Garlock",
+      "relationship": "KIDUCO công bố là thương hiệu đại diện Garlock tại Việt Nam.",
+      "sourceUrl": "https://www.kiduco.com.vn/kiduco-kien-dung-thuong-hieu-dai-dien-garlock-tai-viet-nam",
+      "accessedAt": "2026-11-20",
+      "dataAuthority": "KIDUCO commercial relationship"
+    }
+  ],
+  "officialSources": [
+    {
+      "id": "inem-diaphragm-catalogue-en",
+      "manufacturer": "INEM",
+      "title": "INEM Diaphragm Catalogue (English)",
+      "sourceUrl": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+      "accessedAt": "2026-11-20",
+      "dataAuthority": "manufacturer-issued brochure",
+      "identityEvidence": "Document identifies INEM Co., Ltd. and contains INEM company contact details.",
+      "archivedCatalogueId": "inem-diaphragm-catalogue-en-pdf"
+    },
+    {
+      "id": "inem-company-catalogue-en",
+      "manufacturer": "INEM",
+      "title": "INEM Company Catalogue (English)",
+      "sourceUrl": "https://prokcssmedia.blob.core.windows.net/sys-master-images/h34/hce/9569553448990/INEM%20Catalogue%28English%29.pdf",
+      "accessedAt": "2026-11-20",
+      "dataAuthority": "manufacturer-issued brochure",
+      "identityEvidence": "Document identifies INEM Co., Ltd. and contains INEM company contact details.",
+      "archivedCatalogueId": "inem-company-catalogue-en-pdf"
+    },
+    {
+      "id": "garlock-diaphragms-21202",
+      "manufacturer": "Garlock",
+      "title": "Garlock Diaphragms 21202 EN-EU",
+      "sourceUrl": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Catalog_Diaphragms_21202_EN-EU_LR.pdf",
+      "accessedAt": "2026-11-20",
+      "dataAuthority": "manufacturer catalogue",
+      "archivedCatalogueId": "garlock-diaphragms-21202-pdf"
+    },
+    {
+      "id": "garlock-one-up-pump-diaphragm",
+      "manufacturer": "Garlock",
+      "title": "Garlock ONE-UP Pump Diaphragm",
+      "sourceUrl": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock%20One-Up%20Pump%20Diaphragm.pdf",
+      "accessedAt": "2026-11-20",
+      "dataAuthority": "manufacturer datasheet",
+      "archivedCatalogueId": "garlock-one-up-pump-diaphragm-pdf"
+    },
+    {
+      "id": "garlock-gylon-3522-spec-2020",
+      "manufacturer": "Garlock",
+      "title": "Garlock GYLON Style 3522 Specification Sheet (April 2020)",
+      "sourceUrl": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock%20GYLON%C2%AE%20Style%203522%20Spec%20Sheet%20-%20April%202020.pdf",
+      "accessedAt": "2026-11-20",
+      "dataAuthority": "manufacturer specification sheet",
+      "archivedCatalogueId": "garlock-gylon-3522-spec-2020-pdf"
+    },
+    {
+      "id": "garlock-style-7992-current",
+      "manufacturer": "Garlock",
+      "title": "Garlock Style 7992 product page",
+      "sourceUrl": "https://www.garlock.com/catalog/products/gaskets/gasket-sheet-material/premium-rubber/51180-8377",
+      "accessedAt": "2026-11-20",
+      "dataAuthority": "manufacturer product page"
+    },
+    {
+      "id": "garlock-style-8798-current",
+      "manufacturer": "Garlock",
+      "title": "Garlock Style 8798 product page",
+      "sourceUrl": "https://www.garlock.com/catalog/products/gaskets/gasket-sheet-material/premium-rubber/51119-8846",
+      "accessedAt": "2026-11-20",
+      "dataAuthority": "manufacturer product page"
+    },
+    {
+      "id": "garlock-style-3522-current",
+      "manufacturer": "Garlock",
+      "title": "Garlock Style 3522 Diaphragm product page",
+      "sourceUrl": "https://www.garlock.com/product/style-3522-diaphragm",
+      "accessedAt": "2026-11-20",
+      "dataAuthority": "manufacturer product page"
+    }
+  ],
+  "archivedCatalogues": [
+    {
+      "id": "inem-diaphragm-catalogue-en-pdf",
+      "sourceId": "inem-diaphragm-catalogue-en",
+      "path": "database/sources/inem/inem-diaphragm-catalogue-en.pdf",
+      "pageCount": 12,
+      "sha256": "b9947f8e3c99295b4eda39df646229a1a4772c9ea66be945bd1a96a37ac37333",
+      "documentType": "text-and-vector",
+      "visualReview": "all-pages-reviewed",
+      "metadata": {
+        "created": "2018-09-03",
+        "modified": "2018-09-03"
+      }
+    },
+    {
+      "id": "inem-company-catalogue-en-pdf",
+      "sourceId": "inem-company-catalogue-en",
+      "path": "database/sources/inem/inem-company-catalogue-en.pdf",
+      "pageCount": 10,
+      "sha256": "4a3026eff54e3868b41c42fa70069ece57f6800cfe73eccea5367375c4029ff7",
+      "documentType": "text-and-vector",
+      "visualReview": "all-pages-reviewed",
+      "metadata": {
+        "created": "2016-10-24",
+        "modified": "2017-09-26"
+      }
+    },
+    {
+      "id": "garlock-diaphragms-21202-pdf",
+      "sourceId": "garlock-diaphragms-21202",
+      "path": "database/sources/garlock/garlock-diaphragms-21202-en-eu.pdf",
+      "pageCount": 9,
+      "sha256": "c6494e184a974c603a6a4279dd73e6a369823e63e7217e96eaa8b98c53234825",
+      "documentType": "text-and-vector",
+      "visualReview": "all-pages-reviewed",
+      "metadata": {
+        "created": "2021-07-21",
+        "modified": "2021-07-21"
+      }
+    },
+    {
+      "id": "garlock-one-up-pump-diaphragm-pdf",
+      "sourceId": "garlock-one-up-pump-diaphragm",
+      "path": "database/sources/garlock/garlock-one-up-pump-diaphragm.pdf",
+      "pageCount": 2,
+      "sha256": "4bf2b624ae3c69359feef6d247a61b302bcc8ea087f2c97979f6e560efa64d27",
+      "documentType": "text-and-vector",
+      "visualReview": "all-pages-reviewed",
+      "metadata": {
+        "created": "2015-01-26",
+        "modified": "2015-02-10"
+      }
+    },
+    {
+      "id": "garlock-gylon-3522-spec-2020-pdf",
+      "sourceId": "garlock-gylon-3522-spec-2020",
+      "path": "database/sources/garlock/garlock-gylon-3522-spec-2020.pdf",
+      "pageCount": 1,
+      "sha256": "b73c7f30d22f33b3d7f7e90d78c2d3ce764152e5efbc6d4092f34292859f4138",
+      "documentType": "text-and-vector",
+      "visualReview": "all-pages-reviewed",
+      "metadata": {
+        "created": "2020-04-03"
+      }
+    }
+  ],
+  "commercialContext": {
+    "categoryPage": {
+      "sourceUrl": "https://www.kiduco.com.vn/mang-cao-su",
+      "accessedAt": "2026-11-20"
+    },
+    "productPages": [
+      {
+        "line": "Style 8798",
+        "sourceUrl": "https://www.kiduco.com.vn/mang-bom-garlock-style-8798-neoprene-diaphragm"
+      },
+      {
+        "line": "Style 7992",
+        "sourceUrl": "https://www.kiduco.com.vn/mang-bom-garlock-style-7992-neoprene-diaphragm"
+      },
+      {
+        "line": "GYLON Style 3522",
+        "sourceUrl": "https://www.kiduco.com.vn/mang-bom-garlock-gylon-style-3522-diaphragm-material"
+      },
+      {
+        "line": "GYLON ONE-UP",
+        "sourceUrl": "https://www.kiduco.com.vn/mang-bom-garlock-gylon-one-up-pump-diaphragm"
+      },
+      {
+        "line": "ONE-UP",
+        "sourceUrl": "https://www.kiduco.com.vn/mang-bom-garlock-one-up-pump-diaphragm"
+      }
+    ],
+    "customFabrication": {
+      "sourceUrl": "https://www.kiduco.com.vn/gia-cong-rubber-diaphragm-theo-yeu-cau",
+      "treatment": "commercial-context-only",
+      "reason": "Trang chưa xác định nhà sản xuất và không công bố model chuẩn."
+    }
+  },
+  "manufacturerCapabilities": [],
+  "sharedCatalogueTables": [],
+  "productFamilies": [],
+  "compatibilityEvidence": [],
+  "sourceConflicts": [],
+  "excluded": [
+    {
+      "item": "KIDUCO custom rubber diaphragm fabrication",
+      "reason": "Nhà sản xuất ghi Đang cập nhật; không tạo model hoặc hãng sản phẩm."
+    },
+    {
+      "item": "ARO, Wilden, DEPA, Yamada and other pump manufacturers",
+      "reason": "Chỉ được lưu dưới dữ liệu tương thích khi nguồn Garlock nêu; không đưa vào registryRecommendations."
+    }
+  ]
+}
