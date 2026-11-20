@@ -58,6 +58,20 @@ test('mold-level system retains only clearly mapped official measurement feature
   const product = requireProduct('MLM System');
   assert.equal(product.specifications.measurement_principle, 'electromagnetic');
   assert.deepEqual(product.specifications.evaluation_units, ['SH-D', '3SH-D']);
+  assert.deepEqual(product.specifications.evaluation_unit_signal_options, {
+    'SH-D': {
+      signal_count: 1,
+      signals: ['mold level']
+    },
+    '3SH-D': {
+      signal_count: 3,
+      signals: [
+        'mold level for control',
+        'local level left from the submerged entry nozzle',
+        'local level right from the submerged entry nozzle'
+      ]
+    }
+  });
   assert.deepEqual(product.specifications.response_time_s, { min: 0.1, max: 2.5 });
   assert.equal(product.specifications.signal_standard_deviation_mm, '< ±0.5');
   assert.deepEqual(product.specifications.evaluation_unit_sh_d, {
@@ -76,7 +90,10 @@ test('mold-level system retains only clearly mapped official measurement feature
   });
   assert.deepEqual(product.specifications.measurement_ranges, {
     slab_min_100x600_or_bloom_min_260x350_mm: {
-      typical_mm: { min: 20, max: 180 },
+      typical_mm_by_source: [
+        { min: 20, max: 160, source: 'equipment.pdf', page: 2, revision: '11/2023' },
+        { min: 20, max: 180, source: 'mold_level.pdf', page: 11, revision: '11/2023' }
+      ],
       nominal_control_mm: { min: 60, max: 100 },
       approximate_minimum_for_autostart_mm: 220
     },
@@ -90,25 +107,25 @@ test('mold-level system retains only clearly mapped official measurement feature
     page: 11,
     columns: [
       'Mold condition',
-      'Typical measuring range [mm]',
-      'Nominal range recommended for automatic mold level control [mm]',
-      'Approximate minimum indicated level for auto-start [mm]'
+      'Typical measuring range in [mm] below the top edge of the copper mold plate:',
+      'Nominal range in [mm] recommended for the automatic mold level control:',
+      'Minimum mold level that can be approximately indicated (for auto-start purposes only):'
     ],
     rows: [
       {
         size: 'slab min 100 x 600 mm or bloom min 260 x 350 mm',
         values: {
-          'Typical measuring range [mm]': '20 to 180',
-          'Nominal range recommended for automatic mold level control [mm]': '60 to 100',
-          'Approximate minimum indicated level for auto-start [mm]': '220'
+          'Typical measuring range in [mm] below the top edge of the copper mold plate:': '20 to 180 mm',
+          'Nominal range in [mm] recommended for the automatic mold level control:': '60 to 100 mm',
+          'Minimum mold level that can be approximately indicated (for auto-start purposes only):': '220 mm'
         }
       },
       {
         size: 'bloom min 200 x 200 mm',
         values: {
-          'Typical measuring range [mm]': '0 to 120',
-          'Nominal range recommended for automatic mold level control [mm]': '40 to 60',
-          'Approximate minimum indicated level for auto-start [mm]': '140'
+          'Typical measuring range in [mm] below the top edge of the copper mold plate:': '0 to 120 mm',
+          'Nominal range in [mm] recommended for the automatic mold level control:': '40 to 60 mm',
+          'Minimum mold level that can be approximately indicated (for auto-start purposes only):': '140 mm'
         }
       }
     ]
@@ -118,9 +135,35 @@ test('mold-level system retains only clearly mapped official measurement feature
   assert.deepEqual(product.specifications.electromagnetic_sensors.minimum_mold_size_mm, { slab: [100, 600], bloom: [180, 180] });
   assert.equal(product.specifications.electromagnetic_sensors.sensor_cable_length_max_m, 15);
   assert.equal(product.specifications.electromagnetic_sensors.relative_humidity_percent, 100);
+  assert.equal(product.specifications.electromagnetic_sensors.body_material, 'solid block from stainless heat-resisted steel');
+  assert.equal(product.specifications.electromagnetic_sensors.short_time_overflow_protection, 'efficient water cooling');
+  assert.deepEqual(product.specifications.configuration_schematic_interfaces, {
+    pages: [6, 7, 8, 9, 10],
+    cooling_water_connection: 'R1/2',
+    overpressure_protection: {
+      pressure: '0,01÷0,03 MPa (0,1÷0,3 bar)',
+      connection: 'G1/4'
+    },
+    service_interface: 'SH-DS — Service (USB)',
+    optional_user_interface: 'SH-DI — Analog I/O / Digital I/O',
+    standard_signal: 'MOLD OSCILLATION',
+    optional_signal: 'EMS / EMBR signal',
+    outputs: ['PLC communication', 'Analogue Output (4÷20mA)']
+  });
   assert.equal(product.specifications.caster_configurations.length, 5);
   assert.ok(product.specifications.diagnostics.includes('SELF-TEST of detector electronic part'));
   assert.ok(product.specifications.installation_conditions.includes('ferromagnetic phase below 1% near sensor when MEMS, FC mold or EMBR is used'));
+  assert.ok(product.sources.some((source) => source.url.endsWith('/equipment.pdf') && source.page === 2));
+  assert.ok(product.sources.some((source) => source.url.endsWith('/level-measurement/general')));
+
+  const conflict = incoming.sourceConflicts.find((item) => item.field === 'MLM System — typical measuring range');
+  assert.deepEqual(conflict, {
+    field: 'MLM System — typical measuring range',
+    condition: 'slab min 100 x 600 mm or bloom min 260 x 350 mm',
+    equipmentBrochure112023: '20 to 160 mm',
+    moldLevelBrochure112023: '20 to 180 mm',
+    decision: 'Giữ cả hai giá trị theo nguồn; không chọn một giới hạn trên để lọc thiết bị trước khi VUHŽ xác nhận.'
+  });
 });
 
 test('stopper-drive family retains force ratings paired with all four official VUN4 types', () => {

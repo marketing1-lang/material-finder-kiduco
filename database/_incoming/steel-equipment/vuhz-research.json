@@ -32,6 +32,11 @@
       "accessedAt": "2026-11-19"
     },
     {
+      "title": "VUHŽ Mold Level Measurement — General",
+      "url": "https://vuhz.cz/en/equipment-for-ccm/assortment/level-measurement/general",
+      "accessedAt": "2026-11-20"
+    },
+    {
       "title": "VUHŽ Stopper Rod Drive",
       "url": "https://vuhz.cz/images/prospekty/stopper.pdf",
       "accessedAt": "2026-11-19"
@@ -161,7 +166,7 @@
         { "url": "https://vuhz.cz/images/prospekty/mold_level.pdf", "page": 9, "title": "Pair of sensors for round bloom mold" },
         { "url": "https://vuhz.cz/images/prospekty/mold_level.pdf", "page": 10, "title": "Pair of sensors for beam-blank caster" }
       ],
-      "omissions": ["Các kích thước chi tiết trong hình bố trí trang 6–10 không được chuyển thành trường nếu không có nhãn đại lượng rõ."]
+      "omissions": ["Các kích thước hình học trong hình bố trí trang 6–10 không được chuyển thành trường nếu không có nhãn đại lượng rõ; các nhãn áp suất, đầu nối và giao diện điện đã được bóc tách."]
     },
     {
       "model": "Stopper Rod Drive",
@@ -236,13 +241,23 @@
       "catalogueSizeTableStatus": "not-published",
       "imageStatus": "available",
       "imageCandidates": [
-        { "url": "https://vuhz.cz/en/centrifugal-casts/product-range/reduction-rolls", "page": 1, "title": "Reduction rolls on official product page" },
-        { "url": "https://vuhz.cz/images/prospekty/slevarna.pdf", "page": 3, "title": "Centrifugal casting applications" }
+        {
+          "url": "https://vuhz.cz/images/slevarna/sortiment/redukovaci-valce/redukovaci-valce.jpg",
+          "sourcePageUrl": "https://vuhz.cz/en/centrifugal-casts/product-range/reduction-rolls",
+          "title": "Reduction rolls — official product image"
+        }
       ],
       "omissions": ["Không có bảng model/cỡ; giới hạn 1500 kg, 4000 mm, Ø1000/60 mm là năng lực chung của đúc ly tâm, không phải giới hạn riêng của reduction roll."]
     }
   ],
   "sourceConflicts": [
+    {
+      "field": "MLM System — typical measuring range",
+      "condition": "slab min 100 x 600 mm or bloom min 260 x 350 mm",
+      "equipmentBrochure112023": "20 to 160 mm",
+      "moldLevelBrochure112023": "20 to 180 mm",
+      "decision": "Giữ cả hai giá trị theo nguồn; không chọn một giới hạn trên để lọc thiết bị trước khi VUHŽ xác nhận."
+    },
     {
       "field": "Wire Feeders — number of strands",
       "foundriesWeb": "1–2",
