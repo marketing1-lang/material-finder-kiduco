@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "language": "vi",
+  "mode": "display",
+  "purpose": "Bản dịch hiển thị cho dòng khớp nối trục (dữ liệu runtime cũ). Chế độ display. Không dịch tên sản phẩm.",
+  "translatedBy": "Claude, 2026-11-20 — chưa qua biên tập kỹ thuật KIDUCO",
+  "entries": {
+    "Gear Coupling": "Khớp nối răng",
+    "Grid Coupling": "Khớp nối lò xo lá (grid)",
+    "Disc Coupling": "Khớp nối đĩa",
+    "Composite Coupling": "Khớp nối composite",
+    "Rubber & Tire Coupling": "Khớp nối cao su & lốp"
+  }
+}

@@ -28,10 +28,21 @@ for (const dir of withTranslations) {
       else if (Array.isArray(v)) v.forEach(walk);
       else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) { strings.add(k); walk(x); }
     })(readJson(path.join(dir, 'products.json')));
-    assert.deepEqual(Object.keys(file.entries).filter((en) => !strings.has(en)), [], 'no stale keys');
+    // Chế độ display: khóa là chữ hiển thị trên màn hình của runtime cũ (có thể do giao diện ghép), không bắt buộc có trong products.json.
+    if (file.mode !== 'display') assert.deepEqual(Object.keys(file.entries).filter((en) => !strings.has(en)), [], 'no stale keys');
     assert.deepEqual(Object.entries(file.entries).filter(([, vi]) => typeof vi !== 'string' || !vi.trim()).map(([en]) => en), [], 'no empty values');
   });
 }
+
+test('display-mode translations are merged into app/display-translations-data.js and kept in sync', () => {
+  const { buildDisplayTranslations } = require('../build-display-translations.js');
+  const result = buildDisplayTranslations({ write: false });
+  assert.equal(fs.readFileSync(result.output, 'utf8'), result.javascript, 'run node tools/build-display-translations.js');
+  for (const id of ['gasket-sheet', 'spiral-wound-gasket', 'gland-packing']) assert.ok(result.sources.some((s) => s.includes(`/${id}/`)), id);
+  assert.equal(result.data['Tensile strength (ASTM F152)'], 'Độ bền kéo (ASTM F152)');
+  // Tên hóa chất do bảng CHEM_DB trong app.js lo; không đưa vào bản dịch hiển thị để không chồng chéo.
+  assert.equal(result.data['Acetic acid 10%'], undefined);
+});
 
 test('translateDeep keeps ids / urls / models and renames values{} keys together with columns', () => {
   const entries = { 'Peak Force': 'Lực đỉnh', 'Water': 'Nước' };

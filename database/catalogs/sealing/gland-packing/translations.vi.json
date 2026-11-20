@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "language": "vi",
+  "mode": "display",
+  "purpose": "Bản dịch hiển thị cho dòng dây tết chèn. Chế độ display (dữ liệu nằm trong baseline migration nên không dịch ở builder). Không dịch tên sản phẩm, tên tài liệu nguồn.",
+  "translatedBy": "Claude, 2026-11-20 — chưa qua biên tập kỹ thuật KIDUCO",
+  "entries": {
+    "Acrylic / PTFE Packing": "Dây tết acrylic / PTFE",
+    "Aramid / PTFE Packing": "Dây tết aramid / PTFE",
+    "Graphite-enhanced PTFE Packing": "Dây tết PTFE tăng cường graphite",
+    "Pure PTFE Packing": "Dây tết PTFE nguyên chất",
+    "Aramid / Graphite PTFE Hybrid": "Dây tết lai aramid / PTFE graphite",
+    "Expanded Graphite Ribbon Packing": "Dây tết băng graphite giãn nở",
+    "PTFE Valve Packing": "Dây tết PTFE cho van",
+    "Carbon-reinforced Graphite Packing": "Dây tết graphite gia cường sợi carbon",
+    "Thermoset Fiber Packing": "Dây tết sợi nhiệt rắn",
+    "Synthetic Fiber Packing": "Dây tết sợi tổng hợp",
+    "Graphite-coated PTFE Packing": "Dây tết PTFE phủ graphite",
+    "ePTFE / Aramid Slurry Packing": "Dây tết ePTFE / aramid cho bùn",
+    "Flexible Graphite Packing": "Dây tết graphite dẻo",
+    "Carbon-corner Flexible Graphite Packing": "Dây tết graphite dẻo, góc gia cường carbon",
+    "Graphite-filled PTFE Packing": "Dây tết PTFE độn graphite",
+    "Carbon Fiber Packing": "Dây tết sợi carbon"
+  }
+}

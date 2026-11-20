@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "language": "vi",
+  "mode": "display",
+  "purpose": "Bản dịch hiển thị cho dòng gioăng xoắn kim loại (dữ liệu runtime cũ). Chế độ display: app thay chữ đúng nguyên văn trên màn hình; dữ liệu và logic giữ nguyên. Không dịch tên sản phẩm, tên tài liệu nguồn.",
+  "translatedBy": "Claude, 2026-11-20 — chưa qua biên tập kỹ thuật KIDUCO",
+  "entries": {
+    "Mica tape": "Băng mica",
+    "Flexible Graphite · PTFE · Non-Asbestos": "Graphite dẻo · PTFE · Không amiăng",
+    "Flexible Graphite · PTFE": "Graphite dẻo · PTFE",
+    "Expanded Graphite · PTFE · Non-Asbestos": "Graphite giãn nở · PTFE · Không amiăng",
+    "Expanded Graphite · PTFE": "Graphite giãn nở · PTFE",
+    "Expanded Graphite · PTFE · Mica": "Graphite giãn nở · PTFE · Mica",
+    "Flexible Graphite · PTFE · Non-Asbestos · Mica": "Graphite dẻo · PTFE · Không amiăng · Mica",
+    "Flexible Graphite · PTFE · Mica": "Graphite dẻo · PTFE · Mica",
+    "Type": "Kiểu",
+    "ULE — Ultra Low Emissions": "ULE — phát thải siêu thấp",
+    "BLACKTIGHT — filler graphite": "BLACKTIGHT — chất độn graphite",
+    "WHITETIGHT — filler PTFE": "WHITETIGHT — chất độn PTFE"
+  }
+}
