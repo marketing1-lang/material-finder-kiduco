@@ -1,0 +1,364 @@
+{
+  "schemaVersion": 1,
+  "scope": {
+    "groupId": "industrial",
+    "categoryId": "rotary-joint",
+    "description": "Kiểm kê nguồn cho khớp nối xoay truyền lưu chất của KJC, Tengzhou Daxuan Machinery và Deublin."
+  },
+  "status": "needs-review",
+  "researchedAt": "2026-11-20",
+  "ledgers": [
+    {
+      "manufacturer": "Kwang Jin (KJC)",
+      "path": "kjc-research.json"
+    },
+    {
+      "manufacturer": "Tengzhou Daxuan Machinery Co., Ltd.",
+      "path": "tengzhou-daxuan-research.json"
+    },
+    {
+      "manufacturer": "Deublin",
+      "path": "deublin-research.json"
+    }
+  ],
+  "registryRecommendations": [
+    {
+      "proposedId": "kjc",
+      "displayName": "Kwang Jin (KJC)",
+      "status": "needs-review",
+      "sourceId": "kjc-vol-1602",
+      "aliases": [
+        "KJC",
+        "KWANG JIN"
+      ],
+      "website": "www.kwangjin.com",
+      "country": "Republic of Korea",
+      "countrySourceId": "kjc-vol-2412"
+    },
+    {
+      "proposedId": "tengzhou-daxuan",
+      "displayName": "Tengzhou Daxuan Machinery Co., Ltd.",
+      "status": "needs-review",
+      "sourceId": "daxuan-storefront",
+      "aliases": [
+        "Tengzhou Daxuan",
+        "Daxuan"
+      ],
+      "website": "https://rotaryunion.en.made-in-china.com/",
+      "country": "China",
+      "countrySourceId": "daxuan-storefront"
+    },
+    {
+      "proposedId": "deublin",
+      "displayName": "Deublin",
+      "status": "needs-review",
+      "sourceId": "deublin-home",
+      "aliases": [
+        "Deublin Company"
+      ],
+      "website": "https://www.deublin.com/en",
+      "country": null
+    }
+  ],
+  "commercialSourceInventory": [
+    {
+      "sourceId": "kiduco-rotary-category",
+      "url": "https://www.kiduco.com.vn/khop-noi-xoay",
+      "finalUrl": "https://www.kiduco.com.vn/khop-noi-xoay",
+      "title": "Khớp Nối Xoay | Kiên Dũng (KIDUCO)",
+      "publisher": "Kiên Dũng (KIDUCO)",
+      "type": "web",
+      "authority": "commercial",
+      "retrievedAt": "2026-11-20",
+      "revision": null,
+      "pageCount": 1,
+      "contentMode": "web",
+      "archivePath": "database/sources/kjc/kiduco-rotary-category.pdf",
+      "byteCount": 324078,
+      "sha256": "d365a5ed2da570e17c02760dde3a47a9475004f68f673b106c005f4884417491",
+      "httpStatus": 200,
+      "responseSha256": "b23b4e2d9edc8057e76eebad3faf78b6a5f5c79ea3b08420f4ea0dc82e55e806",
+      "archiveFormat": "pdf-with-original-http-body",
+      "archiveStatus": "archived"
+    },
+    {
+      "sourceId": "kiduco-kjc-category",
+      "url": "https://www.kiduco.com.vn/khop-noi-xoay-rotary-joint-kjc",
+      "finalUrl": "https://www.kiduco.com.vn/khop-noi-xoay-rotary-joint-kjc",
+      "title": "Khớp Nối Xoay Rotary Joint KJC | Kiên Dũng (KIDUCO)",
+      "publisher": "Kiên Dũng (KIDUCO)",
+      "type": "web",
+      "authority": "commercial",
+      "retrievedAt": "2026-11-20",
+      "revision": null,
+      "pageCount": 1,
+      "contentMode": "web",
+      "archivePath": "database/sources/kjc/kiduco-kjc-category.pdf",
+      "byteCount": 339199,
+      "sha256": "0a9ecc37b69242a0e7bd90c84250acd6428405e2e976a6dc28ee5670541b2670",
+      "httpStatus": 200,
+      "responseSha256": "57a6573cd12b4d038c18021fbe5e793c662736f6da84273e41b40e88ffbc9dd7",
+      "archiveFormat": "pdf-with-original-http-body",
+      "archiveStatus": "archived"
+    },
+    {
+      "sourceId": "kiduco-daxuan-representative",
+      "url": "https://www.kiduco.com.vn/kiduco-kien-dung-dai-dien-thuong-hieu-tengzhou-daxuan-machinery-tai-viet-nam",
+      "finalUrl": "https://www.kiduco.com.vn/kiduco-kien-dung-dai-dien-thuong-hieu-tengzhou-daxuan-machinery-tai-viet-nam",
+      "title": "Kiduco (Kiên Dũng) đại diện thương hiệu Tengzhou Daxuan Machinery tại | Kiên Dũng (KIDUCO)",
+      "publisher": "Kiên Dũng (KIDUCO)",
+      "type": "web",
+      "authority": "commercial",
+      "retrievedAt": "2026-11-20",
+      "revision": null,
+      "pageCount": 1,
+      "contentMode": "web",
+      "archivePath": "database/sources/tengzhou-daxuan/kiduco-daxuan-representative.pdf",
+      "byteCount": 320587,
+      "sha256": "9fc26969566be2ed5a1034c33b1538f561cf13038ddaf3ef7a251e1d626c5f1c",
+      "httpStatus": 200,
+      "responseSha256": "f8fd640cfe71dfd9ba60b2a4f2376d0e162d8ae7042224a1015faae38f7b720b",
+      "archiveFormat": "pdf-with-original-http-body",
+      "archiveStatus": "archived"
+    }
+  ],
+  "commercialRelationships": [
+    {
+      "manufacturer": "Kwang Jin (KJC)",
+      "evidence": [
+        {
+          "sourceId": "kiduco-rotary-category",
+          "url": "https://www.kiduco.com.vn/khop-noi-xoay",
+          "title": "Khớp Nối Xoay | Kiên Dũng (KIDUCO)",
+          "accessedAt": "2026-11-20",
+          "evidenceLevel": "category-listing",
+          "exactClaim": "Khớp Nối Xoay Rotary Joint KJC"
+        },
+        {
+          "sourceId": "kiduco-kjc-category",
+          "url": "https://www.kiduco.com.vn/khop-noi-xoay-rotary-joint-kjc",
+          "title": "Khớp Nối Xoay Rotary Joint KJC | Kiên Dũng (KIDUCO)",
+          "accessedAt": "2026-11-20",
+          "evidenceLevel": "commercial-product-listings",
+          "exactClaim": "Khớp Nối Xoay Rotary Joint KJC",
+          "listedItems": [
+            {
+              "title": "Khớp Nối Xoay KJC 5000 Series Rotary Joints",
+              "url": "https://www.kiduco.com.vn/khop-noi-xoay-kjc-5000-series-rotary-joints"
+            },
+            {
+              "title": "Khớp Nối Xoay KJC  4000 Series Rotary Joints",
+              "url": "https://www.kiduco.com.vn/khop-noi-xoay-kjc-4000-series-rotary-joints"
+            },
+            {
+              "title": "Khớp Nối Xoay KJC 3700 Series Rotary Joints",
+              "url": "https://www.kiduco.com.vn/khop-noi-xoay-kjc-3700-series-rotary-joints"
+            },
+            {
+              "title": "Khớp Nối Xoay KJC 3000/3200 Series Rotary Joints",
+              "url": "https://www.kiduco.com.vn/khop-noi-xoay-kjc-3000-3200-series-rotary-joints"
+            },
+            {
+              "title": "Khớp Nối Xoay KJC - 2200 Series Rotary Joints",
+              "url": "https://www.kiduco.com.vn/khop-noi-xoay-kjc-2200-series-rotary-joints"
+            },
+            {
+              "title": "Khớp Nối Xoay KJC - 1000 Series Rotary Joints",
+              "url": "https://www.kiduco.com.vn/khop-noi-xoay-kjc-1000-series-rotary-joints"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "manufacturer": "Tengzhou Daxuan Machinery Co., Ltd.",
+      "evidence": [
+        {
+          "sourceId": "kiduco-rotary-category",
+          "url": "https://www.kiduco.com.vn/khop-noi-xoay",
+          "title": "Khớp Nối Xoay | Kiên Dũng (KIDUCO)",
+          "accessedAt": "2026-11-20",
+          "evidenceLevel": "category-listing",
+          "exactClaim": "Khớp Nối Xoay Rotary Joint Tengzhou Daxuan"
+        },
+        {
+          "sourceId": "kiduco-daxuan-representative",
+          "url": "https://www.kiduco.com.vn/kiduco-kien-dung-dai-dien-thuong-hieu-tengzhou-daxuan-machinery-tai-viet-nam",
+          "title": "Kiduco (Kiên Dũng) đại diện thương hiệu Tengzhou Daxuan Machinery tại | Kiên Dũng (KIDUCO)",
+          "accessedAt": "2026-11-20",
+          "evidenceLevel": "self-described-representative-in-vietnam",
+          "exactClaim": "Kiduco (Kiên Dũng) đại diện thương hiệu Tengzhou Daxuan Machinery tại Việt Nam"
+        }
+      ]
+    },
+    {
+      "manufacturer": "Deublin",
+      "evidence": [
+        {
+          "sourceId": "kiduco-rotary-category",
+          "url": "https://www.kiduco.com.vn/khop-noi-xoay",
+          "title": "Khớp Nối Xoay | Kiên Dũng (KIDUCO)",
+          "accessedAt": "2026-11-20",
+          "evidenceLevel": "self-described-distribution-in-vietnam",
+          "exactClaim": "Kiên Dũng (Kiduco) hiện đang phân phối nhiều thương hiệu khớp nối xoay rotary joint tại Việt Nam, trong đó có công ty Dueblin và Tengzhou Daxuan là một trong các công ty có tuổi đời khá lâu trong lĩnh vực Khớp nối xoay tại Trung Quốc."
+        }
+      ]
+    }
+  ],
+  "coverageMatrix": [
+    {
+      "manufacturer": "Kwang Jin (KJC)",
+      "stage": "source-inventory",
+      "officialSourceCount": 31,
+      "documentCount": 3,
+      "listingCount": 24,
+      "archivedSourceCount": 29,
+      "unavailableSourceCount": 2,
+      "familyCount": 0,
+      "tableCount": 0,
+      "rowCount": 0,
+      "note": "Bước kiểm kê nguồn. Chưa bóc tách các bảng và họ sản phẩm."
+    },
+    {
+      "manufacturer": "Tengzhou Daxuan Machinery Co., Ltd.",
+      "stage": "source-inventory",
+      "officialSourceCount": 808,
+      "documentCount": 0,
+      "listingCount": 774,
+      "archivedSourceCount": 808,
+      "unavailableSourceCount": 0,
+      "familyCount": 0,
+      "tableCount": 0,
+      "rowCount": 0,
+      "note": "Bước kiểm kê nguồn. Chưa bóc tách các bảng và họ sản phẩm.",
+      "directoryPageCount": 33,
+      "displayedProductCount": 776,
+      "observedCardCount": 776,
+      "duplicateCardCount": 2,
+      "listingDispositions": {
+        "excluded": 137,
+        "candidate": 637
+      },
+      "directorySourceIds": [
+        "daxuan-directory-01",
+        "daxuan-directory-02",
+        "daxuan-directory-03",
+        "daxuan-directory-04",
+        "daxuan-directory-05",
+        "daxuan-directory-06",
+        "daxuan-directory-07",
+        "daxuan-directory-08",
+        "daxuan-directory-09",
+        "daxuan-directory-10",
+        "daxuan-directory-11",
+        "daxuan-directory-12",
+        "daxuan-directory-13",
+        "daxuan-directory-14",
+        "daxuan-directory-15",
+        "daxuan-directory-16",
+        "daxuan-directory-17",
+        "daxuan-directory-18",
+        "daxuan-directory-19",
+        "daxuan-directory-20",
+        "daxuan-directory-21",
+        "daxuan-directory-22",
+        "daxuan-directory-23",
+        "daxuan-directory-24",
+        "daxuan-directory-25",
+        "daxuan-directory-26",
+        "daxuan-directory-27",
+        "daxuan-directory-28",
+        "daxuan-directory-29",
+        "daxuan-directory-30",
+        "daxuan-directory-31",
+        "daxuan-directory-32",
+        "daxuan-directory-33"
+      ]
+    },
+    {
+      "manufacturer": "Deublin",
+      "stage": "source-inventory",
+      "officialSourceCount": 386,
+      "documentCount": 276,
+      "listingCount": 0,
+      "archivedSourceCount": 385,
+      "unavailableSourceCount": 1,
+      "familyCount": 0,
+      "tableCount": 0,
+      "rowCount": 0,
+      "note": "Bước kiểm kê nguồn. Chưa bóc tách các bảng và họ sản phẩm.",
+      "resourceLibraryDistinctFileUrls": 380,
+      "libraryLocales": [
+        "en",
+        "de",
+        "es",
+        "fr",
+        "it",
+        "ja",
+        "ko",
+        "pl",
+        "pt",
+        "pt-BR",
+        "zh"
+      ],
+      "productAndIndustryPagesChecked": 119,
+      "uniqueProductPageDownloads": 2,
+      "alternateFileCount": 107,
+      "deduplication": "Ưu tiên tệp tiếng Anh trong thư viện. Các brochure cùng tài liệu và các hướng dẫn cùng số hiệu dùng chung một mục kiểm kê, với từng URL và revision để đối chiếu. Tài liệu chuyên ngành, bảng riêng và bản GB chưa tải được có mục riêng."
+    }
+  ],
+  "counts": {
+    "manufacturerLedgers": 3,
+    "commercialSources": 3,
+    "officialSources": 1225,
+    "documents": 279,
+    "listings": 798,
+    "families": 0,
+    "tables": 0,
+    "rows": 0,
+    "images": 0,
+    "conflicts": 1,
+    "inaccessibleSources": 3
+  },
+  "sourceConflicts": [
+    {
+      "ledger": "deublin-research.json",
+      "sourceId": "de-aa7c3ef4562c",
+      "detail": "Tên tệp tiếng Anh ghi MTB 261. Bìa tài liệu hiện đọc được ghi MTB 263 US. Dùng mã trên bìa khi trích dẫn."
+    }
+  ],
+  "excluded": [
+    {
+      "ledger": "tengzhou-daxuan-research.json",
+      "count": 137
+    },
+    {
+      "ledger": "deublin-research.json",
+      "count": 6
+    }
+  ],
+  "unresolved": [
+    {
+      "ledger": "kjc-research.json",
+      "sourceId": "kjc-pne-64",
+      "url": "https://www.pne.co.th/images/download/KJC_catalogue.pdf",
+      "archiveStatus": "inaccessible",
+      "reason": "HTTP 403."
+    },
+    {
+      "ledger": "kjc-research.json",
+      "sourceId": "kjc-official-https",
+      "url": "https://www.kwangjin.com",
+      "archiveStatus": "inaccessible",
+      "reason": "Chứng chỉ HTTPS không vượt qua kiểm tra xác thực. Trang HTTP cùng tên miền truy cập được."
+    },
+    {
+      "ledger": "deublin-research.json",
+      "sourceId": "de-gi254-gb-legacy",
+      "url": "https://www.deublin.eu/tl_files/pdf/catalog/main_catalog/GI254_GB.pdf",
+      "archiveStatus": "inaccessible",
+      "reason": "Địa chỉ cũ chuyển hướng đến tên máy chủ không hợp lệ www.deublin.comtl_files."
+    }
+  ],
+  "sourceArchiveNotes": "Bản PDF gốc giữ nguyên byte tải xuống. Với trang web, tệp PDF chứa trang nhận diện có trích đoạn và tệp đính kèm source-response.txt giữ nguyên nội dung HTTP, bao gồm cấu trúc bảng và liên kết ảnh. Bản lưu thư viện Deublin còn đính kèm kết quả phân trang JSON của từng giao diện ngôn ngữ."
+}
