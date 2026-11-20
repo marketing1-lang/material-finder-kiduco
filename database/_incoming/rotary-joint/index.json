@@ -304,7 +304,8 @@
       "productAndIndustryPagesChecked": 119,
       "uniqueProductPageDownloads": 2,
       "alternateFileCount": 107,
-      "deduplication": "Ưu tiên tệp tiếng Anh trong thư viện. Các brochure cùng tài liệu và các hướng dẫn cùng số hiệu dùng chung một mục kiểm kê, với từng URL và revision để đối chiếu. Tài liệu chuyên ngành, bảng riêng và bản GB chưa tải được có mục riêng."
+      "deduplication": "Các URL trùng nhau trong thư viện chỉ được tính một lần. Với các URL riêng có tên hoặc số hiệu liên quan, mục kiểm kê liên kết từng ấn bản để đối chiếu. Mỗi ấn bản vẫn cần được rà soát nội dung và hiệu lực trước khi gộp dữ liệu hoặc loại khỏi phạm vi bóc tách.",
+      "pendingComparisonCount": 107
     }
   ],
   "counts": {
