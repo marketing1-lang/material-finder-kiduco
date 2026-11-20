@@ -36,7 +36,7 @@ window.SPIRAL_WOUND_DATA = {
     {
       "id": "klinger-maxiflex-rj",
       "title": "KLINGER — MAXIFLEX Type RJ for RTJ Flanges",
-      "url": "https://www.klinger.co.at/en/products/gaskets/metallic-gaskets/",
+      "url": "https://www.klinger.com.au/products/gaskets/metallic-gaskets/",
       "scope": "Thiết kế gioăng xoắn thay thế và chuyển đổi rãnh bích RTJ API 6A / ASME B16.5."
     },
     {
@@ -72,13 +72,13 @@ window.SPIRAL_WOUND_DATA = {
     {
       "id": "garlock-thermapur",
       "title": "Garlock — THERMa-PUR Spiral Wound Gaskets (up to 1000°C)",
-      "url": "https://www.garlock.com/en/products/therma-pur-spiral-wound-gaskets",
+      "url": "https://legacy.garlock.com/sites/default/files/documents/en/GMG%201-22%20THERMa-PUR%20SpiralWoundA4.pdf",
       "scope": "Thông số vật liệu THERMa-PUR chịu nhiệt cực hạn 1000°C chống oxy hóa."
     },
     {
       "id": "garlock-heat-shield",
       "title": "Garlock — Heat Shield Spiral Wound Gaskets",
-      "url": "https://www.garlock.com/en/products/heat-shield-gaskets",
+      "url": "https://www.garlock.com/product/style-heat-shield",
       "scope": "Kết cấu bọc Mica tản nhiệt và chống oxy hóa lõi than chì đến 815°C."
     },
     {
@@ -108,7 +108,7 @@ window.SPIRAL_WOUND_DATA = {
     {
       "id": "kukil-innot-swg",
       "title": "KUKIL INNOT (Kukil Innotech Co., Ltd.) — KIG Series Technical Data",
-      "url": "http://www.kukil.com/product/spiral.php",
+      "url": "http://www.kukil.com/theme/basic/sub/product/sub01_04_01.php",
       "scope": "Dữ liệu kỹ thuật KIG-100, KIG-200, KIG-300, KIG-400 và KIG-500 HE theo ASME B16.20, KS B 1538, JIS B 2404."
     },
     {

@@ -1003,7 +1003,7 @@
       },
       {
         "title": "KLINGER — MAXIFLEX Type RJ for RTJ Flanges",
-        "url": "https://www.klinger.co.at/en/products/gaskets/metallic-gaskets/"
+        "url": "https://www.klinger.com.au/products/gaskets/metallic-gaskets/"
       }
     ],
     "legacy": {
@@ -1011,8 +1011,10 @@
       "id": "klinger-maxiflex-rj",
       "order": 7
     },
-    "notes": [],
-    "updatedAt": "2026-11-17"
+    "notes": [
+      "2026-11-20: link nguồn cũ trả 404; đã đổi https://www.klinger.co.at/en/products/gaskets/metallic-gaskets/ → https://www.klinger.com.au/products/gaskets/metallic-gaskets/."
+    ],
+    "updatedAt": "2026-11-20"
   },
   {
     "schemaVersion": 1,
@@ -1941,7 +1943,7 @@
       },
       {
         "title": "Garlock — THERMa-PUR Spiral Wound Gaskets (up to 1000°C)",
-        "url": "https://www.garlock.com/en/products/therma-pur-spiral-wound-gaskets"
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/GMG%201-22%20THERMa-PUR%20SpiralWoundA4.pdf"
       }
     ],
     "legacy": {
@@ -1949,8 +1951,10 @@
       "id": "garlock-thermapur-rwi",
       "order": 15
     },
-    "notes": [],
-    "updatedAt": "2026-11-17"
+    "notes": [
+      "2026-11-20: link nguồn cũ trả 404; đã đổi https://www.garlock.com/en/products/therma-pur-spiral-wound-gaskets → https://legacy.garlock.com/sites/default/files/documents/en/GMG%201-22%20THERMa-PUR%20SpiralWoundA4.pdf."
+    ],
+    "updatedAt": "2026-11-20"
   },
   {
     "schemaVersion": 1,
@@ -2061,7 +2065,7 @@
       },
       {
         "title": "Garlock — Heat Shield Spiral Wound Gaskets",
-        "url": "https://www.garlock.com/en/products/heat-shield-gaskets"
+        "url": "https://www.garlock.com/product/style-heat-shield"
       }
     ],
     "legacy": {
@@ -2069,8 +2073,10 @@
       "id": "garlock-flexseal-heatshield",
       "order": 16
     },
-    "notes": [],
-    "updatedAt": "2026-11-17"
+    "notes": [
+      "2026-11-20: link nguồn cũ trả 404; đã đổi https://www.garlock.com/en/products/heat-shield-gaskets → https://www.garlock.com/product/style-heat-shield."
+    ],
+    "updatedAt": "2026-11-20"
   },
   {
     "schemaVersion": 1,
@@ -3349,7 +3355,7 @@
       },
       {
         "title": "KUKIL INNOT (Kukil Innotech Co., Ltd.) — KIG Series Technical Data",
-        "url": "http://www.kukil.com/product/spiral.php"
+        "url": "http://www.kukil.com/theme/basic/sub/product/sub01_04_01.php"
       }
     ],
     "legacy": {
@@ -3357,8 +3363,10 @@
       "id": "kukil-kig-100",
       "order": 26
     },
-    "notes": [],
-    "updatedAt": "2026-11-17"
+    "notes": [
+      "2026-11-20: link nguồn cũ trả 404; đã đổi http://www.kukil.com/product/spiral.php → http://www.kukil.com/theme/basic/sub/product/sub01_04_01.php."
+    ],
+    "updatedAt": "2026-11-20"
   },
   {
     "schemaVersion": 1,
@@ -3481,7 +3489,7 @@
       },
       {
         "title": "KUKIL INNOT (Kukil Innotech Co., Ltd.) — KIG Series Technical Data",
-        "url": "http://www.kukil.com/product/spiral.php"
+        "url": "http://www.kukil.com/theme/basic/sub/product/sub01_04_01.php"
       }
     ],
     "legacy": {
@@ -3489,8 +3497,10 @@
       "id": "kukil-kig-200",
       "order": 27
     },
-    "notes": [],
-    "updatedAt": "2026-11-17"
+    "notes": [
+      "2026-11-20: link nguồn cũ trả 404; đã đổi http://www.kukil.com/product/spiral.php → http://www.kukil.com/theme/basic/sub/product/sub01_04_01.php."
+    ],
+    "updatedAt": "2026-11-20"
   },
   {
     "schemaVersion": 1,
@@ -3615,7 +3625,7 @@
       },
       {
         "title": "KUKIL INNOT (Kukil Innotech Co., Ltd.) — KIG Series Technical Data",
-        "url": "http://www.kukil.com/product/spiral.php"
+        "url": "http://www.kukil.com/theme/basic/sub/product/sub01_04_01.php"
       }
     ],
     "legacy": {
@@ -3623,8 +3633,10 @@
       "id": "kukil-kig-300",
       "order": 28
     },
-    "notes": [],
-    "updatedAt": "2026-11-17"
+    "notes": [
+      "2026-11-20: link nguồn cũ trả 404; đã đổi http://www.kukil.com/product/spiral.php → http://www.kukil.com/theme/basic/sub/product/sub01_04_01.php."
+    ],
+    "updatedAt": "2026-11-20"
   },
   {
     "schemaVersion": 1,
@@ -3749,7 +3761,7 @@
       },
       {
         "title": "KUKIL INNOT (Kukil Innotech Co., Ltd.) — KIG Series Technical Data",
-        "url": "http://www.kukil.com/product/spiral.php"
+        "url": "http://www.kukil.com/theme/basic/sub/product/sub01_04_01.php"
       }
     ],
     "legacy": {
@@ -3757,8 +3769,10 @@
       "id": "kukil-kig-400",
       "order": 29
     },
-    "notes": [],
-    "updatedAt": "2026-11-17"
+    "notes": [
+      "2026-11-20: link nguồn cũ trả 404; đã đổi http://www.kukil.com/product/spiral.php → http://www.kukil.com/theme/basic/sub/product/sub01_04_01.php."
+    ],
+    "updatedAt": "2026-11-20"
   },
   {
     "schemaVersion": 1,
@@ -3881,7 +3895,7 @@
       },
       {
         "title": "KUKIL INNOT (Kukil Innotech Co., Ltd.) — KIG Series Technical Data",
-        "url": "http://www.kukil.com/product/spiral.php"
+        "url": "http://www.kukil.com/theme/basic/sub/product/sub01_04_01.php"
       }
     ],
     "legacy": {
@@ -3889,8 +3903,10 @@
       "id": "kukil-kig-500",
       "order": 30
     },
-    "notes": [],
-    "updatedAt": "2026-11-17"
+    "notes": [
+      "2026-11-20: link nguồn cũ trả 404; đã đổi http://www.kukil.com/product/spiral.php → http://www.kukil.com/theme/basic/sub/product/sub01_04_01.php."
+    ],
+    "updatedAt": "2026-11-20"
   },
   {
     "schemaVersion": 1,

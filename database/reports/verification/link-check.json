@@ -1,493 +1,14 @@
 {
-  "checkedAt": "2026-11-17T04:44:26.165Z",
-  "total": 360,
-  "broken": 114,
+  "checkedAt": "2026-11-20T03:59:03.153Z",
+  "total": 618,
+  "broken": 43,
   "brokenLinks": [
-    {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/2",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-2"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/C-4430%20plus/162394_KLINGERSIL%20C-4430plus_A_E_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-2"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERSIL_C4430plus_e.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-2"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/Produktinformation%20allgemein/Lagerfaehigkeit_Klingersil_E.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-2",
-        "klinger-3",
-        "klinger-4",
-        "klinger-6",
-        "klinger-7",
-        "klinger-8",
-        "klinger-9",
-        "klinger-10",
-        "klinger-25",
-        "klinger-29",
-        "klinger-30",
-        "klinger-31",
-        "klinger-32",
-        "klinger-33",
-        "klinger-36",
-        "klinger-49"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/C-4430/KLINGERSIL%20C-4430_A_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-2",
-        "klinger-8"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERSIL_C4430plus.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-2"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/Produktinformation%20allgemein/Lagerfaehigkeit_Klingersil_D.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-2",
-        "klinger-3",
-        "klinger-4",
-        "klinger-6",
-        "klinger-7",
-        "klinger-8",
-        "klinger-9",
-        "klinger-10",
-        "klinger-25",
-        "klinger-29",
-        "klinger-30",
-        "klinger-31",
-        "klinger-32",
-        "klinger-33",
-        "klinger-36",
-        "klinger-49"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/3",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-3"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS%20KLINGERSIL_C-4240_e.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-3"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERSIL_C4240.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-3"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/4",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-4"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/top-graph/KLINGERtop-graph%202000_A_E_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-4"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERtop-graph2000_e.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-4"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/top-graph/KLINGERtop-graph%202000_A_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-4"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERtop-graph2000.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-4"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/6",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-6"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/top-silML1/162394_KLINGERtop-sil%20ML1_A_E_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-6"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERtop-silML1_e.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-6"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/top-silML1/KLINGERtop-sil%20ML1_A_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-6"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERtop-silML1.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-6"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/7",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-7"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/C-4324/162394_KLINGERSIL%20C-4324_A_E_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-7"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERSIL_C4324_e.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-7"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/C-4324/KLINGERSIL%20C-4324_A_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-7"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERSIL_C4324.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-7"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/8",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-8"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/C-4430/KLINGERSIL%20C-4430_A_E_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-8"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERSIL_C4430_e.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-8"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERSIL_C4430.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-8"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/9",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-9"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/C-4500/KLINGERSIL%20C-4500_A_E_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-9"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERSIL_C4500_e.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-9"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/C-4500/KLINGERSIL%20C-4500_A_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-9"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERSIL_C4500.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-9"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/10",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-10"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/quantum/KLINGER%20Quantum_A_E_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-10"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/quantum/KLINGER%20Quantum_A_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-10"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/11",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-11"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERtop-chem2000_e.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-11"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERtop-chem2000.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-11"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/12",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-12"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERtop-chem2000%20soft_e.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-12"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERtop-chem2000%20soft.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-12"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/13",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-13"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERtop-chem2003_e.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-13"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERtop-chem2003.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-13"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/14",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-14"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERtop-chem2005_e.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-14"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERtop-chem2005.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-14"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/15",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-15"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERtop-chem2006_e.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-15"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERtop-chem2006.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-15"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/16",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-16"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/graphit-laminate/SLS/162050_Datenblaetter_A4_graphitelaminateSLS_E.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-16"
-      ]
-    },
     {
       "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/graphit-laminate/SLS/162050_Datenblaetter_A4_graphitelaminateSLS.pdf",
       "ok": false,
       "status": 404,
       "productIds": [
         "klinger-16"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/17",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-17"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/graphit-laminate/PSM/162050_Datenblaetter_A4_graphitelaminatePSM_E.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-17"
       ]
     },
     {
@@ -499,22 +20,6 @@
       ]
     },
     {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/18",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-18"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/graphit-laminate/XSM/162050_Datenblaetter_A4_graphitelaminateXSM_E.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-18"
-      ]
-    },
-    {
       "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/graphit-laminate/XSM/162050_Datenblaetter_A4_graphitelaminateXSM.pdf",
       "ok": false,
       "status": 404,
@@ -523,331 +28,11 @@
       ]
     },
     {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/20",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-20"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/glimmer-laminate/162050_Datenblaetter_A4_milam_PSS_E.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-20"
-      ]
-    },
-    {
       "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/glimmer-laminate/162050_Datenblaetter_A4_milamPSS.pdf",
       "ok": false,
       "status": 404,
       "productIds": [
         "klinger-20"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/25",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-25"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGER_Compensil_e.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-25"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGER_Compensil.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-25"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/29",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-29"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/C-4408/KLINGERSIL%20C-4408_A_E_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-29"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERSIL_C4408_e.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-29"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/C-4408/KLINGERSIL%20C-4408_A_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-29"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERSIL_C4408.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-29"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/30",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-30"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/C-4409/162394_KLINGERSIL%20C-4409_A_E_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-30"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERSIL_C4409_e.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-30"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/C-4409/KLINGERSIL%20C-4409_A_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-30"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERSIL_C4409.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-30"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/31",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-31"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/C-8200/KLINGERSIL%20C-8200_A_E_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-31"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERSIL_C8200_e.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-31"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/C-8200/KLINGERSIL%20C-8200_A_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-31"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERSIL_C8200.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-31"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/32",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-32"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/C-4509/KLINGERSIL%20C-4509_A_E_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-32"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERSIL_C4509_e.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-32"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/C-4509/KLINGERSIL%20C-4509_A_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-32"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERSIL_C4509.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-32"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/33",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-33"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/C-4400/KLINGERSIL%20C-4400_A_E_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-33"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERSIL_C4400_e.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-33"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/C-4400/KLINGERSIL%20C-4400_A_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-33"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERSIL_C4400.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-33"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/36",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-36"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/C-4300/KLINGERSIL%20C-4300_A_E_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-36"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERSIL_C4300_e.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-36"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/C-4300/KLINGERSIL%20C-4300_A_Home.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-36"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGERSIL_C4300.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-36"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/en/material-selector#/material/49",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-49"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/gaja/KLINGER_Gaja_E_2024-02.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-49"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGER%C2%AE%20Gaja_e.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-49"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/images/produkte/dichtung/faserverstaerkt/gaja/KLINGER_Gaja_D_2024-02.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-49"
-      ]
-    },
-    {
-      "url": "https://www.klinger.co.at/files/KLINGER_Dichtungstechnik/downloads/sicherheitsinformation/MSDS_KLINGER%C2%AE%20Gaja.pdf",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-49"
       ]
     },
     {
@@ -878,61 +63,6 @@
       ]
     },
     {
-      "url": "http://www.taehwaseal.com/",
-      "ok": false,
-      "status": null,
-      "error": "ENOTFOUND",
-      "productIds": [
-        "taehwa-th-th3000",
-        "taehwa-th-th3000w",
-        "taehwa-th-th3200",
-        "taehwa-th-th3200w",
-        "taehwa-th-th3600",
-        "taehwa-th-th3600w",
-        "taehwa-th-th3020",
-        "taehwa-th-th4000",
-        "taehwa-th-th4000t",
-        "taehwa-th-th4000p",
-        "taehwa-th-th4000w",
-        "taehwa-th-th4010",
-        "taehwa-th-th4027",
-        "taehwa-th-th4029",
-        "taehwa-th-th4032",
-        "taehwa-th-th4033",
-        "taehwa-th-th4034",
-        "taehwa-th-th4035",
-        "taehwa-th-th4036",
-        "taehwa-th-th4037",
-        "taehwa-th-th4038",
-        "taehwa-th-th4000m"
-      ]
-    },
-    {
-      "url": "https://kiduco.com.vn/tam-gioang-klingersil-c-4243/",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-k-c-4243"
-      ]
-    },
-    {
-      "url": "https://klinger-thermoseal.com/klingersil-c-4433-tds.pdf",
-      "ok": false,
-      "status": null,
-      "error": "UND_ERR_CONNECT_TIMEOUT",
-      "productIds": [
-        "klinger-k-c-4433"
-      ]
-    },
-    {
-      "url": "https://kiduco.com.vn/tam-gioang-klingersil-c-4433/",
-      "ok": false,
-      "status": 404,
-      "productIds": [
-        "klinger-k-c-4433"
-      ]
-    },
-    {
       "url": "https://www.klinger.se/en/products/gasket/metallic-gaskets/klinger-maxiflex/",
       "ok": false,
       "status": null,
@@ -947,39 +77,297 @@
       ]
     },
     {
-      "url": "https://www.klinger.co.at/en/products/gaskets/metallic-gaskets/",
+      "url": "https://www.gobizkorea.com/user/goods/frontGoodsDetail.do?goods_no=GS20180317110654",
       "ok": false,
-      "status": 404,
+      "status": 403,
       "productIds": [
-        "klinger-maxiflex-rj"
+        "jac-gear-coupling"
       ]
     },
     {
-      "url": "https://www.garlock.com/en/products/therma-pur-spiral-wound-gaskets",
+      "url": "https://www.directindustry.com/prod/mav/product-19133-1170111.html",
       "ok": false,
-      "status": 404,
+      "status": 403,
       "productIds": [
-        "garlock-thermapur-rwi"
+        "mav-1061"
       ]
     },
     {
-      "url": "https://www.garlock.com/en/products/heat-shield-gaskets",
+      "url": "https://www.directindustry.com/prod/mav/product-19133-1170127.html",
       "ok": false,
-      "status": 404,
+      "status": 403,
       "productIds": [
-        "garlock-flexseal-heatshield"
+        "mav-1062"
       ]
     },
     {
-      "url": "http://www.kukil.com/product/spiral.php",
+      "url": "https://www.directindustry.com/prod/mav/product-19133-1170131.html",
       "ok": false,
-      "status": 404,
+      "status": 403,
       "productIds": [
-        "kukil-innot-kukil-kig-100",
-        "kukil-innot-kukil-kig-200",
-        "kukil-innot-kukil-kig-300",
-        "kukil-innot-kukil-kig-400",
-        "kukil-innot-kukil-kig-500"
+        "mav-2005"
+      ]
+    },
+    {
+      "url": "https://www.directindustry.com/prod/mav/product-19133-1170145.html",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "mav-4061"
+      ]
+    },
+    {
+      "url": "https://www.directindustry.com/prod/mav/product-19133-1170161.html",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "mav-5061"
+      ]
+    },
+    {
+      "url": "https://www.directindustry.com/prod/mav/product-19133-1170173.html",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "mav-6901"
+      ]
+    },
+    {
+      "url": "https://www.directindustry.com/prod/mav/product-19133-1170177.html",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "mav-6902"
+      ]
+    },
+    {
+      "url": "https://www.directindustry.com/prod/mav/product-19133-1170181.html",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "mav-6002"
+      ]
+    },
+    {
+      "url": "https://www.directindustry.com/prod/mav/product-19133-1170197.html",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "mav-1261"
+      ]
+    },
+    {
+      "url": "https://www.etp.se/en/product/hub-shaft-connections/etp-classic--VP-PT-CLASSIC",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "etp-classic"
+      ]
+    },
+    {
+      "url": "https://www.etp.se/en/product/hub-shaft-connections/etp-express--VP-PT-EXPRESS",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "etp-express",
+        "etp-express-r"
+      ]
+    },
+    {
+      "url": "https://www.etp.se/en/product/hub-shaft-connections/etp-mini--VP-PT-MINI",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "etp-mini"
+      ]
+    },
+    {
+      "url": "https://www.etp.se/en/product/hub-shaft-connections/etp-power--VP-PT-POWER",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "etp-power"
+      ]
+    },
+    {
+      "url": "https://www.etp.se/en/product/hub-shaft-connections/etp-techno--VP-PT-TECHNO",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "etp-techno"
+      ]
+    },
+    {
+      "url": "https://www.directindustry.com/prod/mav/product-19133-1170209.html",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "mav-2500"
+      ]
+    },
+    {
+      "url": "https://www.directindustry.com/prod/mav/product-19133-1170221.html",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "mav-4061l"
+      ]
+    },
+    {
+      "url": "https://www.directindustry.com/prod/mav/product-19133-1170229.html",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "mav-3505"
+      ]
+    },
+    {
+      "url": "https://www.directindustry.com/prod/mav/product-19133-1170237.html",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "mav-3705"
+      ]
+    },
+    {
+      "url": "https://www.directindustry.com/prod/mav/product-19133-1170245.html",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "mav-4005"
+      ]
+    },
+    {
+      "url": "https://www.directindustry.com/prod/mav/product-19133-1170261.html",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "mav-306-series"
+      ]
+    },
+    {
+      "url": "https://www.directindustry.com/prod/mav/product-19133-1170263.html",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "mav-4071"
+      ]
+    },
+    {
+      "url": "https://www.directindustry.com/prod/mav/product-19133-1170281.html",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "mav-1800"
+      ]
+    },
+    {
+      "url": "https://www.directindustry.com/prod/mav/product-19133-1170289.html",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "mav-1071"
+      ]
+    },
+    {
+      "url": "https://www.directindustry.com/prod/mav/product-19133-1170293.html",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "mav-1072"
+      ]
+    },
+    {
+      "url": "https://www.directindustry.com/prod/mav/product-19133-1170301.html",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "mav-7107"
+      ]
+    },
+    {
+      "url": "https://www.directindustry.com/prod/mav/product-19133-1170313.html",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "mav-3012"
+      ]
+    },
+    {
+      "url": "https://www.directindustry.com/prod/mav/product-19133-1170333.html",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "mav-3022"
+      ]
+    },
+    {
+      "url": "https://www.directindustry.com/prod/mav/product-19133-1170355.html",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "mav-3023"
+      ]
+    },
+    {
+      "url": "https://www.directindustry.com/prod/mav/product-19133-1170369.html",
+      "ok": false,
+      "status": 403,
+      "productIds": [
+        "mav-6061"
+      ]
+    },
+    {
+      "url": "https://universaljoint.co.kr/pdf/2015_ujtech_catalog.pdf",
+      "ok": false,
+      "status": null,
+      "error": "DEPTH_ZERO_SELF_SIGNED_CERT",
+      "productIds": [
+        "uj-tech-ub-cvj",
+        "uj-tech-up-cross-pin",
+        "uj-tech-ud-cross-pin",
+        "uj-tech-uc-cross-pin",
+        "uj-tech-ue-bearing",
+        "uj-tech-uh-bearing",
+        "uj-tech-uk-bearing",
+        "uj-tech-ut-bearing",
+        "uj-tech-ul-bearing"
+      ]
+    },
+    {
+      "url": "https://www.cks.com.tr/en/ck18-a-openable-from-inner-side-plastic-light-cable-drag-chain",
+      "ok": false,
+      "status": null,
+      "error": "timeout after 15000 ms",
+      "productIds": [
+        "cks-ck18-a"
+      ]
+    },
+    {
+      "url": "https://www.cks.com.tr/en/ck35-k-closed-cover-plastic-medium-cable-drag-chain",
+      "ok": false,
+      "status": null,
+      "error": "timeout after 15000 ms",
+      "productIds": [
+        "cks-ck35-k"
+      ]
+    },
+    {
+      "url": "https://www.cks.com.tr/en/ck40-y-half-covered-plastic-heavy-cable-drag-chain",
+      "ok": false,
+      "status": null,
+      "error": "timeout after 15000 ms",
+      "productIds": [
+        "cks-ck40-y"
+      ]
+    },
+    {
+      "url": "https://www.cks.com.tr/en/ck45-alk-aluminium-closed-cover-plastic-ultra-heavy-cable-drag-chain",
+      "ok": false,
+      "status": null,
+      "error": "timeout after 15000 ms",
+      "productIds": [
+        "cks-ck45-alk"
       ]
     }
   ]

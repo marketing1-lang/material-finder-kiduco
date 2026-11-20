@@ -51804,7 +51804,7 @@ window.ADDITIONAL_MATERIALS = {
       "identity_unverified": false,
       "identity_status": "verified",
       "composition": "Non-asbestos fibers with oil-resistant synthetic rubber, hot-calendered.",
-      "source_url": "http://www.taehwaseal.com/",
+      "source_url": "https://taehwa.onplusweb.com/TH3000",
       "sources": [
         {
           "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
@@ -51874,7 +51874,7 @@ window.ADDITIONAL_MATERIALS = {
           "Quy cách theo PDF trang 8 (trang in 8).",
           "Từng nhóm quy cách đi cùng nhau; không suy ra mọi khổ tấm đều có mọi độ dày."
         ],
-        "source_url": "http://www.taehwaseal.com/"
+        "source_url": "https://taehwa.onplusweb.com/TH3000"
       },
       "properties": [
         {
@@ -53448,7 +53448,7 @@ window.ADDITIONAL_MATERIALS = {
       "identity_unverified": false,
       "identity_status": "verified",
       "composition": "Non-asbestos fibers and oil/heat-resistant rubber reinforced with stainless steel wire mesh.",
-      "source_url": "http://www.taehwaseal.com/",
+      "source_url": "https://taehwa.onplusweb.com/TH3000W",
       "sources": [
         {
           "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
@@ -53510,7 +53510,7 @@ window.ADDITIONAL_MATERIALS = {
           "Quy cách theo PDF trang 9 (trang in 9).",
           "Từng nhóm quy cách đi cùng nhau; không suy ra mọi khổ tấm đều có mọi độ dày."
         ],
-        "source_url": "http://www.taehwaseal.com/"
+        "source_url": "https://taehwa.onplusweb.com/TH3000W"
       },
       "properties": [
         {
@@ -55095,7 +55095,7 @@ window.ADDITIONAL_MATERIALS = {
       "identity_unverified": false,
       "identity_status": "verified",
       "composition": "Non-asbestos fibers with oil-resistant synthetic rubber, hot-calendered.",
-      "source_url": "http://www.taehwaseal.com/",
+      "source_url": "https://taehwa.onplusweb.com/TH3200",
       "sources": [
         {
           "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
@@ -55157,7 +55157,7 @@ window.ADDITIONAL_MATERIALS = {
           "Quy cách theo PDF trang 10 (trang in 10).",
           "Từng nhóm quy cách đi cùng nhau; không suy ra mọi khổ tấm đều có mọi độ dày."
         ],
-        "source_url": "http://www.taehwaseal.com/"
+        "source_url": "https://taehwa.onplusweb.com/TH3200"
       },
       "properties": [
         {
@@ -56730,7 +56730,7 @@ window.ADDITIONAL_MATERIALS = {
       "identity_unverified": false,
       "identity_status": "verified",
       "composition": "Non-asbestos carbon fiber, oil/heat-resistant rubber and stainless steel wire-mesh reinforcement.",
-      "source_url": "http://www.taehwaseal.com/",
+      "source_url": "https://taehwa.onplusweb.com/TH3200W",
       "sources": [
         {
           "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
@@ -56792,7 +56792,7 @@ window.ADDITIONAL_MATERIALS = {
           "Quy cách theo PDF trang 11 (trang in 11).",
           "Từng nhóm quy cách đi cùng nhau; không suy ra mọi khổ tấm đều có mọi độ dày."
         ],
-        "source_url": "http://www.taehwaseal.com/"
+        "source_url": "https://taehwa.onplusweb.com/TH3200W"
       },
       "properties": [
         {
@@ -58365,7 +58365,7 @@ window.ADDITIONAL_MATERIALS = {
       "identity_unverified": false,
       "identity_status": "verified",
       "composition": "Non-asbestos fibers with oil-resistant synthetic rubber, hot-calendered.",
-      "source_url": "http://www.taehwaseal.com/",
+      "source_url": "https://taehwa.onplusweb.com/TH3600",
       "sources": [
         {
           "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
@@ -58427,7 +58427,7 @@ window.ADDITIONAL_MATERIALS = {
           "Quy cách theo PDF trang 12 (trang in 12).",
           "Từng nhóm quy cách đi cùng nhau; không suy ra mọi khổ tấm đều có mọi độ dày."
         ],
-        "source_url": "http://www.taehwaseal.com/"
+        "source_url": "https://taehwa.onplusweb.com/TH3600"
       },
       "properties": [
         {
@@ -58612,7 +58612,7 @@ window.ADDITIONAL_MATERIALS = {
       "identity_unverified": false,
       "identity_status": "verified",
       "composition": "Non-asbestos carbon fiber, oil/heat-resistant rubber and stainless steel wire-mesh reinforcement.",
-      "source_url": "http://www.taehwaseal.com/",
+      "source_url": "https://taehwa.onplusweb.com/TH3600W",
       "sources": [
         {
           "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
@@ -58674,7 +58674,7 @@ window.ADDITIONAL_MATERIALS = {
           "Quy cách theo PDF trang 13 (trang in 13).",
           "Từng nhóm quy cách đi cùng nhau; không suy ra mọi khổ tấm đều có mọi độ dày."
         ],
-        "source_url": "http://www.taehwaseal.com/"
+        "source_url": "https://taehwa.onplusweb.com/TH3600W"
       },
       "properties": [
         {
@@ -60247,7 +60247,7 @@ window.ADDITIONAL_MATERIALS = {
       "identity_unverified": false,
       "identity_status": "verified",
       "composition": "Organic / inorganic fibers with synthetic rubber binder.",
-      "source_url": "http://www.taehwaseal.com/",
+      "source_url": "https://taehwa.onplusweb.com/",
       "sources": [
         {
           "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
@@ -60288,7 +60288,7 @@ window.ADDITIONAL_MATERIALS = {
         "conditions": [
           "Từng nhóm quy cách đi cùng nhau; không suy ra mọi khổ tấm đều có mọi độ dày."
         ],
-        "source_url": "http://www.taehwaseal.com/"
+        "source_url": "https://taehwa.onplusweb.com/"
       },
       "properties": [],
       "raw_properties": [],
@@ -60381,7 +60381,7 @@ window.ADDITIONAL_MATERIALS = {
       "identity_unverified": false,
       "identity_status": "verified",
       "composition": "Homogeneous expanded graphite",
-      "source_url": "http://www.taehwaseal.com/",
+      "source_url": "https://taehwa.onplusweb.com/TH4000Series",
       "sources": [
         {
           "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
@@ -60461,7 +60461,7 @@ window.ADDITIONAL_MATERIALS = {
           "Quy cách theo PDF trang 15 (trang in 15).",
           "Từng nhóm quy cách đi cùng nhau; không suy ra mọi khổ tấm đều có mọi độ dày."
         ],
-        "source_url": "http://www.taehwaseal.com/"
+        "source_url": "https://taehwa.onplusweb.com/TH4000Series"
       },
       "properties": [
         {
@@ -61975,7 +61975,7 @@ window.ADDITIONAL_MATERIALS = {
       "identity_unverified": false,
       "identity_status": "verified",
       "composition": "Expanded graphite with tanged metal sheet",
-      "source_url": "http://www.taehwaseal.com/",
+      "source_url": "https://taehwa.onplusweb.com/TH4000Series",
       "sources": [
         {
           "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
@@ -62055,7 +62055,7 @@ window.ADDITIONAL_MATERIALS = {
           "Quy cách theo PDF trang 15 (trang in 15).",
           "Từng nhóm quy cách đi cùng nhau; không suy ra mọi khổ tấm đều có mọi độ dày."
         ],
-        "source_url": "http://www.taehwaseal.com/"
+        "source_url": "https://taehwa.onplusweb.com/TH4000Series"
       },
       "properties": [
         {
@@ -63569,7 +63569,7 @@ window.ADDITIONAL_MATERIALS = {
       "identity_unverified": false,
       "identity_status": "verified",
       "composition": "Expanded graphite with flat steel sheet",
-      "source_url": "http://www.taehwaseal.com/",
+      "source_url": "https://taehwa.onplusweb.com/TH4000Series",
       "sources": [
         {
           "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
@@ -63649,7 +63649,7 @@ window.ADDITIONAL_MATERIALS = {
           "Quy cách theo PDF trang 15 (trang in 15).",
           "Từng nhóm quy cách đi cùng nhau; không suy ra mọi khổ tấm đều có mọi độ dày."
         ],
-        "source_url": "http://www.taehwaseal.com/"
+        "source_url": "https://taehwa.onplusweb.com/TH4000Series"
       },
       "properties": [
         {
@@ -65163,7 +65163,7 @@ window.ADDITIONAL_MATERIALS = {
       "identity_unverified": false,
       "identity_status": "verified",
       "composition": "Than chì mở rộng tinh khiết dạng tấm lá dẻo.",
-      "source_url": "http://www.taehwaseal.com/",
+      "source_url": "https://taehwa.onplusweb.com/",
       "sources": [
         {
           "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
@@ -65204,7 +65204,7 @@ window.ADDITIONAL_MATERIALS = {
         "conditions": [
           "Từng nhóm quy cách đi cùng nhau; không suy ra mọi khổ tấm đều có mọi độ dày."
         ],
-        "source_url": "http://www.taehwaseal.com/"
+        "source_url": "https://taehwa.onplusweb.com/"
       },
       "properties": [],
       "raw_properties": [],
@@ -66673,7 +66673,7 @@ window.ADDITIONAL_MATERIALS = {
       "identity_unverified": false,
       "identity_status": "verified",
       "composition": "Compressed mica sheet reinforced with perforated stainless steel.",
-      "source_url": "http://www.taehwaseal.com/",
+      "source_url": "https://taehwa.onplusweb.com/TH4010",
       "sources": [
         {
           "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
@@ -66728,7 +66728,7 @@ window.ADDITIONAL_MATERIALS = {
           "Quy cách theo PDF trang 14 (trang in 14).",
           "Từng nhóm quy cách đi cùng nhau; không suy ra mọi khổ tấm đều có mọi độ dày."
         ],
-        "source_url": "http://www.taehwaseal.com/"
+        "source_url": "https://taehwa.onplusweb.com/TH4010"
       },
       "properties": [],
       "raw_properties": [],
@@ -66810,7 +66810,7 @@ window.ADDITIONAL_MATERIALS = {
       "identity_unverified": false,
       "identity_status": "verified",
       "composition": "PTFE sheet cut gasket; carbon, glass or other filler possible for special service.",
-      "source_url": "http://www.taehwaseal.com/",
+      "source_url": "https://taehwa.onplusweb.com/TH4027",
       "sources": [
         {
           "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
@@ -66851,7 +66851,7 @@ window.ADDITIONAL_MATERIALS = {
         "conditions": [
           "Từng nhóm quy cách đi cùng nhau; không suy ra mọi khổ tấm đều có mọi độ dày."
         ],
-        "source_url": "http://www.taehwaseal.com/"
+        "source_url": "https://taehwa.onplusweb.com/TH4027"
       },
       "properties": [],
       "raw_properties": [],
@@ -68319,7 +68319,7 @@ window.ADDITIONAL_MATERIALS = {
       "identity_unverified": false,
       "identity_status": "verified",
       "composition": "Two distinct forms: multidirectional expanded soft PTFE, or PTFE reinforced with 15-25% glass.",
-      "source_url": "http://www.taehwaseal.com/",
+      "source_url": "https://taehwa.onplusweb.com/",
       "sources": [
         {
           "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
@@ -68360,7 +68360,7 @@ window.ADDITIONAL_MATERIALS = {
         "conditions": [
           "Từng nhóm quy cách đi cùng nhau; không suy ra mọi khổ tấm đều có mọi độ dày."
         ],
-        "source_url": "http://www.taehwaseal.com/"
+        "source_url": "https://taehwa.onplusweb.com/"
       },
       "properties": [],
       "raw_properties": [],
@@ -68545,7 +68545,7 @@ window.ADDITIONAL_MATERIALS = {
       "identity_unverified": false,
       "identity_status": "verified",
       "composition": "Silicone rubber (printed Silicon Rubber)",
-      "source_url": "http://www.taehwaseal.com/",
+      "source_url": "https://taehwa.onplusweb.com/",
       "sources": [
         {
           "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
@@ -68591,7 +68591,7 @@ window.ADDITIONAL_MATERIALS = {
           "Quy cách theo PDF trang 22 (trang in 22).",
           "Từng nhóm quy cách đi cùng nhau; không suy ra mọi khổ tấm đều có mọi độ dày."
         ],
-        "source_url": "http://www.taehwaseal.com/"
+        "source_url": "https://taehwa.onplusweb.com/"
       },
       "properties": [
         {
@@ -68680,7 +68680,7 @@ window.ADDITIONAL_MATERIALS = {
       "identity_unverified": false,
       "identity_status": "verified",
       "composition": "Natural rubber",
-      "source_url": "http://www.taehwaseal.com/",
+      "source_url": "https://taehwa.onplusweb.com/",
       "sources": [
         {
           "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
@@ -68726,7 +68726,7 @@ window.ADDITIONAL_MATERIALS = {
           "Quy cách theo PDF trang 22 (trang in 22).",
           "Từng nhóm quy cách đi cùng nhau; không suy ra mọi khổ tấm đều có mọi độ dày."
         ],
-        "source_url": "http://www.taehwaseal.com/"
+        "source_url": "https://taehwa.onplusweb.com/"
       },
       "properties": [
         {
@@ -68815,7 +68815,7 @@ window.ADDITIONAL_MATERIALS = {
       "identity_unverified": false,
       "identity_status": "verified",
       "composition": "Chloroprene / CR",
-      "source_url": "http://www.taehwaseal.com/",
+      "source_url": "https://taehwa.onplusweb.com/",
       "sources": [
         {
           "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
@@ -68861,7 +68861,7 @@ window.ADDITIONAL_MATERIALS = {
           "Quy cách theo PDF trang 22 (trang in 22).",
           "Từng nhóm quy cách đi cùng nhau; không suy ra mọi khổ tấm đều có mọi độ dày."
         ],
-        "source_url": "http://www.taehwaseal.com/"
+        "source_url": "https://taehwa.onplusweb.com/"
       },
       "properties": [
         {
@@ -68950,7 +68950,7 @@ window.ADDITIONAL_MATERIALS = {
       "identity_unverified": false,
       "identity_status": "verified",
       "composition": "NBR",
-      "source_url": "http://www.taehwaseal.com/",
+      "source_url": "https://taehwa.onplusweb.com/",
       "sources": [
         {
           "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
@@ -68996,7 +68996,7 @@ window.ADDITIONAL_MATERIALS = {
           "Quy cách theo PDF trang 22 (trang in 22).",
           "Từng nhóm quy cách đi cùng nhau; không suy ra mọi khổ tấm đều có mọi độ dày."
         ],
-        "source_url": "http://www.taehwaseal.com/"
+        "source_url": "https://taehwa.onplusweb.com/"
       },
       "properties": [
         {
@@ -69085,7 +69085,7 @@ window.ADDITIONAL_MATERIALS = {
       "identity_unverified": false,
       "identity_status": "verified",
       "composition": "EPDM",
-      "source_url": "http://www.taehwaseal.com/",
+      "source_url": "https://taehwa.onplusweb.com/",
       "sources": [
         {
           "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
@@ -69131,7 +69131,7 @@ window.ADDITIONAL_MATERIALS = {
           "Quy cách theo PDF trang 22 (trang in 22).",
           "Từng nhóm quy cách đi cùng nhau; không suy ra mọi khổ tấm đều có mọi độ dày."
         ],
-        "source_url": "http://www.taehwaseal.com/"
+        "source_url": "https://taehwa.onplusweb.com/"
       },
       "properties": [
         {
@@ -69220,7 +69220,7 @@ window.ADDITIONAL_MATERIALS = {
       "identity_unverified": false,
       "identity_status": "verified",
       "composition": "SBR",
-      "source_url": "http://www.taehwaseal.com/",
+      "source_url": "https://taehwa.onplusweb.com/",
       "sources": [
         {
           "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
@@ -69266,7 +69266,7 @@ window.ADDITIONAL_MATERIALS = {
           "Quy cách theo PDF trang 22 (trang in 22).",
           "Từng nhóm quy cách đi cùng nhau; không suy ra mọi khổ tấm đều có mọi độ dày."
         ],
-        "source_url": "http://www.taehwaseal.com/"
+        "source_url": "https://taehwa.onplusweb.com/"
       },
       "properties": [
         {
@@ -69355,7 +69355,7 @@ window.ADDITIONAL_MATERIALS = {
       "identity_unverified": false,
       "identity_status": "verified",
       "composition": "Viton / FPM",
-      "source_url": "http://www.taehwaseal.com/",
+      "source_url": "https://taehwa.onplusweb.com/",
       "sources": [
         {
           "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
@@ -69401,7 +69401,7 @@ window.ADDITIONAL_MATERIALS = {
           "Quy cách theo PDF trang 22 (trang in 22).",
           "Từng nhóm quy cách đi cùng nhau; không suy ra mọi khổ tấm đều có mọi độ dày."
         ],
-        "source_url": "http://www.taehwaseal.com/"
+        "source_url": "https://taehwa.onplusweb.com/"
       },
       "properties": [
         {
@@ -69490,7 +69490,7 @@ window.ADDITIONAL_MATERIALS = {
       "identity_unverified": false,
       "identity_status": "verified",
       "composition": "Expanded graphite reinforced with steel wire mesh",
-      "source_url": "http://www.taehwaseal.com/",
+      "source_url": "https://taehwa.onplusweb.com/TH4000Series",
       "sources": [
         {
           "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
@@ -69570,7 +69570,7 @@ window.ADDITIONAL_MATERIALS = {
           "Quy cách theo PDF trang 15 (trang in 15).",
           "Từng nhóm quy cách đi cùng nhau; không suy ra mọi khổ tấm đều có mọi độ dày."
         ],
-        "source_url": "http://www.taehwaseal.com/"
+        "source_url": "https://taehwa.onplusweb.com/TH4000Series"
       },
       "properties": [
         {
@@ -85882,7 +85882,7 @@ window.ADDITIONAL_MATERIALS = {
         },
         {
           "title": "Approval Certificate DNV GL novapress®, novatec®, novaform®",
-          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/DNV_GL_Zertifikat_FA_-_novapress-novatec-novaform_en.pdf",
+          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/DNV_Zertifikat_FA_-_novapress-novatec-novaform_en.pdf",
           "verified": false,
           "in_package": false
         }
@@ -86815,7 +86815,7 @@ window.ADDITIONAL_MATERIALS = {
         },
         {
           "title": "Approval Certificate DNV GL novapress®, novatec®, novaform®",
-          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/DNV_GL_Zertifikat_FA_-_novapress-novatec-novaform_en.pdf",
+          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/DNV_Zertifikat_FA_-_novapress-novatec-novaform_en.pdf",
           "verified": false,
           "in_package": false
         }
@@ -87815,7 +87815,7 @@ window.ADDITIONAL_MATERIALS = {
         },
         {
           "title": "Approval Certificate DNV GL novapress®, novatec®, novaform®",
-          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/DNV_GL_Zertifikat_FA_-_novapress-novatec-novaform_en.pdf",
+          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/DNV_Zertifikat_FA_-_novapress-novatec-novaform_en.pdf",
           "verified": false,
           "in_package": false
         }
@@ -88835,7 +88835,7 @@ window.ADDITIONAL_MATERIALS = {
         },
         {
           "title": "Approval Certificate DNV GL novapress®, novatec®, novaform®",
-          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/DNV_GL_Zertifikat_FA_-_novapress-novatec-novaform_en.pdf",
+          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/DNV_Zertifikat_FA_-_novapress-novatec-novaform_en.pdf",
           "verified": false,
           "in_package": false
         }
@@ -89804,7 +89804,7 @@ window.ADDITIONAL_MATERIALS = {
         },
         {
           "title": "Approval Certificate DNV GL novapress®, novatec®, novaform®",
-          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/DNV_GL_Zertifikat_FA_-_novapress-novatec-novaform_en.pdf",
+          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/DNV_Zertifikat_FA_-_novapress-novatec-novaform_en.pdf",
           "verified": false,
           "in_package": false
         }
@@ -90703,7 +90703,7 @@ window.ADDITIONAL_MATERIALS = {
         },
         {
           "title": "Approval Certificate DNV GL novapress®, novatec®, novaform®",
-          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/DNV_GL_Zertifikat_FA_-_novapress-novatec-novaform_en.pdf",
+          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/DNV_Zertifikat_FA_-_novapress-novatec-novaform_en.pdf",
           "verified": false,
           "in_package": false
         }
@@ -91763,7 +91763,7 @@ window.ADDITIONAL_MATERIALS = {
         },
         {
           "title": "Approval Certificate DNV GL novapress®, novatec®, novaform®",
-          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/DNV_GL_Zertifikat_FA_-_novapress-novatec-novaform_en.pdf",
+          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/DNV_Zertifikat_FA_-_novapress-novatec-novaform_en.pdf",
           "verified": false,
           "in_package": false
         }
@@ -92330,7 +92330,7 @@ window.ADDITIONAL_MATERIALS = {
         },
         {
           "title": "Approval Certificate DNV GL novaphit®",
-          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/DNV_GL_Zertifikat_Graphit_en.pdf",
+          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/DNV_Zertifikat_Graphit_en.pdf",
           "verified": false,
           "in_package": false
         },
@@ -92995,7 +92995,7 @@ window.ADDITIONAL_MATERIALS = {
         },
         {
           "title": "Approval Certificate DNV GL novaphit®",
-          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/DNV_GL_Zertifikat_Graphit_en.pdf",
+          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/DNV_Zertifikat_Graphit_en.pdf",
           "verified": false,
           "in_package": false
         },
@@ -93917,7 +93917,7 @@ window.ADDITIONAL_MATERIALS = {
         },
         {
           "title": "Approval Certificate DNV GL novaphit®",
-          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/DNV_GL_Zertifikat_Graphit_en.pdf",
+          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/DNV_Zertifikat_Graphit_en.pdf",
           "verified": false,
           "in_package": false
         },
@@ -95158,7 +95158,7 @@ window.ADDITIONAL_MATERIALS = {
         },
         {
           "title": "Approval Certificate DNV GL novaphit®",
-          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/DNV_GL_Zertifikat_Graphit_en.pdf",
+          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaphit/DNV_Zertifikat_Graphit_en.pdf",
           "verified": false,
           "in_package": false
         },
@@ -96250,7 +96250,7 @@ window.ADDITIONAL_MATERIALS = {
         },
         {
           "title": "Approval Certificate DNV GL novaflon®",
-          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/DNV-GL_Zertifikat_novaflon_en.pdf",
+          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/DNV_Zertifikat_novaflon_en.pdf",
           "verified": false,
           "in_package": false
         },
@@ -96680,7 +96680,7 @@ window.ADDITIONAL_MATERIALS = {
         },
         {
           "title": "Approval Certificate DNV GL novaflon®",
-          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/DNV-GL_Zertifikat_novaflon_en.pdf",
+          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/DNV_Zertifikat_novaflon_en.pdf",
           "verified": false,
           "in_package": false
         },
@@ -97299,7 +97299,7 @@ window.ADDITIONAL_MATERIALS = {
         },
         {
           "title": "Approval Certificate DNV GL novaflon®",
-          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/DNV-GL_Zertifikat_novaflon_en.pdf",
+          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/DNV_Zertifikat_novaflon_en.pdf",
           "verified": false,
           "in_package": false
         },
@@ -97754,7 +97754,7 @@ window.ADDITIONAL_MATERIALS = {
         },
         {
           "title": "Approval Certificate DNV GL novaflon®",
-          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/DNV-GL_Zertifikat_novaflon_en.pdf",
+          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/DNV_Zertifikat_novaflon_en.pdf",
           "verified": false,
           "in_package": false
         },
@@ -98970,7 +98970,7 @@ window.ADDITIONAL_MATERIALS = {
         },
         {
           "title": "Approval Certificate DNV GL novapress®, novatec®, novaform®",
-          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/DNV_GL_Zertifikat_FA_-_novapress-novatec-novaform_en.pdf",
+          "url": "https://www.frenzelit.com/fileadmin/produkte/dichtungen/DNV_Zertifikat_FA_-_novapress-novatec-novaform_en.pdf",
           "verified": false,
           "in_package": false
         }
