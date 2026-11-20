@@ -24,7 +24,7 @@ root.STEEL_EQUIPMENT_DATA={
         ],
         "rows": [
           {
-            "size": "slab tối thiểu 100 x 600 mm hoặc bloom tối thiểu 260 x 350 mm",
+            "size": "Slab tối thiểu 100 x 600 mm hoặc bloom tối thiểu 260 x 350 mm",
             "values": {
               "Dải đo điển hình [mm] tính từ mép trên tấm khuôn đồng xuống:": "20 to 180 mm",
               "Dải danh nghĩa [mm] khuyến nghị cho điều khiển mức khuôn tự động:": "60 to 100 mm",
@@ -32,7 +32,7 @@ root.STEEL_EQUIPMENT_DATA={
             }
           },
           {
-            "size": "bloom tối thiểu 200 x 200 mm",
+            "size": "Bloom tối thiểu 200 x 200 mm",
             "values": {
               "Dải đo điển hình [mm] tính từ mép trên tấm khuôn đồng xuống:": "0 to 120 mm",
               "Dải danh nghĩa [mm] khuyến nghị cho điều khiển mức khuôn tự động:": "40 to 60 mm",
@@ -56,7 +56,7 @@ root.STEEL_EQUIPMENT_DATA={
         "Máy đúc beam blank"
       ],
       "spec": {
-        "measurement_principle": "điện từ",
+        "measurement_principle": "Điện từ",
         "evaluation_units": [
           "SH-D",
           "3SH-D"
@@ -65,15 +65,15 @@ root.STEEL_EQUIPMENT_DATA={
           "SH-D": {
             "signal_count": 1,
             "signals": [
-              "mức thép trong khuôn"
+              "Mức thép trong khuôn"
             ]
           },
           "3SH-D": {
             "signal_count": 3,
             "signals": [
-              "mức khuôn dùng cho điều khiển",
-              "mức cục bộ bên trái ống rót ngập (SEN)",
-              "mức cục bộ bên phải ống rót ngập (SEN)"
+              "Mức khuôn dùng cho điều khiển",
+              "Mức cục bộ bên trái ống rót ngập (SEN)",
+              "Mức cục bộ bên phải ống rót ngập (SEN)"
             ]
           }
         },
@@ -128,7 +128,7 @@ root.STEEL_EQUIPMENT_DATA={
           "reference_level_mm": 80,
           "short_term_output_fluctuation": "< ±1% dải đo"
         },
-        "temperature_influence": "đã gồm trong độ ổn định dài hạn",
+        "temperature_influence": "Đã gồm trong độ ổn định dài hạn",
         "electromagnetic_sensors": {
           "minimum_mold_size_mm": {
             "slab": [
@@ -142,12 +142,12 @@ root.STEEL_EQUIPMENT_DATA={
           },
           "sensor_cable_length_max_m": 15,
           "split_sensor_and_intermediate_cable_option": true,
-          "construction_basis": "theo yêu cầu và điều kiện thực tế của khách hàng",
-          "body_material": "khối liền bằng thép không gỉ chịu nhiệt",
-          "short_time_overflow_protection": "làm mát bằng nước hiệu quả",
+          "construction_basis": "Theo yêu cầu và điều kiện thực tế của khách hàng",
+          "body_material": "Khối liền bằng thép không gỉ chịu nhiệt",
+          "short_time_overflow_protection": "Làm mát bằng nước hiệu quả",
           "assemblies": [
             {
-              "component": "cảm biến slab kèm cáp 3 m",
+              "component": "Cảm biến slab kèm cáp 3 m",
               "dimensions_mm": [
                 63,
                 150,
@@ -156,7 +156,7 @@ root.STEEL_EQUIPMENT_DATA={
               "approximate_mass_kg": 30
             },
             {
-              "component": "nắp che cảm biến slab",
+              "component": "Nắp che cảm biến slab",
               "dimensions_mm": [
                 83.5,
                 220,
@@ -165,7 +165,7 @@ root.STEEL_EQUIPMENT_DATA={
               "mass_kg": 19
             },
             {
-              "component": "một cảm biến bloom",
+              "component": "Một cảm biến bloom",
               "minimum_dimensions_mm": [
                 63,
                 150,
@@ -191,20 +191,20 @@ root.STEEL_EQUIPMENT_DATA={
             "max": 60
           },
           "relative_humidity_percent": 90,
-          "humidity_condition": "không ngưng tụ",
+          "humidity_condition": "Không ngưng tụ",
           "communication": [
             "Profibus DP",
             "EtherNet/IP",
-            "nối dây cứng qua giao diện SH-DI"
+            "Nối dây cứng qua giao diện SH-DI"
           ],
           "analog_output": {
-            "signal": "mức khuôn tổng thể",
+            "signal": "Mức khuôn tổng thể",
             "current_ma": "4–20",
             "reference_period_ms": 20
           },
           "analog_inputs": [
-            "bộ chuyển đổi dòng EMBR",
-            "bộ chuyển đổi dòng MEMS"
+            "Bộ chuyển đổi dòng EMBR",
+            "Bộ chuyển đổi dòng MEMS"
           ],
           "digital_inputs": [
             "DI1 — dao động khuôn",
@@ -212,42 +212,42 @@ root.STEEL_EQUIPMENT_DATA={
           ]
         },
         "measurement_characteristics": [
-          "đo đúng mức thép lỏng, không phụ thuộc chiều dày xỉ hay bột đúc",
-          "đặc tính không phụ thuộc mác thép",
-          "đầu dò slab đo mức tổng thể trong khoảng ±300 mm quanh trục cảm biến",
-          "đầu dò bloom đo gần hai thành khuôn đối diện",
-          "tín hiệu dùng được để tự khởi động đúc"
+          "Đo đúng mức thép lỏng, không phụ thuộc chiều dày xỉ hay bột đúc",
+          "Đặc tính không phụ thuộc mác thép",
+          "Đầu dò slab đo mức tổng thể trong khoảng ±300 mm quanh trục cảm biến",
+          "Đầu dò bloom đo gần hai thành khuôn đối diện",
+          "Tín hiệu dùng được để tự khởi động đúc"
         ],
         "diagnostics": [
-          "kiểm tra liên tục điện trở tiếp xúc của đầu nối",
-          "đo điện trở rò của cảm biến và cáp trung gian khi chạy AUTOSET",
+          "Kiểm tra liên tục điện trở tiếp xúc của đầu nối",
+          "Đo điện trở rò của cảm biến và cáp trung gian khi chạy AUTOSET",
           "TỰ KIỂM TRA phần điện tử của đầu dò"
         ],
         "automatic_functions": [
           "PLC tự khởi tạo AUTOSET",
-          "hiệu chuẩn điểm không từ xa trước khi đúc"
+          "Hiệu chuẩn điểm không từ xa trước khi đúc"
         ],
         "interference_compensation": [
-          "tấm khuôn hẹp của khuôn slab hoặc slab mỏng",
-          "thùng trung gian dịch chuyển đứng khi khe hở nắp cảm biến dưới 200 mm",
-          "sóng bề mặt thép lỏng trong khuôn slab",
-          "ảnh hưởng của EMBR hoặc MEMS",
-          "thao tác dụng cụ kim loại hoặc thép lỏng bắn gần một cuộn đo"
+          "Tấm khuôn hẹp của khuôn slab hoặc slab mỏng",
+          "Thùng trung gian dịch chuyển đứng khi khe hở nắp cảm biến dưới 200 mm",
+          "Sóng bề mặt thép lỏng trong khuôn slab",
+          "Ảnh hưởng của EMBR hoặc MEMS",
+          "Thao tác dụng cụ kim loại hoặc thép lỏng bắn gần một cuộn đo"
         ],
         "installation_conditions": [
-          "cảm biến được cố định đúng trên mặt khuôn",
-          "không dùng dụng cụ sắt từ gần cảm biến khi đang điều khiển tự động",
-          "không có thép bắn gần cuộn cảm biến",
-          "lưu lượng nước làm mát đủ theo yêu cầu kỹ thuật",
-          "cảm biến ở tình trạng cơ khí tốt",
-          "pha sắt từ dưới 1% gần cảm biến khi dùng MEMS, khuôn FC hoặc EMBR"
+          "Cảm biến được cố định đúng trên mặt khuôn",
+          "Không dùng dụng cụ sắt từ gần cảm biến khi đang điều khiển tự động",
+          "Không có thép bắn gần cuộn cảm biến",
+          "Lưu lượng nước làm mát đủ theo yêu cầu kỹ thuật",
+          "Cảm biến ở tình trạng cơ khí tốt",
+          "Pha sắt từ dưới 1% gần cảm biến khi dùng MEMS, khuôn FC hoặc EMBR"
         ],
         "caster_configurations": [
-          "một cảm biến cho máy đúc slab",
-          "cặp cảm biến cho máy đúc slab hoặc slab mỏng",
-          "cặp cảm biến cho máy đúc bloom khuôn chữ nhật",
-          "cặp cảm biến cho máy đúc bloom khuôn tròn",
-          "cặp cảm biến cho máy đúc phôi dầm (beam blank)"
+          "Một cảm biến cho máy đúc slab",
+          "Cặp cảm biến cho máy đúc slab hoặc slab mỏng",
+          "Cặp cảm biến cho máy đúc bloom khuôn chữ nhật",
+          "Cặp cảm biến cho máy đúc bloom khuôn tròn",
+          "Cặp cảm biến cho máy đúc phôi dầm (beam blank)"
         ],
         "configuration_schematic_interfaces": {
           "pages": [
@@ -355,7 +355,7 @@ root.STEEL_EQUIPMENT_DATA={
       "supply_type": "catalogue-table",
       "size_table": {
         "page": 3,
-        "source_format": "bảng đọc từ ảnh scan",
+        "source_format": "Bảng đọc từ ảnh scan",
         "columns": [
           "Tốc độ định mức",
           "Điện áp AC danh định",
@@ -476,13 +476,13 @@ root.STEEL_EQUIPMENT_DATA={
         "Máy đúc liên tục"
       ],
       "spec": {
-        "motor_type": "không chổi than",
+        "motor_type": "Không chổi than",
         "positioning_precision_mm": "±0.01",
         "self_locking": false,
-        "manual_movement_force": "thấp",
+        "manual_movement_force": "Thấp",
         "feedback_options": [
-          "tuyệt đối",
-          "tương đối"
+          "Tuyệt đối",
+          "Tương đối"
         ],
         "inverter_options": [
           "Kollmorgen S700",
@@ -490,23 +490,23 @@ root.STEEL_EQUIPMENT_DATA={
           "Siemens"
         ],
         "features": [
-          "động cơ không chổi than",
-          "khối lượng nhẹ",
-          "tùy chọn bo nhận dạng và hộp điều khiển",
-          "kết nối cơ cấu stopper theo yêu cầu khách hàng",
-          "điện trở nhiệt",
-          "chi phí bảo trì thấp",
-          "thân nhôm đặc biệt giúp tản nhiệt"
+          "Động cơ không chổi than",
+          "Khối lượng nhẹ",
+          "Tùy chọn bo nhận dạng và hộp điều khiển",
+          "Kết nối cơ cấu stopper theo yêu cầu khách hàng",
+          "Điện trở nhiệt",
+          "Chi phí bảo trì thấp",
+          "Thân nhôm đặc biệt giúp tản nhiệt"
         ],
         "components": [
-          "cần piston với vít me bi và đai ốc",
-          "động cơ",
-          "hộp điều khiển — tùy chọn",
-          "phản hồi vị trí",
-          "đầu nối Harting kèm bo nhận dạng",
-          "bu lông lắp phía trên",
-          "lắp phía dưới",
-          "kẹp cơ cấu chấp hành — tùy chọn"
+          "Cần piston với vít me bi và đai ốc",
+          "Động cơ",
+          "Hộp điều khiển — tùy chọn",
+          "Phản hồi vị trí",
+          "Đầu nối Harting kèm bo nhận dạng",
+          "Bu lông lắp phía trên",
+          "Lắp phía dưới",
+          "Kẹp cơ cấu chấp hành — tùy chọn"
         ],
         "drawing_dimensions_mm": {
           "retracted_piston_length": {
@@ -609,25 +609,25 @@ root.STEEL_EQUIPMENT_DATA={
         },
         "control_options": [
           "PLC từ xa",
-          "máy tính"
+          "Máy tính"
         ],
         "installation_locations": [
-          "thùng trung gian (tundish)",
-          "máy đúc liên tục",
-          "thùng rót (ladle)",
-          "dây chuyền rót tự động"
+          "Thùng trung gian (tundish)",
+          "Máy đúc liên tục",
+          "Thùng rót (ladle)",
+          "Dây chuyền rót tự động"
         ],
         "accessories": [
-          "ống cấp dây dạng ống lồng, có loại làm mát bằng nước",
-          "ống dẫn vào và ra có con lăn dẫn hướng",
-          "phát hiện hết dây bằng điện tử",
-          "thiết bị cắt thủy lực hoặc khí nén",
-          "điều khiển từ xa từ PLC cấp trên hoặc máy tính"
+          "Ống cấp dây dạng ống lồng, có loại làm mát bằng nước",
+          "Ống dẫn vào và ra có con lăn dẫn hướng",
+          "Phát hiện hết dây bằng điện tử",
+          "Thiết bị cắt thủy lực hoặc khí nén",
+          "Điều khiển từ xa từ PLC cấp trên hoặc máy tính"
         ],
         "services": [
-          "sửa chữa",
-          "cải tạo",
-          "cung cấp phụ tùng"
+          "Sửa chữa",
+          "Cải tạo",
+          "Cung cấp phụ tùng"
         ]
       },
       "image": "assets/steel-equipment/vuhz-wire-and-cored-wire-feeders.webp",
@@ -681,20 +681,20 @@ root.STEEL_EQUIPMENT_DATA={
       ],
       "spec": {
         "acronym": "Hệ thống phun dây magie",
-        "process": "phun dây lõi",
-        "operation": "theo mẻ",
-        "process_chamber": "kín và có hút khí",
+        "process": "Phun dây lõi",
+        "operation": "Theo mẻ",
+        "process_chamber": "Kín và có hút khí",
         "control": "PLC tính lượng dây lõi cần phun",
-        "treated_material": "gang cầu trong thùng rót",
-        "fume_handling": "khói phản ứng được hút ra và giữ lại trong bộ lọc hiệu suất cao",
-        "station_dimension_basis": "khối lượng gang được xử lý trong thùng rót",
+        "treated_material": "Gang cầu trong thùng rót",
+        "fume_handling": "Khói phản ứng được hút ra và giữ lại trong bộ lọc hiệu suất cao",
+        "station_dimension_basis": "Khối lượng gang được xử lý trong thùng rót",
         "benefits": [
-          "tiết kiệm",
-          "chính xác",
-          "lặp lại được",
-          "thân thiện môi trường"
+          "Tiết kiệm",
+          "Chính xác",
+          "Lặp lại được",
+          "Thân thiện môi trường"
         ],
-        "design_basis": "theo nhu cầu và điều kiện riêng của khách hàng"
+        "design_basis": "Theo nhu cầu và điều kiện riêng của khách hàng"
       },
       "image": "assets/steel-equipment/vuhz-mawis-treatment-station.webp",
       "sources": [
@@ -736,9 +736,9 @@ root.STEEL_EQUIPMENT_DATA={
         "Xưởng đúc kim loại màu"
       ],
       "spec": {
-        "test_object": "gạch thổi khí xốp (purging plug)",
-        "measured_property": "độ thấm khí",
-        "design_basis": "theo yêu cầu khách hàng",
+        "test_object": "Gạch thổi khí xốp (purging plug)",
+        "measured_property": "Độ thấm khí",
+        "design_basis": "Theo yêu cầu khách hàng",
         "optional_superior_control_system_connection": true,
         "standard_test_limits_published": false
       },
@@ -782,22 +782,22 @@ root.STEEL_EQUIPMENT_DATA={
         "Xưởng đúc kim loại màu"
       ],
       "spec": {
-        "design_basis": "thiết kế riêng theo yêu cầu khách hàng",
-        "protection_gas": "argon",
+        "design_basis": "Thiết kế riêng theo yêu cầu khách hàng",
+        "protection_gas": "Argon",
         "control_architecture": "Siemens PLC",
         "flow_meter": {
-          "type": "điện tử chính xác",
-          "principle": "lưu lượng khối lượng"
+          "type": "Điện tử chính xác",
+          "principle": "Lưu lượng khối lượng"
         },
         "systems": [
-          "điều tiết và điều khiển thổi khí trơ cho lò EAF, EIF và BOF",
-          "điều khiển lưu lượng khí trơ cho thùng rót và thùng trung gian, có khớp nối nhanh tự động",
-          "bảo vệ dòng thép bằng argon nhiều mạch giữa thùng rót, thùng trung gian và khuôn máy đúc liên tục"
+          "Điều tiết và điều khiển thổi khí trơ cho lò EAF, EIF và BOF",
+          "Điều khiển lưu lượng khí trơ cho thùng rót và thùng trung gian, có khớp nối nhanh tự động",
+          "Bảo vệ dòng thép bằng argon nhiều mạch giữa thùng rót, thùng trung gian và khuôn máy đúc liên tục"
         ],
         "functions": [
-          "điều tiết",
-          "chẩn đoán",
-          "truyền thông"
+          "Điều tiết",
+          "Chẩn đoán",
+          "Truyền thông"
         ],
         "optional_superior_control_system_connection": true
       },
@@ -839,16 +839,16 @@ root.STEEL_EQUIPMENT_DATA={
         "Nhà máy cán"
       ],
       "spec": {
-        "design_basis": "theo yêu cầu khách hàng",
-        "machine_type": "máy chuyên dụng",
+        "design_basis": "Theo yêu cầu khách hàng",
+        "machine_type": "Máy chuyên dụng",
         "design_documentation": [
           "VUHŽ own design",
-          "tài liệu do khách hàng cung cấp"
+          "Tài liệu do khách hàng cung cấp"
         ],
         "parameter_customization": true,
         "lifecycle_services": [
-          "sửa chữa",
-          "hiện đại hóa"
+          "Sửa chữa",
+          "Hiện đại hóa"
         ],
         "standard_dimensional_range_published": false
       },
@@ -890,16 +890,16 @@ root.STEEL_EQUIPMENT_DATA={
         "Nhà máy cán"
       ],
       "spec": {
-        "design_basis": "theo yêu cầu khách hàng",
-        "machine_type": "máy chuyên dụng",
+        "design_basis": "Theo yêu cầu khách hàng",
+        "machine_type": "Máy chuyên dụng",
         "design_documentation": [
           "VUHŽ own design",
-          "tài liệu do khách hàng cung cấp"
+          "Tài liệu do khách hàng cung cấp"
         ],
         "parameter_customization": true,
         "lifecycle_services": [
-          "sửa chữa",
-          "hiện đại hóa"
+          "Sửa chữa",
+          "Hiện đại hóa"
         ],
         "standard_dimensional_range_published": false
       },
@@ -976,7 +976,7 @@ root.STEEL_EQUIPMENT_DATA={
           "asymmetrical": 160,
           "symmetrical": 230
         },
-        "suitability_evaluation": "kỹ sư thiết kế lỗ hình trục cán",
+        "suitability_evaluation": "Kỹ sư thiết kế lỗ hình trục cán",
         "production_possibility_diagram": {
           "page": 3,
           "x_axis": "a + b [mm]",
@@ -989,23 +989,23 @@ root.STEEL_EQUIPMENT_DATA={
             "min": 0,
             "max": 40
           },
-          "use": "tham khảo"
+          "use": "Tham khảo"
         },
         "rolled_materials": [
-          "thép cacbon",
-          "thép kết cấu",
-          "thép dễ cắt gọt",
-          "thép ổ lăn",
-          "thép không gỉ",
-          "thép đặc biệt"
+          "Thép cacbon",
+          "Thép kết cấu",
+          "Thép dễ cắt gọt",
+          "Thép ổ lăn",
+          "Thép không gỉ",
+          "Thép đặc biệt"
         ],
         "advantages": [
-          "thép hình cán gần đúng hoặc chính là sản phẩm cuối",
-          "giảm chi phí gia công và dao cắt",
-          "giảm khối lượng vật liệu thừa",
-          "cán nóng làm tăng cơ tính",
-          "đồng nhất luyện kim tốt theo mặt cắt ngang",
-          "độ chính xác kích thước và chất lượng bề mặt cao hơn đúc"
+          "Thép hình cán gần đúng hoặc chính là sản phẩm cuối",
+          "Giảm chi phí gia công và dao cắt",
+          "Giảm khối lượng vật liệu thừa",
+          "Cán nóng làm tăng cơ tính",
+          "Đồng nhất luyện kim tốt theo mặt cắt ngang",
+          "Độ chính xác kích thước và chất lượng bề mặt cao hơn đúc"
         ]
       },
       "image": "assets/steel-equipment/vuhz-special-rolled-sections.webp",
@@ -1048,26 +1048,26 @@ root.STEEL_EQUIPMENT_DATA={
         "maximum_length_mm": 4000,
         "maximum_outer_diameter_mm": 1000,
         "minimum_inner_diameter_mm": 60,
-        "minimum_inner_diameter_condition": "phụ thuộc chiều dày thành",
+        "minimum_inner_diameter_condition": "Phụ thuộc chiều dày thành",
         "materials": [
-          "gang",
-          "thép hợp kim",
-          "thép crom",
-          "hợp kim nền niken",
-          "siêu hợp kim",
-          "vật liệu phi tiêu chuẩn",
-          "vật liệu hai lớp",
-          "thành phần hóa học đặc biệt theo yêu cầu"
+          "Gang",
+          "Thép hợp kim",
+          "Thép crom",
+          "Hợp kim nền niken",
+          "Siêu hợp kim",
+          "Vật liệu phi tiêu chuẩn",
+          "Vật liệu hai lớp",
+          "Thành phần hóa học đặc biệt theo yêu cầu"
         ],
         "finalization": [
-          "tiện CNC",
-          "phay",
-          "mài",
-          "xẻ rãnh",
-          "phủ bề mặt",
-          "thấm nitơ",
-          "ép cổ trục",
-          "cân bằng động"
+          "Tiện CNC",
+          "Phay",
+          "Mài",
+          "Xẻ rãnh",
+          "Phủ bề mặt",
+          "Thấm nitơ",
+          "Ép cổ trục",
+          "Cân bằng động"
         ],
         "offer_processing_days": {
           "min": 1,
@@ -1088,35 +1088,35 @@ root.STEEL_EQUIPMENT_DATA={
       ],
       "spec": {
         "construction": [
-          "một lớp",
-          "hai lớp"
+          "Một lớp",
+          "Hai lớp"
         ],
         "main_diameter_series_mm": {
           "min": 220,
           "max": 900
         },
         "max_tube_diameter_mm": 500,
-        "working_layer": "gang đặc biệt theo yêu cầu khách hàng",
+        "working_layer": "Gang đặc biệt theo yêu cầu khách hàng",
         "machining": [
-          "gia công thô",
-          "gia công theo yêu cầu khách hàng"
+          "Gia công thô",
+          "Gia công theo yêu cầu khách hàng"
         ],
         "suitable_rolling_mills": [
-          "máy cán giảm",
-          "máy cán định cỡ",
-          "máy cán ống liền",
-          "máy cán ống hàn"
+          "Máy cán giảm",
+          "Máy cán định cỡ",
+          "Máy cán ống liền",
+          "Máy cán ống hàn"
         ],
         "advantages": [
-          "chất lượng tối ưu theo quy mô đợt cán",
-          "phù hợp mọi vật liệu cán thông dụng",
-          "cơ tính tốt"
+          "Chất lượng tối ưu theo quy mô đợt cán",
+          "Phù hợp mọi vật liệu cán thông dụng",
+          "Cơ tính tốt"
         ],
         "quality_checks": [
-          "toàn bộ quá trình được kiểm soát và giám sát",
-          "thành phần hóa học và cơ tính",
-          "kích thước và dung sai",
-          "thử nghiệm tại phòng thí nghiệm được công nhận"
+          "Toàn bộ quá trình được kiểm soát và giám sát",
+          "Thành phần hóa học và cơ tính",
+          "Kích thước và dung sai",
+          "Thử nghiệm tại phòng thí nghiệm được công nhận"
         ]
       },
       "image": "assets/steel-equipment/vuhz-centrifugal-reduction-sizing-rolls.webp",

@@ -13,6 +13,12 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-11-20 · Claude (biên tập văn phong bản dịch)
+- Đã làm: chủ dự án nhận xét bản dịch "thô, thiếu chuyên nghiệp" (lặp "INEM cho biết", "Brochure nêu" dù nguồn đã ghi bên dưới; không viết hoa đầu câu). Viết lại ≈90 câu ở 13 file `translations.vi.json` theo văn phong tài liệu kỹ thuật: nêu thẳng thông tin, bỏ chủ ngữ nguồn, bỏ giọng ghi chú nghiên cứu ("giữ nguyên…", "không tự suy…"); viết hoa đầu câu (trừ mã / ký hiệu như ePTFE, i-Con®). Hộp chi tiết màng: năng lực INEM theo nhóm có tiêu đề, "Nguồn:" dòng riêng; ghi chú bảng mỗi ý một dòng; phạm vi dữ liệu trong ngoặc; nhãn "Cách xử lý" → "Lưu ý".
+- Còn dở / bỏ qua: chưa qua biên tập kỹ thuật KIDUCO.
+- Kiểm tra: `tools/tests` 106/106; mọi test build / UI.
+- Yêu cầu cho bên kia: Codex — ghi chú nghiên cứu viết tiếng Việt, câu hoàn chỉnh, viết hoa đầu câu, không mở đầu bằng "Hãng cho biết / Catalogue nêu" (nguồn đã có trường riêng).
+
 ### 2026-11-20 · Claude (hiển thị tiếng Việt cho các dòng dữ liệu cũ)
 - Đã làm: các dòng runtime cũ (gioăng tấm KLINGER / Garlock / danh mục bổ sung / Chesterton, gioăng xoắn, dây tết chèn, bạc chắn ổ bi, đệm khớp nối, khớp nối trục) **không dịch trong dữ liệu** vì `app.js` dùng chữ tiếng Anh cho logic (bảng hóa chất `CHEM_DB`, STAMP, bộ lọc) và dữ liệu nằm trong baseline migration. Thay vào đó dịch **ở bước hiển thị**: `translations.vi.json` có `"mode": "display"` cho 6 category → `tools/build-display-translations.js` sinh `app/display-translations-data.js` → `app/display-translator.js` thay nội dung text node khớp nguyên văn (hoặc từng đoạn ngăn bởi " — " / " · "), không đụng value của input / option, bỏ qua vùng `[data-no-translate]`. Đã dịch: thành phần / cấu tạo vật liệu (TaeHwa, JEIL, VALQUA, TOMBO…), tên tính chất và điều kiện thử, chứng nhận (cấp khí đốt, nước sinh hoạt, chống cháy…), ghi chú nghiên cứu, kiểu dây tết chèn, kiểu khớp nối.
 - Còn dở / bỏ qua: tên sản phẩm, series và tên tài liệu nguồn giữ nguyên (CinchSeal, Nara Samyang, béc phun chủ yếu là tên). Tên hóa chất đã có bảng `CHEM_DB` riêng. Xuất PDF / so sánh lấy chữ từ màn hình nếu dựng từ DOM; phần dựng từ dữ liệu vẫn có thể còn tiếng Anh.

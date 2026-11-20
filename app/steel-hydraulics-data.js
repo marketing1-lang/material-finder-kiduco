@@ -182,7 +182,7 @@ root.STEEL_HYDRAULICS_DATA={
       ],
       "spec": {
         "body_material": "Thép không gỉ rèn",
-        "space_requirement_claim": "ít hơn 3 lần",
+        "space_requirement_claim": "Ít hơn 3 lần",
         "integrated_functions": [
           "Lưới lọc cao áp 1000 µm",
           "Van khóa tay",

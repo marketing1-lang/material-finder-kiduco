@@ -91,7 +91,7 @@ async function scenario() {
   out.gylon.backToVi = /Vật liệu màng PTFE GYLON/.test(d.textContent);
   d.querySelector('[data-diaphragm-close]').click(); await wait(100); out.gylon.closed = !d.open;
   d = await open(/Rolling/);
-  out.rolling = { sections: [...d.querySelectorAll('.profile-section-card > summary')].map(s => s.textContent.replace(/^\d+/, '').trim()), firstRow: [...([...d.querySelectorAll('.diaphragm-catalogue-table')][0]?.querySelector('tbody tr')?.children || [])].map(td => td.textContent.trim()).join(' '), warning: /không phải giới hạn vận hành/.test(d.textContent) };
+  out.rolling = { sections: [...d.querySelectorAll('.profile-section-card > summary')].map(s => s.textContent.replace(/^\d+/, '').trim()), firstRow: [...([...d.querySelectorAll('.diaphragm-catalogue-table')][0]?.querySelector('tbody tr')?.children || [])].map(td => td.textContent.trim()).join(' '), warning: /không dùng làm giới hạn vận hành/.test(d.textContent) };
   d.querySelector('[data-diaphragm-close]').click(); await wait(100);
 
   const isCompare = el => el.offsetParent && el.closest('.material-card') && /So sánh/.test(el.textContent) && el.getAttribute('aria-pressed') !== 'true' && !el.classList.contains('selected');
@@ -126,7 +126,7 @@ function check(r) {
   assert.equal(r.gylon.frame, true, 'shared detail-dialog frame');
   assert.ok(r.gylon.sections.includes('Bảng tra mã theo bơm (44 dòng)'), JSON.stringify(r.gylon.sections));
   assert.ok(/1,5 in/.test(r.gylon.conflict) && /1-1\/4 in/.test(r.gylon.conflict), `GY0045 outlet conflict shown in Vietnamese: ${r.gylon.conflict.slice(0, 200)}`);
-  assert.match(r.gylon.conflict, /Cách xử lý: Giữ cả hai cỡ/, 'research note translated');
+  assert.match(r.gylon.conflict, /Lưu ý: Cần xác nhận cỡ cửa xả/, 'conflict guidance in plain Vietnamese');
   assert.match(r.gylon.construction, /^Vật liệu màng PTFE GYLON, lớp lót cao su EPDM/, 'source wording shown in Vietnamese');
   assert.ok(/prints 1\.5 in \(38 mm\)/.test(r.gylon.conflictEn), `original English on demand: ${r.gylon.conflictEn.slice(0, 200)}`);
   assert.equal(r.gylon.stillOpen, true, 'language toggle keeps the dialog open');

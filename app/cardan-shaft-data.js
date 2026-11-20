@@ -2030,7 +2030,7 @@ root.CARDAN_SHAFT_DATA={
           "La (hành trình) mm",
           "G kg",
           "Gr kg",
-          "d (tối đa) mm"
+          "D (tối đa) mm"
         ],
         "rows": [
           {
@@ -2047,7 +2047,7 @@ root.CARDAN_SHAFT_DATA={
               "La (hành trình) mm": "135",
               "G kg": "477",
               "Gr kg": "149",
-              "d (tối đa) mm": "185"
+              "D (tối đa) mm": "185"
             }
           },
           {
@@ -2064,7 +2064,7 @@ root.CARDAN_SHAFT_DATA={
               "La (hành trình) mm": "155",
               "G kg": "767",
               "Gr kg": "180",
-              "d (tối đa) mm": "215"
+              "D (tối đa) mm": "215"
             }
           },
           {
@@ -2081,7 +2081,7 @@ root.CARDAN_SHAFT_DATA={
               "La (hành trình) mm": "175",
               "G kg": "1125",
               "Gr kg": "255.6",
-              "d (tối đa) mm": "250"
+              "D (tối đa) mm": "250"
             }
           },
           {
@@ -2098,7 +2098,7 @@ root.CARDAN_SHAFT_DATA={
               "La (hành trình) mm": "185",
               "G kg": "1351",
               "Gr kg": "311.3",
-              "d (tối đa) mm": "265"
+              "D (tối đa) mm": "265"
             }
           },
           {
@@ -2115,7 +2115,7 @@ root.CARDAN_SHAFT_DATA={
               "La (hành trình) mm": "195",
               "G kg": "1627",
               "Gr kg": "361.4",
-              "d (tối đa) mm": "280"
+              "D (tối đa) mm": "280"
             }
           },
           {
@@ -2132,7 +2132,7 @@ root.CARDAN_SHAFT_DATA={
               "La (hành trình) mm": "205",
               "G kg": "2227",
               "Gr kg": "501.94",
-              "d (tối đa) mm": "310"
+              "D (tối đa) mm": "310"
             }
           },
           {
@@ -2149,7 +2149,7 @@ root.CARDAN_SHAFT_DATA={
               "La (hành trình) mm": "220",
               "G kg": "Theo yêu cầu",
               "Gr kg": "Theo yêu cầu",
-              "d (tối đa) mm": "340"
+              "D (tối đa) mm": "340"
             }
           },
           {
@@ -2166,7 +2166,7 @@ root.CARDAN_SHAFT_DATA={
               "La (hành trình) mm": "235",
               "G kg": "Theo yêu cầu",
               "Gr kg": "Theo yêu cầu",
-              "d (tối đa) mm": "375"
+              "D (tối đa) mm": "375"
             }
           },
           {
@@ -2183,7 +2183,7 @@ root.CARDAN_SHAFT_DATA={
               "La (hành trình) mm": "250",
               "G kg": "Theo yêu cầu",
               "Gr kg": "Theo yêu cầu",
-              "d (tối đa) mm": "400"
+              "D (tối đa) mm": "400"
             }
           },
           {
@@ -2200,7 +2200,7 @@ root.CARDAN_SHAFT_DATA={
               "La (hành trình) mm": "265",
               "G kg": "Theo yêu cầu",
               "Gr kg": "Theo yêu cầu",
-              "d (tối đa) mm": "435"
+              "D (tối đa) mm": "435"
             }
           },
           {
@@ -2217,7 +2217,7 @@ root.CARDAN_SHAFT_DATA={
               "La (hành trình) mm": "290",
               "G kg": "Theo yêu cầu",
               "Gr kg": "Theo yêu cầu",
-              "d (tối đa) mm": "465"
+              "D (tối đa) mm": "465"
             }
           }
         ]
