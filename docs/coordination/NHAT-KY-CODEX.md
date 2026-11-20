@@ -3,6 +3,12 @@
 Chỉ Codex/ChatGPT ghi vào file này. Claude ghi vào `NHAT-KY-CLAUDE.md`.
 Bảng việc chung: `BANG-PHAN-VIEC.md`. Mục cũ hơn 2 ngày chuyển sang `luu-tru/`.
 
+### 2026-11-20 · Codex (nghiên cứu màng bơm INEM + Garlock)
+- Đã làm: lưu và đọc đủ **8 PDF / 60 trang** cùng các trang hãng hiện hành; lập hồ sơ `_incoming` cho **5 họ INEM + 5 dòng Garlock**. Bóc nguyên văn 6 bảng INEM, 7 bảng Garlock nền và 37 bảng DIA 6-3; chuẩn hóa **188 dòng đặt hàng logic** và **111 dòng kích thước** cho 16 hãng bơm, có bộ lọc riêng PA/ONE-UP và GY/GYLON ONE-UP. Bổ sung mã tấm 7992/8798, bằng chứng ứng dụng, biểu mẫu lựa chọn, ảnh/nguồn trực tiếp, 5 xung đột nguồn và các ghi chú conversion kit.
+- Còn dở / bỏ qua và lý do: chưa đăng ký hãng INEM, chưa đưa bản ghi sang `database/catalogs/`, app hoặc `Material-Finder.html` vì đây là lô nghiên cứu theo phân công. Các PDF gốc giữ trong `database/sources/` và bị Git bỏ qua; thư mục ảnh render tạm đã xóa.
+- Kiểm tra: review độc lập đã phát hiện và Codex đã sửa lỗi ghép dòng ALMATEC/ARO/GRACO/Wilden, lệch cột UNITEC, trùng dữ liệu chuẩn, SKU 8798 và cách diễn đạt case study. Audit nguồn không thiếu `sourceId`; validator đạt **912 sản phẩm / 36 hãng**; `database-foundation` **10/10**; toàn bộ `tools/tests` **84/84**; `git diff --check` sạch.
+- Yêu cầu cho bên kia: Claude — kiểm duyệt `database/_incoming/rubber-diaphragm/inem-garlock-research.json`, thêm brand `inem` khi promotion, rồi đưa bản ghi phù hợp vào catalog/app. Khi dùng dữ liệu, giữ nguyên `sourceConflicts`, bộ lọc PA/GY và không biến hãng bơm tương thích thành brand sản phẩm.
+
 ### 2026-11-20 · Codex (bóc tách đầy đủ catalogue VUHŽ)
 - Đã làm: đối chiếu 7 PDF chính hãng / 36 trang và các trang sản phẩm VUHŽ; hoàn thiện 10 bản ghi `needs-review`. Bóc nguyên văn hai bảng theo cỡ MLM và VUN4, ghi rõ lý do cho tám dòng không có bảng, thêm tóm tắt dải, nguồn theo trang/revision, inventory ảnh và danh sách bỏ qua. Giữ riêng ba xung đột nguồn: MLM **20–160 / 20–180 mm**, Wire Feeders **1–2 / 2–6 / 1–6 strand**, Special Rolled Sections **250 / 350 kg**.
 - Còn dở / bỏ qua và lý do: chưa đưa VUHŽ lên app/HTML theo phạm vi; không tự suy diễn các kích thước không có nhãn trên hình scan. PDF gốc giữ trong `database/sources/vuhz/` và không vào git theo `.gitignore`; ảnh render tạm đã xóa.

@@ -44,7 +44,7 @@
 - Consumes: approved design and official URLs listed below.
 - Produces: stable source IDs, SHA-256 hashes, page counts and empty research sections used by Tasks 2-4.
 
-- [ ] **Step 1: Download the official/manufacturer-issued PDFs**
+- [x] **Step 1: Download the official/manufacturer-issued PDFs**
 
 Use these source URLs, following redirects without changing the saved stable filenames:
 
@@ -54,11 +54,11 @@ Use these source URLs, following redirects without changing the saved stable fil
 - Garlock ONE-UP: `https://legacy.garlock.com/sites/default/files/documents/en/Garlock%20One-Up%20Pump%20Diaphragm.pdf`
 - Garlock GYLON 3522 specification: `https://legacy.garlock.com/sites/default/files/documents/en/Garlock%20GYLON%C2%AE%20Style%203522%20Spec%20Sheet%20-%20April%202020.pdf`
 
-- [ ] **Step 2: Inventory and visually review every PDF page**
+- [x] **Step 2: Inventory and visually review every PDF page**
 
 Use `pypdf` to record page counts, revisions and SHA-256. Render all pages with PyMuPDF into `tmp/pdfs/rubber-diaphragm/<brand>/`; inspect pages containing tables, drawings, footnotes and product photographs. Record whether each document is text, scan or mixed.
 
-- [ ] **Step 3: Create the research ledger skeleton**
+- [x] **Step 3: Create the research ledger skeleton**
 
 Create UTF-8 JSON with `schemaVersion`, dates, `scope`, `registryRecommendations`, `commercialRelationships`, `officialSources`, `archivedCatalogues`, `manufacturerCapabilities`, `sharedCatalogueTables`, `productFamilies`, `compatibilityEvidence`, `sourceConflicts`, `commercialContext` and `excluded`.
 
@@ -68,13 +68,13 @@ Commercial evidence must include:
 - KIDUCO–Garlock representative page.
 - KIDUCO rubber diaphragm category and relevant five product pages/category listings.
 
-- [ ] **Step 4: Verify the source ledger**
+- [x] **Step 4: Verify the source ledger**
 
 Run a Node assertion that parses the JSON and confirms five archived PDF entries, unique source IDs, positive page counts and 64-character SHA-256 values. Manufacturer/KIDUCO webpages must use their own domains; the two INEM brochures may retain their exact Korean exhibition archive host, with `dataAuthority: "manufacturer-issued brochure"` and the INEM identity/contact details recorded from the document.
 
 Expected: exit 0 with a short source-count summary.
 
-- [ ] **Step 5: Commit the source inventory**
+- [x] **Step 5: Commit the source inventory**
 
 ```powershell
 git add -- database/_incoming/rubber-diaphragm/inem-garlock-research.json
@@ -90,19 +90,19 @@ git commit -m "[codex] Lưu nguồn nghiên cứu màng bơm INEM Garlock"
 - Consumes: `archivedCatalogues` source IDs and rendered INEM pages from Task 1.
 - Produces: INEM manufacturer capabilities, named geometry/family entries, catalogue tables, images and omissions.
 
-- [ ] **Step 1: Map the complete INEM catalogue structure**
+- [x] **Step 1: Map the complete INEM catalogue structure**
 
 List every manufacturer-named diaphragm family/geometry and its exact source pages. Do not create a family from an unlabeled illustration. Keep general customization, material-development and certification claims at manufacturer/catalogue level.
 
-- [ ] **Step 2: Extract INEM technical content**
+- [x] **Step 2: Extract INEM technical content**
 
 For each named family, capture only published values for geometry, mounting method, application, material, fabric reinforcement, standard/custom size, thickness/precision, pressure/frequency, temperature, fluid and life-cycle information. Store literal tables in `sharedCatalogueTables` or `catalogue_size_table`; add normalized ranges only where source semantics are unambiguous.
 
-- [ ] **Step 3: Record INEM images and omissions**
+- [x] **Step 3: Record INEM images and omissions**
 
 For every family add image candidates with PDF/page or official image URL and containing page. Add explicit omissions for unlabeled drawings, absent dimensions, customer-specific values and any table row that cannot be mapped safely.
 
-- [ ] **Step 4: Verify INEM scope and fidelity**
+- [x] **Step 4: Verify INEM scope and fidelity**
 
 Run Node assertions that:
 
@@ -113,7 +113,7 @@ Run Node assertions that:
 
 Expected: exit 0 and print the INEM family count and catalogue-page coverage.
 
-- [ ] **Step 5: Commit INEM extraction**
+- [x] **Step 5: Commit INEM extraction**
 
 ```powershell
 git add -- database/_incoming/rubber-diaphragm/inem-garlock-research.json
@@ -129,23 +129,23 @@ git commit -m "[codex] Bóc tách catalogue màng kỹ thuật INEM"
 - Consumes: Garlock PDF source IDs, KIDUCO commercial pages and current official Garlock product pages.
 - Produces: five Garlock product-family entries plus one canonical compatibility dataset referenced by ONE-UP lines.
 
-- [ ] **Step 1: Extract Style 7992, Style 8798 and GYLON Style 3522**
+- [x] **Step 1: Extract Style 7992, Style 8798 and GYLON Style 3522**
 
 Capture construction, rubber/PTFE type, reinforcement, durometer, thickness and supply forms, temperature/pressure/mechanical properties, applications, media, certifications and manufacturer warnings. Distinguish sheet-material properties from formed diaphragm performance using `dataScope` and notes.
 
-- [ ] **Step 2: Extract ONE-UP and GYLON ONE-UP**
+- [x] **Step 2: Extract ONE-UP and GYLON ONE-UP**
 
 Capture wetted-face construction, backing variants, rib/one-piece construction, temperature range per backing, pH/media claims, flex-life and impact test values with exact test methods/conditions, sanitary restrictions and application scope.
 
-- [ ] **Step 3: Extract every published compatibility row**
+- [x] **Step 3: Extract every published compatibility row**
 
 Read all continuation pages of the ONE-UP compatibility table. Preserve manufacturer, pump model/size, Garlock ordering code/part number and backing/configuration columns exactly as printed. Store the table once under `compatibilityEvidence`; product families reference its ID. Do not promote pump manufacturers to `manufacturer` or registry recommendations.
 
-- [ ] **Step 4: Record Garlock images, conflicts and omissions**
+- [x] **Step 4: Record Garlock images, conflicts and omissions**
 
 Add an image candidate for each of five lines or a documented missing reason. Compare current Garlock pages, archived PDFs and KIDUCO values; preserve discrepancies such as product-level maximums versus warnings that actuated-diaphragm limits depend on geometry, displacement, speed and de-rating.
 
-- [ ] **Step 5: Verify Garlock completeness**
+- [x] **Step 5: Verify Garlock completeness**
 
 Run Node assertions that:
 
@@ -157,7 +157,7 @@ Run Node assertions that:
 
 Expected: exit 0 and print Garlock line count, compatibility row count and covered source pages.
 
-- [ ] **Step 6: Commit Garlock extraction**
+- [x] **Step 6: Commit Garlock extraction**
 
 ```powershell
 git add -- database/_incoming/rubber-diaphragm/inem-garlock-research.json
@@ -176,11 +176,11 @@ git commit -m "[codex] Bóc tách dữ liệu màng bơm Garlock"
 - Consumes: completed INEM and Garlock research sections.
 - Produces: reviewed research batch and explicit Claude handoff.
 
-- [ ] **Step 1: Run the final structural audit**
+- [x] **Step 1: Run the final structural audit**
 
 Parse the research ledger and assert unique family IDs, only INEM/Garlock manufacturers, sources for every family, table-or-reason status, image-or-reason status, omissions arrays, original-page references and no registry/catalog/app changes in the task commits.
 
-- [ ] **Step 2: Run mandatory repository checks**
+- [x] **Step 2: Run mandatory repository checks**
 
 ```powershell
 node tools/validators/validate-database.js
@@ -190,15 +190,15 @@ node --test tools/tests/*.test.js
 
 Expected: all commands exit 0. Record current product/brand totals rather than pre-writing expected totals because other AI work may land concurrently.
 
-- [ ] **Step 3: Request one independent read-only review**
+- [x] **Step 3: Request one independent read-only review**
 
 Use `superpowers:requesting-code-review`. Review the complete task range for source fidelity, missing table rows, material-versus-finished-part scoping, compatibility-brand leakage, image validity and explicit omissions. Fix all Critical/Important findings, then rerun Step 1 and Step 2.
 
-- [ ] **Step 4: Clean temporary files and update coordination**
+- [x] **Step 4: Clean temporary files and update coordination**
 
 Delete only the verified `tmp/pdfs/rubber-diaphragm/` render directory. Mark the board row `xong`; add a top Codex journal entry with source/page counts, family/compatibility-row counts, conflicts, omissions, commands/results and the request for Claude to register INEM and promote reviewed records.
 
-- [ ] **Step 5: Mark the plan complete and commit handoff**
+- [x] **Step 5: Mark the plan complete and commit handoff**
 
 ```powershell
 git add -- database/_incoming/rubber-diaphragm/inem-garlock-research.json docs/coordination/BANG-PHAN-VIEC.md docs/coordination/NHAT-KY-CODEX.md docs/superpowers/plans/2026-11-20-rubber-diaphragm-data.md
