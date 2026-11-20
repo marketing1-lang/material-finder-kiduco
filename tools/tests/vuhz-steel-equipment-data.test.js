@@ -46,7 +46,10 @@ test('VUHŽ batch registers one manufacturer and ten steel-equipment families', 
     assert.equal(product.brandId, 'vuhz', product.id);
     assert.equal(product.status, 'needs-review', product.id);
     assert.ok(product.sources.every((source) => isOfficialVuhzUrl(source.url)), product.id);
-    assert.ok(product.sources.every((source) => source.accessedAt === '2026-11-19'), product.id);
+    assert.ok(
+      product.sources.every((source) => ['2026-11-19', '2026-11-20'].includes(source.accessedAt)),
+      product.id
+    );
   }
   assert.equal(incoming.promotedRecordCount, 10);
 });

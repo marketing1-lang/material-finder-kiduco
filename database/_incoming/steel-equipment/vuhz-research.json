@@ -3,6 +3,7 @@
   "brandId": "vuhz",
   "categoryId": "steel-equipment",
   "researchedAt": "2026-11-19",
+  "updatedAt": "2026-11-20",
   "promotedRecordCount": 10,
   "scope": "Thiết bị và dòng sản phẩm VUHŽ gắn trực tiếp với đúc liên tục, luyện kim thứ cấp, cán thép và đúc ly tâm.",
   "promotedModels": [
@@ -47,6 +48,26 @@
       "accessedAt": "2026-11-19"
     },
     {
+      "title": "VUHŽ Wire Feeders — Foundries",
+      "url": "https://www.vuhz.cz/en/single-purpose-machines/sortiment/foundries/wire-feeders",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "title": "VUHŽ Wire Feeders — Steelworks",
+      "url": "https://www.vuhz.cz/en/single-purpose-machines/sortiment/steelworks/wire-feeders",
+      "accessedAt": "2026-11-20"
+    },
+    {
+      "title": "VUHŽ MAWIS Treatment Station",
+      "url": "https://www.vuhz.cz/en/single-purpose-machines/sortiment/foundries/treatment-station",
+      "accessedAt": "2026-11-20"
+    },
+    {
+      "title": "VUHŽ Single Purpose Machines",
+      "url": "https://www.vuhz.cz/en/single-purpose-machines",
+      "accessedAt": "2026-11-20"
+    },
+    {
       "title": "VUHŽ Tool Shop",
       "url": "https://www.vuhz.cz/images/prospekty/nastrojarna.pdf",
       "accessedAt": "2026-11-19"
@@ -58,17 +79,176 @@
       "accessedAt": "2026-11-19"
     },
     {
-      "title": "VUHŽ Centrifugal Casting",
-      "url": "https://www.vuhz.cz/pdf/slevarna.pdf",
+      "title": "VUHŽ Special Rolled Sections — Production Possibilities",
+      "url": "https://vuhz.cz/en/special-rolled-sections/production-possibilities",
       "accessedAt": "2026-11-19"
+    },
+    {
+      "title": "VUHŽ Centrifugal Casting",
+      "url": "https://vuhz.cz/images/prospekty/slevarna.pdf",
+      "revision": "11/2023",
+      "accessedAt": "2026-11-20"
+    },
+    {
+      "title": "VUHŽ Reduction Rolls",
+      "url": "https://vuhz.cz/en/centrifugal-casts/product-range/reduction-rolls",
+      "accessedAt": "2026-11-19"
+    }
+  ],
+  "archivedCatalogues": [
+    {
+      "document": "database/sources/vuhz/equipment.pdf",
+      "url": "https://vuhz.cz/images/prospekty/equipment.pdf",
+      "pages": 4,
+      "revision": "11/2023",
+      "sha256": "953348a927a0aed47eeaf7eb502a522492b603cecd906c2d6b767f95383e4bbf"
+    },
+    {
+      "document": "database/sources/vuhz/mold-level.pdf",
+      "url": "https://vuhz.cz/images/prospekty/mold_level.pdf",
+      "pages": 12,
+      "revision": "11/2023",
+      "sha256": "9408f164f087d7245fa0717aa96f1e07712be4fcefa903c3efaac66986dbc08d"
+    },
+    {
+      "document": "database/sources/vuhz/stopper-rod-drive.pdf",
+      "url": "https://vuhz.cz/images/prospekty/stopper.pdf",
+      "pages": 4,
+      "revision": "12/2023",
+      "sourceFormat": "scanned image PDF",
+      "sha256": "738f590f49b9ea4e8dc5f852320954b77c0cafb74c58278c31b1d4322c6de97c"
+    },
+    {
+      "document": "database/sources/vuhz/single-purpose-machines.pdf",
+      "url": "https://vuhz.cz/images/prospekty/podavace.pdf",
+      "pages": 4,
+      "revision": "11/2023",
+      "sha256": "85f02841ada8f0fe84ef533a3823304da931a92204b1ebd27fc72dc7651a2903"
+    },
+    {
+      "document": "database/sources/vuhz/tool-shop.pdf",
+      "url": "https://vuhz.cz/images/prospekty/nastrojarna.pdf",
+      "pages": 4,
+      "revision": "11/2023",
+      "sha256": "9985e0a76606b8807379a6faa1abeb34e401b2114f72946ad30a93f77232f710"
+    },
+    {
+      "document": "database/sources/vuhz/special-rolled-sections.pdf",
+      "url": "https://vuhz.cz/images/prospekty/valcovna.pdf",
+      "pages": 4,
+      "revision": "11/2023",
+      "sha256": "160568bc7d926fd7f4e8dbff96897eedb1542084311086847ce94c4c9d2ac764"
+    },
+    {
+      "document": "database/sources/vuhz/centrifugal-casts.pdf",
+      "url": "https://vuhz.cz/images/prospekty/slevarna.pdf",
+      "pages": 4,
+      "revision": "11/2023",
+      "sha256": "3924c3c2d9ac3d3961ca7e63d866f70183299a12f31a32201808d578a5af2a21"
+    }
+  ],
+  "productResearch": [
+    {
+      "model": "MLM System",
+      "catalogueSizeTableStatus": "extracted",
+      "catalogueSizeTablePage": 11,
+      "imageStatus": "available",
+      "imageCandidates": [
+        { "url": "https://vuhz.cz/images/prospekty/mold_level.pdf", "page": 5, "title": "MLM System overview" },
+        { "url": "https://vuhz.cz/images/prospekty/mold_level.pdf", "page": 6, "title": "Sensor for slab caster" },
+        { "url": "https://vuhz.cz/images/prospekty/mold_level.pdf", "page": 7, "title": "Pair of sensors for slab or thin-slab caster" },
+        { "url": "https://vuhz.cz/images/prospekty/mold_level.pdf", "page": 8, "title": "Pair of sensors for rectangular bloom mold" },
+        { "url": "https://vuhz.cz/images/prospekty/mold_level.pdf", "page": 9, "title": "Pair of sensors for round bloom mold" },
+        { "url": "https://vuhz.cz/images/prospekty/mold_level.pdf", "page": 10, "title": "Pair of sensors for beam-blank caster" }
+      ],
+      "omissions": ["Các kích thước chi tiết trong hình bố trí trang 6–10 không được chuyển thành trường nếu không có nhãn đại lượng rõ."]
+    },
+    {
+      "model": "Stopper Rod Drive",
+      "catalogueSizeTableStatus": "extracted",
+      "catalogueSizeTablePage": 3,
+      "imageStatus": "available",
+      "imageCandidates": [
+        { "url": "https://vuhz.cz/images/prospekty/stopper.pdf", "page": 2, "title": "Stopper rod drive outline and components", "notes": "Đọc từ ảnh scan trang PDF 2." },
+        { "url": "https://vuhz.cz/images/prospekty/stopper.pdf", "page": 3, "title": "VUN4 product photographs", "notes": "Đọc từ ảnh scan trang PDF 3." }
+      ],
+      "omissions": ["Các số 84, 17, 98x98, 80 và 81 trên bản vẽ trang 2 không có tên đại lượng rõ; giữ trong hình nguồn, không tự đặt tên trường."]
+    },
+    {
+      "model": "Wire Feeders",
+      "catalogueSizeTableStatus": "not-published",
+      "imageStatus": "available",
+      "imageCandidates": [
+        { "url": "https://vuhz.cz/images/prospekty/podavace.pdf", "page": 3, "title": "Wire feeders" }
+      ],
+      "omissions": ["Không có model, tốc độ cấp, lực kéo, công suất hoặc bảng theo cỡ công khai."]
+    },
+    {
+      "model": "MAWIS",
+      "catalogueSizeTableStatus": "not-published",
+      "imageStatus": "available",
+      "imageCandidates": [
+        { "url": "https://vuhz.cz/images/prospekty/podavace.pdf", "page": 3, "title": "MAWIS treatment station" }
+      ],
+      "omissions": ["Kích thước phụ thuộc khối lượng gang xử lý; hãng không công bố dải khối lượng hoặc kích thước chuẩn."]
+    },
+    {
+      "model": "Purging Plug Testing",
+      "catalogueSizeTableStatus": "not-published",
+      "imageStatus": "no exact line image found",
+      "imageCandidates": [],
+      "omissions": ["Không có ảnh đúng riêng dòng, model, áp suất, lưu lượng hoặc giới hạn đạt/không đạt công khai."]
+    },
+    {
+      "model": "Gas Regulation and Control",
+      "catalogueSizeTableStatus": "not-published",
+      "imageStatus": "available",
+      "imageCandidates": [
+        { "url": "https://www.vuhz.cz/en/single-purpose-machines/sortiment/steelworks/gas-regulation-systems", "page": 1, "title": "Gas regulation station on official product page" }
+      ],
+      "omissions": ["Không có bảng theo cỡ, áp suất, lưu lượng, độ chính xác flow meter hoặc số circuit công khai."]
+    },
+    {
+      "model": "Roller Conveyors",
+      "catalogueSizeTableStatus": "not-published",
+      "imageStatus": "no exact line image found",
+      "imageCandidates": [],
+      "omissions": ["Tool Shop brochure chỉ nêu dòng thiết bị; không có ảnh gắn nhãn riêng, model hoặc dải kích thước."]
+    },
+    {
+      "model": "Cooling Beds",
+      "catalogueSizeTableStatus": "not-published",
+      "imageStatus": "no exact line image found",
+      "imageCandidates": [],
+      "omissions": ["Tool Shop brochure chỉ nêu dòng thiết bị; không có ảnh gắn nhãn riêng, model hoặc dải kích thước."]
+    },
+    {
+      "model": "Special Rolled Sections",
+      "catalogueSizeTableStatus": "not-published",
+      "imageStatus": "available",
+      "imageCandidates": [
+        { "url": "https://vuhz.cz/images/prospekty/valcovna.pdf", "page": 3, "title": "Diagram of production possibilities and example profiles" }
+      ],
+      "omissions": ["Các tiết diện minh họa trang 3 không có mã sản phẩm; không biến từng hình hoặc kích thước minh họa thành cỡ đặt hàng."]
+    },
+    {
+      "model": "Reduction and Sizing Rolls",
+      "catalogueSizeTableStatus": "not-published",
+      "imageStatus": "available",
+      "imageCandidates": [
+        { "url": "https://vuhz.cz/en/centrifugal-casts/product-range/reduction-rolls", "page": 1, "title": "Reduction rolls on official product page" },
+        { "url": "https://vuhz.cz/images/prospekty/slevarna.pdf", "page": 3, "title": "Centrifugal casting applications" }
+      ],
+      "omissions": ["Không có bảng model/cỡ; giới hạn 1500 kg, 4000 mm, Ø1000/60 mm là năng lực chung của đúc ly tâm, không phải giới hạn riêng của reduction roll."]
     }
   ],
   "sourceConflicts": [
     {
       "field": "Wire Feeders — number of strands",
-      "currentWeb": "1–2",
+      "foundriesWeb": "1–2",
+      "steelworksWeb": "2–6",
       "brochure112023": "1–6",
-      "decision": "Giữ cả hai giá trị, đánh dấu needs-review và yêu cầu hãng xác nhận cấu hình hiện hành."
+      "decision": "Giữ cả ba giá trị, đánh dấu needs-review và yêu cầu hãng xác nhận cấu hình hiện hành."
     },
     {
       "field": "Special Rolled Sections — maximum piece mass",
