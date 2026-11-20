@@ -80,10 +80,10 @@ function check(r) {
   assert.deepEqual(sealing.activeIds, ['gasket_sheet', 'spiral_wound_gasket', 'gland_packing', 'seal', 'cinchseal', 'bearing_isolator']);
   assert.deepEqual(industrial.subgroups, ['Truyền động', 'Lưu chất & quy trình']);
   assert.deepEqual(industrial.activeIds, ['shaft_coupling', 'coupling_insert', 'locking_assembly', 'cardan_shaft', 'gear_motor', 'cable_drag_chain', 'nozzle']);
-  assert.deepEqual(steel.activeIds, ['oxygen_burning_equipment', 'steel_hydraulics_metallurgy']);
+  assert.deepEqual(steel.activeIds, ['oxygen_burning_equipment', 'steel_hydraulics_metallurgy', 'steel_equipment']);
   assert.deepEqual(insulation.activeIds, []);
   // Mục chưa có dữ liệu gom vào khối thu gọn cuối nhóm.
-  assert.deepEqual(r.summary.map(g => g.plannedIds.length), [3, 8, 6, 4]);
+  assert.deepEqual(r.summary.map(g => g.plannedIds.length), [3, 8, 6, 3]);
   assert.ok(r.summary.every(g => g.plannedOpen === false), 'planned blocks start collapsed');
   assert.equal(industrial.plannedTitle, 'Chưa có dữ liệu (8)');
   assert.ok(r.summary.every(g => g.activeStatus.every(s => /^\d+ mã$/.test(s))), `one count unit: ${r.summary.flatMap(g => g.activeStatus)}`);

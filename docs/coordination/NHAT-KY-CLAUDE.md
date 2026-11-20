@@ -13,6 +13,12 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-11-20 · Claude (đưa dòng VUHŽ lên app)
+- Đã làm: dòng `steel_equipment` hoạt động với **10 mã VUHŽ**. Builder `tools/build-steel-equipment-data.js` → `app/steel-equipment-data.js`; giao diện `app/steel-equipment-finder.js` (trải phẳng thông số lồng nhiều tầng thành bảng, nhãn tiếng Việt, không đổi giá trị). Theo yêu cầu bàn giao của Codex: bảng theo model MLM / VUN4 hiển thị dạng catalogue; **khối "Chênh lệch giữa các nguồn hãng"** riêng (MLM 20–160 / 20–180 mm, số strand máy cấp dây, khối lượng thanh 250 / 350 kg); năng lực đúc ly tâm chung tách thành mục riêng, ghi rõ "không phải giới hạn đặt hàng riêng của trục cán". Lọc: khu vực công đoạn (đúc liên tục / luyện & xử lý kim loại lỏng / cán thép — phân nhóm điều hướng trong builder), mức thông số công bố (bảng model / dải công bố / thiết kế theo dự án). Ảnh 7/10 (cắt từ PDF hãng trong `database/sources/vuhz/` và ảnh web hãng); chỉ chèn `images` vào database, giữ định dạng.
+- Còn dở / bỏ qua: 3 dòng không có ảnh đúng dòng (purging plug, băng con lăn, sàn nguội) — theo inventory của Codex.
+- Kiểm tra: validator 912; `tools/tests` **84/84**; mọi `tools/test-*-ui.js` đạt (thêm `test-steel-equipment-build/ui`; menu, so sánh, PDF 16 dòng, ảnh chi tiết 1824).
+- Yêu cầu cho bên kia: không.
+
 ### 2026-11-20 · Claude (sắp lại menu danh mục — phương án A)
 - Đã làm: theo chủ dự án (app chỉ để tra / so sánh kỹ thuật nội bộ, không đưa dịch vụ): bỏ dòng `custom_gasket_service` khỏi menu (category trong database giữ nguyên); tên ngắn thống nhất theo cách gọi kiduco.vn (`MENU_LABELS` trong `app/app.js`); nhóm con theo chức năng (làm kín: Gioăng / Dây tết chèn & phớt / Keo & bảo vệ mặt bích; công nghiệp: Truyền động / Lưu chất & quy trình / Đo lường); mục có dữ liệu đứng trước, mục chưa có dữ liệu gom vào khối thu gọn "Chưa có dữ liệu (N)" cuối mỗi nhóm (chọn được, mở sẵn khi đang chọn); số đếm một đơn vị "N mã". Đổi tên hiển thị: Evertz → "Tẩy gỉ & làm mát trục cán (Evertz)", BEDA → "Thiết bị đốt & phun oxy (BEDA)", steel_equipment → "Thiết bị đúc liên tục & lò thép (VUHŽ)". Không đổi ID dòng / category.
 - Còn dở / bỏ qua: phương án B (gộp category trong database: béc tẩy gỉ ↔ Evertz, phớt chữ V ↔ phớt làm kín, vải/băng/dây chịu nhiệt, bỏ category dịch vụ) chưa làm — chờ chủ dự án duyệt. VUHŽ có 10 bản ghi trong database nhưng chưa có giao diện nên vẫn nằm trong "Chưa có dữ liệu".

@@ -69,6 +69,7 @@
         <div id="cableFilters" hidden></div>
         <div id="hydraulicsFilters" hidden></div>
         <div id="cardanFilters" hidden></div>
+        <div id="steelEquipmentFilters" hidden></div>
         <div id="plannedFilters" hidden></div>
         <form id="filterForm" autocomplete="off">
           <p class="criteria-group-title">Điều kiện làm việc · STAMP</p>
@@ -232,6 +233,7 @@
         <div id="cableResults" class="nozzle-results" hidden></div>
         <div id="hydraulicsResults" class="nozzle-results" hidden></div>
         <div id="cardanResults" class="nozzle-results" hidden></div>
+        <div id="steelEquipmentResults" class="nozzle-results" hidden></div>
         <div class="materials-scroll-pane" id="materialsPane">
           <div id="materials" class="material-grid"></div>
           <div class="empty-state" id="emptyState" hidden><div class="empty-icon"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5M8 10.5h5"/></svg></div><h3>Chưa tìm thấy vật liệu đáp ứng</h3><p>Không có vật liệu vượt qua các điều kiện đang được đánh giá. Hãy kiểm tra môi chất, nhiệt độ, áp suất hoặc yêu cầu đặc thù.</p><button type="button" id="emptyReset" class="primary-button">Xóa điều kiện lọc</button></div>
@@ -385,6 +387,8 @@
 <script src="steel-hydraulics-finder.js"></script>
 <script src="cardan-shaft-data.js"></script>
 <script src="cardan-shaft-finder.js"></script>
+<script src="steel-equipment-data.js"></script>
+<script src="steel-equipment-finder.js"></script>
 <script src="spiral-wound-data.js?v=20261109-images-2"></script>
 <script src="product-compare.js?v=20261117-1"></script>
 <script src="compare-pdf.js?v=20261117-1"></script>
