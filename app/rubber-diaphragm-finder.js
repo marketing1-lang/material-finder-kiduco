@@ -46,6 +46,7 @@ function flatten(obj,prefix=''){
   for(const [key,value] of Object.entries(obj||{})){
     const label=prefix?`${prefix} › ${humanize(key)}`:humanize(key);
     if(value&&typeof value==='object'&&!Array.isArray(value)&&!isValueObj(value))rows.push(...flatten(value,label));
+    else if(Array.isArray(value)&&value.every(v=>typeof v!=='object')){const t=value.map(text).filter(Boolean).join('\n');if(t)rows.push([label,t]);}
     else{const t=text(value);if(t!=='')rows.push([label,t]);}
   }
   return rows;
@@ -178,11 +179,11 @@ function create({data,filters,results,announce}){
     announce?.(rows?`${rows.length} dòng mã màng bơm, ${matched.length} dòng sản phẩm phù hợp.`:`${matched.length} / ${data.products.length} dòng màng phù hợp.`);
   }
 
-  const table=rows=>`<table><tbody>${rows.map(([label,value])=>`<tr><th>${esc(label)}</th><td>${esc(value)}</td></tr>`).join('')}</tbody></table>`;
+  const table=rows=>`<table><tbody>${rows.filter(([,value])=>value!==null&&value!==undefined&&value!=='').map(([label,value])=>`<tr><th>${esc(label)}</th><td>${esc(value).replace(/\n/g,'<br>')}</td></tr>`).join('')}</tbody></table>`;
   const section=(number,title,body,open)=>`<details class="profile-section-card"${open?' open':''}><summary><span class="ps-number">${number}</span>${esc(title)}</summary><div class="ps-body">${body}</div></details>`;
   const gridTable=t=>`<h4>${esc(tr(t.title))}</h4><div class="wide-table-wrap"><table class="cable-config-table diaphragm-catalogue-table"><thead><tr>${t.columns.map(c=>`<th>${esc(tr(c))}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r=>`<tr>${r.map(v=>`<td>${cell(tr(v))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${(t.note||[]).map(x=>`<p class="detail-note">${esc(tr(x))}</p>`).join('')}${t.source?`<p class="detail-note">Nguồn: ${esc(t.source)}</p>`:''}${(t.notes||[]).map(n=>`<p class="detail-note">${esc(tr(n))}</p>`).join('')}`;
   function evidenceList(items){
-    return `<ul class="gland-source-list">${items.map(e=>`<li><strong>${esc(tr(e.application||''))}</strong>${e.conditions?`<br><small>${esc(inline(e.conditions))}</small>`:''}${e.result?`<br>${esc(tr(e.result))}`:''}${e.facts?`<br>${esc(e.facts.map(tr).join(' '))}`:''}${e.applicationLabels?`<br>${esc(e.applicationLabels.map(tr).join(' · '))}`:''}${e.source?`<br><small>${esc([e.source.source,e.source.pdf_page?`trang PDF ${e.source.pdf_page}`:''].filter(Boolean).join(', '))}</small>`:''}</li>`).join('')}</ul>`;
+    return `<ul class="gland-source-list">${items.map(e=>`<li>${e.application?`<strong>${esc(tr(e.application))}</strong>`:''}${e.conditions?`<br><small>${esc(inline(e.conditions))}</small>`:''}${e.result?`<br>${esc(tr(e.result))}`:''}${e.facts?`<br>${esc(e.facts.map(tr).join(' '))}`:''}${e.applicationLabels?`${e.application?'<br>':''}${esc(e.applicationLabels.map(tr).join(' · '))}`:''}${e.source?`<br><small>${esc([e.source.source,e.source.pdf_page?`trang PDF ${e.source.pdf_page}`:''].filter(Boolean).join(', '))}</small>`:''}</li>`).join('')}</ul>`;
   }
   function renderDetail(p){
     const sources=p.sources.filter(s=>/^https?:\/\//.test(s.url||''));
@@ -207,15 +208,14 @@ function create({data,filters,results,announce}){
         </aside>
         <section class="detail-main-content">
           ${p.conflicts.length?`<div class="gland-safety-note diaphragm-conflicts"><strong>Chênh lệch giữa các nguồn hãng (giữ cả hai, cần Garlock xác nhận):</strong><ul>${p.conflicts.map(c=>`<li><strong>${esc(tr(c.subject))}</strong><br>Nguồn A: ${esc(tr(c.a.claim))}${c.a.where?` <small>(${esc(c.a.where)})</small>`:''}<br>Nguồn B: ${esc(tr(c.b.claim))}${c.b.where?` <small>(${esc(c.b.where)})</small>`:''}<br><small>Lưu ý: ${esc(tr(c.treatment))}</small></li>`).join('')}</ul></div>`:''}
-          ${section(++n,'Nhận dạng',table([['Hãng sản xuất',p.brand],['Loại sản phẩm',kindLabel(p.kind)],['Model / dòng',p.model],['Mô tả',p.description||NA],['Ứng dụng',listOr(p.applications.map(tr))],['Hãng bơm tương thích (theo catalogue)',p.compatible_pumps.length?p.compatible_pumps.join(', '):'—'],['Tình trạng tồn kho',p.stock_status],['Trạng thái dữ liệu',statusLabel(p)]]),true)}
+          ${section(++n,'Nhận dạng',table([['Hãng sản xuất',p.brand],['Loại sản phẩm',kindLabel(p.kind)],['Model / dòng',p.model],['Mô tả',p.description||NA],['Ứng dụng',p.applications.length?p.applications.map(tr).join(' · '):''],['Hãng bơm tương thích (theo catalogue)',p.compatible_pumps.join(', ')],['Tình trạng tồn kho',p.stock_status],['Trạng thái dữ liệu',statusLabel(p)]]),true)}
           ${section(++n,'Thông số kỹ thuật',flatten(p.spec).length?table(flatten(p.spec)):`<p class="detail-note">Hãng chưa công bố thông số kỹ thuật cho họ sản phẩm này.</p>`,true)}
           ${p.tables.length?section(++n,'Bảng thông số catalogue hãng',p.tables.map(gridTable).join(''),true):''}
           ${rows.length?section(++n,`Bảng tra mã theo bơm (${rows.length} dòng)`,`<p class="detail-note">Dùng bộ lọc "Tra màng bơm theo bơm" ở cột trái để lọc theo hãng / model bơm.</p>${pumpTable(rows,'')}`,false):''}
           ${p.selection_inputs.length?section(++n,'Thông tin cần có khi chọn màng bơm (theo Garlock)',`<ul class="gland-source-list">${p.selection_inputs.map(f=>`<li>${esc(tr(f))}</li>`).join('')}</ul>`,false):''}
           ${p.evidence.length?section(++n,'Ứng dụng thực tế hãng công bố',evidenceList(p.evidence),false):''}
           ${p.capabilities.length?section(++n,'Năng lực chung của hãng INEM',`<p class="detail-note">Thông tin chung của INEM về thiết kế, sản xuất và vật liệu; <strong>không dùng làm giới hạn vận hành</strong> của họ màng này.</p>${p.capabilities.map(c=>`<h4>${esc(tr(c.scope))}</h4><ul class="gland-source-list">${c.facts.map(f=>`<li>${esc(tr(f))}</li>`).join('')}</ul>${c.source?`<p class="detail-note">Nguồn: ${esc(c.source)}</p>`:''}${c.tables.map(gridTable).join('')}`).join('')}${p.manufacturer_evidence.length?`<h4>Dự án / ứng dụng INEM công bố</h4>${evidenceList(p.manufacturer_evidence)}`:''}`,false):''}
-          ${p.omissions.length?section(++n,'Hãng chưa công bố',`<ul class="gland-source-list">${p.omissions.map(o=>`<li>${esc(tr(o))}</li>`).join('')}</ul>`,false):''}
-          ${p.notes.length?section(++n,'Ghi chú',p.notes.map(note=>`<p class="detail-note">${esc(note)}</p>`).join(''),false):''}
+          ${p.omissions.length?section(++n,'Thông số chưa có trong tài liệu hãng',`<ul class="gland-source-list">${p.omissions.map(o=>`<li>${esc(tr(o))}</li>`).join('')}</ul>`,false):''}
           ${section(++n,'Nguồn dữ liệu',`<ul class="gland-source-list">${ordered.map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}${s.page?` (trang ${esc(s.page)})`:''} ↗</a>${s.notes?`<br><small>${esc(tr(s.notes))}</small>`:''}</li>`).join('')}</ul>`,false)}
         </section>
       </div>`;
@@ -253,7 +253,7 @@ function create({data,filters,results,announce}){
         {title:'Nhận dạng',rows:[['Hãng sản xuất',p=>p.brand],['Loại sản phẩm',p=>kindLabel(p.kind)],['Model / dòng',p=>p.model],['Tình trạng tồn kho',p=>p.stock_status],['Trạng thái dữ liệu',statusLabel]]},
         {title:'Thông số chính',rows:[['Thông số nổi bật',p=>listOr(keyFacts(p).map(([l,v])=>`${l}: ${v}`),'—')],['Hãng bơm tương thích',p=>p.compatible_pumps.length?`${p.compatible_pumps.length} hãng`:'—'],['Chênh lệch nguồn',p=>p.conflicts.length?`${p.conflicts.length} điểm`:'Không']]},
         {title:'Ứng dụng',rows:[['Ứng dụng',p=>listOr(p.applications.map(tr))]]}],
-      extra:p=>[['Mô tả',p.description],...flatten(p.spec),['Chênh lệch giữa các nguồn',p.conflicts.map(c=>`${tr(c.subject)}: A — ${tr(c.a.claim)}; B — ${tr(c.b.claim)}`),{lines:true}],['Hãng chưa công bố',p.omissions.map(tr),{lines:true}],['Tài liệu',root.CompareTable.links(p.sources),{html:true}],['Ghi chú',p.notes,{lines:true}]],
+      extra:p=>[['Mô tả',p.description],...flatten(p.spec),['Chênh lệch giữa các nguồn',p.conflicts.map(c=>`${tr(c.subject)}: A — ${tr(c.a.claim)}; B — ${tr(c.b.claim)}`),{lines:true}],['Hãng chưa công bố',p.omissions.map(tr),{lines:true}],['Tài liệu',root.CompareTable.links(p.sources),{html:true}]],
       announce})||null;
   }
   return {catalog:data,activate(){initialize();active=true;renderFilters();render();if(!compareApi)attachCompare();},deactivate(){active=false;compareApi?.close();const d=results.querySelector?.('#diaphragmDetailDialog');if(d?.open)d.close();},reset,get active(){return active;}};

@@ -13,6 +13,12 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-11-20 · Claude (PDF tài liệu kỹ thuật dòng màng)
+- Đã làm: chủ dự án báo PDF xuất ra bị lỗi. Xuất thử bằng Chrome headless (cùng HTML nút "Xuất PDF tài liệu kỹ thuật") và sửa hộp chi tiết màng (nguồn của PDF): thông số dạng danh sách xuống dòng từng ý thay vì nối "·"; bỏ hàng rỗng (ứng dụng, hãng bơm tương thích khi không có); **bỏ mục "Ghi chú" nội bộ** (dòng ghi nguồn _incoming / Codex) khỏi chi tiết, so sánh và PDF — vẫn giữ trong database; bỏ gạch đầu dòng rỗng ở mục ứng dụng INEM; đổi tên mục "Hãng chưa công bố" → "Thông số chưa có trong tài liệu hãng".
+- Còn dở / bỏ qua: khoảng trắng cuối trang 1 là do quy tắc chia trang (mục bị cắt đôi thì sang trang mới), giữ nguyên. Các dòng khác chưa soát PDF.
+- Kiểm tra: `test-rubber-diaphragm-ui`, `test-compare-pdf-ui` (17 dòng), `test-compare-uniform-ui`, `tools/tests` 106/106.
+- Yêu cầu cho bên kia: không.
+
 ### 2026-11-20 · Claude (biên tập văn phong bản dịch)
 - Đã làm: chủ dự án nhận xét bản dịch "thô, thiếu chuyên nghiệp" (lặp "INEM cho biết", "Brochure nêu" dù nguồn đã ghi bên dưới; không viết hoa đầu câu). Viết lại ≈90 câu ở 13 file `translations.vi.json` theo văn phong tài liệu kỹ thuật: nêu thẳng thông tin, bỏ chủ ngữ nguồn, bỏ giọng ghi chú nghiên cứu ("giữ nguyên…", "không tự suy…"); viết hoa đầu câu (trừ mã / ký hiệu như ePTFE, i-Con®). Hộp chi tiết màng: năng lực INEM theo nhóm có tiêu đề, "Nguồn:" dòng riêng; ghi chú bảng mỗi ý một dòng; phạm vi dữ liệu trong ngoặc; nhãn "Cách xử lý" → "Lưu ý".
 - Còn dở / bỏ qua: chưa qua biên tập kỹ thuật KIDUCO.
