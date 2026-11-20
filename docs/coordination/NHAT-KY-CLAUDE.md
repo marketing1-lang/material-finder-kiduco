@@ -13,6 +13,13 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-11-20 · Claude (PDF: cỡ chữ bảng 11pt, chữ mức độ viết thường)
+- Đã làm: theo chủ dự án, mọi bảng trong PDF (tài liệu kỹ thuật và bảng so sánh, gồm bảng hóa chất, bảng thông số chủ chốt) về **11pt** (`app/compare-pdf.js`, chữ thường văn bản vẫn 13pt). Từ chỉ mức độ trong bản dịch ("TỐT", "RẤT TỐT", "TRUNG BÌNH – TỐT"…) và tiêu đề cột kích thước màng bơm viết hoa toàn bộ → viết hoa chữ đầu (31 + 7 mục ở `translations.vi.json`). Header / footer: bản PDF Claude xuất thử bằng Chrome headless không vẽ ô lề `@page`; bản in từ app không đổi (quy tắc `@top-center` / `@bottom-left` vẫn nguyên, test `test-compare-pdf-ui` kiểm tra).
+- Còn dở / bỏ qua: không.
+- Kiểm tra: `tools/tests`, mọi test build / UI (gồm xuất PDF 17 dòng).
+- Yêu cầu cho bên kia: không.
+- Bổ sung cùng ngày — **trích nguồn kiểu tài liệu nghiên cứu** (dòng màng): trong nội dung chỉ đặt số `[n]` (tiêu đề bảng catalogue, nhóm năng lực INEM, mục ứng dụng, khối chênh lệch nguồn); mục "Nguồn dữ liệu" liệt kê `[n] Tên tài liệu (liên kết), trang PDF x (trang in y)`; cùng tài liệu + cùng trang dùng chung số. Bỏ mọi dòng "Nguồn: …" / chữ nhỏ dưới các mục ở hộp chi tiết và PDF. Builder xuất nguồn có cấu trúc (`title`, `url`, `pdf_page`, `printed_page`). `app/compare-pdf.js`: tài liệu đã có danh sách `.cite-list` thì không thêm mục "Tài liệu tham chiếu của nhà sản xuất" trùng lặp (áp dụng chung, hiện chỉ dòng màng có).
+
 ### 2026-11-20 · Claude (PDF tài liệu kỹ thuật dòng màng)
 - Đã làm: chủ dự án báo PDF xuất ra bị lỗi. Xuất thử bằng Chrome headless (cùng HTML nút "Xuất PDF tài liệu kỹ thuật") và sửa hộp chi tiết màng (nguồn của PDF): thông số dạng danh sách xuống dòng từng ý thay vì nối "·"; bỏ hàng rỗng (ứng dụng, hãng bơm tương thích khi không có); **bỏ mục "Ghi chú" nội bộ** (dòng ghi nguồn _incoming / Codex) khỏi chi tiết, so sánh và PDF — vẫn giữ trong database; bỏ gạch đầu dòng rỗng ở mục ứng dụng INEM; đổi tên mục "Hãng chưa công bố" → "Thông số chưa có trong tài liệu hãng".
 - Còn dở / bỏ qua: khoảng trắng cuối trang 1 là do quy tắc chia trang (mục bị cắt đôi thì sang trang mới), giữ nguyên. Các dòng khác chưa soát PDF.

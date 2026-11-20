@@ -181,9 +181,10 @@ function create({data,filters,results,announce}){
 
   const table=rows=>`<table><tbody>${rows.filter(([,value])=>value!==null&&value!==undefined&&value!=='').map(([label,value])=>`<tr><th>${esc(label)}</th><td>${esc(value).replace(/\n/g,'<br>')}</td></tr>`).join('')}</tbody></table>`;
   const section=(number,title,body,open)=>`<details class="profile-section-card"${open?' open':''}><summary><span class="ps-number">${number}</span>${esc(title)}</summary><div class="ps-body">${body}</div></details>`;
-  const gridTable=t=>`<h4>${esc(tr(t.title))}</h4><div class="wide-table-wrap"><table class="cable-config-table diaphragm-catalogue-table"><thead><tr>${t.columns.map(c=>`<th>${esc(tr(c))}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r=>`<tr>${r.map(v=>`<td>${cell(tr(v))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${(t.note||[]).map(x=>`<p class="detail-note">${esc(tr(x))}</p>`).join('')}${t.source?`<p class="detail-note">Nguồn: ${esc(t.source)}</p>`:''}${(t.notes||[]).map(n=>`<p class="detail-note">${esc(tr(n))}</p>`).join('')}`;
-  function evidenceList(items){
-    return `<ul class="gland-source-list">${items.map(e=>`<li>${e.application?`<strong>${esc(tr(e.application))}</strong>`:''}${e.conditions?`<br><small>${esc(inline(e.conditions))}</small>`:''}${e.result?`<br>${esc(tr(e.result))}`:''}${e.facts?`<br>${esc(e.facts.map(tr).join(' '))}`:''}${e.applicationLabels?`${e.application?'<br>':''}${esc(e.applicationLabels.map(tr).join(' · '))}`:''}${e.source?`<br><small>${esc([e.source.source,e.source.pdf_page?`trang PDF ${e.source.pdf_page}`:''].filter(Boolean).join(', '))}</small>`:''}</li>`).join('')}</ul>`;
+  const gridTable=(t,sup=()=>'')=>`<h4>${esc(tr(t.title))}${sup(t.source)}</h4><div class="wide-table-wrap"><table class="cable-config-table diaphragm-catalogue-table"><thead><tr>${t.columns.map(c=>`<th>${esc(tr(c))}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r=>`<tr>${r.map(v=>`<td>${cell(tr(v))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${(t.note||[]).map(x=>`<p class="detail-note">${esc(tr(x))}</p>`).join('')}${(t.notes||[]).map(n=>`<p class="detail-note">${esc(tr(n))}</p>`).join('')}`;
+  const evidenceCite=e=>e.source?{title:e.source.source,url:e.source.url||null,pdf_page:e.source.pdf_page??null,printed_page:e.source.printed_page??null}:null;
+  function evidenceList(items,sup=()=>''){
+    return `<ul class="gland-source-list">${items.map(e=>`<li>${e.application?`<strong>${esc(tr(e.application))}</strong>${sup(evidenceCite(e))}`:''}${e.conditions?`<br><small>${esc(inline(e.conditions))}</small>`:''}${e.result?`<br>${esc(tr(e.result))}`:''}${e.facts?`<br>${esc(e.facts.map(tr).join(' '))}`:''}${e.applicationLabels?`${e.application?'<br>':''}${esc(e.applicationLabels.map(tr).join(' · '))}${e.application?'':sup(evidenceCite(e))}`:''}</li>`).join('')}</ul>`;
   }
   function renderDetail(p){
     const sources=p.sources.filter(s=>/^https?:\/\//.test(s.url||''));
@@ -192,6 +193,11 @@ function create({data,filters,results,announce}){
     const uniqueDocs=ordered.filter((s,i)=>ordered.findIndex(x=>x.url===s.url)===i);
     const docs=uniqueDocs.slice(0,3).map((s,i)=>`<a class="${i===0?'primary-button':'secondary-button'}" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" title="${esc(s.title)}">${/\.pdf/i.test(s.url)?'Catalogue / datasheet hãng (PDF)':/kiduco\.com\.vn/.test(s.url)?'Trang KIDUCO':'Trang sản phẩm của hãng'} ↗</a>`).join('');
     const rows=p.pump_row_ids.length?data.pump_rows.filter(r=>p.pump_row_ids.includes(r.id)):[];
+    // Trích dẫn: [n] theo thứ tự xuất hiện; cùng tài liệu + cùng trang PDF dùng chung một số.
+    const refs=[];const refKey=s=>`${s.title}|${s.pdf_page??''}`;
+    const ref=s=>{if(!s||!s.title)return 0;let i=refs.findIndex(r=>refKey(r)===refKey(s));if(i<0){refs.push({...s});i=refs.length-1;}else if(!refs[i].printed_page&&s.printed_page)refs[i].printed_page=s.printed_page;return i+1;};
+    const sup=list=>{const nums=[...new Set((Array.isArray(list)?list:[list]).map(ref).filter(Boolean))];return nums.length?`<sup class="cite">[${nums.join(', ')}]</sup>`:'';};
+    const refLine=(s,i)=>`<p class="cite-item"><span class="cite-no">[${i+1}]</span> ${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a>`:esc(s.title)}${s.pdf_page?`, trang PDF ${esc(s.pdf_page)}`:''}${s.printed_page&&String(s.printed_page)!==String(s.pdf_page)?` (trang in ${esc(s.printed_page)})`:''}${s.note?`. ${esc(s.note)}`:''}.</p>`;
     let n=0;
     return `<div class="detail-top">
         <div class="modal-heading"><div><div class="eyebrow">${esc(`${kindLabel(p.kind)} / ${p.brand}`.toUpperCase())}</div><h2 id="diaphragmDetailTitle">${esc(p.name)}</h2></div><button type="button" class="icon-button" data-diaphragm-close aria-label="Đóng">×</button></div>
@@ -207,16 +213,16 @@ function create({data,filters,results,announce}){
           <small>Tài liệu mở từ website. Cần kết nối mạng.</small>
         </aside>
         <section class="detail-main-content">
-          ${p.conflicts.length?`<div class="gland-safety-note diaphragm-conflicts"><strong>Chênh lệch giữa các nguồn hãng (giữ cả hai, cần Garlock xác nhận):</strong><ul>${p.conflicts.map(c=>`<li><strong>${esc(tr(c.subject))}</strong><br>Nguồn A: ${esc(tr(c.a.claim))}${c.a.where?` <small>(${esc(c.a.where)})</small>`:''}<br>Nguồn B: ${esc(tr(c.b.claim))}${c.b.where?` <small>(${esc(c.b.where)})</small>`:''}<br><small>Lưu ý: ${esc(tr(c.treatment))}</small></li>`).join('')}</ul></div>`:''}
+          ${p.conflicts.length?`<div class="gland-safety-note diaphragm-conflicts"><strong>Chênh lệch giữa các nguồn hãng (giữ cả hai, cần Garlock xác nhận):</strong><ul>${p.conflicts.map(c=>`<li><strong>${esc(tr(c.subject))}</strong><br>Nguồn A: ${esc(tr(c.a.claim))}${sup(c.a.src)}<br>Nguồn B: ${esc(tr(c.b.claim))}${sup(c.b.src)}<br><small>Lưu ý: ${esc(tr(c.treatment))}</small></li>`).join('')}</ul></div>`:''}
           ${section(++n,'Nhận dạng',table([['Hãng sản xuất',p.brand],['Loại sản phẩm',kindLabel(p.kind)],['Model / dòng',p.model],['Mô tả',p.description||NA],['Ứng dụng',p.applications.length?p.applications.map(tr).join(' · '):''],['Hãng bơm tương thích (theo catalogue)',p.compatible_pumps.join(', ')],['Tình trạng tồn kho',p.stock_status],['Trạng thái dữ liệu',statusLabel(p)]]),true)}
           ${section(++n,'Thông số kỹ thuật',flatten(p.spec).length?table(flatten(p.spec)):`<p class="detail-note">Hãng chưa công bố thông số kỹ thuật cho họ sản phẩm này.</p>`,true)}
-          ${p.tables.length?section(++n,'Bảng thông số catalogue hãng',p.tables.map(gridTable).join(''),true):''}
+          ${p.tables.length?section(++n,'Bảng thông số catalogue hãng',p.tables.map(t=>gridTable(t,sup)).join(''),true):''}
           ${rows.length?section(++n,`Bảng tra mã theo bơm (${rows.length} dòng)`,`<p class="detail-note">Dùng bộ lọc "Tra màng bơm theo bơm" ở cột trái để lọc theo hãng / model bơm.</p>${pumpTable(rows,'')}`,false):''}
           ${p.selection_inputs.length?section(++n,'Thông tin cần có khi chọn màng bơm (theo Garlock)',`<ul class="gland-source-list">${p.selection_inputs.map(f=>`<li>${esc(tr(f))}</li>`).join('')}</ul>`,false):''}
-          ${p.evidence.length?section(++n,'Ứng dụng thực tế hãng công bố',evidenceList(p.evidence),false):''}
-          ${p.capabilities.length?section(++n,'Năng lực chung của hãng INEM',`<p class="detail-note">Thông tin chung của INEM về thiết kế, sản xuất và vật liệu; <strong>không dùng làm giới hạn vận hành</strong> của họ màng này.</p>${p.capabilities.map(c=>`<h4>${esc(tr(c.scope))}</h4><ul class="gland-source-list">${c.facts.map(f=>`<li>${esc(tr(f))}</li>`).join('')}</ul>${c.source?`<p class="detail-note">Nguồn: ${esc(c.source)}</p>`:''}${c.tables.map(gridTable).join('')}`).join('')}${p.manufacturer_evidence.length?`<h4>Dự án / ứng dụng INEM công bố</h4>${evidenceList(p.manufacturer_evidence)}`:''}`,false):''}
+          ${p.evidence.length?section(++n,'Ứng dụng thực tế hãng công bố',evidenceList(p.evidence,sup),false):''}
+          ${p.capabilities.length?section(++n,'Năng lực chung của hãng INEM',`<p class="detail-note">Thông tin chung của INEM về thiết kế, sản xuất và vật liệu; <strong>không dùng làm giới hạn vận hành</strong> của họ màng này.</p>${p.capabilities.map(c=>`<h4>${esc(tr(c.scope))}${sup(c.sources)}</h4><ul class="gland-source-list">${c.facts.map(f=>`<li>${esc(tr(f))}</li>`).join('')}</ul>${c.tables.map(t=>gridTable(t,sup)).join('')}`).join('')}${p.manufacturer_evidence.length?`<h4>Dự án / ứng dụng INEM công bố</h4>${evidenceList(p.manufacturer_evidence,sup)}`:''}`,false):''}
           ${p.omissions.length?section(++n,'Thông số chưa có trong tài liệu hãng',`<ul class="gland-source-list">${p.omissions.map(o=>`<li>${esc(tr(o))}</li>`).join('')}</ul>`,false):''}
-          ${section(++n,'Nguồn dữ liệu',`<ul class="gland-source-list">${ordered.map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}${s.page?` (trang ${esc(s.page)})`:''} ↗</a>${s.notes?`<br><small>${esc(tr(s.notes))}</small>`:''}</li>`).join('')}</ul>`,false)}
+          ${section(++n,'Nguồn dữ liệu',(ordered.forEach(s=>{const i=ref({title:s.title,url:s.url,pdf_page:s.page??null,printed_page:null})-1;if(i>=0&&s.notes&&!/^trang/i.test(s.notes)&&!refs[i].note)refs[i].note=tr(s.notes);}),`<div class="cite-list">${refs.map(refLine).join('')}</div>`),false)}
         </section>
       </div>`;
   }

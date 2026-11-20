@@ -1674,6 +1674,11 @@ dialog::backdrop {
 .diaphragm-pump-table td:nth-child(3), .profile-section-card .ps-body .diaphragm-pump-table td:nth-child(3) { white-space: normal; min-width: 180px; }
 .diaphragm-pump-table .is-highlight { background: rgba(255, 196, 0, .16); }
 .profile-section-card .ps-body .diaphragm-catalogue-table td { white-space: normal; min-width: 48px; }
+/* Trích dẫn nguồn kiểu tài liệu nghiên cứu: [n] trong nội dung, danh sách đánh số ở mục Nguồn dữ liệu */
+sup.cite { font-size: .72em; line-height: 0; margin-left: 2px; color: var(--muted, #5b6573); font-weight: 500; }
+.cite-list { margin: 0; padding: 0; }
+.cite-list .cite-item { margin: 0 0 6px; padding-left: 2.4em; text-indent: -2.4em; line-height: 1.45; }
+.cite-list .cite-no { display: inline-block; min-width: 2.2em; text-indent: 0; font-variant-numeric: tabular-nums; }
 /* Bảng dự án tham chiếu: cột chữ dài (ứng dụng) được xuống dòng, cột số giữ trên một dòng */
 .profile-section-card .ps-body .reference-table td {
   white-space: normal;

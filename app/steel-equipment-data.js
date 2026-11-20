@@ -264,7 +264,7 @@ root.STEEL_EQUIPMENT_DATA={
           },
           "service_interface": "SH-DS — Bảo trì (USB)",
           "optional_user_interface": "SH-DI — Vào/ra tương tự / vào/ra số",
-          "standard_signal": "DAO ĐỘNG KHUÔN",
+          "standard_signal": "Dao động khuôn",
           "optional_signal": "Tín hiệu EMS / EMBR",
           "outputs": [
             "Truyền thông PLC",

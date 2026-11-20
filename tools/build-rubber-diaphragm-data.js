@@ -30,9 +30,10 @@ const LIFTED = new Set(['product_level', 'catalogue_tables', 'catalogue_size_tab
   'compatible_pump_manufacturers', 'compatible_pump_manufacturers_note', 'pump_manufacturer_name_variants']);
 const BACKINGS = ['neoprene', 'epdm', 'viton', 'extraAbrasiveNeoprene', 'ptfe100PercentNoRubber'];
 
-const where = (c) => [c.source, c.pdf_page ? `trang PDF ${c.pdf_page}` : '', c.printed_page && String(c.printed_page) !== String(c.pdf_page) ? `trang in ${c.printed_page}` : ''].filter(Boolean).join(', ');
+// Nguồn trích dẫn có cấu trúc (app đánh số [n] và liệt kê chi tiết ở mục Nguồn dữ liệu).
+const cite = (c) => (c && c.source ? { title: c.source, url: c.url || null, pdf_page: c.pdf_page ?? null, printed_page: c.printed_page ?? null } : null);
 function conflictText(c) {
-  return { subject: c.subject, a: { claim: c.sourceA.claim, where: where(c.sourceA) }, b: { claim: c.sourceB.claim, where: where(c.sourceB) }, treatment: c.treatment };
+  return { subject: c.subject, a: { claim: c.sourceA.claim, src: cite(c.sourceA) }, b: { claim: c.sourceB.claim, src: cite(c.sourceB) }, treatment: c.treatment };
 }
 
 function buildRubberDiaphragmData({ write = true } = {}) {
@@ -60,10 +61,10 @@ function buildRubberDiaphragmData({ write = true } = {}) {
       stock_status: 'Chưa xác nhận tồn kho',
       kind: KIND[spec.product_level] || 'other',
       product_level: spec.product_level || '',
-      tables: (spec.catalogue_tables || []).map((t) => ({ id: t.id, title: t.title, columns: t.columns, rows: t.rows, note: [t.unitsNote, t.dataScope].filter(Boolean), notes: t.notes || [], source: t.source ? where(t.source) : '' })),
+      tables: (spec.catalogue_tables || []).map((t) => ({ id: t.id, title: t.title, columns: t.columns, rows: t.rows, note: [t.unitsNote, t.dataScope].filter(Boolean), notes: t.notes || [], source: cite(t.source) })),
       conflicts: (spec.source_conflicts || []).map(conflictText),
-      capabilities: (spec.manufacturer_capabilities || []).map((c) => ({ facts: c.facts, scope: c.dataScope, source: (c.sources || []).map(where).join('; '),
-        tables: (c.tables || []).map((t) => ({ id: t.id, title: t.title, columns: t.columns, rows: t.rows, note: [t.unitsNote].filter(Boolean), notes: [], source: t.source ? where(t.source) : '' })) })),
+      capabilities: (spec.manufacturer_capabilities || []).map((c) => ({ facts: c.facts, scope: c.dataScope, sources: (c.sources || []).map(cite).filter(Boolean),
+        tables: (c.tables || []).map((t) => ({ id: t.id, title: t.title, columns: t.columns, rows: t.rows, note: [t.unitsNote].filter(Boolean), notes: [], source: cite(t.source) })) })),
       manufacturer_evidence: spec.manufacturer_application_evidence || [],
       evidence: spec.application_evidence || [],
       selection_inputs: spec.selection_input_requirements ? spec.selection_input_requirements.fields : [],

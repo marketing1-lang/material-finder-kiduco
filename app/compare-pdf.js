@@ -6,7 +6,7 @@
    *   • Hộp so sánh (dialog.comparison-dialog): nút "Xuất PDF" → BẢNG SO SÁNH KỸ THUẬT, A4 ngang.
    *   • Hộp chi tiết (dialog.detail-dialog): nút "Xuất PDF tài liệu kỹ thuật" → TÀI LIỆU KỸ THUẬT, A4 dọc.
    * Trình bày: băng đầu/chân trang + watermark lấy từ mẫu Word của phòng MKT (app/assets/brand/), nội dung formal
-   * đen/xám, Times New Roman 13pt; không số trang; bảng so sánh không có chân trang; bỏ thông tin nội bộ (phân khúc, tồn kho);
+   * đen/xám, Times New Roman 13pt (bảng 11pt); không số trang; bảng so sánh không có chân trang; bỏ thông tin nội bộ (phân khúc, tồn kho);
    * bảng hóa chất chỉ liệt kê hóa chất phù hợp theo ABC; biểu đồ p–T lớn kèm chú thích các vùng.
    * In bằng hộp thoại in của trình duyệt → "Lưu dưới dạng PDF". Không cần thư viện, chạy được khi không có mạng.
    */
@@ -157,7 +157,7 @@
   .kp-section { margin: 0 0 12px; }
   .kp-section-head { font-weight: bold; font-size: 13.5pt; text-transform: uppercase; padding: 0; margin: 4px 0 5px; break-after: avoid; }
   .kp-section-body p { margin: 3px 0 6px; text-align: justify; }
-  table { width: 100%; border-collapse: collapse; margin: 0 0 8px; font-size: 12pt; }
+  table { width: 100%; border-collapse: collapse; margin: 0 0 8px; font-size: 11pt; line-height: 1.25; }
   th, td { border: 0.5pt solid #555; padding: 3px 6px; vertical-align: top; text-align: left; }
   tbody tr > th:first-child { width: 42%; background: #f0f0f0; font-weight: bold; }
   thead th, thead td { background: #e0e0e0; font-weight: bold; }
@@ -166,7 +166,7 @@
   .pt-curve-table-wrap { break-inside: avoid; }
   img { max-width: 100%; }
   .kp-chem-note { font-style: italic; }
-  table.kp-chem { table-layout: fixed; font-size: 11.5pt; line-height: 1.25; }
+  table.kp-chem { table-layout: fixed; font-size: 11pt; line-height: 1.25; }
   table.kp-chem th, table.kp-chem td { padding: 2px 5px; }
   table.kp-chem tbody tr > th:first-child { width: auto; }
   table.kp-chem .kp-n { width: 7%; text-align: center; }
@@ -188,6 +188,10 @@
   .kp-refs ol { margin: 2px 0 0 20px; padding: 0; font-size: 11.5pt; }
   .kp-refs li { margin: 0 0 3px; }
   .kp-refs li a { color: #0b4f9c; text-decoration: underline; }
+  .cite-list .cite-item { margin: 0 0 3px; padding-left: 2.2em; text-indent: -2.2em; text-align: left; font-size: 11.5pt; }
+  .cite-list .cite-no { display: inline-block; min-width: 2em; text-indent: 0; }
+  .cite-list a { color: #0b4f9c; text-decoration: underline; }
+  sup.cite { font-size: 8pt; }
   `;
 
   /*
@@ -344,7 +348,7 @@
   .kp-eyebrow { font-size: 11pt; text-transform: uppercase; letter-spacing: .6px; }
   .kp-title { font-size: 22pt; line-height: 1.15; margin: 2px 0 4px; font-weight: bold; }
   .kp-chips { font-size: 11.5pt; font-style: italic; margin: 0 0 8px; }
-  table.kp-facts { font-size: 12pt; margin: 0; }
+  table.kp-facts { font-size: 11pt; margin: 0; }
   table.kp-facts tbody tr > th:first-child { width: 42%; }
   .kp-photo { border: 0.5pt solid #555; display: grid; place-items: center; padding: 6px; min-height: 50mm; }
   .kp-photo img { max-height: 48mm; max-width: 100%; object-fit: contain; }
@@ -357,6 +361,8 @@
   function buildDatasheet(data, { brand = null, date = new Date(), line = '' } = {}) {
     const docCode = `KDC-TDS-${slug(data.title).toUpperCase().slice(0, 28)}-${stamp(date)}`;
     const facts = keyFacts(data.sections);
+    // Tài liệu đã có danh sách nguồn đánh số [n] (mục Nguồn dữ liệu) thì không thêm mục "Tài liệu tham chiếu" trùng lặp.
+    if (data.sections.some((s) => s.body.querySelector('.cite-list'))) data.docs = [];
     const refNum = data.sections.length + 1;
     const html = `<!doctype html><html lang="vi"><head><meta charset="utf-8">
 <title>${esc(`KIDUCO — Tài liệu kỹ thuật — ${data.title}`)}</title>
@@ -419,7 +425,7 @@ ${data.sections.map((s) => `<section class="kp-section"><div class="kp-section-h
   }
 
   const COMPARE_CSS = `
-  table.kp-cmp { table-layout: fixed; font-size: 11.5pt; }
+  table.kp-cmp { table-layout: fixed; font-size: 11pt; }
   table.kp-cmp tbody tr > th:first-child { width: auto; }
   table.kp-cmp col.kp-label { width: 22%; }
   table.kp-cmp tr.kp-headrow th { background: #e0e0e0; font-weight: bold; vertical-align: bottom; }
@@ -430,7 +436,7 @@ ${data.sections.map((s) => `<section class="kp-section"><div class="kp-section-h
   /* Dòng ảnh + tên (trang 1): không khung lồng khung — nền trắng, không kẻ dọc, chỉ một đường kẻ đậm phía dưới. */
   table.kp-cmp tr.kp-head-first th { background: #fff; border-top: 0; border-left: 0; border-right: 0; border-bottom: 1.2pt solid #000; }
   table.kp-cmp .kp-head-img img { max-height: 100%; max-width: 100%; object-fit: contain; }
-  table.kp-cmp tr.kp-group td { background: #d9d9d9; font-weight: bold; text-transform: uppercase; font-size: 11.5pt; }
+  table.kp-cmp tr.kp-group td { background: #d9d9d9; font-weight: bold; text-transform: uppercase; font-size: 11pt; }
   table.kp-cmp tr.kp-group, table.kp-cmp tr.kp-headrow { break-after: avoid; }
   table.kp-cmp tr.kp-diff > th::after { content: " (*)"; font-weight: normal; }
   .kp-legend { font-size: 11pt; font-style: italic; margin: 4px 0 0; }

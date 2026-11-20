@@ -113,7 +113,12 @@ root.RUBBER_DIAPHRAGM_DATA={
             "Literal strings retained; drawing/table does not print a common unit for a–i, while thickness is explicitly mm."
           ],
           "notes": [],
-          "source": "INEM Diaphragm Catalogue (English), trang PDF 7, trang in 04"
+          "source": {
+            "title": "INEM Diaphragm Catalogue (English)",
+            "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+            "pdf_page": 7,
+            "printed_page": "04"
+          }
         },
         {
           "id": "inem-rolling-diaphragm-d-model-table",
@@ -214,7 +219,12 @@ root.RUBBER_DIAPHRAGM_DATA={
             "Literal strings retained; drawing/table does not print a common unit for a–n, while thickness is explicitly mm."
           ],
           "notes": [],
-          "source": "INEM Diaphragm Catalogue (English), trang PDF 7, trang in 04"
+          "source": {
+            "title": "INEM Diaphragm Catalogue (English)",
+            "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+            "pdf_page": 7,
+            "printed_page": "04"
+          }
         }
       ],
       "conflicts": [],
@@ -227,7 +237,14 @@ root.RUBBER_DIAPHRAGM_DATA={
             "Temperature, fluid and pressure are listed as external factors used to suggest a diaphragm."
           ],
           "scope": "manufacturer-wide design and selection capability; not a finished-family operating limit",
-          "source": "INEM Diaphragm Catalogue (English), trang PDF 5, trang in 02",
+          "sources": [
+            {
+              "title": "INEM Diaphragm Catalogue (English)",
+              "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+              "pdf_page": 5,
+              "printed_page": "02"
+            }
+          ],
           "tables": []
         },
         {
@@ -237,7 +254,14 @@ root.RUBBER_DIAPHRAGM_DATA={
             "The finished diaphragm receives a final inspection and is described as traceable."
           ],
           "scope": "manufacturer-wide production process",
-          "source": "INEM Diaphragm Catalogue (English), trang PDF 6, trang in 03",
+          "sources": [
+            {
+              "title": "INEM Diaphragm Catalogue (English)",
+              "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+              "pdf_page": 6,
+              "printed_page": "03"
+            }
+          ],
           "tables": []
         },
         {
@@ -247,7 +271,20 @@ root.RUBBER_DIAPHRAGM_DATA={
             "Fabric selection checkpoints are operating pressure, frequency (Hz) and temperature."
           ],
           "scope": "material portfolio and selection guidance; values must not be treated as operating limits for every formed diaphragm",
-          "source": "INEM Diaphragm Catalogue (English), trang PDF 10, trang in 07; INEM Diaphragm Catalogue (English), trang PDF 11, trang in 08",
+          "sources": [
+            {
+              "title": "INEM Diaphragm Catalogue (English)",
+              "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+              "pdf_page": 10,
+              "printed_page": "07"
+            },
+            {
+              "title": "INEM Diaphragm Catalogue (English)",
+              "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+              "pdf_page": 11,
+              "printed_page": "08"
+            }
+          ],
           "tables": [
             {
               "id": "inem-elastomer-characteristics",
@@ -421,7 +458,12 @@ root.RUBBER_DIAPHRAGM_DATA={
               ],
               "note": [],
               "notes": [],
-              "source": "INEM Diaphragm Catalogue (English), trang PDF 10, trang in 07"
+              "source": {
+                "title": "INEM Diaphragm Catalogue (English)",
+                "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+                "pdf_page": 10,
+                "printed_page": "07"
+              }
             },
             {
               "id": "inem-fabric-characteristics",
@@ -507,7 +549,12 @@ root.RUBBER_DIAPHRAGM_DATA={
               ],
               "note": [],
               "notes": [],
-              "source": "INEM Diaphragm Catalogue (English), trang PDF 11, trang in 08"
+              "source": {
+                "title": "INEM Diaphragm Catalogue (English)",
+                "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+                "pdf_page": 11,
+                "printed_page": "08"
+              }
             }
           ]
         }
@@ -726,7 +773,12 @@ root.RUBBER_DIAPHRAGM_DATA={
             "Valve-size header explicitly uses mm and inch nominal sizes; dimensional columns are reproduced literally without adding an inferred unit."
           ],
           "notes": [],
-          "source": "INEM Diaphragm Catalogue (English), trang PDF 8, trang in 05"
+          "source": {
+            "title": "INEM Diaphragm Catalogue (English)",
+            "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+            "pdf_page": 8,
+            "printed_page": "05"
+          }
         },
         {
           "id": "inem-threaded-pin-round-table",
@@ -770,7 +822,12 @@ root.RUBBER_DIAPHRAGM_DATA={
             "Valve-size header explicitly uses mm and inch nominal sizes; dimensional columns are reproduced literally without adding an inferred unit."
           ],
           "notes": [],
-          "source": "INEM Diaphragm Catalogue (English), trang PDF 8, trang in 05"
+          "source": {
+            "title": "INEM Diaphragm Catalogue (English)",
+            "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+            "pdf_page": 8,
+            "printed_page": "05"
+          }
         }
       ],
       "conflicts": [],
@@ -783,7 +840,14 @@ root.RUBBER_DIAPHRAGM_DATA={
             "Temperature, fluid and pressure are listed as external factors used to suggest a diaphragm."
           ],
           "scope": "manufacturer-wide design and selection capability; not a finished-family operating limit",
-          "source": "INEM Diaphragm Catalogue (English), trang PDF 5, trang in 02",
+          "sources": [
+            {
+              "title": "INEM Diaphragm Catalogue (English)",
+              "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+              "pdf_page": 5,
+              "printed_page": "02"
+            }
+          ],
           "tables": []
         },
         {
@@ -793,7 +857,14 @@ root.RUBBER_DIAPHRAGM_DATA={
             "The finished diaphragm receives a final inspection and is described as traceable."
           ],
           "scope": "manufacturer-wide production process",
-          "source": "INEM Diaphragm Catalogue (English), trang PDF 6, trang in 03",
+          "sources": [
+            {
+              "title": "INEM Diaphragm Catalogue (English)",
+              "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+              "pdf_page": 6,
+              "printed_page": "03"
+            }
+          ],
           "tables": []
         },
         {
@@ -803,7 +874,20 @@ root.RUBBER_DIAPHRAGM_DATA={
             "Fabric selection checkpoints are operating pressure, frequency (Hz) and temperature."
           ],
           "scope": "material portfolio and selection guidance; values must not be treated as operating limits for every formed diaphragm",
-          "source": "INEM Diaphragm Catalogue (English), trang PDF 10, trang in 07; INEM Diaphragm Catalogue (English), trang PDF 11, trang in 08",
+          "sources": [
+            {
+              "title": "INEM Diaphragm Catalogue (English)",
+              "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+              "pdf_page": 10,
+              "printed_page": "07"
+            },
+            {
+              "title": "INEM Diaphragm Catalogue (English)",
+              "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+              "pdf_page": 11,
+              "printed_page": "08"
+            }
+          ],
           "tables": [
             {
               "id": "inem-elastomer-characteristics",
@@ -977,7 +1061,12 @@ root.RUBBER_DIAPHRAGM_DATA={
               ],
               "note": [],
               "notes": [],
-              "source": "INEM Diaphragm Catalogue (English), trang PDF 10, trang in 07"
+              "source": {
+                "title": "INEM Diaphragm Catalogue (English)",
+                "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+                "pdf_page": 10,
+                "printed_page": "07"
+              }
             },
             {
               "id": "inem-fabric-characteristics",
@@ -1063,7 +1152,12 @@ root.RUBBER_DIAPHRAGM_DATA={
               ],
               "note": [],
               "notes": [],
-              "source": "INEM Diaphragm Catalogue (English), trang PDF 11, trang in 08"
+              "source": {
+                "title": "INEM Diaphragm Catalogue (English)",
+                "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+                "pdf_page": 11,
+                "printed_page": "08"
+              }
             }
           ]
         }
@@ -1193,7 +1287,14 @@ root.RUBBER_DIAPHRAGM_DATA={
             "Temperature, fluid and pressure are listed as external factors used to suggest a diaphragm."
           ],
           "scope": "manufacturer-wide design and selection capability; not a finished-family operating limit",
-          "source": "INEM Diaphragm Catalogue (English), trang PDF 5, trang in 02",
+          "sources": [
+            {
+              "title": "INEM Diaphragm Catalogue (English)",
+              "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+              "pdf_page": 5,
+              "printed_page": "02"
+            }
+          ],
           "tables": []
         },
         {
@@ -1203,7 +1304,14 @@ root.RUBBER_DIAPHRAGM_DATA={
             "The finished diaphragm receives a final inspection and is described as traceable."
           ],
           "scope": "manufacturer-wide production process",
-          "source": "INEM Diaphragm Catalogue (English), trang PDF 6, trang in 03",
+          "sources": [
+            {
+              "title": "INEM Diaphragm Catalogue (English)",
+              "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+              "pdf_page": 6,
+              "printed_page": "03"
+            }
+          ],
           "tables": []
         },
         {
@@ -1213,7 +1321,20 @@ root.RUBBER_DIAPHRAGM_DATA={
             "Fabric selection checkpoints are operating pressure, frequency (Hz) and temperature."
           ],
           "scope": "material portfolio and selection guidance; values must not be treated as operating limits for every formed diaphragm",
-          "source": "INEM Diaphragm Catalogue (English), trang PDF 10, trang in 07; INEM Diaphragm Catalogue (English), trang PDF 11, trang in 08",
+          "sources": [
+            {
+              "title": "INEM Diaphragm Catalogue (English)",
+              "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+              "pdf_page": 10,
+              "printed_page": "07"
+            },
+            {
+              "title": "INEM Diaphragm Catalogue (English)",
+              "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+              "pdf_page": 11,
+              "printed_page": "08"
+            }
+          ],
           "tables": [
             {
               "id": "inem-elastomer-characteristics",
@@ -1387,7 +1508,12 @@ root.RUBBER_DIAPHRAGM_DATA={
               ],
               "note": [],
               "notes": [],
-              "source": "INEM Diaphragm Catalogue (English), trang PDF 10, trang in 07"
+              "source": {
+                "title": "INEM Diaphragm Catalogue (English)",
+                "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+                "pdf_page": 10,
+                "printed_page": "07"
+              }
             },
             {
               "id": "inem-fabric-characteristics",
@@ -1473,7 +1599,12 @@ root.RUBBER_DIAPHRAGM_DATA={
               ],
               "note": [],
               "notes": [],
-              "source": "INEM Diaphragm Catalogue (English), trang PDF 11, trang in 08"
+              "source": {
+                "title": "INEM Diaphragm Catalogue (English)",
+                "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+                "pdf_page": 11,
+                "printed_page": "08"
+              }
             }
           ]
         }
@@ -1607,7 +1738,14 @@ root.RUBBER_DIAPHRAGM_DATA={
             "Temperature, fluid and pressure are listed as external factors used to suggest a diaphragm."
           ],
           "scope": "manufacturer-wide design and selection capability; not a finished-family operating limit",
-          "source": "INEM Diaphragm Catalogue (English), trang PDF 5, trang in 02",
+          "sources": [
+            {
+              "title": "INEM Diaphragm Catalogue (English)",
+              "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+              "pdf_page": 5,
+              "printed_page": "02"
+            }
+          ],
           "tables": []
         },
         {
@@ -1617,7 +1755,14 @@ root.RUBBER_DIAPHRAGM_DATA={
             "The finished diaphragm receives a final inspection and is described as traceable."
           ],
           "scope": "manufacturer-wide production process",
-          "source": "INEM Diaphragm Catalogue (English), trang PDF 6, trang in 03",
+          "sources": [
+            {
+              "title": "INEM Diaphragm Catalogue (English)",
+              "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+              "pdf_page": 6,
+              "printed_page": "03"
+            }
+          ],
           "tables": []
         },
         {
@@ -1627,7 +1772,20 @@ root.RUBBER_DIAPHRAGM_DATA={
             "Fabric selection checkpoints are operating pressure, frequency (Hz) and temperature."
           ],
           "scope": "material portfolio and selection guidance; values must not be treated as operating limits for every formed diaphragm",
-          "source": "INEM Diaphragm Catalogue (English), trang PDF 10, trang in 07; INEM Diaphragm Catalogue (English), trang PDF 11, trang in 08",
+          "sources": [
+            {
+              "title": "INEM Diaphragm Catalogue (English)",
+              "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+              "pdf_page": 10,
+              "printed_page": "07"
+            },
+            {
+              "title": "INEM Diaphragm Catalogue (English)",
+              "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+              "pdf_page": 11,
+              "printed_page": "08"
+            }
+          ],
           "tables": [
             {
               "id": "inem-elastomer-characteristics",
@@ -1801,7 +1959,12 @@ root.RUBBER_DIAPHRAGM_DATA={
               ],
               "note": [],
               "notes": [],
-              "source": "INEM Diaphragm Catalogue (English), trang PDF 10, trang in 07"
+              "source": {
+                "title": "INEM Diaphragm Catalogue (English)",
+                "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+                "pdf_page": 10,
+                "printed_page": "07"
+              }
             },
             {
               "id": "inem-fabric-characteristics",
@@ -1887,7 +2050,12 @@ root.RUBBER_DIAPHRAGM_DATA={
               ],
               "note": [],
               "notes": [],
-              "source": "INEM Diaphragm Catalogue (English), trang PDF 11, trang in 08"
+              "source": {
+                "title": "INEM Diaphragm Catalogue (English)",
+                "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+                "pdf_page": 11,
+                "printed_page": "08"
+              }
             }
           ]
         }
@@ -2019,7 +2187,14 @@ root.RUBBER_DIAPHRAGM_DATA={
             "Temperature, fluid and pressure are listed as external factors used to suggest a diaphragm."
           ],
           "scope": "manufacturer-wide design and selection capability; not a finished-family operating limit",
-          "source": "INEM Diaphragm Catalogue (English), trang PDF 5, trang in 02",
+          "sources": [
+            {
+              "title": "INEM Diaphragm Catalogue (English)",
+              "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+              "pdf_page": 5,
+              "printed_page": "02"
+            }
+          ],
           "tables": []
         },
         {
@@ -2029,7 +2204,14 @@ root.RUBBER_DIAPHRAGM_DATA={
             "The finished diaphragm receives a final inspection and is described as traceable."
           ],
           "scope": "manufacturer-wide production process",
-          "source": "INEM Diaphragm Catalogue (English), trang PDF 6, trang in 03",
+          "sources": [
+            {
+              "title": "INEM Diaphragm Catalogue (English)",
+              "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+              "pdf_page": 6,
+              "printed_page": "03"
+            }
+          ],
           "tables": []
         },
         {
@@ -2039,7 +2221,20 @@ root.RUBBER_DIAPHRAGM_DATA={
             "Fabric selection checkpoints are operating pressure, frequency (Hz) and temperature."
           ],
           "scope": "material portfolio and selection guidance; values must not be treated as operating limits for every formed diaphragm",
-          "source": "INEM Diaphragm Catalogue (English), trang PDF 10, trang in 07; INEM Diaphragm Catalogue (English), trang PDF 11, trang in 08",
+          "sources": [
+            {
+              "title": "INEM Diaphragm Catalogue (English)",
+              "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+              "pdf_page": 10,
+              "printed_page": "07"
+            },
+            {
+              "title": "INEM Diaphragm Catalogue (English)",
+              "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+              "pdf_page": 11,
+              "printed_page": "08"
+            }
+          ],
           "tables": [
             {
               "id": "inem-elastomer-characteristics",
@@ -2213,7 +2408,12 @@ root.RUBBER_DIAPHRAGM_DATA={
               ],
               "note": [],
               "notes": [],
-              "source": "INEM Diaphragm Catalogue (English), trang PDF 10, trang in 07"
+              "source": {
+                "title": "INEM Diaphragm Catalogue (English)",
+                "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+                "pdf_page": 10,
+                "printed_page": "07"
+              }
             },
             {
               "id": "inem-fabric-characteristics",
@@ -2299,7 +2499,12 @@ root.RUBBER_DIAPHRAGM_DATA={
               ],
               "note": [],
               "notes": [],
-              "source": "INEM Diaphragm Catalogue (English), trang PDF 11, trang in 08"
+              "source": {
+                "title": "INEM Diaphragm Catalogue (English)",
+                "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+                "pdf_page": 11,
+                "printed_page": "08"
+              }
             }
           ]
         }
@@ -2468,7 +2673,12 @@ root.RUBBER_DIAPHRAGM_DATA={
             "current manufacturer commerce variants; not formed-diaphragm dimensions"
           ],
           "notes": [],
-          "source": "Garlock Diaphragm Sheet Material product listing"
+          "source": {
+            "title": "Garlock Diaphragm Sheet Material product listing",
+            "url": "https://www.garlock.com/catalog/products/diaphragms-for-pumps-and-valves/diaphragm-sheet-material",
+            "pdf_page": null,
+            "printed_page": null
+          }
         },
         {
           "id": "garlock-style-7992-specification-properties",
@@ -2589,7 +2799,12 @@ root.RUBBER_DIAPHRAGM_DATA={
             "Consult Garlock Applications Engineering when approaching maximum or minimum ratings.",
             "ASTM D2000 line callout is for rubber compound only, not fabric."
           ],
-          "source": "Garlock 7992 Specification Sheet (January 2016), trang PDF 1"
+          "source": {
+            "title": "Garlock 7992 Specification Sheet (January 2016)",
+            "url": "https://legacy.garlock.com/sites/default/files/documents/en/GarlockDPM7992SpecSheetJan2016%20EN.pdf",
+            "pdf_page": 1,
+            "printed_page": null
+          }
         }
       ],
       "conflicts": [],
@@ -2740,7 +2955,12 @@ root.RUBBER_DIAPHRAGM_DATA={
             "Item 51773-8346 is retained separately from 51119-8846 because Garlock publishes both identifiers.",
             "Lengths remain null where the reviewed official listing did not explicitly expose a continuous-length value."
           ],
-          "source": "Garlock Diaphragm Sheet Material product listing"
+          "source": {
+            "title": "Garlock Diaphragm Sheet Material product listing",
+            "url": "https://www.garlock.com/catalog/products/diaphragms-for-pumps-and-valves/diaphragm-sheet-material",
+            "pdf_page": null,
+            "printed_page": null
+          }
         },
         {
           "id": "garlock-style-8798-specification-properties",
@@ -2841,7 +3061,12 @@ root.RUBBER_DIAPHRAGM_DATA={
             "Consult Garlock Applications Engineering when approaching maximum or minimum ratings.",
             "ASTM D2000 line callout is for rubber compound only, not fabric."
           ],
-          "source": "Garlock 8798 Specification Sheet (January 2016), trang PDF 1"
+          "source": {
+            "title": "Garlock 8798 Specification Sheet (January 2016)",
+            "url": "https://legacy.garlock.com/sites/default/files/documents/en/GarlockDPM8798SpecSheetJan2016%20EN.pdf",
+            "pdf_page": 1,
+            "printed_page": null
+          }
         }
       ],
       "conflicts": [
@@ -2849,11 +3074,21 @@ root.RUBBER_DIAPHRAGM_DATA={
           "subject": "Style 8798 Celsius maximum",
           "a": {
             "claim": "+250°F (+120°C)",
-            "where": "Garlock 8798 Specification Sheet (January 2016), trang PDF 1"
+            "src": {
+              "title": "Garlock 8798 Specification Sheet (January 2016)",
+              "url": "https://legacy.garlock.com/sites/default/files/documents/en/GarlockDPM8798SpecSheetJan2016%20EN.pdf",
+              "pdf_page": 1,
+              "printed_page": null
+            }
           },
           "b": {
             "claim": "32°F - 250°F / 0°C - 121°C",
-            "where": "Garlock Style 8798 product page"
+            "src": {
+              "title": "Garlock Style 8798 product page",
+              "url": "https://www.garlock.com/catalog/products/gaskets/gasket-sheet-material/premium-rubber/51119-8846",
+              "pdf_page": null,
+              "printed_page": null
+            }
           },
           "treatment": "Preserve both published conversions; do not silently normalize the one-degree rounding difference."
         }
@@ -3034,7 +3269,12 @@ root.RUBBER_DIAPHRAGM_DATA={
             "MIT flex endurance is based on 0.020 inch sheet.",
             "Values are typical and do not constitute specification limits."
           ],
-          "source": "Garlock GYLON Style 3522 Specification Sheet (April 2020), trang PDF 1"
+          "source": {
+            "title": "Garlock GYLON Style 3522 Specification Sheet (April 2020)",
+            "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock%20GYLON%C2%AE%20Style%203522%20Spec%20Sheet%20-%20April%202020.pdf",
+            "pdf_page": 1,
+            "printed_page": null
+          }
         }
       ],
       "conflicts": [
@@ -3042,11 +3282,21 @@ root.RUBBER_DIAPHRAGM_DATA={
           "subject": "GYLON Style 3522 temperature and pressure",
           "a": {
             "claim": "General material maximum +500°F (+260°C) and 800 psig (55 bar), based on ANSI RF flanges at preferred torque.",
-            "where": "Garlock GYLON Style 3522 Specification Sheet (April 2020), trang PDF 1"
+            "src": {
+              "title": "Garlock GYLON Style 3522 Specification Sheet (April 2020)",
+              "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock%20GYLON%C2%AE%20Style%203522%20Spec%20Sheet%20-%20April%202020.pdf",
+              "pdf_page": 1,
+              "printed_page": null
+            }
           },
           "b": {
             "claim": "Garlock cannot specify a temperature limit for diaphragm use; geometry, displacement and speed affect performance, and 40°F–200°F service should be de-rated for speed and pressure.",
-            "where": "Garlock GYLON Style 3522 Specification Sheet (April 2020), trang PDF 1"
+            "src": {
+              "title": "Garlock GYLON Style 3522 Specification Sheet (April 2020)",
+              "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock%20GYLON%C2%AE%20Style%203522%20Spec%20Sheet%20-%20April%202020.pdf",
+              "pdf_page": 1,
+              "printed_page": null
+            }
           },
           "treatment": "Retain both statements and label the numeric maxima as sheet/flange material guidance, not a formed-diaphragm rating."
         }
@@ -3217,7 +3467,12 @@ root.RUBBER_DIAPHRAGM_DATA={
             "ONE-UP material/construction range published by Garlock; application suitability still requires evaluation"
           ],
           "notes": [],
-          "source": "Garlock ONE-UP Pump Diaphragm, trang PDF 1"
+          "source": {
+            "title": "Garlock ONE-UP Pump Diaphragm",
+            "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock%20One-Up%20Pump%20Diaphragm.pdf",
+            "pdf_page": 1,
+            "printed_page": null
+          }
         },
         {
           "id": "garlock-one-up-ptfe-test-comparison",
@@ -3280,7 +3535,12 @@ root.RUBBER_DIAPHRAGM_DATA={
             "* Test was stopped over time.",
             "** Actual test results for conventional PTFE film."
           ],
-          "source": "Garlock ONE-UP Pump Diaphragm, trang PDF 2"
+          "source": {
+            "title": "Garlock ONE-UP Pump Diaphragm",
+            "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock%20One-Up%20Pump%20Diaphragm.pdf",
+            "pdf_page": 2,
+            "printed_page": null
+          }
         }
       ],
       "conflicts": [
@@ -3288,11 +3548,21 @@ root.RUBBER_DIAPHRAGM_DATA={
           "subject": "ONE-UP wetted-face PTFE description",
           "a": {
             "claim": "High performance PTFE GORE sheet.",
-            "where": "Garlock ONE-UP Pump Diaphragm, trang PDF 1"
+            "src": {
+              "title": "Garlock ONE-UP Pump Diaphragm",
+              "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock%20One-Up%20Pump%20Diaphragm.pdf",
+              "pdf_page": 1,
+              "printed_page": null
+            }
           },
           "b": {
             "claim": "Proprietary 100% PTFE on wetted side.",
-            "where": "Garlock Diaphragms 21202 EN-EU, trang PDF 5"
+            "src": {
+              "title": "Garlock Diaphragms 21202 EN-EU",
+              "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Catalog_Diaphragms_21202_EN-EU_LR.pdf",
+              "pdf_page": 5,
+              "printed_page": null
+            }
           },
           "treatment": "Treat as document-era terminology, not proof that every current configuration uses a separately branded GORE sheet; preserve source wording."
         },
@@ -3300,11 +3570,21 @@ root.RUBBER_DIAPHRAGM_DATA={
           "subject": "ONE-UP rubber-backing temperature ranges",
           "a": {
             "claim": "Neoprene -10°C to +93°C; EPDM -10°C to +137°C; Viton 0°C to +176°C.",
-            "where": "Garlock ONE-UP Pump Diaphragm, trang PDF 1"
+            "src": {
+              "title": "Garlock ONE-UP Pump Diaphragm",
+              "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock%20One-Up%20Pump%20Diaphragm.pdf",
+              "pdf_page": 1,
+              "printed_page": null
+            }
           },
           "b": {
             "claim": "Neoprene -23°C to +93°C; EPDM and FDA EPDM -29°C to +149°C; Viton -7°C to +176°C.",
-            "where": "Garlock ONE-UP Pump Diaphragm Ordering Catalogue DIA 6-3 (February 2020), trang PDF 3"
+            "src": {
+              "title": "Garlock ONE-UP Pump Diaphragm Ordering Catalogue DIA 6-3 (February 2020)",
+              "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_DIA_6-3_ONE-UP_Diaphragm_02.2020_EN-NA.pdf",
+              "pdf_page": 3,
+              "printed_page": null
+            }
           },
           "treatment": "Retain source-specific ranges and the catalogue warning that actual diaphragm limits depend on geometry, displacement and speed; do not create a single universal range."
         }
@@ -3659,11 +3939,21 @@ root.RUBBER_DIAPHRAGM_DATA={
           "subject": "GYLON ONE-UP minimum temperature",
           "a": {
             "claim": "+4°C (+40°F).",
-            "where": "Garlock Diaphragms 21202 EN-EU, trang PDF 4"
+            "src": {
+              "title": "Garlock Diaphragms 21202 EN-EU",
+              "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Catalog_Diaphragms_21202_EN-EU_LR.pdf",
+              "pdf_page": 4,
+              "printed_page": null
+            }
           },
           "b": {
             "claim": "40°F / -4°C as printed; the conversion signs conflict.",
-            "where": "Garlock GYLON ONE-UP Pump Diaphragm legacy product page"
+            "src": {
+              "title": "Garlock GYLON ONE-UP Pump Diaphragm legacy product page",
+              "url": "https://legacy.garlock.com/en/products/gylon-one-pump-diaphragm",
+              "pdf_page": null,
+              "printed_page": null
+            }
           },
           "treatment": "Preserve the disagreement and do not silently choose a corrected conversion."
         },
@@ -3671,11 +3961,21 @@ root.RUBBER_DIAPHRAGM_DATA={
           "subject": "GY0045 outlet size for Wilden group 4 models",
           "a": {
             "claim": "Wilden M4/A4/P4/T4/W4/PX4/P400/PV400/PV420/PX400/PX430/XPX400 group row prints 1.5 in (38 mm).",
-            "where": "Garlock ONE-UP Pump Diaphragm Ordering Catalogue DIA 6-3 (February 2020), trang PDF 21"
+            "src": {
+              "title": "Garlock ONE-UP Pump Diaphragm Ordering Catalogue DIA 6-3 (February 2020)",
+              "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_DIA_6-3_ONE-UP_Diaphragm_02.2020_EN-NA.pdf",
+              "pdf_page": 21,
+              "printed_page": null
+            }
           },
           "b": {
             "claim": "Current GY0045 page describes the same listed Wilden models as 1-1/4 in equipment.",
-            "where": "Garlock GYLON ONE-UP GY0045 product page"
+            "src": {
+              "title": "Garlock GYLON ONE-UP GY0045 product page",
+              "url": "https://www.garlock.com/product/gy0045",
+              "pdf_page": null,
+              "printed_page": null
+            }
           },
           "treatment": "Retain both published sizes and require application confirmation; do not silently normalize one source to the other."
         }
@@ -10694,28 +10994,28 @@ root.RUBBER_DIAPHRAGM_DATA={
     "Resilience": "Độ đàn hồi nảy",
     "usageMarker": "Mức độ sử dụng",
     "Butyl": "Cao su butyl",
-    "GOOD": "TỐT",
-    "EXCELLENT": "RẤT TỐT",
+    "GOOD": "Tốt",
+    "EXCELLENT": "Rất tốt",
     "generally used": "Dùng phổ biến",
     "Chloropene": "Chloroprene (neoprene)",
-    "FAIR-GOOD": "TRUNG BÌNH – TỐT",
+    "FAIR-GOOD": "Trung bình – tốt",
     "Styrene butadyene": "Styrene butadiene",
     "Ethylene propylene": "Ethylene propylene",
-    "FAIR": "TRUNG BÌNH",
+    "FAIR": "Trung bình",
     "Fluoro Carbon": "Fluorocarbon (cao su flo)",
-    "GOOD-EXCEL.": "TỐT – RẤT TỐT",
+    "GOOD-EXCEL.": "Tốt – rất tốt",
     "specially used": "Dùng cho trường hợp đặc biệt",
     "Fluoro Silicone": "Fluorosilicone",
     "Nitrile": "Nitrile",
     "Hydrogenated Nitrile": "Nitrile hydro hóa",
     "Epichlorohydrine ethylene oxide": "Epichlorohydrin ethylene oxide",
     "Silicone": "Silicone",
-    "POOR-EXCEL.": "KÉM – RẤT TỐT",
+    "POOR-EXCEL.": "Kém – rất tốt",
     "Natural rubber": "Cao su thiên nhiên",
     "Urethane": "Urethane",
     "60-100 / 45-75 (Durometer D)": "60-100 / 45-75 (độ cứng Shore D)",
     "Acrylate rubber": "Cao su acrylate",
-    "POOR": "KÉM",
+    "POOR": "Kém",
     "Ethylene acrylate": "Ethylene acrylate",
     "Fabric Characteristics": "Đặc tính vải gia cường",
     "Fabric": "Vải",
@@ -11023,31 +11323,31 @@ root.RUBBER_DIAPHRAGM_DATA={
     "** PA0131 Outer Diaphragm": "** PA0131 màng ngoài",
     "** PA0132 Outer Diaphragm": "** PA0132 màng ngoài",
     "TBD": "Chưa xác định (TBD)",
-    "GROUP": "NHÓM",
-    "OUTER DIAMETER": "ĐƯỜNG KÍNH NGOÀI",
-    "BOLD CIRCLE DIAMETER": "ĐƯỜNG KÍNH VÒNG LỖ BU LÔNG",
-    "BOLT CIRCLE DIAMETER": "ĐƯỜNG KÍNH VÒNG LỖ BU LÔNG",
-    "# BOLT HOLES (OD)": "SỐ LỖ BU LÔNG (VÀNH NGOÀI)",
-    "# BOLT HOLES": "SỐ LỖ BU LÔNG",
-    "DIAMETER BOLT HOLES": "ĐƯỜNG KÍNH LỖ BU LÔNG",
-    "DIAMETER / BOLT HOLES": "ĐƯỜNG KÍNH LỖ BU LÔNG",
-    "THREAD TYPE": "KIỂU REN",
-    "THREAD LENGTH/DEPTH": "CHIỀU DÀI / SÂU REN",
-    "THREAD LENGTH/ DEPTH": "CHIỀU DÀI / SÂU REN",
-    "FLANGE BOLT HOLES": "LỖ BU LÔNG MẶT BÍCH",
-    "SEALING DESIGN": "KIỂU LÀM KÍN",
-    "DIAMETER OF CENTER HOLE": "ĐƯỜNG KÍNH LỖ TÂM",
-    "CENTER HOLE DIAMETER": "ĐƯỜNG KÍNH LỖ TÂM",
-    "INNER BOLT CIRCLE DIAMETER": "ĐƯỜNG KÍNH VÒNG LỖ BU LÔNG TRONG",
-    "CENTER BOLT HOLES": "LỖ BU LÔNG Ở TÂM",
-    "INSERT INTERNAL DIAMETER": "ĐƯỜNG KÍNH TRONG CỦA ỐNG LÓT REN",
+    "GROUP": "Nhóm",
+    "OUTER DIAMETER": "Đường kính ngoài",
+    "BOLD CIRCLE DIAMETER": "Đường kính vòng lỗ bu lông",
+    "BOLT CIRCLE DIAMETER": "Đường kính vòng lỗ bu lông",
+    "# BOLT HOLES (OD)": "Số lỗ bu lông (vành ngoài)",
+    "# BOLT HOLES": "Số lỗ bu lông",
+    "DIAMETER BOLT HOLES": "Đường kính lỗ bu lông",
+    "DIAMETER / BOLT HOLES": "Đường kính lỗ bu lông",
+    "THREAD TYPE": "Kiểu ren",
+    "THREAD LENGTH/DEPTH": "Chiều dài / sâu ren",
+    "THREAD LENGTH/ DEPTH": "Chiều dài / sâu ren",
+    "FLANGE BOLT HOLES": "Lỗ bu lông mặt bích",
+    "SEALING DESIGN": "Kiểu làm kín",
+    "DIAMETER OF CENTER HOLE": "Đường kính lỗ tâm",
+    "CENTER HOLE DIAMETER": "Đường kính lỗ tâm",
+    "INNER BOLT CIRCLE DIAMETER": "Đường kính vòng lỗ bu lông trong",
+    "CENTER BOLT HOLES": "Lỗ bu lông ở tâm",
+    "INSERT INTERNAL DIAMETER": "Đường kính trong của ống lót ren",
     "INTERNAL THREAD": "REN TRONG",
-    "PART NUMBER": "MÃ HÀNG",
-    "MATERIAL": "VẬT LIỆU",
-    "THICKNESS": "CHIỀU DÀY",
+    "PART NUMBER": "Mã hàng",
+    "MATERIAL": "Vật liệu",
+    "THICKNESS": "Chiều dày",
     "MODEL": "MODEL",
-    "NEOPRENE PART #": "MÃ LÓT NEOPRENE",
-    "OUTLET": "CỬA XẢ",
+    "NEOPRENE PART #": "Mã lót neoprene",
+    "OUTLET": "Cửa xả",
     "Male, M6 x 1mm": "Ren ngoài, M6 x 1mm",
     "Male, M6 x 1 mm": "Ren ngoài, M6 x 1 mm",
     "Male, M6 X 1mm": "Ren ngoài, M6 X 1mm",
@@ -11066,16 +11366,16 @@ root.RUBBER_DIAPHRAGM_DATA={
     "Female, M10 x 1.5": "Ren trong, M10 x 1.5",
     "11.86” x 11.86” x 4” OCTAGON": "Bát giác 11.86” x 11.86” x 4”",
     "14.90” x 14.90” x 4” OCTAGON": "Bát giác 14.90” x 14.90” x 4”",
-    "BEAD": "GỜ LÀM KÍN",
+    "BEAD": "Gờ làm kín",
     "Bead": "Gờ làm kín",
-    "BEADED": "CÓ GỜ LÀM KÍN",
+    "BEADED": "Có gờ làm kín",
     "Flange & Bead": "Mặt bích & gờ làm kín",
     "Flange": "Mặt bích",
-    "FLANGED": "MẶT BÍCH",
-    "FLANGED/BOLT": "MẶT BÍCH / BU LÔNG",
-    "FLANGE/BOLT": "MẶT BÍCH / BU LÔNG",
-    "FLAT FLANGE": "MẶT BÍCH PHẲNG",
-    "RETAINING RING": "VÒNG HÃM",
+    "FLANGED": "Mặt bích",
+    "FLANGED/BOLT": "Mặt bích / bu lông",
+    "FLANGE/BOLT": "Mặt bích / bu lông",
+    "FLAT FLANGE": "Mặt bích phẳng",
+    "RETAINING RING": "Vòng hãm",
     "PTFE bonded to rubber backer, no center hole": "PTFE liên kết lớp cao su lót, không có lỗ tâm",
     "Diaphragm designs vary and may be flat one-piece, molded, or two-piece.": "Kiểu màng khác nhau: phẳng liền khối, đúc định hình hoặc hai mảnh.",
     "Integral piston plate with female threads except PA0110, which uses a male stud.": "Đĩa piston liền khối có ren trong, trừ PA0110 dùng chốt ren ngoài.",
