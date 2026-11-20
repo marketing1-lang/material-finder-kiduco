@@ -662,7 +662,15 @@
     "notes": [
       "2026-11-20: đưa từ database/_incoming/rubber-diaphragm/inem-garlock-research.json (Codex nghiên cứu 2026-11-20); giá trị giữ nguyên chuỗi catalogue, chưa đối chiếu lại toàn bộ."
     ],
-    "updatedAt": "2026-11-20"
+    "updatedAt": "2026-11-20",
+    "images": [
+      {
+        "file": "assets/rubber-diaphragm/inem-rolling-diaphragms.webp",
+        "pageUrl": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+        "title": "Ảnh sản phẩm trong INEM Diaphragm Catalogue (trang PDF 7)",
+        "retrievedAt": "2026-11-20"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -1270,7 +1278,15 @@
     "notes": [
       "2026-11-20: đưa từ database/_incoming/rubber-diaphragm/inem-garlock-research.json (Codex nghiên cứu 2026-11-20); giá trị giữ nguyên chuỗi catalogue, chưa đối chiếu lại toàn bộ."
     ],
-    "updatedAt": "2026-11-20"
+    "updatedAt": "2026-11-20",
+    "images": [
+      {
+        "file": "assets/rubber-diaphragm/inem-threaded-pin-screw-diaphragms.webp",
+        "pageUrl": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+        "title": "Ảnh sản phẩm trong INEM Diaphragm Catalogue (trang PDF 8)",
+        "retrievedAt": "2026-11-20"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -1723,7 +1739,15 @@
     "notes": [
       "2026-11-20: đưa từ database/_incoming/rubber-diaphragm/inem-garlock-research.json (Codex nghiên cứu 2026-11-20); giá trị giữ nguyên chuỗi catalogue, chưa đối chiếu lại toàn bộ."
     ],
-    "updatedAt": "2026-11-20"
+    "updatedAt": "2026-11-20",
+    "images": [
+      {
+        "file": "assets/rubber-diaphragm/inem-dished-diaphragms.webp",
+        "pageUrl": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+        "title": "Ảnh sản phẩm trong INEM Diaphragm Catalogue (trang PDF 9)",
+        "retrievedAt": "2026-11-20"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -2174,7 +2198,15 @@
     "notes": [
       "2026-11-20: đưa từ database/_incoming/rubber-diaphragm/inem-garlock-research.json (Codex nghiên cứu 2026-11-20); giá trị giữ nguyên chuỗi catalogue, chưa đối chiếu lại toàn bộ."
     ],
-    "updatedAt": "2026-11-20"
+    "updatedAt": "2026-11-20",
+    "images": [
+      {
+        "file": "assets/rubber-diaphragm/inem-flat-diaphragms.webp",
+        "pageUrl": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+        "title": "Ảnh sản phẩm trong INEM Diaphragm Catalogue (trang PDF 9)",
+        "retrievedAt": "2026-11-20"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -2627,7 +2659,15 @@
     "notes": [
       "2026-11-20: đưa từ database/_incoming/rubber-diaphragm/inem-garlock-research.json (Codex nghiên cứu 2026-11-20); giá trị giữ nguyên chuỗi catalogue, chưa đối chiếu lại toàn bộ."
     ],
-    "updatedAt": "2026-11-20"
+    "updatedAt": "2026-11-20",
+    "images": [
+      {
+        "file": "assets/rubber-diaphragm/inem-convoluted-diaphragms.webp",
+        "pageUrl": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hf1/hd4/9569553252382/INEM%20Diaphragm%20Catalogue%28English%29.pdf",
+        "title": "Ảnh sản phẩm trong INEM Diaphragm Catalogue (trang PDF 9)",
+        "retrievedAt": "2026-11-20"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -2889,7 +2929,15 @@
     "notes": [
       "2026-11-20: đưa từ database/_incoming/rubber-diaphragm/inem-garlock-research.json (Codex nghiên cứu 2026-11-20); giá trị giữ nguyên chuỗi catalogue, chưa đối chiếu lại toàn bộ."
     ],
-    "updatedAt": "2026-11-20"
+    "updatedAt": "2026-11-20",
+    "images": [
+      {
+        "file": "assets/rubber-diaphragm/garlock-diaphragm-sheet.webp",
+        "pageUrl": "https://www.garlock.com/catalog/products/gaskets/gasket-sheet-material/premium-rubber/51180-8377",
+        "title": "Ảnh sản phẩm trên trang Garlock Style 7992 (ảnh chung của nhóm tấm cao su Garlock)",
+        "retrievedAt": "2026-11-20"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -3178,7 +3226,15 @@
     "notes": [
       "2026-11-20: đưa từ database/_incoming/rubber-diaphragm/inem-garlock-research.json (Codex nghiên cứu 2026-11-20); giá trị giữ nguyên chuỗi catalogue, chưa đối chiếu lại toàn bộ."
     ],
-    "updatedAt": "2026-11-20"
+    "updatedAt": "2026-11-20",
+    "images": [
+      {
+        "file": "assets/rubber-diaphragm/garlock-diaphragm-sheet.webp",
+        "pageUrl": "https://www.garlock.com/catalog/products/gaskets/gasket-sheet-material/premium-rubber/51119-8846",
+        "title": "Ảnh sản phẩm trên trang Garlock Style 8798 (ảnh chung của nhóm tấm cao su Garlock)",
+        "retrievedAt": "2026-11-20"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -3407,7 +3463,15 @@
     "notes": [
       "2026-11-20: đưa từ database/_incoming/rubber-diaphragm/inem-garlock-research.json (Codex nghiên cứu 2026-11-20); giá trị giữ nguyên chuỗi catalogue, chưa đối chiếu lại toàn bộ."
     ],
-    "updatedAt": "2026-11-20"
+    "updatedAt": "2026-11-20",
+    "images": [
+      {
+        "file": "assets/rubber-diaphragm/garlock-gylon-style-3522.webp",
+        "pageUrl": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Catalog_Diaphragms_21202_EN-EU_LR.pdf",
+        "title": "Ảnh sản phẩm trong catalogue Garlock Diaphragms 21202 (trang PDF 3)",
+        "retrievedAt": "2026-11-20"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -11752,7 +11816,15 @@
     "notes": [
       "2026-11-20: đưa từ database/_incoming/rubber-diaphragm/inem-garlock-research.json (Codex nghiên cứu 2026-11-20); giá trị giữ nguyên chuỗi catalogue, chưa đối chiếu lại toàn bộ."
     ],
-    "updatedAt": "2026-11-20"
+    "updatedAt": "2026-11-20",
+    "images": [
+      {
+        "file": "assets/rubber-diaphragm/garlock-one-up.webp",
+        "pageUrl": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock%20One-Up%20Pump%20Diaphragm.pdf",
+        "title": "Ảnh sản phẩm trong brochure Garlock ONE-UP (trang PDF 1)",
+        "retrievedAt": "2026-11-20"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -11980,6 +12052,14 @@
     "notes": [
       "2026-11-20: đưa từ database/_incoming/rubber-diaphragm/inem-garlock-research.json (Codex nghiên cứu 2026-11-20); giá trị giữ nguyên chuỗi catalogue, chưa đối chiếu lại toàn bộ."
     ],
-    "updatedAt": "2026-11-20"
+    "updatedAt": "2026-11-20",
+    "images": [
+      {
+        "file": "assets/rubber-diaphragm/garlock-gylon-one-up.webp",
+        "pageUrl": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Catalog_Diaphragms_21202_EN-EU_LR.pdf",
+        "title": "Ảnh sản phẩm trong catalogue Garlock Diaphragms 21202 (trang PDF 4)",
+        "retrievedAt": "2026-11-20"
+      }
+    ]
   }
 ]

@@ -1663,6 +1663,17 @@ dialog::backdrop {
   white-space: nowrap;
   font-weight: 600;
 }
+/* Màng bơm: bảng tra mã theo bơm (cột model bơm dài được xuống dòng, cột mã giữ một dòng; cột lớp lót đang lọc được tô) */
+#diaphragmResults, #diaphragmResults .materials-scroll-pane, .diaphragm-pump-lookup { min-width: 0; max-width: 100%; }
+.diaphragm-pump-lookup .wide-table-wrap { max-width: 100%; overflow-x: auto; }
+.diaphragm-pump-lookup { overflow: hidden; margin: 0 0 16px; padding: 12px 14px; border: 1px solid var(--line, #d9dee5); border-radius: 10px; background: var(--surface, #fff); }
+.diaphragm-pump-lookup h3 { margin: 0 0 6px; font-size: 1rem; }
+.diaphragm-pump-lookup h4, .profile-section-card .ps-body h4 { margin: 12px 0 6px; font-size: .92rem; }
+.diaphragm-pump-table { width: 100%; border-collapse: collapse; font-size: .84rem; }
+.diaphragm-pump-table th, .diaphragm-pump-table td { padding: 5px 8px; border-bottom: 1px solid var(--line, #e3e7ec); text-align: left; vertical-align: top; white-space: nowrap; }
+.diaphragm-pump-table td:nth-child(3), .profile-section-card .ps-body .diaphragm-pump-table td:nth-child(3) { white-space: normal; min-width: 180px; }
+.diaphragm-pump-table .is-highlight { background: rgba(255, 196, 0, .16); }
+.profile-section-card .ps-body .diaphragm-catalogue-table td { white-space: normal; min-width: 48px; }
 /* Bảng dự án tham chiếu: cột chữ dài (ứng dụng) được xuống dòng, cột số giữ trên một dòng */
 .profile-section-card .ps-body .reference-table td {
   white-space: normal;
