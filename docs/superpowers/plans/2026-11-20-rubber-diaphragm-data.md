@@ -205,6 +205,6 @@ git add -- database/_incoming/rubber-diaphragm/inem-garlock-research.json docs/c
 git commit -m "[codex] Bàn giao nghiên cứu màng bơm INEM Garlock"
 ```
 
-- [ ] **Step 6: Apply verification-before-completion**
+- [x] **Step 6: Apply verification-before-completion**
 
 Run fresh validator, database foundation and full test commands after the final commit. Confirm the only remaining dirty files are pre-existing work owned by another task before reporting completion.
