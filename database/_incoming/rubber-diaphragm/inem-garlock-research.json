@@ -218,9 +218,252 @@
       "reason": "Trang chưa xác định nhà sản xuất và không công bố model chuẩn."
     }
   },
-  "manufacturerCapabilities": [],
-  "sharedCatalogueTables": [],
-  "productFamilies": [],
+  "manufacturerCapabilities": [
+    {
+      "id": "inem-custom-diaphragm-capability",
+      "manufacturer": "INEM",
+      "facts": [
+        "Diaphragm is described as a thin-film core part used in valves, pumps, flow meters and other devices.",
+        "INEM states that diaphragm thickness and reinforced-fibre position are adjusted to the purpose of use.",
+        "INEM states that it supplies standard and non-standard diaphragms through customer-specific design.",
+        "Temperature, fluid and pressure are listed as external factors used to suggest a diaphragm."
+      ],
+      "dataScope": "manufacturer-wide design and selection capability; not a finished-family operating limit",
+      "sources": [
+        {
+          "sourceId": "inem-diaphragm-catalogue-en",
+          "pdfPage": 5,
+          "printedPage": "02",
+          "section": "Product Overview"
+        }
+      ]
+    },
+    {
+      "id": "inem-production-traceability",
+      "manufacturer": "INEM",
+      "facts": [
+        "Rubber sheet and reinforced fabric are prepared before moulding and vulcanisation.",
+        "Vulcanisation time, temperature and pressure are monitored and recorded for future reference.",
+        "The finished diaphragm receives a final inspection and is described as traceable."
+      ],
+      "dataScope": "manufacturer-wide production process",
+      "sources": [
+        {
+          "sourceId": "inem-diaphragm-catalogue-en",
+          "pdfPage": 6,
+          "printedPage": "03",
+          "section": "Production Process"
+        }
+      ]
+    },
+    {
+      "id": "inem-material-selection-capability",
+      "manufacturer": "INEM",
+      "facts": [
+        "The brochure states an overall synthetic-rubber material temperature span from -60°C to +280°C.",
+        "It states resistance to nearly all liquids and gases in use and references DVGW, KTW/WRC and BGA/FDA requirements.",
+        "Fabric selection checkpoints are operating pressure, frequency (Hz) and temperature."
+      ],
+      "dataScope": "material portfolio and selection guidance; values must not be treated as operating limits for every formed diaphragm",
+      "tableRefs": [
+        "inem-elastomer-characteristics",
+        "inem-fabric-characteristics"
+      ],
+      "sources": [
+        {
+          "sourceId": "inem-diaphragm-catalogue-en",
+          "pdfPage": 10,
+          "printedPage": "07",
+          "section": "Characteristics of the Elastomers"
+        },
+        {
+          "sourceId": "inem-diaphragm-catalogue-en",
+          "pdfPage": 11,
+          "printedPage": "08",
+          "section": "Fabric Material"
+        }
+      ]
+    }
+  ],
+  "sharedCatalogueTables": [
+    {
+      "id": "inem-rolling-diaphragm-model-table",
+      "title": "Rolling Diaphragms — model dimensions",
+      "columns": ["Model", "a", "b", "c", "d", "e", "f", "g", "h", "i", "Thickness(mm)"],
+      "rows": [
+        ["250", "12×Φ8", "250Φ", "188Φ", "R7", "R9", "44", "16Φ", "50Φ", "178Φ", "2"],
+        ["290", "16×Φ8", "292Φ", "224.5Φ", "R8.5", "R10", "48.5", "16Φ", "60Φ", "215Φ", "2"],
+        ["370", "20×Φ8", "370Φ", "290Φ", "R8.3", "R12", "68.5", "16Φ", "60Φ", "276Φ", "3.7"],
+        ["480", "20×Φ12", "480Φ", "375Φ", "R10", "R15", "97", "28Φ", "100Φ", "360Φ", "4"],
+        ["550", "24×Φ12", "550Φ", "441Φ", "R10", "R19", "120", "28Φ", "100Φ", "322Φ", "4"]
+      ],
+      "unitsNote": "Literal strings retained; drawing/table does not print a common unit for a–i, while thickness is explicitly mm.",
+      "source": {"sourceId": "inem-diaphragm-catalogue-en", "pdfPage": 7, "printedPage": "04"}
+    },
+    {
+      "id": "inem-rolling-diaphragm-d-model-table",
+      "title": "Rolling Diaphragms — D-model dimensions",
+      "columns": ["Model", "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "Thickness(mm)"],
+      "rows": [
+        ["1D", "12×Φ9", "215±0.2", "235", "173.4", "149.7", "48", "10.5", "R9.5", "R8", "R6", "2±0.2", "28.5", "32.5", "22.5", "2"],
+        ["2D", "12×Φ8.5", "248±0.2", "270", "198.2", "170", "48", "10.5", "R12", "R8", "R14", "2±0.2", "32.5", "38.5", "28.5", "2"],
+        ["3D", "16×Φ8.5", "305±0.3", "324", "251", "218", "86", "15.2", "R10", "R12", "R10", "3±0.2", "40", "49", "34", "3.7"],
+        ["4D", "16×Φ11", "405±0.5", "430", "334", "290", "84", "19", "R10", "R15", "R11", "4", "52", "63", "44", "4"]
+      ],
+      "unitsNote": "Literal strings retained; drawing/table does not print a common unit for a–n, while thickness is explicitly mm.",
+      "source": {"sourceId": "inem-diaphragm-catalogue-en", "pdfPage": 7, "printedPage": "04"}
+    },
+    {
+      "id": "inem-threaded-pin-square-table",
+      "title": "Threaded pin(screw) Diaphragms — square flange",
+      "columns": ["Valve Size(mm)", "A", "B", "C", "D", "T1", "T2", "H1", "H2", "h"],
+      "rows": [
+        ["DN 20(3/4”)", "62", "58", "45", "40", "4.6", "0.9", "10.6", "3.3", "9"],
+        ["DN 25(1”)", "70", "67", "54", "46", "4.8", "1", "11.3", "5.4", "9.5"],
+        ["DN 40(1.5”)", "102", "91", "71", "65", "6", "1.2", "15.7", "7.9", "11"],
+        ["DN 50(2”)", "125", "105", "86", "78", "6.4", "1.2", "19.6", "7.5", "12.5"],
+        ["DN 65(2.5”)", "164", "131", "102", "95", "7.5", "1.2", "21.2", "9", "14.3"],
+        ["DN 80(3”)", "187", "155", "127", "115", "7.4", "1.2", "27.1", "9.4", "20"]
+      ],
+      "unitsNote": "Valve-size header explicitly uses mm and inch nominal sizes; dimensional columns are reproduced literally without adding an inferred unit.",
+      "source": {"sourceId": "inem-diaphragm-catalogue-en", "pdfPage": 8, "printedPage": "05"}
+    },
+    {
+      "id": "inem-threaded-pin-round-table",
+      "title": "Threaded pin(screw) Diaphragms — round flange",
+      "columns": ["Valve Size(mm)", "a", "b", "c", "d", "e", "f", "g", "h"],
+      "rows": [
+        ["DN 20(3/4”)", "62", "58", "45", "40", "4.6", "0.9", "10.6", "3.3"],
+        ["DN 25(1”)", "70", "67", "54", "46", "4.8", "1", "11.3", "5.4"]
+      ],
+      "unitsNote": "Valve-size header explicitly uses mm and inch nominal sizes; dimensional columns are reproduced literally without adding an inferred unit.",
+      "source": {"sourceId": "inem-diaphragm-catalogue-en", "pdfPage": 8, "printedPage": "05"}
+    },
+    {
+      "id": "inem-elastomer-characteristics",
+      "title": "Characteristics of the Elastomers",
+      "columns": ["Material", "Code", "Compression Set Resistance", "Hardness (Shore A)", "Tensile strength(psi)", "Elongation", "Max Temperature", "Resilience", "usageMarker"],
+      "rows": [
+        ["Butyl", "IIR", "GOOD", "30-100", "2000+", "300-800", "120℃", "EXCELLENT", "generally used"],
+        ["Chloropene", "CR", "FAIR-GOOD", "40-95", "2000-3000", "650-850", "121℃", "EXCELLENT", "generally used"],
+        ["Styrene butadyene", "SBR", "GOOD", "40-100", "2000+", "400-500", "100℃", "GOOD", "generally used"],
+        ["Ethylene propylene", "EPDM", "FAIR", "30-90", "1500-3000", "200-800", "200℃", "GOOD", "generally used"],
+        ["Fluoro Carbon", "FKM", "GOOD-EXCEL.", "50-95", "1500-3000", "100-450", "280℃", "FAIR", "specially used"],
+        ["Fluoro Silicone", "FVMQ", "FAIR-GOOD", "35-80", "350-850", "100-500", "235℃", "GOOD", "specially used"],
+        ["Nitrile", "NBR", "GOOD", "20-90", "1000-3500", "400-600", "160℃", "GOOD", "generally used"],
+        ["Hydrogenated Nitrile", "HNBR", "EXCELLENT", "30-95", "1500-3500", "90-550", "180℃", "GOOD", "specially used"],
+        ["Epichlorohydrine ethylene oxide", "ECO", "FAIR-GOOD", "30-95", "1500-2000", "300-400", "140℃", "GOOD", "generally used"],
+        ["Silicone", "VMQ", "GOOD-EXCEL.", "25-90", "600-1500", "90-900", "240℃", "POOR-EXCEL.", "specially used"],
+        ["Natural rubber", "NR", "GOOD", "30-100", "4000+", "300-500", "110℃", "EXCELLENT", "generally used"],
+        ["Urethane", "AU/EU", "FAIR", "60-100 / 45-75 (Durometer D)", "3000-9000", "270-800", "82℃", "GOOD", "generally used"],
+        ["Acrylate rubber", "ACM", "POOR", "40-90", "500-2500", "100-450", "177℃", "FAIR", "generally used"],
+        ["Ethylene acrylate", "AEM", "GOOD", "35-95", "500-3000", "200-850", "150℃", "GOOD", "generally used"]
+      ],
+      "dataScope": "manufacturer material-characteristics comparison, not finished diaphragm operating limits",
+      "source": {"sourceId": "inem-diaphragm-catalogue-en", "pdfPage": 10, "printedPage": "07"}
+    },
+    {
+      "id": "inem-fabric-characteristics",
+      "title": "Fabric Characteristics",
+      "columns": ["Fabric", "Tensile Strength", "Maximum Temperature", "Fabric Gauge (mm)", "General Physical Properties"],
+      "rows": [
+        ["Cotton", "Fair", "170℃", "0.3~1.1", "Weak acids resistance, excellent organic solvents resistance"],
+        ["Polyester", "Fair", "170℃", "0.3~1.0", "Light weight, general purpose, high stability"],
+        ["Polyamide(Nylon)", "Excellent", "200℃", "0.2~0.7", "High strength, high temperature, good abrasion resistance"],
+        ["Polyaramid(NOMEX)", "Excellent", "260℃", "0.3~0.8", "High temperature, mildew resistance"],
+        ["Polyaramid(KEVLAR)", "Excellent", "400℃", "0.3~1.1", "Extreme temperature, extreme strength"],
+        ["Nitrile coated polyester", "Fair", "120℃", "0.3~1.0", "Good formability"],
+        ["Nitrile coated Nylon", "Good", "120℃", "0.2~0.7", "High strength, good formability"],
+        ["FKM coated polyester", "Fair", "150℃", "0.3~1.0", "Good chemical resistance"],
+        ["EPDM coated Polyester", "Fair", "150℃", "0.3~1.0", "General purpose, high stability"],
+        ["EPDM coated Nylon", "Good", "120℃", "0.2~0.7", "Special purpose, high strength, high stability"]
+      ],
+      "dataScope": "fabric-material comparison, not finished diaphragm operating limits",
+      "source": {"sourceId": "inem-diaphragm-catalogue-en", "pdfPage": 11, "printedPage": "08"}
+    }
+  ],
+  "productFamilies": [
+    {
+      "id": "inem-rolling-diaphragms",
+      "manufacturer": "INEM",
+      "model": "Rolling Diaphragms",
+      "productLevel": "manufacturer-named family",
+      "status": "needs-review",
+      "specifications": {
+        "publishedCharacteristics": ["pressure loadable only on molding", "Few changes in effective area", "very large stroke", "possible low hysteresis", "for devices of reduced size", "design part for sealing function", "long working lifetime", "no stick-slip effect"],
+        "catalogueTableRefs": ["inem-rolling-diaphragm-model-table", "inem-rolling-diaphragm-d-model-table"]
+      },
+      "catalogue_size_table": {"status": "published", "tableRefs": ["inem-rolling-diaphragm-model-table", "inem-rolling-diaphragm-d-model-table"]},
+      "applications": [],
+      "sources": [{"sourceId": "inem-diaphragm-catalogue-en", "pdfPage": 7, "printedPage": "04"}],
+      "imageStatus": "candidate-available",
+      "imageCandidates": [{"sourceId": "inem-diaphragm-catalogue-en", "pdfPage": 7, "region": "top product photographs and two dimensioned drawings", "containsProduct": true}],
+      "omissions": ["Catalogue does not publish rubber compound, fabric construction, pressure rating, frequency, fluid compatibility or cycle life for this family.", "Dimensional columns a–n are not assigned a common printed unit; no unit was inferred."]
+    },
+    {
+      "id": "inem-threaded-pin-screw-diaphragms",
+      "manufacturer": "INEM",
+      "model": "Threaded pin(screw) Diaphragms",
+      "productLevel": "manufacturer-named family",
+      "status": "needs-review",
+      "specifications": {
+        "mounting": "Uniformly fixed in the compressor by means of a threaded pin.",
+        "publishedCharacteristic": "Force transfer is distributed onto the large area of the screw-thread flanks compared with a bayonet fitting.",
+        "catalogueTableRefs": ["inem-threaded-pin-square-table", "inem-threaded-pin-round-table"]
+      },
+      "catalogue_size_table": {"status": "published", "tableRefs": ["inem-threaded-pin-square-table", "inem-threaded-pin-round-table"]},
+      "applications": ["compressor"],
+      "sources": [{"sourceId": "inem-diaphragm-catalogue-en", "pdfPage": 8, "printedPage": "05"}],
+      "imageStatus": "candidate-available",
+      "imageCandidates": [{"sourceId": "inem-diaphragm-catalogue-en", "pdfPage": 8, "region": "top product photographs and two dimensioned drawings", "containsProduct": true}],
+      "omissions": ["Catalogue does not publish rubber compound, fabric construction, pressure rating, frequency, fluid compatibility or cycle life for this family.", "The table does not print a common unit for dimensional columns; no unit was inferred."]
+    },
+    {
+      "id": "inem-dished-diaphragms",
+      "manufacturer": "INEM",
+      "model": "Dished Diaphragms",
+      "productLevel": "manufacturer-named family",
+      "status": "needs-review",
+      "specifications": {"publishedCharacteristics": ["pressure loadable on both sides", "same effective area on both sides", "average stroke", "low hysteresis", "no stick-slip effect", "design part for sealing function", "long working lifetime"]},
+      "catalogue_size_table": null,
+      "catalogueSizeTableReason": "The named family page contains a photograph and characteristics only; no dimensional table is published.",
+      "applications": [],
+      "sources": [{"sourceId": "inem-diaphragm-catalogue-en", "pdfPage": 9, "printedPage": "06"}],
+      "imageStatus": "candidate-available",
+      "imageCandidates": [{"sourceId": "inem-diaphragm-catalogue-en", "pdfPage": 9, "region": "upper-left Dished Diaphragms photograph", "containsProduct": true}],
+      "omissions": ["No dimensions, material, reinforcement, mounting detail, pressure, frequency, temperature, fluid or cycle-life values are published for this family."]
+    },
+    {
+      "id": "inem-flat-diaphragms",
+      "manufacturer": "INEM",
+      "model": "Flat Diaphragms",
+      "productLevel": "manufacturer-named family",
+      "status": "needs-review",
+      "specifications": {"publishedCharacteristics": ["pressure loadable on both sides", "same effective area on both sides", "limited stroke as defined", "no stick-slip effect", "low hysteresis"]},
+      "catalogue_size_table": null,
+      "catalogueSizeTableReason": "The named family page contains a photograph and characteristics only; no dimensional table is published.",
+      "applications": [],
+      "sources": [{"sourceId": "inem-diaphragm-catalogue-en", "pdfPage": 9, "printedPage": "06"}],
+      "imageStatus": "candidate-available",
+      "imageCandidates": [{"sourceId": "inem-diaphragm-catalogue-en", "pdfPage": 9, "region": "upper-centre Flat Diaphragms photograph", "containsProduct": true}],
+      "omissions": ["No dimensions, material, reinforcement, mounting detail, pressure, frequency, temperature, fluid or cycle-life values are published for this family."]
+    },
+    {
+      "id": "inem-convoluted-diaphragms",
+      "manufacturer": "INEM",
+      "model": "Convoluted Diaphragms",
+      "productLevel": "manufacturer-named family",
+      "status": "needs-review",
+      "specifications": {"publishedCharacteristics": ["pressure loadable in loop direction", "small effective surface change", "average stroke", "low hysteresis", "no stick-slip effect", "design part for sealing function", "very long working lifetime"]},
+      "catalogue_size_table": null,
+      "catalogueSizeTableReason": "The named family page contains a photograph and characteristics only; no dimensional table is published.",
+      "applications": [],
+      "sources": [{"sourceId": "inem-diaphragm-catalogue-en", "pdfPage": 9, "printedPage": "06"}],
+      "imageStatus": "candidate-available",
+      "imageCandidates": [{"sourceId": "inem-diaphragm-catalogue-en", "pdfPage": 9, "region": "upper-right Convoluted Diaphragms photograph", "containsProduct": true}],
+      "omissions": ["No dimensions, material, reinforcement, mounting detail, pressure, frequency, temperature, fluid or cycle-life values are published for this family."]
+    }
+  ],
   "compatibilityEvidence": [],
   "sourceConflicts": [],
   "excluded": [
