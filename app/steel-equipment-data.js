@@ -44,7 +44,7 @@ root.STEEL_EQUIPMENT_DATA={
       "size_table_note": "",
       "workshop_capabilities": null,
       "conflicts": [
-        "Nguồn hãng ghi khác nhau cho dải đo › khuôn slab ≥ 100 × 600 mm hoặc bloom ≥ 260 × 350 mm › dải đo điển hình: 20–160 mm (equipment.pdf, tr. 2, 11/2023) và 20–180 mm (mold_level.pdf, tr. 11, 11/2023); cần VUHŽ xác nhận trước khi chọn."
+        "Nguồn hãng ghi khác nhau cho dải đo › khuôn slab ≥ 100 × 600 mm hoặc bloom ≥ 260 × 350 mm › dải đo điển hình: 20–160 mm⟦cite|https://vuhz.cz/images/prospekty/equipment.pdf|2⟧ và 20–180 mm⟦cite|https://vuhz.cz/images/prospekty/mold_level.pdf|11⟧; cần VUHŽ xác nhận trước khi chọn."
       ],
       "notes": [
         "Chỉ nhập các thông số ánh xạ rõ trong brochure; không tái dựng các dòng bảng có thứ tự trích xuất mơ hồ."

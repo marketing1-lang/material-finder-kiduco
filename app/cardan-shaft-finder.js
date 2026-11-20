@@ -5,6 +5,9 @@
  * Mô-men mỗi hãng công bố theo định nghĩa khác nhau; luôn hiện kèm loại mô-men, không quy đổi. Giá trị chưa công bố không vượt qua bộ lọc.
  */
 const esc=value=>String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+const citeSup=(src,page)=>src&&src.url?`<sup class="cite" data-cite-url="${esc(src.url)}" data-cite-title="${esc(src.title||'')}"${page?` data-cite-page="${esc(page)}"`:''}></sup>`:'';
+// Tài liệu gốc của bảng theo cỡ: nguồn PDF cùng trang, nếu không có thì PDF đầu tiên.
+const tableSource=p=>{const pdfs=(p.sources||[]).filter(s=>/\.pdf/i.test(s.url||''));return pdfs.find(s=>p.size_table&&String(s.page)===String(p.size_table.page))||pdfs[0]||null;};
 const norm=value=>String(value??'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim();
 const contains=(value,query)=>!query||norm(value).includes(norm(query));
 const numberFrom=value=>value===''||value==null?null:Number(String(value).replace(',','.'));
@@ -151,7 +154,7 @@ function create({data,filters,results,announce}){
     const body=rows.length<=16
       ?`<table class="cable-config-table cardan-size-table transposed"><thead><tr><th>Thông số / Cỡ</th>${rows.map(r=>`<th>${esc(r.size)}</th>`).join('')}</tr></thead><tbody>${cols.map(c=>`<tr><th>${esc(c)}</th>${rows.map(r=>`<td>${esc(r.values[c]??'—')}</td>`).join('')}</tr>`).join('')}</tbody></table>`
       :`<table class="cable-config-table cardan-size-table"><thead><tr><th>Cỡ</th>${cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr><td><strong>${esc(r.size)}</strong></td>${cols.map(c=>`<td>${esc(r.values[c]??'—')}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
-    return `<div class="wide-table-wrap">${body}</div><p class="detail-note">Giữ nguyên ký hiệu và đơn vị của catalogue ${p.brand==='MAINA'?'MAINA 250G':'UJ Tech 2015'} (trang PDF ${esc(p.size_table.page)})${p.brand==='MAINA'?'':'; "Customize" = theo thiết kế riêng'}.</p>`;
+    return `<div class="wide-table-wrap">${body}</div><p class="detail-note">Ký hiệu và đơn vị theo catalogue ${p.brand==='MAINA'?'MAINA 250G':'UJ Tech 2015'}${citeSup(tableSource(p),p.size_table.page)}${p.brand==='MAINA'?'':'; "Customize" = theo thiết kế riêng'}.</p>`;
   }
   const sizeLines=p=>p.size_table?p.size_table.rows.map(r=>`${r.size}: ${p.size_table.columns.slice(0,4).map(c=>`${c} ${r.values[c]??'—'}`).join('; ')}`):[];
   function renderDetail(p){

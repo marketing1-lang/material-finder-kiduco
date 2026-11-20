@@ -43,16 +43,21 @@ const TRAIL_LABELS = {
 const trailLabel = (key) => TRAIL_LABELS[key] || String(key).replace(/_/g, ' ');
 
 // Trường "<tên>_by_source" (cùng một thông số, mỗi nguồn hãng ghi khác nhau) → câu mô tả mâu thuẫn để hiện riêng.
-function sourceConflicts(value, trail = []) {
+// Dấu dẫn nguồn ⟦cite|url|trang⟧: app đổi thành số [n] khớp mục Nguồn dữ liệu (tên file trong dữ liệu → URL nguồn của bản ghi).
+const citeMark = (s, recordSources) => {
+  const src = (recordSources || []).find((r) => r.url && s.source && r.url.split('#')[0].endsWith('/' + s.source));
+  return src ? `⟦cite|${src.url}|${s.page ?? ''}⟧` : ` (${[s.source, s.page ? `tr. ${s.page}` : '', s.revision].filter(Boolean).join(', ')})`;
+};
+function sourceConflicts(value, trail = [], recordSources = []) {
   if (!value || typeof value !== 'object') return [];
-  if (Array.isArray(value)) return value.flatMap((item, i) => sourceConflicts(item, trail));
+  if (Array.isArray(value)) return value.flatMap((item) => sourceConflicts(item, trail, recordSources));
   return Object.entries(value).flatMap(([key, v]) => {
     if (/_by_source$/.test(key) && Array.isArray(v) && v.length > 1) {
-      const parts = v.map((s) => `${Number.isFinite(s.min) ? `${s.min}–${s.max}` : JSON.stringify(s.value ?? s)}${/_mm$/.test(key.replace(/_by_source$/, '')) ? ' mm' : ''} (${[s.source, s.page ? `tr. ${s.page}` : '', s.revision].filter(Boolean).join(', ')})`);
+      const parts = v.map((s) => `${Number.isFinite(s.min) ? `${s.min}–${s.max}` : JSON.stringify(s.value ?? s)}${/_mm$/.test(key.replace(/_by_source$/, '')) ? ' mm' : ''}${citeMark(s, recordSources)}`);
       const what = [...trail, key.replace(/_by_source$/, '')].map(trailLabel).join(' › ');
       return [`Nguồn hãng ghi khác nhau cho ${what}: ${parts.join(' và ')}; cần VUHŽ xác nhận trước khi chọn.`];
     }
-    return sourceConflicts(v, [...trail, key]);
+    return sourceConflicts(v, [...trail, key], recordSources);
   });
 }
 
@@ -83,7 +88,7 @@ function buildSteelEquipmentData({ write = true } = {}) {
       size_table: table ? { page: table.page ?? null, source_format: table.source_format || '', columns: table.columns, rows: table.rows } : null,
       size_table_note: spec.catalogue_size_table_note || '',
       workshop_capabilities: spec.centrifugal_casting_capabilities || null,
-      conflicts: [...sourceConflicts(spec), ...notes.filter((note) => CONFLICT.test(note))],
+      conflicts: [...sourceConflicts(spec, [], record.sources), ...notes.filter((note) => CONFLICT.test(note))],
       notes: notes.filter((note) => !CONFLICT.test(note)),
       applications: Array.isArray(record.applications) ? record.applications : [],
       spec: Object.fromEntries(Object.entries(spec).filter(([key]) => !LIFTED.has(key))),

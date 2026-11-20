@@ -1313,20 +1313,10 @@
     }
     if (CATALOGUE_BRANDS.indexOf(p.brand) >= 0) {
       if (p.source_pages_pdf?.length) {
-        srcHtml += `<p><strong>Trang nguồn:</strong> PDF ${p.source_pages_pdf.join(', ')}.` +
+        srcHtml += `<p><strong>Trang tham chiếu trong catalogue:</strong> PDF ${p.source_pages_pdf.join(', ')}.` +
           (p.brand === 'JEIL' ? ' PDF trang 7 là trang in 08; từ PDF trang 8 trở đi số in = số PDF + 2 do thiếu trang in 09.' : '') + '</p>';
       }
-      if (p.source_page_images?.length) {
-        srcHtml += `<p><strong>Ảnh trang để đối chiếu:</strong></p><ul style="padding-left:16px;margin:4px 0">${p.source_page_images.map(f => `<li>${e(f)}</li>`).join('')}</ul>`;
-      }
-      /* image_meta: một đối tượng (JEIL) hoặc danh sách ảnh (TOMBO/Valqua/TaeHwa). */
-      const imgs = Array.isArray(p.image_meta) ? p.image_meta : p.image_meta ? [p.image_meta] : [];
-      if (imgs.length) {
-        srcHtml += `<p><strong>Ảnh sản phẩm:</strong></p><ul style="padding-left:16px;margin:4px 0">${imgs.map(im =>
-          `<li>${e(im.file)} — ${e(im.scope_label || SCOPE_VI[im.scope] || im.scope || 'phạm vi chưa nêu')}${im.note ? ' · ' + e(im.note) : ''}${im.source ? ' · ' + e(im.source) : ''}</li>`).join('')}</ul>`;
-      } else {
-        srcHtml += '<p><strong>Ảnh sản phẩm:</strong> chưa xác định được ảnh đúng mã này trong tài liệu nguồn; không dùng ảnh của mã khác thay thế.</p>';
-      }
+      /* Danh sách file ảnh trang / ảnh sản phẩm trong database là thông tin nội bộ (đường dẫn file), không hiện cho người đọc. */
       if (p.notes?.length) {
         srcHtml += `<p><strong>Ghi chú nguồn:</strong></p><ul style="padding-left:16px;margin:4px 0">${p.notes.map(n => `<li>${e(n)}</li>`).join('')}</ul>`;
       }

@@ -6,6 +6,12 @@
  * Mâu thuẫn nguồn hiện thành khối riêng; năng lực đúc ly tâm chung của xưởng VUHŽ hiện riêng, không coi là giới hạn của trục cán.
  */
 const esc=value=>String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+const citeSup=(src,page)=>src&&src.url?`<sup class="cite" data-cite-url="${esc(src.url)}" data-cite-title="${esc(src.title||'')}"${page?` data-cite-page="${esc(page)}"`:''}></sup>`:'';
+// Tài liệu gốc của bảng theo cỡ: nguồn PDF cùng trang, nếu không có thì PDF đầu tiên.
+const tableSource=p=>{const pdfs=(p.sources||[]).filter(s=>/\.pdf/i.test(s.url||''));return pdfs.find(s=>p.size_table&&String(s.page)===String(p.size_table.page))||pdfs[0]||null;};
+// Câu có dấu ⟦cite|url|trang⟧ → HTML có chỗ dẫn nguồn [n]; bản chữ thuần (so sánh) bỏ dấu.
+const citeText=t=>String(t).split(/(⟦cite\|[^⟧]*⟧)/).map(part=>{const m=part.match(/^⟦cite\|([^|]*)\|([^⟧]*)⟧$/);return m?citeSup({url:m[1]},m[2]):esc(part);}).join('');
+const plainCite=t=>String(t).replace(/⟦cite\|[^⟧]*⟧/g,'');
 const norm=value=>String(value??'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim();
 const contains=(value,query)=>!query||norm(value).includes(norm(query));
 const finite=value=>Number.isFinite(value);
@@ -169,7 +175,7 @@ function create({data,filters,results,announce}){
   function sizeTable(p){
     if(!p.size_table)return '';
     const cols=p.size_table.columns,rows=p.size_table.rows;
-    return `<div class="wide-table-wrap"><table class="cable-config-table cardan-size-table transposed"><thead><tr><th>Thông số / Model</th>${rows.map(r=>`<th>${esc(r.size)}</th>`).join('')}</tr></thead><tbody>${cols.map(c=>`<tr><th>${esc(c)}</th>${rows.map(r=>`<td>${esc(r.values[c]??'—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="detail-note">Giữ nguyên chữ và đơn vị của catalogue VUHŽ${p.size_table.page?` (trang PDF ${esc(p.size_table.page)})`:''}${p.size_table.source_format?`, ${esc(p.size_table.source_format==='scanned image table'?'bảng đọc từ ảnh scan':p.size_table.source_format)}`:''}.</p>`;
+    return `<div class="wide-table-wrap"><table class="cable-config-table cardan-size-table transposed"><thead><tr><th>Thông số / Model</th>${rows.map(r=>`<th>${esc(r.size)}</th>`).join('')}</tr></thead><tbody>${cols.map(c=>`<tr><th>${esc(c)}</th>${rows.map(r=>`<td>${esc(r.values[c]??'—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="detail-note">Ký hiệu và đơn vị theo catalogue VUHŽ${citeSup(tableSource(p),p.size_table.page)}${p.size_table.source_format?`; ${esc(/scan/i.test(p.size_table.source_format)?'bảng đọc từ ảnh scan':p.size_table.source_format)}`:''}.</p>`;
   }
   function renderDetail(p){
     const sources=p.sources.filter(s=>/^https?:\/\//.test(s.url||''));
@@ -192,7 +198,7 @@ function create({data,filters,results,announce}){
           <small>Tài liệu mở từ website. Cần kết nối mạng.</small>
         </aside>
         <section class="detail-main-content">
-          ${p.conflicts.length?`<div class="gland-safety-note steel-equipment-conflicts"><strong>Chênh lệch giữa các nguồn hãng:</strong><ul>${p.conflicts.map(c=>`<li>${esc(c)}</li>`).join('')}</ul></div>`:''}
+          ${p.conflicts.length?`<div class="gland-safety-note steel-equipment-conflicts"><strong>Chênh lệch giữa các nguồn hãng:</strong><ul>${p.conflicts.map(c=>`<li>${citeText(c)}</li>`).join('')}</ul></div>`:''}
           ${section(++n,'Nhận dạng',table([['Hãng sản xuất',p.brand],['Khu vực công đoạn',areaLabel(p.area)],['Mức thông số công bố',supplyLabel(p.supply_type)],['Model / dòng',p.model],['Mô tả',p.description||NA],['Ứng dụng',listOr(p.applications)],['Tình trạng tồn kho',p.stock_status],['Trạng thái dữ liệu',statusLabel(p)]]),true)}
           ${section(++n,'Thông số kỹ thuật',specRows.length?table(specRows):`<p class="detail-note">Hãng chưa công bố thông số kỹ thuật chung cho thiết bị này.</p>`,true)}
           ${p.size_table?section(++n,'Bảng thông số theo model (catalogue hãng)',sizeTable(p),true):p.size_table_note?section(++n,'Bảng thông số theo model',`<p class="detail-note">${esc(p.size_table_note)}</p>`,false):''}
@@ -232,7 +238,7 @@ function create({data,filters,results,announce}){
         {title:'Nhận dạng',rows:[['Hãng sản xuất',p=>p.brand],['Khu vực công đoạn',p=>areaLabel(p.area)],['Mức thông số công bố',p=>supplyLabel(p.supply_type)],['Model / dòng',p=>p.model],['Tình trạng tồn kho',p=>p.stock_status],['Trạng thái dữ liệu',statusLabel]]},
         {title:'Thông số chính',rows:[['Thông số nổi bật',p=>listOr(keyFacts(p).map(([l,v])=>`${l}: ${v}`),'—')],['Chênh lệch nguồn',p=>p.conflicts.length?`${p.conflicts.length} điểm`:'Không']]},
         {title:'Ứng dụng',rows:[['Ứng dụng',p=>listOr(p.applications)]]}],
-      extra:p=>[['Mô tả',p.description],...flatten(p.spec),['Chênh lệch giữa các nguồn',p.conflicts,{lines:true}],['Tài liệu',root.CompareTable.links(p.sources),{html:true}],['Ghi chú',p.notes,{lines:true}]],
+      extra:p=>[['Mô tả',p.description],...flatten(p.spec),['Chênh lệch giữa các nguồn',p.conflicts.map(plainCite),{lines:true}],['Tài liệu',root.CompareTable.links(p.sources),{html:true}],['Ghi chú',p.notes,{lines:true}]],
       announce})||null;
   }
   return {catalog:data,activate(){initialize();active=true;renderFilters();render();if(!compareApi)attachCompare();},deactivate(){active=false;compareApi?.close();const d=results.querySelector?.('#steelEquipmentDetailDialog');if(d?.open)d.close();},reset,get active(){return active;}};

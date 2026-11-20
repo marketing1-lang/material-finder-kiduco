@@ -13,6 +13,12 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-11-20 · Claude (trích nguồn [n] cho mọi dòng)
+- Đã làm: `app/detail-citations.js` (mới, dùng chung, nạp trong `index.template`): khi hộp chi tiết mở, mục nguồn ("Nguồn dữ liệu", "Nguồn đối chiếu", "Tài liệu nguồn", "Tài liệu hãng", "Ghi chú & tài liệu nguồn") chuyển thành danh sách `[n] Tên tài liệu (liên kết), trang …. Ghi chú.`; giữ thuộc tính `data-*` của liên kết. Finder đặt chỗ dẫn nguồn bằng `<sup class="cite" data-cite-url data-cite-page>` → bộ này điền số (cùng tài liệu + trang dùng chung số, trang khác thì thêm mục). Bỏ chú thích "(trang PDF …)" chen trong câu. Cardan / VUHŽ: chú thích bảng theo cỡ dùng [n]; VUHŽ: câu chênh lệch nguồn dùng dấu `⟦cite|url|trang⟧` từ builder (thay "(equipment.pdf, tr. 2, …)"). Gioăng tấm (`app.js`): bỏ danh sách đường dẫn file ảnh trang / ảnh sản phẩm nội bộ khỏi mục nguồn. PDF dựng từ hộp chi tiết nên theo luôn; `compare-pdf.js` bỏ mục "Tài liệu tham chiếu" trùng.
+- Còn dở / bỏ qua: bảng giới hạn theo nguồn của Evertz vẫn có cột "Nguồn" (là dữ liệu so sánh giữa hai nguồn, không phải chú thích).
+- Kiểm tra: `tools/test-detail-citations-ui.js` (mới, 17 dòng: có danh sách đánh số, mọi [n] đã điền, không còn "(trang PDF …)" / chữ nhỏ nguồn); mọi test build / UI; `tools/tests`.
+- Yêu cầu cho bên kia: không.
+
 ### 2026-11-20 · Claude (PDF: cỡ chữ bảng 11pt, chữ mức độ viết thường)
 - Đã làm: theo chủ dự án, mọi bảng trong PDF (tài liệu kỹ thuật và bảng so sánh, gồm bảng hóa chất, bảng thông số chủ chốt) về **11pt** (`app/compare-pdf.js`, chữ thường văn bản vẫn 13pt). Từ chỉ mức độ trong bản dịch ("TỐT", "RẤT TỐT", "TRUNG BÌNH – TỐT"…) và tiêu đề cột kích thước màng bơm viết hoa toàn bộ → viết hoa chữ đầu (31 + 7 mục ở `translations.vi.json`). Header / footer: bản PDF Claude xuất thử bằng Chrome headless không vẽ ô lề `@page`; bản in từ app không đổi (quy tắc `@top-center` / `@bottom-left` vẫn nguyên, test `test-compare-pdf-ui` kiểm tra).
 - Còn dở / bỏ qua: không.

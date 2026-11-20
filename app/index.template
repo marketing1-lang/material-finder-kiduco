@@ -400,6 +400,7 @@
 
 <script src="app.js?v=20261029-unified-catalog-1"></script>
 <script src="data-downloads.js"></script>
+<script src="detail-citations.js"></script>
 <script src="display-translations-data.js"></script>
 <script src="display-translator.js"></script>
 </body>
