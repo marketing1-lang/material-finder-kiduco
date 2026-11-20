@@ -10,6 +10,7 @@
  */
 const fs = require('node:fs');
 const path = require('node:path');
+const { loadTranslations, translateDeep } = require('./lib/display-translations.js');
 
 const root = path.resolve(__dirname, '..');
 const input = path.join(root, 'database', 'catalogs', 'industrial', 'cardan-shaft', 'products.json');
@@ -89,9 +90,11 @@ function buildCardanShaftData({ write = true } = {}) {
     generated_from: 'database/catalogs/industrial/cardan-shaft/products.json',
     products
   };
-  const javascript = `(function(root){'use strict';\nroot.CARDAN_SHAFT_DATA=${JSON.stringify(data, null, 2)};\n})(typeof window!=='undefined'?window:globalThis);\n`;
+  // Bản dịch hiển thị tiếng Việt (translations.vi.json cạnh products.json); products.json giữ nguyên văn làm gốc.
+  const dataVi = translateDeep(data, loadTranslations(path.dirname(input))).result;
+  const javascript = `(function(root){'use strict';\nroot.CARDAN_SHAFT_DATA=${JSON.stringify(dataVi, null, 2)};\n})(typeof window!=='undefined'?window:globalThis);\n`;
   if (write) fs.writeFileSync(output, javascript, 'utf8');
-  return { input, output, data, javascript };
+  return { input, output, data: dataVi, javascript };
 }
 
 if (require.main === module) {

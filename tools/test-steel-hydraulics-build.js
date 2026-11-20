@@ -17,7 +17,7 @@ assert.equal(products.length, 27, '17 Evertz families + 10 KIDUCO part numbers')
 assert.ok(products.every((p) => p.brand === 'Evertz Hydrotechnik'), 'brand label from the registry');
 assert.ok(products.every((p) => p.status === 'needs-review'), 'status carried over');
 assert.equal(products.filter((p) => p.record_level === 'part-number').length, 10);
-assert.ok(products.filter((p) => p.record_level === 'part-number').every((p) => p.data_authority === 'KIDUCO stock listing'), 'part numbers keep their data authority');
+assert.ok(products.filter((p) => p.record_level === 'part-number').every((p) => p.data_authority === 'Danh mục hàng KIDUCO'), 'part numbers keep their data authority (shown in Vietnamese)');
 
 // DN gộp từ nominal_sizes / nominal_size, sắp theo cỡ.
 assert.deepEqual(byModel['Coolectro®PRO'].nominal_sizes, ['DN12', 'DN16']);

@@ -89,15 +89,15 @@ root.OXYGEN_BURNING_DATA={
       "spec": {
         "working_pressure_max_bar": 40,
         "supported_media": [
-          "Oxygen",
-          "Air",
-          "Water",
+          "Oxy",
+          "Không khí",
+          "Nước",
           "Argon",
-          "Nitrogen",
-          "Oil",
-          "Natural gas",
-          "Propane",
-          "Butane"
+          "Nitơ",
+          "Dầu",
+          "Khí thiên nhiên",
+          "Propan",
+          "Butan"
         ],
         "connection_options": [
           "G 1/2",
@@ -159,11 +159,11 @@ root.OXYGEN_BURNING_DATA={
           "G 1",
           "G 1 1/4"
         ],
-        "body_material": "Stainless steel",
+        "body_material": "Thép không gỉ",
         "seal_material": "NEOPRENE",
         "operation": [
-          "Manual",
-          "Manipulator"
+          "Bằng tay",
+          "Tay máy (manipulator)"
         ]
       },
       "image": "assets/oxygen-burning/beda-o2-lance-holder-bnf.webp",
@@ -210,8 +210,8 @@ root.OXYGEN_BURNING_DATA={
           21.5
         ],
         "connections": [
-          "G 3/4 inlet",
-          "G 3/4 outlet"
+          "Đầu vào G 3/4",
+          "Đầu ra G 3/4"
         ],
         "safety_functions": [
           "Đóng khi bức xạ nhiệt cao, cháy ngược hoặc xỉ hồi",
@@ -320,8 +320,8 @@ root.OXYGEN_BURNING_DATA={
       "spec": {
         "working_pressure_max_bar": 40,
         "materials": [
-          "Copper",
-          "Stainless steel"
+          "Đồng",
+          "Thép không gỉ"
         ],
         "published_length_options_mm": [
           300,
@@ -392,7 +392,7 @@ root.OXYGEN_BURNING_DATA={
           "G 3/4",
           "G 1"
         ],
-        "valve_action": "Quick shut, spring-loaded lever",
+        "valve_action": "Đóng nhanh, cần gạt có lò xo",
         "progressive_opening": "standard-variants-only",
         "large_bore_progressive_opening": false
       },
@@ -610,7 +610,7 @@ root.OXYGEN_BURNING_DATA={
         "working_pressure_max_bar": 30,
         "burst_pressure_bar": 150,
         "core_material": "NEOPRENE",
-        "cover": "Double glass fibre braid, hot vulcanized"
+        "cover": "Hai lớp bện sợi thủy tinh, lưu hóa nóng"
       },
       "image": "assets/oxygen-burning/beda-o2-lance-hose-lf.webp",
       "image_page_url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/security-o2-lance-hose-with-glass-fibre-cover-lf",
@@ -710,7 +710,7 @@ root.OXYGEN_BURNING_DATA={
           40
         ],
         "core_material": "NEOPRENE",
-        "cover": "Metal braiding"
+        "cover": "Bện kim loại"
       },
       "image": "assets/oxygen-burning/beda-o2-lance-hose-lm.webp",
       "image_page_url": "https://beda.com/en/products/lancing-equipment/oxygen-burning-lance-equipment/product-details/security-o2-lance-hose-with-metal-braiding-lm",
@@ -769,8 +769,8 @@ root.OXYGEN_BURNING_DATA={
         ],
         "core_material": "NEOPRENE",
         "cover_options": [
-          "ZF: double glass fibre",
-          "ZM: metal braiding"
+          "ZF: hai lớp sợi thủy tinh",
+          "ZM: bện kim loại"
         ]
       },
       "image": "assets/oxygen-burning/beda-connecting-hose-zf-zm.webp",
@@ -1122,7 +1122,7 @@ root.OXYGEN_BURNING_DATA={
         "working_pressure_max_bar": 40,
         "turns_to_open_close": 5,
         "seal_material": "Viton",
-        "connection_type": "Screwed cap",
+        "connection_type": "Nắp vặn ren",
         "pressure_discharge": true,
         "pressure_discharge_target": "lance-side-hose"
       },
@@ -1180,7 +1180,7 @@ root.OXYGEN_BURNING_DATA={
         "working_pressure_max_bar": 40,
         "turns_to_open_close": 5,
         "seal_material": "Viton",
-        "connection_type": "Flange",
+        "connection_type": "Mặt bích",
         "pressure_discharge": true,
         "pressure_discharge_target": "lance-side-hose"
       },
@@ -1271,12 +1271,12 @@ root.OXYGEN_BURNING_DATA={
         ],
         "temperature_peak_description_c": ">2500",
         "materials_cut": [
-          "Iron",
-          "Alloyed steel scrap",
-          "Slag",
-          "Refractory",
-          "Concrete",
-          "Natural stone"
+          "Sắt",
+          "Thép phế hợp kim",
+          "Xỉ",
+          "Vật liệu chịu lửa",
+          "Bê tông",
+          "Đá tự nhiên"
         ]
       },
       "image": "assets/oxygen-burning/beda-packed-lances.webp",

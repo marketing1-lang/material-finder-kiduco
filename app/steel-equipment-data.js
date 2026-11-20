@@ -17,26 +17,26 @@ root.STEEL_EQUIPMENT_DATA={
         "page": 11,
         "source_format": "",
         "columns": [
-          "Mold condition",
-          "Typical measuring range in [mm] below the top edge of the copper mold plate:",
-          "Nominal range in [mm] recommended for the automatic mold level control:",
-          "Minimum mold level that can be approximately indicated (for auto-start purposes only):"
+          "Điều kiện khuôn",
+          "Dải đo điển hình [mm] tính từ mép trên tấm khuôn đồng xuống:",
+          "Dải danh nghĩa [mm] khuyến nghị cho điều khiển mức khuôn tự động:",
+          "Mức khuôn tối thiểu có thể hiển thị gần đúng (chỉ dùng cho tự khởi động):"
         ],
         "rows": [
           {
-            "size": "slab min 100 x 600 mm or bloom min 260 x 350 mm",
+            "size": "slab tối thiểu 100 x 600 mm hoặc bloom tối thiểu 260 x 350 mm",
             "values": {
-              "Typical measuring range in [mm] below the top edge of the copper mold plate:": "20 to 180 mm",
-              "Nominal range in [mm] recommended for the automatic mold level control:": "60 to 100 mm",
-              "Minimum mold level that can be approximately indicated (for auto-start purposes only):": "220 mm"
+              "Dải đo điển hình [mm] tính từ mép trên tấm khuôn đồng xuống:": "20 to 180 mm",
+              "Dải danh nghĩa [mm] khuyến nghị cho điều khiển mức khuôn tự động:": "60 to 100 mm",
+              "Mức khuôn tối thiểu có thể hiển thị gần đúng (chỉ dùng cho tự khởi động):": "220 mm"
             }
           },
           {
-            "size": "bloom min 200 x 200 mm",
+            "size": "bloom tối thiểu 200 x 200 mm",
             "values": {
-              "Typical measuring range in [mm] below the top edge of the copper mold plate:": "0 to 120 mm",
-              "Nominal range in [mm] recommended for the automatic mold level control:": "40 to 60 mm",
-              "Minimum mold level that can be approximately indicated (for auto-start purposes only):": "140 mm"
+              "Dải đo điển hình [mm] tính từ mép trên tấm khuôn đồng xuống:": "0 to 120 mm",
+              "Dải danh nghĩa [mm] khuyến nghị cho điều khiển mức khuôn tự động:": "40 to 60 mm",
+              "Mức khuôn tối thiểu có thể hiển thị gần đúng (chỉ dùng cho tự khởi động):": "140 mm"
             }
           }
         ]
@@ -56,7 +56,7 @@ root.STEEL_EQUIPMENT_DATA={
         "Máy đúc beam blank"
       ],
       "spec": {
-        "measurement_principle": "electromagnetic",
+        "measurement_principle": "điện từ",
         "evaluation_units": [
           "SH-D",
           "3SH-D"
@@ -65,15 +65,15 @@ root.STEEL_EQUIPMENT_DATA={
           "SH-D": {
             "signal_count": 1,
             "signals": [
-              "mold level"
+              "mức thép trong khuôn"
             ]
           },
           "3SH-D": {
             "signal_count": 3,
             "signals": [
-              "mold level for control",
-              "local level left from the submerged entry nozzle",
-              "local level right from the submerged entry nozzle"
+              "mức khuôn dùng cho điều khiển",
+              "mức cục bộ bên trái ống rót ngập (SEN)",
+              "mức cục bộ bên phải ống rót ngập (SEN)"
             ]
           }
         },
@@ -126,9 +126,9 @@ root.STEEL_EQUIPMENT_DATA={
         },
         "measurement_accuracy": {
           "reference_level_mm": 80,
-          "short_term_output_fluctuation": "< ±1% of measuring range"
+          "short_term_output_fluctuation": "< ±1% dải đo"
         },
-        "temperature_influence": "included in long-term stability",
+        "temperature_influence": "đã gồm trong độ ổn định dài hạn",
         "electromagnetic_sensors": {
           "minimum_mold_size_mm": {
             "slab": [
@@ -142,12 +142,12 @@ root.STEEL_EQUIPMENT_DATA={
           },
           "sensor_cable_length_max_m": 15,
           "split_sensor_and_intermediate_cable_option": true,
-          "construction_basis": "final customer requirements and possibilities",
-          "body_material": "solid block from stainless heat-resisted steel",
-          "short_time_overflow_protection": "efficient water cooling",
+          "construction_basis": "theo yêu cầu và điều kiện thực tế của khách hàng",
+          "body_material": "khối liền bằng thép không gỉ chịu nhiệt",
+          "short_time_overflow_protection": "làm mát bằng nước hiệu quả",
           "assemblies": [
             {
-              "component": "slab sensor including 3 m cable",
+              "component": "cảm biến slab kèm cáp 3 m",
               "dimensions_mm": [
                 63,
                 150,
@@ -156,7 +156,7 @@ root.STEEL_EQUIPMENT_DATA={
               "approximate_mass_kg": 30
             },
             {
-              "component": "slab sensor cover",
+              "component": "nắp che cảm biến slab",
               "dimensions_mm": [
                 83.5,
                 220,
@@ -165,7 +165,7 @@ root.STEEL_EQUIPMENT_DATA={
               "mass_kg": 19
             },
             {
-              "component": "one bloom sensor",
+              "component": "một cảm biến bloom",
               "minimum_dimensions_mm": [
                 63,
                 150,
@@ -191,63 +191,63 @@ root.STEEL_EQUIPMENT_DATA={
             "max": 60
           },
           "relative_humidity_percent": 90,
-          "humidity_condition": "non-condensing",
+          "humidity_condition": "không ngưng tụ",
           "communication": [
             "Profibus DP",
             "EtherNet/IP",
-            "hard wire by user interface SH-DI"
+            "nối dây cứng qua giao diện SH-DI"
           ],
           "analog_output": {
-            "signal": "global mold level",
+            "signal": "mức khuôn tổng thể",
             "current_ma": "4–20",
             "reference_period_ms": 20
           },
           "analog_inputs": [
-            "EMBR current transducer",
-            "MEMS current transducer"
+            "bộ chuyển đổi dòng EMBR",
+            "bộ chuyển đổi dòng MEMS"
           ],
           "digital_inputs": [
-            "DI1 — mold oscillations",
-            "DI2 — reserve"
+            "DI1 — dao động khuôn",
+            "DI2 — dự phòng"
           ]
         },
         "measurement_characteristics": [
-          "measures true molten-steel level regardless of slag or casting-powder thickness",
-          "characteristic independent of steel grade",
-          "slab detector measures global level approximately ±300 mm from sensor axis",
-          "bloom detector measures near two opposite mold walls",
-          "signal can be used for automatic start of casting"
+          "đo đúng mức thép lỏng, không phụ thuộc chiều dày xỉ hay bột đúc",
+          "đặc tính không phụ thuộc mác thép",
+          "đầu dò slab đo mức tổng thể trong khoảng ±300 mm quanh trục cảm biến",
+          "đầu dò bloom đo gần hai thành khuôn đối diện",
+          "tín hiệu dùng được để tự khởi động đúc"
         ],
         "diagnostics": [
-          "permanent checking of transition resistance of connector contacts",
-          "leakage-resistance measurement in sensor and intermediate cable during AUTOSET",
-          "SELF-TEST of detector electronic part"
+          "kiểm tra liên tục điện trở tiếp xúc của đầu nối",
+          "đo điện trở rò của cảm biến và cáp trung gian khi chạy AUTOSET",
+          "TỰ KIỂM TRA phần điện tử của đầu dò"
         ],
         "automatic_functions": [
-          "automatic PLC initialization of AUTOSET",
-          "remote zero calibration before casting"
+          "PLC tự khởi tạo AUTOSET",
+          "hiệu chuẩn điểm không từ xa trước khi đúc"
         ],
         "interference_compensation": [
-          "narrow mold plates on slab or thin-slab molds",
-          "vertical tundish movement when sensor-cover gap is below 200 mm",
-          "liquid-steel surface waves in slab mold",
-          "EMBR or MEMS influence",
-          "local metal-tool manipulation or liquid-steel splash near one reading coil"
+          "tấm khuôn hẹp của khuôn slab hoặc slab mỏng",
+          "thùng trung gian dịch chuyển đứng khi khe hở nắp cảm biến dưới 200 mm",
+          "sóng bề mặt thép lỏng trong khuôn slab",
+          "ảnh hưởng của EMBR hoặc MEMS",
+          "thao tác dụng cụ kim loại hoặc thép lỏng bắn gần một cuộn đo"
         ],
         "installation_conditions": [
-          "proper fixing of sensors on mold top",
-          "no ferromagnetic tool handling near sensor during automatic control",
-          "no splashed steel near sensing coils",
-          "sufficient cooling-water flow meeting technical requirements",
-          "good mechanical condition of sensors",
-          "ferromagnetic phase below 1% near sensor when MEMS, FC mold or EMBR is used"
+          "cảm biến được cố định đúng trên mặt khuôn",
+          "không dùng dụng cụ sắt từ gần cảm biến khi đang điều khiển tự động",
+          "không có thép bắn gần cuộn cảm biến",
+          "lưu lượng nước làm mát đủ theo yêu cầu kỹ thuật",
+          "cảm biến ở tình trạng cơ khí tốt",
+          "pha sắt từ dưới 1% gần cảm biến khi dùng MEMS, khuôn FC hoặc EMBR"
         ],
         "caster_configurations": [
-          "single sensor for slab caster",
-          "pair of sensors for slab or thin-slab caster",
-          "pair of sensors for bloom caster with rectangular mold",
-          "pair of sensors for bloom caster with round mold",
-          "pair of sensors for beam-blank caster"
+          "một cảm biến cho máy đúc slab",
+          "cặp cảm biến cho máy đúc slab hoặc slab mỏng",
+          "cặp cảm biến cho máy đúc bloom khuôn chữ nhật",
+          "cặp cảm biến cho máy đúc bloom khuôn tròn",
+          "cặp cảm biến cho máy đúc phôi dầm (beam blank)"
         ],
         "configuration_schematic_interfaces": {
           "pages": [
@@ -262,12 +262,12 @@ root.STEEL_EQUIPMENT_DATA={
             "pressure": "0,01÷0,03 MPa (0,1÷0,3 bar)",
             "connection": "G1/4"
           },
-          "service_interface": "SH-DS — Service (USB)",
-          "optional_user_interface": "SH-DI — Analog I/O / Digital I/O",
-          "standard_signal": "MOLD OSCILLATION",
-          "optional_signal": "EMS / EMBR signal",
+          "service_interface": "SH-DS — Bảo trì (USB)",
+          "optional_user_interface": "SH-DI — Vào/ra tương tự / vào/ra số",
+          "standard_signal": "DAO ĐỘNG KHUÔN",
+          "optional_signal": "Tín hiệu EMS / EMBR",
           "outputs": [
-            "PLC communication",
+            "Truyền thông PLC",
             "Analogue Output (4÷20mA)"
           ]
         }
@@ -355,113 +355,113 @@ root.STEEL_EQUIPMENT_DATA={
       "supply_type": "catalogue-table",
       "size_table": {
         "page": 3,
-        "source_format": "scanned image table",
+        "source_format": "bảng đọc từ ảnh scan",
         "columns": [
-          "Rated Speed",
-          "Nominal AC Voltage",
-          "Rated Torque",
-          "Rated AC Current",
-          "Motor max Torque",
-          "Motor max Current",
-          "Motor max Temperature",
-          "Continuous Force Rating",
-          "Peak Force",
-          "Nominal Speed",
-          "Stroke",
-          "Protection",
-          "Surrounding Temp. Range",
-          "Power",
-          "Weight",
-          "Pitch of Ball Screw",
-          "Ball Screw Diameter"
+          "Tốc độ định mức",
+          "Điện áp AC danh định",
+          "Mô-men định mức",
+          "Dòng AC định mức",
+          "Mô-men cực đại động cơ",
+          "Dòng cực đại động cơ",
+          "Nhiệt độ cực đại động cơ",
+          "Lực liên tục định mức",
+          "Lực đỉnh",
+          "Tốc độ danh định",
+          "Hành trình",
+          "Cấp bảo vệ",
+          "Dải nhiệt độ môi trường",
+          "Công suất",
+          "Khối lượng",
+          "Bước vít me bi",
+          "Đường kính vít me bi"
         ],
         "rows": [
           {
             "size": "VUN4-0750/10",
             "values": {
-              "Rated Speed": "3000 min⁻¹",
-              "Nominal AC Voltage": "380 V",
-              "Rated Torque": "6,1 Nm",
-              "Rated AC Current": "5,14 A",
-              "Motor max Torque": "22,5 Nm",
-              "Motor max Current": "22,35 A",
-              "Motor max Temperature": "145 °C",
-              "Continuous Force Rating": "3 756 N",
-              "Peak Force": "10 000 N",
-              "Nominal Speed": "500 mm/s",
-              "Stroke": "120 mm",
-              "Protection": "IP 64",
-              "Surrounding Temp. Range": "-20 ÷ +90 °C",
-              "Power": "1,91 kW",
-              "Weight": "16 kg",
-              "Pitch of Ball Screw": "10 mm/rev",
-              "Ball Screw Diameter": "20 mm"
+              "Tốc độ định mức": "3000 min⁻¹",
+              "Điện áp AC danh định": "380 V",
+              "Mô-men định mức": "6,1 Nm",
+              "Dòng AC định mức": "5,14 A",
+              "Mô-men cực đại động cơ": "22,5 Nm",
+              "Dòng cực đại động cơ": "22,35 A",
+              "Nhiệt độ cực đại động cơ": "145 °C",
+              "Lực liên tục định mức": "3 756 N",
+              "Lực đỉnh": "10 000 N",
+              "Tốc độ danh định": "500 mm/s",
+              "Hành trình": "120 mm",
+              "Cấp bảo vệ": "IP 64",
+              "Dải nhiệt độ môi trường": "-20 ÷ +90 °C",
+              "Công suất": "1,91 kW",
+              "Khối lượng": "16 kg",
+              "Bước vít me bi": "10 mm/vòng",
+              "Đường kính vít me bi": "20 mm"
             }
           },
           {
             "size": "VUN4-0750/5",
             "values": {
-              "Rated Speed": "3000 min⁻¹",
-              "Nominal AC Voltage": "380 V",
-              "Rated Torque": "6,1 Nm",
-              "Rated AC Current": "5,14 A",
-              "Motor max Torque": "22,5 Nm",
-              "Motor max Current": "22,35 A",
-              "Motor max Temperature": "145 °C",
-              "Continuous Force Rating": "7 512 N",
-              "Peak Force": "10 000 N",
-              "Nominal Speed": "250 mm/s",
-              "Stroke": "120 mm",
-              "Protection": "IP 64",
-              "Surrounding Temp. Range": "-20 ÷ +90 °C",
-              "Power": "1,91 kW",
-              "Weight": "16 kg",
-              "Pitch of Ball Screw": "5 mm/rev",
-              "Ball Screw Diameter": "20 mm"
+              "Tốc độ định mức": "3000 min⁻¹",
+              "Điện áp AC danh định": "380 V",
+              "Mô-men định mức": "6,1 Nm",
+              "Dòng AC định mức": "5,14 A",
+              "Mô-men cực đại động cơ": "22,5 Nm",
+              "Dòng cực đại động cơ": "22,35 A",
+              "Nhiệt độ cực đại động cơ": "145 °C",
+              "Lực liên tục định mức": "7 512 N",
+              "Lực đỉnh": "10 000 N",
+              "Tốc độ danh định": "250 mm/s",
+              "Hành trình": "120 mm",
+              "Cấp bảo vệ": "IP 64",
+              "Dải nhiệt độ môi trường": "-20 ÷ +90 °C",
+              "Công suất": "1,91 kW",
+              "Khối lượng": "16 kg",
+              "Bước vít me bi": "5 mm/vòng",
+              "Đường kính vít me bi": "20 mm"
             }
           },
           {
             "size": "VUN4-0960/5",
             "values": {
-              "Rated Speed": "3000 min⁻¹",
-              "Nominal AC Voltage": "380 V",
-              "Rated Torque": "7,7 Nm",
-              "Rated AC Current": "6,0 A",
-              "Motor max Torque": "29,0 Nm",
-              "Motor max Current": "27,0 A",
-              "Motor max Temperature": "145 °C",
-              "Continuous Force Rating": "9 483 N",
-              "Peak Force": "13 400 N",
-              "Nominal Speed": "250 mm/s",
-              "Stroke": "120 mm",
-              "Protection": "IP 64",
-              "Surrounding Temp. Range": "-20 ÷ +90 °C",
-              "Power": "2,43 kW",
-              "Weight": "16,5 kg",
-              "Pitch of Ball Screw": "5 mm/rev",
-              "Ball Screw Diameter": "20 mm"
+              "Tốc độ định mức": "3000 min⁻¹",
+              "Điện áp AC danh định": "380 V",
+              "Mô-men định mức": "7,7 Nm",
+              "Dòng AC định mức": "6,0 A",
+              "Mô-men cực đại động cơ": "29,0 Nm",
+              "Dòng cực đại động cơ": "27,0 A",
+              "Nhiệt độ cực đại động cơ": "145 °C",
+              "Lực liên tục định mức": "9 483 N",
+              "Lực đỉnh": "13 400 N",
+              "Tốc độ danh định": "250 mm/s",
+              "Hành trình": "120 mm",
+              "Cấp bảo vệ": "IP 64",
+              "Dải nhiệt độ môi trường": "-20 ÷ +90 °C",
+              "Công suất": "2,43 kW",
+              "Khối lượng": "16,5 kg",
+              "Bước vít me bi": "5 mm/vòng",
+              "Đường kính vít me bi": "20 mm"
             }
           },
           {
             "size": "VUN4-1130/5",
             "values": {
-              "Rated Speed": "3000 min⁻¹",
-              "Nominal AC Voltage": "380 V",
-              "Rated Torque": "8,8 Nm",
-              "Rated AC Current": "7,4 A",
-              "Motor max Torque": "34,0 Nm",
-              "Motor max Current": "28,0 A",
-              "Motor max Temperature": "145 °C",
-              "Continuous Force Rating": "10 837 N",
-              "Peak Force": "32 740 N",
-              "Nominal Speed": "250 mm/s",
-              "Stroke": "120 mm",
-              "Protection": "IP 64",
-              "Surrounding Temp. Range": "-20 ÷ +90 °C",
-              "Power": "2,76 kW",
-              "Weight": "17,0 kg",
-              "Pitch of Ball Screw": "5 mm/rev",
-              "Ball Screw Diameter": "20 mm"
+              "Tốc độ định mức": "3000 min⁻¹",
+              "Điện áp AC danh định": "380 V",
+              "Mô-men định mức": "8,8 Nm",
+              "Dòng AC định mức": "7,4 A",
+              "Mô-men cực đại động cơ": "34,0 Nm",
+              "Dòng cực đại động cơ": "28,0 A",
+              "Nhiệt độ cực đại động cơ": "145 °C",
+              "Lực liên tục định mức": "10 837 N",
+              "Lực đỉnh": "32 740 N",
+              "Tốc độ danh định": "250 mm/s",
+              "Hành trình": "120 mm",
+              "Cấp bảo vệ": "IP 64",
+              "Dải nhiệt độ môi trường": "-20 ÷ +90 °C",
+              "Công suất": "2,76 kW",
+              "Khối lượng": "17,0 kg",
+              "Bước vít me bi": "5 mm/vòng",
+              "Đường kính vít me bi": "20 mm"
             }
           }
         ]
@@ -476,13 +476,13 @@ root.STEEL_EQUIPMENT_DATA={
         "Máy đúc liên tục"
       ],
       "spec": {
-        "motor_type": "brushless",
+        "motor_type": "không chổi than",
         "positioning_precision_mm": "±0.01",
         "self_locking": false,
-        "manual_movement_force": "low",
+        "manual_movement_force": "thấp",
         "feedback_options": [
-          "absolute",
-          "relative"
+          "tuyệt đối",
+          "tương đối"
         ],
         "inverter_options": [
           "Kollmorgen S700",
@@ -490,23 +490,23 @@ root.STEEL_EQUIPMENT_DATA={
           "Siemens"
         ],
         "features": [
-          "brushless motor",
-          "low weight",
-          "optional identification board and control box",
-          "customer-specific stopper-mechanism connection",
-          "thermo resistor",
-          "low maintenance cost",
-          "special aluminium body for heat removal"
+          "động cơ không chổi than",
+          "khối lượng nhẹ",
+          "tùy chọn bo nhận dạng và hộp điều khiển",
+          "kết nối cơ cấu stopper theo yêu cầu khách hàng",
+          "điện trở nhiệt",
+          "chi phí bảo trì thấp",
+          "thân nhôm đặc biệt giúp tản nhiệt"
         ],
         "components": [
-          "piston rod with ball screw and nut",
-          "motor",
-          "control box — option",
-          "feedback",
-          "Harting connector including identification board",
-          "upper fixing bolt",
-          "bottom fixing",
-          "actuator clamp — option"
+          "cần piston với vít me bi và đai ốc",
+          "động cơ",
+          "hộp điều khiển — tùy chọn",
+          "phản hồi vị trí",
+          "đầu nối Harting kèm bo nhận dạng",
+          "bu lông lắp phía trên",
+          "lắp phía dưới",
+          "kẹp cơ cấu chấp hành — tùy chọn"
         ],
         "drawing_dimensions_mm": {
           "retracted_piston_length": {
@@ -608,26 +608,26 @@ root.STEEL_EQUIPMENT_DATA={
           "max": 6
         },
         "control_options": [
-          "remote PLC",
-          "computer"
+          "PLC từ xa",
+          "máy tính"
         ],
         "installation_locations": [
-          "tundish",
-          "continuous casting machine",
-          "ladle",
-          "automatic pouring line"
+          "thùng trung gian (tundish)",
+          "máy đúc liên tục",
+          "thùng rót (ladle)",
+          "dây chuyền rót tự động"
         ],
         "accessories": [
-          "telescopic feeding tubes including water-cooled versions",
-          "inlet and outlet guide pipes with guiding rolls",
-          "electronic wire-end detection",
-          "hydraulic or pneumatic cutting device",
-          "remote control from superior PLC or computer"
+          "ống cấp dây dạng ống lồng, có loại làm mát bằng nước",
+          "ống dẫn vào và ra có con lăn dẫn hướng",
+          "phát hiện hết dây bằng điện tử",
+          "thiết bị cắt thủy lực hoặc khí nén",
+          "điều khiển từ xa từ PLC cấp trên hoặc máy tính"
         ],
         "services": [
-          "repair",
-          "revamping",
-          "spare-parts supply"
+          "sửa chữa",
+          "cải tạo",
+          "cung cấp phụ tùng"
         ]
       },
       "image": "assets/steel-equipment/vuhz-wire-and-cored-wire-feeders.webp",
@@ -680,21 +680,21 @@ root.STEEL_EQUIPMENT_DATA={
         "Sản xuất gang cầu trong thùng rót"
       ],
       "spec": {
-        "acronym": "Magnesium Wire Injection System",
-        "process": "cored wire injection",
-        "operation": "batch",
-        "process_chamber": "closed and exhausted",
-        "control": "PLC with cored-wire dosing calculation",
-        "treated_material": "ductile cast iron in ladle",
-        "fume_handling": "reactive fumes drawn off and captured in efficient filters",
-        "station_dimension_basis": "mass of treated cast iron in the ladle",
+        "acronym": "Hệ thống phun dây magie",
+        "process": "phun dây lõi",
+        "operation": "theo mẻ",
+        "process_chamber": "kín và có hút khí",
+        "control": "PLC tính lượng dây lõi cần phun",
+        "treated_material": "gang cầu trong thùng rót",
+        "fume_handling": "khói phản ứng được hút ra và giữ lại trong bộ lọc hiệu suất cao",
+        "station_dimension_basis": "khối lượng gang được xử lý trong thùng rót",
         "benefits": [
-          "economical",
-          "accurate",
-          "repeatable",
-          "environmentally friendly"
+          "tiết kiệm",
+          "chính xác",
+          "lặp lại được",
+          "thân thiện môi trường"
         ],
-        "design_basis": "individual customer needs and conditions"
+        "design_basis": "theo nhu cầu và điều kiện riêng của khách hàng"
       },
       "image": "assets/steel-equipment/vuhz-mawis-treatment-station.webp",
       "sources": [
@@ -736,9 +736,9 @@ root.STEEL_EQUIPMENT_DATA={
         "Xưởng đúc kim loại màu"
       ],
       "spec": {
-        "test_object": "porous purging plug",
-        "measured_property": "permeability",
-        "design_basis": "customer-specific",
+        "test_object": "gạch thổi khí xốp (purging plug)",
+        "measured_property": "độ thấm khí",
+        "design_basis": "theo yêu cầu khách hàng",
         "optional_superior_control_system_connection": true,
         "standard_test_limits_published": false
       },
@@ -782,22 +782,22 @@ root.STEEL_EQUIPMENT_DATA={
         "Xưởng đúc kim loại màu"
       ],
       "spec": {
-        "design_basis": "tailor-made to customer requirements",
+        "design_basis": "thiết kế riêng theo yêu cầu khách hàng",
         "protection_gas": "argon",
         "control_architecture": "Siemens PLC",
         "flow_meter": {
-          "type": "precise electronic",
-          "principle": "mass"
+          "type": "điện tử chính xác",
+          "principle": "lưu lượng khối lượng"
         },
         "systems": [
-          "inert-gas blowing regulation and control for EAF, EIF and BOF vessels",
-          "ladle and tundish inert-gas flow control with automatic quick-acting coupling",
-          "multi-circuit argon protection of steel flow between ladle, tundish and CCM mold"
+          "điều tiết và điều khiển thổi khí trơ cho lò EAF, EIF và BOF",
+          "điều khiển lưu lượng khí trơ cho thùng rót và thùng trung gian, có khớp nối nhanh tự động",
+          "bảo vệ dòng thép bằng argon nhiều mạch giữa thùng rót, thùng trung gian và khuôn máy đúc liên tục"
         ],
         "functions": [
-          "regulation",
-          "diagnostics",
-          "communication"
+          "điều tiết",
+          "chẩn đoán",
+          "truyền thông"
         ],
         "optional_superior_control_system_connection": true
       },
@@ -839,16 +839,16 @@ root.STEEL_EQUIPMENT_DATA={
         "Nhà máy cán"
       ],
       "spec": {
-        "design_basis": "customer-specific",
-        "machine_type": "single-purpose machine",
+        "design_basis": "theo yêu cầu khách hàng",
+        "machine_type": "máy chuyên dụng",
         "design_documentation": [
           "VUHŽ own design",
-          "customer-supplied documentation"
+          "tài liệu do khách hàng cung cấp"
         ],
         "parameter_customization": true,
         "lifecycle_services": [
-          "repair",
-          "modernization"
+          "sửa chữa",
+          "hiện đại hóa"
         ],
         "standard_dimensional_range_published": false
       },
@@ -890,16 +890,16 @@ root.STEEL_EQUIPMENT_DATA={
         "Nhà máy cán"
       ],
       "spec": {
-        "design_basis": "customer-specific",
-        "machine_type": "single-purpose machine",
+        "design_basis": "theo yêu cầu khách hàng",
+        "machine_type": "máy chuyên dụng",
         "design_documentation": [
           "VUHŽ own design",
-          "customer-supplied documentation"
+          "tài liệu do khách hàng cung cấp"
         ],
         "parameter_customization": true,
         "lifecycle_services": [
-          "repair",
-          "modernization"
+          "sửa chữa",
+          "hiện đại hóa"
         ],
         "standard_dimensional_range_published": false
       },
@@ -976,7 +976,7 @@ root.STEEL_EQUIPMENT_DATA={
           "asymmetrical": 160,
           "symmetrical": 230
         },
-        "suitability_evaluation": "roll-pass designer",
+        "suitability_evaluation": "kỹ sư thiết kế lỗ hình trục cán",
         "production_possibility_diagram": {
           "page": 3,
           "x_axis": "a + b [mm]",
@@ -989,23 +989,23 @@ root.STEEL_EQUIPMENT_DATA={
             "min": 0,
             "max": 40
           },
-          "use": "orientational"
+          "use": "tham khảo"
         },
         "rolled_materials": [
-          "carbon steel",
-          "engineering steel",
-          "free-cutting steel",
-          "bearing steel",
-          "stainless steel",
-          "special steel"
+          "thép cacbon",
+          "thép kết cấu",
+          "thép dễ cắt gọt",
+          "thép ổ lăn",
+          "thép không gỉ",
+          "thép đặc biệt"
         ],
         "advantages": [
-          "rolled section is close to or is the final product",
-          "reduced machining and cutting-tool cost",
-          "reduced unused material mass",
-          "hot rolling increases mechanical properties",
-          "good transverse metallurgical homogeneity",
-          "higher dimensional accuracy and surface quality than casting"
+          "thép hình cán gần đúng hoặc chính là sản phẩm cuối",
+          "giảm chi phí gia công và dao cắt",
+          "giảm khối lượng vật liệu thừa",
+          "cán nóng làm tăng cơ tính",
+          "đồng nhất luyện kim tốt theo mặt cắt ngang",
+          "độ chính xác kích thước và chất lượng bề mặt cao hơn đúc"
         ]
       },
       "image": "assets/steel-equipment/vuhz-special-rolled-sections.webp",
@@ -1048,26 +1048,26 @@ root.STEEL_EQUIPMENT_DATA={
         "maximum_length_mm": 4000,
         "maximum_outer_diameter_mm": 1000,
         "minimum_inner_diameter_mm": 60,
-        "minimum_inner_diameter_condition": "depends on wall thickness",
+        "minimum_inner_diameter_condition": "phụ thuộc chiều dày thành",
         "materials": [
-          "cast irons",
-          "alloy steels",
-          "chromium steels",
-          "nickel-based alloys",
-          "superalloys",
-          "non-standard materials",
-          "double-layer materials",
-          "special chemical composition on request"
+          "gang",
+          "thép hợp kim",
+          "thép crom",
+          "hợp kim nền niken",
+          "siêu hợp kim",
+          "vật liệu phi tiêu chuẩn",
+          "vật liệu hai lớp",
+          "thành phần hóa học đặc biệt theo yêu cầu"
         ],
         "finalization": [
-          "CNC lathe-turning",
-          "milling",
-          "grinding",
-          "fluting",
-          "coating",
-          "nitriding",
-          "neck pressing",
-          "dynamic balancing"
+          "tiện CNC",
+          "phay",
+          "mài",
+          "xẻ rãnh",
+          "phủ bề mặt",
+          "thấm nitơ",
+          "ép cổ trục",
+          "cân bằng động"
         ],
         "offer_processing_days": {
           "min": 1,
@@ -1088,35 +1088,35 @@ root.STEEL_EQUIPMENT_DATA={
       ],
       "spec": {
         "construction": [
-          "monolayer",
-          "double-layer"
+          "một lớp",
+          "hai lớp"
         ],
         "main_diameter_series_mm": {
           "min": 220,
           "max": 900
         },
         "max_tube_diameter_mm": 500,
-        "working_layer": "special cast iron according to customer requirements",
+        "working_layer": "gang đặc biệt theo yêu cầu khách hàng",
         "machining": [
-          "rough machined",
-          "machined to customer requirements"
+          "gia công thô",
+          "gia công theo yêu cầu khách hàng"
         ],
         "suitable_rolling_mills": [
-          "reduction mills",
-          "sizing mills",
-          "seamless tube mills",
-          "welded tube mills"
+          "máy cán giảm",
+          "máy cán định cỡ",
+          "máy cán ống liền",
+          "máy cán ống hàn"
         ],
         "advantages": [
-          "quality optimized to campaign size",
-          "suitable for all commonly rolled materials",
-          "great mechanical properties"
+          "chất lượng tối ưu theo quy mô đợt cán",
+          "phù hợp mọi vật liệu cán thông dụng",
+          "cơ tính tốt"
         ],
         "quality_checks": [
-          "whole process controlled and monitored",
-          "chemical and mechanical properties",
-          "dimensions and tolerances",
-          "accredited laboratory testing"
+          "toàn bộ quá trình được kiểm soát và giám sát",
+          "thành phần hóa học và cơ tính",
+          "kích thước và dung sai",
+          "thử nghiệm tại phòng thí nghiệm được công nhận"
         ]
       },
       "image": "assets/steel-equipment/vuhz-centrifugal-reduction-sizing-rolls.webp",

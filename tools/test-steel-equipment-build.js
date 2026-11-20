@@ -19,7 +19,7 @@ assert.ok(products.every((p) => p.status === 'needs-review'), 'status carried ov
 assert.ok(products.every((p) => p.area), 'every record has a navigation area');
 assert.deepEqual(products.filter((p) => p.supply_type === 'catalogue-table').map((p) => p.model).sort(), ['MLM System', 'Stopper Rod Drive'], 'only MLM and VUN4 publish model tables');
 assert.equal(byModel['Stopper Rod Drive'].size_table.rows.length, 4, 'four VUN4 types');
-assert.equal(byModel['Stopper Rod Drive'].size_table.rows[0].values['Peak Force'], '10 000 N', 'table text kept as printed');
+assert.equal(byModel['Stopper Rod Drive'].size_table.rows[0].values['Lực đỉnh'], '10 000 N', 'table values kept as printed; column label shown in Vietnamese (Peak Force)');
 // Mâu thuẫn nguồn hiện riêng (yêu cầu bàn giao của Codex).
 assert.ok(byModel['MLM System'].conflicts.some((c) => /20–160/.test(c) && /20–180/.test(c)), 'MLM 20–160 vs 20–180 mm');
 assert.ok(byModel['Wire Feeders'].conflicts.some((c) => /1–6 strand/.test(c)), 'wire feeder strands');

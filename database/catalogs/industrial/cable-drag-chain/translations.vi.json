@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "language": "vi",
+  "purpose": "Bản dịch tiếng Việt để hiển thị trong app cho nguyên văn tiếng Anh / tiếng Thổ Nhĩ Kỳ của catalogue CKS và Kasin. products.json giữ nguyên văn làm gốc. Không dịch mã series (CK…, CS…, X348…), mác thép, tên tài liệu nguồn.",
+  "translatedBy": "Claude, 2026-11-20 — chưa qua biên tập kỹ thuật KIDUCO",
+  "entries": {
+    "Fixed Frame": "Khung cố định (không mở)",
+    "PA6 %30 Fiber Glass": "PA6 + 30% sợi thủy tinh",
+    "PA6 With %30 Fiber Glass": "PA6 + 30% sợi thủy tinh",
+    "PA6 %30 Cam Elyaf": "PA6 + 30% sợi thủy tinh",
+    "Openable From Inner Side": "Mở được từ phía trong",
+    "Openable From Outside": "Mở được từ phía ngoài",
+    "Half Covered": "Che nửa",
+    "Open Frame": "Khung hở",
+    "Closed Cover": "Có nắp che kín",
+    "Aluminium Open Frame": "Khung hở, thanh ngang nhôm",
+    "Aluminium Closed Cover": "Che kín, thanh ngang nhôm",
+    "Aluminium Half Covered": "Che nửa, thanh ngang nhôm",
+    "Special Designed Aluminium": "Thanh ngang nhôm thiết kế đặc biệt",
+    "Zinc Coated Steel *Stainless Steel": "Thép mạ kẽm (*có loại thép không gỉ)",
+    "Double": "Đôi"
+  }
+}

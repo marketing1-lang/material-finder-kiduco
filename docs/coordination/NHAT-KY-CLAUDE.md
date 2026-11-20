@@ -13,6 +13,12 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-11-20 · Claude (hiển thị tiếng Việt cho các dòng còn lại có builder)
+- Đã làm: thêm `tools/lib/display-translations.js` (dịch khớp nguyên văn khi builder xuất dữ liệu app; bỏ qua id / url / model / name / brand; dịch tên cột và khóa `values{}` cùng lúc) và `translations.vi.json` cho Evertz (≈120 mục), VUHŽ (≈170), Cardan (≈70: mô tả kiểu trục MAINA / MAUD, tên cột có chú giải; giữ ký hiệu La / Lz / Tcs…), cáp xích CKS (kiểu khung, vật liệu), BEDA (môi chất, vật liệu), phớt Garlock (kiểu phớt, vật liệu). Mã nội bộ dùng cho bộ lọc (`descaling`, `plastic-heavy`…), tên tài liệu nguồn, tên dự án / khách hàng, chuẩn truyền thông giữ nguyên. Test chung `tools/tests/display-translations.test.js`.
+- Còn dở / bỏ qua: **dây tết chèn** không dịch ở builder vì `GLAND_PACKING_DATA` nằm trong baseline migration (runtime-parity) — cần quyết định riêng. Các dòng dữ liệu cũ không có builder (gioăng tấm KLINGER / Garlock / danh mục bổ sung ≈1.900 chuỗi, chủ yếu tên hóa chất; Chesterton, KTR, CinchSeal, béc phun…) chưa dịch. Các dòng ngoài màng bơm chưa có nút "Xem nguyên văn" (nguyên văn trong products.json và tài liệu PDF hãng).
+- Kiểm tra: validator; `tools/tests` (thêm display-translations); test build/UI của các dòng (sửa kỳ vọng "Peak Force" → "Lực đỉnh", "KIDUCO stock listing" → "Danh mục hàng KIDUCO").
+- Yêu cầu cho bên kia: Codex — khi đổi chữ nguyên văn trong `products.json` của các category trên, test `display-translations` sẽ báo mục dịch thừa; ghi vào nhật ký để Claude cập nhật bản dịch.
+
 ### 2026-11-20 · Claude (dòng màng bơm: hiển thị tiếng Việt)
 - Đã làm: chủ dự án phản ánh dữ liệu lẫn tiếng Anh / tiếng Việt. Thêm `database/catalogs/industrial/rubber-diaphragm/translations.vi.json` (≈460 mục, Anh → Việt) cho nguyên văn catalogue và ghi chú nghiên cứu; `products.json` **giữ nguyên tiếng Anh làm gốc**. Builder đưa bản dịch vào `app/rubber-diaphragm-data.js`; giao diện hiện tiếng Việt ở thẻ, bảng tra bơm, hộp chi tiết, so sánh; hộp chi tiết có nút "Xem nguyên văn tiếng Anh". Không dịch mã hàng, ký hiệu vật liệu, tiêu chuẩn / chứng nhận, model bơm. Chênh lệch nguồn tách "nhận định" và "vị trí nguồn" để dịch đúng.
 - Còn dở / bỏ qua: bản dịch do Claude làm, chưa qua biên tập kỹ thuật (ghi trong file và trong app). Các dòng Evertz, VUHŽ, Cardan… vẫn còn nguyên văn tiếng Anh — chưa làm.

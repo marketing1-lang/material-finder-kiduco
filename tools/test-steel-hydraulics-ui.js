@@ -65,7 +65,7 @@ async function scenario() {
   await set('hydraulicsFamily', 'descaling'); out.descaling = cards().length; out.typesAfterFamily = document.getElementById('hydraulicsType').options.length - 1; await reset();
   await set('hydraulicsLevel', 'part-number'); out.parts = models(); await reset();
   await set('hydraulicsSize', 'DN20'); out.dn20 = models(); await reset();
-  await set('hydraulicsControl', 'Electrical only'); out.electrical = models(); await reset();
+  await set('hydraulicsControl', 'Chỉ dùng điện'); out.electrical = models(); await reset();
   const search = document.getElementById('hydraulicsSearch');
   search.value = 'HE011628'; search.dispatchEvent(new Event('input', { bubbles: true })); await wait(150); out.searchPart = models(); await reset();
   out.afterReset = cards().length;

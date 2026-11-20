@@ -873,7 +873,7 @@ root.SEAL_DATA={
       "model": "111",
       "seal_family": "oil-seal",
       "seal_type": "Phớt dầu",
-      "configuration": "External lip seal",
+      "configuration": "Phớt môi lắp ngoài",
       "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
       "status": "needs-review",
       "stock_status": "Chưa xác nhận tồn kho",
@@ -921,7 +921,7 @@ root.SEAL_DATA={
       "model": "113",
       "seal_family": "oil-seal",
       "seal_type": "Phớt dầu",
-      "configuration": "External lip seal",
+      "configuration": "Phớt môi lắp ngoài",
       "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
       "status": "needs-review",
       "stock_status": "Chưa xác nhận tồn kho",
@@ -970,7 +970,7 @@ root.SEAL_DATA={
       "model": "123",
       "seal_family": "oil-seal",
       "seal_type": "Phớt dầu",
-      "configuration": "External lip seal",
+      "configuration": "Phớt môi lắp ngoài",
       "description": "Dòng phớt dầu/phớt trục quay được tổng hợp theo model để giữ chất bôi trơn và hạn chế chất bẩn xâm nhập.",
       "status": "needs-review",
       "stock_status": "Chưa xác nhận tồn kho",
@@ -1122,7 +1122,7 @@ root.SEAL_DATA={
       "axial_motion_mm": null,
       "materials": [
         "GYLON®",
-        "FKM gasket",
+        "Gioăng FKM",
         "316SS tùy cấu hình"
       ],
       "applications": [
@@ -1224,7 +1224,7 @@ root.SEAL_DATA={
         "316SS",
         "Alloy 20",
         "PTFE",
-        "Chrome oxide"
+        "Oxit crom"
       ],
       "applications": [
         "Máy khuấy",
@@ -1277,9 +1277,9 @@ root.SEAL_DATA={
       "materials": [
         "316SS",
         "Alloy 20",
-        "Silicon carbide",
+        "Cacbua silic",
         "Carbon",
-        "Tungsten carbide",
+        "Cacbua vonfram",
         "FKM",
         "Hastelloy C"
       ],
@@ -1384,7 +1384,7 @@ root.SEAL_DATA={
         "GYLON®",
         "FKM",
         "Hastelloy C",
-        "Chrome oxide"
+        "Oxit crom"
       ],
       "applications": [
         "Bơm chuyển dịch tích cực",
@@ -1490,8 +1490,8 @@ root.SEAL_DATA={
       "axial_motion_mm": null,
       "materials": [
         "316SS",
-        "Bronze",
-        "Carbon/Bronze",
+        "Đồng thanh (bronze)",
+        "Carbon / đồng thanh",
         "Hycar",
         "Neoprene",
         "FKM"
@@ -1533,7 +1533,7 @@ root.SEAL_DATA={
       "model": "PK",
       "seal_family": "mechanical-seal",
       "seal_type": "Phớt cơ khí",
-      "configuration": "Component face seal",
+      "configuration": "Phớt mặt dạng rời (component)",
       "description": "Dòng phớt cơ khí cho bơm, máy trộn, máy khuấy hoặc thiết bị quay, được tổng hợp theo model/cấu hình.",
       "status": "needs-review",
       "stock_status": "Chưa xác nhận tồn kho",
@@ -1629,7 +1629,7 @@ root.SEAL_DATA={
       "model": "Style 10",
       "seal_family": "mechanical-seal",
       "seal_type": "Phớt cơ khí",
-      "configuration": "Rotary component seal",
+      "configuration": "Phớt quay dạng rời (component)",
       "description": "Dòng phớt cơ khí cho bơm, máy trộn, máy khuấy hoặc thiết bị quay, được tổng hợp theo model/cấu hình.",
       "status": "needs-review",
       "stock_status": "Chưa xác nhận tồn kho",
@@ -1675,7 +1675,7 @@ root.SEAL_DATA={
       "model": "Style 16",
       "seal_family": "mechanical-seal",
       "seal_type": "Phớt cơ khí",
-      "configuration": "Outside-mounted component seal",
+      "configuration": "Phớt dạng rời lắp ngoài",
       "description": "Dòng phớt cơ khí cho bơm, máy trộn, máy khuấy hoặc thiết bị quay, được tổng hợp theo model/cấu hình.",
       "status": "needs-review",
       "stock_status": "Chưa xác nhận tồn kho",
@@ -1721,7 +1721,7 @@ root.SEAL_DATA={
       "model": "Style 60",
       "seal_family": "mechanical-seal",
       "seal_type": "Phớt cơ khí",
-      "configuration": "Rotary component seal",
+      "configuration": "Phớt quay dạng rời (component)",
       "description": "Dòng phớt cơ khí cho bơm, máy trộn, máy khuấy hoặc thiết bị quay, được tổng hợp theo model/cấu hình.",
       "status": "needs-review",
       "stock_status": "Chưa xác nhận tồn kho",
@@ -1767,7 +1767,7 @@ root.SEAL_DATA={
       "model": "Style 65",
       "seal_family": "mechanical-seal",
       "seal_type": "Phớt cơ khí",
-      "configuration": "High-temperature metal bellows rotary",
+      "configuration": "Phớt quay ống xếp kim loại chịu nhiệt cao",
       "description": "Dòng phớt cơ khí cho bơm, máy trộn, máy khuấy hoặc thiết bị quay, được tổng hợp theo model/cấu hình.",
       "status": "needs-review",
       "stock_status": "Chưa xác nhận tồn kho",
@@ -1814,7 +1814,7 @@ root.SEAL_DATA={
       "model": "Style 80",
       "seal_family": "mechanical-seal",
       "seal_type": "Phớt cơ khí",
-      "configuration": "Rotary component seal",
+      "configuration": "Phớt quay dạng rời (component)",
       "description": "Dòng phớt cơ khí cho bơm, máy trộn, máy khuấy hoặc thiết bị quay, được tổng hợp theo model/cấu hình.",
       "status": "needs-review",
       "stock_status": "Chưa xác nhận tồn kho",
@@ -1884,7 +1884,7 @@ root.SEAL_DATA={
         "Xi lanh khí nén",
         "Piston",
         "Cần",
-        "Plunger",
+        "Piston trụ (plunger)",
         "Máy ép",
         "Bơm chuyển dịch"
       ],
@@ -1919,7 +1919,7 @@ root.SEAL_DATA={
       "model": "Style 9220",
       "seal_family": "hydraulic-seal",
       "seal_type": "Phớt thủy lực",
-      "configuration": "U-Seal polyurethane 90 durometer",
+      "configuration": "Phớt chữ U polyurethane độ cứng 90",
       "description": "Dòng phớt cho thiết bị tịnh tiến thủy lực, piston, cần hoặc plunger.",
       "status": "deprecated",
       "stock_status": "Chưa xác nhận tồn kho",
@@ -1934,14 +1934,14 @@ root.SEAL_DATA={
       "runout_max_mm": null,
       "axial_motion_mm": null,
       "materials": [
-        "GARTHANE™ polyurethane"
+        "Polyurethane GARTHANE™"
       ],
       "applications": [
-        "Plunger",
+        "Piston trụ (plunger)",
         "Piston",
-        "Ram",
-        "Rod",
-        "Wiper ring"
+        "Xi lanh ram",
+        "Cần (rod)",
+        "Vòng gạt bụi"
       ],
       "features": [
         "Ngừng bán từ 2025-03-07"

@@ -24,8 +24,8 @@ root.STEEL_HYDRAULICS_DATA={
       "references": [
         {
           "customer": "Saarstahl",
-          "country": "Germany",
-          "application": "Billet descaling, fully automatic, variable motorized adjustment",
+          "country": "Đức",
+          "application": "Tẩy gỉ phôi billet, hoàn toàn tự động, điều chỉnh vô cấp bằng động cơ",
           "design_pressure": "PN 250",
           "working_pressure_bar": [
             210
@@ -34,8 +34,8 @@ root.STEEL_HYDRAULICS_DATA={
         },
         {
           "customer": "Salzgitter Mannesmann",
-          "country": "Germany",
-          "application": "Heavy plate mill, primary and secondary descaler",
+          "country": "Đức",
+          "application": "Máy cán thép tấm dày, bộ tẩy gỉ sơ cấp và thứ cấp",
           "design_pressure": "PN 475",
           "working_pressure_bar": [
             400,
@@ -46,8 +46,8 @@ root.STEEL_HYDRAULICS_DATA={
         },
         {
           "customer": "Rotek Inc.",
-          "country": "USA",
-          "application": "Ring rolling mill, plug & play ring descaling",
+          "country": "Mỹ",
+          "application": "Máy cán vòng, bộ tẩy gỉ vòng lắp đặt nhanh (plug & play)",
           "design_pressure": "PN 100",
           "working_pressure_bar": [
             90
@@ -57,8 +57,8 @@ root.STEEL_HYDRAULICS_DATA={
         },
         {
           "customer": "TATA Steel",
-          "country": "Netherlands",
-          "application": "Hot rolling mill, plug & play system, 5 descaling cassettes",
+          "country": "Hà Lan",
+          "application": "Máy cán nóng, hệ thống lắp đặt nhanh (plug & play), 5 hộp tẩy gỉ",
           "design_pressure": "PN 320",
           "working_pressure_bar": [
             160
@@ -67,8 +67,8 @@ root.STEEL_HYDRAULICS_DATA={
         },
         {
           "customer": "ThyssenKrupp Gerlach",
-          "country": "Germany",
-          "application": "Forging descaling, 7 s pulse, 24/7",
+          "country": "Đức",
+          "application": "Tẩy gỉ trong rèn, xung 7 s, chạy 24/7",
           "design_pressure": "PN 350",
           "working_pressure_bar": [
             300
@@ -81,26 +81,26 @@ root.STEEL_HYDRAULICS_DATA={
       ],
       "spec": {
         "service_life_claim_multiplier": 5,
-        "media_condition": "Heavily contaminated",
+        "media_condition": "Nhiễm bẩn nặng",
         "valve_principles": [
-          "Tight-sealing seat valve",
-          "Soft-switching spool valve"
+          "Van ghế kín khít",
+          "Van con trượt chuyển mạch êm"
         ],
         "features": [
-          "Soft-seat technology",
-          "Anti-water-hammer design",
-          "CFD flow optimization"
+          "Công nghệ đế mềm",
+          "Thiết kế chống búa nước",
+          "Tối ưu dòng chảy bằng mô phỏng CFD"
         ],
-        "construction": "Cartridge design in stainless steel; simple exchange",
+        "construction": "Kiểu cartridge thép không gỉ, thay nhanh",
         "opening_characteristic": [
-          "0–20 %: prefilling zone",
-          "21–99 %: acceleration / prefilling zone",
-          "100 %: full opening"
+          "0–20 %: vùng nạp trước",
+          "21–99 %: vùng tăng tốc / nạp trước",
+          "100 %: mở hoàn toàn"
         ],
         "safety_features": [
-          "3-fold safety: back-up ring, gasket and installation protection in one",
-          "Valve piston arranged in flow direction, led over guide rings",
-          "Wear-resistant valve seat"
+          "An toàn 3 lớp: vòng chặn, gioăng và bảo vệ lắp đặt trong một chi tiết",
+          "Piston van đặt theo chiều dòng chảy, dẫn hướng bằng vòng dẫn",
+          "Đế van chịu mài mòn"
         ]
       },
       "image": null,
@@ -145,8 +145,8 @@ root.STEEL_HYDRAULICS_DATA={
       "references": [
         {
           "customer": "Saarstahl",
-          "country": "Germany",
-          "application": "Billet descaling, fully automatic, variable motorized adjustment",
+          "country": "Đức",
+          "application": "Tẩy gỉ phôi billet, hoàn toàn tự động, điều chỉnh vô cấp bằng động cơ",
           "design_pressure": "PN 250",
           "working_pressure_bar": [
             210
@@ -155,8 +155,8 @@ root.STEEL_HYDRAULICS_DATA={
         },
         {
           "customer": "Salzgitter Mannesmann",
-          "country": "Germany",
-          "application": "Heavy plate mill, primary and secondary descaler",
+          "country": "Đức",
+          "application": "Máy cán thép tấm dày, bộ tẩy gỉ sơ cấp và thứ cấp",
           "design_pressure": "PN 475",
           "working_pressure_bar": [
             400,
@@ -167,8 +167,8 @@ root.STEEL_HYDRAULICS_DATA={
         },
         {
           "customer": "Rotek Inc.",
-          "country": "USA",
-          "application": "Ring rolling mill, plug & play ring descaling",
+          "country": "Mỹ",
+          "application": "Máy cán vòng, bộ tẩy gỉ vòng lắp đặt nhanh (plug & play)",
           "design_pressure": "PN 100",
           "working_pressure_bar": [
             90
@@ -181,18 +181,18 @@ root.STEEL_HYDRAULICS_DATA={
         "Cụm van tẩy gỉ cho nhà máy mới hoặc cải tạo nơi không gian lắp đặt hạn chế"
       ],
       "spec": {
-        "body_material": "Forged stainless steel",
-        "space_requirement_claim": "3x less",
+        "body_material": "Thép không gỉ rèn",
+        "space_requirement_claim": "ít hơn 3 lần",
         "integrated_functions": [
-          "1000 µm high-pressure strainer",
-          "Manual shut-off valve",
-          "2/2-way valve",
-          "Prefilling device"
+          "Lưới lọc cao áp 1000 µm",
+          "Van khóa tay",
+          "Van 2/2 ngả",
+          "Thiết bị nạp trước"
         ],
         "design_standard": "PED 2014/68/EU",
         "flange_connection_points": 2,
-        "interconnecting_piping": "None (all interconnecting holes inside the forged housing)",
-        "space_saving_claim": "More than 300 % space savings",
+        "interconnecting_piping": "Không có (mọi lỗ nối nằm trong thân rèn)",
+        "space_saving_claim": "Tiết kiệm diện tích hơn 300 %",
         "illustrated_installation_length_m": {
           "HP²compact": 1.2,
           "Conventional design": 3.6
@@ -240,8 +240,8 @@ root.STEEL_HYDRAULICS_DATA={
       "references": [
         {
           "customer": "TATA Steel",
-          "country": "Netherlands",
-          "application": "Hot rolling mill, plug & play system, 5 descaling cassettes",
+          "country": "Hà Lan",
+          "application": "Máy cán nóng, hệ thống lắp đặt nhanh (plug & play), 5 hộp tẩy gỉ",
           "design_pressure": "PN 320",
           "working_pressure_bar": [
             160
@@ -255,9 +255,9 @@ root.STEEL_HYDRAULICS_DATA={
       "spec": {
         "published_savings_percent": 50,
         "published_savings_scope": [
-          "Power",
-          "Water",
-          "Material"
+          "Điện năng",
+          "Nước",
+          "Vật liệu"
         ],
         "referenced_rolling_lines": [
           "CSP",
@@ -309,11 +309,11 @@ root.STEEL_HYDRAULICS_DATA={
         "Bảo vệ bơm ly tâm cao áp trong hệ thống tẩy gỉ"
       ],
       "spec": {
-        "protected_pump_type": "High-pressure centrifugal pump",
+        "protected_pump_type": "Bơm ly tâm cao áp",
         "minimum_flow_deviation_max_percent": 5,
         "valve_technology": "HP²duraseal",
-        "pressure_reduction_element": "Multistage orifice",
-        "design": "Length- and pressure-variable custom design",
+        "pressure_reduction_element": "Tiết lưu nhiều cấp",
+        "design": "Thiết kế riêng theo chiều dài và áp suất",
         "amortization_claim_months_max": 12
       },
       "image": "assets/steel-hydraulics/evertz-hydrotechnik-eht-min-flow.webp",
@@ -357,8 +357,8 @@ root.STEEL_HYDRAULICS_DATA={
       "references": [
         {
           "customer": "TATA Steel",
-          "country": "Netherlands",
-          "application": "Hot rolling mill, plug & play system, 5 descaling cassettes",
+          "country": "Hà Lan",
+          "application": "Máy cán nóng, hệ thống lắp đặt nhanh (plug & play), 5 hộp tẩy gỉ",
           "design_pressure": "PN 320",
           "working_pressure_bar": [
             160
@@ -372,14 +372,14 @@ root.STEEL_HYDRAULICS_DATA={
       "spec": {
         "width_adaptive": true,
         "control_modes": [
-          "Multizonal on/off",
-          "Stepless"
+          "Bật/tắt theo nhiều vùng",
+          "Điều chỉnh vô cấp"
         ],
-        "valve_integration": "Fully integrated electro-hydraulic valve technology",
+        "valve_integration": "Công nghệ van điện – thủy lực tích hợp hoàn toàn",
         "replaceable_wear_components": true,
-        "nozzle_protection": "Fully encapsulated nozzles",
-        "spray_area_construction": "No welds in the impacted spray area",
-        "impact_control": "Constant impact due to height adjustment"
+        "nozzle_protection": "Béc được bọc kín hoàn toàn",
+        "spray_area_construction": "Không có mối hàn trong vùng chịu tia phun",
+        "impact_control": "Lực đập ổn định nhờ điều chỉnh chiều cao"
       },
       "image": "assets/steel-hydraulics/evertz-hydrotechnik-esd-selective-descaling.webp",
       "sources": [
@@ -425,18 +425,18 @@ root.STEEL_HYDRAULICS_DATA={
         "Hệ thống tẩy gỉ cao áp có bình tích áp cho dây chuyền cán"
       ],
       "spec": {
-        "pump_type": "High-pressure centrifugal pumps",
+        "pump_type": "Bơm ly tâm cao áp",
         "accumulator": true,
         "published_components": [
-          "Filter station",
-          "Pump station",
-          "Min-flow valve with pressure-reducing orifice",
-          "Descaling valve",
-          "Descaling ramp or selective descaling"
+          "Trạm lọc",
+          "Trạm bơm",
+          "Van lưu lượng tối thiểu kèm tiết lưu giảm áp",
+          "Van tẩy gỉ",
+          "Giàn phun tẩy gỉ hoặc tẩy gỉ chọn vùng"
         ],
         "brochure_additional_components": [
-          "Accumulator shut-off valve",
-          "High-pressure accumulator / accumulator unit"
+          "Van khóa bình tích áp",
+          "Bình tích áp cao áp / cụm tích áp"
         ]
       },
       "image": "assets/steel-hydraulics/evertz-hydrotechnik-descaling-system-01.webp",
@@ -482,13 +482,13 @@ root.STEEL_HYDRAULICS_DATA={
         "Tẩy gỉ trực tiếp bằng bơm piston/plunger cao áp"
       ],
       "spec": {
-        "pump_type": "High-pressure plunger pumps",
+        "pump_type": "Bơm piston cao áp",
         "published_components": [
-          "Filter station",
-          "HP piston-pump station",
-          "Pump unloading valve",
-          "Descaling valve",
-          "Descaler with variable adjustment"
+          "Trạm lọc",
+          "Trạm bơm piston cao áp",
+          "Van xả tải bơm",
+          "Van tẩy gỉ",
+          "Bộ tẩy gỉ điều chỉnh được"
         ]
       },
       "image": "assets/steel-hydraulics/evertz-hydrotechnik-descaling-system-02.webp",
@@ -526,18 +526,18 @@ root.STEEL_HYDRAULICS_DATA={
       "nominal_sizes": [],
       "control_medium": "",
       "activation": [
-        "Directly controlled"
+        "Điều khiển trực tiếp"
       ],
       "spray_media": [
-        "Rolling oil"
+        "Dầu cán"
       ],
       "processes": [],
       "limits": [],
       "references": [
         {
-          "customer": "Aluminium cold rolling mill (6Hi)",
-          "country": "Thailand",
-          "application": "5-rowed spray bar: roll cooling, gap lubrication, cool & hot edge, entry side",
+          "customer": "Máy cán nguội nhôm (6Hi)",
+          "country": "Thái Lan",
+          "application": "Thanh phun 5 hàng: làm mát trục, bôi trơn khe cán, mép nguội & mép nóng, phía vào",
           "spray_valve": "Coolectro®",
           "pitch_mm": [
             26,
@@ -546,9 +546,9 @@ root.STEEL_HYDRAULICS_DATA={
           "page": 40
         },
         {
-          "customer": "Copper rolling mill (6Hi)",
-          "country": "China",
-          "application": "4 spray bars + terminal box: roll cooling & gap lubrication, entry & exit side",
+          "customer": "Máy cán đồng (6Hi)",
+          "country": "Trung Quốc",
+          "application": "4 thanh phun + hộp đấu dây: làm mát trục & bôi trơn khe cán, phía vào & phía ra",
           "spray_valve": "Coolectro®",
           "pitch_mm": [
             52,
@@ -564,35 +564,35 @@ root.STEEL_HYDRAULICS_DATA={
       ],
       "spec": {
         "spray_valve": "Coolectro®",
-        "pilot_valve_location": "Implemented in spray bar body (fully enclosed system with separate E-chamber)",
-        "electrical_connection": "Electric cable harness i-Con® / E-plug IP68",
-        "control_cabinet": "Compact control cabinet",
+        "pilot_valve_location": "Đặt trong thân giàn phun (hệ kín hoàn toàn, có khoang điện riêng)",
+        "electrical_connection": "Bó cáp điện i-Con® / đầu cắm E-plug IP68",
+        "control_cabinet": "Tủ điều khiển gọn",
         "control_cabinet_protocols": [
           "PROFIBUS",
           "PROFINET",
           "Ethernet",
           "EtherCAT",
-          "Customer-specific"
+          "Theo yêu cầu khách hàng"
         ],
-        "response": "Extremely short response time",
+        "response": "Thời gian đáp ứng cực ngắn",
         "pwm_suitable": true,
-        "pilot_circuit_filter": "Filter for internal medium, e.g. 25 µm",
+        "pilot_circuit_filter": "Lọc môi chất nội bộ, ví dụ 25 µm",
         "spray_bar_body_options": [
-          "Solid material",
-          "Welded profile",
-          "Profile (semi-finished)",
-          "Steel / stainless steel / aluminium"
+          "Phôi đặc",
+          "Thép hình hàn",
+          "Thép hình (bán thành phẩm)",
+          "Thép / thép không gỉ / nhôm"
         ],
         "medium_connection_options": [
-          "Standard flange (SAE, FA, DIN-ISO, ANSI, etc.)",
-          "Threads",
-          "Hole pattern",
-          "Welded special solutions"
+          "Mặt bích tiêu chuẩn (SAE, FA, DIN-ISO, ANSI…)",
+          "Ren",
+          "Mẫu lỗ bắt",
+          "Giải pháp hàn đặc biệt"
         ],
         "spray_bar_rows": [
-          "1-rowed",
-          "2-rowed",
-          "3-rowed"
+          "1 hàng",
+          "2 hàng",
+          "3 hàng"
         ],
         "spray_valve_to_nozzle_ratios": [
           "1:1",
@@ -600,15 +600,15 @@ root.STEEL_HYDRAULICS_DATA={
           "1:3"
         ],
         "optional_features": [
-          "Liquid sensor",
-          "Magnetic separator",
-          "Cable break monitoring",
-          "Pressure measurement",
-          "Temperature measurement",
-          "Automatic drainage",
-          "Worst case pipe filter"
+          "Cảm biến chất lỏng",
+          "Bộ tách từ",
+          "Giám sát đứt cáp",
+          "Đo áp suất",
+          "Đo nhiệt độ",
+          "Xả tự động",
+          "Lọc đường ống dự phòng (worst case)"
         ],
-        "multi_chamber_design": "Different spray pressures and temperatures in one multi-chamber spray bar"
+        "multi_chamber_design": "Nhiều áp suất và nhiệt độ phun trên cùng một giàn nhiều khoang"
       },
       "image": null,
       "sources": [
@@ -644,18 +644,18 @@ root.STEEL_HYDRAULICS_DATA={
       "stock_status": "Chưa xác nhận tồn kho",
       "data_authority": "",
       "nominal_sizes": [],
-      "control_medium": "Compressed air",
+      "control_medium": "Khí nén",
       "activation": [
-        "Directly controlled"
+        "Điều khiển trực tiếp"
       ],
       "spray_media": [],
       "processes": [],
       "limits": [],
       "references": [
         {
-          "customer": "Aluminium hot strip mill 1+1+5 (4Hi)",
-          "country": "China",
-          "application": "Roll cooling & gap lubrication, entry & exit side; 8 + 18 spray bars EPSd",
+          "customer": "Máy cán nóng băng nhôm 1+1+5 (4Hi)",
+          "country": "Trung Quốc",
+          "application": "Làm mát trục & bôi trơn khe cán, phía vào & phía ra; 8 + 18 thanh phun EPSd",
           "spray_valve": "Phragmspray®",
           "pitch_mm": [
             50
@@ -663,9 +663,9 @@ root.STEEL_HYDRAULICS_DATA={
           "page": 41
         },
         {
-          "customer": "Aluminium finishing mill HFM (4Hi)",
+          "customer": "Máy cán tinh nhôm HFM (4Hi)",
           "country": "Croatia",
-          "application": "3-rowed spray bar for roll cooling, entry & exit side (solid design)",
+          "application": "Thanh phun 3 hàng làm mát trục, phía vào & phía ra (thiết kế khối liền)",
           "spray_valve": "Phragmspray®",
           "pitch_mm": [
             75
@@ -679,34 +679,34 @@ root.STEEL_HYDRAULICS_DATA={
         "Làm mát dải trước hoặc sau giá cán"
       ],
       "spec": {
-        "electrical_connection": "i-Con® electrical plug IP68",
-        "pilot_circuit_filter": "Compressed air filter",
-        "control_cabinet": "Compact pneumatic control cabinet",
+        "electrical_connection": "Đầu cắm điện i-Con® IP68",
+        "pilot_circuit_filter": "Lọc khí nén",
+        "control_cabinet": "Tủ điều khiển khí nén gọn",
         "control_cabinet_protocols": [
           "PROFIBUS",
           "PROFINET",
           "Ethernet",
           "EtherCAT",
-          "Customer-specific"
+          "Theo yêu cầu khách hàng"
         ],
-        "response": "Extremely short response time",
-        "dirt_tolerance": "Reliable even with large amounts of dirt",
+        "response": "Thời gian đáp ứng cực ngắn",
+        "dirt_tolerance": "Tin cậy ngay cả khi nhiều cặn bẩn",
         "spray_bar_body_options": [
-          "Solid material",
-          "Welded profile",
-          "Profile (semi-finished)",
-          "Steel / stainless steel / aluminium"
+          "Phôi đặc",
+          "Thép hình hàn",
+          "Thép hình (bán thành phẩm)",
+          "Thép / thép không gỉ / nhôm"
         ],
         "medium_connection_options": [
-          "Standard flange (SAE, FA, DIN-ISO, ANSI, etc.)",
-          "Threads",
-          "Hole pattern",
-          "Welded special solutions"
+          "Mặt bích tiêu chuẩn (SAE, FA, DIN-ISO, ANSI…)",
+          "Ren",
+          "Mẫu lỗ bắt",
+          "Giải pháp hàn đặc biệt"
         ],
         "spray_bar_rows": [
-          "1-rowed",
-          "2-rowed",
-          "3-rowed"
+          "1 hàng",
+          "2 hàng",
+          "3 hàng"
         ],
         "spray_valve_to_nozzle_ratios": [
           "1:1",
@@ -714,15 +714,15 @@ root.STEEL_HYDRAULICS_DATA={
           "1:3"
         ],
         "optional_features": [
-          "Liquid sensor",
-          "Magnetic separator",
-          "Cable break monitoring",
-          "Pressure measurement",
-          "Temperature measurement",
-          "Automatic drainage",
-          "Worst case pipe filter"
+          "Cảm biến chất lỏng",
+          "Bộ tách từ",
+          "Giám sát đứt cáp",
+          "Đo áp suất",
+          "Đo nhiệt độ",
+          "Xả tự động",
+          "Lọc đường ống dự phòng (worst case)"
         ],
-        "multi_chamber_design": "Different spray pressures and temperatures in one multi-chamber spray bar"
+        "multi_chamber_design": "Nhiều áp suất và nhiệt độ phun trên cùng một giàn nhiều khoang"
       },
       "image": null,
       "sources": [
@@ -759,18 +759,18 @@ root.STEEL_HYDRAULICS_DATA={
       "stock_status": "Chưa xác nhận tồn kho",
       "data_authority": "",
       "nominal_sizes": [],
-      "control_medium": "Compressed air",
+      "control_medium": "Khí nén",
       "activation": [
-        "Remotely controlled"
+        "Điều khiển từ xa"
       ],
       "spray_media": [],
       "processes": [],
       "limits": [],
       "references": [
         {
-          "customer": "Strip & intermediate mill cooling (ECO design)",
-          "country": "China",
-          "application": "14 + 12 spray bars EPSr ECO",
+          "customer": "Làm mát băng & giá cán trung gian (thiết kế ECO)",
+          "country": "Trung Quốc",
+          "application": "14 + 12 thanh phun EPSr ECO",
           "spray_valve": "Phragmspray®",
           "pitch_mm": [
             100
@@ -778,9 +778,9 @@ root.STEEL_HYDRAULICS_DATA={
           "page": 41
         },
         {
-          "customer": "Steel cold reversing mill, 2 stands (4Hi)",
-          "country": "Vietnam",
-          "application": "Spray frame for roll cooling & gap lubrication, entry & exit side (ECO design)",
+          "customer": "Máy cán nguội đảo chiều thép, 2 giá (4Hi)",
+          "country": "Việt Nam",
+          "application": "Khung phun làm mát trục & bôi trơn khe cán, phía vào & phía ra (thiết kế ECO)",
           "spray_valve": "Pistonspray®",
           "pitch_mm": [
             52,
@@ -793,34 +793,34 @@ root.STEEL_HYDRAULICS_DATA={
         "Làm mát trục cán chọn vùng với cụm điều khiển từ xa"
       ],
       "spec": {
-        "pilot_valve_location": "Placed externally in control cabinet",
-        "pneumatic_connection": "Hose bundles MK7 / MK31",
-        "control_cabinet": "Compact pneumatic control cabinet",
+        "pilot_valve_location": "Đặt bên ngoài, trong tủ điều khiển",
+        "pneumatic_connection": "Bó ống khí MK7 / MK31",
+        "control_cabinet": "Tủ điều khiển khí nén gọn",
         "control_cabinet_protocols": [
           "PROFIBUS",
           "PROFINET",
           "Ethernet",
           "EtherCAT",
-          "Customer-specific"
+          "Theo yêu cầu khách hàng"
         ],
-        "dirt_tolerance": "Reliable even with largest amounts of dirt",
-        "eco_version": "Also available as ECO system",
+        "dirt_tolerance": "Tin cậy ngay cả khi rất nhiều cặn bẩn",
+        "eco_version": "Có phiên bản ECO",
         "spray_bar_body_options": [
-          "Solid material",
-          "Welded profile",
-          "Profile (semi-finished)",
-          "Steel / stainless steel / aluminium"
+          "Phôi đặc",
+          "Thép hình hàn",
+          "Thép hình (bán thành phẩm)",
+          "Thép / thép không gỉ / nhôm"
         ],
         "medium_connection_options": [
-          "Standard flange (SAE, FA, DIN-ISO, ANSI, etc.)",
-          "Threads",
-          "Hole pattern",
-          "Welded special solutions"
+          "Mặt bích tiêu chuẩn (SAE, FA, DIN-ISO, ANSI…)",
+          "Ren",
+          "Mẫu lỗ bắt",
+          "Giải pháp hàn đặc biệt"
         ],
         "spray_bar_rows": [
-          "1-rowed",
-          "2-rowed",
-          "3-rowed"
+          "1 hàng",
+          "2 hàng",
+          "3 hàng"
         ],
         "spray_valve_to_nozzle_ratios": [
           "1:1",
@@ -828,15 +828,15 @@ root.STEEL_HYDRAULICS_DATA={
           "1:3"
         ],
         "optional_features": [
-          "Liquid sensor",
-          "Magnetic separator",
-          "Cable break monitoring",
-          "Pressure measurement",
-          "Temperature measurement",
-          "Automatic drainage",
-          "Worst case pipe filter"
+          "Cảm biến chất lỏng",
+          "Bộ tách từ",
+          "Giám sát đứt cáp",
+          "Đo áp suất",
+          "Đo nhiệt độ",
+          "Xả tự động",
+          "Lọc đường ống dự phòng (worst case)"
         ],
-        "multi_chamber_design": "Different spray pressures and temperatures in one multi-chamber spray bar"
+        "multi_chamber_design": "Nhiều áp suất và nhiệt độ phun trên cùng một giàn nhiều khoang"
       },
       "image": null,
       "sources": [
@@ -875,12 +875,12 @@ root.STEEL_HYDRAULICS_DATA={
         "DN12",
         "DN16"
       ],
-      "control_medium": "Electrical only",
+      "control_medium": "Chỉ dùng điện",
       "activation": [],
       "spray_media": [],
       "processes": [
-        "Cold aluminium rolling",
-        "Non-ferrous metal rolling"
+        "Cán nguội nhôm",
+        "Cán kim loại màu"
       ],
       "limits": [],
       "references": [],
@@ -888,18 +888,18 @@ root.STEEL_HYDRAULICS_DATA={
         "Điều khiển chọn vùng dầu cán cho cán nguội nhôm và kim loại màu"
       ],
       "spec": {
-        "spray_medium_condition": "Clean rolling oil",
+        "spray_medium_condition": "Dầu cán sạch",
         "pitch_min_exclusive_mm": 25,
         "switching_frequency_max_hz": 10,
         "pilot_power_w": 2,
         "pwm_suitable": true,
         "flow_rate_l_min": 100,
-        "flow_rate_medium": "Rolling oil",
+        "flow_rate_medium": "Dầu cán",
         "brochure_spray_media": [
-          "Rolling oil",
-          "Kerosene"
+          "Dầu cán",
+          "Dầu hỏa (kerosene)"
         ],
-        "dynamic_area_seals": "Without gaskets in dynamic areas"
+        "dynamic_area_seals": "Không có gioăng ở vùng chuyển động"
       },
       "image": "assets/steel-hydraulics/evertz-hydrotechnik-coolectro.webp",
       "sources": [
@@ -938,22 +938,22 @@ root.STEEL_HYDRAULICS_DATA={
         "DN12",
         "DN16"
       ],
-      "control_medium": "Electrical only",
+      "control_medium": "Chỉ dùng điện",
       "activation": [],
       "spray_media": [],
       "processes": [
-        "Cold steel rolling",
-        "Hot aluminium rolling"
+        "Cán nguội thép",
+        "Cán nóng nhôm"
       ],
       "limits": [
         {
-          "source": "Current product page",
+          "source": "Trang sản phẩm hiện hành",
           "pitch_min_exclusive_mm": 25,
           "switching_frequency_max_hz": 10,
           "qualifier": ""
         },
         {
-          "source": "2020 product brochure, printed page 37",
+          "source": "Brochure 2020, trang 37",
           "pitch_min_exclusive_mm": 50,
           "switching_frequency_max_hz": 5,
           "qualifier": ""
@@ -965,14 +965,14 @@ root.STEEL_HYDRAULICS_DATA={
         "Làm mát trục cán nóng nhôm"
       ],
       "spec": {
-        "spray_medium_condition": "Contaminated media",
+        "spray_medium_condition": "Môi chất nhiễm bẩn",
         "pilot_power_w": 8,
         "pwm_suitable": true,
         "flow_rate_l_min": 130,
         "brochure_spray_media": [
-          "Emulsion"
+          "Nhũ tương"
         ],
-        "dynamic_area_seals": "Without gaskets in dynamic areas"
+        "dynamic_area_seals": "Không có gioăng ở vùng chuyển động"
       },
       "image": "assets/steel-hydraulics/evertz-hydrotechnik-coolectro-pro.webp",
       "sources": [
@@ -1011,28 +1011,28 @@ root.STEEL_HYDRAULICS_DATA={
       "nominal_sizes": [
         "DN16"
       ],
-      "control_medium": "Compressed air",
+      "control_medium": "Khí nén",
       "activation": [
-        "Directly controlled",
-        "Remotely controlled"
+        "Điều khiển trực tiếp",
+        "Điều khiển từ xa"
       ],
       "spray_media": [],
       "processes": [
-        "Hot aluminium rolling",
-        "Cold steel rolling"
+        "Cán nóng nhôm",
+        "Cán nguội thép"
       ],
       "limits": [
         {
-          "source": "Current product page",
+          "source": "Trang sản phẩm hiện hành",
           "pitch_min_exclusive_mm": null,
           "switching_frequency_max_hz": 3,
-          "qualifier": "Directly controlled systems"
+          "qualifier": "Hệ điều khiển trực tiếp"
         },
         {
-          "source": "2020 product brochure, printed page 37",
+          "source": "Brochure 2020, trang 37",
           "pitch_min_exclusive_mm": null,
           "switching_frequency_max_hz": 2,
-          "qualifier": "Directly controlled systems"
+          "qualifier": "Hệ điều khiển trực tiếp"
         }
       ],
       "references": [],
@@ -1041,15 +1041,15 @@ root.STEEL_HYDRAULICS_DATA={
         "Làm mát trục cán nóng nhôm"
       ],
       "spec": {
-        "spray_medium_condition": "Extremely contaminated media",
+        "spray_medium_condition": "Môi chất nhiễm bẩn rất nặng",
         "pitch_min_exclusive_mm": 50,
         "pilot_power_w": 2,
-        "diaphragm_material": "Multistage stainless steel",
+        "diaphragm_material": "Thép không gỉ nhiều tầng (multistage)",
         "flow_rate_l_min": 100,
         "brochure_spray_media": [
-          "Heavily polluted emulsion"
+          "Nhũ tương nhiễm bẩn nặng"
         ],
-        "seal_principle": "Multi-stage stainless steel membrane as hermetic gasket"
+        "seal_principle": "Màng thép không gỉ nhiều tầng làm gioăng kín tuyệt đối"
       },
       "image": "assets/steel-hydraulics/evertz-hydrotechnik-phragmspray.webp",
       "sources": [
@@ -1087,14 +1087,14 @@ root.STEEL_HYDRAULICS_DATA={
       "nominal_sizes": [
         "DN16"
       ],
-      "control_medium": "Compressed air",
+      "control_medium": "Khí nén",
       "activation": [
-        "Directly controlled"
+        "Điều khiển trực tiếp"
       ],
       "spray_media": [],
       "processes": [
-        "Hot aluminium rolling",
-        "Cold steel rolling"
+        "Cán nóng nhôm",
+        "Cán nguội thép"
       ],
       "limits": [],
       "references": [],
@@ -1103,11 +1103,11 @@ root.STEEL_HYDRAULICS_DATA={
         "Làm mát trục cán nóng nhôm"
       ],
       "spec": {
-        "spray_medium_condition": "Extremely contaminated media",
+        "spray_medium_condition": "Môi chất nhiễm bẩn rất nặng",
         "pitch_min_exclusive_mm": 50,
         "switching_frequency_max_hz": 3,
         "pilot_power_w": 8,
-        "diaphragm_material": "Multistage stainless steel"
+        "diaphragm_material": "Thép không gỉ nhiều tầng (multistage)"
       },
       "image": "assets/steel-hydraulics/evertz-hydrotechnik-phragmspray.webp",
       "sources": [
@@ -1141,17 +1141,17 @@ root.STEEL_HYDRAULICS_DATA={
         "DN16",
         "DN20"
       ],
-      "control_medium": "Compressed air",
+      "control_medium": "Khí nén",
       "activation": [
-        "Remotely controlled",
-        "Directly controlled"
+        "Điều khiển từ xa",
+        "Điều khiển trực tiếp"
       ],
       "spray_media": [
-        "Emulsion"
+        "Nhũ tương"
       ],
       "processes": [
-        "Hot aluminium rolling",
-        "Cold steel rolling"
+        "Cán nóng nhôm",
+        "Cán nguội thép"
       ],
       "limits": [],
       "references": [],
@@ -1165,13 +1165,13 @@ root.STEEL_HYDRAULICS_DATA={
         "pilot_power_w": 2,
         "flow_rate_l_min": 100,
         "brochure_spray_media": [
-          "Emulsion",
-          "Rolling oil"
+          "Nhũ tương",
+          "Dầu cán"
         ],
-        "brochure_control_medium": "Compressed air / internal medium",
+        "brochure_control_medium": "Khí nén / môi chất nội bộ",
         "suitable_for": [
-          "Systems with low working pressure (spray medium)",
-          "Systems with low control pressure (compressed air)"
+          "Hệ có áp suất làm việc thấp (môi chất phun)",
+          "Hệ có áp suất điều khiển thấp (khí nén)"
         ]
       },
       "image": "assets/steel-hydraulics/evertz-hydrotechnik-pistonspray.webp",
@@ -1213,16 +1213,16 @@ root.STEEL_HYDRAULICS_DATA={
         "DN16",
         "DN20"
       ],
-      "control_medium": "Compressed air",
+      "control_medium": "Khí nén",
       "activation": [
-        "Directly controlled"
+        "Điều khiển trực tiếp"
       ],
       "spray_media": [
-        "Emulsion"
+        "Nhũ tương"
       ],
       "processes": [
-        "Hot aluminium rolling",
-        "Cold steel rolling"
+        "Cán nóng nhôm",
+        "Cán nguội thép"
       ],
       "limits": [],
       "references": [],
@@ -1273,10 +1273,10 @@ root.STEEL_HYDRAULICS_DATA={
         "Điều khiển độ phẳng dải cán"
       ],
       "spec": {
-        "spray_pattern": "Stable and reproducible",
-        "mounting_feature": "Machined nozzle cover for tolerance-free positioning",
+        "spray_pattern": "Ổn định, lặp lại được",
+        "mounting_feature": "Nắp béc gia công cơ khí, định vị không dung sai",
         "pitch_min_mm": 25,
-        "pitch_condition": "≥ 25 mm at 1:1 control; variable number of rows"
+        "pitch_condition": "≥ 25 mm khi điều khiển 1:1; số hàng thay đổi được"
       },
       "image": "assets/steel-hydraulics/evertz-hydrotechnik-i-jet.webp",
       "sources": [
@@ -1309,7 +1309,7 @@ root.STEEL_HYDRAULICS_DATA={
       "description": "Piston cho van thủy lực DN16 tỷ lệ 2:1 dùng trong truyền động thủy lực dầu, được KIDUCO công bố trong danh sách sản phẩm tồn kho.",
       "status": "needs-review",
       "stock_status": "Chưa xác nhận tồn kho",
-      "data_authority": "KIDUCO stock listing",
+      "data_authority": "Danh mục hàng KIDUCO",
       "nominal_sizes": [],
       "control_medium": "",
       "activation": [],
@@ -1348,7 +1348,7 @@ root.STEEL_HYDRAULICS_DATA={
       "description": "Béc áp lực Evertz mang part number HE010554, được KIDUCO công bố trong danh sách sản phẩm tồn kho.",
       "status": "needs-review",
       "stock_status": "Chưa xác nhận tồn kho",
-      "data_authority": "KIDUCO stock listing",
+      "data_authority": "Danh mục hàng KIDUCO",
       "nominal_sizes": [],
       "control_medium": "",
       "activation": [],
@@ -1385,14 +1385,14 @@ root.STEEL_HYDRAULICS_DATA={
       "description": "Đầu béc có góc nghiêng 37° cho van DN16 tỷ lệ 2:1, đầu nối G1/2, được KIDUCO liệt kê cho làm mát dây chuyền cán bằng dầu.",
       "status": "needs-review",
       "stock_status": "Chưa xác nhận tồn kho",
-      "data_authority": "KIDUCO stock listing",
+      "data_authority": "Danh mục hàng KIDUCO",
       "nominal_sizes": [
         "DN16"
       ],
       "control_medium": "",
       "activation": [],
       "spray_media": [
-        "Rolling oil"
+        "Dầu cán"
       ],
       "processes": [],
       "limits": [],
@@ -1436,14 +1436,14 @@ root.STEEL_HYDRAULICS_DATA={
       "description": "Đầu béc có góc nghiêng 41° cho van DN16 tỷ lệ 2:1, đầu nối G1/2, được KIDUCO liệt kê cho làm mát dây chuyền cán bằng dầu.",
       "status": "needs-review",
       "stock_status": "Chưa xác nhận tồn kho",
-      "data_authority": "KIDUCO stock listing",
+      "data_authority": "Danh mục hàng KIDUCO",
       "nominal_sizes": [
         "DN16"
       ],
       "control_medium": "",
       "activation": [],
       "spray_media": [
-        "Rolling oil"
+        "Dầu cán"
       ],
       "processes": [],
       "limits": [],
@@ -1487,14 +1487,14 @@ root.STEEL_HYDRAULICS_DATA={
       "description": "Đầu béc có góc nghiêng 24° cho van DN16 tỷ lệ 2:1, đầu nối G1/2, được KIDUCO liệt kê cho làm mát dây chuyền cán bằng dầu.",
       "status": "needs-review",
       "stock_status": "Chưa xác nhận tồn kho",
-      "data_authority": "KIDUCO stock listing",
+      "data_authority": "Danh mục hàng KIDUCO",
       "nominal_sizes": [
         "DN16"
       ],
       "control_medium": "",
       "activation": [],
       "spray_media": [
-        "Rolling oil"
+        "Dầu cán"
       ],
       "processes": [],
       "limits": [],
@@ -1538,14 +1538,14 @@ root.STEEL_HYDRAULICS_DATA={
       "description": "Đầu béc có góc nghiêng 37° cho van DN16 tỷ lệ 2:1, đầu nối G1/2, được KIDUCO liệt kê cho làm mát dây chuyền cán bằng dầu.",
       "status": "needs-review",
       "stock_status": "Chưa xác nhận tồn kho",
-      "data_authority": "KIDUCO stock listing",
+      "data_authority": "Danh mục hàng KIDUCO",
       "nominal_sizes": [
         "DN16"
       ],
       "control_medium": "",
       "activation": [],
       "spray_media": [
-        "Rolling oil"
+        "Dầu cán"
       ],
       "processes": [],
       "limits": [],
@@ -1589,14 +1589,14 @@ root.STEEL_HYDRAULICS_DATA={
       "description": "Đầu béc có góc nghiêng 41° cho van DN16 tỷ lệ 2:1, đầu nối G1/2, được KIDUCO liệt kê cho làm mát dây chuyền cán bằng dầu.",
       "status": "needs-review",
       "stock_status": "Chưa xác nhận tồn kho",
-      "data_authority": "KIDUCO stock listing",
+      "data_authority": "Danh mục hàng KIDUCO",
       "nominal_sizes": [
         "DN16"
       ],
       "control_medium": "",
       "activation": [],
       "spray_media": [
-        "Rolling oil"
+        "Dầu cán"
       ],
       "processes": [],
       "limits": [],
@@ -1640,14 +1640,14 @@ root.STEEL_HYDRAULICS_DATA={
       "description": "Đầu béc có góc nghiêng 27° cho van DN16 tỷ lệ 2:1, đầu nối G1/2, được KIDUCO liệt kê cho làm mát dây chuyền cán bằng dầu.",
       "status": "needs-review",
       "stock_status": "Chưa xác nhận tồn kho",
-      "data_authority": "KIDUCO stock listing",
+      "data_authority": "Danh mục hàng KIDUCO",
       "nominal_sizes": [
         "DN16"
       ],
       "control_medium": "",
       "activation": [],
       "spray_media": [
-        "Rolling oil"
+        "Dầu cán"
       ],
       "processes": [],
       "limits": [],
@@ -1691,7 +1691,7 @@ root.STEEL_HYDRAULICS_DATA={
       "description": "Bộ phớt và vòng cho van thủy lực DN63 x PN400, gồm 16 chi tiết kim loại và cao su theo danh sách tồn kho KIDUCO.",
       "status": "needs-review",
       "stock_status": "Chưa xác nhận tồn kho",
-      "data_authority": "KIDUCO stock listing",
+      "data_authority": "Danh mục hàng KIDUCO",
       "nominal_sizes": [],
       "control_medium": "",
       "activation": [],
@@ -1706,8 +1706,8 @@ root.STEEL_HYDRAULICS_DATA={
         "compatible_valve": "DN63 x PN400",
         "kit_quantity": 16,
         "materials": [
-          "Metal",
-          "Rubber"
+          "Kim loại",
+          "Cao su"
         ]
       },
       "image": null,
@@ -1741,12 +1741,12 @@ root.STEEL_HYDRAULICS_DATA={
       "description": "Béc phun dẹt góc 30°, lưu lượng 79 L/min tại 5 bar, được KIDUCO liệt kê cho làm mát dây chuyền cán bằng dầu.",
       "status": "needs-review",
       "stock_status": "Chưa xác nhận tồn kho",
-      "data_authority": "KIDUCO stock listing",
+      "data_authority": "Danh mục hàng KIDUCO",
       "nominal_sizes": [],
       "control_medium": "",
       "activation": [],
       "spray_media": [
-        "Rolling oil"
+        "Dầu cán"
       ],
       "processes": [],
       "limits": [],

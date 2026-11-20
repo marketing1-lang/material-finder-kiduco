@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "language": "vi",
+  "purpose": "Bản dịch tiếng Việt để hiển thị trong app cho nguyên văn tiếng Anh của phớt Garlock. products.json giữ nguyên văn làm gốc. Không dịch tên thương mại (MILL-RIGHT®, GYLON®, GARTHANE™…) và ký hiệu vật liệu.",
+  "translatedBy": "Claude, 2026-11-20 — chưa qua biên tập kỹ thuật KIDUCO",
+  "entries": {
+    "External lip seal": "Phớt môi lắp ngoài",
+    "FKM gasket": "Gioăng FKM",
+    "Chrome oxide": "Oxit crom",
+    "Silicon carbide": "Cacbua silic",
+    "Tungsten carbide": "Cacbua vonfram",
+    "Bronze": "Đồng thanh (bronze)",
+    "Carbon/Bronze": "Carbon / đồng thanh",
+    "Component face seal": "Phớt mặt dạng rời (component)",
+    "Rotary component seal": "Phớt quay dạng rời (component)",
+    "Outside-mounted component seal": "Phớt dạng rời lắp ngoài",
+    "High-temperature metal bellows rotary": "Phớt quay ống xếp kim loại chịu nhiệt cao",
+    "Piston": "Piston",
+    "Plunger": "Piston trụ (plunger)",
+    "U-Seal polyurethane 90 durometer": "Phớt chữ U polyurethane độ cứng 90",
+    "GARTHANE™ polyurethane": "Polyurethane GARTHANE™",
+    "Ram": "Xi lanh ram",
+    "Rod": "Cần (rod)",
+    "Wiper ring": "Vòng gạt bụi"
+  }
+}

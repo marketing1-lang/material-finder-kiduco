@@ -78,7 +78,7 @@ async function scenario() {
   d.querySelector('[data-steel-equipment-close]').click(); await wait(100); out.mlm.closed = !d.open;
   d = await open(/Stopper Rod Drive/);
   const heads = [...d.querySelectorAll('.cardan-size-table thead th')].map(th => th.textContent.trim());
-  out.stopper = { heads, peak: [...d.querySelectorAll('.cardan-size-table tbody tr')].find(tr => tr.querySelector('th')?.textContent.trim() === 'Peak Force')?.children[heads.indexOf('VUN4-1130/5')]?.textContent.trim() };
+  out.stopper = { heads, peak: [...d.querySelectorAll('.cardan-size-table tbody tr')].find(tr => tr.querySelector('th')?.textContent.trim() === 'Lực đỉnh')?.children[heads.indexOf('VUN4-1130/5')]?.textContent.trim() };
   d.querySelector('[data-steel-equipment-close]').click(); await wait(100);
   d = await open(/Reduction and Sizing Rolls/);
   out.rolls = { sections: [...d.querySelectorAll('.profile-section-card > summary')].map(s => s.textContent.replace(/^\d+/, '').trim()), warning: /không phải giới hạn đặt hàng riêng/.test(d.textContent) };

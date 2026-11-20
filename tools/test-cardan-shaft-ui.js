@@ -80,7 +80,7 @@ async function scenario() {
       const heads = [...d.querySelectorAll('.cardan-size-table thead th')].map(th => th.textContent.trim());
       const col = heads.indexOf('UT225');
       const cellOf = label => [...d.querySelectorAll('.cardan-size-table tbody tr')].find(tr => tr.querySelector('th')?.textContent.trim() === label)?.children[col]?.textContent.trim();
-      return col < 0 ? '' : ['UT225', cellOf('β (angle) °'), cellOf('S (tube) mm'), cellOf('A (flange) mm')].join(' | ');
+      return col < 0 ? '' : ['UT225', cellOf('β (angle) °'), cellOf('S (ống) mm'), cellOf('A (mặt bích) mm')].join(' | ');
     })(),
     pdfButton: !!d.querySelector('.detail-sidebar [data-detail-pdf]'),
     primary: d.querySelector('.detail-sidebar a.primary-button')?.textContent.trim()
