@@ -14,6 +14,8 @@ const root = path.resolve(__dirname, '..');
 const input = path.join(root, 'database', 'catalogs', 'industrial', 'rubber-diaphragm', 'products.json');
 const brandsInput = path.join(root, 'database', '_system', 'brands.json');
 const output = path.join(root, 'app', 'rubber-diaphragm-data.js');
+// Bản dịch hiển thị (nguyên văn tiếng Anh vẫn là gốc trong products.json; app có nút xem nguyên văn).
+const translationsInput = path.join(root, 'database', 'catalogs', 'industrial', 'rubber-diaphragm', 'translations.vi.json');
 
 // Nhóm điều hướng theo cấp sản phẩm do nguồn nêu (product_level), không phải thông số.
 const KIND = {
@@ -30,7 +32,7 @@ const BACKINGS = ['neoprene', 'epdm', 'viton', 'extraAbrasiveNeoprene', 'ptfe100
 
 const where = (c) => [c.source, c.pdf_page ? `trang PDF ${c.pdf_page}` : '', c.printed_page && String(c.printed_page) !== String(c.pdf_page) ? `trang in ${c.printed_page}` : ''].filter(Boolean).join(', ');
 function conflictText(c) {
-  return { subject: c.subject, a: `${c.sourceA.claim} (${where(c.sourceA)})`, b: `${c.sourceB.claim} (${where(c.sourceB)})`, treatment: c.treatment };
+  return { subject: c.subject, a: { claim: c.sourceA.claim, where: where(c.sourceA) }, b: { claim: c.sourceB.claim, where: where(c.sourceB) }, treatment: c.treatment };
 }
 
 function buildRubberDiaphragmData({ write = true } = {}) {
@@ -58,10 +60,10 @@ function buildRubberDiaphragmData({ write = true } = {}) {
       stock_status: 'Chưa xác nhận tồn kho',
       kind: KIND[spec.product_level] || 'other',
       product_level: spec.product_level || '',
-      tables: (spec.catalogue_tables || []).map((t) => ({ id: t.id, title: t.title, columns: t.columns, rows: t.rows, note: [t.unitsNote, t.dataScope].filter(Boolean).join(' '), notes: t.notes || [], source: t.source ? where(t.source) : '' })),
+      tables: (spec.catalogue_tables || []).map((t) => ({ id: t.id, title: t.title, columns: t.columns, rows: t.rows, note: [t.unitsNote, t.dataScope].filter(Boolean), notes: t.notes || [], source: t.source ? where(t.source) : '' })),
       conflicts: (spec.source_conflicts || []).map(conflictText),
       capabilities: (spec.manufacturer_capabilities || []).map((c) => ({ facts: c.facts, scope: c.dataScope, source: (c.sources || []).map(where).join('; '),
-        tables: (c.tables || []).map((t) => ({ id: t.id, title: t.title, columns: t.columns, rows: t.rows, note: t.unitsNote || '', source: t.source ? where(t.source) : '' })) })),
+        tables: (c.tables || []).map((t) => ({ id: t.id, title: t.title, columns: t.columns, rows: t.rows, note: [t.unitsNote].filter(Boolean), notes: [], source: t.source ? where(t.source) : '' })) })),
       manufacturer_evidence: spec.manufacturer_application_evidence || [],
       evidence: spec.application_evidence || [],
       selection_inputs: spec.selection_input_requirements ? spec.selection_input_requirements.fields : [],
@@ -90,7 +92,8 @@ function buildRubberDiaphragmData({ write = true } = {}) {
     version: `${records.map((r) => r.updatedAt || '').sort().pop() || 'unknown'}-database`,
     generated_from: 'database/catalogs/industrial/rubber-diaphragm/products.json',
     ordering_source: ordering ? { title: ordering.source, url: ordering.url, pages: ordering.page_range, rules: ordering.normalization_rules } : null,
-    products, pump_rows: pumpRows, dimension_rows: dimensionRows, page_notes: pageNotes
+    products, pump_rows: pumpRows, dimension_rows: dimensionRows, page_notes: pageNotes,
+    translations: fs.existsSync(translationsInput) ? JSON.parse(fs.readFileSync(translationsInput, 'utf8')).entries : {}
   };
   const javascript = `(function(root){'use strict';\nroot.RUBBER_DIAPHRAGM_DATA=${JSON.stringify(data, null, 2)};\n})(typeof window!=='undefined'?window:globalThis);\n`;
   if (write) fs.writeFileSync(output, javascript, 'utf8');

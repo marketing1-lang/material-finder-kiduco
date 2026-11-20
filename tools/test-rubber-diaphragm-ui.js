@@ -80,8 +80,15 @@ async function scenario() {
     sections: [...d.querySelectorAll('.profile-section-card > summary')].map(s => s.textContent.replace(/^\d+/, '').trim()),
     conflict: d.querySelector('.diaphragm-conflicts')?.textContent.replace(/\s+/g, ' ').trim() || '',
     rows: d.querySelectorAll('.diaphragm-pump-table tbody tr').length,
-    pdfButton: !!d.querySelector('.detail-sidebar [data-detail-pdf]')
+    pdfButton: !!d.querySelector('.detail-sidebar [data-detail-pdf]'),
+    construction: [...d.querySelectorAll('tr')].find(r => /Kết cấu/.test(r.querySelector('th')?.textContent || ''))?.querySelector('td')?.textContent.trim() || ''
   };
+  // Nút xem nguyên văn tiếng Anh, bấm lại để về tiếng Việt.
+  d.querySelector('[data-diaphragm-lang]').click(); await wait(200);
+  out.gylon.conflictEn = d.querySelector('.diaphragm-conflicts')?.textContent.replace(/\s+/g, ' ').trim() || '';
+  out.gylon.stillOpen = d.open;
+  d.querySelector('[data-diaphragm-lang]').click(); await wait(200);
+  out.gylon.backToVi = /Vật liệu màng PTFE GYLON/.test(d.textContent);
   d.querySelector('[data-diaphragm-close]').click(); await wait(100); out.gylon.closed = !d.open;
   d = await open(/Rolling/);
   out.rolling = { sections: [...d.querySelectorAll('.profile-section-card > summary')].map(s => s.textContent.replace(/^\d+/, '').trim()), firstRow: [...([...d.querySelectorAll('.diaphragm-catalogue-table')][0]?.querySelector('tbody tr')?.children || [])].map(td => td.textContent.trim()).join(' '), warning: /không phải giới hạn vận hành/.test(d.textContent) };
@@ -118,7 +125,12 @@ function check(r) {
   assert.equal(r.gylon.open, true, 'detail opens');
   assert.equal(r.gylon.frame, true, 'shared detail-dialog frame');
   assert.ok(r.gylon.sections.includes('Bảng tra mã theo bơm (44 dòng)'), JSON.stringify(r.gylon.sections));
-  assert.ok(/1\.5 in/.test(r.gylon.conflict) && /1-1\/4 in/.test(r.gylon.conflict), `GY0045 outlet conflict shown: ${r.gylon.conflict.slice(0, 200)}`);
+  assert.ok(/1,5 in/.test(r.gylon.conflict) && /1-1\/4 in/.test(r.gylon.conflict), `GY0045 outlet conflict shown in Vietnamese: ${r.gylon.conflict.slice(0, 200)}`);
+  assert.match(r.gylon.conflict, /Cách xử lý: Giữ cả hai cỡ/, 'research note translated');
+  assert.match(r.gylon.construction, /^Vật liệu màng PTFE GYLON, lớp lót cao su EPDM/, 'source wording shown in Vietnamese');
+  assert.ok(/prints 1\.5 in \(38 mm\)/.test(r.gylon.conflictEn), `original English on demand: ${r.gylon.conflictEn.slice(0, 200)}`);
+  assert.equal(r.gylon.stillOpen, true, 'language toggle keeps the dialog open');
+  assert.equal(r.gylon.backToVi, true, 'toggle returns to Vietnamese');
   assert.equal(r.gylon.rows, 44);
   assert.equal(r.gylon.pdfButton, true, 'technical-document PDF button');
   assert.equal(r.gylon.closed, true);

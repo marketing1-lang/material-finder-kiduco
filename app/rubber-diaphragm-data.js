@@ -109,7 +109,9 @@ root.RUBBER_DIAPHRAGM_DATA={
               "4"
             ]
           ],
-          "note": "Literal strings retained; drawing/table does not print a common unit for a–i, while thickness is explicitly mm.",
+          "note": [
+            "Literal strings retained; drawing/table does not print a common unit for a–i, while thickness is explicitly mm."
+          ],
           "notes": [],
           "source": "INEM Diaphragm Catalogue (English), trang PDF 7, trang in 04"
         },
@@ -208,7 +210,9 @@ root.RUBBER_DIAPHRAGM_DATA={
               "4"
             ]
           ],
-          "note": "Literal strings retained; drawing/table does not print a common unit for a–n, while thickness is explicitly mm.",
+          "note": [
+            "Literal strings retained; drawing/table does not print a common unit for a–n, while thickness is explicitly mm."
+          ],
           "notes": [],
           "source": "INEM Diaphragm Catalogue (English), trang PDF 7, trang in 04"
         }
@@ -415,7 +419,8 @@ root.RUBBER_DIAPHRAGM_DATA={
                   "generally used"
                 ]
               ],
-              "note": "",
+              "note": [],
+              "notes": [],
               "source": "INEM Diaphragm Catalogue (English), trang PDF 10, trang in 07"
             },
             {
@@ -500,7 +505,8 @@ root.RUBBER_DIAPHRAGM_DATA={
                   "Special purpose, high strength, high stability"
                 ]
               ],
-              "note": "",
+              "note": [],
+              "notes": [],
               "source": "INEM Diaphragm Catalogue (English), trang PDF 11, trang in 08"
             }
           ]
@@ -716,7 +722,9 @@ root.RUBBER_DIAPHRAGM_DATA={
               "20"
             ]
           ],
-          "note": "Valve-size header explicitly uses mm and inch nominal sizes; dimensional columns are reproduced literally without adding an inferred unit.",
+          "note": [
+            "Valve-size header explicitly uses mm and inch nominal sizes; dimensional columns are reproduced literally without adding an inferred unit."
+          ],
           "notes": [],
           "source": "INEM Diaphragm Catalogue (English), trang PDF 8, trang in 05"
         },
@@ -758,7 +766,9 @@ root.RUBBER_DIAPHRAGM_DATA={
               "5.4"
             ]
           ],
-          "note": "Valve-size header explicitly uses mm and inch nominal sizes; dimensional columns are reproduced literally without adding an inferred unit.",
+          "note": [
+            "Valve-size header explicitly uses mm and inch nominal sizes; dimensional columns are reproduced literally without adding an inferred unit."
+          ],
           "notes": [],
           "source": "INEM Diaphragm Catalogue (English), trang PDF 8, trang in 05"
         }
@@ -965,7 +975,8 @@ root.RUBBER_DIAPHRAGM_DATA={
                   "generally used"
                 ]
               ],
-              "note": "",
+              "note": [],
+              "notes": [],
               "source": "INEM Diaphragm Catalogue (English), trang PDF 10, trang in 07"
             },
             {
@@ -1050,7 +1061,8 @@ root.RUBBER_DIAPHRAGM_DATA={
                   "Special purpose, high strength, high stability"
                 ]
               ],
-              "note": "",
+              "note": [],
+              "notes": [],
               "source": "INEM Diaphragm Catalogue (English), trang PDF 11, trang in 08"
             }
           ]
@@ -1373,7 +1385,8 @@ root.RUBBER_DIAPHRAGM_DATA={
                   "generally used"
                 ]
               ],
-              "note": "",
+              "note": [],
+              "notes": [],
               "source": "INEM Diaphragm Catalogue (English), trang PDF 10, trang in 07"
             },
             {
@@ -1458,7 +1471,8 @@ root.RUBBER_DIAPHRAGM_DATA={
                   "Special purpose, high strength, high stability"
                 ]
               ],
-              "note": "",
+              "note": [],
+              "notes": [],
               "source": "INEM Diaphragm Catalogue (English), trang PDF 11, trang in 08"
             }
           ]
@@ -1785,7 +1799,8 @@ root.RUBBER_DIAPHRAGM_DATA={
                   "generally used"
                 ]
               ],
-              "note": "",
+              "note": [],
+              "notes": [],
               "source": "INEM Diaphragm Catalogue (English), trang PDF 10, trang in 07"
             },
             {
@@ -1870,7 +1885,8 @@ root.RUBBER_DIAPHRAGM_DATA={
                   "Special purpose, high strength, high stability"
                 ]
               ],
-              "note": "",
+              "note": [],
+              "notes": [],
               "source": "INEM Diaphragm Catalogue (English), trang PDF 11, trang in 08"
             }
           ]
@@ -2195,7 +2211,8 @@ root.RUBBER_DIAPHRAGM_DATA={
                   "generally used"
                 ]
               ],
-              "note": "",
+              "note": [],
+              "notes": [],
               "source": "INEM Diaphragm Catalogue (English), trang PDF 10, trang in 07"
             },
             {
@@ -2280,7 +2297,8 @@ root.RUBBER_DIAPHRAGM_DATA={
                   "Special purpose, high strength, high stability"
                 ]
               ],
-              "note": "",
+              "note": [],
+              "notes": [],
               "source": "INEM Diaphragm Catalogue (English), trang PDF 11, trang in 08"
             }
           ]
@@ -2446,7 +2464,9 @@ root.RUBBER_DIAPHRAGM_DATA={
               "10 yards"
             ]
           ],
-          "note": "current manufacturer commerce variants; not formed-diaphragm dimensions",
+          "note": [
+            "current manufacturer commerce variants; not formed-diaphragm dimensions"
+          ],
           "notes": [],
           "source": "Garlock Diaphragm Sheet Material product listing"
         },
@@ -2560,7 +2580,9 @@ root.RUBBER_DIAPHRAGM_DATA={
               "2BC520A14B14E014E034F17(3)"
             ]
           ],
-          "note": "sheet-material typical properties; not finished diaphragm operating limits",
+          "note": [
+            "sheet-material typical properties; not finished diaphragm operating limits"
+          ],
           "notes": [
             "General guide; not the sole means of selecting or rejecting the material.",
             "Values do not constitute specification limits.",
@@ -2710,7 +2732,9 @@ root.RUBBER_DIAPHRAGM_DATA={
               "20 yards"
             ]
           ],
-          "note": "current manufacturer collection and individual product-page rows; distinct current item codes are preserved even when nominal dimensions overlap",
+          "note": [
+            "current manufacturer collection and individual product-page rows; distinct current item codes are preserved even when nominal dimensions overlap"
+          ],
           "notes": [
             "The current manufacturer collection lists item 51119-8838 at 0.094 inch by 48.000 inch and item 51773-8346 at 0.125 inch by 48.000 inch, 20 yards.",
             "Item 51773-8346 is retained separately from 51119-8846 because Garlock publishes both identifiers.",
@@ -2808,7 +2832,9 @@ root.RUBBER_DIAPHRAGM_DATA={
               "3BC715A14E014E034(3)"
             ]
           ],
-          "note": "sheet-material typical properties; not finished diaphragm operating limits",
+          "note": [
+            "sheet-material typical properties; not finished diaphragm operating limits"
+          ],
           "notes": [
             "General guide; not the sole means of selecting or rejecting the material.",
             "Values do not constitute specification limits.",
@@ -2821,8 +2847,14 @@ root.RUBBER_DIAPHRAGM_DATA={
       "conflicts": [
         {
           "subject": "Style 8798 Celsius maximum",
-          "a": "+250°F (+120°C) (Garlock 8798 Specification Sheet (January 2016), trang PDF 1)",
-          "b": "32°F - 250°F / 0°C - 121°C (Garlock Style 8798 product page)",
+          "a": {
+            "claim": "+250°F (+120°C)",
+            "where": "Garlock 8798 Specification Sheet (January 2016), trang PDF 1"
+          },
+          "b": {
+            "claim": "32°F - 250°F / 0°C - 121°C",
+            "where": "Garlock Style 8798 product page"
+          },
           "treatment": "Preserve both published conversions; do not silently normalize the one-degree rounding difference."
         }
       ],
@@ -2994,7 +3026,9 @@ root.RUBBER_DIAPHRAGM_DATA={
               "<0.7"
             ]
           ],
-          "note": "sheet-material test data; not finished diaphragm operating limits",
+          "note": [
+            "sheet-material test data; not finished diaphragm operating limits"
+          ],
           "notes": [
             "Helium permeability result is based on 1/16 inch sheet at room temperature under 1 bar differential pressure.",
             "MIT flex endurance is based on 0.020 inch sheet.",
@@ -3006,8 +3040,14 @@ root.RUBBER_DIAPHRAGM_DATA={
       "conflicts": [
         {
           "subject": "GYLON Style 3522 temperature and pressure",
-          "a": "General material maximum +500°F (+260°C) and 800 psig (55 bar), based on ANSI RF flanges at preferred torque. (Garlock GYLON Style 3522 Specification Sheet (April 2020), trang PDF 1)",
-          "b": "Garlock cannot specify a temperature limit for diaphragm use; geometry, displacement and speed affect performance, and 40°F–200°F service should be de-rated for speed and pressure. (Garlock GYLON Style 3522 Specification Sheet (April 2020), trang PDF 1)",
+          "a": {
+            "claim": "General material maximum +500°F (+260°C) and 800 psig (55 bar), based on ANSI RF flanges at preferred torque.",
+            "where": "Garlock GYLON Style 3522 Specification Sheet (April 2020), trang PDF 1"
+          },
+          "b": {
+            "claim": "Garlock cannot specify a temperature limit for diaphragm use; geometry, displacement and speed affect performance, and 40°F–200°F service should be de-rated for speed and pressure.",
+            "where": "Garlock GYLON Style 3522 Specification Sheet (April 2020), trang PDF 1"
+          },
           "treatment": "Retain both statements and label the numeric maxima as sheet/flange material guidance, not a formed-diaphragm rating."
         }
       ],
@@ -3173,7 +3213,9 @@ root.RUBBER_DIAPHRAGM_DATA={
               "32 to 350"
             ]
           ],
-          "note": "ONE-UP material/construction range published by Garlock; application suitability still requires evaluation",
+          "note": [
+            "ONE-UP material/construction range published by Garlock; application suitability still requires evaluation"
+          ],
           "notes": [],
           "source": "Garlock ONE-UP Pump Diaphragm, trang PDF 1"
         },
@@ -3230,7 +3272,9 @@ root.RUBBER_DIAPHRAGM_DATA={
               "9% - 10%"
             ]
           ],
-          "note": "laboratory material comparison, not a finished diaphragm dimensional or operating table",
+          "note": [
+            "laboratory material comparison, not a finished diaphragm dimensional or operating table"
+          ],
           "notes": [
             "Sample dimensions compare conventional PTFE with Garlock PTFE for testing and do not represent actual diaphragm dimensions.",
             "* Test was stopped over time.",
@@ -3242,14 +3286,26 @@ root.RUBBER_DIAPHRAGM_DATA={
       "conflicts": [
         {
           "subject": "ONE-UP wetted-face PTFE description",
-          "a": "High performance PTFE GORE sheet. (Garlock ONE-UP Pump Diaphragm, trang PDF 1)",
-          "b": "Proprietary 100% PTFE on wetted side. (Garlock Diaphragms 21202 EN-EU, trang PDF 5)",
+          "a": {
+            "claim": "High performance PTFE GORE sheet.",
+            "where": "Garlock ONE-UP Pump Diaphragm, trang PDF 1"
+          },
+          "b": {
+            "claim": "Proprietary 100% PTFE on wetted side.",
+            "where": "Garlock Diaphragms 21202 EN-EU, trang PDF 5"
+          },
           "treatment": "Treat as document-era terminology, not proof that every current configuration uses a separately branded GORE sheet; preserve source wording."
         },
         {
           "subject": "ONE-UP rubber-backing temperature ranges",
-          "a": "Neoprene -10°C to +93°C; EPDM -10°C to +137°C; Viton 0°C to +176°C. (Garlock ONE-UP Pump Diaphragm, trang PDF 1)",
-          "b": "Neoprene -23°C to +93°C; EPDM and FDA EPDM -29°C to +149°C; Viton -7°C to +176°C. (Garlock ONE-UP Pump Diaphragm Ordering Catalogue DIA 6-3 (February 2020), trang PDF 3)",
+          "a": {
+            "claim": "Neoprene -10°C to +93°C; EPDM -10°C to +137°C; Viton 0°C to +176°C.",
+            "where": "Garlock ONE-UP Pump Diaphragm, trang PDF 1"
+          },
+          "b": {
+            "claim": "Neoprene -23°C to +93°C; EPDM and FDA EPDM -29°C to +149°C; Viton -7°C to +176°C.",
+            "where": "Garlock ONE-UP Pump Diaphragm Ordering Catalogue DIA 6-3 (February 2020), trang PDF 3"
+          },
           "treatment": "Retain source-specific ranges and the catalogue warning that actual diaphragm limits depend on geometry, displacement and speed; do not create a single universal range."
         }
       ],
@@ -3601,14 +3657,26 @@ root.RUBBER_DIAPHRAGM_DATA={
       "conflicts": [
         {
           "subject": "GYLON ONE-UP minimum temperature",
-          "a": "+4°C (+40°F). (Garlock Diaphragms 21202 EN-EU, trang PDF 4)",
-          "b": "40°F / -4°C as printed; the conversion signs conflict. (Garlock GYLON ONE-UP Pump Diaphragm legacy product page)",
+          "a": {
+            "claim": "+4°C (+40°F).",
+            "where": "Garlock Diaphragms 21202 EN-EU, trang PDF 4"
+          },
+          "b": {
+            "claim": "40°F / -4°C as printed; the conversion signs conflict.",
+            "where": "Garlock GYLON ONE-UP Pump Diaphragm legacy product page"
+          },
           "treatment": "Preserve the disagreement and do not silently choose a corrected conversion."
         },
         {
           "subject": "GY0045 outlet size for Wilden group 4 models",
-          "a": "Wilden M4/A4/P4/T4/W4/PX4/P400/PV400/PV420/PX400/PX430/XPX400 group row prints 1.5 in (38 mm). (Garlock ONE-UP Pump Diaphragm Ordering Catalogue DIA 6-3 (February 2020), trang PDF 21)",
-          "b": "Current GY0045 page describes the same listed Wilden models as 1-1/4 in equipment. (Garlock GYLON ONE-UP GY0045 product page)",
+          "a": {
+            "claim": "Wilden M4/A4/P4/T4/W4/PX4/P400/PV400/PV420/PX400/PX430/XPX400 group row prints 1.5 in (38 mm).",
+            "where": "Garlock ONE-UP Pump Diaphragm Ordering Catalogue DIA 6-3 (February 2020), trang PDF 21"
+          },
+          "b": {
+            "claim": "Current GY0045 page describes the same listed Wilden models as 1-1/4 in equipment.",
+            "where": "Garlock GYLON ONE-UP GY0045 product page"
+          },
           "treatment": "Retain both published sizes and require application confirmation; do not silently normalize one source to the other."
         }
       ],
@@ -10586,6 +10654,472 @@ root.RUBBER_DIAPHRAGM_DATA={
         "PA0321 is identified for nonmetallic pumps; PTFE overlay notes are retained in the literal tables."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "pressure loadable only on molding": "chỉ chịu áp phía mặt định hình",
+    "Few changes in effective area": "diện tích hiệu dụng ít thay đổi",
+    "very large stroke": "hành trình rất lớn",
+    "possible low hysteresis": "có thể đạt độ trễ thấp",
+    "for devices of reduced size": "dùng cho thiết bị kích thước nhỏ gọn",
+    "design part for sealing function": "chi tiết thiết kế đảm nhận chức năng làm kín",
+    "long working lifetime": "tuổi thọ làm việc dài",
+    "no stick-slip effect": "không có hiện tượng dính – trượt (stick-slip)",
+    "Rolling Diaphragms — model dimensions": "Màng cuộn — kích thước theo model",
+    "Model": "Model",
+    "Thickness(mm)": "Chiều dày (mm)",
+    "Literal strings retained; drawing/table does not print a common unit for a–i, while thickness is explicitly mm.": "Giữ nguyên chữ của catalogue; bản vẽ / bảng không ghi đơn vị chung cho cột a–i, riêng chiều dày ghi rõ mm.",
+    "Rolling Diaphragms — D-model dimensions": "Màng cuộn — kích thước model D",
+    "Literal strings retained; drawing/table does not print a common unit for a–n, while thickness is explicitly mm.": "Giữ nguyên chữ của catalogue; bản vẽ / bảng không ghi đơn vị chung cho cột a–n, riêng chiều dày ghi rõ mm.",
+    "Diaphragm is described as a thin-film core part used in valves, pumps, flow meters and other devices.": "Màng được mô tả là chi tiết lõi dạng màng mỏng dùng trong van, bơm, lưu lượng kế và các thiết bị khác.",
+    "INEM states that diaphragm thickness and reinforced-fibre position are adjusted to the purpose of use.": "INEM cho biết chiều dày màng và vị trí lớp sợi gia cường được điều chỉnh theo mục đích sử dụng.",
+    "INEM states that it supplies standard and non-standard diaphragms through customer-specific design.": "INEM cho biết cung cấp cả màng tiêu chuẩn và màng phi tiêu chuẩn theo thiết kế riêng của khách hàng.",
+    "Temperature, fluid and pressure are listed as external factors used to suggest a diaphragm.": "Nhiệt độ, môi chất và áp suất là các yếu tố bên ngoài được dùng để đề xuất loại màng.",
+    "manufacturer-wide design and selection capability; not a finished-family operating limit": "năng lực thiết kế và lựa chọn chung của hãng; không phải giới hạn vận hành của một họ màng cụ thể",
+    "Rubber sheet and reinforced fabric are prepared before moulding and vulcanisation.": "Tấm cao su và vải gia cường được chuẩn bị trước khi ép khuôn và lưu hóa.",
+    "Vulcanisation time, temperature and pressure are monitored and recorded for future reference.": "Thời gian, nhiệt độ và áp suất lưu hóa được theo dõi và ghi lại để tra cứu về sau.",
+    "The finished diaphragm receives a final inspection and is described as traceable.": "Màng thành phẩm được kiểm tra lần cuối và có thể truy xuất nguồn gốc.",
+    "manufacturer-wide production process": "quy trình sản xuất chung của hãng",
+    "The brochure states an overall synthetic-rubber material temperature span from -60°C to +280°C.": "Brochure nêu dải nhiệt độ chung của các vật liệu cao su tổng hợp từ -60°C đến +280°C.",
+    "It states resistance to nearly all liquids and gases in use and references DVGW, KTW/WRC and BGA/FDA requirements.": "Brochure nêu khả năng chịu hầu hết các chất lỏng và khí đang dùng, có tham chiếu yêu cầu DVGW, KTW/WRC và BGA/FDA.",
+    "Fabric selection checkpoints are operating pressure, frequency (Hz) and temperature.": "Các yếu tố cần xét khi chọn vải gia cường: áp suất làm việc, tần số (Hz) và nhiệt độ.",
+    "material portfolio and selection guidance; values must not be treated as operating limits for every formed diaphragm": "danh mục vật liệu và hướng dẫn lựa chọn; không được coi các giá trị này là giới hạn vận hành của mọi màng định hình",
+    "Characteristics of the Elastomers": "Đặc tính các loại cao su (elastomer)",
+    "Material": "Vật liệu",
+    "Code": "Ký hiệu",
+    "Compression Set Resistance": "Khả năng chống biến dạng nén dư",
+    "Hardness (Shore A)": "Độ cứng (Shore A)",
+    "Tensile strength(psi)": "Độ bền kéo (psi)",
+    "Elongation": "Độ giãn dài",
+    "Max Temperature": "Nhiệt độ tối đa",
+    "Resilience": "Độ đàn hồi nảy",
+    "usageMarker": "Mức độ sử dụng",
+    "Butyl": "Cao su butyl",
+    "GOOD": "TỐT",
+    "EXCELLENT": "RẤT TỐT",
+    "generally used": "dùng phổ biến",
+    "Chloropene": "Chloroprene (neoprene)",
+    "FAIR-GOOD": "TRUNG BÌNH – TỐT",
+    "Styrene butadyene": "Styrene butadiene",
+    "Ethylene propylene": "Ethylene propylene",
+    "FAIR": "TRUNG BÌNH",
+    "Fluoro Carbon": "Fluorocarbon (cao su flo)",
+    "GOOD-EXCEL.": "TỐT – RẤT TỐT",
+    "specially used": "dùng cho trường hợp đặc biệt",
+    "Fluoro Silicone": "Fluorosilicone",
+    "Nitrile": "Nitrile",
+    "Hydrogenated Nitrile": "Nitrile hydro hóa",
+    "Epichlorohydrine ethylene oxide": "Epichlorohydrin ethylene oxide",
+    "Silicone": "Silicone",
+    "POOR-EXCEL.": "KÉM – RẤT TỐT",
+    "Natural rubber": "Cao su thiên nhiên",
+    "Urethane": "Urethane",
+    "60-100 / 45-75 (Durometer D)": "60-100 / 45-75 (độ cứng Shore D)",
+    "Acrylate rubber": "Cao su acrylate",
+    "POOR": "KÉM",
+    "Ethylene acrylate": "Ethylene acrylate",
+    "Fabric Characteristics": "Đặc tính vải gia cường",
+    "Fabric": "Vải",
+    "Tensile Strength": "Độ bền kéo",
+    "Maximum Temperature": "Nhiệt độ tối đa",
+    "Fabric Gauge (mm)": "Độ dày vải (mm)",
+    "General Physical Properties": "Tính chất vật lý chung",
+    "Cotton": "Cotton",
+    "Fair": "Trung bình",
+    "Weak acids resistance, excellent organic solvents resistance": "Chịu axit yếu, chịu dung môi hữu cơ rất tốt",
+    "Polyester": "Polyester",
+    "Light weight, general purpose, high stability": "Nhẹ, đa dụng, ổn định cao",
+    "Polyamide(Nylon)": "Polyamide (nylon)",
+    "Excellent": "Rất tốt",
+    "High strength, high temperature, good abrasion resistance": "Bền cao, chịu nhiệt cao, chống mài mòn tốt",
+    "Polyaramid(NOMEX)": "Polyaramid (NOMEX)",
+    "High temperature, mildew resistance": "Chịu nhiệt cao, chống nấm mốc",
+    "Polyaramid(KEVLAR)": "Polyaramid (KEVLAR)",
+    "Extreme temperature, extreme strength": "Chịu nhiệt rất cao, độ bền rất cao",
+    "Nitrile coated polyester": "Polyester phủ nitrile",
+    "Good formability": "Dễ tạo hình",
+    "Nitrile coated Nylon": "Nylon phủ nitrile",
+    "Good": "Tốt",
+    "High strength, good formability": "Bền cao, dễ tạo hình",
+    "FKM coated polyester": "Polyester phủ FKM",
+    "Good chemical resistance": "Kháng hóa chất tốt",
+    "EPDM coated Polyester": "Polyester phủ EPDM",
+    "General purpose, high stability": "Đa dụng, ổn định cao",
+    "EPDM coated Nylon": "Nylon phủ EPDM",
+    "Special purpose, high strength, high stability": "Mục đích đặc biệt, bền cao, ổn định cao",
+    "Compressor": "Máy nén",
+    "Flat Diaphragm": "Màng phẳng",
+    "For wheel disc": "Cho đĩa bánh xe",
+    "Thread pin(screw) Diaphragm": "Màng có chốt ren",
+    "Brake Cylinder Unit": "Bộ xi lanh phanh",
+    "For axle disc": "Cho đĩa trục",
+    "Page-level labels only; not automatically assigned to every INEM product family.": "Chỉ là nhãn ở cấp trang catalogue; không tự gán cho từng họ sản phẩm INEM.",
+    "Nuclear power plant turbine part": "Chi tiết tua-bin nhà máy điện hạt nhân",
+    "Reverse engineering of a diaphragm through a real-scale method.": "Thiết kế ngược một màng bằng phương pháp tỷ lệ thật.",
+    "Model design and product production are shown for approximately three specimens.": "Catalogue trình bày thiết kế mẫu và sản xuất cho khoảng ba mẫu thử.",
+    "The spread includes designed-diaphragm images.": "Trang catalogue có hình ảnh các màng đã thiết kế.",
+    "Ilshin Valve nuclear-power-plant diaphragm": "Màng van Ilshin cho nhà máy điện hạt nhân",
+    "Equipment qualification testing is stated.": "Catalogue nêu đã thử nghiệm chứng nhận thiết bị (equipment qualification).",
+    "The catalogue claims a longer lifetime, 22-times radiation and an affordable price.": "Catalogue nêu tuổi thọ dài hơn, chịu bức xạ gấp 22 lần và giá hợp lý.",
+    "The catalogue states use in a UAE nuclear power plant.": "Catalogue nêu đã dùng tại một nhà máy điện hạt nhân ở UAE.",
+    "S&S Valve diaphragm flex test": "Thử uốn màng cho S&S Valve",
+    "After 20,000 cycles no defect is reported.": "Sau 20.000 chu kỳ: không có khuyết tật.",
+    "After 100,000 cycles small chips are reported without functional defect.": "Sau 100.000 chu kỳ: có vết sứt nhỏ nhưng không ảnh hưởng chức năng.",
+    "The catalogue compares an existing-product result after 50,000 cycles with INEM having no defect after 100,000 cycles.": "Catalogue so sánh kết quả của sản phẩm đang dùng sau 50.000 chu kỳ với màng INEM không khuyết tật sau 100.000 chu kỳ.",
+    "Catalogue does not publish rubber compound, fabric construction, pressure rating, frequency, fluid compatibility or cycle life for this family.": "Catalogue không công bố hợp chất cao su, kết cấu vải, áp suất định mức, tần số, môi chất phù hợp hay tuổi thọ chu kỳ cho họ này.",
+    "Dimensional columns a–n are not assigned a common printed unit; no unit was inferred.": "Các cột kích thước a–n không ghi đơn vị chung; không tự suy đơn vị.",
+    "trang in 04; manufacturer-issued brochure": "trang in 04; brochure do hãng phát hành",
+    "KIDUCO commercial relationship": "Quan hệ thương mại của KIDUCO",
+    "Uniformly fixed in the compressor by means of a threaded pin.": "Được cố định đều trong máy nén bằng chốt ren.",
+    "Force transfer is distributed onto the large area of the screw-thread flanks compared with a bayonet fitting.": "So với khớp ngàm (bayonet), lực được truyền và phân bố trên diện tích lớn của sườn ren.",
+    "Threaded pin(screw) Diaphragms — square flange": "Màng có chốt ren — mặt bích vuông",
+    "Valve Size(mm)": "Cỡ van (mm)",
+    "Valve-size header explicitly uses mm and inch nominal sizes; dimensional columns are reproduced literally without adding an inferred unit.": "Cột cỡ van ghi rõ cỡ danh nghĩa theo mm và inch; các cột kích thước chép nguyên văn, không tự thêm đơn vị.",
+    "Threaded pin(screw) Diaphragms — round flange": "Màng có chốt ren — mặt bích tròn",
+    "The table does not print a common unit for dimensional columns; no unit was inferred.": "Bảng không ghi đơn vị chung cho các cột kích thước; không tự suy đơn vị.",
+    "compressor": "máy nén",
+    "trang in 05; manufacturer-issued brochure": "trang in 05; brochure do hãng phát hành",
+    "pressure loadable on both sides": "chịu áp được cả hai phía",
+    "same effective area on both sides": "diện tích hiệu dụng như nhau ở hai phía",
+    "average stroke": "hành trình trung bình",
+    "low hysteresis": "độ trễ thấp",
+    "No dimensions, material, reinforcement, mounting detail, pressure, frequency, temperature, fluid or cycle-life values are published for this family.": "Hãng không công bố kích thước, vật liệu, lớp gia cường, cách lắp, áp suất, tần số, nhiệt độ, môi chất hay tuổi thọ chu kỳ cho họ này.",
+    "trang in 06; manufacturer-issued brochure": "trang in 06; brochure do hãng phát hành",
+    "limited stroke as defined": "hành trình giới hạn theo thiết kế",
+    "pressure loadable in loop direction": "chịu áp theo chiều nếp gợn",
+    "small effective surface change": "diện tích hiệu dụng thay đổi ít",
+    "very long working lifetime": "tuổi thọ làm việc rất dài",
+    "Premium-grade Neoprene (CR) reinforced with 22 oz duck insert; fabric finish.": "Neoprene (CR) loại cao cấp, gia cường lớp vải bố (duck) 22 oz; bề mặt vân vải.",
+    "durometer Shore A": "Shore A",
+    "sheet material": "vật liệu dạng tấm",
+    "current sheet-material commerce listing, not a formed-diaphragm operating envelope": "theo trang bán tấm vật liệu hiện hành của hãng, không phải giới hạn vận hành của màng đã định hình",
+    "0.0625 to 0.250 inch": "0,0625 đến 0,250 inch",
+    "rolls": "cuộn",
+    "flat discs": "đĩa phẳng",
+    "molded diaphragms": "màng đúc định hình",
+    "Petroleum based oils": "Dầu gốc dầu mỏ",
+    "Wastewater": "Nước thải",
+    "Air": "Không khí",
+    "Style 7992 variants in current Garlock diaphragm-sheet listing": "Các mã Style 7992 trên trang tấm vật liệu màng hiện hành của Garlock",
+    "Item Number": "Mã hàng",
+    "Nominal Thickness": "Chiều dày danh nghĩa",
+    "Width": "Khổ rộng",
+    "Length": "Chiều dài",
+    "20 yards": "20 yard",
+    "10 yards": "10 yard",
+    "current manufacturer commerce variants; not formed-diaphragm dimensions": "các mã đang bán của hãng; không phải kích thước màng định hình",
+    "Garlock 7992 specification-sheet properties": "Tính chất theo spec sheet Garlock 7992",
+    "Section or method": "Mục / phương pháp",
+    "Property": "Tính chất",
+    "Value": "Giá trị",
+    "Color": "Màu",
+    "Black": "Đen",
+    "Composition": "Thành phần",
+    "Neoprene diaphragm with 22oz. hose duck fabric insert": "Màng neoprene với lớp vải bố (hose duck) 22 oz",
+    "Durometer, Shore A": "Độ cứng, Shore A",
+    "Temperature, °F (°C)": "Nhiệt độ, °F (°C)",
+    "Pressure, Maximum, psig (bar)": "Áp suất tối đa, psig (bar)",
+    "Finish Available": "Bề mặt cung cấp",
+    "Thru 1/8 inch": "Đến 1/8 inch",
+    "Smooth": "Trơn",
+    "Over 1/8 inch": "Trên 1/8 inch",
+    "Number of Plies": "Số lớp vải",
+    "Thread Count per inch": "Mật độ sợi trên inch",
+    "Warp": "Sợi dọc",
+    "Fill": "Sợi ngang",
+    "Yarns (ply)": "Sợi (số lớp)",
+    "Elastomer Tensile Strength, psi (N/mm2)": "Độ bền kéo của cao su, psi (N/mm2)",
+    "Insert Tensile Strength, warp and fill, psi (N/mm2)": "Độ bền kéo lớp vải, dọc và ngang, psi (N/mm2)",
+    "Elastomer Ultimate Elongation, %": "Độ giãn dài khi đứt của cao su, %",
+    "Burst test across 2 inch (50mm) dia. opening; 1/8 inch - 1 ply, psi (bar)": "Áp suất nổ qua lỗ đường kính 2 inch (50 mm); dày 1/8 inch – 1 lớp, psi (bar)",
+    "m factor": "Hệ số m",
+    "y factor, psi (N/mm2)": "Hệ số y, psi (N/mm2)",
+    "Line Call Out": "Mã phân loại (line callout)",
+    "sheet-material typical properties; not finished diaphragm operating limits": "tính chất điển hình của vật liệu tấm; không phải giới hạn vận hành của màng thành phẩm",
+    "General guide; not the sole means of selecting or rejecting the material.": "Chỉ là hướng dẫn chung; không phải căn cứ duy nhất để chọn hay loại vật liệu.",
+    "Values do not constitute specification limits.": "Các giá trị không phải giới hạn kỹ thuật cam kết.",
+    "Consult Garlock Applications Engineering when approaching maximum or minimum ratings.": "Khi làm việc gần giá trị tối đa hoặc tối thiểu, cần hỏi bộ phận kỹ thuật ứng dụng của Garlock.",
+    "ASTM D2000 line callout is for rubber compound only, not fabric.": "Mã phân loại ASTM D2000 chỉ áp dụng cho hợp chất cao su, không áp dụng cho lớp vải.",
+    "No formed-diaphragm dimensions, stroke, pump model compatibility, finished-part pressure rating or cycle-life value is published on the reviewed current page.": "Trang hiện hành của hãng không công bố kích thước màng định hình, hành trình, model bơm tương thích, áp suất định mức hay tuổi thọ chu kỳ của thành phẩm.",
+    "The current listing temperature range is retained as sheet-material data and is not promoted to a universal finished-diaphragm limit.": "Dải nhiệt độ trên trang hiện hành được giữ là dữ liệu của vật liệu tấm, không coi là giới hạn chung của màng thành phẩm.",
+    "pumps": "bơm",
+    "valves": "van",
+    "pressure regulators": "bộ điều áp",
+    "flow regulating equipment": "thiết bị điều tiết lưu lượng",
+    "pneumatic devices": "thiết bị khí nén",
+    "Overview / Features and Benefits / Typical Applications; manufacturer product page": "Tổng quan / Đặc điểm và lợi ích / Ứng dụng điển hình; trang sản phẩm của hãng",
+    "Style 7992 listing; manufacturer product listing": "Danh sách Style 7992; trang danh sách sản phẩm của hãng",
+    "Material Properties / Physical Properties; manufacturer specification sheet": "Tính chất vật liệu / Tính chất vật lý; spec sheet của hãng",
+    "Premium-grade Neoprene (CR) reinforced with 13 oz nylon insert; fabric finish.": "Neoprene (CR) loại cao cấp, gia cường lớp vải nylon 13 oz; bề mặt vân vải.",
+    "REACH Compliant": "Đạt REACH",
+    "RoHS Compliant": "Đạt RoHS",
+    "Style 8798 variants in current Garlock diaphragm-sheet listing": "Các mã Style 8798 trên trang tấm vật liệu màng hiện hành của Garlock",
+    "current manufacturer collection and individual product-page rows; distinct current item codes are preserved even when nominal dimensions overlap": "theo trang danh sách và từng trang sản phẩm hiện hành; giữ riêng từng mã hàng dù kích thước danh nghĩa trùng nhau",
+    "The current manufacturer collection lists item 51119-8838 at 0.094 inch by 48.000 inch and item 51773-8346 at 0.125 inch by 48.000 inch, 20 yards.": "Trang danh sách hiện hành ghi mã 51119-8838 là 0,094 inch × 48,000 inch và mã 51773-8346 là 0,125 inch × 48,000 inch, dài 20 yard.",
+    "Item 51773-8346 is retained separately from 51119-8846 because Garlock publishes both identifiers.": "Mã 51773-8346 được giữ riêng với 51119-8846 vì Garlock công bố cả hai mã.",
+    "Lengths remain null where the reviewed official listing did not explicitly expose a continuous-length value.": "Để trống chiều dài khi trang chính hãng không ghi rõ chiều dài cuộn.",
+    "Garlock 8798 specification-sheet properties": "Tính chất theo spec sheet Garlock 8798",
+    "Neoprene diaphragm reinforced with 13 oz. nylon fabric insert": "Màng neoprene gia cường lớp vải nylon 13 oz",
+    "Temperature, Maximum °F (°C)": "Nhiệt độ tối đa, °F (°C)",
+    "P x T (max.), psig x °F (bar x °C)": "P × T (tối đa), psig × °F (bar × °C)",
+    "Satin": "Mờ (satin)",
+    "Burst test across 2 inch (50mm) dia. opening; 1/16 inch - 1 ply, psi (bar)": "Áp suất nổ qua lỗ đường kính 2 inch (50 mm); dày 1/16 inch – 1 lớp, psi (bar)",
+    "No formed-diaphragm dimensions, stroke, pump-model compatibility or finished-part cycle-life value is published on the reviewed sheet-material pages.": "Các trang vật liệu tấm của hãng không công bố kích thước màng định hình, hành trình, model bơm tương thích hay tuổi thọ chu kỳ của thành phẩm.",
+    "Lengths remain unconfirmed for variants whose reviewed official listing does not print a continuous-length value.": "Chiều dài chưa xác nhận với các mã mà trang chính hãng không ghi chiều dài cuộn.",
+    "Style 8798 Celsius maximum": "Nhiệt độ tối đa (°C) của Style 8798",
+    "+250°F (+120°C)": "+250°F (+120°C)",
+    "32°F - 250°F / 0°C - 121°C": "32°F – 250°F / 0°C – 121°C",
+    "Preserve both published conversions; do not silently normalize the one-degree rounding difference.": "Giữ cả hai giá trị quy đổi hãng công bố; không tự làm tròn để xóa chênh lệch 1 độ.",
+    "Style 8798 listing; manufacturer product listing": "Danh sách Style 8798; trang danh sách sản phẩm của hãng",
+    "Item dimensions; manufacturer product page": "Kích thước mã hàng; trang sản phẩm của hãng",
+    "Item dimensions and continuous length; manufacturer product page": "Kích thước mã hàng và chiều dài cuộn; trang sản phẩm của hãng",
+    "100% virgin modified PTFE on the current product page; the 2020 specification sheet prints Composition: PTFE.": "Trang sản phẩm hiện hành ghi 100% PTFE nguyên sinh biến tính; spec sheet 2020 ghi thành phần: PTFE.",
+    "Clear, translucent": "Trong, mờ đục",
+    "Strong acids": "Axit mạnh",
+    "caustics": "kiềm",
+    "solvents": "dung môi",
+    "food and beverage products": "thực phẩm và đồ uống",
+    "800 psig (55 bar)": "800 psig (55 bar)",
+    "general sheet-material/flange guide, not a diaphragm operating limit": "hướng dẫn chung cho vật liệu tấm / mặt bích, không phải giới hạn vận hành khi làm màng",
+    "Will Not Support Flame": "Không duy trì ngọn lửa",
+    "Will Not Support": "Không tạo điều kiện phát triển",
+    "ADC Free": "Không chứa ADC (thành phần nguồn gốc động vật)",
+    "Garlock states it cannot specify temperature limits for Style 3522 used as a diaphragm because geometry, displacement and speed affect performance; equipment used at 40°F to 200°F should be de-rated for speed and pressure.": "Garlock cho biết không thể quy định giới hạn nhiệt độ cho Style 3522 khi dùng làm màng vì hình dạng, hành trình và tốc độ ảnh hưởng đến hiệu năng; thiết bị làm việc ở 40°F đến 200°F cần giảm định mức tốc độ và áp suất.",
+    "GYLON Style 3522 typical physical properties": "Tính chất vật lý điển hình của GYLON Style 3522",
+    "Method": "Phương pháp",
+    "Compressibility, average, %": "Độ nén trung bình, %",
+    "Recovery, %": "Độ phục hồi, %",
+    "Creep Relaxation, %": "Độ chùng ứng suất (creep relaxation), %",
+    "Tensile, Across Grain, psi (N/mm2)": "Độ bền kéo ngang thớ, psi (N/mm2)",
+    "Specific Gravity": "Tỷ trọng",
+    "Ultimate Elongation, %": "Độ giãn dài khi đứt, %",
+    "Gas Permeability (Nitrogen), cc/M2/24 hrs": "Độ thấm khí (nitơ), cc/m²/24 giờ",
+    "Garlock Method(3)": "Phương pháp Garlock (3)",
+    "Gas Permeability (Helium), Atm.cc/sec": "Độ thấm khí (heli), atm.cc/giây",
+    "MIT Flex Endurance, million cycles": "Độ bền uốn MIT, triệu chu kỳ",
+    "Garlock Method": "Phương pháp Garlock",
+    "Stretch Void Index (SVI), %": "Chỉ số rỗng khi kéo giãn (SVI), %",
+    "sheet-material test data; not finished diaphragm operating limits": "số liệu thử nghiệm vật liệu tấm; không phải giới hạn vận hành của màng thành phẩm",
+    "Helium permeability result is based on 1/16 inch sheet at room temperature under 1 bar differential pressure.": "Kết quả thấm heli đo trên tấm dày 1/16 inch ở nhiệt độ phòng, chênh áp 1 bar.",
+    "MIT flex endurance is based on 0.020 inch sheet.": "Độ bền uốn MIT đo trên tấm dày 0,020 inch.",
+    "Values are typical and do not constitute specification limits.": "Các giá trị là điển hình, không phải giới hạn kỹ thuật cam kết.",
+    "UHT dairy valves": "Van dây chuyền sữa tiệt trùng UHT",
+    "Test reported 150°C, 13,000 cycles and 8,000 hours.": "Thử nghiệm ghi nhận 150°C, 13.000 chu kỳ và 8.000 giờ.",
+    "10 bar": "10 bar",
+    "API 675 dosing pump valve seats": "Đế van bơm định lượng API 675",
+    "hydrocarbons": "hydrocacbon",
+    "25-140 strokes/min": "25–140 hành trình/phút",
+    "No universal formed-diaphragm temperature, pressure, dimensions, stroke or ordering codes are published; application engineering is required.": "Hãng không công bố nhiệt độ, áp suất, kích thước, hành trình hay mã đặt hàng chung cho màng định hình; cần kỹ thuật ứng dụng tính toán.",
+    "The case-study conditions on brochure pages 6–7 are application examples and are not copied as product ratings.": "Điều kiện trong các ví dụ ở trang 6–7 của brochure chỉ là ví dụ ứng dụng, không được chép thành thông số định mức của sản phẩm.",
+    "metering pumps": "bơm định lượng (metering)",
+    "dosing pumps": "bơm châm hóa chất (dosing)",
+    "diverting valves": "van chuyển hướng",
+    "aseptic valves": "van vô trùng",
+    "double diaphragm pumps": "bơm màng kép",
+    "SIP cleaning": "tiệt trùng tại chỗ (SIP)",
+    "semiconductor": "bán dẫn",
+    "pharmaceutical": "dược phẩm",
+    "food and beverage": "thực phẩm và đồ uống",
+    "GYLON Style 3522 temperature and pressure": "Nhiệt độ và áp suất của GYLON Style 3522",
+    "General material maximum +500°F (+260°C) and 800 psig (55 bar), based on ANSI RF flanges at preferred torque.": "Giới hạn chung của vật liệu +500°F (+260°C) và 800 psig (55 bar), xác định trên mặt bích ANSI RF ở mô-men siết khuyến nghị.",
+    "Garlock cannot specify a temperature limit for diaphragm use; geometry, displacement and speed affect performance, and 40°F–200°F service should be de-rated for speed and pressure.": "Garlock không thể quy định giới hạn nhiệt độ khi dùng làm màng; hình dạng, hành trình và tốc độ ảnh hưởng đến hiệu năng, và khi làm việc ở 40°F–200°F cần giảm định mức tốc độ và áp suất.",
+    "Retain both statements and label the numeric maxima as sheet/flange material guidance, not a formed-diaphragm rating.": "Giữ cả hai nội dung; các giá trị tối đa chỉ là hướng dẫn cho vật liệu tấm / mặt bích, không phải định mức của màng định hình.",
+    "Material Properties / Typical Physical Properties / Notes; manufacturer specification sheet": "Tính chất vật liệu / Tính chất vật lý điển hình / Ghi chú; spec sheet của hãng",
+    "trang in 3; manufacturer catalogue": "trang in 3; catalogue của hãng",
+    "Product description / Specifications; manufacturer product page": "Mô tả sản phẩm / Tiêu chuẩn; trang sản phẩm của hãng",
+    "One-piece composite with high-performance PTFE sheet on the wetted side bonded to reinforced rubber backing; patented rib construction.": "Màng liền một khối dạng composite: mặt tiếp xúc môi chất là tấm PTFE hiệu năng cao, liên kết với lớp cao su gia cường phía sau; kết cấu gân có bằng sáng chế.",
+    "all media in pH 0-14 range, except molten alkali metals and elemental fluorine": "mọi môi chất trong dải pH 0–14, trừ kim loại kiềm nóng chảy và flo nguyên tố",
+    "manufacturer-published material resistance statement; application suitability must be evaluated": "tuyên bố khả năng kháng của vật liệu do hãng công bố; vẫn phải đánh giá sự phù hợp cho từng ứng dụng",
+    "average 3.5 times longer than conventional PTFE diaphragms": "trung bình dài gấp 3,5 lần màng PTFE thông thường",
+    "documented case histories/field testing, not a guaranteed cycle count for every application": "theo các trường hợp thực tế / thử nghiệm hiện trường đã ghi nhận, không phải số chu kỳ cam kết cho mọi ứng dụng",
+    "FOR INDUSTRIAL USE ONLY. Not for use in food, drug, cosmetic or medical device manufacturing, processing or packaging operations.": "CHỈ DÙNG CHO CÔNG NGHIỆP. Không dùng trong sản xuất, chế biến hay đóng gói thực phẩm, dược phẩm, mỹ phẩm hoặc thiết bị y tế.",
+    "One-piece design; may incorporate bolt holes or a perimeter sealing bead.": "Thiết kế liền một khối; có thể có lỗ bu lông hoặc gờ làm kín quanh chu vi.",
+    "Garlock states that actual diaphragm temperature limits cannot be universally specified because geometry, displacement and speed affect performance; equipment from 40°F to 200°F should be de-rated for speed and pressure.": "Garlock cho biết không thể quy định chung giới hạn nhiệt độ thực tế của màng vì hình dạng, hành trình và tốc độ ảnh hưởng đến hiệu năng; thiết bị làm việc từ 40°F đến 200°F cần giảm định mức tốc độ và áp suất.",
+    "ATEX availability is limited to neoprene diaphragms used in ATEX-compliant pumps.": "Chỉ màng lót neoprene dùng trong bơm đạt ATEX mới được dùng cho môi trường ATEX.",
+    "Garlock ONE-UP backing temperature ranges": "Dải nhiệt độ theo lớp cao su lót của Garlock ONE-UP",
+    "Backing": "Lớp lót",
+    "Temperature range °C": "Dải nhiệt độ °C",
+    "Temperature range °F": "Dải nhiệt độ °F",
+    "ONE-UP material/construction range published by Garlock; application suitability still requires evaluation": "dải theo vật liệu / kết cấu ONE-UP do Garlock công bố; vẫn cần đánh giá sự phù hợp cho từng ứng dụng",
+    "Conventional PTFE versus GORE PTFE test data": "Số liệu thử nghiệm PTFE thông thường so với PTFE GORE",
+    "ASTM Method": "Phương pháp ASTM",
+    "Sample Thickness": "Chiều dày mẫu",
+    "Sample Width": "Bề rộng mẫu",
+    "Conventional PTFE (Literature)": "PTFE thông thường (tài liệu)",
+    "GORE PTFE (Test Data)": "PTFE GORE (số liệu thử)",
+    "Flex Life (MM cycles)": "Tuổi thọ uốn (triệu chu kỳ)",
+    "Impact Strength (ft lbs/in)": "Độ bền va đập (ft·lb/in)",
+    "Tensile Strength (psi)": "Độ bền kéo (psi)",
+    "Mullins Burst (psi)": "Áp suất nổ Mullen (psi)",
+    "Tensile Creep (1000hr, 1000psi)": "Độ rão kéo (1000 giờ, 1000 psi)",
+    "laboratory material comparison, not a finished diaphragm dimensional or operating table": "so sánh vật liệu trong phòng thí nghiệm, không phải bảng kích thước hay thông số vận hành của màng thành phẩm",
+    "Sample dimensions compare conventional PTFE with Garlock PTFE for testing and do not represent actual diaphragm dimensions.": "Kích thước mẫu dùng để so sánh PTFE thông thường với PTFE của Garlock khi thử nghiệm, không phải kích thước màng thực tế.",
+    "* Test was stopped over time.": "* Thử nghiệm được dừng khi quá thời gian.",
+    "** Actual test results for conventional PTFE film.": "** Kết quả thử thực tế của màng PTFE thông thường.",
+    "Resin transfer": "Bơm chuyển nhựa (resin)",
+    "Original OEM diaphragms lasted one to two months; the replacement ONE-UP diaphragm with neoprene backing lasted twelve months.": "Màng OEM ban đầu dùng được 1–2 tháng; màng ONE-UP lót neoprene thay thế dùng được 12 tháng.",
+    "resins with particles": "nhựa có lẫn hạt rắn",
+    "Ordering rows reproduce published pump models, outlets, part numbers and dimensions; they are not universal operating limits.": "Các dòng tra mã chép lại model bơm, cửa xả, mã hàng và kích thước hãng công bố; không phải giới hạn vận hành chung.",
+    "The laboratory sample dimensions explicitly do not represent actual diaphragm dimensions.": "Kích thước mẫu thử phòng thí nghiệm được ghi rõ là không phải kích thước màng thực tế.",
+    "air-operated diaphragm pumps": "bơm màng khí nén (AODD)",
+    "chemical processing": "chế biến hóa chất",
+    "paint manufacturing": "sản xuất sơn",
+    "solvent manufacturing": "sản xuất dung môi",
+    "detergent manufacturing": "sản xuất chất tẩy rửa",
+    "wastewater treatment": "xử lý nước thải",
+    "company and contact information": "thông tin công ty và người liên hệ",
+    "pump manufacturer": "hãng bơm",
+    "pump type": "kiểu bơm",
+    "pump model": "model bơm",
+    "pump size": "cỡ bơm",
+    "housing material: metal or plastic": "vật liệu thân bơm: kim loại hay nhựa",
+    "media": "môi chất",
+    "abrasive service": "môi chất có mài mòn hay không",
+    "pressure": "áp suất",
+    "temperature": "nhiệt độ",
+    "FDA requirement": "yêu cầu FDA",
+    "current diaphragm material": "vật liệu màng đang dùng",
+    "diaphragm design": "kiểu màng",
+    "connection styles": "kiểu liên kết",
+    "outside diameter": "đường kính ngoài",
+    "inside diameter": "đường kính trong",
+    "number of bolt holes": "số lỗ bu lông",
+    "bolt-hole diameter": "đường kính lỗ bu lông",
+    "remarks": "ghi chú khác",
+    "ONE-UP wetted-face PTFE description": "Mô tả lớp PTFE mặt tiếp xúc môi chất của ONE-UP",
+    "High performance PTFE GORE sheet.": "Tấm PTFE GORE hiệu năng cao.",
+    "Proprietary 100% PTFE on wetted side.": "Mặt tiếp xúc môi chất bằng 100% PTFE độc quyền của Garlock.",
+    "Treat as document-era terminology, not proof that every current configuration uses a separately branded GORE sheet; preserve source wording.": "Coi là cách gọi theo thời điểm phát hành tài liệu, không chứng minh mọi cấu hình hiện nay đều dùng tấm mang thương hiệu GORE; giữ nguyên cách ghi của nguồn.",
+    "ONE-UP rubber-backing temperature ranges": "Dải nhiệt độ theo lớp cao su lót của ONE-UP",
+    "Neoprene -10°C to +93°C; EPDM -10°C to +137°C; Viton 0°C to +176°C.": "Neoprene -10°C đến +93°C; EPDM -10°C đến +137°C; Viton 0°C đến +176°C.",
+    "Neoprene -23°C to +93°C; EPDM and FDA EPDM -29°C to +149°C; Viton -7°C to +176°C.": "Neoprene -23°C đến +93°C; EPDM và EPDM FDA -29°C đến +149°C; Viton -7°C đến +176°C.",
+    "Retain source-specific ranges and the catalogue warning that actual diaphragm limits depend on geometry, displacement and speed; do not create a single universal range.": "Giữ dải nhiệt độ riêng theo từng tài liệu và cảnh báo của catalogue rằng giới hạn thực tế của màng phụ thuộc hình dạng, hành trình và tốc độ; không gộp thành một dải chung.",
+    "manufacturer datasheet": "datasheet của hãng",
+    "trang in 5; manufacturer catalogue": "trang in 5; catalogue của hãng",
+    "trang PDF 2-23; manufacturer ordering catalogue": "trang PDF 2-23; catalogue đặt hàng của hãng",
+    "GYLON PTFE diaphragm material with proprietary EPDM rubber backing and the patented ONE-UP rib construction.": "Vật liệu màng PTFE GYLON, lớp lót cao su EPDM độc quyền và kết cấu gân ONE-UP có bằng sáng chế.",
+    "finished GYLON ONE-UP line as published in the manufacturer brochure": "áp dụng cho màng GYLON ONE-UP thành phẩm theo brochure của hãng",
+    "Recommended for non-abrasive service because it is not as abrasion resistant as industrial ONE-UP.": "Khuyến nghị cho môi chất không mài mòn vì chịu mài mòn kém hơn ONE-UP công nghiệp.",
+    "40°F / -4°C minimum as printed; internally inconsistent Fahrenheit/Celsius conversion retained as a source conflict": "Tối thiểu ghi 40°F / -4°C như nguyên văn; quy đổi °F/°C tự mâu thuẫn, giữ lại như một chênh lệch nguồn",
+    "FDA EPDM backing: -29°C to +149°C": "Lót EPDM FDA: -29°C đến +149°C",
+    "The ordering catalogue warns that actual diaphragm limits depend on geometry, displacement and speed.": "Catalogue đặt hàng cảnh báo giới hạn thực tế của màng phụ thuộc hình dạng, hành trình và tốc độ.",
+    "Pharmaceutical AODD pumps": "Bơm màng khí nén (AODD) ngành dược",
+    "After twelve months, the customer decided to convert more than 80 units.": "Sau 12 tháng, khách hàng quyết định chuyển đổi hơn 80 bơm.",
+    "acids, solvents and active substances": "axit, dung môi và hoạt chất",
+    "dry running": "có chạy khô",
+    "Ordering rows reproduce published pump models, outlets, part numbers and dimensions; application engineering remains required for operating limits.": "Các dòng tra mã chép lại model bơm, cửa xả, mã hàng và kích thước hãng công bố; giới hạn vận hành vẫn cần kỹ thuật ứng dụng xác định.",
+    "air-operated diaphragm pumps for food and pharmaceutical applications": "bơm màng khí nén cho ngành thực phẩm và dược",
+    "GYLON ONE-UP minimum temperature": "Nhiệt độ tối thiểu của GYLON ONE-UP",
+    "+4°C (+40°F).": "+4°C (+40°F).",
+    "40°F / -4°C as printed; the conversion signs conflict.": "Ghi 40°F / -4°C như nguyên văn; dấu của hai giá trị quy đổi mâu thuẫn nhau.",
+    "Preserve the disagreement and do not silently choose a corrected conversion.": "Giữ nguyên chỗ mâu thuẫn, không tự chọn một giá trị quy đổi đã sửa.",
+    "GY0045 outlet size for Wilden group 4 models": "Cỡ cửa xả của GY0045 cho các model Wilden nhóm 4",
+    "Wilden M4/A4/P4/T4/W4/PX4/P400/PV400/PV420/PX400/PX430/XPX400 group row prints 1.5 in (38 mm).": "Dòng nhóm Wilden M4/A4/P4/T4/W4/PX4/P400/PV400/PV420/PX400/PX430/XPX400 ghi cửa xả 1,5 in (38 mm).",
+    "Current GY0045 page describes the same listed Wilden models as 1-1/4 in equipment.": "Trang GY0045 hiện hành ghi các model Wilden này là bơm cỡ 1-1/4 in.",
+    "Retain both published sizes and require application confirmation; do not silently normalize one source to the other.": "Giữ cả hai cỡ hãng công bố và yêu cầu xác nhận theo ứng dụng; không tự sửa nguồn này theo nguồn kia.",
+    "trang in 4; manufacturer catalogue": "trang in 4; catalogue của hãng",
+    "manufacturer product page": "trang sản phẩm của hãng",
+    "Call Garlock": "Liên hệ Garlock",
+    "Call Garlock**": "Liên hệ Garlock**",
+    "** PA0131 Outer Diaphragm": "** PA0131 màng ngoài",
+    "** PA0132 Outer Diaphragm": "** PA0132 màng ngoài",
+    "TBD": "Chưa xác định (TBD)",
+    "GROUP": "NHÓM",
+    "OUTER DIAMETER": "ĐƯỜNG KÍNH NGOÀI",
+    "BOLD CIRCLE DIAMETER": "ĐƯỜNG KÍNH VÒNG LỖ BU LÔNG",
+    "BOLT CIRCLE DIAMETER": "ĐƯỜNG KÍNH VÒNG LỖ BU LÔNG",
+    "# BOLT HOLES (OD)": "SỐ LỖ BU LÔNG (VÀNH NGOÀI)",
+    "# BOLT HOLES": "SỐ LỖ BU LÔNG",
+    "DIAMETER BOLT HOLES": "ĐƯỜNG KÍNH LỖ BU LÔNG",
+    "DIAMETER / BOLT HOLES": "ĐƯỜNG KÍNH LỖ BU LÔNG",
+    "THREAD TYPE": "KIỂU REN",
+    "THREAD LENGTH/DEPTH": "CHIỀU DÀI / SÂU REN",
+    "THREAD LENGTH/ DEPTH": "CHIỀU DÀI / SÂU REN",
+    "FLANGE BOLT HOLES": "LỖ BU LÔNG MẶT BÍCH",
+    "SEALING DESIGN": "KIỂU LÀM KÍN",
+    "DIAMETER OF CENTER HOLE": "ĐƯỜNG KÍNH LỖ TÂM",
+    "CENTER HOLE DIAMETER": "ĐƯỜNG KÍNH LỖ TÂM",
+    "INNER BOLT CIRCLE DIAMETER": "ĐƯỜNG KÍNH VÒNG LỖ BU LÔNG TRONG",
+    "CENTER BOLT HOLES": "LỖ BU LÔNG Ở TÂM",
+    "INSERT INTERNAL DIAMETER": "ĐƯỜNG KÍNH TRONG CỦA ỐNG LÓT REN",
+    "INTERNAL THREAD": "REN TRONG",
+    "PART NUMBER": "MÃ HÀNG",
+    "MATERIAL": "VẬT LIỆU",
+    "THICKNESS": "CHIỀU DÀY",
+    "MODEL": "MODEL",
+    "NEOPRENE PART #": "MÃ LÓT NEOPRENE",
+    "OUTLET": "CỬA XẢ",
+    "Male, M6 x 1mm": "Ren ngoài, M6 x 1mm",
+    "Male, M6 x 1 mm": "Ren ngoài, M6 x 1 mm",
+    "Male, M6 X 1mm": "Ren ngoài, M6 X 1mm",
+    "Female, M10 x 1.5mm": "Ren trong, M10 x 1.5mm",
+    "Female, M12 x 1.75mm": "Ren trong, M12 x 1.75mm",
+    "Female, M16 x 2mm": "Ren trong, M16 x 2mm",
+    "Female, M20 x 2.5mm": "Ren trong, M20 x 2.5mm",
+    "Female, M10 x 1.5 mm": "Ren trong, M10 x 1.5 mm",
+    "Female, M12 x 1.75 mm": "Ren trong, M12 x 1.75 mm",
+    "Female, M16 x 2 mm": "Ren trong, M16 x 2 mm",
+    "Female, M20 x 2.5 mm": "Ren trong, M20 x 2.5 mm",
+    "Female, M10 X 1.5mm": "Ren trong, M10 X 1.5mm",
+    "Female, M12 X 1.75mm": "Ren trong, M12 X 1.75mm",
+    "Female, M16 X 2mm": "Ren trong, M16 X 2mm",
+    "Female, M20 X 2.5mm": "Ren trong, M20 X 2.5mm",
+    "Female, M10 x 1.5": "Ren trong, M10 x 1.5",
+    "11.86” x 11.86” x 4” OCTAGON": "Bát giác 11.86” x 11.86” x 4”",
+    "14.90” x 14.90” x 4” OCTAGON": "Bát giác 14.90” x 14.90” x 4”",
+    "BEAD": "GỜ LÀM KÍN",
+    "Bead": "Gờ làm kín",
+    "BEADED": "CÓ GỜ LÀM KÍN",
+    "Flange & Bead": "Mặt bích & gờ làm kín",
+    "Flange": "Mặt bích",
+    "FLANGED": "MẶT BÍCH",
+    "FLANGED/BOLT": "MẶT BÍCH / BU LÔNG",
+    "FLANGE/BOLT": "MẶT BÍCH / BU LÔNG",
+    "FLAT FLANGE": "MẶT BÍCH PHẲNG",
+    "RETAINING RING": "VÒNG HÃM",
+    "PTFE bonded to rubber backer, no center hole": "PTFE liên kết lớp cao su lót, không có lỗ tâm",
+    "Diaphragm designs vary and may be flat one-piece, molded, or two-piece.": "Kiểu màng khác nhau: phẳng liền khối, đúc định hình hoặc hai mảnh.",
+    "Integral piston plate with female threads except PA0110, which uses a male stud.": "Đĩa piston liền khối có ren trong, trừ PA0110 dùng chốt ren ngoài.",
+    "Also uses flange/bolt designs.": "Cũng có kiểu mặt bích / bu lông.",
+    "Some diaphragms interchange with Dellmeco, Tapflo and Verder pumps.": "Một số màng lắp lẫn được với bơm Dellmeco, Tapflo và Verder.",
+    "Flange/bolt design, sometimes combined with an outside sealing bead.": "Kiểu mặt bích / bu lông, đôi khi kết hợp gờ làm kín vành ngoài.",
+    "Some designs interchange with Binks Gemini II; PA0084 also fits Warren Rupp 1-inch outlet.": "Một số kiểu lắp lẫn với Binks Gemini II; PA0084 cũng lắp được bơm Warren Rupp cửa xả 1 inch.",
+    "PA0410 note is retained in the literal table.": "Ghi chú của PA0410 được giữ trong bảng nguyên văn.",
+    "Beaded design.": "Kiểu có gờ làm kín.",
+    "Some diaphragms interchange with Blagdon and some Graco models.": "Một số màng lắp lẫn với Blagdon và một số model Graco.",
+    "Flange/bolt design, sometimes with an outside sealing bead.": "Kiểu mặt bích / bu lông, đôi khi có gờ làm kín vành ngoài.",
+    "Some designs interchange with older Graco Husky 1030 and 2140 models.": "Một số kiểu lắp lẫn với các model Graco Husky 1030 và 2140 đời cũ.",
+    "Integral piston design.": "Kiểu piston liền khối.",
+    "Some diaphragms interchange with Almatec, Verder and Tapflo pumps.": "Một số màng lắp lẫn với bơm Almatec, Verder và Tapflo.",
+    "Outer sealing bead design; some models interchange with LKM.": "Kiểu gờ làm kín vành ngoài; một số model lắp lẫn với LKM.",
+    "DL25 through DL80 require a conversion kit; DL15 does not.": "Từ DL25 đến DL80 cần bộ chuyển đổi; DL15 thì không.",
+    "Outer sealing bead with embedded threaded insert.": "Gờ làm kín vành ngoài, có ống lót ren đúc liền.",
+    "Outer sealing bead design.": "Kiểu gờ làm kín vành ngoài.",
+    "New designs use an outer sealing bead; older designs use flange/bolt or a combination.": "Kiểu mới dùng gờ làm kín vành ngoài; kiểu cũ dùng mặt bích / bu lông hoặc kết hợp.",
+    "Some designs interchange with Ashton and Blagdon older/Husky models.": "Một số kiểu lắp lẫn với Ashton và các model Blagdon đời cũ / Husky.",
+    "Conversion from an overmolded integral piston diaphragm requires inner and outer pistons.": "Chuyển từ màng piston liền khối đúc phủ cần thêm piston trong và piston ngoài.",
+    "Integral piston with bolt holes.": "Piston liền khối có lỗ bu lông.",
+    "Some diaphragms interchange with Almatec, Verder and Dellmeco pumps.": "Một số màng lắp lẫn với bơm Almatec, Verder và Dellmeco.",
+    "Catalogue covers beaded, integrated-piston and bolted designs.": "Catalogue gồm các kiểu có gờ làm kín, piston liền khối và bắt bu lông.",
+    "Some diaphragms interchange with Almatec, Tapflo, Dellmeco and Warren Rupp.": "Một số màng lắp lẫn với Almatec, Tapflo, Dellmeco và Warren Rupp.",
+    "Some models require conversion parts; Pure models do not.": "Một số model cần chi tiết chuyển đổi; các model Pure thì không.",
+    "New designs use an outer sealing bead; older designs use combined configurations.": "Kiểu mới dùng gờ làm kín vành ngoài; kiểu cũ dùng cấu hình kết hợp.",
+    "Some diaphragms interchange with Wilden and other listed models.": "Một số màng lắp lẫn với Wilden và các model khác trong danh sách.",
+    "Conversion from Teflon-fitted configurations may require shaft, piston and washer parts.": "Chuyển từ cấu hình lắp màng Teflon có thể cần thêm trục, piston và vòng đệm.",
+    "Most designs use flange/bolt construction; catalogue also includes beaded and 100% PTFE configurations.": "Đa số kiểu dùng mặt bích / bu lông; catalogue cũng có kiểu gờ làm kín và kiểu 100% PTFE.",
+    "Catalogue lists interchange relationships by model.": "Catalogue liệt kê khả năng lắp lẫn theo từng model.",
+    "Only SB3 and SB4 are identified as requiring conversion kits.": "Chỉ SB3 và SB4 được ghi là cần bộ chuyển đổi.",
+    "Outer sealing bead design with published interchange notes.": "Kiểu gờ làm kín vành ngoài, có ghi chú lắp lẫn.",
+    "X2 through X15 require conversion kits; X1 series and HP250 do not.": "Từ X2 đến X15 cần bộ chuyển đổi; dòng X1 và HP250 thì không.",
+    "PA0221 is for plastic pumps versus PA0075 for metallic pumps; PA0315 has the outer lip trimmed, while PA0052 is specified if the lip does not interfere with installation.": "PA0221 dùng cho bơm nhựa, PA0075 cho bơm kim loại; PA0315 đã cắt mép ngoài, còn PA0052 dùng khi mép không vướng khi lắp.",
+    "Catalogue distinguishes exact design, 100% PTFE and newer NDP limitations.": "Catalogue phân biệt kiểu thay thế đúng thiết kế, kiểu 100% PTFE và các hạn chế của dòng NDP mới.",
+    "Interchange notes include Iwaki, Iwata, Hethon, Graymills and Johnson.": "Ghi chú lắp lẫn gồm Iwaki, Iwata, Hethon, Graymills và Johnson.",
+    "NDP20 through NDP80 require conversion kits; NDP5 and NDP15 do not.": "Từ NDP20 đến NDP80 cần bộ chuyển đổi; NDP5 và NDP15 thì không.",
+    "PA0321 is identified for nonmetallic pumps; PTFE overlay notes are retained in the literal tables.": "PA0321 dùng cho bơm phi kim loại; ghi chú về lớp phủ PTFE được giữ trong bảng nguyên văn.",
+    "One object represents one published logical product/order row.": "Mỗi dòng là một dòng đặt hàng hãng công bố.",
+    "Model text split across printed lines is joined into the model field; backing-code continuations are joined to the corresponding backing field.": "Tên model in xuống nhiều dòng được ghép lại; mã lót in tràn dòng được ghép vào đúng cột lớp lót.",
+    "Header, footnote and dimension rows are excluded from ordering rows.": "Dòng tiêu đề, chú thích và dòng kích thước không tính là dòng đặt hàng.",
+    "PA-prefixed codes identify industrial ONE-UP configurations; GY-prefixed codes identify FDA-compliant GYLON ONE-UP configurations as stated by the catalogue.": "Mã bắt đầu bằng PA là ONE-UP công nghiệp; mã bắt đầu bằng GY là GYLON ONE-UP đạt FDA theo catalogue.",
+    "Call Garlock, N/A and TBD are retained literally and are not converted into inferred availability.": "Các ô \"Call Garlock\", \"N/A\", \"TBD\" giữ nguyên, không suy ra là có hàng."
+  }
 };
 })(typeof window!=='undefined'?window:globalThis);

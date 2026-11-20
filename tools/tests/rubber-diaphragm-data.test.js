@@ -55,6 +55,16 @@ test('all six source conflicts are kept on the record they concern', () => {
   assert.match(gy0045.sourceB.claim, /1-1\/4 in/);
 });
 
+test('every Vietnamese display translation matches a string that exists in the catalog', () => {
+  const file = readJson(path.join(DATABASE, 'catalogs', 'industrial', 'rubber-diaphragm', 'translations.vi.json'));
+  const strings = new Set();
+  (function walk(v) { if (typeof v === 'string') strings.add(v.trim()); else if (v && typeof v === 'object') Object.values(v).forEach(walk); })(products);
+  const stale = Object.keys(file.entries).filter((en) => !strings.has(en));
+  assert.deepEqual(stale, [], 'no stale translation keys');
+  assert.ok(Object.values(file.entries).every((vi) => typeof vi === 'string' && vi.trim()), 'no empty translation');
+  assert.equal(file.entries['Call Garlock'], 'Liên hệ Garlock');
+});
+
 test('sources are official or KIDUCO commercial pages, with page numbers for PDFs', () => {
   for (const p of products) {
     assert.ok(p.sources.some((s) => /garlock\.com|prokcssmedia\.blob\.core\.windows\.net/.test(s.url)), `${p.id} has a manufacturer source`);

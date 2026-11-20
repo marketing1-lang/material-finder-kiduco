@@ -64,6 +64,7 @@ Một bản ghi chỉ có `joint_type` / `product_level` mà catalogue có bản
 - JSON thụt 2 dấu cách, UTF-8, kết thúc bằng một dòng trống. Mảng / đối tượng ngắn có thể nằm trên một dòng; **khi sửa file của AI khác, giữ nguyên định dạng các bản ghi không đổi** (chỉ ghi lại bản ghi có thay đổi).
 - ID: chữ thường, không dấu, gạch ngang; không đổi ID đã công bố.
 - `status: "needs-review"` cho mọi bản ghi mới.
+- **Ngôn ngữ:** người dùng app là kỹ sư bán hàng Việt Nam. Chỉ phần **nguyên văn của hãng** (đặc điểm, ô bảng, tiêu đề cột, cảnh báo) được chép tiếng Anh như nguồn. Mọi ghi chú do AI viết (`dataScope`, `treatment`, `omissions`, `notes`, lý do bỏ qua, mô tả phạm vi) **viết bằng tiếng Việt**. Bản dịch hiển thị cho nguyên văn đặt trong `translations.vi.json` cạnh `products.json` của category (xem `rubber-diaphragm`).
 
 ## 7. Danh sách kiểm tra trước khi báo xong (AI nghiên cứu)
 
