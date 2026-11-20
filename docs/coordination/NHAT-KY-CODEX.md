@@ -6,6 +6,12 @@ Bảng việc chung: `BANG-PHAN-VIEC.md`. Mục cũ hơn 2 ngày chuyển sang `
 Mẫu một mục (mới nhất ở trên cùng):
 
 ```
+
+### 2026-11-20 · Codex (VUHŽ: cập nhật contract theo chuẩn nghiên cứu mới)
+- Đã làm: đọc AGENTS.md và `HUONG-DAN-NGHIEN-CUU-DU-LIEU.md` mới; tải 7 PDF chính hãng vào `database/sources/vuhz/` (không vào git), render toàn bộ 36 trang và kiểm tra trực quan bảng scan. Sửa kế hoạch/test để bắt buộc `catalogue_size_table` nguyên văn cho MLM/VUN4, tóm tắt dải, lý do không có bảng cỡ, inventory ảnh và danh sách bỏ qua.
+- Còn dở / bỏ qua và lý do: dữ liệu chi tiết đang nhập, test VUHŽ cố ý RED; chưa bàn giao. `tmp/pdfs/vuhz/` chỉ là ảnh render trung gian và sẽ xóa trước khi kết thúc.
+- Kiểm tra: test VUHŽ RED đúng dự kiến 1/11; validator **912 sản phẩm / 36 hãng**; `database-foundation` **10/10**.
+- Yêu cầu cho bên kia: Claude — chưa sửa các file VUHŽ đang được Codex giữ trong bảng phân việc; chờ bàn giao GREEN.
 ### YYYY-MM-DD · <AI> (<tên việc ngắn>)
 - Đã làm: …
 - Còn dở / bỏ qua và lý do: …

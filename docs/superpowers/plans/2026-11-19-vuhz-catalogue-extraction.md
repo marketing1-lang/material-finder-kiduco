@@ -13,11 +13,12 @@
 ## Global Constraints
 
 - Không sửa app, file sinh tự động hoặc `Material-Finder.html`.
-- Không tạo thêm sản phẩm cho từng biến thể; model con nằm trong `specifications.variants`.
+- Không tạo thêm sản phẩm cho từng biến thể; bảng model con nằm trong `specifications.catalogue_size_table`, giữ chuỗi và đơn vị nguyên văn catalogue.
 - Không suy luận nhãn cho kích thước hình vẽ nếu catalogue không gắn nhãn rõ.
 - Giữ nguyên ba giá trị strand theo đúng phạm vi nguồn: foundry web 1–2, steelworks web 2–6, brochure 1–6.
 - Giữ nguyên xung đột khối lượng một chi tiết profile: web 250 kg, brochure 350 kg.
 - Trường không được hãng công bố phải ghi rõ là không có dải công khai, không điền số ước lượng.
+- Mỗi dòng không có bảng theo cỡ phải có `catalogue_size_table: null` và lý do; mỗi dòng phải có ứng viên ảnh đúng nguồn hoặc lý do không có ảnh đúng.
 
 ## Review Focus
 
@@ -40,11 +41,11 @@
 
 - [ ] **Step 1: Viết test RED cho MLM và Stopper Rod Drive**
 
-Khóa các giới hạn đo, sensor, SH-D, cấu hình caster; toàn bộ 17 thông số của bốn model VUN4; feature/component và kích thước hình vẽ ánh xạ rõ.
+Khóa `catalogue_size_table` cho các điều kiện khuôn MLM và toàn bộ 17 thông số nguyên văn của bốn model VUN4; khóa tóm tắt dải, sensor, SH-D, cấu hình caster, feature/component và kích thước hình vẽ ánh xạ rõ.
 
 - [ ] **Step 2: Viết test RED cho tám dòng còn lại**
 
-Khóa ba phạm vi strand; accessory/service của feeder; quy trình MAWIS; porous-plug permeability; gas flow/control architecture; thiết kế theo tài liệu cho conveyor/cooling bed; giới hạn profile; năng lực đúc và bảo đảm chất lượng của reduction roll.
+Khóa ba phạm vi strand; accessory/service của feeder; quy trình MAWIS; porous-plug permeability; gas flow/control architecture; thiết kế theo tài liệu cho conveyor/cooling bed; giới hạn profile; năng lực đúc và bảo đảm chất lượng của reduction roll; lý do không có bảng theo cỡ và inventory ảnh.
 
 - [ ] **Step 3: Chạy test để xác nhận RED**
 
@@ -83,7 +84,7 @@ Nhập đầy đủ phạm vi thiết kế theo đơn hàng; surface/batch/circu
 
 Run: `node --test tools/tests/vuhz-steel-equipment-data.test.js && node tools/validators/validate-database.js`
 
-Expected: PASS; validator vẫn báo 907 sản phẩm, 36 hãng.
+Expected: PASS; validator báo 912 sản phẩm, 36 hãng sau lô Cardan mới nhất của Claude.
 
 - [ ] **Step 5: Commit dữ liệu**
 

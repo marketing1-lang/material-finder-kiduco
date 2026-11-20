@@ -83,6 +83,33 @@ test('mold-level system retains only clearly mapped official measurement feature
       approximate_minimum_for_autostart_mm: 140
     }
   });
+  assert.deepEqual(product.specifications.catalogue_size_table, {
+    page: 11,
+    columns: [
+      'Mold condition',
+      'Typical measuring range [mm]',
+      'Nominal range recommended for automatic mold level control [mm]',
+      'Approximate minimum indicated level for auto-start [mm]'
+    ],
+    rows: [
+      {
+        size: 'slab min 100 x 600 mm or bloom min 260 x 350 mm',
+        values: {
+          'Typical measuring range [mm]': '20 to 180',
+          'Nominal range recommended for automatic mold level control [mm]': '60 to 100',
+          'Approximate minimum indicated level for auto-start [mm]': '220'
+        }
+      },
+      {
+        size: 'bloom min 200 x 200 mm',
+        values: {
+          'Typical measuring range [mm]': '0 to 120',
+          'Nominal range recommended for automatic mold level control [mm]': '40 to 60',
+          'Approximate minimum indicated level for auto-start [mm]': '140'
+        }
+      }
+    ]
+  });
   assert.equal(product.specifications.linearity_percent_of_measuring_range, '±3');
   assert.deepEqual(product.specifications.long_term_stability, { duration_h: 8, reference_level_mm: 80, max_drift_mm: '±5' });
   assert.deepEqual(product.specifications.electromagnetic_sensors.minimum_mold_size_mm, { slab: [100, 600], bloom: [180, 180] });
@@ -95,12 +122,26 @@ test('mold-level system retains only clearly mapped official measurement feature
 
 test('stopper-drive family retains force ratings paired with all four official VUN4 types', () => {
   const product = requireProduct('Stopper Rod Drive');
-  assert.deepEqual(product.specifications.variants, [
-    { type: 'VUN4-0750/10', rated_speed_min_1: 3000, nominal_ac_voltage_v: 380, rated_torque_nm: 6.1, rated_ac_current_a: 5.14, motor_max_torque_nm: 22.5, motor_max_current_a: 22.35, motor_max_temperature_c: 145, continuous_force_n: 3756, peak_force_n: 10000, nominal_speed_mm_per_s: 500, stroke_mm: 120, protection: 'IP64', surrounding_temperature_c: { min: -20, max: 90 }, power_kw: 1.91, weight_kg: 16, ball_screw_pitch_mm_per_rev: 10, ball_screw_diameter_mm: 20 },
-    { type: 'VUN4-0750/5', rated_speed_min_1: 3000, nominal_ac_voltage_v: 380, rated_torque_nm: 6.1, rated_ac_current_a: 5.14, motor_max_torque_nm: 22.5, motor_max_current_a: 22.35, motor_max_temperature_c: 145, continuous_force_n: 7512, peak_force_n: 10000, nominal_speed_mm_per_s: 250, stroke_mm: 120, protection: 'IP64', surrounding_temperature_c: { min: -20, max: 90 }, power_kw: 1.91, weight_kg: 16, ball_screw_pitch_mm_per_rev: 5, ball_screw_diameter_mm: 20 },
-    { type: 'VUN4-0960/5', rated_speed_min_1: 3000, nominal_ac_voltage_v: 380, rated_torque_nm: 7.7, rated_ac_current_a: 6, motor_max_torque_nm: 29, motor_max_current_a: 27, motor_max_temperature_c: 145, continuous_force_n: 9483, peak_force_n: 13400, nominal_speed_mm_per_s: 250, stroke_mm: 120, protection: 'IP64', surrounding_temperature_c: { min: -20, max: 90 }, power_kw: 2.43, weight_kg: 16.5, ball_screw_pitch_mm_per_rev: 5, ball_screw_diameter_mm: 20 },
-    { type: 'VUN4-1130/5', rated_speed_min_1: 3000, nominal_ac_voltage_v: 380, rated_torque_nm: 8.8, rated_ac_current_a: 7.4, motor_max_torque_nm: 34, motor_max_current_a: 28, motor_max_temperature_c: 145, continuous_force_n: 10837, peak_force_n: 32740, nominal_speed_mm_per_s: 250, stroke_mm: 120, protection: 'IP64', surrounding_temperature_c: { min: -20, max: 90 }, power_kw: 2.76, weight_kg: 17, ball_screw_pitch_mm_per_rev: 5, ball_screw_diameter_mm: 20 }
-  ]);
+  const columns = ['Rated Speed', 'Nominal AC Voltage', 'Rated Torque', 'Rated AC Current', 'Motor max Torque', 'Motor max Current', 'Motor max Temperature', 'Continuous Force Rating', 'Peak Force', 'Nominal Speed', 'Stroke', 'Protection', 'Surrounding Temp. Range', 'Power', 'Weight', 'Pitch of Ball Screw', 'Ball Screw Diameter'];
+  assert.deepEqual(product.specifications.catalogue_size_table, {
+    page: 3,
+    source_format: 'scanned image table',
+    columns,
+    rows: [
+      { size: 'VUN4-0750/10', values: { 'Rated Speed': '3000 min⁻¹', 'Nominal AC Voltage': '380 V', 'Rated Torque': '6,1 Nm', 'Rated AC Current': '5,14 A', 'Motor max Torque': '22,5 Nm', 'Motor max Current': '22,35 A', 'Motor max Temperature': '145 °C', 'Continuous Force Rating': '3 756 N', 'Peak Force': '10 000 N', 'Nominal Speed': '500 mm/s', 'Stroke': '120 mm', 'Protection': 'IP 64', 'Surrounding Temp. Range': '-20 ÷ +90 °C', 'Power': '1,91 kW', 'Weight': '16 kg', 'Pitch of Ball Screw': '10 mm/rev', 'Ball Screw Diameter': '20 mm' } },
+      { size: 'VUN4-0750/5', values: { 'Rated Speed': '3000 min⁻¹', 'Nominal AC Voltage': '380 V', 'Rated Torque': '6,1 Nm', 'Rated AC Current': '5,14 A', 'Motor max Torque': '22,5 Nm', 'Motor max Current': '22,35 A', 'Motor max Temperature': '145 °C', 'Continuous Force Rating': '7 512 N', 'Peak Force': '10 000 N', 'Nominal Speed': '250 mm/s', 'Stroke': '120 mm', 'Protection': 'IP 64', 'Surrounding Temp. Range': '-20 ÷ +90 °C', 'Power': '1,91 kW', 'Weight': '16 kg', 'Pitch of Ball Screw': '5 mm/rev', 'Ball Screw Diameter': '20 mm' } },
+      { size: 'VUN4-0960/5', values: { 'Rated Speed': '3000 min⁻¹', 'Nominal AC Voltage': '380 V', 'Rated Torque': '7,7 Nm', 'Rated AC Current': '6,0 A', 'Motor max Torque': '29,0 Nm', 'Motor max Current': '27,0 A', 'Motor max Temperature': '145 °C', 'Continuous Force Rating': '9 483 N', 'Peak Force': '13 400 N', 'Nominal Speed': '250 mm/s', 'Stroke': '120 mm', 'Protection': 'IP 64', 'Surrounding Temp. Range': '-20 ÷ +90 °C', 'Power': '2,43 kW', 'Weight': '16,5 kg', 'Pitch of Ball Screw': '5 mm/rev', 'Ball Screw Diameter': '20 mm' } },
+      { size: 'VUN4-1130/5', values: { 'Rated Speed': '3000 min⁻¹', 'Nominal AC Voltage': '380 V', 'Rated Torque': '8,8 Nm', 'Rated AC Current': '7,4 A', 'Motor max Torque': '34,0 Nm', 'Motor max Current': '28,0 A', 'Motor max Temperature': '145 °C', 'Continuous Force Rating': '10 837 N', 'Peak Force': '32 740 N', 'Nominal Speed': '250 mm/s', 'Stroke': '120 mm', 'Protection': 'IP 64', 'Surrounding Temp. Range': '-20 ÷ +90 °C', 'Power': '2,76 kW', 'Weight': '17,0 kg', 'Pitch of Ball Screw': '5 mm/rev', 'Ball Screw Diameter': '20 mm' } }
+    ]
+  });
+  assert.deepEqual(product.specifications.summary_ranges, {
+    rated_torque_nm: { min: 6.1, max: 8.8 },
+    continuous_force_n: { min: 3756, max: 10837 },
+    peak_force_n: { min: 10000, max: 32740 },
+    nominal_speed_mm_s: { min: 250, max: 500 },
+    power_kw: { min: 1.91, max: 2.76 },
+    weight_kg: { min: 16, max: 17 }
+  });
   assert.equal(product.specifications.positioning_precision_mm, '±0.01');
   assert.deepEqual(product.specifications.drawing_dimensions_mm, { retracted_piston_length: { min: 698, max: 728 }, stroke: 120, fixing_pin_diameter: 25 });
   assert.equal(product.specifications.components.length, 8);
@@ -211,4 +252,22 @@ test('incoming research keeps KIDUCO commercial context separate from technical 
   assert.equal(incoming.archivedCatalogues.length, 7);
   assert.ok(incoming.archivedCatalogues.every((item) => item.document.startsWith('database/sources/vuhz/')));
   assert.ok(incoming.archivedCatalogues.every((item) => /^[a-f0-9]{64}$/.test(item.sha256)));
+  assert.equal(incoming.productResearch.length, 10);
+  for (const research of incoming.productResearch) {
+    assert.ok(['extracted', 'not-published'].includes(research.catalogueSizeTableStatus), research.model);
+    assert.ok(research.imageCandidates.length > 0 || research.imageStatus === 'no exact line image found', research.model);
+    assert.ok(Array.isArray(research.omissions), research.model);
+  }
+});
+
+test('every VUHŽ family explicitly provides or accounts for a catalogue size table', () => {
+  for (const product of vuhzProducts) {
+    const table = product.specifications.catalogue_size_table;
+    if (['MLM System', 'Stopper Rod Drive'].includes(product.model)) {
+      assert.ok(table && table.rows.length > 0, product.model);
+    } else {
+      assert.equal(table, null, product.model);
+      assert.match(product.specifications.catalogue_size_table_note, /không công bố bảng theo cỡ/i, product.model);
+    }
+  }
 });
