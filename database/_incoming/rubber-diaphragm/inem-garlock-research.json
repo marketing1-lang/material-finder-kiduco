@@ -95,6 +95,24 @@
       "archivedCatalogueId": "garlock-gylon-3522-spec-2020-pdf"
     },
     {
+      "id": "garlock-style-7992-spec-2016",
+      "manufacturer": "Garlock",
+      "title": "Garlock 7992 Specification Sheet (January 2016)",
+      "sourceUrl": "https://legacy.garlock.com/sites/default/files/documents/en/GarlockDPM7992SpecSheetJan2016%20EN.pdf",
+      "accessedAt": "2026-11-20",
+      "dataAuthority": "manufacturer specification sheet",
+      "archivedCatalogueId": "garlock-style-7992-spec-2016-pdf"
+    },
+    {
+      "id": "garlock-style-8798-spec-2016",
+      "manufacturer": "Garlock",
+      "title": "Garlock 8798 Specification Sheet (January 2016)",
+      "sourceUrl": "https://legacy.garlock.com/sites/default/files/documents/en/GarlockDPM8798SpecSheetJan2016%20EN.pdf",
+      "accessedAt": "2026-11-20",
+      "dataAuthority": "manufacturer specification sheet",
+      "archivedCatalogueId": "garlock-style-8798-spec-2016-pdf"
+    },
+    {
       "id": "garlock-style-7992-current",
       "manufacturer": "Garlock",
       "title": "Garlock Style 7992 product page",
@@ -117,6 +135,14 @@
       "sourceUrl": "https://www.garlock.com/product/style-3522-diaphragm",
       "accessedAt": "2026-11-20",
       "dataAuthority": "manufacturer product page"
+    },
+    {
+      "id": "garlock-diaphragm-sheet-material-current",
+      "manufacturer": "Garlock",
+      "title": "Garlock Diaphragm Sheet Material product listing",
+      "sourceUrl": "https://www.garlock.com/catalog/products/diaphragms-for-pumps-and-valves/diaphragm-sheet-material",
+      "accessedAt": "2026-11-20",
+      "dataAuthority": "manufacturer product listing"
     }
   ],
   "archivedCatalogues": [
@@ -183,6 +209,26 @@
       "metadata": {
         "created": "2020-04-03"
       }
+    },
+    {
+      "id": "garlock-style-7992-spec-2016-pdf",
+      "sourceId": "garlock-style-7992-spec-2016",
+      "path": "database/sources/garlock/garlock-style-7992-spec-2016.pdf",
+      "pageCount": 1,
+      "sha256": "2bda5d81a6e3eafb91c7f65c2c6e70b2333199083e06de55d26cda4d2d2e1a90",
+      "documentType": "text-and-vector",
+      "visualReview": "all-pages-reviewed",
+      "metadata": {"created": "2016-03-08", "modified": "2016-03-08"}
+    },
+    {
+      "id": "garlock-style-8798-spec-2016-pdf",
+      "sourceId": "garlock-style-8798-spec-2016",
+      "path": "database/sources/garlock/garlock-style-8798-spec-2016.pdf",
+      "pageCount": 1,
+      "sha256": "408f30e94106297b88ecee2ee5efa8bcecd8361b4d1b560863691a5457a0aad1",
+      "documentType": "text-and-vector",
+      "visualReview": "all-pages-reviewed",
+      "metadata": {"created": "2016-03-08", "modified": "2016-03-08"}
     }
   ],
   "commercialContext": {
@@ -380,6 +426,136 @@
       ],
       "dataScope": "fabric-material comparison, not finished diaphragm operating limits",
       "source": {"sourceId": "inem-diaphragm-catalogue-en", "pdfPage": 11, "printedPage": "08"}
+    },
+    {
+      "id": "garlock-style-7992-published-skus",
+      "title": "Style 7992 variants in current Garlock diaphragm-sheet listing",
+      "columns": ["Garlock item number", "Thickness (inch)", "Width (inch)", "Insert", "Durometer"],
+      "rows": [
+        ["51180-8330", "0.063", "40.000", "22 oz Duck", "50"],
+        ["51180-8338", "0.094", "40.000", "22 oz Duck", "50"],
+        ["51180-8346", "0.125", "40.000", "22 oz Duck", "50"],
+        ["51180-8361", "0.188", "40.000", "22 oz Duck", "50"],
+        ["51180-8377", "0.250", "40.000", "22 oz Duck", "50"]
+      ],
+      "dataScope": "current manufacturer commerce variants; not formed-diaphragm dimensions",
+      "source": {"sourceId": "garlock-diaphragm-sheet-material-current", "page": null, "section": "Style 7992 listing"}
+    },
+    {
+      "id": "garlock-style-8798-published-skus",
+      "title": "Style 8798 variants in current Garlock diaphragm-sheet listing",
+      "columns": ["Garlock item number", "Thickness (inch)", "Width (inch)", "Insert", "Durometer"],
+      "rows": [
+        ["51119-8830", "0.063", "48.000", "13 oz Nylon", "70"],
+        ["51119-8846", "0.125", "48.000", "13 oz Nylon", "70"],
+        ["51119-8861", "0.188", "48.000", "13 oz Nylon", "70"],
+        ["51119-8877", "0.250", "48.000", "13 oz Nylon", "70"]
+      ],
+      "dataScope": "current manufacturer listing rows; Garlock also exposes item 51119-8838 at 0.094 inch on an individual product page, but that row was not present in the reviewed nine-item collection listing",
+      "source": {"sourceId": "garlock-diaphragm-sheet-material-current", "page": null, "section": "Style 8798 listing"}
+    },
+    {
+      "id": "garlock-one-up-backing-temperature-ranges",
+      "title": "Garlock ONE-UP backing temperature ranges",
+      "columns": ["Backing", "Temperature range °C", "Temperature range °F"],
+      "rows": [
+        ["Neoprene", "-10 to 93", "14 to 200"],
+        ["EPDM", "-10 to 137", "14 to 280"],
+        ["VITON®", "0 to 176", "32 to 350"]
+      ],
+      "dataScope": "ONE-UP material/construction range published by Garlock; application suitability still requires evaluation",
+      "source": {"sourceId": "garlock-one-up-pump-diaphragm", "pdfPage": 1}
+    },
+    {
+      "id": "garlock-one-up-ptfe-test-comparison",
+      "title": "Conventional PTFE versus GORE PTFE test data",
+      "columns": ["Property", "ASTM Method", "Sample Dimensions (Thickness)", "Additional Sample Dimension", "Conventional PTFE (Literature)", "GORE PTFE (Test Data)"],
+      "rows": [
+        ["Flex Life (MM cycles)", "ASTM D-2176", "0.020 in.", "0.600 in.", "4.1", "70+*"],
+        ["Impact Strength (ft lbs/in)", "ASTM D-256", "0.220 in.", null, "2 - 3.5", "30.4"],
+        ["Tensile Strength (psi)", "ASTM D-638", "0.220 in.", null, "4000 - 5000", "14920"],
+        ["Mullins Burst (psi)", "ASTM D-3786", "0.020 in.", null, "180**", "540"],
+        ["Tensile Creep (1000hr, 1000psi)", "ASTM D-2990", "0.100 in.", null, "20% - 30%**", "9% - 10%"]
+      ],
+      "notes": ["Sample dimensions compare conventional PTFE with Garlock PTFE for testing and do not represent actual diaphragm dimensions.", "* Test was stopped over time.", "** Actual test results for conventional PTFE film."],
+      "dataScope": "laboratory material comparison, not a finished diaphragm dimensional or operating table",
+      "source": {"sourceId": "garlock-one-up-pump-diaphragm", "pdfPage": 2}
+    },
+    {
+      "id": "garlock-gylon-3522-typical-physical-properties",
+      "title": "GYLON Style 3522 typical physical properties",
+      "columns": ["Method", "Property", "Value"],
+      "rows": [
+        ["ASTM F36", "Compressibility, average, %", "20-25"],
+        ["ASTM F36", "Recovery, %", "45-50"],
+        ["ASTM F38", "Creep Relaxation, %", "35"],
+        ["ASTM D1708", "Tensile, Across Grain, psi (N/mm2)", "4500 (31)"],
+        ["ASTM D792", "Specific Gravity", "2.14"],
+        ["ASTM D1708", "Ultimate Elongation, %", "320"],
+        ["ASTM D1434V", "Gas Permeability (Nitrogen), cc/M2/24 hrs", "10,000"],
+        ["Garlock Method(3)", "Gas Permeability (Helium), Atm.cc/sec", "5 x 10-7"],
+        ["ASTM D2176(4)", "MIT Flex Endurance, million cycles", "17.6"],
+        ["Garlock Method", "Stretch Void Index (SVI), %", "<0.7"]
+      ],
+      "notes": ["Helium permeability result is based on 1/16 inch sheet at room temperature under 1 bar differential pressure.", "MIT flex endurance is based on 0.020 inch sheet.", "Values are typical and do not constitute specification limits."],
+      "dataScope": "sheet-material test data; not finished diaphragm operating limits",
+      "source": {"sourceId": "garlock-gylon-3522-spec-2020", "pdfPage": 1}
+    },
+    {
+      "id": "garlock-style-7992-specification-properties",
+      "title": "Garlock 7992 specification-sheet properties",
+      "columns": ["Section or method", "Property", "Value"],
+      "rows": [
+        ["Material", "Color", "Black"],
+        ["Material", "Composition", "Neoprene diaphragm with 22oz. hose duck fabric insert"],
+        ["Material", "Durometer, Shore A", "50 ±5"],
+        ["Material", "Temperature, °F (°C)", "+250 (+121)"],
+        ["Material", "Pressure, Maximum, psig (bar)", "N/A"],
+        ["Finish Available", "Thru 1/8 inch", "Smooth"],
+        ["Finish Available", "Over 1/8 inch", "Smooth"],
+        ["Number of Plies", "1/16, 3/32, 1/8 inch", "1"],
+        ["Number of Plies", "3/16 inch", "2"],
+        ["Number of Plies", "1/4 inch", "3"],
+        ["Thread Count per inch", "Warp", "20 ±1"],
+        ["Thread Count per inch", "Fill", "20 ±1"],
+        ["Thread Count per inch", "Yarns (ply)", "4"],
+        ["ASTM D412", "Elastomer Tensile Strength, psi (N/mm2)", "1500 (10.4)"],
+        ["ASTM D412", "Insert Tensile Strength, warp and fill, psi (N/mm2)", "150 (1.04)"],
+        ["ASTM D412", "Elastomer Ultimate Elongation, %", "375"],
+        ["ASTM D751", "Burst test across 2 inch (50mm) dia. opening; 1/8 inch - 1 ply, psi (bar)", "290 (20)"],
+        ["ASTM F586", "m factor", "1.25"],
+        ["ASTM F586", "y factor, psi (N/mm2)", "400 (2.8)"],
+        ["ASTM D2000", "Line Call Out", "2BC520A14B14E014E034F17(3)"]
+      ],
+      "notes": ["General guide; not the sole means of selecting or rejecting the material.", "Values do not constitute specification limits.", "Consult Garlock Applications Engineering when approaching maximum or minimum ratings.", "ASTM D2000 line callout is for rubber compound only, not fabric."],
+      "dataScope": "sheet-material typical properties; not finished diaphragm operating limits",
+      "source": {"sourceId": "garlock-style-7992-spec-2016", "pdfPage": 1}
+    },
+    {
+      "id": "garlock-style-8798-specification-properties",
+      "title": "Garlock 8798 specification-sheet properties",
+      "columns": ["Section or method", "Property", "Value"],
+      "rows": [
+        ["Material", "Color", "Black"],
+        ["Material", "Composition", "Neoprene diaphragm reinforced with 13 oz. nylon fabric insert"],
+        ["Material", "Durometer, Shore A", "70 ±5"],
+        ["Material", "Temperature, Maximum °F (°C)", "+250 (+120)"],
+        ["Material", "Pressure, Maximum, psig (bar)", "N/A"],
+        ["Material", "P x T (max.), psig x °F (bar x °C)", "30,000 (900)"],
+        ["Finish Available", "Thru 1/8 inch", "Satin"],
+        ["Finish Available", "Over 1/8 inch", "Smooth"],
+        ["Number of Plies", "1/16, 3/32, 1/8 inch", "1"],
+        ["Number of Plies", "3/16 inch", "2"],
+        ["Number of Plies", "1/4 inch", "3"],
+        ["ASTM D751", "Burst test across 2 inch (50mm) dia. opening; 1/8 inch - 1 ply, psi (bar)", "1000 (70)"],
+        ["ASTM D751", "Burst test across 2 inch (50mm) dia. opening; 1/16 inch - 1 ply, psi (bar)", "800 (55)"],
+        ["ASTM F586", "m factor", "1.25"],
+        ["ASTM F586", "y factor, psi (N/mm2)", "400 (2.8)"],
+        ["ASTM D2000", "Line Call Out", "3BC715A14E014E034(3)"]
+      ],
+      "notes": ["General guide; not the sole means of selecting or rejecting the material.", "Values do not constitute specification limits.", "Consult Garlock Applications Engineering when approaching maximum or minimum ratings.", "ASTM D2000 line callout is for rubber compound only, not fabric."],
+      "dataScope": "sheet-material typical properties; not finished diaphragm operating limits",
+      "source": {"sourceId": "garlock-style-8798-spec-2016", "pdfPage": 1}
     }
   ],
   "productFamilies": [
@@ -462,10 +638,182 @@
       "imageStatus": "candidate-available",
       "imageCandidates": [{"sourceId": "inem-diaphragm-catalogue-en", "pdfPage": 9, "region": "upper-right Convoluted Diaphragms photograph", "containsProduct": true}],
       "omissions": ["No dimensions, material, reinforcement, mounting detail, pressure, frequency, temperature, fluid or cycle-life values are published for this family."]
+    },
+    {
+      "id": "garlock-style-7992",
+      "manufacturer": "Garlock",
+      "model": "Style 7992",
+      "productLevel": "diaphragm sheet material line",
+      "status": "needs-review",
+      "specifications": {
+        "construction": "Premium-grade Neoprene (CR) reinforced with 22 oz duck insert; fabric finish.",
+        "hardness": {"value": "50 ±5", "unit": "durometer Shore A", "dataScope": "sheet material"},
+        "temperatureRange": {"value": "32°F - 250°F / 0°C - 121°C", "dataScope": "current sheet-material commerce listing, not a formed-diaphragm operating envelope"},
+        "publishedThicknessRange": {"value": "0.0625 to 0.250 inch", "dataScope": "sheet material"},
+        "forms": ["rolls", "flat discs", "molded diaphragms"],
+        "mediaUse": ["Petroleum based oils", "Wastewater", "Air"],
+        "catalogueTableRefs": ["garlock-style-7992-published-skus", "garlock-style-7992-specification-properties"]
+      },
+      "catalogue_size_table": {"status": "published-sheet-variants", "tableRefs": ["garlock-style-7992-published-skus"]},
+      "applications": ["pumps", "valves", "pressure regulators", "flow regulating equipment", "pneumatic devices"],
+      "sources": [
+        {"sourceId": "garlock-style-7992-current", "page": null, "section": "Overview / Features and Benefits / Typical Applications"},
+        {"sourceId": "garlock-diaphragm-sheet-material-current", "page": null, "section": "Style 7992 listing"},
+        {"sourceId": "garlock-style-7992-spec-2016", "pdfPage": 1, "section": "Material Properties / Physical Properties"}
+      ],
+      "imageStatus": "official-web-image-available",
+      "imageCandidates": [{"sourceId": "garlock-style-7992-current", "page": null, "region": "product image", "containsProduct": true}],
+      "omissions": ["No formed-diaphragm dimensions, stroke, pump model compatibility, finished-part pressure rating or cycle-life value is published on the reviewed current page.", "The current listing temperature range is retained as sheet-material data and is not promoted to a universal finished-diaphragm limit."]
+    },
+    {
+      "id": "garlock-style-8798",
+      "manufacturer": "Garlock",
+      "model": "Style 8798",
+      "productLevel": "diaphragm sheet material line",
+      "status": "needs-review",
+      "specifications": {
+        "construction": "Premium-grade Neoprene (CR) reinforced with 13 oz nylon insert; fabric finish.",
+        "hardness": {"value": "70 ±5", "unit": "durometer Shore A", "dataScope": "sheet material"},
+        "temperatureRange": {"value": "32°F - 250°F / 0°C - 121°C", "dataScope": "current sheet-material commerce listing, not a formed-diaphragm operating envelope"},
+        "publishedThicknessRange": {"value": "0.0625 to 0.250 inch", "dataScope": "sheet material"},
+        "forms": ["rolls", "flat discs", "molded diaphragms"],
+        "compliances": ["REACH Compliant", "RoHS Compliant"],
+        "mediaUse": ["Petroleum based oils", "Wastewater", "Air"],
+        "catalogueTableRefs": ["garlock-style-8798-published-skus", "garlock-style-8798-specification-properties"]
+      },
+      "catalogue_size_table": {"status": "published-sheet-variants", "tableRefs": ["garlock-style-8798-published-skus"]},
+      "applications": ["pumps", "valves", "pressure regulators", "flow regulating equipment", "pneumatic devices"],
+      "sources": [
+        {"sourceId": "garlock-style-8798-current", "page": null, "section": "Overview / Features and Benefits / Typical Applications"},
+        {"sourceId": "garlock-diaphragm-sheet-material-current", "page": null, "section": "Style 8798 listing"},
+        {"sourceId": "garlock-style-8798-spec-2016", "pdfPage": 1, "section": "Material Properties / Physical Properties"}
+      ],
+      "imageStatus": "official-web-image-available",
+      "imageCandidates": [{"sourceId": "garlock-style-8798-current", "page": null, "region": "product image", "containsProduct": true}],
+      "omissions": ["No formed-diaphragm dimensions, stroke, pump model compatibility or finished-part cycle-life value is published on the reviewed current page.", "Item 51119-8838 at 0.094 inch is available on an individual official product page but was absent from the reviewed nine-item collection listing; it is not inserted into the literal collection table."]
+    },
+    {
+      "id": "garlock-gylon-style-3522",
+      "manufacturer": "Garlock",
+      "model": "GYLON Style 3522",
+      "productLevel": "PTFE diaphragm material and custom formed diaphragm line",
+      "status": "needs-review",
+      "specifications": {
+        "composition": "100% virgin modified PTFE on the current product page; the 2020 specification sheet prints Composition: PTFE.",
+        "color": "Clear, translucent",
+        "fluidServices": ["Strong acids", "caustics", "solvents", "food and beverage products"],
+        "publishedMaterialMaximums": {"temperature": "+500°F (+260°C)", "pressure": "800 psig (55 bar)", "dataScope": "general sheet-material/flange guide, not a diaphragm operating limit"},
+        "flammability": "Will Not Support Flame",
+        "bacterialGrowth": "Will Not Support",
+        "certifications": ["FDA Regulation 21 CFR 177.1550", "3A Sanitary Standard #20", "NSF / ANSI Standard 61", "USP Class VI Chapter <87> and <88>", "USP Chapters <281> and <661>", "ADC Free"],
+        "catalogueTableRefs": ["garlock-gylon-3522-typical-physical-properties"],
+        "diaphragmWarning": "Garlock states it cannot specify temperature limits for Style 3522 used as a diaphragm because geometry, displacement and speed affect performance; equipment used at 40°F to 200°F should be de-rated for speed and pressure."
+      },
+      "catalogue_size_table": null,
+      "catalogueSizeTableReason": "Reviewed Garlock sources publish material properties and applications, but no formed-diaphragm size or ordering table.",
+      "applications": ["metering pumps", "dosing pumps", "diverting valves", "aseptic valves", "double diaphragm pumps", "SIP cleaning", "semiconductor", "pharmaceutical", "food and beverage"],
+      "sources": [
+        {"sourceId": "garlock-gylon-3522-spec-2020", "pdfPage": 1, "section": "Material Properties / Typical Physical Properties / Notes"},
+        {"sourceId": "garlock-diaphragms-21202", "pdfPage": 3, "printedPage": "3"},
+        {"sourceId": "garlock-style-3522-current", "page": null, "section": "Product description / Specifications"}
+      ],
+      "imageStatus": "candidate-available",
+      "imageCandidates": [
+        {"sourceId": "garlock-style-3522-current", "page": null, "region": "official product image", "containsProduct": true},
+        {"sourceId": "garlock-diaphragms-21202", "pdfPage": 3, "region": "product photograph", "containsProduct": true}
+      ],
+      "omissions": ["No universal formed-diaphragm temperature, pressure, dimensions, stroke or ordering codes are published; application engineering is required.", "The case-study conditions on brochure pages 6–7 are application examples and are not copied as product ratings."]
+    },
+    {
+      "id": "garlock-one-up",
+      "manufacturer": "Garlock",
+      "model": "ONE-UP",
+      "productLevel": "industrial pump diaphragm line",
+      "status": "needs-review",
+      "specifications": {
+        "construction": "One-piece composite with high-performance PTFE sheet on the wetted side bonded to reinforced rubber backing; patented rib construction.",
+        "backingTemperatureTableRef": "garlock-one-up-backing-temperature-ranges",
+        "chemicalResistance": {"value": "all media in pH 0-14 range, except molten alkali metals and elemental fluorine", "dataScope": "manufacturer-published material resistance statement; application suitability must be evaluated"},
+        "testComparisonTableRef": "garlock-one-up-ptfe-test-comparison",
+        "fieldServiceLife": {"value": "average 3.5 times longer than conventional PTFE diaphragms", "dataScope": "documented case histories/field testing, not a guaranteed cycle count for every application"},
+        "physiologicalSafety": "FOR INDUSTRIAL USE ONLY. Not for use in food, drug, cosmetic or medical device manufacturing, processing or packaging operations.",
+        "installation": "One-piece design; may incorporate bolt holes or a perimeter sealing bead."
+      },
+      "catalogue_size_table": null,
+      "catalogueSizeTableReason": "The reviewed ONE-UP datasheet lists compatible pump makes but no pump model, diaphragm size or Garlock ordering-code table.",
+      "applications": ["air-operated diaphragm pumps", "chemical processing", "paint manufacturing", "solvent manufacturing", "detergent manufacturing", "wastewater treatment"],
+      "compatibilityEvidenceRefs": ["garlock-one-up-compatible-pump-makes"],
+      "sources": [
+        {"sourceId": "garlock-one-up-pump-diaphragm", "pdfPage": 1},
+        {"sourceId": "garlock-one-up-pump-diaphragm", "pdfPage": 2},
+        {"sourceId": "garlock-diaphragms-21202", "pdfPage": 5, "printedPage": "5"}
+      ],
+      "imageStatus": "candidate-available",
+      "imageCandidates": [{"sourceId": "garlock-one-up-pump-diaphragm", "pdfPage": 1, "region": "right-side product photograph", "containsProduct": true}],
+      "omissions": ["No public pump-model interchange rows, part numbers or dimensional sizes appear in the reviewed manufacturer documents.", "The laboratory sample dimensions explicitly do not represent actual diaphragm dimensions."]
+    },
+    {
+      "id": "garlock-gylon-one-up",
+      "manufacturer": "Garlock",
+      "model": "GYLON ONE-UP",
+      "productLevel": "sanitary pump diaphragm line",
+      "status": "needs-review",
+      "specifications": {
+        "construction": "GYLON PTFE diaphragm material with proprietary EPDM rubber backing and the patented ONE-UP rib construction.",
+        "temperatureMinimum": {"value": "+4°C (+40°F)", "dataScope": "finished GYLON ONE-UP line as published in the manufacturer brochure"},
+        "temperatureMaximum": {"value": "+149°C (+300°F)", "dataScope": "finished GYLON ONE-UP line as published in the manufacturer brochure"},
+        "serviceRestriction": "Recommended for non-abrasive service because it is not as abrasion resistant as industrial ONE-UP.",
+        "certifications": ["GYLON: FDA Regulation 21 CFR 177.1550", "GYLON: 3A Standard", "GYLON: USP Class VI Chapter 87 & 88", "GYLON: USP Part 31, 281 and 661", "GYLON: EC 1935/2004 and EC 10/2011", "EPDM: FDA Regulation 21 CFR 177.2600"],
+        "installation": "One-piece design; may incorporate bolt holes or a perimeter sealing bead."
+      },
+      "catalogue_size_table": null,
+      "catalogueSizeTableReason": "The brochure says it is available in all industrial ONE-UP sizes and pump offerings but does not print model, size or ordering-code rows.",
+      "applications": ["air-operated diaphragm pumps for food and pharmaceutical applications"],
+      "compatibilityEvidenceRefs": ["garlock-one-up-compatible-pump-makes"],
+      "sources": [{"sourceId": "garlock-diaphragms-21202", "pdfPage": 4, "printedPage": "4"}],
+      "imageStatus": "candidate-available",
+      "imageCandidates": [{"sourceId": "garlock-diaphragms-21202", "pdfPage": 4, "region": "product photograph", "containsProduct": true}],
+      "omissions": ["No public pump-model interchange rows, Garlock part numbers, dimensions, pressure rating, pH range or cycle-life test value are printed for GYLON ONE-UP in the reviewed brochure."]
     }
   ],
-  "compatibilityEvidence": [],
-  "sourceConflicts": [],
+  "compatibilityEvidence": [
+    {
+      "id": "garlock-one-up-compatible-pump-makes",
+      "manufacturer": "Garlock",
+      "appliesTo": ["garlock-one-up", "garlock-gylon-one-up"],
+      "compatiblePumpManufacturers": ["ALMATEC", "ARO", "DEPA", "BLAGDON", "FLOTRONICS", "GRACO", "UNITEC", "VERDER", "VERSAMATIC", "WARREN RUPP", "WILDEN", "YAMADA"],
+      "catalogue_size_table": null,
+      "catalogueSizeTableReason": "Both reviewed manufacturer documents publish only the pump-make list; they contain no model/size/ordering-code compatibility rows or continuation table.",
+      "rows": [],
+      "sources": [
+        {"sourceId": "garlock-one-up-pump-diaphragm", "pdfPage": 2, "section": "Availability"},
+        {"sourceId": "garlock-diaphragms-21202", "pdfPage": 4, "printedPage": "4", "section": "Availability"}
+      ]
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "id": "garlock-3522-material-maximums-vs-diaphragm-limit",
+      "subject": "GYLON Style 3522 temperature and pressure",
+      "sourceA": {"sourceId": "garlock-gylon-3522-spec-2020", "pdfPage": 1, "claim": "General material maximum +500°F (+260°C) and 800 psig (55 bar), based on ANSI RF flanges at preferred torque."},
+      "sourceB": {"sourceId": "garlock-gylon-3522-spec-2020", "pdfPage": 1, "claim": "Garlock cannot specify a temperature limit for diaphragm use; geometry, displacement and speed affect performance, and 40°F–200°F service should be de-rated for speed and pressure."},
+      "treatment": "Retain both statements and label the numeric maxima as sheet/flange material guidance, not a formed-diaphragm rating."
+    },
+    {
+      "id": "garlock-one-up-ptfe-terminology",
+      "subject": "ONE-UP wetted-face PTFE description",
+      "sourceA": {"sourceId": "garlock-one-up-pump-diaphragm", "pdfPage": 1, "claim": "High performance PTFE GORE sheet."},
+      "sourceB": {"sourceId": "garlock-diaphragms-21202", "pdfPage": 5, "claim": "Proprietary 100% PTFE on wetted side."},
+      "treatment": "Treat as document-era terminology, not proof that every current configuration uses a separately branded GORE sheet; preserve source wording."
+    },
+    {
+      "id": "garlock-8798-temperature-rounding",
+      "subject": "Style 8798 Celsius maximum",
+      "sourceA": {"sourceId": "garlock-style-8798-spec-2016", "pdfPage": 1, "claim": "+250°F (+120°C)"},
+      "sourceB": {"sourceId": "garlock-style-8798-current", "page": null, "claim": "32°F - 250°F / 0°C - 121°C"},
+      "treatment": "Preserve both published conversions; do not silently normalize the one-degree rounding difference."
+    }
+  ],
   "excluded": [
     {
       "item": "KIDUCO custom rubber diaphragm fabrication",
