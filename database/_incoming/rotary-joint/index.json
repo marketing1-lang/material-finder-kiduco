@@ -414,23 +414,26 @@
     },
     {
       "manufacturer": "Tengzhou Daxuan Machinery Co., Ltd.",
-      "stage": "source-inventory",
+      "stage": "storefront-extraction",
       "officialSourceCount": 808,
       "documentCount": 0,
       "listingCount": 774,
       "archivedSourceCount": 808,
       "unavailableSourceCount": 0,
-      "familyCount": 0,
-      "tableCount": 0,
-      "rowCount": 0,
-      "note": "Bước kiểm kê nguồn. Chưa bóc tách các bảng và họ sản phẩm.",
+      "familyCount": 14,
+      "tableCount": 441,
+      "rowCount": 2714,
+      "note": "Đã phân giải toàn bộ URL sản phẩm trong 33 trang danh mục. Các trang có mâu thuẫn hoặc thiếu số liệu riêng được ghi để đối chiếu với hãng.",
       "directoryPageCount": 33,
       "displayedProductCount": 776,
       "observedCardCount": 776,
       "duplicateCardCount": 2,
       "listingDispositions": {
-        "excluded": 137,
-        "candidate": 637
+        "family-source": 14,
+        "duplicate-or-variant": 8,
+        "generic-or-custom": 437,
+        "excluded": 315,
+        "inaccessible": 0
       },
       "directorySourceIds": [
         "daxuan-directory-01",
@@ -466,6 +469,31 @@
         "daxuan-directory-31",
         "daxuan-directory-32",
         "daxuan-directory-33"
+      ],
+      "imageCount": 14,
+      "listingImageCount": 459,
+      "fullyExtractedListingCount": 132,
+      "partialListingCount": 327,
+      "sourceConflictCount": 299,
+      "omissionCount": 1095,
+      "unresolvedCount": 327,
+      "excludedCount": 315,
+      "inaccessibleListingCount": 0,
+      "familyIds": [
+        "daxuan-qd",
+        "daxuan-qd-f",
+        "daxuan-qs-gf",
+        "daxuan-ds-g",
+        "daxuan-hd",
+        "daxuan-yxh",
+        "daxuan-yxi",
+        "daxuan-yxf-25",
+        "daxuan-yxdn",
+        "daxuan-fygl",
+        "daxuan-steam-single-passage",
+        "daxuan-steam-double-passage",
+        "daxuan-flanged-four-passage",
+        "daxuan-flanged-hydraulic-two-passage"
       ]
     },
     {
@@ -524,7 +552,7 @@
   "excluded": [
     {
       "ledger": "tengzhou-daxuan-research.json",
-      "count": 137
+      "count": 315
     },
     {
       "ledger": "deublin-research.json",
