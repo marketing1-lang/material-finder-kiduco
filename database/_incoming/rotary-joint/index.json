@@ -421,8 +421,8 @@
       "archivedSourceCount": 808,
       "unavailableSourceCount": 0,
       "familyCount": 14,
-      "tableCount": 441,
-      "rowCount": 2714,
+      "tableCount": 451,
+      "rowCount": 2779,
       "note": "Đã phân giải toàn bộ URL sản phẩm trong 33 trang danh mục. Các trang có mâu thuẫn hoặc thiếu số liệu riêng được ghi để đối chiếu với hãng.",
       "directoryPageCount": 33,
       "displayedProductCount": 776,
@@ -431,8 +431,8 @@
       "listingDispositions": {
         "family-source": 14,
         "duplicate-or-variant": 8,
-        "generic-or-custom": 437,
-        "excluded": 315,
+        "generic-or-custom": 442,
+        "excluded": 310,
         "inaccessible": 0
       },
       "directorySourceIds": [
@@ -471,13 +471,13 @@
         "daxuan-directory-33"
       ],
       "imageCount": 14,
-      "listingImageCount": 459,
-      "fullyExtractedListingCount": 132,
-      "partialListingCount": 327,
-      "sourceConflictCount": 299,
-      "omissionCount": 1095,
-      "unresolvedCount": 327,
-      "excludedCount": 315,
+      "listingImageCount": 464,
+      "fullyExtractedListingCount": 39,
+      "partialListingCount": 425,
+      "sourceConflictCount": 404,
+      "omissionCount": 1135,
+      "unresolvedCount": 425,
+      "excludedCount": 310,
       "inaccessibleListingCount": 0,
       "familyIds": [
         "daxuan-qd",
@@ -552,7 +552,7 @@
   "excluded": [
     {
       "ledger": "tengzhou-daxuan-research.json",
-      "count": 315
+      "count": 310
     },
     {
       "ledger": "deublin-research.json",
