@@ -40135,7 +40135,8 @@
           "tableIds": [
             "de-aa7c3ef4562c-p003-t01",
             "de-aa7c3ef4562c-p003-b04",
-            "de-aa7c3ef4562c-p003-b05"
+            "de-aa7c3ef4562c-p003-b05",
+            "de-aa7c3ef4562c-p003-b06"
           ],
           "evidenceId": "de-aa7c3ef4562c-p003"
         },
@@ -174031,6 +174032,74 @@
           "footnotes": [
             "** Also allowed for operation with hydraulic, compressed air and defined dry run cycles with reduced operating data. Please see page 21 multi-media application."
           ]
+        },
+        {
+          "id": "de-aa7c3ef4562c-p003-b06",
+          "tableId": "de-aa7c3ef4562c-p003-b06",
+          "role": "configuration-examples",
+          "kind": "configuration-examples",
+          "status": "needs-review",
+          "source": {
+            "sourceId": "de-aa7c3ef4562c",
+            "pdfPage": 3,
+            "printedPage": null,
+            "url": "https://www.deublin.com/_Resources/Persistent/a/a/7/c/aa7c3ef4562cc40696a4376f508be1f16f1cf177/26_DBL_MachineTool_Brochure_MTB%20261_new%20design_V1_Final_Standard%20PDF.pdf",
+            "section": "1101-635 | Live Tools Rotary Unions | Axial Inlet",
+            "regionPoints": [
+              147,
+              472,
+              260,
+              559
+            ],
+            "region": {
+              "unit": "pt",
+              "origin": "top-left",
+              "bbox": [
+                147,
+                472,
+                260,
+                559
+              ]
+            }
+          },
+          "conditions": [],
+          "columns": null,
+          "headerRows": [],
+          "familyIds": [
+            "deublin-1101"
+          ],
+          "canonical": true,
+          "unitLiteral": null,
+          "warningIds": [],
+          "footnotes": [],
+          "scope": "1101-635 | Live Tools Rotary Unions | Axial Inlet",
+          "title": "1101-635 | Live Tools Rotary Unions | Axial Inlet",
+          "rows": [
+            {
+              "rowId": "de-aa7c3ef4562c-p003-b06-r001",
+              "cells": [
+                "Axial Inlet"
+              ]
+            },
+            {
+              "rowId": "de-aa7c3ef4562c-p003-b06-r002",
+              "cells": [
+                "1101-635"
+              ]
+            },
+            {
+              "rowId": "de-aa7c3ef4562c-p003-b06-r003",
+              "cells": [
+                "Closed Seal"
+              ]
+            },
+            {
+              "rowId": "de-aa7c3ef4562c-p003-b06-r004",
+              "cells": [
+                "Dry Run Enabled"
+              ]
+            }
+          ]
         }
       ],
       "sharedTableIds": [
@@ -178082,15 +178151,38 @@
           "section": "902 Flange Design"
         }
       ],
-      "images": [],
-      "imageMissingReason": "Chưa xác nhận ảnh riêng đúng họ hoặc cấu hình trong các nguồn đã rà.",
+      "images": [
+        {
+          "kind": "catalogue-drawing",
+          "caption": "902-551 / 1114-150",
+          "url": "https://www.deublin.com/_Resources/Persistent/9/7/0/f/970f1ba0aaad9afaa9c7666d099430a196161b85/MachineToolCatalog%20-%20MT%20252%20US%20low%20res.pdf#page=22",
+          "containingUrl": "https://www.deublin.com/_Resources/Persistent/9/7/0/f/970f1ba0aaad9afaa9c7666d099430a196161b85/MachineToolCatalog%20-%20MT%20252%20US%20low%20res.pdf",
+          "source": {
+            "sourceId": "de-970f1ba0aaad",
+            "pdfPage": 22,
+            "printedPage": "22",
+            "section": "902-551 / 1114-150",
+            "region": {
+              "unit": "pt",
+              "origin": "top-left",
+              "bbox": [
+                64,
+                412,
+                218,
+                610
+              ]
+            }
+          },
+          "matchingEvidence": "Ảnh hoặc bản vẽ nằm cạnh nhãn đúng mã, series hoặc cấu hình trên trang."
+        }
+      ],
+      "imageMissingReason": null,
       "catalogueTablesMissingReason": "Bảng chứa nhiều họ. Tra theo sharedTableIds và sharedTableRows.",
       "warnings": [
         "warranty-restricted-media",
         "mt-p22-working-envelope"
       ],
       "omissions": [
-        "Chưa xác nhận ảnh riêng đúng họ hoặc cấu hình trong các nguồn đã rà.",
         "Bảng chứa nhiều họ. Tra theo sharedTableIds và sharedTableRows.",
         "Thông số ngoài phần công bố và các dung sai thiếu cần đối chiếu bản vẽ IC theo đúng mã.",
         "Đường bao áp suất–tốc độ phải tra biểu đồ theo model và cấu hình. Chưa số hóa đường cong."
@@ -192059,14 +192151,60 @@
           "section": "Automation Union & Slip Ring – Fluid section"
         }
       ],
-      "images": [],
-      "imageMissingReason": "Chưa xác nhận ảnh riêng đúng họ hoặc cấu hình trong các nguồn đã rà.",
+      "images": [
+        {
+          "kind": "catalogue-photo",
+          "caption": "Union & Slip Ring | SR0120",
+          "url": "https://www.deublin.com/_Resources/Persistent/f/8/0/7/f8079adf59cb05d4502eb9ea39279c432c11dfd6/Automation%20Brochure%20Complete_Low%20Res_REV%5B1%5D.pdf#page=2",
+          "containingUrl": "https://www.deublin.com/_Resources/Persistent/f/8/0/7/f8079adf59cb05d4502eb9ea39279c432c11dfd6/Automation%20Brochure%20Complete_Low%20Res_REV%5B1%5D.pdf",
+          "source": {
+            "sourceId": "de-f8079adf59cb",
+            "pdfPage": 2,
+            "printedPage": null,
+            "section": "Union & Slip Ring | SR0120",
+            "region": {
+              "unit": "pt",
+              "origin": "top-left",
+              "bbox": [
+                773,
+                103,
+                898,
+                207
+              ]
+            }
+          },
+          "matchingEvidence": "Ảnh hoặc bản vẽ nằm cạnh nhãn đúng mã, series hoặc cấu hình trên trang."
+        },
+        {
+          "kind": "catalogue-photo",
+          "caption": "Union & Slip Ring | SR0029",
+          "url": "https://www.deublin.com/_Resources/Persistent/f/8/0/7/f8079adf59cb05d4502eb9ea39279c432c11dfd6/Automation%20Brochure%20Complete_Low%20Res_REV%5B1%5D.pdf#page=2",
+          "containingUrl": "https://www.deublin.com/_Resources/Persistent/f/8/0/7/f8079adf59cb05d4502eb9ea39279c432c11dfd6/Automation%20Brochure%20Complete_Low%20Res_REV%5B1%5D.pdf",
+          "source": {
+            "sourceId": "de-f8079adf59cb",
+            "pdfPage": 2,
+            "printedPage": null,
+            "section": "Union & Slip Ring | SR0029",
+            "region": {
+              "unit": "pt",
+              "origin": "top-left",
+              "bbox": [
+                840,
+                278,
+                958,
+                377
+              ]
+            }
+          },
+          "matchingEvidence": "Ảnh hoặc bản vẽ nằm cạnh nhãn đúng mã, series hoặc cấu hình trên trang."
+        }
+      ],
+      "imageMissingReason": null,
       "catalogueTablesMissingReason": null,
       "warnings": [
         "warranty-restricted-media"
       ],
       "omissions": [
-        "Chưa xác nhận ảnh riêng đúng họ hoặc cấu hình trong các nguồn đã rà.",
         "Chưa có đủ kích thước theo mã đặt hàng."
       ],
       "documentPageOmissionIds": [],
@@ -192105,14 +192243,37 @@
           "section": "Integrated Slip Ring–Rotary Union Packages – Fluid section"
         }
       ],
-      "images": [],
-      "imageMissingReason": "Chưa xác nhận ảnh riêng đúng họ hoặc cấu hình trong các nguồn đã rà.",
+      "images": [
+        {
+          "kind": "catalogue-photo",
+          "caption": "Integrated Slip Ring-Rotary Union Packages",
+          "url": "https://www.deublin.com/_Resources/Persistent/5/2/f/8/52f8953b80b31baadc7fbac1826a8ef0faf71c2c/SlipRingBrochure%20-%20SR252%20US_LowRes.pdf#page=3",
+          "containingUrl": "https://www.deublin.com/_Resources/Persistent/5/2/f/8/52f8953b80b31baadc7fbac1826a8ef0faf71c2c/SlipRingBrochure%20-%20SR252%20US_LowRes.pdf",
+          "source": {
+            "sourceId": "de-52f8953b80b3",
+            "pdfPage": 3,
+            "printedPage": null,
+            "section": "Integrated Slip Ring-Rotary Union Packages",
+            "region": {
+              "unit": "pt",
+              "origin": "top-left",
+              "bbox": [
+                315,
+                30,
+                560,
+                180
+              ]
+            }
+          },
+          "matchingEvidence": "Ảnh hoặc bản vẽ nằm cạnh nhãn đúng mã, series hoặc cấu hình trên trang."
+        }
+      ],
+      "imageMissingReason": null,
       "catalogueTablesMissingReason": "Nguồn công khai đã rà chưa đủ bảng theo mã hoặc cấu hình. Cần bản vẽ IC/catalogue kỹ thuật của hãng.",
       "warnings": [
         "warranty-restricted-media"
       ],
       "omissions": [
-        "Chưa xác nhận ảnh riêng đúng họ hoặc cấu hình trong các nguồn đã rà.",
         "Nguồn công khai đã rà chưa đủ bảng theo mã hoặc cấu hình. Cần bản vẽ IC/catalogue kỹ thuật của hãng.",
         "Chưa có đủ kích thước theo mã đặt hàng."
       ],
@@ -196593,7 +196754,11 @@
       "productLevel": "family",
       "subtype": "fluid-rotary-union",
       "status": "needs-review",
-      "media": [],
+      "media": [
+        "Coolant",
+        "Air",
+        "MQL"
+      ],
       "commerciallyListedByKiduco": false,
       "applications": [],
       "specifications": {
@@ -196609,27 +196774,27 @@
             "pdfPage": 3,
             "printedPage": null,
             "regionPoints": [
-              34,
-              570.5,
-              235,
-              641.3
+              62,
+              480,
+              150,
+              603
             ],
             "url": "https://www.deublin.com/_Resources/Persistent/a/a/7/c/aa7c3ef4562cc40696a4376f508be1f16f1cf177/26_DBL_MachineTool_Brochure_MTB%20261_new%20design_V1_Final_Standard%20PDF.pdf",
-            "section": "1177 Series | Ball Screw Cooling | AutoSense® Radial Inlet",
+            "section": "1177 Series | Live Tools Rotary Unions | AutoSense® Radial Inlet",
             "region": {
               "unit": "pt",
               "origin": "top-left",
               "bbox": [
-                34,
-                570.5,
-                235,
-                641.3
+                62,
+                480,
+                150,
+                603
               ]
             }
           },
-          "scope": "1177 Series | Ball Screw Cooling | AutoSense® Radial Inlet",
+          "scope": "1177 Series | Live Tools Rotary Unions | AutoSense® Radial Inlet",
           "conditions": [
-            "Các giới hạn phải đọc theo môi chất, cấu hình và điều kiện ghi tại nguồn. Bảng không biểu thị một điểm vận hành đồng thời."
+            "Áp suất áp dụng riêng cho coolant và cho air/MQL. Cụm 10,000+ rpm mô tả ứng dụng live tools; cần điều kiện theo mã cụ thể."
           ],
           "columns": null,
           "headerRows": [],
@@ -196637,31 +196802,37 @@
             {
               "rowId": "de-aa7c3ef4562c-p003-b04-r001",
               "cells": [
-                "Air & MQL up to 10 bar"
+                "1177 Series"
               ]
             },
             {
               "rowId": "de-aa7c3ef4562c-p003-b04-r002",
               "cells": [
-                "Unlimited Dry Running"
+                "AutoSense® Radial Inlet"
               ]
             },
             {
               "rowId": "de-aa7c3ef4562c-p003-b04-r003",
               "cells": [
-                "10,000+ rpm; Multiple Sizes"
+                "Coolant up to 80 bar;"
               ]
             },
             {
               "rowId": "de-aa7c3ef4562c-p003-b04-r004",
               "cells": [
-                "Ball Screw Cooling"
+                "Air & MQL up to 10 bar"
               ]
             },
             {
               "rowId": "de-aa7c3ef4562c-p003-b04-r005",
               "cells": [
-                "Rotary Union"
+                "Unlimited Dry Running"
+              ]
+            },
+            {
+              "rowId": "de-aa7c3ef4562c-p003-b04-r006",
+              "cells": [
+                "10,000+ rpm; Multiple Sizes"
               ]
             }
           ],
@@ -196671,7 +196842,7 @@
           "canonical": true,
           "id": "de-aa7c3ef4562c-p003-b04",
           "kind": "operating-data",
-          "title": "1177 Series | Ball Screw Cooling | AutoSense® Radial Inlet",
+          "title": "1177 Series | Live Tools Rotary Unions | AutoSense® Radial Inlet",
           "unitLiteral": null,
           "warningIds": [],
           "footnotes": []
@@ -196692,14 +196863,37 @@
           "section": "1177 Series"
         }
       ],
-      "images": [],
-      "imageMissingReason": "Chưa xác nhận ảnh riêng đúng họ hoặc cấu hình trong các nguồn đã rà.",
+      "images": [
+        {
+          "kind": "catalogue-photo",
+          "caption": "1177 Series | Live Tools Rotary Unions",
+          "url": "https://www.deublin.com/_Resources/Persistent/a/a/7/c/aa7c3ef4562cc40696a4376f508be1f16f1cf177/26_DBL_MachineTool_Brochure_MTB%20261_new%20design_V1_Final_Standard%20PDF.pdf#page=3",
+          "containingUrl": "https://www.deublin.com/_Resources/Persistent/a/a/7/c/aa7c3ef4562cc40696a4376f508be1f16f1cf177/26_DBL_MachineTool_Brochure_MTB%20261_new%20design_V1_Final_Standard%20PDF.pdf",
+          "source": {
+            "sourceId": "de-aa7c3ef4562c",
+            "pdfPage": 3,
+            "printedPage": null,
+            "section": "1177 Series | Live Tools Rotary Unions",
+            "region": {
+              "unit": "pt",
+              "origin": "top-left",
+              "bbox": [
+                78,
+                485,
+                132,
+                546
+              ]
+            }
+          },
+          "matchingEvidence": "Ảnh hoặc bản vẽ nằm cạnh nhãn đúng mã, series hoặc cấu hình trên trang."
+        }
+      ],
+      "imageMissingReason": null,
       "catalogueTablesMissingReason": null,
       "warnings": [
         "warranty-restricted-media"
       ],
       "omissions": [
-        "Chưa xác nhận ảnh riêng đúng họ hoặc cấu hình trong các nguồn đã rà.",
         "Chưa có đủ kích thước theo mã đặt hàng."
       ],
       "documentPageOmissionIds": [],
@@ -196734,25 +196928,25 @@
             "pdfPage": 3,
             "printedPage": null,
             "regionPoints": [
-              72.9,
-              691.2,
-              151.5,
-              736.3
+              63,
+              611,
+              161,
+              729
             ],
             "url": "https://www.deublin.com/_Resources/Persistent/a/a/7/c/aa7c3ef4562cc40696a4376f508be1f16f1cf177/26_DBL_MachineTool_Brochure_MTB%20261_new%20design_V1_Final_Standard%20PDF.pdf",
-            "section": "20709 Series | Workholding, Multi-Channel High Speed Rotary Unions",
+            "section": "20709 Series | Ball Screw Cooling Rotary Union",
             "region": {
               "unit": "pt",
               "origin": "top-left",
               "bbox": [
-                72.9,
-                691.2,
-                151.5,
-                736.3
+                63,
+                611,
+                161,
+                729
               ]
             }
           },
-          "scope": "20709 Series | Workholding, Multi-Channel High Speed Rotary Unions",
+          "scope": "20709 Series | Ball Screw Cooling Rotary Union",
           "conditions": [
             "Ví dụ họ của hãng. Cần bản vẽ IC để xác nhận cách chia đường và giới hạn."
           ],
@@ -196761,6 +196955,12 @@
           "rows": [
             {
               "rowId": "de-aa7c3ef4562c-p003-b05-r001",
+              "cells": [
+                "Ball Screw Cooling Rotary Union"
+              ]
+            },
+            {
+              "rowId": "de-aa7c3ef4562c-p003-b05-r002",
               "cells": [
                 "20709 Series"
               ]
@@ -196772,7 +196972,7 @@
           "canonical": true,
           "id": "de-aa7c3ef4562c-p003-b05",
           "kind": "configuration-examples",
-          "title": "20709 Series | Workholding, Multi-Channel High Speed Rotary Unions",
+          "title": "20709 Series | Ball Screw Cooling Rotary Union",
           "unitLiteral": null,
           "warningIds": [],
           "footnotes": []
@@ -196793,14 +196993,37 @@
           "section": "20709 Series"
         }
       ],
-      "images": [],
-      "imageMissingReason": "Chưa xác nhận ảnh riêng đúng họ hoặc cấu hình trong các nguồn đã rà.",
+      "images": [
+        {
+          "kind": "catalogue-photo",
+          "caption": "20709 Series | Ball Screw Cooling Rotary Union",
+          "url": "https://www.deublin.com/_Resources/Persistent/a/a/7/c/aa7c3ef4562cc40696a4376f508be1f16f1cf177/26_DBL_MachineTool_Brochure_MTB%20261_new%20design_V1_Final_Standard%20PDF.pdf#page=3",
+          "containingUrl": "https://www.deublin.com/_Resources/Persistent/a/a/7/c/aa7c3ef4562cc40696a4376f508be1f16f1cf177/26_DBL_MachineTool_Brochure_MTB%20261_new%20design_V1_Final_Standard%20PDF.pdf",
+          "source": {
+            "sourceId": "de-aa7c3ef4562c",
+            "pdfPage": 3,
+            "printedPage": null,
+            "section": "20709 Series | Ball Screw Cooling Rotary Union",
+            "region": {
+              "unit": "pt",
+              "origin": "top-left",
+              "bbox": [
+                77,
+                631,
+                142,
+                727
+              ]
+            }
+          },
+          "matchingEvidence": "Ảnh hoặc bản vẽ nằm cạnh nhãn đúng mã, series hoặc cấu hình trên trang."
+        }
+      ],
+      "imageMissingReason": null,
       "catalogueTablesMissingReason": null,
       "warnings": [
         "warranty-restricted-media"
       ],
       "omissions": [
-        "Chưa xác nhận ảnh riêng đúng họ hoặc cấu hình trong các nguồn đã rà.",
         "Chưa có đủ kích thước theo mã đặt hàng."
       ],
       "documentPageOmissionIds": [],
@@ -213197,8 +213420,8 @@
     "archivedSourceCount": 1899,
     "unavailableSourceCount": 1,
     "familyCount": 98,
-    "tableCount": 227,
-    "rowCount": 2154,
+    "tableCount": 228,
+    "rowCount": 2160,
     "note": "GI 254 US và MT 252 US đã ánh xạ theo trang. Có bảng chuyên ngành giấy, thép, gió, carton sóng, dầu khí và Type C. Các ấn bản và cấu hình chưa bóc hoặc chưa xác nhận có omission. Đã lưu kết quả Product Selector theo mã, cả hai hệ đơn vị, bản vẽ IC và đồ thị công khai; kiểm tra các trang lỗi, mã chưa gắn họ và nhãn OCR trước khi dùng.",
     "resourceLibraryDistinctFileUrls": 380,
     "libraryLocales": [
@@ -213224,10 +213447,10 @@
       "in-scope": 107
     },
     "primarySourceId": "de-8d45e9a3d7cd",
-    "canonicalTableCount": 190,
-    "canonicalRowCount": 1723,
-    "imageCount": 149,
-    "omissionCount": 1595,
+    "canonicalTableCount": 191,
+    "canonicalRowCount": 1729,
+    "imageCount": 155,
+    "omissionCount": 1590,
     "sourceConflictCount": 15,
     "coveredCataloguePages": 52,
     "cataloguePageCount": 52,
@@ -213653,7 +213876,7 @@
         "familyId": "deublin-1101",
         "pages": [],
         "technicalSourceCount": 5,
-        "tableCount": 2,
+        "tableCount": 3,
         "sharedTableCount": 3,
         "imageCount": 2,
         "omissionCount": 2,
@@ -213725,8 +213948,8 @@
         "technicalSourceCount": 2,
         "tableCount": 0,
         "sharedTableCount": 3,
-        "imageCount": 0,
-        "omissionCount": 4,
+        "imageCount": 1,
+        "omissionCount": 3,
         "selectorModelCount": 6
       },
       {
@@ -214005,8 +214228,8 @@
         "technicalSourceCount": 1,
         "tableCount": 2,
         "sharedTableCount": 0,
-        "imageCount": 0,
-        "omissionCount": 2,
+        "imageCount": 2,
+        "omissionCount": 1,
         "selectorModelCount": 0
       },
       {
@@ -214015,8 +214238,8 @@
         "technicalSourceCount": 1,
         "tableCount": 0,
         "sharedTableCount": 0,
-        "imageCount": 0,
-        "omissionCount": 3,
+        "imageCount": 1,
+        "omissionCount": 2,
         "selectorModelCount": 0
       },
       {
@@ -214145,8 +214368,8 @@
         "technicalSourceCount": 1,
         "tableCount": 1,
         "sharedTableCount": 0,
-        "imageCount": 0,
-        "omissionCount": 2,
+        "imageCount": 1,
+        "omissionCount": 1,
         "selectorModelCount": 0
       },
       {
@@ -214155,8 +214378,8 @@
         "technicalSourceCount": 1,
         "tableCount": 1,
         "sharedTableCount": 0,
-        "imageCount": 0,
-        "omissionCount": 2,
+        "imageCount": 1,
+        "omissionCount": 1,
         "selectorModelCount": 0
       },
       {
@@ -233336,7 +233559,8 @@
       "tableIds": [
         "de-aa7c3ef4562c-p003-t01",
         "de-aa7c3ef4562c-p003-b04",
-        "de-aa7c3ef4562c-p003-b05"
+        "de-aa7c3ef4562c-p003-b05",
+        "de-aa7c3ef4562c-p003-b06"
       ],
       "notes": "Chữ nguồn theo trang. Xem ảnh gốc để đọc bố cục ô, đường kích thước và đồ thị theo cấu hình."
     },
@@ -249232,7 +249456,29 @@
       ],
       "layoutLabels": "0\n20\n40\n60\n80\n100\n120\n140\n0\n15\n10\n20\n25\n30\n35\n40\nCoolant Pressure (bar)\nSpeed (rpm x 1,000)\n• Full-flow design has no obstructions to trap swarf or debris\n• Labyrinth system and large vents to protect ball bearings\n• Balanced mechanical seals made from silicon carbide for long\nlife even under difficult operating conditions\n• Anodized end cap and stainless steel housing and rotor resist\ncorrosion\n• Dry run capability depending on sealing technology and\nmaterials possible\n938-343\n1114-160-318",
       "status": "needs-review",
-      "notes": "??c ???ng cong, m?u/ch? gi?i, m?i ch?t v? ?i?u ki?n theo ?nh trang. C?c tr?c/s? hi?n th? kh?ng ???c d?ng l?m ?i?m v?n h?nh khi thi?u quan h? ???ng cong."
+      "notes": "??c ???ng cong, m?u/ch? gi?i, m?i ch?t v? ?i?u ki?n theo ?nh trang. C?c tr?c/s? hi?n th? kh?ng ???c d?ng l?m ?i?m v?n h?nh khi thi?u quan h? ???ng cong.",
+      "curveLegendByRowColor": [
+        {
+          "color": "red",
+          "models": [
+            "902-551",
+            "1114-150"
+          ]
+        },
+        {
+          "color": "blue",
+          "models": [
+            "1114-938-343"
+          ]
+        },
+        {
+          "color": "green",
+          "models": [
+            "1114-160-318"
+          ]
+        }
+      ],
+      "colorEvidence": "Màu dải ở mép trái từng hàng trong bảng cùng trang khớp màu đường trên đồ thị."
     },
     {
       "id": "de-970f1ba0aaad-p023-chart",

@@ -505,8 +505,8 @@
       "archivedSourceCount": 1899,
       "unavailableSourceCount": 1,
       "familyCount": 98,
-      "tableCount": 227,
-      "rowCount": 2154,
+      "tableCount": 228,
+      "rowCount": 2160,
       "note": "GI 254 US và MT 252 US đã ánh xạ theo trang. Có bảng chuyên ngành giấy, thép, gió, carton sóng, dầu khí và Type C. Các ấn bản và cấu hình chưa bóc hoặc chưa xác nhận có omission. Đã lưu kết quả Product Selector theo mã, cả hai hệ đơn vị, bản vẽ IC và đồ thị công khai; kiểm tra các trang lỗi, mã chưa gắn họ và nhãn OCR trước khi dùng.",
       "resourceLibraryDistinctFileUrls": 380,
       "libraryLocales": [
@@ -532,10 +532,10 @@
         "in-scope": 107
       },
       "primarySourceId": "de-8d45e9a3d7cd",
-      "canonicalTableCount": 190,
-      "canonicalRowCount": 1723,
-      "imageCount": 149,
-      "omissionCount": 1595,
+      "canonicalTableCount": 191,
+      "canonicalRowCount": 1729,
+      "imageCount": 155,
+      "omissionCount": 1590,
       "sourceConflictCount": 15,
       "coveredCataloguePages": 52,
       "cataloguePageCount": 52,
@@ -961,7 +961,7 @@
           "familyId": "deublin-1101",
           "pages": [],
           "technicalSourceCount": 5,
-          "tableCount": 2,
+          "tableCount": 3,
           "sharedTableCount": 3,
           "imageCount": 2,
           "omissionCount": 2,
@@ -1033,8 +1033,8 @@
           "technicalSourceCount": 2,
           "tableCount": 0,
           "sharedTableCount": 3,
-          "imageCount": 0,
-          "omissionCount": 4,
+          "imageCount": 1,
+          "omissionCount": 3,
           "selectorModelCount": 6
         },
         {
@@ -1313,8 +1313,8 @@
           "technicalSourceCount": 1,
           "tableCount": 2,
           "sharedTableCount": 0,
-          "imageCount": 0,
-          "omissionCount": 2,
+          "imageCount": 2,
+          "omissionCount": 1,
           "selectorModelCount": 0
         },
         {
@@ -1323,8 +1323,8 @@
           "technicalSourceCount": 1,
           "tableCount": 0,
           "sharedTableCount": 0,
-          "imageCount": 0,
-          "omissionCount": 3,
+          "imageCount": 1,
+          "omissionCount": 2,
           "selectorModelCount": 0
         },
         {
@@ -1453,8 +1453,8 @@
           "technicalSourceCount": 1,
           "tableCount": 1,
           "sharedTableCount": 0,
-          "imageCount": 0,
-          "omissionCount": 2,
+          "imageCount": 1,
+          "omissionCount": 1,
           "selectorModelCount": 0
         },
         {
@@ -1463,8 +1463,8 @@
           "technicalSourceCount": 1,
           "tableCount": 1,
           "sharedTableCount": 0,
-          "imageCount": 0,
-          "omissionCount": 2,
+          "imageCount": 1,
+          "omissionCount": 1,
           "selectorModelCount": 0
         },
         {
