@@ -499,15 +499,15 @@
     {
       "manufacturer": "Deublin",
       "stage": "source-inventory",
-      "officialSourceCount": 386,
-      "documentCount": 276,
+      "officialSourceCount": 397,
+      "documentCount": 287,
       "listingCount": 0,
-      "archivedSourceCount": 385,
+      "archivedSourceCount": 396,
       "unavailableSourceCount": 1,
       "familyCount": 0,
       "tableCount": 0,
       "rowCount": 0,
-      "note": "Bước kiểm kê nguồn. Chưa bóc tách các bảng và họ sản phẩm.",
+      "note": "Đã so sánh 107 ấn bản theo revision và nội dung kết xuất; các ấn bản khác biệt hoặc chưa xác nhận tương đương được giữ để đối chiếu kỹ thuật.",
       "resourceLibraryDistinctFileUrls": 380,
       "libraryLocales": [
         "en",
@@ -525,8 +525,12 @@
       "productAndIndustryPagesChecked": 119,
       "uniqueProductPageDownloads": 2,
       "alternateFileCount": 107,
-      "deduplication": "Các URL trùng nhau trong thư viện chỉ được tính một lần. Với các URL riêng có tên hoặc số hiệu liên quan, mục kiểm kê liên kết từng ấn bản để đối chiếu. Mỗi ấn bản vẫn cần được rà soát nội dung và hiệu lực trước khi gộp dữ liệu hoặc loại khỏi phạm vi bóc tách.",
-      "pendingComparisonCount": 107
+      "deduplication": "Ấn bản chỉ được gộp khi toàn bộ điểm ảnh kết xuất và văn bản chuẩn hóa cùng khớp; các bản còn lại giữ lại như nguồn riêng.",
+      "pendingComparisonCount": 0,
+      "comparedAlternateCount": 107,
+      "alternateClassifications": {
+        "in-scope": 107
+      }
     }
   ],
   "counts": {
