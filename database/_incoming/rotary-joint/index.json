@@ -214,7 +214,7 @@
       "listingCount": 24,
       "archivedSourceCount": 29,
       "unavailableSourceCount": 2,
-      "familyCount": 12,
+      "familyCount": 13,
       "tableCount": 72,
       "rowCount": 393,
       "note": "Đã lập độ phủ từng trang VOL. 2412. Các nhóm khớp ống swivel và thiết bị đi kèm được lập danh mục ngoài phạm vi. Biểu mẫu Vol.1602 dùng để tham khảo lịch sử.",
@@ -323,13 +323,22 @@
             23,
             24,
             25,
-            26,
-            28
+            26
           ],
           "commerciallyListedByKiduco": false,
           "dimensionTableCount": 12,
-          "imageCount": 13,
-          "omissionCount": 4
+          "imageCount": 12,
+          "omissionCount": 3
+        },
+        {
+          "familyId": "kjc-or6200",
+          "pages": [
+            28
+          ],
+          "commerciallyListedByKiduco": false,
+          "dimensionTableCount": 0,
+          "imageCount": 1,
+          "omissionCount": 1
         },
         {
           "familyId": "kjc-7200",

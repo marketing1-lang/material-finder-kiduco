@@ -727,9 +727,10 @@
     },
     {
       "sourceId": "kjc-pne-64",
-      "classification": "duplicate/superseded",
+      "classification": "unresolved",
       "role": "comparison",
-      "reason": "Bản so sánh 64 trang của KJC lưu tại PNE. Chưa có tệp gốc để xác nhận revision in."
+      "reason": "Máy chủ PNE trả HTTP 403. Cần tệp gốc để xác nhận phiên bản in và đối chiếu nội dung.",
+      "comparisonStatus": "pending"
     }
   ],
   "listingInventory": [
@@ -911,7 +912,7 @@
       "title": "Rotary Joint OR6200(MULTI-PORT JOINT FOR AIR/OIL HYDRAULIC 일반산업용 기타 제품 공기 유압유 Special Series",
       "classification": "family",
       "familyIds": [
-        "kjc-6000"
+        "kjc-or6200"
       ]
     },
     {
@@ -8189,9 +8190,6 @@
         "Coolant"
       ],
       "commerciallyListedByKiduco": false,
-      "familyBoundaryNotes": [
-        "Tiêu đề 6000 Series bao quát các mã ở trang 21–26. OR6200 nằm trong Special Series trang 28; mã 62 và môi chất khớp nhóm Multi Port thuộc bảng mã trang 07. OR6200 có điều kiện riêng."
-      ],
       "applications": [
         "For Slit line, Press Automation Line of Steel Industry",
         "Multi-level Index table mounted Air/Oil Hydraulic machine",
@@ -8201,8 +8199,7 @@
         "For high speed machine & gundrill",
         "For high speed Spindle & gundrill",
         "For Tire Mold & Press Clutch",
-        "For Dual action Hydraulic Oil Cylinder",
-        "Multi-level index table mounted air / oil hydraulic machine"
+        "For Dual action Hydraulic Oil Cylinder"
       ],
       "specifications": {
         "operatingRowRefs": [
@@ -8253,10 +8250,6 @@
           {
             "tableId": "kjc-6000-operating-12",
             "rowId": "kjc-6000-operating-12-r01"
-          },
-          {
-            "tableId": "kjc-6000-operating-13",
-            "rowId": "kjc-6000-operating-13-r01"
           }
         ],
         "dimensionTableIds": [
@@ -8300,8 +8293,7 @@
           "KR6414-15 / KR6413-15",
           "KR6505-15A×3P",
           "KR6505-10A×2P / KR6505-15A×2P / KR6505-20A×2P / KR6505-25A×2P",
-          "KR6605-10A / KR6605-15A",
-          "OR6200(MULTI-PORT JOINT FOR AIR/OIL HYDRAULIC MACHINE)"
+          "KR6605-10A / KR6605-15A"
         ]
       },
       "catalogueTables": [
@@ -8945,59 +8937,6 @@
           "mergedCellNotes": []
         },
         {
-          "id": "kjc-6000-operating-13",
-          "title": "Operating Condition",
-          "kind": "operating-condition",
-          "source": {
-            "sourceId": "kjc-vol-2412",
-            "pdfPage": 28,
-            "printedPage": "28",
-            "region": {
-              "unit": "pt",
-              "origin": "top-left",
-              "bbox": [
-                310,
-                518,
-                544,
-                791
-              ]
-            }
-          },
-          "unitLiteral": null,
-          "columns": [
-            "Cấu hình / Model",
-            "Max. Air Pressure",
-            "Max. Hydraulic Pressure",
-            "Max. Rotation Speed",
-            "Max. Temperature",
-            "Media"
-          ],
-          "rows": [
-            {
-              "rowId": "kjc-6000-operating-13-r01",
-              "cells": [
-                "OR6200(MULTI-PORT JOINT FOR AIR/OIL HYDRAULIC MACHINE)",
-                "10kgf/cm² (150PSI)",
-                "140kgf/cm² (2,000PSI)",
-                "250/min (250RPM)",
-                "100°C (210°F)",
-                "Air, Hydraulic Oil"
-              ],
-              "operatingNotes": [],
-              "features": [
-                "• Multi-level index table mounted air / oil hydraulic machine",
-                "• Special seal for long and stable service life",
-                "• Other multi-port rotary joints are available on order demand"
-              ]
-            }
-          ],
-          "footnotes": [
-            "* Avoid max. pressure at max. rpm operation",
-            "* 최고회전수 조건에서 최고압력 사용을 피하여 주십시오."
-          ],
-          "mergedCellNotes": []
-        },
-        {
           "id": "kjc-6100-thread",
           "title": "KR6101-25A / KR6106-25A",
           "kind": "dimension-table",
@@ -9052,7 +8991,11 @@
                 447
               ]
             }
-          }
+          },
+          "drawingNotesLiteral": [
+            "2-B",
+            "2-C"
+          ]
         },
         {
           "id": "kjc-6700-thread",
@@ -9111,6 +9054,8 @@
             }
           },
           "drawingNotesLiteral": [
+            "2-B",
+            "2-C",
             "PT ¼ (DRAIN PORT)"
           ]
         },
@@ -9643,16 +9588,6 @@
               "values": [
                 10
               ]
-            },
-            {
-              "tableId": "kjc-6000-operating-13",
-              "rowId": "kjc-6000-operating-13-r01",
-              "column": "Max. Air Pressure",
-              "configurationLiteral": "OR6200(MULTI-PORT JOINT FOR AIR/OIL HYDRAULIC MACHINE)",
-              "literal": "10kgf/cm² (150PSI)",
-              "values": [
-                10
-              ]
             }
           ],
           "min": 10,
@@ -9710,16 +9645,6 @@
               "literal": "70kgf/cm² (1,000PSI)",
               "values": [
                 70
-              ]
-            },
-            {
-              "tableId": "kjc-6000-operating-13",
-              "rowId": "kjc-6000-operating-13-r01",
-              "column": "Max. Hydraulic Pressure",
-              "configurationLiteral": "OR6200(MULTI-PORT JOINT FOR AIR/OIL HYDRAULIC MACHINE)",
-              "literal": "140kgf/cm² (2,000PSI)",
-              "values": [
-                140
               ]
             }
           ],
@@ -9849,16 +9774,6 @@
               "values": [
                 300
               ]
-            },
-            {
-              "tableId": "kjc-6000-operating-13",
-              "rowId": "kjc-6000-operating-13-r01",
-              "column": "Max. Rotation Speed",
-              "configurationLiteral": "OR6200(MULTI-PORT JOINT FOR AIR/OIL HYDRAULIC MACHINE)",
-              "literal": "250/min (250RPM)",
-              "values": [
-                250
-              ]
             }
           ],
           "min": 250,
@@ -9983,16 +9898,6 @@
               "rowId": "kjc-6000-operating-12-r01",
               "column": "Max. Temperature",
               "configurationLiteral": "KR6605-10A / KR6605-15A",
-              "literal": "100°C (210°F)",
-              "values": [
-                100
-              ]
-            },
-            {
-              "tableId": "kjc-6000-operating-13",
-              "rowId": "kjc-6000-operating-13-r01",
-              "column": "Max. Temperature",
-              "configurationLiteral": "OR6200(MULTI-PORT JOINT FOR AIR/OIL HYDRAULIC MACHINE)",
               "literal": "100°C (210°F)",
               "values": [
                 100
@@ -10237,11 +10142,6 @@
           "printedPage": "26"
         },
         {
-          "sourceId": "kjc-vol-2412",
-          "pdfPage": 28,
-          "printedPage": "28"
-        },
-        {
           "sourceId": "kjc-web-f9228a7d",
           "pdfPage": null,
           "printedPage": null,
@@ -10317,13 +10217,6 @@
           "printedPage": null,
           "section": "OPERATING CONDITION / FEATURES",
           "url": "http://kwangjin.com/product/get?group_id=f66711cd"
-        },
-        {
-          "sourceId": "kjc-web-8cde7e7c",
-          "pdfPage": null,
-          "printedPage": null,
-          "section": "OPERATING CONDITION / FEATURES",
-          "url": "http://kwangjin.com/product/get?group_id=8cde7e7c"
         }
       ],
       "images": [
@@ -10578,7 +10471,206 @@
             }
           },
           "matchingEvidence": "Ảnh trong mục hoặc cạnh nhãn model tương ứng trên trang catalogue."
+        }
+      ],
+      "omissions": [
+        "Bảng không công bố đầy đủ vật liệu thân, rôto, cơ cấu làm kín và ổ đỡ cho từng mã.",
+        "Ba đường giới hạn áp suất–tốc độ ở trang 23 và 25 chỉ có dạng đồ thị. Xác nhận giới hạn kết hợp ở cấu hình cần chọn.",
+        "Các biến thể A/R hoặc -1/-2 dùng chung điều kiện theo khối model trên trang tương ứng. Ý nghĩa đầy đủ của hậu tố chưa được giải thích trong VOL. 2412."
+      ],
+      "sourceConflictIds": [
+        "kjc-conflict-6000-oil-temperature",
+        "kjc-conflict-6000-631x-12",
+        "kjc-conflict-6000-coolant-media",
+        "kjc-conflict-6000-641x-10-water",
+        "kjc-conflict-6000-6605-speed",
+        "kjc-conflict-6205-tag"
+      ]
+    },
+    {
+      "id": "kjc-or6200",
+      "manufacturer": "Kwang Jin (KJC)",
+      "categoryId": "rotary-joint",
+      "series": "Special Series",
+      "model": "OR6200",
+      "name": "OR6200",
+      "productLevel": "family",
+      "subtype": "Special Series",
+      "status": "needs-review",
+      "media": [
+        "Air",
+        "Hydraulic Oil"
+      ],
+      "commerciallyListedByKiduco": false,
+      "familyBoundaryNotes": [
+        "Trang 28 và trang sản phẩm KJC xếp OR6200 vào Special Series. Khóa mã 62 ở trang 07 mô tả cấu tạo nhiều cổng."
+      ],
+      "applications": [
+        "Multi-level index table mounted air / oil hydraulic machine"
+      ],
+      "specifications": {
+        "operatingRowRefs": [
+          {
+            "tableId": "kjc-or6200-operating-01",
+            "rowId": "kjc-or6200-operating-01-r01"
+          }
+        ],
+        "dimensionTableIds": [],
+        "selectionChartRowIds": [],
+        "operatingConditionNote": "Các giới hạn áp suất, nhiệt độ và tốc độ được công bố riêng. Chọn theo dòng nguồn, môi chất, cỡ và cảnh báo liên quan."
+      },
+      "catalogueTables": [
+        {
+          "id": "kjc-or6200-operating-01",
+          "title": "Operating Condition",
+          "kind": "operating-condition",
+          "source": {
+            "sourceId": "kjc-vol-2412",
+            "pdfPage": 28,
+            "printedPage": "28",
+            "region": {
+              "unit": "pt",
+              "origin": "top-left",
+              "bbox": [
+                310,
+                518,
+                544,
+                791
+              ]
+            }
+          },
+          "unitLiteral": null,
+          "columns": [
+            "Cấu hình / Model",
+            "Max. Air Pressure",
+            "Max. Hydraulic Pressure",
+            "Max. Rotation Speed",
+            "Max. Temperature",
+            "Media"
+          ],
+          "rows": [
+            {
+              "rowId": "kjc-or6200-operating-01-r01",
+              "cells": [
+                "OR6200(MULTI-PORT JOINT FOR AIR/OIL HYDRAULIC MACHINE)",
+                "10kgf/cm² (150PSI)",
+                "140kgf/cm² (2,000PSI)",
+                "250/min (250RPM)",
+                "100°C (210°F)",
+                "Air, Hydraulic Oil"
+              ],
+              "operatingNotes": [],
+              "features": [
+                "• Multi-level index table mounted air / oil hydraulic machine",
+                "• Special seal for long and stable service life",
+                "• Other multi-port rotary joints are available on order demand"
+              ]
+            }
+          ],
+          "footnotes": [
+            "* Avoid max. pressure at max. rpm operation",
+            "* 최고회전수 조건에서 최고압력 사용을 피하여 주십시오."
+          ],
+          "mergedCellNotes": []
+        }
+      ],
+      "sharedTableIds": [],
+      "sharedGuidanceIds": [
+        "kjc-model-identification",
+        "kjc-application-examples",
+        "kjc-mounting-examples",
+        "kjc-general-cautions",
+        "kjc-order-sheet-vol-1602"
+      ],
+      "normalizedRanges": {
+        "max_air_pressure": {
+          "unit": "kgf/cm²",
+          "contributions": [
+            {
+              "tableId": "kjc-or6200-operating-01",
+              "rowId": "kjc-or6200-operating-01-r01",
+              "column": "Max. Air Pressure",
+              "configurationLiteral": "OR6200(MULTI-PORT JOINT FOR AIR/OIL HYDRAULIC MACHINE)",
+              "literal": "10kgf/cm² (150PSI)",
+              "values": [
+                10
+              ]
+            }
+          ],
+          "min": 10,
+          "max": 10,
+          "rule": "Phạm vi các giá trị in trên những dòng được dẫn; các giới hạn tra độc lập theo mã, cỡ và môi chất."
         },
+        "max_hydraulic_pressure": {
+          "unit": "kgf/cm²",
+          "contributions": [
+            {
+              "tableId": "kjc-or6200-operating-01",
+              "rowId": "kjc-or6200-operating-01-r01",
+              "column": "Max. Hydraulic Pressure",
+              "configurationLiteral": "OR6200(MULTI-PORT JOINT FOR AIR/OIL HYDRAULIC MACHINE)",
+              "literal": "140kgf/cm² (2,000PSI)",
+              "values": [
+                140
+              ]
+            }
+          ],
+          "min": 140,
+          "max": 140,
+          "rule": "Phạm vi các giá trị in trên những dòng được dẫn; các giới hạn tra độc lập theo mã, cỡ và môi chất."
+        },
+        "max_speed": {
+          "unit": "RPM",
+          "contributions": [
+            {
+              "tableId": "kjc-or6200-operating-01",
+              "rowId": "kjc-or6200-operating-01-r01",
+              "column": "Max. Rotation Speed",
+              "configurationLiteral": "OR6200(MULTI-PORT JOINT FOR AIR/OIL HYDRAULIC MACHINE)",
+              "literal": "250/min (250RPM)",
+              "values": [
+                250
+              ]
+            }
+          ],
+          "min": 250,
+          "max": 250,
+          "rule": "Phạm vi các giá trị in trên những dòng được dẫn; các giới hạn tra độc lập theo mã, cỡ và môi chất."
+        },
+        "max_temperature": {
+          "unit": "°C",
+          "contributions": [
+            {
+              "tableId": "kjc-or6200-operating-01",
+              "rowId": "kjc-or6200-operating-01-r01",
+              "column": "Max. Temperature",
+              "configurationLiteral": "OR6200(MULTI-PORT JOINT FOR AIR/OIL HYDRAULIC MACHINE)",
+              "literal": "100°C (210°F)",
+              "values": [
+                100
+              ]
+            }
+          ],
+          "min": 100,
+          "max": 100,
+          "rule": "Phạm vi các giá trị in trên những dòng được dẫn; các giới hạn tra độc lập theo mã, cỡ và môi chất."
+        }
+      },
+      "sources": [
+        {
+          "sourceId": "kjc-vol-2412",
+          "pdfPage": 28,
+          "printedPage": "28"
+        },
+        {
+          "sourceId": "kjc-web-8cde7e7c",
+          "pdfPage": null,
+          "printedPage": null,
+          "section": "OPERATING CONDITION / FEATURES",
+          "url": "http://kwangjin.com/product/get?group_id=8cde7e7c"
+        }
+      ],
+      "images": [
         {
           "kind": "catalogue-photo",
           "caption": "OR6200(MULTI-PORT JOINT FOR AIR/OIL HYDRAULIC MACHINE)",
@@ -10602,19 +10694,10 @@
         }
       ],
       "omissions": [
-        "Bảng không công bố đầy đủ vật liệu thân, rôto, cơ cấu làm kín và ổ đỡ cho từng mã.",
-        "OR6200 đặt theo yêu cầu và không có bảng kích thước hoặc bản vẽ trên trang 28.",
-        "Ba đường giới hạn áp suất–tốc độ ở trang 23 và 25 chỉ có dạng đồ thị. Xác nhận giới hạn kết hợp ở cấu hình cần chọn.",
-        "Các biến thể A/R hoặc -1/-2 dùng chung điều kiện theo khối model trên trang tương ứng. Ý nghĩa đầy đủ của hậu tố chưa được giải thích trong VOL. 2412."
+        "Trang 28 không công bố bảng kích thước, bản vẽ, số cổng cụ thể, kiểu kết nối hoặc vật liệu của OR6200."
       ],
-      "sourceConflictIds": [
-        "kjc-conflict-6000-oil-temperature",
-        "kjc-conflict-6000-631x-12",
-        "kjc-conflict-6000-coolant-media",
-        "kjc-conflict-6000-641x-10-water",
-        "kjc-conflict-6000-6605-speed",
-        "kjc-conflict-6205-tag"
-      ]
+      "dimensionTableMissingReason": "Trang 28 chỉ có một khối vận hành OR6200 và hình sản phẩm.",
+      "sourceConflictIds": []
     },
     {
       "id": "kjc-7200",
@@ -12630,8 +12713,8 @@
           "labelsLiteral": [
             "Flange type Rotary Joint",
             "Journal Flange",
-            "STUD BOLT",
-            "GASKET"
+            "CU GASKET",
+            "ROLL"
           ]
         },
         {
@@ -14342,7 +14425,7 @@
     "listingCount": 24,
     "archivedSourceCount": 29,
     "unavailableSourceCount": 2,
-    "familyCount": 12,
+    "familyCount": 13,
     "tableCount": 72,
     "rowCount": 393,
     "note": "Đã lập độ phủ từng trang VOL. 2412. Các nhóm khớp ống swivel và thiết bị đi kèm được lập danh mục ngoài phạm vi. Biểu mẫu Vol.1602 dùng để tham khảo lịch sử.",
@@ -14451,13 +14534,22 @@
           23,
           24,
           25,
-          26,
-          28
+          26
         ],
         "commerciallyListedByKiduco": false,
         "dimensionTableCount": 12,
-        "imageCount": 13,
-        "omissionCount": 4
+        "imageCount": 12,
+        "omissionCount": 3
+      },
+      {
+        "familyId": "kjc-or6200",
+        "pages": [
+          28
+        ],
+        "commerciallyListedByKiduco": false,
+        "dimensionTableCount": 0,
+        "imageCount": 1,
+        "omissionCount": 1
       },
       {
         "familyId": "kjc-7200",
@@ -14924,7 +15016,7 @@
           "section": "Special Series / OR6200",
           "classification": "family",
           "ids": [
-            "kjc-6000"
+            "kjc-or6200"
           ]
         }
       ]
