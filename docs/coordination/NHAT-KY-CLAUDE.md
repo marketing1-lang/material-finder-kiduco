@@ -13,6 +13,12 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-11-25 · Claude (dọn nền: toàn bộ test xanh)
+- Đã làm: **hoàn tất việc dở của Codex ở khóa trục côn** (4 file sửa dở từ 18/11, trạng thái tạm dừng; bản gốc lưu nguyên ở `luu-tru/codex-wip-khoa-truc-con-2026-11-18.patch`): bộ dựng `tools/build/build-standalone-html.js` sắp khối script inline theo đúng thứ tự `index.template` — sửa vòng lặp chạy ngược làm đảo thứ tự (nguyên nhân test "inline scripts follow template order" đỏ). **Từ nay build không cần bước sắp xếp lại thủ công.** Giữ 2 nhãn kiểu khóa mới (vòng côn lắp trong, bạc khóa thủy lực — database đã có) và test mới của Codex. `tools/tests/workspace-layout.test.js`: bỏ qua thư mục công cụ `.superpowers`, `.worktrees` (git đã bỏ qua) kể cả khi quét file .html. `tools/test-spiral-images.js`: phần giao diện chạy bằng Chrome headless thay jsdom trong `tmp/` đã bị xóa.
+- Còn dở / bỏ qua: không.
+- Kiểm tra: validator; `tools/tests`; mọi `tools/test-*-build.js`, `test-*-ui.js`, `test-spiral-images.js`, `test-nozzles.js` (xem commit).
+- Yêu cầu cho bên kia: Codex — bộ dựng HTML đã ổn định thứ tự script; khi thêm dòng mới chỉ cần thêm `<script>` vào `index.template` đúng vị trí.
+
 ### 2026-11-20 · Claude (trích nguồn [n] cho mọi dòng)
 - Đã làm: `app/detail-citations.js` (mới, dùng chung, nạp trong `index.template`): khi hộp chi tiết mở, mục nguồn ("Nguồn dữ liệu", "Nguồn đối chiếu", "Tài liệu nguồn", "Tài liệu hãng", "Ghi chú & tài liệu nguồn") chuyển thành danh sách `[n] Tên tài liệu (liên kết), trang …. Ghi chú.`; giữ thuộc tính `data-*` của liên kết. Finder đặt chỗ dẫn nguồn bằng `<sup class="cite" data-cite-url data-cite-page>` → bộ này điền số (cùng tài liệu + trang dùng chung số, trang khác thì thêm mục). Bỏ chú thích "(trang PDF …)" chen trong câu. Cardan / VUHŽ: chú thích bảng theo cỡ dùng [n]; VUHŽ: câu chênh lệch nguồn dùng dấu `⟦cite|url|trang⟧` từ builder (thay "(equipment.pdf, tr. 2, …)"). Gioăng tấm (`app.js`): bỏ danh sách đường dẫn file ảnh trang / ảnh sản phẩm nội bộ khỏi mục nguồn. PDF dựng từ hộp chi tiết nên theo luôn; `compare-pdf.js` bỏ mục "Tài liệu tham chiếu" trùng.
 - Còn dở / bỏ qua: bảng giới hạn theo nguồn của Evertz vẫn có cột "Nguồn" (là dữ liệu so sánh giữa hai nguồn, không phải chú thích).

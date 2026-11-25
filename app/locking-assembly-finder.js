@@ -33,7 +33,9 @@ function create({data,filters,results,announce}){
   const TYPE_LABELS={
     'internal-self-centering':'Bộ khóa trong · tự định tâm',
     'internal-non-self-centering':'Bộ khóa trong · không tự định tâm',
-    'external-shrink-disc':'Đĩa co ngoài'
+    'external-shrink-disc':'Đĩa co ngoài',
+    'internal-taper-ring':'Vòng côn lắp trong · không vít',
+    'internal-hydraulic-sleeve':'Bạc khóa thủy lực'
   };
   const typeLabel=value=>TYPE_LABELS[value]||value||NA;
   const rangeLabel=(min,max,unit)=>finite(min)&&finite(max)?`${format(min)}–${format(max)} ${unit}`:finite(max)?`Đến ${format(max)} ${unit}`:finite(min)?`Từ ${format(min)} ${unit}`:NA;
@@ -60,7 +62,7 @@ function create({data,filters,results,announce}){
         <form id="lockingAssemblyFilterForm" class="gland-filter-grid" autocomplete="off">
           <p class="criteria-group-title">Điều kiện lựa chọn</p>
           ${input('lockingAssemblyShaft','Đường kính trục (mm)',state.shaft,'Ví dụ: 80')}
-          ${input('lockingAssemblyTorque','Mô-men yêu cầu (Nm)',state.torque,'Ví dụ: 2.000')}
+          ${input('lockingAssemblyTorque','Mô-men yêu cầu (Nm)',state.torque,'2000')}
           ${input('lockingAssemblyTemperature','Nhiệt độ làm việc (°C)',state.temperature,'Ví dụ: 80')}
           ${select('lockingAssemblyType','Kiểu khóa',types,state.type,'Tất cả kiểu khóa')}
           ${select('lockingAssemblyAxial','Dịch chuyển dọc trục khi lắp',[{value:'true',label:'Có dịch chuyển dọc trục'},{value:'false',label:'Không dịch chuyển dọc trục'}],state.axial,'Tất cả / chưa công bố')}

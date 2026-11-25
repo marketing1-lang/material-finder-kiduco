@@ -7,6 +7,9 @@ const test = require('node:test');
 
 const root = path.resolve(__dirname, '..', '..');
 
+// Thư mục công cụ của AI (git bỏ qua): .superpowers (kế hoạch / sổ theo dõi), .worktrees (bản làm việc tách riêng). Không phải nội dung dự án.
+const TOOL_DIRS = new Set(['.git', '.superpowers', '.worktrees']);
+
 const expectedRootEntries = [
   'AGENTS.md',
   'Material-Finder.html',
@@ -40,7 +43,7 @@ const expectedLocations = [
 ];
 
 test('workspace root contains only the approved entry points and main folders', () => {
-  const gitEntries = new Set(['.git', '.gitignore', '.superpowers']);
+  const gitEntries = new Set([...TOOL_DIRS, '.gitignore']);
   const actual = fs.readdirSync(root).filter((entry) => !gitEntries.has(entry)).sort();
   assert.deepEqual(actual, expectedRootEntries.slice().sort());
 });
@@ -69,7 +72,7 @@ test('Material-Finder remains the only HTML file', () => {
   const visit = (directory) => {
     for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
       const absolute = path.join(directory, entry.name);
-      if (entry.isDirectory()) visit(absolute);
+      if (entry.isDirectory()) { if (directory === root && TOOL_DIRS.has(entry.name)) continue; visit(absolute); }
       else if (entry.name.toLowerCase().endsWith('.html')) htmlFiles.push(absolute);
     }
   };

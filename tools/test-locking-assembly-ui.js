@@ -82,9 +82,11 @@ async function run() {
         outline: [...filters.querySelectorAll('.criteria-group-title, .gland-field > span')].map(element => (element.matches('.criteria-group-title') ? '# ' : '') + element.textContent.replace(/\\s+/g, ' ').trim())
       });
       await set('lockingAssemblyBrand', 'KTR'); out.ktr = cards().length; await reset();
-      await set('lockingAssemblyType', 'external-shrink-disc'); out.external = cards().length; await reset();
-      await set('lockingAssemblyTorque', '2000000'); out.torque2m = names(); await reset();
-      await set('lockingAssemblyTemperature', '161'); out.temp161 = cards().length; await reset();
+      await set('lockingAssemblyBrand', 'KTR'); await set('lockingAssemblyType', 'external-shrink-disc'); out.external = cards().length; await reset();
+      const torqueExample = document.getElementById('lockingAssemblyTorque').placeholder;
+      await set('lockingAssemblyBrand', 'KTR'); await set('lockingAssemblyTorque', torqueExample); out.torqueExample = { value: torqueExample, names: names() }; await reset();
+      await set('lockingAssemblyBrand', 'KTR'); await set('lockingAssemblyTorque', '2000000'); out.torque2m = names(); await reset();
+      await set('lockingAssemblyBrand', 'KTR'); await set('lockingAssemblyTemperature', '161'); out.temp161 = cards().length; await reset();
       await set('lockingAssemblyAxial', 'false'); await set('lockingAssemblyBrand', 'KTR'); out.ktrNoShift = cards().length; await reset();
       out.afterReset = cards().length;
       const card = cards().find(item => item.dataset.productId === 'ktr-clampex-ktr-100');
@@ -98,6 +100,16 @@ async function run() {
         docs: dialog.querySelectorAll('.detail-sidebar a[href^="http"]').length
       };
       dialog.querySelector('[data-locking-assembly-close]').click(); await wait(100); out.detail.closed = !dialog.open;
+      const compareButtons = [...host.querySelectorAll('#lockingAssemblyCards [data-compare-id]')].slice(0, 2);
+      compareButtons.forEach(button => button.click()); await wait(200);
+      out.switching = { traysBefore: host.querySelectorAll('.compare-tray').length };
+      document.querySelector('[data-line-id="seal"]').click(); await wait(250);
+      out.switching.otherLineClear = host.hidden && !document.getElementById('sealResults').hidden && !host.querySelector('dialog.comparison-dialog[open]');
+      document.querySelector('[data-line-id="locking_assembly"]').click(); await wait(250);
+      document.querySelector('[data-line-id="seal"]').click(); await wait(250);
+      document.querySelector('[data-line-id="locking_assembly"]').click(); await wait(250);
+      out.switching.traysAfter = host.querySelectorAll('.compare-tray').length;
+      out.switching.resultsVisible = !host.hidden;
       return out;
     })()`,
     awaitPromise: true,
@@ -115,6 +127,8 @@ async function run() {
   assert.deepEqual(result.outline, ['# Điều kiện lựa chọn', 'Đường kính trục (mm)', 'Mô-men yêu cầu (Nm)', 'Nhiệt độ làm việc (°C)', 'Kiểu khóa', 'Dịch chuyển dọc trục khi lắp', '# Hãng và tồn kho', 'Hãng sản xuất', 'Tình trạng tồn kho']);
   assert.equal(result.ktr, 14, 'KTR brand filter keeps the 14 CLAMPEX families');
   assert.equal(result.external, 2, 'two KTR external shrink discs before other brands publish this type');
+  assert.equal(result.torqueExample.value, '2000', 'displayed torque example is parsed as two thousand Nm');
+  for (const undersized of ['CLAMPEX® KTR 105', 'CLAMPEX® KTR 131', 'CLAMPEX® KTR 225']) assert.ok(!result.torqueExample.names.includes(undersized), `${undersized} is below the displayed 2,000 Nm example`);
   assert.deepEqual(result.torque2m, ['CLAMPEX® KTR 100', 'CLAMPEX® KTR 620'], '2,000,000 Nm keeps only families with sufficient published maximum');
   assert.equal(result.temp161, 0, 'unknown or insufficient temperature limits do not pass');
   assert.equal(result.ktrNoShift, 5, 'KTR axial-shift false filter');
@@ -125,6 +139,10 @@ async function run() {
   assert.match(result.detail.torque, /260.*3[.]017[.]100 Nm/);
   assert.ok(result.detail.docs >= 1, 'manufacturer documents shown');
   assert.equal(result.detail.closed, true, 'detail closes');
+  assert.equal(result.switching.traysBefore, 1, 'one locking assembly comparison tray');
+  assert.equal(result.switching.otherLineClear, true, 'switching away hides locking UI and closes its comparison');
+  assert.equal(result.switching.traysAfter, 1, 'repeated switching does not duplicate the comparison tray');
+  assert.equal(result.switching.resultsVisible, true, 'locking results return after repeated switching');
   socket.close();
   console.log(`PASS locking assembly UI (${database.length} products)`);
 }

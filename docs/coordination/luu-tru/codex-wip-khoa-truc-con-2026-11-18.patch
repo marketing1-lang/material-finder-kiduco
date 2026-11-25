@@ -1,0 +1,179 @@
+diff --git a/app/locking-assembly-finder.js b/app/locking-assembly-finder.js
+index 085b5bd..44c6e99 100644
+--- a/app/locking-assembly-finder.js
++++ b/app/locking-assembly-finder.js
+@@ -33,7 +33,9 @@ function create({data,filters,results,announce}){
+   const TYPE_LABELS={
+     'internal-self-centering':'Bộ khóa trong · tự định tâm',
+     'internal-non-self-centering':'Bộ khóa trong · không tự định tâm',
+-    'external-shrink-disc':'Đĩa co ngoài'
++    'external-shrink-disc':'Đĩa co ngoài',
++    'internal-taper-ring':'Vòng côn lắp trong · không vít',
++    'internal-hydraulic-sleeve':'Bạc khóa thủy lực'
+   };
+   const typeLabel=value=>TYPE_LABELS[value]||value||NA;
+   const rangeLabel=(min,max,unit)=>finite(min)&&finite(max)?`${format(min)}–${format(max)} ${unit}`:finite(max)?`Đến ${format(max)} ${unit}`:finite(min)?`Từ ${format(min)} ${unit}`:NA;
+@@ -60,7 +62,7 @@ function create({data,filters,results,announce}){
+         <form id="lockingAssemblyFilterForm" class="gland-filter-grid" autocomplete="off">
+           <p class="criteria-group-title">Điều kiện lựa chọn</p>
+           ${input('lockingAssemblyShaft','Đường kính trục (mm)',state.shaft,'Ví dụ: 80')}
+-          ${input('lockingAssemblyTorque','Mô-men yêu cầu (Nm)',state.torque,'Ví dụ: 2.000')}
++          ${input('lockingAssemblyTorque','Mô-men yêu cầu (Nm)',state.torque,'2000')}
+           ${input('lockingAssemblyTemperature','Nhiệt độ làm việc (°C)',state.temperature,'Ví dụ: 80')}
+           ${select('lockingAssemblyType','Kiểu khóa',types,state.type,'Tất cả kiểu khóa')}
+           ${select('lockingAssemblyAxial','Dịch chuyển dọc trục khi lắp',[{value:'true',label:'Có dịch chuyển dọc trục'},{value:'false',label:'Không dịch chuyển dọc trục'}],state.axial,'Tất cả / chưa công bố')}
+diff --git a/tools/build/build-standalone-html.js b/tools/build/build-standalone-html.js
+index 59b3e07..6534dcc 100644
+--- a/tools/build/build-standalone-html.js
++++ b/tools/build/build-standalone-html.js
+@@ -51,18 +51,28 @@ function syncTemplateMarkup(html, template) {
+ }
+ 
+ function ensureTemplateScripts(html, template, appDir) {
+-  const sources = [...template.matchAll(/<script\b[^>]*\bsrc="([^"]+)"[^>]*><\/script>/gi)].map(match => match[1]);
+-  for (const source of sources) {
++  const sources = [...template.matchAll(/<script\b[^>]*\bsrc="([^"]+)"[^>]*><\/script>/gi)]
++    .map(match => match[1])
++    .filter(source => !STANDALONE_ONLY_SCRIPTS.has(source.split('?')[0]));
++  const downloads = html.indexOf('<script data-standalone-downloads');
++  if (downloads < 0) throw new Error('Cannot order inline sources: standalone downloads block not found');
++  const marker = '<!-- app-template-script-order -->';
++  html = html.slice(0, downloads) + marker + html.slice(downloads);
++  for (let index = sources.length - 1; index >= 0; index -= 1) {
++    const source = sources[index];
+     const [file] = source.split('?');
+-    if (STANDALONE_ONLY_SCRIPTS.has(file)) continue;
+     const escaped = file.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+-    if (new RegExp(`data-inline-source="${escaped}(?:\\?[^\"]*)?"`, 'i').test(html)) continue;
+-    const appBlock = /<script\b[^>]*data-inline-source="app\.js(?:\?[^\"]*)?"[^>]*>/i.exec(html);
+-    if (!appBlock) throw new Error(`Cannot insert inline source ${file}: app.js block not found`);
+-    const block = `<script data-inline-source="${source}">\n${bodyFor(file, appDir)}\n</script>\n`;
+-    html = html.slice(0, appBlock.index) + block + html.slice(appBlock.index);
++    const blockPattern = new RegExp(`<script\\b[^>]*data-inline-source="${escaped}(?:\\?[^\"]*)?"[^>]*>[\\s\\S]*?<\\/script>\\s*`, 'gi');
++    let block = null;
++    html = html.replace(blockPattern, match => {
++      if (block === null) block = match.trimEnd();
++      return '';
++    });
++    if (block === null) block = `<script data-inline-source="${source}">\n${bodyFor(file, appDir)}\n</script>`;
++    const markerIndex = html.indexOf(marker);
++    html = html.slice(0, markerIndex) + block + '\n' + html.slice(markerIndex);
+   }
+-  return html;
++  return html.replace(marker, '');
+ }
+ 
+ function syncStandalone(html, appDir = APP, template = null) {
+diff --git a/tools/test-locking-assembly-build.js b/tools/test-locking-assembly-build.js
+index c041391..d45f698 100644
+--- a/tools/test-locking-assembly-build.js
++++ b/tools/test-locking-assembly-build.js
+@@ -2,9 +2,13 @@
+ 
+ /* Database → app/locking-assembly-data.js. Run: node tools/test-locking-assembly-build.js */
+ const assert = require('node:assert/strict');
++const fs = require('node:fs');
++const os = require('node:os');
+ const path = require('node:path');
++const vm = require('node:vm');
+ 
+ const { buildLockingAssemblyData } = require('./build-locking-assembly-data.js');
++const { syncStandalone } = require('./build/build-standalone-html.js');
+ const database = require('../database/catalogs/industrial/locking-assembly/products.json');
+ 
+ const result = buildLockingAssemblyData({ write: false });
+@@ -17,6 +21,19 @@ assert.equal(products.length, database.length, 'every database record reaches ru
+ assert.deepEqual(products.map(product => product.id), database.map(product => product.id), 'same ids, same order');
+ assert.equal(new Set(products.map(product => product.id)).size, products.length, 'runtime ids stay unique');
+ 
++const expectedIds = database.map(product => product.id);
++function idsFromJavascript(javascript) {
++  const global = {};
++  vm.runInNewContext(javascript, { globalThis: global });
++  return Array.from(global.LOCKING_ASSEMBLY_DATA.products, product => product.id);
++}
++const runtimeJavascript = fs.readFileSync(path.resolve(__dirname, '../app/locking-assembly-data.js'), 'utf8');
++assert.deepEqual(idsFromJavascript(runtimeJavascript), expectedIds, 'checked-in runtime contains every database id exactly once and in order');
++const standalone = fs.readFileSync(path.resolve(__dirname, '../Material-Finder.html'), 'utf8');
++const embeddedBlocks = [...standalone.matchAll(/<script\b[^>]*data-inline-source="locking-assembly-data\.js"[^>]*>([\s\S]*?)<\/script>/gi)];
++assert.equal(embeddedBlocks.length, 1, 'standalone contains one locking assembly data block');
++assert.deepEqual(idsFromJavascript(embeddedBlocks[0][1]), expectedIds, 'standalone contains every database id exactly once and in order');
++
+ const ktr100 = products.find(product => product.id === 'ktr-clampex-ktr-100');
+ assert.deepEqual(
+   {
+@@ -55,4 +72,18 @@ for (const product of products) {
+   assert.ok(Array.isArray(product.sources) && product.sources.length > 0, `${product.id}: sources array`);
+ }
+ 
++const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'locking-assembly-order-'));
++try {
++  for (const file of ['a.js', 'b.js', 'app.js']) fs.writeFileSync(path.join(temp, file), `window.${file[0].toUpperCase()}=1;\n`, 'utf8');
++  const template = '<body><main>new markup</main><script src="standalone-runtime.js"></script><script src="a.js"></script><script src="b.js"></script><script src="app.js"></script><script src="data-downloads.js"></script></body>';
++  const html = '<body><main>old markup</main><script data-standalone-runtime>runtime</script><script data-inline-source="b.js">old b</script><script data-inline-source="app.js">old app</script><script data-standalone-downloads>downloads</script></body>';
++  const synced = syncStandalone(html, temp, template);
++  assert.match(synced, /<main>new markup<\/main>/, 'standalone markup comes from template');
++  const positions = ['a.js', 'b.js', 'app.js'].map(file => synced.indexOf(`data-inline-source="${file}"`));
++  assert.ok(positions.every(position => position >= 0), 'all template scripts exist');
++  assert.ok(positions[0] < positions[1] && positions[1] < positions[2], 'inline scripts follow template order');
++} finally {
++  fs.rmSync(temp, { recursive: true, force: true });
++}
++
+ console.log(`PASS locking assembly database-to-runtime build (${products.length} products)`);
+diff --git a/tools/test-locking-assembly-ui.js b/tools/test-locking-assembly-ui.js
+index 38ba1a2..1430bc1 100644
+--- a/tools/test-locking-assembly-ui.js
++++ b/tools/test-locking-assembly-ui.js
+@@ -82,9 +82,11 @@ async function run() {
+         outline: [...filters.querySelectorAll('.criteria-group-title, .gland-field > span')].map(element => (element.matches('.criteria-group-title') ? '# ' : '') + element.textContent.replace(/\\s+/g, ' ').trim())
+       });
+       await set('lockingAssemblyBrand', 'KTR'); out.ktr = cards().length; await reset();
+-      await set('lockingAssemblyType', 'external-shrink-disc'); out.external = cards().length; await reset();
+-      await set('lockingAssemblyTorque', '2000000'); out.torque2m = names(); await reset();
+-      await set('lockingAssemblyTemperature', '161'); out.temp161 = cards().length; await reset();
++      await set('lockingAssemblyBrand', 'KTR'); await set('lockingAssemblyType', 'external-shrink-disc'); out.external = cards().length; await reset();
++      const torqueExample = document.getElementById('lockingAssemblyTorque').placeholder;
++      await set('lockingAssemblyBrand', 'KTR'); await set('lockingAssemblyTorque', torqueExample); out.torqueExample = { value: torqueExample, names: names() }; await reset();
++      await set('lockingAssemblyBrand', 'KTR'); await set('lockingAssemblyTorque', '2000000'); out.torque2m = names(); await reset();
++      await set('lockingAssemblyBrand', 'KTR'); await set('lockingAssemblyTemperature', '161'); out.temp161 = cards().length; await reset();
+       await set('lockingAssemblyAxial', 'false'); await set('lockingAssemblyBrand', 'KTR'); out.ktrNoShift = cards().length; await reset();
+       out.afterReset = cards().length;
+       const card = cards().find(item => item.dataset.productId === 'ktr-clampex-ktr-100');
+@@ -98,6 +100,16 @@ async function run() {
+         docs: dialog.querySelectorAll('.detail-sidebar a[href^="http"]').length
+       };
+       dialog.querySelector('[data-locking-assembly-close]').click(); await wait(100); out.detail.closed = !dialog.open;
++      const compareButtons = [...host.querySelectorAll('#lockingAssemblyCards [data-compare-id]')].slice(0, 2);
++      compareButtons.forEach(button => button.click()); await wait(200);
++      out.switching = { traysBefore: host.querySelectorAll('.compare-tray').length };
++      document.querySelector('[data-line-id="seal"]').click(); await wait(250);
++      out.switching.otherLineClear = host.hidden && !document.getElementById('sealResults').hidden && !host.querySelector('dialog.comparison-dialog[open]');
++      document.querySelector('[data-line-id="locking_assembly"]').click(); await wait(250);
++      document.querySelector('[data-line-id="seal"]').click(); await wait(250);
++      document.querySelector('[data-line-id="locking_assembly"]').click(); await wait(250);
++      out.switching.traysAfter = host.querySelectorAll('.compare-tray').length;
++      out.switching.resultsVisible = !host.hidden;
+       return out;
+     })()`,
+     awaitPromise: true,
+@@ -115,6 +127,8 @@ async function run() {
+   assert.deepEqual(result.outline, ['# Điều kiện lựa chọn', 'Đường kính trục (mm)', 'Mô-men yêu cầu (Nm)', 'Nhiệt độ làm việc (°C)', 'Kiểu khóa', 'Dịch chuyển dọc trục khi lắp', '# Hãng và tồn kho', 'Hãng sản xuất', 'Tình trạng tồn kho']);
+   assert.equal(result.ktr, 14, 'KTR brand filter keeps the 14 CLAMPEX families');
+   assert.equal(result.external, 2, 'two KTR external shrink discs before other brands publish this type');
++  assert.equal(result.torqueExample.value, '2000', 'displayed torque example is parsed as two thousand Nm');
++  for (const undersized of ['CLAMPEX® KTR 105', 'CLAMPEX® KTR 131', 'CLAMPEX® KTR 225']) assert.ok(!result.torqueExample.names.includes(undersized), `${undersized} is below the displayed 2,000 Nm example`);
+   assert.deepEqual(result.torque2m, ['CLAMPEX® KTR 100', 'CLAMPEX® KTR 620'], '2,000,000 Nm keeps only families with sufficient published maximum');
+   assert.equal(result.temp161, 0, 'unknown or insufficient temperature limits do not pass');
+   assert.equal(result.ktrNoShift, 5, 'KTR axial-shift false filter');
+@@ -125,6 +139,10 @@ async function run() {
+   assert.match(result.detail.torque, /260.*3[.]017[.]100 Nm/);
+   assert.ok(result.detail.docs >= 1, 'manufacturer documents shown');
+   assert.equal(result.detail.closed, true, 'detail closes');
++  assert.equal(result.switching.traysBefore, 1, 'one locking assembly comparison tray');
++  assert.equal(result.switching.otherLineClear, true, 'switching away hides locking UI and closes its comparison');
++  assert.equal(result.switching.traysAfter, 1, 'repeated switching does not duplicate the comparison tray');
++  assert.equal(result.switching.resultsVisible, true, 'locking results return after repeated switching');
+   socket.close();
+   console.log(`PASS locking assembly UI (${database.length} products)`);
+ }

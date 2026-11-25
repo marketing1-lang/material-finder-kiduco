@@ -51,18 +51,28 @@ function syncTemplateMarkup(html, template) {
 }
 
 function ensureTemplateScripts(html, template, appDir) {
-  const sources = [...template.matchAll(/<script\b[^>]*\bsrc="([^"]+)"[^>]*><\/script>/gi)].map(match => match[1]);
-  for (const source of sources) {
+  const sources = [...template.matchAll(/<script\b[^>]*\bsrc="([^"]+)"[^>]*><\/script>/gi)]
+    .map(match => match[1])
+    .filter(source => !STANDALONE_ONLY_SCRIPTS.has(source.split('?')[0]));
+  const downloads = html.indexOf('<script data-standalone-downloads');
+  if (downloads < 0) throw new Error('Cannot order inline sources: standalone downloads block not found');
+  const marker = '<!-- app-template-script-order -->';
+  html = html.slice(0, downloads) + marker + html.slice(downloads);
+  for (let index = 0; index < sources.length; index += 1) { // mỗi khối chèn ngay trước marker → đi xuôi để giữ đúng thứ tự template
+    const source = sources[index];
     const [file] = source.split('?');
-    if (STANDALONE_ONLY_SCRIPTS.has(file)) continue;
     const escaped = file.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    if (new RegExp(`data-inline-source="${escaped}(?:\\?[^\"]*)?"`, 'i').test(html)) continue;
-    const appBlock = /<script\b[^>]*data-inline-source="app\.js(?:\?[^\"]*)?"[^>]*>/i.exec(html);
-    if (!appBlock) throw new Error(`Cannot insert inline source ${file}: app.js block not found`);
-    const block = `<script data-inline-source="${source}">\n${bodyFor(file, appDir)}\n</script>\n`;
-    html = html.slice(0, appBlock.index) + block + html.slice(appBlock.index);
+    const blockPattern = new RegExp(`<script\\b[^>]*data-inline-source="${escaped}(?:\\?[^\"]*)?"[^>]*>[\\s\\S]*?<\\/script>\\s*`, 'gi');
+    let block = null;
+    html = html.replace(blockPattern, match => {
+      if (block === null) block = match.trimEnd();
+      return '';
+    });
+    if (block === null) block = `<script data-inline-source="${source}">\n${bodyFor(file, appDir)}\n</script>`;
+    const markerIndex = html.indexOf(marker);
+    html = html.slice(0, markerIndex) + block + '\n' + html.slice(markerIndex);
   }
-  return html;
+  return html.replace(marker, '');
 }
 
 function syncStandalone(html, appDir = APP, template = null) {

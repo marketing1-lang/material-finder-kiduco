@@ -2,9 +2,13 @@
 
 /* Database → app/locking-assembly-data.js. Run: node tools/test-locking-assembly-build.js */
 const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const os = require('node:os');
 const path = require('node:path');
+const vm = require('node:vm');
 
 const { buildLockingAssemblyData } = require('./build-locking-assembly-data.js');
+const { syncStandalone } = require('./build/build-standalone-html.js');
 const database = require('../database/catalogs/industrial/locking-assembly/products.json');
 
 const result = buildLockingAssemblyData({ write: false });
@@ -16,6 +20,19 @@ assert.match(result.javascript, /root\.LOCKING_ASSEMBLY_DATA=/);
 assert.equal(products.length, database.length, 'every database record reaches runtime');
 assert.deepEqual(products.map(product => product.id), database.map(product => product.id), 'same ids, same order');
 assert.equal(new Set(products.map(product => product.id)).size, products.length, 'runtime ids stay unique');
+
+const expectedIds = database.map(product => product.id);
+function idsFromJavascript(javascript) {
+  const global = {};
+  vm.runInNewContext(javascript, { globalThis: global });
+  return Array.from(global.LOCKING_ASSEMBLY_DATA.products, product => product.id);
+}
+const runtimeJavascript = fs.readFileSync(path.resolve(__dirname, '../app/locking-assembly-data.js'), 'utf8');
+assert.deepEqual(idsFromJavascript(runtimeJavascript), expectedIds, 'checked-in runtime contains every database id exactly once and in order');
+const standalone = fs.readFileSync(path.resolve(__dirname, '../Material-Finder.html'), 'utf8');
+const embeddedBlocks = [...standalone.matchAll(/<script\b[^>]*data-inline-source="locking-assembly-data\.js"[^>]*>([\s\S]*?)<\/script>/gi)];
+assert.equal(embeddedBlocks.length, 1, 'standalone contains one locking assembly data block');
+assert.deepEqual(idsFromJavascript(embeddedBlocks[0][1]), expectedIds, 'standalone contains every database id exactly once and in order');
 
 const ktr100 = products.find(product => product.id === 'ktr-clampex-ktr-100');
 assert.deepEqual(
@@ -53,6 +70,20 @@ for (const product of products) {
   assert.ok(Array.isArray(product.features), `${product.id}: features array`);
   assert.ok(Array.isArray(product.applications), `${product.id}: applications array`);
   assert.ok(Array.isArray(product.sources) && product.sources.length > 0, `${product.id}: sources array`);
+}
+
+const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'locking-assembly-order-'));
+try {
+  for (const file of ['a.js', 'b.js', 'app.js']) fs.writeFileSync(path.join(temp, file), `window.${file[0].toUpperCase()}=1;\n`, 'utf8');
+  const template = '<body><main>new markup</main><script src="standalone-runtime.js"></script><script src="a.js"></script><script src="b.js"></script><script src="app.js"></script><script src="data-downloads.js"></script></body>';
+  const html = '<body><main>old markup</main><script data-standalone-runtime>runtime</script><script data-inline-source="b.js">old b</script><script data-inline-source="app.js">old app</script><script data-standalone-downloads>downloads</script></body>';
+  const synced = syncStandalone(html, temp, template);
+  assert.match(synced, /<main>new markup<\/main>/, 'standalone markup comes from template');
+  const positions = ['a.js', 'b.js', 'app.js'].map(file => synced.indexOf(`data-inline-source="${file}"`));
+  assert.ok(positions.every(position => position >= 0), 'all template scripts exist');
+  assert.ok(positions[0] < positions[1] && positions[1] < positions[2], 'inline scripts follow template order');
+} finally {
+  fs.rmSync(temp, { recursive: true, force: true });
 }
 
 console.log(`PASS locking assembly database-to-runtime build (${products.length} products)`);
