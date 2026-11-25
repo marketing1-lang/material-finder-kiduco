@@ -3,6 +3,12 @@
 Chỉ Codex/ChatGPT ghi vào file này. Claude ghi vào `NHAT-KY-CLAUDE.md`.
 Bảng việc chung: `BANG-PHAN-VIEC.md`. Mục cũ hơn 2 ngày chuyển sang `luu-tru/`.
 
+### 2026-11-25 · Codex (bộ lọc Dây tết chèn trên điện thoại)
+- Đã làm: giữ bộ lọc mở và giữ vị trí bàn phím khi đổi loại thiết bị. Đồng bộ riêng khối finder trong `Material-Finder.html` bằng trình dựng hiện hành. Commit mã nguồn và kiểm thử `4b847ba`.
+- Còn dở / bỏ qua và lý do: `test-spiral-images.js` kiểm tra được ảnh nhúng nhưng phần mô phỏng cũ thiếu jsdom. Bài kiểm tra Chrome riêng của gioăng xoắn đã chạy đạt.
+- Kiểm tra: các bài kiểm tra Dây tết chèn đạt, gồm thao tác chọn bơm trên màn hình điện thoại. Validator đạt 922 sản phẩm, database-foundation đạt 10/10.
+- Yêu cầu cho bên kia: không.
+
 ### 2026-11-20 · Codex (nghiên cứu màng bơm INEM + Garlock)
 - Đã làm: lưu và đọc đủ **8 PDF / 60 trang** cùng các trang hãng hiện hành; lập hồ sơ `_incoming` cho **5 họ INEM + 5 dòng Garlock**. Bóc nguyên văn 6 bảng INEM, 7 bảng Garlock nền và 37 bảng DIA 6-3; chuẩn hóa **188 dòng đặt hàng logic** và **111 dòng kích thước** cho 16 hãng bơm, có bộ lọc riêng PA/ONE-UP và GY/GYLON ONE-UP. Bổ sung mã tấm 7992/8798, bằng chứng ứng dụng, biểu mẫu lựa chọn, ảnh/nguồn trực tiếp, 5 xung đột nguồn và các ghi chú conversion kit.
 - Còn dở / bỏ qua và lý do: chưa đăng ký hãng INEM, chưa đưa bản ghi sang `database/catalogs/`, app hoặc `Material-Finder.html` vì đây là lô nghiên cứu theo phân công. Các PDF gốc giữ trong `database/sources/` và bị Git bỏ qua; thư mục ảnh render tạm đã xóa.
