@@ -218,6 +218,22 @@ async function run() {
   assert.equal(mobile.disclosureOpen, false);
   assert.equal(mobile.disclosureSummaryDisplay, 'flex');
   assert.equal(mobile.overflowX, false);
+  const interaction = await send('Runtime.evaluate', {
+    expression: `(() => {
+      document.querySelector('.gland-filter-disclosure > summary').click();
+      const equipment = document.querySelector('#glandEquipment');
+      equipment.focus();
+      equipment.value = 'pump';
+      equipment.dispatchEvent(new Event('change', { bubbles: true }));
+      return {
+        open: document.querySelector('.gland-filter-disclosure').open,
+        focus: document.activeElement.id,
+        pressureEnabled: !document.querySelector('#glandPressure').disabled
+      };
+    })()`,
+    returnByValue: true
+  });
+  assert.deepEqual(interaction.result.value, { open: true, focus: 'glandEquipment', pressureEnabled: true });
 
   socket.close();
   console.log('PASS gland packing desktop and mobile computed layout');

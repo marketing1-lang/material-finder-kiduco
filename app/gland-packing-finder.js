@@ -216,7 +216,16 @@ function create({data,filters,results,announce}){
     const map={glandSearch:'query',glandBrand:'brand',glandEquipment:'equipment',glandMedium:'medium',glandApplication:'application',glandTemperature:'temperature',glandPressure:'pressure',glandSpeed:'speed',glandPh:'ph',glandCrossSection:'cross_section',glandStock:'stock'};
     const key=map[target.id];if(!key)return;
     state[key]=target.value;
-    if(key==='equipment'){state.pressure='';state.speed='';renderFilters();}
+    if(key==='equipment'){
+      state.pressure='';
+      state.speed='';
+      const disclosure=filters.querySelector('.gland-filter-disclosure');
+      const wasOpen=disclosure.open;
+      const hadFocus=target.ownerDocument.activeElement===target;
+      renderFilters();
+      filters.querySelector('.gland-filter-disclosure').open=wasOpen;
+      if(hadFocus)filters.querySelector('#glandEquipment').focus({preventScroll:true});
+    }
     render();
   }
 
