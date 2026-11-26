@@ -10,7 +10,7 @@
  */
 const fs = require('fs');
 const path = require('path');
-const { ROOT, APP: MOD, SINGLE_HTML } = require('./lib/workspace-paths.js');
+const { ROOT, APP: MOD, SINGLE_HTML } = require('../lib/workspace-paths.js');
 
 const SINGLE_FILES = [SINGLE_HTML];
 

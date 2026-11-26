@@ -1,17 +1,21 @@
 # Mã nguồn ứng dụng Material Finder
 
-Thư mục này chứa giao diện, logic tính năng, dữ liệu runtime và tài sản đang được nhúng vào `Material-Finder.html`.
+Thư mục này chỉ chứa những gì `Material-Finder.html` dùng khi chạy: giao diện (`index.template`, `*.css`), logic (`app.js`, `*-finder.js`, …), dữ liệu sinh từ database (`*-data.js`) và ảnh (`assets/`).
 
 ## Quy tắc
 
-- Không đặt báo cáo hoặc catalogue nguồn mới vào đây.
-- Dữ liệu chuẩn mới thuộc `database/catalogs`.
-- Catalogue/PDF gốc thuộc `database/sources`.
+- Không đặt báo cáo, ghi chú, file thử hoặc catalogue nguồn vào đây.
+- Dữ liệu chuẩn thuộc `database/catalogs`; catalogue/PDF gốc thuộc `database/sources`.
+- File `*-data.js` / `*-data.json` là file sinh — không sửa tay.
 - Không tạo thêm file `.html`; workspace chỉ giữ `Material-Finder.html` ở thư mục gốc.
 
-## Build
+## Build và kiểm tra
 
-- `node tools/build-single-file.js`: cập nhật dữ liệu và script trong file HTML duy nhất.
-- `node tools/rebuild-catalog-bundles.js`: đồng bộ các bundle chuyên biệt và có thể sinh `app/index.template` phục vụ build modular.
-- `python app/tools/build-material-finder-standalone.py`: build từ `app/index.template` khi template đã được sinh.
+Xem `database/README.md`, mục "Sau khi sửa database". Chạy toàn bộ kiểm tra:
 
+```powershell
+node tools/run-tests.js            # đầy đủ, gồm bài giao diện chạy Chrome
+node tools/run-tests.js --nhanh    # bỏ bài giao diện
+```
+
+Các file cũ không còn dùng (bản sao lưu `app.js`, công cụ Python nhập béc phun, dữ liệu Lechler trung gian…) đã chuyển sang `tools/legacy/` và `database/legacy/app-cu/`.

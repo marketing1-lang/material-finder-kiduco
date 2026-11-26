@@ -1,4 +1,4 @@
-# File sinh tự động (dựng lại bằng tools/build-single-file.js)
+# File sinh (dựng lại bằng tools/build/build-standalone-html.js)
 /Material-Finder.html
 
 # Tài liệu gốc dạng nhị phân: chỉ lưu trên máy, không đưa vào git
@@ -10,7 +10,7 @@
 /database/sources/**/*.tif
 /database/sources/**/*.tiff
 /app/sources/**/*.pdf
-/app/data/**/*.pdf
+/database/legacy/**/*.pdf
 
 # Rác hệ điều hành / công cụ
 Thumbs.db

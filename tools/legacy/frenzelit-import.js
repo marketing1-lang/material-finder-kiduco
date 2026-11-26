@@ -16,7 +16,7 @@ const path = require('path');
 const { execFileSync } = require('child_process');
 const { convert, QUERY_STATUS_VI } = require('./frenzelit-map.js');
 const { rebuild, MOD, ROOT } = require('./build-single-file.js');
-const { SOURCE_PACKAGES, REPORT_FILES } = require('./lib/workspace-paths.js');
+const { SOURCE_PACKAGES, REPORT_FILES } = require('../lib/workspace-paths.js');
 
 const PKG = SOURCE_PACKAGES.frenzelitGasketSheet;
 const PYTHON = process.env.FRENZELIT_PYTHON || 'python';

@@ -11,7 +11,7 @@
 const fs = require('fs');
 const path = require('path');
 const { rebuild } = require('./build-single-file');
-const { APP: MOD, REPORT_FILES } = require('./lib/workspace-paths.js');
+const { APP: MOD, REPORT_FILES } = require('../lib/workspace-paths.js');
 
 const FILES = ['klinger-data.json', 'garlock-data.json', 'chesterton-data.json', 'materials-data.json'];
 const REPORT = REPORT_FILES.dropProducts;

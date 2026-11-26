@@ -2,7 +2,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { ROOT: root, APP: modular, SINGLE_HTML: primary } = require('./lib/workspace-paths.js');
+const { ROOT: root, APP: modular, SINGLE_HTML: primary } = require('../lib/workspace-paths.js');
 
 const modularTemplate = path.join(modular, 'index.template');
 

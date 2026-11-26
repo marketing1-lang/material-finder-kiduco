@@ -14,7 +14,7 @@ const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
 const { convert } = require('./jeil-map.js');
-const { ROOT, APP: MOD, SINGLE_HTML, SOURCE_PACKAGES, REPORT_FILES } = require('./lib/workspace-paths.js');
+const { ROOT, APP: MOD, SINGLE_HTML, SOURCE_PACKAGES, REPORT_FILES } = require('../lib/workspace-paths.js');
 
 const PYTHON = process.env.JEIL_PYTHON || 'python';
 

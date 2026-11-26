@@ -11,7 +11,7 @@
 const fs = require('fs');
 const path = require('path');
 const { rebuild, MOD, ROOT } = require('./build-single-file.js');
-const { REPORT_FILES } = require('./lib/workspace-paths.js');
+const { REPORT_FILES } = require('../lib/workspace-paths.js');
 
 /* Các product_type được coi là gioăng tấm phẳng. Tấm có lá/lưới kim loại gia cường
    vẫn là gioăng tấm; "bán kim loại" (spiral wound / jacketed / kammprofile) thì không. */

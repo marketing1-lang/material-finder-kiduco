@@ -31,8 +31,8 @@ node tools/build-<dòng>-data.js                    # dòng mới: chạy builde
 node tools/build-display-translations.js           # nếu sửa translations.vi.json chế độ display
 node tools/build/build-stock-policy.js             # sinh lại khối tồn kho trong app/app.js
 node tools/build/build-standalone-html.js          # đồng bộ app/ -> Material-Finder.html (giữ đúng thứ tự script theo index.template)
-node tools/validators/validate-database.js
-node --test tools/tests/database-foundation.test.js tools/tests/runtime-parity.test.js tools/tests/migration.test.js tools/tests/stock-policy.test.js tools/tests/standalone-html.test.js tools/tests/build-runtime.test.js tools/tests/check-links.test.js tools/tests/workspace-layout.test.js
+node tools/run-tests.js                            # validator + toàn bộ tools/tests + mọi tools/test-*.js (lần lượt)
+node tools/run-tests.js --nhanh                   # bỏ bài giao diện chạy Chrome; thêm tên dòng để lọc, vd. `node tools/run-tests.js cardan`
 ```
 
 Lưu ý: khi sửa thông số có chủ đích, test `runtime-parity` sẽ báo khác baseline. Khi đó cập nhật baseline bằng `node tools/migration/runtime-snapshot.js --write` sau khi đã kiểm tra thay đổi là đúng.
@@ -53,6 +53,5 @@ Web mới phải hiển thị **`sources` của bản ghi database** (đã thay 
 
 - `tools/migration/migrate-runtime.js` cho danh mục đã `complete`: công cụ sẽ từ chối; `--force` chỉ dùng khi thật sự cần dựng lại từ baseline (giữ lại `status`, `applications`, `notes` và bản ghi thêm tay).
 
-- `tools/rebuild-catalog-bundles.js`: chép ngược HTML → `app/`, sẽ ghi đè dữ liệu sinh từ database.
-- `tools/build-single-file.js`: không còn khớp cấu trúc `Material-Finder.html` hiện tại.
+- Mọi file trong `tools/legacy/` (xem `tools/legacy/README.md`): công cụ nhập một lần và bộ dựng cũ, ghi thẳng vào `app/` / HTML, sẽ ghi đè dữ liệu sinh từ database.
 - `tools/build-nozzle-data.py`: chỉ dùng để nhập lại từ PDF vào `_incoming`, không ghi đè `app/nozzle-data.*`.

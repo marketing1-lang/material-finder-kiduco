@@ -5,7 +5,7 @@
  *   node tools/build/build-standalone-html.js
  *
  * Mỗi khối <script|style data-inline-source="<file>?..."> trong HTML được thay bằng nội dung app/<file>.
- * Không bao giờ ghi ngược vào app/ (khác tools/rebuild-catalog-bundles.js, vốn chép HTML → app/).
+ * Không bao giờ ghi ngược vào app/ (khác tools/legacy/rebuild-catalog-bundles.js, vốn chép HTML → app/).
  */
 const fs = require('node:fs');
 const path = require('node:path');

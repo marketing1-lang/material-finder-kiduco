@@ -16,7 +16,7 @@ const path = require('path');
 const { execFileSync } = require('child_process');
 const M = require('./jp-kr-map');
 const { rebuild } = require('./build-single-file');
-const { ROOT, APP: MOD, SOURCE_PACKAGES, REPORT_FILES } = require('./lib/workspace-paths.js');
+const { ROOT, APP: MOD, SOURCE_PACKAGES, REPORT_FILES } = require('../lib/workspace-paths.js');
 
 const DATA = path.join(MOD, 'materials-data.json');
 const ASSETS = path.join(MOD, 'assets');

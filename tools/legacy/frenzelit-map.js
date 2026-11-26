@@ -14,7 +14,7 @@
  */
 const fs = require('fs');
 const path = require('path');
-const { ROOT, SOURCE_PACKAGES } = require('./lib/workspace-paths.js');
+const { ROOT, SOURCE_PACKAGES } = require('../lib/workspace-paths.js');
 
 const PKG = SOURCE_PACKAGES.frenzelitGasketSheet;
 const read = f => JSON.parse(fs.readFileSync(path.join(PKG, f), 'utf8'));

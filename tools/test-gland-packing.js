@@ -41,7 +41,19 @@ test('17 gland packing products from 4 major manufacturers', () => {
     assert.ok(Array.isArray(p.applications), 'applications must be an array');
     assert.equal(p.stock_status, 'Chưa xác nhận tồn kho', 'Stock must not be invented: ' + p.id);
     assert.ok(['reviewed', 'needs-review'].includes(p.status), 'Product must expose review status: ' + p.id);
+    assert.ok(p.brand, 'Product must have brand: ' + p.id);
+    for (const key of ['temp_min_c', 'temp_max_c', 'ph_min', 'ph_max']) {
+      assert.ok(Number.isFinite(p[key]) || p[key] === null, `${key} must be numeric or unknown: ${p.id}`);
+    }
+    if (p.status === 'reviewed') {
+      assert.ok(Number.isFinite(p.temp_max_c), 'Reviewed product must have a temperature limit: ' + p.id);
+      assert.ok(
+        Number.isFinite(p.pressure_valves_bar) || Number.isFinite(p.pressure_pumps_bar) || Number.isFinite(p.pressure_reciprocating_bar),
+        'Reviewed product must have at least one equipment pressure limit: ' + p.id
+      );
+    }
   }
+  assert.deepEqual(Object.keys(brandCounts).sort(), ['Chesterton', 'KLINGER', 'TEADIT', 'VALQUA'], 'Only the 4 core brands');
 
   assert.ok(brandCounts['KLINGER'] >= 5, 'Must have KLINGER products');
   assert.ok(brandCounts['Chesterton'] >= 6, 'Must have Chesterton products');
@@ -51,7 +63,7 @@ test('17 gland packing products from 4 major manufacturers', () => {
 });
 
 test('Sources and references are traceable', () => {
-  assert.ok(data.sources && data.sources.length >= 4);
+  assert.ok(data.sources && data.sources.length >= 10, 'Must retain product-specific official sources');
   const sourceIds = new Set(data.sources.map(s => s.id));
   for (const p of data.products) {
     for (const sid of p.source_ids) {

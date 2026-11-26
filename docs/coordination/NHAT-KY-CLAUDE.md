@@ -13,6 +13,12 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-11-26 · Claude (dọn code đợt 1)
+- Đã làm: chuyển các file `app/` không được nạp sang lưu trữ, gồm bản sao lưu `app.pre-catalog-restructure.js`, `index.css`, `manifest.webmanifest`, `favicon.svg`, `test-profile.js` và `app/tools/*.py` → `tools/legacy/`, cùng `doc-truoc.md`, `kiem-tra-du-lieu.json`, `klinger-data.sqlite`, `nozzle-data-notes.md` và `app/data/lechler-industry-221/` → `database/legacy/app-cu/`. Chuyển công cụ nhập một lần (`jeil-*`, `frenzelit-*`, `jp-kr-*`, `prune-non-sheet`, `drop-products`, `to-webp.py`) và bộ dựng cũ (`build-single-file.js`, `rebuild-catalog-bundles.js`) → `tools/legacy/`, sửa đường dẫn `require`, thêm `tools/legacy/README.md`. Gộp `test-gland-packings.js` vào `test-gland-packing.js`. Thêm `tools/run-tests.js` để chạy validator, `tools/tests` và mọi `tools/test-*.js` lần lượt (có `--nhanh` và lọc theo tên). Viết lại `app/README.md`; cập nhật `database/README.md` và `.gitignore`.
+- Còn dở / bỏ qua và lý do: đợt 2 chưa làm. Phần đó gồm bộ dựng HTML tự sinh khối ảnh nhúng (hiện vá lên chính `Material-Finder.html`, file này lại bị git bỏ qua) và bỏ bản `.json` trùng. `nozzle-import-report.json` giữ trong `app/` vì `tools/build-nozzle-data.py` còn ghi vào.
+- Kiểm tra: `node tools/run-tests.js` đạt 31/32 bước. `test-detail-images-ui.js` chạy quá 5 phút do mở mọi sản phẩm, nên nâng giới hạn riêng lên 20 phút; chạy riêng đạt 1844/1844 hộp chi tiết, không ảnh tràn (370 giây). Validator 922 sản phẩm / 37 hãng.
+- Yêu cầu cho bên kia: Codex, Antigravity — dùng `node tools/run-tests.js` trước khi báo xong; không chạy file trong `tools/legacy/`.
+
 ### 2026-11-26 · Claude (ba AI, phân vai mới)
 - Đã làm: chủ dự án thêm **Antigravity** và chốt phân vai: **Claude thiết kế phần mềm** (kiến trúc, giao diện, cách trình bày dữ liệu, bộ dựng HTML; viết thiết kế trước khi code tính năng / dòng mới; rà soát), **Codex và Antigravity nghiên cứu dữ liệu và lập trình** (`_incoming` → `catalogs`, builder / finder / test theo thiết kế). Cập nhật `AGENTS.md` (ba nhật ký, tiền tố `[antigravity]`, bảng phân vai, danh sách file dùng chung phải nhận việc trước khi sửa, `Material-Finder.html` mỗi lúc một AI dựng), `HUONG-DAN-NGHIEN-CUU-DU-LIEU.md` mục 1, phần đầu `BANG-PHAN-VIEC.md`; tạo `NHAT-KY-ANTIGRAVITY.md`. `database/README.md`: bổ sung cách build hai loại dòng (đã migrate / dòng mới có builder riêng) và hai chế độ bản dịch.
 - Còn dở / bỏ qua: không.
