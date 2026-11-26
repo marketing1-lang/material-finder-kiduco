@@ -4,6 +4,5 @@
   "legacyId": "sight_glass",
   "groupId": "insulation",
   "label": "Kính quan sát chịu nhiệt",
-  "migrationStatus": "pending"
+  "migrationStatus": "partial"
 }
-

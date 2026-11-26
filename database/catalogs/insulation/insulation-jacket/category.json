@@ -4,6 +4,5 @@
   "legacyId": "insulation_jacket",
   "groupId": "insulation",
   "label": "Áo cách nhiệt cho van và bích",
-  "migrationStatus": "pending"
+  "migrationStatus": "partial"
 }
-

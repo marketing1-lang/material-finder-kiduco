@@ -1,2 +1,983 @@
-[]
-
+[
+  {
+    "schemaVersion": 1,
+    "id": "bang-cuon-chiu-nhiet-kiduco-silicone-coated-fiberglass-sleeve-tape",
+    "categoryId": "fiber-tape",
+    "brandId": "kiduco",
+    "name": "Băng cuộn sợi thủy tinh phủ silicone (Kiduco Silicone Coated Fiberglass Sleeve Tape)",
+    "model": "Băng vải chịu nhiệt độ cao Silicone Coated Fiberglass Sleeve Tape",
+    "description": "",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "product",
+      "data_authority": "kiduco",
+      "data_authority_note": "Thông số lấy từ trang sản phẩm KIDUCO (hàng nhãn riêng Kiduco, không ghi nhà sản xuất gốc); cần nhà cung cấp xác nhận trước khi cam kết với khách.",
+      "material": "fiberglass",
+      "coating": "silicone",
+      "temperature_limits": [
+        {
+          "label": "Băng phủ silicone đỏ",
+          "continuous": {
+            "value": 560,
+            "unit": "°C",
+            "literal": "Chịu nhiệt độ liên tục trực tiếp 560ºC"
+          },
+          "peak": {
+            "value": 1650,
+            "unit": "°C",
+            "literal": "Chịu nhiệt độ môi trường xung quanh lên đến 1650ºC"
+          },
+          "rating": null
+        }
+      ],
+      "temp_continuous_max_c": 560,
+      "features": [
+        "Băng vải sợi thủy tinh bọc silicone đỏ chịu nhiệt cao \"Kiduco Silicone Coated Fiberglass Sleeve Tape\" được dệt từ sợi thủy tinh cách nhiệt loại E, phủ toàn bộ 100% bề mặt ngoài bằng cao su silicone đỏ kết hợp oxide sắt. Băng vải vô cùng lý tưởng để bọc ngoài bảo vệ chống cháy tuyệt đối các ống, dây điện, đường dẫn dầu & nhiên liệu,... chống lại nhiệt độ cao trong nắp lò, nắp đậy. Thích hợp sử dụng cho các ống có đường kính rất lớn hoặc đường dẫn ở nơi phức tạp, khó tiếp cận.",
+        "\"Kiduco Silicone Coated Fiberglass Sleeve Tape\" có thể chịu được nhiệt độ môi trường xung quanh lên đến 1650ºC và nhiệt độ liên tục trực tiếp 560ºC.",
+        "Băng cuộn bảo ôn được sử dụng rộng rãi trong các thiết bị trong ngành luyện kim, máy móc công nghiệp, thiết bị điện tử, các sản phẩm điện ở nhiệt độ cao, những khu vực cần bảo vệ cách nhiệt.",
+        "Chống dầu và nước.",
+        "Vật liệu: ống sợi thủy tinh với lớp phủ bên ngoài bằng silicone đỏ",
+        "Thích hợp sử dụng cho ống có đường kính lớn hoặc đường dẫn ở nơi phức tạp, khó tiếp cận.",
+        "Bảo vệ chống cháy tuyệt đối các ống dẫn, dây điện, đường dẫn dầu & nhiên liệu.",
+        "Bảo vệ chống lại bụi bẩn, bồ hóng, muội than.",
+        "Chịu nhiệt độ môi trường xung quanh lên đến 1650ºC.",
+        "Chịu nhiệt độ liên tục trực tiếp 560ºC.",
+        "Chiều rộng băng cuộn: 50 - 315mm, độ dài theo yêu cầu của khách hàng."
+      ],
+      "catalogue_tables": [
+        {
+          "id": "bang-cuon-chiu-nhiet-kiduco-silicone-coated-fiberglass-sleeve-tape-t1",
+          "rows": [
+            [
+              "Width.(mm)",
+              "Width.(inch)",
+              "Wall thickness.(mm)",
+              "Tolerance (mm)",
+              "Roll length (m)",
+              "CTN size (cm)",
+              "No./CTN (m)",
+              "G.W. (kg)"
+            ],
+            [
+              "50",
+              "2",
+              "2",
+              "±0.20",
+              "25",
+              "47*47*10",
+              "50",
+              "11"
+            ],
+            [
+              "60",
+              "2 1/3",
+              "2",
+              "±0.30",
+              "25",
+              "47*47*10",
+              "50",
+              "13.85"
+            ],
+            [
+              "64",
+              "2 1/2",
+              "2",
+              "±0.30",
+              "25",
+              "47*47*10",
+              "50",
+              "14.5"
+            ],
+            [
+              "76",
+              "3",
+              "2",
+              "±0.30",
+              "25",
+              "47*47*10",
+              "50",
+              "16"
+            ],
+            [
+              "80",
+              "3 1/8",
+              "2",
+              "±0.30",
+              "25",
+              "47*47*10",
+              "50",
+              "16.5"
+            ],
+            [
+              "95",
+              "3 3/4",
+              "2",
+              "±0.30",
+              "25",
+              "47*47*10",
+              "50",
+              "20"
+            ],
+            [
+              "102",
+              "4",
+              "2",
+              "±0.30",
+              "25",
+              "47*47*10",
+              "50",
+              "21"
+            ],
+            [
+              "114",
+              "4 1/2",
+              "3",
+              "±0.30",
+              "25",
+              "47*47*15",
+              "50",
+              "24.9"
+            ],
+            [
+              "120",
+              "4 3/4",
+              "3",
+              "±0.30",
+              "25",
+              "47*47*15",
+              "50",
+              "28"
+            ],
+            [
+              "127",
+              "5",
+              "3",
+              "±0.30",
+              "25",
+              "47*47*15",
+              "50",
+              "29"
+            ],
+            [
+              "140",
+              "5 1/2",
+              "3",
+              "±0.30",
+              "25",
+              "47*47*15",
+              "50",
+              "34.3"
+            ],
+            [
+              "152",
+              "6",
+              "3",
+              "±0.30",
+              "25",
+              "47*47*15",
+              "50",
+              "35.2"
+            ],
+            [
+              "165",
+              "6 1/2",
+              "3",
+              "±0.35",
+              "25",
+              "52*52*20",
+              "50",
+              "36"
+            ],
+            [
+              "178",
+              "7",
+              "3.5",
+              "±0.35",
+              "20",
+              "52*52*20",
+              "40",
+              "33"
+            ],
+            [
+              "191",
+              "7 1/2",
+              "3.5",
+              "±0.35",
+              "20",
+              "52*52*20",
+              "20",
+              "20.2"
+            ],
+            [
+              "200",
+              "7 7/8",
+              "3.5",
+              "±0.40",
+              "20",
+              "52*52*20",
+              "20",
+              "21"
+            ],
+            [
+              "203",
+              "8",
+              "3.5",
+              "±0.40",
+              "20",
+              "52*52*20",
+              "20",
+              "21.8"
+            ],
+            [
+              "220",
+              "2 3/4",
+              "3.5",
+              "±0.40",
+              "20",
+              "52*52*20",
+              "20",
+              "23.5"
+            ],
+            [
+              "229",
+              "9",
+              "3.5",
+              "±0.40",
+              "20",
+              "52*52*20",
+              "20",
+              "24"
+            ],
+            [
+              "241",
+              "9 1/2",
+              "4",
+              "±0.40",
+              "20",
+              "52*52*20",
+              "20",
+              "24.5"
+            ],
+            [
+              "254",
+              "10",
+              "4",
+              "±0.40",
+              "20",
+              "52*52*20",
+              "20",
+              "28"
+            ],
+            [
+              "267",
+              "10 1/2",
+              "4",
+              "±0.40",
+              "20",
+              "52*52*20",
+              "20",
+              "29"
+            ],
+            [
+              "280",
+              "11",
+              "4",
+              "±0.50",
+              "20",
+              "52*52*20",
+              "20",
+              "33"
+            ],
+            [
+              "300",
+              "11 4/5",
+              "4",
+              "±0.50",
+              "10",
+              "52*52*20",
+              "10",
+              "17.7"
+            ],
+            [
+              "315",
+              "12 2/5",
+              "4",
+              "±0.50",
+              "10",
+              "52*52*20",
+              "10",
+              "18.5"
+            ]
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Băng vải chịu nhiệt độ cao Silicone Coated Fiberglass Sleeve Tape — KIDUCO",
+        "url": "https://www.kiduco.com.vn/bang-cuon-chiu-nhiet-kiduco-silicone-coated-fiberglass-sleeve-tape",
+        "document": "database/sources/kiduco/heat-insulation/bang-cuon-chiu-nhiet-kiduco-silicone-coated-fiberglass-sleeve-tape.txt",
+        "page": null,
+        "accessedAt": "2026-11-26",
+        "notes": "Trang sản phẩm KIDUCO; thông số cần nhà cung cấp xác nhận"
+      }
+    ],
+    "notes": [],
+    "updatedAt": "2026-11-26",
+    "images": [
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/high-temperature-material-kiduco-h0102-red-silicone-coated-fiberglass-sleeve-tape.jpg?v=1719567634207",
+        "pageUrl": "https://www.kiduco.com.vn/bang-cuon-chiu-nhiet-kiduco-silicone-coated-fiberglass-sleeve-tape",
+        "title": "Băng vải chịu nhiệt độ cao Silicone Coated Fiberglass Sleeve Tape",
+        "retrievedAt": "2026-11-26"
+      },
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/kiduco-silicone-coated-fiberglass-sleeve-tape-min.jpg?v=1719567638313",
+        "pageUrl": "https://www.kiduco.com.vn/bang-cuon-chiu-nhiet-kiduco-silicone-coated-fiberglass-sleeve-tape",
+        "title": "Băng vải chịu nhiệt độ cao Silicone Coated Fiberglass Sleeve Tape",
+        "retrievedAt": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "bang-cuon-vai-chiu-nhiet-kiduco-high-silica-fiber-tape",
+    "categoryId": "fiber-tape",
+    "brandId": "kiduco",
+    "name": "Băng cuộn silica (Kiduco High Silica Fiber Tape)",
+    "model": "High Silica Fiber Tape",
+    "description": "Băng cuộn bảo ôn silica chịu nhiệt cao \"Kiduco High Silica Fiber Tape\" được cấu trúc từ sợi silica SiO2 tinh khiết 96%, là một giải pháp thay thế mang tính an toàn sức khỏe so với sợi amiang và sợi gốm ceramic. Băng cuộn bảo ôn silica có sẵn chất kết dính nhạy với áp lực, giúp việc lắp đặt dễ dàng hơn. Khi quấn xoắn ốc trên ống dẫn, ống thủy lực, dây cáp,... cuộn vải silica này có khả năng bảo vệ giúp chống kim loại nóng chảy hoặc bức xạ nhiệt cao, chống cháy hoàn toàn, bảo vệ chống ô nhiễm, tấm phủ chống cháy do tia lửa hàn.",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "product",
+      "data_authority": "kiduco",
+      "data_authority_note": "Thông số lấy từ trang sản phẩm KIDUCO (hàng nhãn riêng Kiduco, không ghi nhà sản xuất gốc); cần nhà cung cấp xác nhận trước khi cam kết với khách.",
+      "material": "silica",
+      "coating": null,
+      "temperature_limits": [
+        {
+          "label": "Băng silica 96 % SiO2",
+          "continuous": {
+            "value": 982,
+            "unit": "°C",
+            "literal": "Chịu nhiệt độ liên tục trực tiếp 1800ºF (982ºC)"
+          },
+          "peak": {
+            "value": 1650,
+            "unit": "°C",
+            "literal": "Chịu nhiệt độ môi trường xung quanh lên đến 3000ºF (1650ºC)"
+          },
+          "rating": null
+        }
+      ],
+      "temp_continuous_max_c": 982,
+      "features": [
+        "Vật liệu: sợi silica SiO2 vô định hình độ bền cao, độ tinh khiết 96%",
+        "Chống lại hầu hết các tác nhân ăn mòn và chất hóa học.",
+        "Được định hình linh hoạt để phù hợp với uốn cong, gấp gãy, quấn xoắn ốc.",
+        "Bảo vệ giúp chống kim loại nóng chảy hoặc bức xạ nhiệt cao, chống cháy hoàn toàn, bảo vệ chống ô nhiễm, tấm phủ chống cháy do tia lửa hàn.",
+        "Chịu nhiệt độ môi trường xung quanh lên đến 3000ºF (1650ºC).",
+        "Chịu nhiệt độ liên tục trực tiếp 1800ºF (982ºC)."
+      ],
+      "catalogue_tables": [
+        {
+          "id": "bang-cuon-vai-chiu-nhiet-kiduco-high-silica-fiber-tape-t1",
+          "rows": [
+            [
+              "Item no.",
+              "Width (mm)",
+              "Width (inch)",
+              "Thickness (mm)"
+            ],
+            [
+              "KDC-C-B-25W",
+              "25",
+              "1",
+              "1.5"
+            ],
+            [
+              "KDC-C-B-50W",
+              "50",
+              "2",
+              "1.5"
+            ],
+            [
+              "KDC-C-B-76W",
+              "76",
+              "3",
+              "1.5"
+            ],
+            [
+              "KDC-C-B-102W",
+              "102",
+              "4",
+              "1.5"
+            ]
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "High Silica Fiber Tape — KIDUCO",
+        "url": "https://www.kiduco.com.vn/bang-cuon-vai-chiu-nhiet-kiduco-high-silica-fiber-tape",
+        "document": "database/sources/kiduco/heat-insulation/bang-cuon-vai-chiu-nhiet-kiduco-high-silica-fiber-tape.txt",
+        "page": null,
+        "accessedAt": "2026-11-26",
+        "notes": "Trang sản phẩm KIDUCO; thông số cần nhà cung cấp xác nhận"
+      }
+    ],
+    "notes": [],
+    "updatedAt": "2026-11-26",
+    "images": [
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/high-silica-fiber-tape.jpg?v=1727077434767",
+        "pageUrl": "https://www.kiduco.com.vn/bang-cuon-vai-chiu-nhiet-kiduco-high-silica-fiber-tape",
+        "title": "High Silica Fiber Tape",
+        "retrievedAt": "2026-11-26"
+      },
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/cuon-vai-silica-boc-chong-chay.jpg?v=1727077437650",
+        "pageUrl": "https://www.kiduco.com.vn/bang-cuon-vai-chiu-nhiet-kiduco-high-silica-fiber-tape",
+        "title": "High Silica Fiber Tape",
+        "retrievedAt": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "bang-cuon-vai-soi-thuy-tinh-chiu-nhiet-kiduco-fiberglass-tape",
+    "categoryId": "fiber-tape",
+    "brandId": "kiduco",
+    "name": "Băng cuộn sợi thủy tinh (Kiduco Fiberglass Tape)",
+    "model": "Băng cuộn vải sợi thủy tinh chịu nhiệt Kiduco Fiberglass Tape",
+    "description": "",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "product",
+      "data_authority": "kiduco",
+      "data_authority_note": "Thông số lấy từ trang sản phẩm KIDUCO (hàng nhãn riêng Kiduco, không ghi nhà sản xuất gốc); cần nhà cung cấp xác nhận trước khi cam kết với khách.",
+      "material": "fiberglass",
+      "coating": "options",
+      "temperature_limits": [
+        {
+          "label": "Style 3700 (các lớp phủ: nhôm, xử lý nhiệt, graphite, tự dính, silicone, vermiculite)",
+          "continuous": {
+            "value": 593,
+            "unit": "°C",
+            "literal": "Chịu nhiệt độ liên tục trực tiếp 1100ºF (593ºC)"
+          },
+          "peak": null,
+          "rating": null
+        }
+      ],
+      "temp_continuous_max_c": 593,
+      "features": [
+        "Băng cuộn vải sợi thủy tinh chịu nhiệt cao \"Kiduco Fiberglass Tape\" được dệt từ sợi thủy tinh cách nhiệt loại E chất lượng cao, là lý tưởng để bọc ngoài bảo vệ chống cháy tuyệt đối các ống dẫn công nghiệp, dây điện, dây cáp, ống mềm. Vải sợi thủy tinh là một giải pháp an toàn sức khỏe người sử dụng.",
+        "Sợi thủy tinh \"Kiduco Fiberglass Tape\" cung cấp khả năng chịu nhiệt tuyệt vời, có thể chịu được nhiệt độ tiếp xúc liên tục trực tiếp đến 1100ºF (593ºC), giữ lại hơn 50% độ bền kéo ở nhiệt độ phòng 675ºF (357ºC), và hơn 25% độ bền kéo ở nhiệt độ 875ºF (468ºC), mềm ra ở nhiệt độ 1500ºF (815ºC), tan chảy ở nhiệt độ 2050ºF (1121ºC).",
+        "Băng cuộn vải sợi thủy tinh còn được sử dụng theo kiểu gasket hoặc seal. Có sẵn dạng: plain tape hoặc ladder tape.",
+        "Độ dày có sẵn bao gồm: 1mm, 1.5mm, 2mm, 3mm, 4mm, 5mm.",
+        "Có sẵn keo kết dính, cũng có sẵn vải sợi thủy tinh nhiều màu.",
+        "Vật liệu: vải sợi thủy tinh loại E chất lượng cao.",
+        "Bảo vệ chống cháy tuyệt đối các ống dẫn công nghiệp, dây điện, dây cáp, ống mềm.",
+        "Chịu nhiệt độ liên tục trực tiếp 1100ºF (593ºC).",
+        "Chống mài mòn, chống lại hầu hết các axit và kiềm, không bị ảnh hưởng bởi dung môi và chất tẩy trắng.",
+        "Là giải pháp thay thế tuyệt vời cho các loại băng cuộn amiang."
+      ],
+      "catalogue_tables": [
+        {
+          "id": "bang-cuon-vai-soi-thuy-tinh-chiu-nhiet-kiduco-fiberglass-tape-t1",
+          "rows": [
+            [
+              "Description / Item",
+              "E-Glass",
+              "C-Glass"
+            ],
+            [
+              {
+                "text": "Thành phần hóa học của vật liệu",
+                "colspan": 3
+              }
+            ],
+            [
+              "SiO2",
+              "58-63%",
+              "64-68%"
+            ],
+            [
+              "CaO",
+              "21-23%",
+              "11-15%"
+            ],
+            [
+              "Al2O3",
+              "10-13%",
+              "3-5%"
+            ],
+            [
+              "MgO",
+              "2-4%",
+              "4-6%"
+            ],
+            [
+              "B2O3",
+              "-",
+              "0-6%"
+            ],
+            [
+              {
+                "text": "Tính kháng hóa chất của sợi 14mm; Tỉ trọng (%) giảm khối lượng sau 1 giờ đun sôi",
+                "colspan": 3
+              }
+            ],
+            [
+              "H2O",
+              "0.2",
+              "0.13"
+            ],
+            [
+              "1.04 NH2SO4",
+              "0",
+              "0.1"
+            ],
+            [
+              "0.1 NaOH",
+              "0.2-0.6",
+              "2.28"
+            ],
+            [
+              {
+                "text": "Temperature",
+                "colspan": 3
+              }
+            ],
+            [
+              "Softening Point",
+              "892ºC/1635ºF",
+              "748ºC/1380ºF"
+            ],
+            [
+              "Hệ số giãn nở nhiệt/in/ °F x 10-7",
+              "2ºC/29ºF",
+              "5ºC/40ºF"
+            ],
+            [
+              "Trọng lượng riêng (sợi trần)",
+              "2.63",
+              "2.49"
+            ],
+            [
+              "Độ bền kéo ban đầu, psi",
+              "510,000",
+              "400,000"
+            ]
+          ]
+        },
+        {
+          "id": "bang-cuon-vai-soi-thuy-tinh-chiu-nhiet-kiduco-fiberglass-tape-t2",
+          "rows": [
+            [
+              "Mô tả / Kiduco Style",
+              "3700",
+              "3700AL",
+              "3700HT",
+              "3700G",
+              "3700AD",
+              "3700S",
+              "3700V"
+            ],
+            [
+              "Lớp phủ ngoài",
+              "-",
+              "Aluminum Foil",
+              "Heat Treat",
+              "Graphite",
+              "Self-Adhesive",
+              "Silicone",
+              "Vermiculite"
+            ],
+            [
+              "Màu sắc",
+              "Trắng",
+              "Bạc",
+              "Nâu sạm",
+              "Đen",
+              "Trắng",
+              "Đỏ",
+              "Xám"
+            ],
+            [
+              "Độ dày lớp phủ",
+              {
+                "text": "0.28mil/0.7mil/0.98mil (7micron/18micron/25micron)",
+                "colspan": 7
+              }
+            ],
+            [
+              "Cách dệt (bện)",
+              {
+                "text": "Kiểu cơ bản (Plain)",
+                "colspan": 7
+              }
+            ],
+            [
+              "Tỉ trọng",
+              {
+                "text": "18-52oz/y2 (650-1800g/m2)",
+                "colspan": 7
+              }
+            ],
+            [
+              "Độ dày",
+              {
+                "text": "0.03-0.24inch (0.8mm to 6mm)",
+                "colspan": 7
+              }
+            ],
+            [
+              "Độ rộng",
+              {
+                "text": "0.40-8inch (10-200mm)",
+                "colspan": 7
+              }
+            ]
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Băng cuộn vải sợi thủy tinh chịu nhiệt Kiduco Fiberglass Tape — KIDUCO",
+        "url": "https://www.kiduco.com.vn/bang-cuon-vai-soi-thuy-tinh-chiu-nhiet-kiduco-fiberglass-tape",
+        "document": "database/sources/kiduco/heat-insulation/bang-cuon-vai-soi-thuy-tinh-chiu-nhiet-kiduco-fiberglass-tape.txt",
+        "page": null,
+        "accessedAt": "2026-11-26",
+        "notes": "Trang sản phẩm KIDUCO; thông số cần nhà cung cấp xác nhận"
+      }
+    ],
+    "notes": [],
+    "updatedAt": "2026-11-26",
+    "images": [
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/fiberglass-vai-soi-thuy-tinh.png?v=1719567670193",
+        "pageUrl": "https://www.kiduco.com.vn/bang-cuon-vai-soi-thuy-tinh-chiu-nhiet-kiduco-fiberglass-tape",
+        "title": "Băng cuộn vải sợi thủy tinh chịu nhiệt Kiduco Fiberglass Tape",
+        "retrievedAt": "2026-11-26"
+      },
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/kiduco-fiberglass-cloth-tape-min.jpg?v=1719567674153",
+        "pageUrl": "https://www.kiduco.com.vn/bang-cuon-vai-soi-thuy-tinh-chiu-nhiet-kiduco-fiberglass-tape",
+        "title": "Băng cuộn vải sợi thủy tinh chịu nhiệt Kiduco Fiberglass Tape",
+        "retrievedAt": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "bang-keo-vai-mot-mat-chiu-nhiet-kiduco-adhesive-silica-fabric",
+    "categoryId": "fiber-tape",
+    "brandId": "kiduco",
+    "name": "Băng keo vải silica một mặt (Kiduco Adhesive Silica Fabric)",
+    "model": "Băng keo vải một mặt chịu nhiệt Kiduco Adhesive Silica Fabric",
+    "description": "",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "product",
+      "data_authority": "kiduco",
+      "data_authority_note": "Thông số lấy từ trang sản phẩm KIDUCO (hàng nhãn riêng Kiduco, không ghi nhà sản xuất gốc); cần nhà cung cấp xác nhận trước khi cam kết với khách.",
+      "material": "silica",
+      "coating": "adhesive",
+      "temperature_limits": [
+        {
+          "label": "Vải silica (trang ghi tên Kiduco High Silica Sleeve Tape)",
+          "continuous": {
+            "value": 982,
+            "unit": "°C",
+            "literal": "Chịu nhiệt độ liên tục trực tiếp 1800ºF (982ºC)"
+          },
+          "peak": {
+            "value": 1650,
+            "unit": "°C",
+            "literal": "Chịu nhiệt độ môi trường xung quanh lên đến 3000ºF (1650ºC)"
+          },
+          "rating": null
+        }
+      ],
+      "temp_continuous_max_c": 982,
+      "features": [
+        "Cũng giống như vải silica chịu nhiệt cao, băng keo vải silica chịu nhiệt cao \"Kiduco Adhesive Silica Fabric\" được cấu trúc từ sợi silica SiO2 tinh khiết 96%, là một giải pháp thay thế mang tính an toàn sức khỏe so với sợi amiang và sợi gốm ceramic. Băng keo vải silica có sẵn chất kết dính một mặt nhạy với áp lực, giúp việc lắp đặt dễ dàng hơn, có thể cắt theo hình dạng tùy chỉnh theo yêu cầu.",
+        "Băng keo vải silica được tăng cường thêm lớp phủ hydro-carbon có khả năng chịu mài mòn vô đối và độ bền kéo không giới hạn, linh hoạt và độ co rút tối thiểu trong điều kiện nhiệt độ cao.",
+        "\"Kiduco High Silica Sleeve Tape\" có thể chịu được nhiệt độ môi trường xung quanh lên đến 3000ºF (1650ºC) và nhiệt độ liên tục trực tiếp 1800ºF (982ºC).",
+        "Vật liệu: sợi silica SiO2 vô định hình độ bền cao, độ tinh khiết 96%",
+        "Chống lại hầu hết các tác nhân ăn mòn và chất hóa học.",
+        "Tăng cường thêm lớp phủ hydro-carbon có khả năng chịu mài mòn vô đối và độ bền kéo không giới hạn, linh hoạt và độ co rút tối thiểu trong điều kiện nhiệt độ cao.",
+        "Có sẵn chất kết dính một mặt nhạy với áp lực, giúp việc lắp đặt dễ dàng hơn.",
+        "Chịu nhiệt độ môi trường xung quanh lên đến 3000ºF (1650ºC).",
+        "Chịu nhiệt độ liên tục trực tiếp 1800ºF (982ºC)."
+      ],
+      "catalogue_tables": [
+        {
+          "id": "bang-keo-vai-mot-mat-chiu-nhiet-kiduco-adhesive-silica-fabric-t1",
+          "rows": [
+            [
+              "Item no.",
+              "Wt./gsm",
+              "T./mm",
+              "T./inch",
+              "W./mm",
+              "W./inch",
+              "Roll L."
+            ],
+            [
+              "KDC-C-D 0336",
+              "650",
+              "0.8",
+              "0.03",
+              "915",
+              "36",
+              "10m/30m/45m"
+            ],
+            [
+              "KDC-C-D 0536",
+              "1250",
+              "1.3",
+              "0.05",
+              "915",
+              "36",
+              "10m/30m/45m"
+            ]
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Băng keo vải một mặt chịu nhiệt Kiduco Adhesive Silica Fabric — KIDUCO",
+        "url": "https://www.kiduco.com.vn/bang-keo-vai-mot-mat-chiu-nhiet-kiduco-adhesive-silica-fabric",
+        "document": "database/sources/kiduco/heat-insulation/bang-keo-vai-mot-mat-chiu-nhiet-kiduco-adhesive-silica-fabric.txt",
+        "page": null,
+        "accessedAt": "2026-11-26",
+        "notes": "Trang sản phẩm KIDUCO; thông số cần nhà cung cấp xác nhận"
+      }
+    ],
+    "notes": [
+      "Trang không ghi giới hạn nhiệt của lớp keo dính; mức nhiệt trên là của vải silica."
+    ],
+    "updatedAt": "2026-11-26",
+    "images": [
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/high-temperature-material-kiduco-h0204-adhesive-silica-fabric.jpg?v=1589963414310",
+        "pageUrl": "https://www.kiduco.com.vn/bang-keo-vai-mot-mat-chiu-nhiet-kiduco-adhesive-silica-fabric",
+        "title": "Băng keo vải một mặt chịu nhiệt Kiduco Adhesive Silica Fabric",
+        "retrievedAt": "2026-11-26"
+      },
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/high-temperature-material-kiduco-h0204-adhesive-silica-fabric-1.jpg?v=1589963418697",
+        "pageUrl": "https://www.kiduco.com.vn/bang-keo-vai-mot-mat-chiu-nhiet-kiduco-adhesive-silica-fabric",
+        "title": "Băng keo vải một mặt chịu nhiệt Kiduco Adhesive Silica Fabric",
+        "retrievedAt": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "bang-vai-chong-chay-chiu-nhiet",
+    "categoryId": "fiber-tape",
+    "brandId": "kiduco",
+    "name": "Băng vải chống cháy chịu nhiệt (thủy tinh / ceramic / silica)",
+    "model": "Băng Vải Chống Cháy Chịu Nhiệt",
+    "description": "",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "product",
+      "data_authority": "kiduco",
+      "data_authority_note": "Thông số lấy từ trang sản phẩm KIDUCO (hàng nhãn riêng Kiduco, không ghi nhà sản xuất gốc); cần nhà cung cấp xác nhận trước khi cam kết với khách.",
+      "material": "mixed",
+      "coating": null,
+      "temperature_limits": [
+        {
+          "label": "Băng vải thủy tinh",
+          "continuous": null,
+          "peak": null,
+          "rating": {
+            "value": 573,
+            "unit": "°C",
+            "literal": "có khả năng chịu nhiệt lên đến 573°C"
+          }
+        },
+        {
+          "label": "Băng cuộn ceramic",
+          "continuous": {
+            "value": 1260,
+            "unit": "°C",
+            "literal": "khuyến nghị sử dụng liên tục ở 1260°C"
+          },
+          "peak": {
+            "value": 1650,
+            "unit": "°C",
+            "literal": "chịu nhiệt tối đa 1650°C (khuyến nghị sử dụng liên tục ở 1260°C)"
+          },
+          "rating": null
+        },
+        {
+          "label": "Băng vải silica",
+          "continuous": {
+            "value": 1100,
+            "unit": "°C",
+            "literal": "khuyến nghị sử dụng liên tục ở 1100°C"
+          },
+          "peak": {
+            "value": 1650,
+            "unit": "°C",
+            "literal": "chịu nhiệt tối đa lên đến 1650°C (khuyến nghị sử dụng liên tục ở 1100°C)"
+          },
+          "rating": null
+        }
+      ],
+      "temp_continuous_max_c": 1260,
+      "features": [
+        "Băng vải thủy tinh chịu nhiệt: Được làm từ sợi fiberglass, có khả năng chịu nhiệt lên đến 573°C. Quy cách chiều dài 30M, chiều dày từ 0.5 – 5mm. Sản phẩm luôn sẵn hàng các độ dày phổ biến 2mm và 3mm. Xuất xứ Trung Quốc, bảo hành 06 tháng lưu kho.",
+        "Băng cuộn ceramic cách nhiệt: Dệt từ sợi gốm alumina-silicat, chịu nhiệt tối đa 1650°C (khuyến nghị sử dụng liên tục ở 1260°C). Quy cách chiều dày từ 0.5 – 5mm, sẵn hàng các độ dày 2mm và 3mm. Xuất xứ Trung Quốc, bảo hành 06 tháng lưu kho.",
+        "Băng vải silica chịu nhiệt: Kết từ sợi silica cao cấp, chịu nhiệt tối đa lên đến 1650°C (khuyến nghị sử dụng liên tục ở 1100°C). Quy cách chiều dài 30M, chiều dày từ 0.5 – 5mm. Xuất xứ Trung Quốc, bảo hành lưu kho 06 tháng."
+      ],
+      "catalogue_tables": [],
+      "omissions": []
+    },
+    "applications": [
+      "Quấn xung quanh các máy móc và đường ống để làm một lớp cách nhiệt (Insulation Jacket).",
+      "Đóng vai trò như khớp nối kết nối các mặt bích với nhau, tránh chất lỏng, khí trong lòng ống rò rỉ ra ngoài.",
+      "Sử dụng như vật liệu làm kín, tránh lưu chất, kim loại nóng chảy bắn ra ngoài thông qua các khe hở.",
+      "Lưu ý: chỉ có băng (cuộn) làm từ vải sợi thủy tinh (fiberglass) mới có khả năng cách điện, nên dùng để quấn các mấu nối và đường ống có dòng điện chạy qua."
+    ],
+    "sources": [
+      {
+        "title": "Băng Vải Chống Cháy Chịu Nhiệt — KIDUCO",
+        "url": "https://www.kiduco.com.vn/bang-vai-chong-chay-chiu-nhiet",
+        "document": "database/sources/kiduco/heat-insulation/bang-vai-chong-chay-chiu-nhiet.txt",
+        "page": null,
+        "accessedAt": "2026-11-26",
+        "notes": "Trang sản phẩm KIDUCO; thông số cần nhà cung cấp xác nhận"
+      }
+    ],
+    "notes": [
+      "Trang tổng hợp ba loại băng vải; mỗi loại có giới hạn riêng."
+    ],
+    "updatedAt": "2026-11-26",
+    "images": [
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/bang-vai-chiu-nhiet.png?v=1754556314710",
+        "pageUrl": "https://www.kiduco.com.vn/bang-vai-chong-chay-chiu-nhiet",
+        "title": "Băng Vải Chống Cháy Chịu Nhiệt",
+        "retrievedAt": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "bang-vai-thuy-tinh-chong-chay-chiu-nhiet",
+    "categoryId": "fiber-tape",
+    "brandId": "kiduco",
+    "name": "Băng vải thủy tinh chống cháy, chịu nhiệt",
+    "model": "Băng Vải Thủy Tinh Chống Cháy, Chịu Nhiệt",
+    "description": "",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "product",
+      "data_authority": "kiduco",
+      "data_authority_note": "Thông số lấy từ trang sản phẩm KIDUCO (hàng nhãn riêng Kiduco, không ghi nhà sản xuất gốc); cần nhà cung cấp xác nhận trước khi cam kết với khách.",
+      "material": "fiberglass",
+      "coating": null,
+      "temperature_limits": [
+        {
+          "label": "Băng vải thủy tinh",
+          "continuous": {
+            "value": 537,
+            "unit": "°C",
+            "literal": "sử dụng liên tục trong 537°C"
+          },
+          "peak": null,
+          "rating": null
+        }
+      ],
+      "temp_continuous_max_c": 537,
+      "features": [
+        "Băng cuộn có hả năng chịu nhiệt cao, sử dụng liên tục trong 537°C.",
+        "Sản phẩm có màu trắng, sờ vào mịn màng, nhìn kỹ sẽ thấy có những bó vải nổi lên, đan xen với nhau không đứt sợi.",
+        "Băng cuộn vải thủy tinh có khả năng chống nấm mốc, hư hỏng, không thối.",
+        "Băng có độ bền kéo tốt.",
+        "Khác với các loại vật liệu khác, băng vải thủy tinh có khả năng cách điện rất tốt.",
+        "Về nhược điểm: băng vải thủy tinh sẽ bị biến dạng khi ở nhiệt độ cao do có hệ số giãn nở vì nhiệt thấp. Quý khách có thể dùng băng vải ceramic khi nhiệt độ môi trường cao hơn 537°C."
+      ],
+      "catalogue_tables": [
+        {
+          "id": "bang-vai-thuy-tinh-chong-chay-chiu-nhiet-t1",
+          "rows": [
+            [
+              "Nhiệt độ chịu được (°C)",
+              "không lớn hơn 537°C"
+            ],
+            [
+              "Chiều dài (Length)",
+              "30M & 50M"
+            ],
+            [
+              "Chiều rộng (Width)",
+              "13mm, 15mm, 20mm, 25mm, 38mm, 50mm, 75mm, 100mm"
+            ],
+            [
+              "Chiều dày (Thickness)",
+              "1 mm - 3 mm"
+            ],
+            [
+              "Độ bền đứt gãy",
+              ">700 đến >2000 (N/ 20mm)"
+            ],
+            [
+              "Lượng sợi thủy tinh có trong 10mm chiều dài",
+              "7 đến 23 sợi."
+            ]
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    "applications": [
+      "Sản phẩm này được dùng để cách điện, cách nhiệt ở các mối nối trong các máy móc dùng điện (máy biến áp, lò điện cảm ứng,...).",
+      "Băng vải thủy tinh còn quấn dọc đường ống, giúp ngăn nhiệt từ bên trong ống truyền ra ngoài và ngược lại."
+    ],
+    "sources": [
+      {
+        "title": "Băng Vải Thủy Tinh Chống Cháy, Chịu Nhiệt — KIDUCO",
+        "url": "https://www.kiduco.com.vn/bang-vai-thuy-tinh-chong-chay-chiu-nhiet",
+        "document": "database/sources/kiduco/heat-insulation/bang-vai-thuy-tinh-chong-chay-chiu-nhiet.txt",
+        "page": null,
+        "accessedAt": "2026-11-26",
+        "notes": "Trang sản phẩm KIDUCO; thông số cần nhà cung cấp xác nhận"
+      }
+    ],
+    "notes": [],
+    "updatedAt": "2026-11-26",
+    "images": [
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/bang-vai-thuy-tinh-chiu-nhiet.png?v=1702972938887",
+        "pageUrl": "https://www.kiduco.com.vn/bang-vai-thuy-tinh-chong-chay-chiu-nhiet",
+        "title": "Băng Vải Thủy Tinh Chống Cháy, Chịu Nhiệt",
+        "retrievedAt": "2026-11-26"
+      },
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/bang-vai-thuy-chong-chay-chiu-nhiet.png?v=1702972921197",
+        "pageUrl": "https://www.kiduco.com.vn/bang-vai-thuy-tinh-chong-chay-chiu-nhiet",
+        "title": "Băng Vải Thủy Tinh Chống Cháy, Chịu Nhiệt",
+        "retrievedAt": "2026-11-26"
+      }
+    ]
+  }
+]

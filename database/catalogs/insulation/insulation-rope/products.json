@@ -1,2 +1,941 @@
-[]
-
+[
+  {
+    "schemaVersion": 1,
+    "id": "chi-soi-gom-chiu-nhiet-kiduco-ceramic-fiber-yarn",
+    "categoryId": "insulation-rope",
+    "brandId": "kiduco",
+    "name": "Chỉ sợi gốm (Kiduco Ceramic Fiber Yarn)",
+    "model": "Chỉ sợi gốm chịu nhiệt Kiduco Ceramic Fiber Yarn",
+    "description": "",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "product",
+      "data_authority": "kiduco",
+      "data_authority_note": "Thông số lấy từ trang sản phẩm KIDUCO (hàng nhãn riêng Kiduco, không ghi nhà sản xuất gốc); cần nhà cung cấp xác nhận trước khi cam kết với khách.",
+      "material": "ceramic",
+      "coating": null,
+      "form": "yarn",
+      "temperature_limits": [
+        {
+          "label": "Chỉ sợi gốm",
+          "continuous": null,
+          "peak": null,
+          "rating": {
+            "value": 1260,
+            "unit": "°C",
+            "literal": "Chỉ may cho hàng dệt chịu nhiệt độ cao lên đến 1260ºC"
+          }
+        }
+      ],
+      "temp_continuous_max_c": null,
+      "features": [
+        "Chỉ sợi Fiber Yarn được sản xuất từ sợi gốm Ceramic chịu nhiệt cao dựa trên alumino-silicate có độ tinh khiết cao, xoắn cơ học để tạo độ bền kéo, được gia cố bằng sợi thủy tinh hoặc dây thép hợp kim tùy chọn. Chỉ ceramic có thể được dệt tết thành nhiều sản phẩm có độ bền cơ học cao, ổn định hóa học và thể hiện tính vượt trội trong các ứng dụng nhiệt độ cao.",
+        "Sản phẩm được làm từ sợi gốm ceramic fiber yarn chống lại sự tấn công của hầu hết các hóa chất ăn mòn, ngoại trừ hydroflouric, axit photphoric và kiềm nồng độ cao.",
+        "Có 2 loại vật liệu gia cố chính: sợi gốm có chèn sợi thủy tinh (ceramic fiber yarn with fiberglass class E) và sợi gốm có chèn dây thép không rỉ (ceramic fiber yarn reinforced stainless steel wire).",
+        "Chỉ may cho hàng dệt chịu nhiệt độ cao lên đến 1260ºC. Là nguyên liệu để dệt ceramic fiber cloth, ceramic fiber tape, ceramic fiber tape.",
+        "Không độc hại và không gây ô nhiễm, thay thế cho các sản phẩm amiang trong nhiều ứng dụng cách nhiệt và làm kín.",
+        "Được sử dụng trong môi trường khắc nghiệt, độ bền cao và chống mài mòn, cách nhiệt tuyệt vời ở nhiệt độ cao.",
+        "Chống lại các hóa chất ăn mòn: axit, kiềm."
+      ],
+      "catalogue_tables": [],
+      "omissions": [
+        "Trang không ghi rõ nhiệt độ làm việc liên tục; mức nhiệt hiển thị là mức \"chịu được lên đến\" / nhiệt độ phân loại."
+      ]
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Chỉ sợi gốm chịu nhiệt Kiduco Ceramic Fiber Yarn — KIDUCO",
+        "url": "https://www.kiduco.com.vn/chi-soi-gom-chiu-nhiet-kiduco-ceramic-fiber-yarn",
+        "document": "database/sources/kiduco/heat-insulation/chi-soi-gom-chiu-nhiet-kiduco-ceramic-fiber-yarn.txt",
+        "page": null,
+        "accessedAt": "2026-11-26",
+        "notes": "Trang sản phẩm KIDUCO; thông số cần nhà cung cấp xác nhận"
+      }
+    ],
+    "notes": [],
+    "updatedAt": "2026-11-26",
+    "images": [
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/high-temperature-material-kiduco-h0310-ceramic-fiber-yarn.jpg?v=1596726478857",
+        "pageUrl": "https://www.kiduco.com.vn/chi-soi-gom-chiu-nhiet-kiduco-ceramic-fiber-yarn",
+        "title": "Chỉ sợi gốm chịu nhiệt Kiduco Ceramic Fiber Yarn",
+        "retrievedAt": "2026-11-26"
+      },
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/high-temperature-material-kiduco-h0310-ceramic-fiber-yarn-1.jpg?v=1596726482457",
+        "pageUrl": "https://www.kiduco.com.vn/chi-soi-gom-chiu-nhiet-kiduco-ceramic-fiber-yarn",
+        "title": "Chỉ sợi gốm chịu nhiệt Kiduco Ceramic Fiber Yarn",
+        "retrievedAt": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "day-chen-kin-chiu-nhiet-silicone-coated-fiberglass-rope",
+    "categoryId": "insulation-rope",
+    "brandId": "kiduco",
+    "name": "Dây chèn kín sợi thủy tinh phủ silicone (Silicone Coated Fiberglass Rope)",
+    "model": "Dây chèn kín chịu nhiệt Silicone Coated Fiberglass Rope",
+    "description": "",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "product",
+      "data_authority": "kiduco",
+      "data_authority_note": "Thông số lấy từ trang sản phẩm KIDUCO (hàng nhãn riêng Kiduco, không ghi nhà sản xuất gốc); cần nhà cung cấp xác nhận trước khi cam kết với khách.",
+      "material": "fiberglass",
+      "coating": "silicone",
+      "form": "round-square",
+      "temperature_limits": [
+        {
+          "label": "Dây E-Glass phủ silicone",
+          "continuous": {
+            "value": 260,
+            "unit": "°C",
+            "literal": "500°F (260°C)"
+          },
+          "peak": {
+            "value": 1650,
+            "unit": "°C",
+            "literal": "3000°F (1650°C)"
+          },
+          "rating": null
+        }
+      ],
+      "temp_continuous_max_c": 260,
+      "features": [
+        "Dây tết chèn Fiberglass bọc silicone chịu nhiệt cao \"Kiduco Silicone Coated Fiberglass Rope\" được dệt từ sợi thủy tinh E-glass chất lượng cao, phủ toàn bộ 100% bề mặt ngoài bằng silicone màu đỏ. Dây được sử dụng làm kín nơi cần có độ kín khí hoặc chất lỏng cao.",
+        "Kiduco Silicone Coated Fiberglass Rope có thể chịu được nhiệt độ môi trường xung quanh lên đến 1650ºC và nhiệt độ liên tục trực tiếp 260ºC.",
+        "Dây tết chèn Fiberglass là một miếng đệm lý tưởng, phù hợp với nơi yêu cầu hiệu suất nhiệt cộng với khả năng chống mài mòn và phơi sáng cao.",
+        "Cách điện tuyệt vời, bảo vệ thiết bị trong ứng dụng hàn, chịu được nhiệt độ cao trong môi trường lò nung, nồi hơi.",
+        "Cách nhiệt, chống cháy, tia lửa hàn, tia lửa điện.",
+        "Vật liệu: vải sợi thủy tinh phủ lớp silicone chịu nhiệt"
+      ],
+      "catalogue_tables": [
+        {
+          "id": "day-chen-kin-chiu-nhiet-silicone-coated-fiberglass-rope-t1",
+          "rows": [
+            [
+              "Mô tả",
+              {
+                "text": "E-GLASS là dòng thủy tinh có hàm lượng kiềm thấp",
+                "colspan": 2
+              }
+            ],
+            [
+              "Thành phần",
+              "SiO2",
+              "52-62%"
+            ],
+            [
+              "Alkaline Oxides (Na2O, K2O)",
+              "<2%"
+            ],
+            [
+              "Alkaline earth oxides (CaO, MgO)",
+              "16-30%"
+            ],
+            [
+              "B2O3",
+              "0-10%"
+            ],
+            [
+              "Al2O3",
+              "11-16%"
+            ],
+            [
+              "TiO2",
+              "0-3%"
+            ],
+            [
+              "Fe2O3",
+              "0-1%"
+            ],
+            [
+              "HF",
+              "0-2%"
+            ]
+          ]
+        },
+        {
+          "id": "day-chen-kin-chiu-nhiet-silicone-coated-fiberglass-rope-t2",
+          "rows": [
+            [
+              "Tiêu chí kỹ thuật",
+              "Mô tả"
+            ],
+            [
+              "Chất liệu",
+              "sợi thủy tinh E-Glass"
+            ],
+            [
+              "Mặt cắt (thiết diện)",
+              "Tròn hoặc vuông"
+            ],
+            [
+              "Lớp phủ",
+              "Silicone"
+            ],
+            [
+              "Nhiệt độ hoạt động liên tục",
+              "500°F (260°C)"
+            ],
+            [
+              "Nhiệt độ tối đa (tiếp xúc thời gian ngắn)",
+              "3000°F (1650°C)"
+            ],
+            [
+              "Tính chống cháy",
+              "Xuất sắc"
+            ],
+            [
+              "Khả năng chịu mài mòn",
+              "Xuất sắc"
+            ],
+            [
+              "Độ bền",
+              "Tốt"
+            ],
+            [
+              "Tính đàn hồi",
+              "Xuất sắc"
+            ],
+            [
+              "Kháng dầu và nước",
+              "Xuất sắc"
+            ],
+            [
+              "Đường kính",
+              "0.2×0.2in - 2×2in"
+            ],
+            [
+              "4×4mm - 50×50mm"
+            ]
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    "applications": [
+      "Thường được sử dụng như một miếng đệm nhiệt độ cao trong các ứng dụng nồi hơi, lò nung,… vì dây cung cấp việc làm kín hơi và chịu khí. Thích hợp cho niêm phong chất lỏng, hơi nước và khí.",
+      "Nó được thiết kế để được sử dụng như một sản phẩm dùng làm kín trong môi trường tiếp xúc với các mối nguy hiểm của nhiệt độ cao và ngọn lửa thường xuyên hoặc văng kim loại nóng chảy, xỉ, tia lửa và ô nhiễm."
+    ],
+    "sources": [
+      {
+        "title": "Dây chèn kín chịu nhiệt Silicone Coated Fiberglass Rope — KIDUCO",
+        "url": "https://www.kiduco.com.vn/day-chen-kin-chiu-nhiet-silicone-coated-fiberglass-rope",
+        "document": "database/sources/kiduco/heat-insulation/day-chen-kin-chiu-nhiet-silicone-coated-fiberglass-rope.txt",
+        "page": null,
+        "accessedAt": "2026-11-26",
+        "notes": "Trang sản phẩm KIDUCO; thông số cần nhà cung cấp xác nhận"
+      }
+    ],
+    "notes": [],
+    "updatedAt": "2026-11-26",
+    "images": [
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/high-temperature-material-kiduco-h0108-silicone-coated-fiberglass-rope.jpg?v=1719567597053",
+        "pageUrl": "https://www.kiduco.com.vn/day-chen-kin-chiu-nhiet-silicone-coated-fiberglass-rope",
+        "title": "Dây chèn kín chịu nhiệt Silicone Coated Fiberglass Rope",
+        "retrievedAt": "2026-11-26"
+      },
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/kiduco-silicone-coated-fiberglass-rope-min.jpg?v=1719567599927",
+        "pageUrl": "https://www.kiduco.com.vn/day-chen-kin-chiu-nhiet-silicone-coated-fiberglass-rope",
+        "title": "Dây chèn kín chịu nhiệt Silicone Coated Fiberglass Rope",
+        "retrievedAt": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "day-soi-gom-chiu-nhiet-cao-kiduco-ceramic-fiber-rope",
+    "categoryId": "insulation-rope",
+    "brandId": "kiduco",
+    "name": "Dây sợi gốm (Kiduco Ceramic Fiber Rope)",
+    "model": "Dây sợi gốm chịu nhiệt cao Kiduco Ceramic Fiber Rope",
+    "description": "",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "product",
+      "data_authority": "kiduco",
+      "data_authority_note": "Thông số lấy từ trang sản phẩm KIDUCO (hàng nhãn riêng Kiduco, không ghi nhà sản xuất gốc); cần nhà cung cấp xác nhận trước khi cam kết với khách.",
+      "material": "ceramic",
+      "coating": null,
+      "form": "round-square-twisted",
+      "temperature_limits": [
+        {
+          "label": "Gia cố sợi thủy tinh (4100R-FG, 4100S-FG, 4000T)",
+          "continuous": {
+            "value": 850,
+            "unit": "°C",
+            "literal": "1562ºF (850ºC)"
+          },
+          "peak": null,
+          "rating": {
+            "value": 1260,
+            "unit": "°C",
+            "literal": "2300ºF (1260ºC)"
+          }
+        },
+        {
+          "label": "Gia cố thép không gỉ (4100R-INC, 4100S-INC, 4000T-INC)",
+          "continuous": {
+            "value": 1050,
+            "unit": "°C",
+            "literal": "1922ºF (1050ºC)"
+          },
+          "peak": null,
+          "rating": {
+            "value": 1260,
+            "unit": "°C",
+            "literal": "2300ºF (1260ºC)"
+          }
+        }
+      ],
+      "temp_continuous_max_c": 1050,
+      "features": [
+        "Dây vải sợi gốm chịu nhiệt cao Kiduco Ceramic Fiber Rope có kết cấu xoắn, được làm từ sợi gốm chịu nhiệt cao ceramic gia cố thêm sợi dây thép không gỉ hoặc sợi thủy tinh tạo nên một vật liệu siêu bền với môi trường nhiệt độ cao.",
+        "Sợi gốm ceramic dạng tròn, có màu trắng đục và không mùi, có độ bền cơ học cao, dẫn nhiệt thấp.",
+        "Dây ceramic chịu nhiệt, độ ổn định nhiệt cao, dẫn nhiệt thấp, chống sốc nhiệt, chống cháy.",
+        "Tương thích với hầu hết các loại hóa chất ăn mòn, thường được sử dụng trong môi trường axit hoặc kiềm."
+      ],
+      "catalogue_tables": [
+        {
+          "id": "day-soi-gom-chiu-nhiet-cao-kiduco-ceramic-fiber-rope-t1",
+          "rows": [
+            [
+              "Description/Item",
+              "Ceramic Fiber Rope With Fiber Glass Reinforced",
+              "Ceramic Fiber Rope With Metal Reinforced"
+            ],
+            [
+              "KIDUCO Style",
+              "4100R-FG, 4100S-FG, 4000T",
+              "4100R-INC, 4100S-INC, 4000T-INC"
+            ],
+            [
+              "Reinforced Material",
+              "Glass Filament",
+              "Stainless Steel"
+            ],
+            [
+              "Classification Temperature",
+              "2300ºF (1260ºC)",
+              "2300ºF (1260ºC)"
+            ],
+            [
+              "Maximum Operating Temperature",
+              "1562ºF (850ºC)",
+              "1922ºF (1050ºC)"
+            ],
+            [
+              "Alkali Content",
+              "Good",
+              "Good"
+            ],
+            [
+              "Electrical Insualtion Property",
+              "Better",
+              "Good"
+            ],
+            [
+              "Strength",
+              "Good",
+              "Better"
+            ]
+          ]
+        },
+        {
+          "id": "day-soi-gom-chiu-nhiet-cao-kiduco-ceramic-fiber-rope-t2",
+          "rows": [
+            [
+              "Description/Item",
+              "Ceramic Fiber Round Rope",
+              "Ceramic Fiber Square Rope",
+              "Ceramic Fiber Twisted Rope"
+            ],
+            [
+              "KIDUCO Style",
+              "4100R-FG, 4100R-INC",
+              "4100S-FG, 4100S-INC",
+              "4000T, 4000T-INC"
+            ],
+            [
+              "Construction",
+              "Round Braid",
+              "Square Braid",
+              "Twisted 3-ply"
+            ],
+            [
+              "Density",
+              "50lb/ft3 (800 kg/m3)",
+              "75lb/ft3 (1200 kg/m3)",
+              "25lb/ft3 (400 kg/m3)"
+            ],
+            [
+              "Dimensions",
+              "Ø 1/4” - 4” (6mm-100mm)",
+              "Ø1/4” - 2” (6mm-60mm)",
+              "Ø 1/4” - 2” (6mm-60mm)"
+            ],
+            [
+              "Colour",
+              {
+                "text": "White",
+                "colspan": 3
+              }
+            ],
+            [
+              "Chemical Composition",
+              {
+                "text": "Al2O3 + SiO2: 97%",
+                "colspan": 3
+              }
+            ],
+            [
+              {
+                "text": "Al2O3: 47%",
+                "colspan": 3
+              }
+            ],
+            [
+              {
+                "text": "Fe2O3: 1%",
+                "colspan": 3
+              }
+            ],
+            [
+              "Fiber Diameter",
+              {
+                "text": "2-4 microns",
+                "colspan": 3
+              }
+            ],
+            [
+              "Fiber Length",
+              {
+                "text": "100-250 mm",
+                "colspan": 3
+              }
+            ],
+            [
+              "Shrinkage",
+              {
+                "text": "< 3.5% 982℃ (1800ºF )",
+                "colspan": 3
+              }
+            ],
+            [
+              "pH Range",
+              {
+                "text": "2-12",
+                "colspan": 3
+              }
+            ],
+            [
+              "Package",
+              {
+                "text": "25M, 30M, 5KG per roll or as customers requested, 20kg/CTN or 50kgs/plastic woven bag",
+                "colspan": 3
+              }
+            ]
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    "applications": [
+      "Sản phầm từ vật liệu dây làm kín ceramic chịu nhiệt được sử dụng rộng rãi trong các nhu cầu cách nhiệt ở nhiệt độ cao trong khâu xây dựng, công trình hàn, công trình đúc kim loại cơ bản, nhôm và các nhà máy thép, vật liệu cách nhiệt nồi hơi, nhà máy đóng tàu, nhà máy lọc dầu, nhà máy điện và nhà máy hóa chất và nhiều ngành công nghiệp khác",
+      "Ngoài ra dây ceramic còn dùng trong các lĩnh vực khác như các loại lò nung, nướng, ống nhiệt độ cao và cách nhiệt tàu, lò cửa, van, làm kín mặt bích, cửa ngăn cháy và vật liệu màn trập lửa. Vải chống tia lửa hàn xì, tia lửa trực tiếp dùng trong phòng cháy chữa cháy"
+    ],
+    "sources": [
+      {
+        "title": "Dây sợi gốm chịu nhiệt cao Kiduco Ceramic Fiber Rope — KIDUCO",
+        "url": "https://www.kiduco.com.vn/day-soi-gom-chiu-nhiet-cao-kiduco-ceramic-fiber-rope",
+        "document": "database/sources/kiduco/heat-insulation/day-soi-gom-chiu-nhiet-cao-kiduco-ceramic-fiber-rope.txt",
+        "page": null,
+        "accessedAt": "2026-11-26",
+        "notes": "Trang sản phẩm KIDUCO; thông số cần nhà cung cấp xác nhận"
+      }
+    ],
+    "notes": [],
+    "updatedAt": "2026-11-26",
+    "images": [
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/high-temperature-material-kiduco-h0302-ceramic-fiber-round-rope-1.jpg?v=1595326676400",
+        "pageUrl": "https://www.kiduco.com.vn/day-soi-gom-chiu-nhiet-cao-kiduco-ceramic-fiber-rope",
+        "title": "Dây sợi gốm chịu nhiệt cao Kiduco Ceramic Fiber Rope",
+        "retrievedAt": "2026-11-26"
+      },
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/high-temperature-material-kiduco-h0302-ceramic-fiber-round-rope-3.jpg?v=1595326676400",
+        "pageUrl": "https://www.kiduco.com.vn/day-soi-gom-chiu-nhiet-cao-kiduco-ceramic-fiber-rope",
+        "title": "Dây sợi gốm chịu nhiệt cao Kiduco Ceramic Fiber Rope",
+        "retrievedAt": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "day-soi-thuy-tinh-chiu-nhiet-cao-kiduco-fiberglass-rope",
+    "categoryId": "insulation-rope",
+    "brandId": "kiduco",
+    "name": "Dây sợi thủy tinh (Kiduco Fiberglass Rope)",
+    "model": "Dây chịu nhiệt sợi thủy tinh Fiberglass rope",
+    "description": "Fiberglass (sợi thủy tinh) là vật liệu tổng hợp từ các sợi mảnh thủy tinh nung chảy, có đặc điểm nhẹ, bền và chịu nhiệt cao. Dây chịu nhiệt Fiberglass đôi khi còn được phủ thêm các lớp chống cháy đặc biệt, nhằm phù hợp cho nhiều ứng dụng công nghiệp khác nhau. Dây chịu nhiệt cao \"Kiduco Fiberglass Rope\" được dệt từ sợi thủy tinh cách nhiệt loại C hoặc loại E chất lượng cao, có kết cấu sợi liên tục, chắc chắn, vô cùng đàn hồi và linh hoạt. Dây sợi thủy tinh này là một giải pháp an toàn sức khỏe người sử dụng, được ứng dụng trong môi trường nhiệt độ lên đến 1100ºF.",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "product",
+      "data_authority": "kiduco",
+      "data_authority_note": "Thông số lấy từ trang sản phẩm KIDUCO (hàng nhãn riêng Kiduco, không ghi nhà sản xuất gốc); cần nhà cung cấp xác nhận trước khi cam kết với khách.",
+      "material": "fiberglass",
+      "coating": null,
+      "form": "round-square",
+      "temperature_limits": [
+        {
+          "label": "Style 3100S / 3400S / 3200R / 3500R",
+          "continuous": {
+            "value": 593,
+            "unit": "°C",
+            "literal": "có thể chịu được nhiệt độ tiếp xúc liên tục trực tiếp đến 1100ºF (593ºC)"
+          },
+          "peak": null,
+          "rating": null
+        }
+      ],
+      "temp_continuous_max_c": 593,
+      "features": [
+        "Sợi thủy tinh: Tạo độ bền cơ học và chịu lực cho sản phẩm.",
+        "Lớp phủ bề mặt: Được bổ sung các vật liệu như silicone, PTFE (Teflon) hoặc các chất chống cháy để nâng cao khả năng chịu nhiệt, chống ăn mòn và tăng độ bền.",
+        "Sự kết hợp giữa sợi thủy tinh và lớp phủ giúp sản phẩm hoạt động hiệu quả trong môi trường có nhiệt độ từ -70°C đến 550°C, thậm chí cao hơn tùy thuộc vào từng loại."
+      ],
+      "catalogue_tables": [
+        {
+          "id": "day-soi-thuy-tinh-chiu-nhiet-cao-kiduco-fiberglass-rope-t1",
+          "rows": [
+            [
+              "Mô tả",
+              "E-Glass",
+              "C-Glass"
+            ],
+            [
+              {
+                "text": "Thành phần hóa học",
+                "colspan": 3
+              }
+            ],
+            [
+              "SiO2",
+              "52-56%",
+              "64-68%"
+            ],
+            [
+              "CaO",
+              "16-25%",
+              "11-15%"
+            ],
+            [
+              "Al2O3",
+              "12-16%",
+              "3-5%"
+            ],
+            [
+              "MgO",
+              "0-5%",
+              "4-6%"
+            ],
+            [
+              "B2O3",
+              "5-10%",
+              "0-6%"
+            ],
+            [
+              {
+                "text": "Khả năng kháng hóa chất của sợi 14mm;\nTỷ trọng (%) giảm khối lượng sau 1 giờ đun sôi",
+                "colspan": 3
+              }
+            ],
+            [
+              "H2O",
+              "1.7",
+              "0.13"
+            ],
+            [
+              "1.04 NH2SO4",
+              "48.2",
+              "0.1"
+            ],
+            [
+              "0.1 NaOH",
+              "9.7",
+              "2.28"
+            ],
+            [
+              {
+                "text": "Thang đo nhiệt độ",
+                "colspan": 3
+              }
+            ],
+            [
+              "Softening Point",
+              "840ºC/1545ºF",
+              "748ºC/1380ºF"
+            ],
+            [
+              "Hệ số giãn nở nhiệt/in/ °F x 10-7",
+              "2ºC/29ºF",
+              "5ºC/40ºF"
+            ],
+            [
+              "Trọng lượng riêng (sợi trần)",
+              "2.52-2.61",
+              "2.49"
+            ],
+            [
+              "Độ bền kéo ban đầu, psi",
+              "500,000",
+              "400,000"
+            ],
+            [
+              "Hằng số điện môi, 72°F, 106 Hz",
+              "6.1-6.7",
+              "6.24"
+            ]
+          ]
+        },
+        {
+          "id": "day-soi-thuy-tinh-chiu-nhiet-cao-kiduco-fiberglass-rope-t2",
+          "rows": [
+            [
+              "Mô tả / Style NO.",
+              {
+                "text": "Dây chịu nhiệt thủy tinh dạng vuông",
+                "colspan": 2
+              },
+              {
+                "text": "Dây chịu nhiệt thủy tinh dạng tròn",
+                "colspan": 2
+              }
+            ],
+            [
+              "Kiduco Style",
+              "3100S",
+              "3400S",
+              "3200R",
+              "3500R"
+            ],
+            [
+              "Glass Type",
+              "C-Glass",
+              "E-Glass",
+              "C-Glass",
+              "E-Glass"
+            ],
+            [
+              "Mặt cắt (thiết diện)",
+              "Vuông",
+              "Vuông",
+              "Tròn",
+              "Tròn"
+            ],
+            [
+              "Tính chất vật lý",
+              {
+                "text": "Đường kính sợi: 6-9 micron, Chiều dài sợi: bện liên tục",
+                "colspan": 4
+              }
+            ],
+            [
+              "Độ giãn dài đứt gãy",
+              {
+                "text": "4.81% Std.; 4.81% Wet",
+                "colspan": 4
+              }
+            ],
+            [
+              "Lực căng",
+              {
+                "text": "3093 - 3438 N/mm2",
+                "colspan": 4
+              }
+            ],
+            [
+              "Đàn hồi",
+              {
+                "text": "100%",
+                "colspan": 4
+              }
+            ],
+            [
+              "Độ dày",
+              {
+                "text": "0.1181inch to 3.9370inch (3mm to 100mm)",
+                "colspan": 4
+              }
+            ],
+            [
+              "Khối lượng riêng",
+              {
+                "text": "74.88lb/ft3 (1.2g/cm3)",
+                "colspan": 4
+              }
+            ]
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Dây chịu nhiệt sợi thủy tinh Fiberglass rope — KIDUCO",
+        "url": "https://www.kiduco.com.vn/day-soi-thuy-tinh-chiu-nhiet-cao-kiduco-fiberglass-rope",
+        "document": "database/sources/kiduco/heat-insulation/day-soi-thuy-tinh-chiu-nhiet-cao-kiduco-fiberglass-rope.txt",
+        "page": null,
+        "accessedAt": "2026-11-26",
+        "notes": "Trang sản phẩm KIDUCO; thông số cần nhà cung cấp xác nhận"
+      }
+    ],
+    "notes": [
+      "Một đoạn khác trên trang ghi dải -70 °C đến 550 °C cho sản phẩm có lớp phủ, cao hơn tùy loại."
+    ],
+    "updatedAt": "2026-11-26",
+    "images": [
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/kiduco-fiberglass-rope-min.jpg?v=1719567704323",
+        "pageUrl": "https://www.kiduco.com.vn/day-soi-thuy-tinh-chiu-nhiet-cao-kiduco-fiberglass-rope",
+        "title": "Dây chịu nhiệt sợi thủy tinh Fiberglass rope",
+        "retrievedAt": "2026-11-26"
+      },
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/high-temperature-material-kiduco-h0109-fiberglass-rope.jpg?v=1719567701753",
+        "pageUrl": "https://www.kiduco.com.vn/day-soi-thuy-tinh-chiu-nhiet-cao-kiduco-fiberglass-rope",
+        "title": "Dây chịu nhiệt sợi thủy tinh Fiberglass rope",
+        "retrievedAt": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "vong-ben-soi-gom-chiu-nhiet-kiduco-ceramic-fiber-braided-ring",
+    "categoryId": "insulation-rope",
+    "brandId": "kiduco",
+    "name": "Vòng bện sợi gốm (Kiduco Ceramic Fiber Braided Ring)",
+    "model": "Vòng bện sợi gốm chịu nhiệt Kiduco Ceramic Fiber Braided Ring",
+    "description": "",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "product",
+      "data_authority": "kiduco",
+      "data_authority_note": "Thông số lấy từ trang sản phẩm KIDUCO (hàng nhãn riêng Kiduco, không ghi nhà sản xuất gốc); cần nhà cung cấp xác nhận trước khi cam kết với khách.",
+      "material": "ceramic",
+      "coating": null,
+      "form": "ring",
+      "temperature_limits": [
+        {
+          "label": "Gia cố sợi thủy tinh",
+          "continuous": {
+            "value": 850,
+            "unit": "°C",
+            "literal": "1562ºF (850ºC)"
+          },
+          "peak": null,
+          "rating": {
+            "value": 1260,
+            "unit": "°C",
+            "literal": "2300ºF (1260ºC)"
+          }
+        },
+        {
+          "label": "Gia cố thép không gỉ",
+          "continuous": {
+            "value": 1050,
+            "unit": "°C",
+            "literal": "1922ºF (1050ºC)"
+          },
+          "peak": null,
+          "rating": {
+            "value": 1260,
+            "unit": "°C",
+            "literal": "2300ºF (1260ºC)"
+          }
+        }
+      ],
+      "temp_continuous_max_c": 1050,
+      "features": [
+        "Vòng bện vải sợi gốm chịu nhiệt cao Kiduco có kết cấu xoắn, nối hai đầu lại với nhau tạo thành vòng kín, được làm từ sợi gốm chịu nhiệt cao ceramic gia cố thêm sợi dây thép không gỉ hoặc sợi thủy tinh tạo nên một vật liệu siêu bền với môi trường nhiệt độ cao.",
+        "Vòng bện sợi gốm ceramic dạng tròn kín, có màu trắng đục và không mùi, có độ bền cơ học cao, dẫn nhiệt thấp.",
+        "Vòng bện ceramic chịu nhiệt, độ ổn định nhiệt cao, dẫn nhiệt thấp, chống sốc nhiệt, chống cháy.",
+        "Tương thích với hầu hết các loại hóa chất ăn mòn, thường được sử dụng trong môi trường axit hoặc kiềm."
+      ],
+      "catalogue_tables": [
+        {
+          "id": "vong-ben-soi-gom-chiu-nhiet-kiduco-ceramic-fiber-braided-ring-t1",
+          "rows": [
+            [
+              "Description/Item",
+              "Ceramic Fiber Braided Ring with Fiber Glass Reinforced",
+              "Ceramic Fiber Braided Ring with Metal Reinforced"
+            ],
+            [
+              "KIDUCO Style",
+              "4100R-FG, 4100S-FG, 4000T",
+              "4100R-INC, 4100S-INC, 4000T-INC"
+            ],
+            [
+              "Reinforced Material",
+              "Glass Filament",
+              "Stainless Steel"
+            ],
+            [
+              "Classification Temperature",
+              "2300ºF (1260ºC)",
+              "2300ºF (1260ºC)"
+            ],
+            [
+              "Maximum Operating Temperature",
+              "1562ºF (850ºC)",
+              "1922ºF (1050ºC)"
+            ],
+            [
+              "Alkali Content",
+              "Good",
+              "Good"
+            ],
+            [
+              "Electrical Insualtion Property",
+              "Better",
+              "Good"
+            ],
+            [
+              "Strength",
+              "Good",
+              "Better"
+            ]
+          ]
+        },
+        {
+          "id": "vong-ben-soi-gom-chiu-nhiet-kiduco-ceramic-fiber-braided-ring-t2",
+          "rows": [
+            [
+              "Description/Item",
+              "Ceramic Fiber Round Ring",
+              "Ceramic Fiber Square Ring",
+              "Ceramic Fiber Twisted Ring"
+            ],
+            [
+              "KIDUCO Style",
+              "4100R-FG, 4100R-INC",
+              "4100S-FG, 4100S-INC",
+              "4000T, 4000T-INC"
+            ],
+            [
+              "Construction",
+              "Round Braid",
+              "Square Braid",
+              "Twisted 3-ply"
+            ],
+            [
+              "Density",
+              "50lb/ft3 (800 kg/m3)",
+              "75lb/ft3 (1200 kg/m3)",
+              "25lb/ft3 (400 kg/m3)"
+            ],
+            [
+              "Dimensions",
+              "Ø 1/4” - 4” (6mm-100mm)",
+              "Ø1/4” - 2” (6mm-60mm)",
+              "Ø 1/4” - 2” (6mm-60mm)"
+            ],
+            [
+              "Colour",
+              {
+                "text": "White",
+                "colspan": 3
+              }
+            ],
+            [
+              "Chemical Composition",
+              {
+                "text": "Al2O3 + SiO2: 97%",
+                "colspan": 3
+              }
+            ],
+            [
+              {
+                "text": "Al2O3: 47%",
+                "colspan": 3
+              }
+            ],
+            [
+              {
+                "text": "Fe2O3: 1%",
+                "colspan": 3
+              }
+            ],
+            [
+              "Fiber Diameter",
+              {
+                "text": "2-4 microns",
+                "colspan": 3
+              }
+            ],
+            [
+              "Fiber Length",
+              {
+                "text": "100-250 mm",
+                "colspan": 3
+              }
+            ],
+            [
+              "Shrinkage",
+              {
+                "text": "< 3.5% 982ºC (1800ºF )",
+                "colspan": 3
+              }
+            ],
+            [
+              "pH Range",
+              {
+                "text": "2-12",
+                "colspan": 3
+              }
+            ]
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    "applications": [
+      "Sản phầm từ vật liệu làm kín ceramic chịu nhiệt được sử dụng rộng rãi trong các nhu cầu cách nhiệt ở nhiệt độ cao trong khâu xây dựng, công trình hàn, công trình đúc kim loại cơ bản, nhôm và các nhà máy thép, vật liệu cách nhiệt nồi hơi, nhà máy đóng tàu, nhà máy lọc dầu, nhà máy điện và nhà máy hóa chất và nhiều ngành công nghiệp khác",
+      "Ngoài ra vòng bện ceramic còn dùng trong các lĩnh vực khác như các loại lò nung, nướng, ống nhiệt độ cao và cách nhiệt tàu, lò cửa, van, làm kín mặt bích, cửa ngăn cháy và vật liệu màn trập lửa. Vải chống tia lửa hàn xì, tia lửa trực tiếp dùng trong phòng cháy chữa cháy"
+    ],
+    "sources": [
+      {
+        "title": "Vòng bện sợi gốm chịu nhiệt Kiduco Ceramic Fiber Braided Ring — KIDUCO",
+        "url": "https://www.kiduco.com.vn/vong-ben-soi-gom-chiu-nhiet-kiduco-ceramic-fiber-braided-ring",
+        "document": "database/sources/kiduco/heat-insulation/vong-ben-soi-gom-chiu-nhiet-kiduco-ceramic-fiber-braided-ring.txt",
+        "page": null,
+        "accessedAt": "2026-11-26",
+        "notes": "Trang sản phẩm KIDUCO; thông số cần nhà cung cấp xác nhận"
+      }
+    ],
+    "notes": [],
+    "updatedAt": "2026-11-26",
+    "images": [
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/high-temperature-material-kiduco-h0306-ceramic-fiber-braided-ring.jpg?v=1595327322637",
+        "pageUrl": "https://www.kiduco.com.vn/vong-ben-soi-gom-chiu-nhiet-kiduco-ceramic-fiber-braided-ring",
+        "title": "Vòng bện sợi gốm chịu nhiệt Kiduco Ceramic Fiber Braided Ring",
+        "retrievedAt": "2026-11-26"
+      },
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/high-temperature-material-kiduco-h0306-ceramic-fiber-braided-ring-1.jpg?v=1595327326827",
+        "pageUrl": "https://www.kiduco.com.vn/vong-ben-soi-gom-chiu-nhiet-kiduco-ceramic-fiber-braided-ring",
+        "title": "Vòng bện sợi gốm chịu nhiệt Kiduco Ceramic Fiber Braided Ring",
+        "retrievedAt": "2026-11-26"
+      }
+    ]
+  }
+]

@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Phân loại và rà soát tay 27 trang vật liệu chịu nhiệt KIDUCO (kiduco-pages.json). Mỗi mức nhiệt độ kèm câu trích nguyên văn (quote) — tools/build-heat-insulation-catalog.js kiểm tra quote có thật trong trang trước khi ghi. Không suy diễn.",
+  "reviewedBy": "Claude, 2026-11-26",
+  "temperatureKinds": {
+    "continuous": "Nhiệt độ làm việc / tiếp xúc liên tục do trang ghi — dùng để lọc",
+    "peak": "Nhiệt độ môi trường xung quanh, tiếp xúc ngắn hạn, nóng chảy / thăng hoa — chỉ hiển thị",
+    "rating": "Nhiệt độ phân loại / 'chịu nhiệt lên đến' không nói rõ liên tục hay ngắn hạn — chỉ hiển thị"
+  },
+  "products": {
+    "aluminized-silica-fabric": { "category": "heat-resistant-fabric", "name": "Vải silica phủ nhôm (Aluminized Silica Fabric)", "material": "silica", "coating": "aluminum",
+      "variants": [
+        { "label": "Vải nền silica", "continuous": { "c": 1260, "quote": "Vải nền silica chịu được nhiệt độ hoạt động liên tục lên đến 2300°F (1260°C)" }, "peak": { "c": 1650, "quote": "nhiệt độ đỉnh tới 3000°F (1650°C)" } },
+        { "label": "Lớp phủ nhôm", "continuous": { "c": 315, "quote": "vẫn chịu được nhiệt độ hoạt động liên tục khoảng 315°C" } }
+      ],
+      "notes": ["Lớp nhôm là lớp hy sinh ở trên 600 °C; tiếp xúc lâu ở trên 315 °C làm suy thoái lớp keo dán nhôm.", "Loại có keo tự dính: keo acrylic cháy hoặc bay hơi ở trên 148 °C."] },
+    "preshrunk-high-silica-cloth": { "category": "heat-resistant-fabric", "name": "Vải silica co rút sẵn (Preshrunk High Silica Cloth)", "material": "silica", "coating": null, "variants": [] },
+    "silicone-coated-silica-fabric": { "category": "heat-resistant-fabric", "name": "Vải silica phủ silicone (Silicone Coated Silica Fabric)", "material": "silica", "coating": "silicone",
+      "variants": [
+        { "label": "Vải nền silica", "continuous": { "c": 1100, "quote": "Vải silica cơ bản có thể hoạt động liên tục ở môi trường 2000°F / 1100°C" } },
+        { "label": "Lớp phủ silicone", "rating": { "c": 260, "quote": "phù hợp với nhiệt độ lên đến 500°F / 260°C" } }
+      ] },
+    "vai-chiu-nhiet-khang-hoa-chat-kiduco-high-silica-blanket": { "category": "heat-resistant-fabric", "name": "Chăn / vải silica kháng hóa chất (Kiduco High Silica Blanket)", "material": "silica", "coating": null,
+      "variants": [ { "label": "High Silica Blanket", "continuous": { "c": 982, "quote": "Chịu nhiệt độ liên tục trực tiếp 1800ºF (982ºC)" } } ] },
+    "vai-chiu-nhiet-vai-chong-chay-kiduco-silicone-coated-fiberglass": { "category": "heat-resistant-fabric", "name": "Vải sợi thủy tinh phủ silicone (Kiduco Silicone Coated Fiberglass)", "material": "fiberglass", "coating": "silicone",
+      "variants": [ { "label": "Style 3800", "continuous": { "c": 560, "quote": "Chịu nhiệt độ liên tục trực tiếp 560ºC" }, "peak": { "c": 1650, "quote": "Chịu nhiệt độ môi trường xung quanh lên đến 1650ºC" } } ] },
+    "vai-silica-chong-chay-chiu-nhiet": { "category": "heat-resistant-fabric", "name": "Vải silica chống cháy chịu nhiệt", "material": "silica", "coating": null,
+      "variants": [ { "label": "Vải silica", "continuous": { "c": 1100, "quote": "Dùng liên tục khi nhiệt độ dưới 1100°C" }, "peak": { "c": 1450, "quote": "Dùng đối đa 10 phút khi nhiệt độ cao hơn 1100°C và thấp hơn 1450°C" } } ],
+      "notes": ["Ngưỡng thăng hoa 1650 °C (bảng thông số); đoạn mô tả nêu không bốc cháy khi vượt ngưỡng chịu đựng 1760 °C."] },
+    "vai-silicone-chiu-nhiet-chong-chay-chong-tham-nuoc": { "category": "heat-resistant-fabric", "name": "Vải silicone chịu nhiệt, chống cháy, chống thấm nước", "material": "fiberglass", "coating": "silicone",
+      "variants": [ { "label": "Vải sợi thủy tinh phủ silicone", "continuous": { "c": 220, "quote": "Nhiệt độ làm việc liên tục 220 độ C" }, "peak": { "c": 260, "quote": "nhiệt độ chịu tối đa 260 độ C" } } ] },
+    "vai-soi-gom-chiu-nhiet-cao-kiduco-ceramic-fiber-cloth": { "category": "heat-resistant-fabric", "name": "Vải sợi gốm (Kiduco Ceramic Fiber Cloth)", "material": "ceramic", "coating": null,
+      "variants": [
+        { "label": "Style 4400 — gia cố sợi thủy tinh", "continuous": { "c": 850, "quote": "1562ºF (850ºC)" }, "rating": { "c": 1260, "quote": "2300ºF (1260ºC)" } },
+        { "label": "Style 4400S — gia cố thép không gỉ", "continuous": { "c": 1050, "quote": "1922ºF (1050ºC)" }, "rating": { "c": 1260, "quote": "2300ºF (1260ºC)" } }
+      ] },
+    "vermiculite-coated-silica-fabric": { "category": "heat-resistant-fabric", "name": "Vải silica phủ vermiculite (Vermiculite Coated Silica Fabric)", "material": "silica", "coating": "vermiculite",
+      "variants": [ { "label": "Vải silica phủ vermiculite", "continuous": { "c": 1100, "quote": "Có thể sử dụng liên tục ở môi trường 2000°F / 1100°C" }, "peak": { "c": 1650, "quote": "Nhiệt độ nóng chảy: 3000°F / 1650°C" } } ] },
+
+    "bang-cuon-chiu-nhiet-kiduco-silicone-coated-fiberglass-sleeve-tape": { "category": "fiber-tape", "name": "Băng cuộn sợi thủy tinh phủ silicone (Kiduco Silicone Coated Fiberglass Sleeve Tape)", "material": "fiberglass", "coating": "silicone",
+      "variants": [ { "label": "Băng phủ silicone đỏ", "continuous": { "c": 560, "quote": "Chịu nhiệt độ liên tục trực tiếp 560ºC" }, "peak": { "c": 1650, "quote": "Chịu nhiệt độ môi trường xung quanh lên đến 1650ºC" } } ] },
+    "bang-cuon-vai-chiu-nhiet-kiduco-high-silica-fiber-tape": { "category": "fiber-tape", "name": "Băng cuộn silica (Kiduco High Silica Fiber Tape)", "material": "silica", "coating": null,
+      "variants": [ { "label": "Băng silica 96 % SiO2", "continuous": { "c": 982, "quote": "Chịu nhiệt độ liên tục trực tiếp 1800ºF (982ºC)" }, "peak": { "c": 1650, "quote": "Chịu nhiệt độ môi trường xung quanh lên đến 3000ºF (1650ºC)" } } ] },
+    "bang-cuon-vai-soi-thuy-tinh-chiu-nhiet-kiduco-fiberglass-tape": { "category": "fiber-tape", "name": "Băng cuộn sợi thủy tinh (Kiduco Fiberglass Tape)", "material": "fiberglass", "coating": "options",
+      "variants": [ { "label": "Style 3700 (các lớp phủ: nhôm, xử lý nhiệt, graphite, tự dính, silicone, vermiculite)", "continuous": { "c": 593, "quote": "Chịu nhiệt độ liên tục trực tiếp 1100ºF (593ºC)" } } ] },
+    "bang-keo-vai-mot-mat-chiu-nhiet-kiduco-adhesive-silica-fabric": { "category": "fiber-tape", "name": "Băng keo vải silica một mặt (Kiduco Adhesive Silica Fabric)", "material": "silica", "coating": "adhesive",
+      "variants": [ { "label": "Vải silica (trang ghi tên Kiduco High Silica Sleeve Tape)", "continuous": { "c": 982, "quote": "Chịu nhiệt độ liên tục trực tiếp 1800ºF (982ºC)" }, "peak": { "c": 1650, "quote": "Chịu nhiệt độ môi trường xung quanh lên đến 3000ºF (1650ºC)" } } ],
+      "notes": ["Trang không ghi giới hạn nhiệt của lớp keo dính; mức nhiệt trên là của vải silica."] },
+    "bang-vai-chong-chay-chiu-nhiet": { "category": "fiber-tape", "name": "Băng vải chống cháy chịu nhiệt (thủy tinh / ceramic / silica)", "material": "mixed", "coating": null,
+      "variants": [
+        { "label": "Băng vải thủy tinh", "rating": { "c": 573, "quote": "có khả năng chịu nhiệt lên đến 573°C" } },
+        { "label": "Băng cuộn ceramic", "continuous": { "c": 1260, "quote": "khuyến nghị sử dụng liên tục ở 1260°C" }, "peak": { "c": 1650, "quote": "chịu nhiệt tối đa 1650°C (khuyến nghị sử dụng liên tục ở 1260°C)" } },
+        { "label": "Băng vải silica", "continuous": { "c": 1100, "quote": "khuyến nghị sử dụng liên tục ở 1100°C" }, "peak": { "c": 1650, "quote": "chịu nhiệt tối đa lên đến 1650°C (khuyến nghị sử dụng liên tục ở 1100°C)" } }
+      ],
+      "notes": ["Trang tổng hợp ba loại băng vải; mỗi loại có giới hạn riêng."] },
+    "bang-vai-thuy-tinh-chong-chay-chiu-nhiet": { "category": "fiber-tape", "name": "Băng vải thủy tinh chống cháy, chịu nhiệt", "material": "fiberglass", "coating": null,
+      "variants": [ { "label": "Băng vải thủy tinh", "continuous": { "c": 537, "quote": "sử dụng liên tục trong 537°C" } } ] },
+
+    "chi-soi-gom-chiu-nhiet-kiduco-ceramic-fiber-yarn": { "category": "insulation-rope", "name": "Chỉ sợi gốm (Kiduco Ceramic Fiber Yarn)", "material": "ceramic", "coating": null, "form": "yarn",
+      "variants": [ { "label": "Chỉ sợi gốm", "rating": { "c": 1260, "quote": "Chỉ may cho hàng dệt chịu nhiệt độ cao lên đến 1260ºC" } } ] },
+    "day-chen-kin-chiu-nhiet-silicone-coated-fiberglass-rope": { "category": "insulation-rope", "name": "Dây chèn kín sợi thủy tinh phủ silicone (Silicone Coated Fiberglass Rope)", "material": "fiberglass", "coating": "silicone", "form": "round-square",
+      "variants": [ { "label": "Dây E-Glass phủ silicone", "continuous": { "c": 260, "quote": "500°F (260°C)" }, "peak": { "c": 1650, "quote": "3000°F (1650°C)" } } ] },
+    "day-soi-gom-chiu-nhiet-cao-kiduco-ceramic-fiber-rope": { "category": "insulation-rope", "name": "Dây sợi gốm (Kiduco Ceramic Fiber Rope)", "material": "ceramic", "coating": null, "form": "round-square-twisted",
+      "variants": [
+        { "label": "Gia cố sợi thủy tinh (4100R-FG, 4100S-FG, 4000T)", "continuous": { "c": 850, "quote": "1562ºF (850ºC)" }, "rating": { "c": 1260, "quote": "2300ºF (1260ºC)" } },
+        { "label": "Gia cố thép không gỉ (4100R-INC, 4100S-INC, 4000T-INC)", "continuous": { "c": 1050, "quote": "1922ºF (1050ºC)" }, "rating": { "c": 1260, "quote": "2300ºF (1260ºC)" } }
+      ] },
+    "day-soi-thuy-tinh-chiu-nhiet-cao-kiduco-fiberglass-rope": { "category": "insulation-rope", "name": "Dây sợi thủy tinh (Kiduco Fiberglass Rope)", "material": "fiberglass", "coating": null, "form": "round-square",
+      "variants": [ { "label": "Style 3100S / 3400S / 3200R / 3500R", "continuous": { "c": 593, "quote": "có thể chịu được nhiệt độ tiếp xúc liên tục trực tiếp đến 1100ºF (593ºC)" } } ],
+      "notes": ["Một đoạn khác trên trang ghi dải -70 °C đến 550 °C cho sản phẩm có lớp phủ, cao hơn tùy loại."] },
+    "vong-ben-soi-gom-chiu-nhiet-kiduco-ceramic-fiber-braided-ring": { "category": "insulation-rope", "name": "Vòng bện sợi gốm (Kiduco Ceramic Fiber Braided Ring)", "material": "ceramic", "coating": null, "form": "ring",
+      "variants": [
+        { "label": "Gia cố sợi thủy tinh", "continuous": { "c": 850, "quote": "1562ºF (850ºC)" }, "rating": { "c": 1260, "quote": "2300ºF (1260ºC)" } },
+        { "label": "Gia cố thép không gỉ", "continuous": { "c": 1050, "quote": "1922ºF (1050ºC)" }, "rating": { "c": 1260, "quote": "2300ºF (1260ºC)" } }
+      ] },
+
+    "ong-bao-on-chiu-nhiet-cao-kiduco-silicone-coated-fiberglass-sleeve": { "category": "insulation-sleeve", "name": "Ống bảo ôn sợi thủy tinh phủ silicone (Kiduco Silicone Coated Fiberglass Sleeve)", "material": "fiberglass", "coating": "silicone",
+      "variants": [ { "label": "Ống phủ silicone đỏ", "continuous": { "c": 560, "quote": "Chịu nhiệt độ liên tục trực tiếp 560ºC" }, "peak": { "c": 1650, "quote": "Chịu nhiệt độ môi trường xung quanh lên đến 1650ºC" } } ],
+      "notes": ["Bảng thuộc tính lớp silicone ghi Operating Temperature 500°F (260°C)."] },
+    "ong-bao-on-chiu-nhiet-kiduco-high-silica-sleeve": { "category": "insulation-sleeve", "name": "Ống bảo ôn silica (Kiduco High Silica Sleeve)", "material": "silica", "coating": null,
+      "variants": [ { "label": "Ống silica", "continuous": { "c": 982, "quote": "Chịu nhiệt độ liên tục trực tiếp 1800ºF (982ºC)" }, "peak": { "c": 1650, "quote": "Chịu nhiệt độ môi trường xung quanh lên đến 3000ºF (1650ºC)" } } ] },
+    "ong-bao-on-vai-soi-thuy-tinh-kdc-uncoated-fiberglass-sleeve": { "category": "insulation-sleeve", "name": "Ống bảo ôn sợi thủy tinh không phủ (Kiduco Uncoated Fiberglass Sleeve)", "material": "fiberglass", "coating": null,
+      "variants": [ { "label": "Ống sợi thủy tinh E", "continuous": { "c": 550, "quote": "Nhiệt độ làm việc 550ºC" } } ] },
+    "ong-lot-bao-on-cach-nhiet-kiduco-ceramic-fiber-braided-tube": { "category": "insulation-sleeve", "name": "Ống lót sợi gốm bện (Kiduco Ceramic Fiber Braided Tube)", "material": "ceramic", "coating": null,
+      "variants": [ { "label": "Style 4200", "continuous": { "c": 1000, "quote": "650-1000ºC" } } ],
+      "notes": ["Bảng ghi nhiệt độ làm việc 650–1000 °C (tùy gia cố); đoạn mô tả ghi dùng cho nhiệt độ cao lên đến 2300°F."] },
+    "bang-dan-bao-on-kiduco-silicone-coated-fiberglass-sleeve-velcro": { "category": "insulation-sleeve", "name": "Ống bảo ôn dán velcro phủ silicone (Kiduco Silicone Coated Fiberglass Sleeve Velcro)", "material": "fiberglass", "coating": "silicone",
+      "variants": [ { "label": "Ống dán velcro", "continuous": { "c": 560, "quote": "Chịu nhiệt độ liên tục trực tiếp 560ºC" }, "peak": { "c": 1650, "quote": "Chịu nhiệt độ môi trường xung quanh lên đến 1650ºC" } } ] },
+
+    "kinh-chiu-nhiet-chong-chay": { "category": "sight-glass", "name": "Kính quan sát chịu nhiệt cho lò hơi, lò đốt", "material": "glass", "coating": null,
+      "variants": [ { "label": "Kính thủy tròn", "rating": { "c": 1000, "quote": "Chịu nhiệt độ đến: 1000°C" } } ],
+      "specs": { "pressure_bar": { "min": 0, "max": 16, "quote": "Áp suất hoạt động: Từ 0 – 16 Bar" }, "sizes": { "quote": "Kích thước: 100 x 10, 100 x 19, 120 x 10, 120 x 19, 50 x 10, 60 x 10, 80 x 10, 80 x 19 mm,..." } } },
+
+    "ao-cach-nhiet-trum-ngoai-dong-co-turbo-blanket": { "category": "insulation-jacket", "name": "Áo cách nhiệt trùm động cơ / turbo (Kiduco Turbo Blanket)", "material": "fiberglass", "coating": null,
+      "variants": [ { "label": "Turbo Blanket", "rating": { "c": 1200, "quote": "nhiệt độ làm việc tối đa: 1200ºC" } } ],
+      "notes": ["Sản phẩm dùng bọc bộ tăng áp / động cơ; trang không nêu ứng dụng cho van hay mặt bích."] }
+  },
+  "conflicts": [
+    "Băng / dây sợi thủy tinh: các trang KIDUCO ghi giới hạn khác nhau — 593 °C (Kiduco Fiberglass Tape, Fiberglass Rope), 573 °C (trang tổng hợp băng vải), 537 °C (Băng vải thủy tinh), 550 °C (Uncoated Fiberglass Sleeve). Giữ nguyên từng trang, cần hãng xác nhận."
+  ]
+}

@@ -3995,3 +3995,11 @@ sup.cite { font-size: .72em; line-height: 0; margin-left: 2px; color: var(--mute
 .rotary-detail-dialog .detail-layout > *, .rotary-detail-dialog .detail-main-content, .rotary-detail-dialog .profile-section-card, .rotary-detail-dialog .ps-body { min-width: 0; max-width: 100%; }
 .rotary-detail-dialog .wide-table-wrap { max-width: 100%; overflow-x: auto; }
 .rotary-literal { color: var(--muted, #5f6b7a); }
+
+/* Vật liệu cách nhiệt (app/heat-insulation-finder.js) — dùng chung luật bảng thu gọn của khớp nối xoay */
+#insulationResults, #insulationResults .materials-scroll-pane { min-width: 0; max-width: 100%; }
+.insulation-detail-dialog .detail-layout > *, .insulation-detail-dialog .detail-main-content, .insulation-detail-dialog .profile-section-card, .insulation-detail-dialog .ps-body { min-width: 0; max-width: 100%; }
+.insulation-detail-dialog .wide-table-wrap { max-width: 100%; overflow-x: auto; }
+.insulation-temp-table, .insulation-spec-table { width: 100%; border-collapse: collapse; }
+.profile-section-card .ps-body .insulation-temp-table td, .profile-section-card .ps-body .insulation-spec-table td { white-space: normal; vertical-align: top; min-width: 56px; }
+.insulation-temp-table tr.is-muted td { opacity: .5; }

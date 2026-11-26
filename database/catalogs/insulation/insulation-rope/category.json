@@ -4,6 +4,5 @@
   "legacyId": "insulation_rope",
   "groupId": "insulation",
   "label": "Dây thừng và dây bện chịu nhiệt",
-  "migrationStatus": "pending"
+  "migrationStatus": "partial"
 }
-

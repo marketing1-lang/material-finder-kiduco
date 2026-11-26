@@ -1,2 +1,1425 @@
-[]
-
+[
+  {
+    "schemaVersion": 1,
+    "id": "aluminized-silica-fabric",
+    "categoryId": "heat-resistant-fabric",
+    "brandId": "kiduco",
+    "name": "Vải silica phủ nhôm (Aluminized Silica Fabric)",
+    "model": "Aluminized silica fabric",
+    "description": "Vải silica phủ nhôm (Aluminized silica fabric) được cấu tạo từ vải nền silica chịu nhiệt độ cao, sau đó được phủ lớp nhôm đánh bóng phản xạ mạnh. Vải có khả năng phản xạ lên đến 95% nhiệt, hạn chế khả năng cháy lan của những thiết bị xung quanh. Vải silica này còn cung cấp một lớp phủ bền, không thấm, có khả năng phản xạ nhiệt cao, cho phép sử dụng vải silica trong nhiều môi trường có nhiệt độ cao, đặc biệt là các môi trường dễ cháy nổ.",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "product",
+      "data_authority": "kiduco",
+      "data_authority_note": "Thông số lấy từ trang sản phẩm KIDUCO (hàng nhãn riêng Kiduco, không ghi nhà sản xuất gốc); cần nhà cung cấp xác nhận trước khi cam kết với khách.",
+      "material": "silica",
+      "coating": "aluminum",
+      "temperature_limits": [
+        {
+          "label": "Vải nền silica",
+          "continuous": {
+            "value": 1260,
+            "unit": "°C",
+            "literal": "Vải nền silica chịu được nhiệt độ hoạt động liên tục lên đến 2300°F (1260°C)"
+          },
+          "peak": {
+            "value": 1650,
+            "unit": "°C",
+            "literal": "nhiệt độ đỉnh tới 3000°F (1650°C)"
+          },
+          "rating": null
+        },
+        {
+          "label": "Lớp phủ nhôm",
+          "continuous": {
+            "value": 315,
+            "unit": "°C",
+            "literal": "vẫn chịu được nhiệt độ hoạt động liên tục khoảng 315°C"
+          },
+          "peak": null,
+          "rating": null
+        }
+      ],
+      "temp_continuous_max_c": 1260,
+      "features": [
+        "Một mặt được phủ màng nhôm Mylar để bảo vệ khỏi nhiệt bức xạ mạnh.",
+        "Phản xạ hơn 95% nhiệt bức xạ tiếp xúc với bề mặt.",
+        "Cung cấp khả năng bảo vệ tuyệt vời khỏi nhiệt bức xạ từ các nguồn như tấm kim loại cực nóng, gần với kim loại lỏng, máy sưởi hồng ngoại, ngọn lửa hở / plasma hoặc ống xả động cơ.",
+        "Vải nền silica chịu được nhiệt độ hoạt động liên tục lên đến 2300°F (1260°C) và nhiệt độ đỉnh tới 3000°F (1650°C).",
+        "Lớp nhôm được coi là lớp hy sinh ở nhiệt độ trên 600°C, nhưng vẫn chịu được nhiệt độ hoạt động liên tục khoảng 315°C mà không bị suy giảm đáng kể.",
+        "Tuy nhiên, việc tiếp xúc lâu dài ở nhiệt độ trên 315°C sẽ làm suy thoái lớp keo được sử dụng để dán lớp nhôm vào bề mặt vải.",
+        "Có thể dễ dàng cắt, may và gia công theo yêu cầu của ứng dụng.",
+        "Bề mặt không thấm nước, lý tưởng cho việc sử dụng trong môi trường ẩm ướt hoặc có nguy cơ tiếp xúc với chất lỏng.",
+        "Có khả năng chống chịu tốt với các tác động cơ học.",
+        "Bề mặt không thấm, ngăn cản sự lưu thông của không khí qua vải, giữ nhiệt và bảo vệ khỏi các tác nhân môi trường."
+      ],
+      "catalogue_tables": [
+        {
+          "id": "aluminized-silica-fabric-t1",
+          "rows": [
+            [
+              "Độ dày silica\n(mm)",
+              "Tỷ trọng silica\n( g/m2 )",
+              "Tỷ trọng nhôm\n( g/m2 )",
+              "Độ rộng\n(mm)",
+              "Chiều dài\n(m)"
+            ],
+            [
+              "0.8",
+              "600",
+              "50",
+              "914 & 1000",
+              "50"
+            ],
+            [
+              "1.3",
+              "1150",
+              "50",
+              "914 & 1000",
+              "50"
+            ]
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    "applications": [
+      "Vải silica phủ nhôm cung cấp khả năng bảo vệ tuyệt vời trong các môi trường chịu nhiệt độ cao, nhiệt bức xạ, đặc biệt là trong những môi trường công nghiệp như luyện kim, sản xuất năng lượng.",
+      "Vải được thiết kế để hoạt động như một tấm chắn nhiệt hoặc rào cản nhiệt nhẹ trong các cửa tốc độ cao của lò công nghiệp hoặc trong các rèm dọc.",
+      "Vải silica phủ nhôm cung cấp khả năng bảo vệ tuyệt vời chống lại các vụ tràn kim loại nóng chảy, vì vậy nó rất được khuyến khích sử dụng làm màn chắn trong các lò luyện kim và ngành thép.",
+      "Ứng dụng trong công nghiệp sản xuất quần áo chữa cháy và găng tay bảo hộ."
+    ],
+    "sources": [
+      {
+        "title": "Aluminized silica fabric — KIDUCO",
+        "url": "https://www.kiduco.com.vn/aluminized-silica-fabric",
+        "document": "database/sources/kiduco/heat-insulation/aluminized-silica-fabric.txt",
+        "page": null,
+        "accessedAt": "2026-11-26",
+        "notes": "Trang sản phẩm KIDUCO; thông số cần nhà cung cấp xác nhận"
+      }
+    ],
+    "notes": [
+      "Lớp nhôm là lớp hy sinh ở trên 600 °C; tiếp xúc lâu ở trên 315 °C làm suy thoái lớp keo dán nhôm.",
+      "Loại có keo tự dính: keo acrylic cháy hoặc bay hơi ở trên 148 °C."
+    ],
+    "updatedAt": "2026-11-26",
+    "images": [
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/aluminized-silica-fabric.jpg?v=1727058136467",
+        "pageUrl": "https://www.kiduco.com.vn/aluminized-silica-fabric",
+        "title": "Aluminized silica fabric",
+        "retrievedAt": "2026-11-26"
+      },
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/vai-silica-phu-nhom-cach-nhiet.jpg?v=1727058137210",
+        "pageUrl": "https://www.kiduco.com.vn/aluminized-silica-fabric",
+        "title": "Aluminized silica fabric",
+        "retrievedAt": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "preshrunk-high-silica-cloth",
+    "categoryId": "heat-resistant-fabric",
+    "brandId": "kiduco",
+    "name": "Vải silica co rút sẵn (Preshrunk High Silica Cloth)",
+    "model": "Preshrunk High Silica cloth",
+    "description": "Vải silica co rút sẵn (preshrunk High Silica cloth) là phiên bản đã qua xử lý của vật liệu silica ở trạng thái ban đầu, trong đó phần lớn sự co rút xảy ra ở nhiệt độ cao (trên 900°C) đã được xử lý trước. Điều này giúp vải trở nên phù hợp hơn cho các ứng dụng mà không thể dự đoán hoặc chấp nhận sự co rút trong quá trình thiết kế, đặc biệt là khi vải sẽ được giữ ở trạng thái căng hoặc cố định, chẳng hạn như trong các tấm lót chịu tải nặng bên trong lò nung hoặc lò nhiệt.",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "product",
+      "data_authority": "kiduco",
+      "data_authority_note": "Thông số lấy từ trang sản phẩm KIDUCO (hàng nhãn riêng Kiduco, không ghi nhà sản xuất gốc); cần nhà cung cấp xác nhận trước khi cam kết với khách.",
+      "material": "silica",
+      "coating": null,
+      "temperature_limits": [],
+      "temp_continuous_max_c": null,
+      "features": [
+        "Vải có khả năng giảm đáng kể hiện tượng phát sinh khí hoặc khói ở nhiệt độ cao, vì các chất bôi trơn và hồ dệt đã bị phân hủy hoàn toàn trong quá trình co rút nhiệt. Điều này đặc biệt hữu ích cho các ứng dụng mà sự phát thải khí hoặc khói không được chấp nhận, ví dụ như trong môi trường sản xuất dược phẩm yêu cầu không có tạp chất ảnh hưởng đến chất lượng sản phẩm cuối.",
+        "Vải silica co rút sẵn thường được sử dụng nguyên bản trong nhiều ứng dụng chịu nhiệt, nhưng cũng có thể được sản xuất với các lớp phủ, xử lý nhúng, hoặc cán ghép như các sản phẩm vải silica ở trạng thái ban đầu hoặc vải sợi thủy tinh."
+      ],
+      "catalogue_tables": [
+        {
+          "id": "preshrunk-high-silica-cloth-t1",
+          "rows": [
+            [
+              "Độ dày\n(mm)",
+              "Bề rộng\n(mm)",
+              "Chiều dài cuộn\n(m)",
+              "Cách dệt",
+              "Tỷ trọng\n( g/m2 )",
+              "Độ bền kéo\n(N/25X100mm)"
+            ],
+            [
+              "0.26 ± 0.026",
+              "82 ± 2",
+              "45,72",
+              "plain",
+              "240 ± 20",
+              "250 x 200"
+            ],
+            [
+              "0.65 ±0.07",
+              "86 ± 2\n123 ± 5",
+              "45,72",
+              "satin",
+              "600 ± 60",
+              "800 x 650"
+            ],
+            [
+              "0.76 ± 0.08",
+              "86 ± 2",
+              "45,72",
+              "satin",
+              "680 ± 68",
+              "900 x 850"
+            ],
+            [
+              "1.00 ± 0.10",
+              "86 ± 2",
+              "45,72",
+              "satin",
+              "915 ± 60",
+              "1200 x 800"
+            ],
+            [
+              "1.26 ± 0.13",
+              "86 ± 2",
+              "45,72",
+              "satin",
+              "1150 ± 50",
+              "1200 x 800"
+            ],
+            [
+              "1.26 ± 0.13",
+              "86 ± 2",
+              "45,72",
+              "satin",
+              "1250 ± 125",
+              "1500 x 800"
+            ]
+          ]
+        }
+      ],
+      "omissions": [
+        "Trang không ghi rõ nhiệt độ làm việc liên tục; mức nhiệt hiển thị là mức \"chịu được lên đến\" / nhiệt độ phân loại.",
+        "Trang không ghi giới hạn nhiệt độ."
+      ]
+    },
+    "applications": [
+      "Rèm hàn và chăn chống cháy: Vải silica co rút sẵn được sử dụng để chế tạo rèm hàn và chăn chống cháy trong các nhà máy sản xuất thép, đóng tàu, cơ khí chế tạo, nơi nhiệt độ từ các quá trình hàn và cắt kim loại có thể rất cao. Sản phẩm này bảo vệ khu vực làm việc và ngăn ngừa lửa lan rộng.",
+      "Expansion Joints: Vải silica co rút sẵn được sử dụng trong các khớp giãn nở của hệ thống ống dẫn và bồn chứa trong các ngành công nghiệp hóa chất, dầu khí, và nhiệt điện. Nó giúp bảo vệ các cấu trúc này khỏi sự giãn nở và co ngót do nhiệt độ cao, duy trì tính toàn vẹn của hệ thống.",
+      "Lớp phủ tấm cách nhiệt: Vật liệu này được dùng để chế tạo các lớp phủ bảo vệ bên ngoài các thiết bị nhiệt như lò hơi, đường ống dẫn nhiệt, và tua-bin trong các nhà máy nhiệt điện, nhà máy hóa chất. Nó giúp cách nhiệt và giảm tổn thất nhiệt, đồng thời bảo vệ các bề mặt thiết bị khỏi tác động của nhiệt độ cao.",
+      "Gaskets: Vải silica co rút sẵn được sử dụng để sản xuất các miếng đệm kín trong các hệ thống nhiệt độ cao, chẳng hạn như trong các van, mặt bích và các kết nối đường ống chịu nhiệt. Nó đảm bảo khả năng chịu nhiệt cao và độ kín khít cho các thiết bị.",
+      "Chăn chống lửa và rèm phòng cháy: Trong các tòa nhà công nghiệp, xưởng sản xuất, và cả trong lĩnh vực hàng không vũ trụ, vải silica co rút sẵn được dùng làm chăn chống lửa hoặc rèm phòng cháy để ngăn chặn đám cháy lan rộng hoặc bảo vệ các thiết bị quan trọng trong trường hợp hỏa hoạn.",
+      "Ngành sản xuất ô tô: Sản phẩm này được sử dụng trong các lớp cách nhiệt và bảo vệ cho hệ thống ống xả và các bộ phận động cơ xe ô tô, nơi nhiệt độ hoạt động có thể rất cao, đặc biệt trong các xe đua hoặc xe hiệu suất cao.",
+      "Ngành sản xuất điện tử và công nghiệp viễn thông: Vải silica chịu nhiệt còn được sử dụng để bảo vệ các bảng mạch và hệ thống điện tử quan trọng trong các môi trường nhiệt độ khắc nghiệt, như trạm phát sóng, thiết bị truyền dẫn viễn thông và các thiết bị điện tử trong ngành công nghiệp năng lượng."
+    ],
+    "sources": [
+      {
+        "title": "Preshrunk High Silica cloth — KIDUCO",
+        "url": "https://www.kiduco.com.vn/preshrunk-high-silica-cloth",
+        "document": "database/sources/kiduco/heat-insulation/preshrunk-high-silica-cloth.txt",
+        "page": null,
+        "accessedAt": "2026-11-26",
+        "notes": "Trang sản phẩm KIDUCO; thông số cần nhà cung cấp xác nhận"
+      }
+    ],
+    "notes": [],
+    "updatedAt": "2026-11-26",
+    "images": [
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/preshrunk-high-silica-cloth.jpg?v=1727059939407",
+        "pageUrl": "https://www.kiduco.com.vn/preshrunk-high-silica-cloth",
+        "title": "Preshrunk High Silica cloth",
+        "retrievedAt": "2026-11-26"
+      },
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/vai-silica-chiu-nhiet-co-rut-san.jpg?v=1727059939880",
+        "pageUrl": "https://www.kiduco.com.vn/preshrunk-high-silica-cloth",
+        "title": "Preshrunk High Silica cloth",
+        "retrievedAt": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "silicone-coated-silica-fabric",
+    "categoryId": "heat-resistant-fabric",
+    "brandId": "kiduco",
+    "name": "Vải silica phủ silicone (Silicone Coated Silica Fabric)",
+    "model": "Silicone Coated Silica Fabric",
+    "description": "Vải silica phủ silicone được sản xuất từ loại vải silica mịn, có khả năng chịu nhiệt độ cao và kháng ăn mòn vượt trội, được ngâm tẩm hoặc phủ lớp cao su silicone. Đây là một sản phẩm hiệu suất cao phù hợp cho nhiều ứng dụng.",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "product",
+      "data_authority": "kiduco",
+      "data_authority_note": "Thông số lấy từ trang sản phẩm KIDUCO (hàng nhãn riêng Kiduco, không ghi nhà sản xuất gốc); cần nhà cung cấp xác nhận trước khi cam kết với khách.",
+      "material": "silica",
+      "coating": "silicone",
+      "temperature_limits": [
+        {
+          "label": "Vải nền silica",
+          "continuous": {
+            "value": 1100,
+            "unit": "°C",
+            "literal": "Vải silica cơ bản có thể hoạt động liên tục ở môi trường 2000°F / 1100°C"
+          },
+          "peak": null,
+          "rating": null
+        },
+        {
+          "label": "Lớp phủ silicone",
+          "continuous": null,
+          "peak": null,
+          "rating": {
+            "value": 260,
+            "unit": "°C",
+            "literal": "phù hợp với nhiệt độ lên đến 500°F / 260°C"
+          }
+        }
+      ],
+      "temp_continuous_max_c": 1100,
+      "features": [
+        "Lớp phủ silicone có hệ số giãn nở nhiệt thấp và phù hợp với nhiệt độ lên đến 500°F / 260°C.",
+        "Lớp phủ silicone tăng cường khả năng chống chịu với hầu hết các loại hóa chất và dầu, cũng như cải thiện tính năng niêm phong.",
+        "Vải silica cơ bản có thể hoạt động liên tục ở môi trường 2000°F / 1100°C.",
+        "Là vật liệu bảo vệ chống lại tia lửa hàn nhẹ, mài mòn và nhiệt, với tính linh hoạt cao.",
+        "Thường được sử dụng như lớp bọc phía ngoài trong hệ thống cách nhiệt cho ống xả động cơ và máy phát điện.",
+        "Vải silica phủ silicone được thiết kế cho các ứng dụng công nghiệp đòi hỏi sự cân bằng giữa khả năng bảo vệ nhiệt và chống mài mòn. Lớp phủ silicone hiệu suất cao giúp cải thiện khả năng xử lý của vải và tăng cường khả năng chịu đựng mức độ tiếp xúc vừa phải với kim loại nóng chảy. Vải nền vẫn giữ được tính linh hoạt sau khi tiếp xúc liên tục với nhiệt độ lên đến 1100°C."
+      ],
+      "catalogue_tables": [
+        {
+          "id": "silicone-coated-silica-fabric-t1",
+          "rows": [
+            [
+              "Độ dày lớp silica\n(mm)",
+              "Tỷ trọng silica\n( g/m2)",
+              "Tỷ trọng silicone\n( g/m2)",
+              "Lớp phủ",
+              "Kích thước\n(mm)"
+            ],
+            [
+              "0.8",
+              "600",
+              "150",
+              "Phủ 1 mặt",
+              "914 & 1000"
+            ],
+            [
+              "0.8",
+              "600",
+              "300",
+              "Phủ 2 mặt",
+              "914 & 1000"
+            ],
+            [
+              "1.3",
+              "1150",
+              "200",
+              "Phủ 1 mặt",
+              "914 & 1000"
+            ],
+            [
+              "1.3",
+              "1150",
+              "400",
+              "Phủ 2 mặt",
+              "914 & 1000"
+            ]
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    "applications": [
+      "Các sản phẩm vải chịu nhiệt silica phủ silicone được sử dụng phổ biến trong các ngành công nghiệp năng lượng, lọc dầu, đóng tàu, sửa chữa tàu và chế biến kim loại... Loại vải này đáp ứng yêu cầu khắt khe của các ngành công nghiệp đòi hỏi sự ổn định trong môi trường nhiệt độ cao và môi trường ăn mòn.",
+      "Rèm chống cháy và khói: Vải có tác dụng làm rèm bảo vệ trong trường hợp cháy hoặc ngăn khói trong các tòa nhà và công trình công nghiệp.",
+      "Chăn hàn và áo cách nhiệt: Được sử dụng để bảo vệ khỏi tia lửa hàn và làm lớp cách nhiệt cho các thiết bị nhiệt độ cao.",
+      "Khớp giãn nở: Vải silica phủ silicone được dùng để sản xuất các loại khớp nối giãn nở cho các đường ống, giúp tránh hư hại do giãn nở nhiệt và co rút. Ứng dụng rộng rãi trong các ngành dầu khí, hóa chất, xi măng, và năng lượng.",
+      "Chất liệu chống ăn mòn: Lớp phủ silicone của vải này vô cùng lý tưởng để chống ăn mòn bên trong và bên ngoài hệ thống ống dẫn hóa chất trong nhà máy.",
+      "Vật liệu niêm phong và băng tải: Vải này cũng có thể dùng làm vật liệu niêm phong, băng tải chịu nhiệt và chống ăn mòn, hoặc làm vật liệu đóng gói."
+    ],
+    "sources": [
+      {
+        "title": "Silicone Coated Silica Fabric — KIDUCO",
+        "url": "https://www.kiduco.com.vn/silicone-coated-silica-fabric",
+        "document": "database/sources/kiduco/heat-insulation/silicone-coated-silica-fabric.txt",
+        "page": null,
+        "accessedAt": "2026-11-26",
+        "notes": "Trang sản phẩm KIDUCO; thông số cần nhà cung cấp xác nhận"
+      }
+    ],
+    "notes": [],
+    "updatedAt": "2026-11-26",
+    "images": [
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/silicone-coated-silica-fabric.jpg?v=1727062156427",
+        "pageUrl": "https://www.kiduco.com.vn/silicone-coated-silica-fabric",
+        "title": "Silicone Coated Silica Fabric",
+        "retrievedAt": "2026-11-26"
+      },
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/vai-silica-boc-silicone-do.jpg?v=1727062156700",
+        "pageUrl": "https://www.kiduco.com.vn/silicone-coated-silica-fabric",
+        "title": "Silicone Coated Silica Fabric",
+        "retrievedAt": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "vai-chiu-nhiet-khang-hoa-chat-kiduco-high-silica-blanket",
+    "categoryId": "heat-resistant-fabric",
+    "brandId": "kiduco",
+    "name": "Chăn / vải silica kháng hóa chất (Kiduco High Silica Blanket)",
+    "model": "Chăn cách nhiệt High Silica Blanket",
+    "description": "Kiduco silica blanket là dòng chăn cách nhiệt chịu được nhiệt độ cực cao, được thiết lập tiêu chuẩn theo các tấm cách nhiệt ổn định, hiệu suất cao và không chứa hạt bắn. Khác biệt với các tấm cách nhiệt từ ceramic, chăn kiduco silica không có hạt bắn, sử dụng sợi có đường kính đồng đều 6 micron, tạo nên mật độ nhất quán. Với khả năng co rút tối thiểu ở nhiệt độ cao, chăn cách nhiệt silica vừa mang lại sự linh hoạt, vừa đảm bảo hiệu suất cách nhiệt vượt trội lên đến 2000°F (1100°C). Đây là lựa chọn lý tưởng khi yêu cầu không có hạt bắn nhằm đảm bảo quá trình xử lý kim loại không bị nhiễm tạp chất, đặc biệt trong sản xuất nhôm dùng cho lon nước ngọt. Chăn cách nhiệt silica của Kiduco không chỉ đáp ứng nhu cầu cách nhiệt truyền thống, mà còn được sử dụng trong nhiều ứng dụng khác nhau, bao gồm cách nhiệt cho bình nước nóng, chăn chống cháy, cách nhiệt tường và nắp ca-pô ô tô.",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "product",
+      "data_authority": "kiduco",
+      "data_authority_note": "Thông số lấy từ trang sản phẩm KIDUCO (hàng nhãn riêng Kiduco, không ghi nhà sản xuất gốc); cần nhà cung cấp xác nhận trước khi cam kết với khách.",
+      "material": "silica",
+      "coating": null,
+      "temperature_limits": [
+        {
+          "label": "High Silica Blanket",
+          "continuous": {
+            "value": 982,
+            "unit": "°C",
+            "literal": "Chịu nhiệt độ liên tục trực tiếp 1800ºF (982ºC)"
+          },
+          "peak": null,
+          "rating": null
+        }
+      ],
+      "temp_continuous_max_c": 982,
+      "features": [
+        "Ứng dụng: bạt phủ hàn, bạt phủ lò, bọc cách nhiệt cách điện, tấm phủ cách nhiệt ngoài trời.",
+        "Vật liệu: sợi silica SiO2 vô định hình có độ bền cao, độ tinh khiết 96%",
+        "Chống lại hầu hết các tác nhân ăn mòn và chất hóa học, chống lại hầu hết các axit và kiềm, chất tẩy trắng, dung môi.",
+        "Chịu nhiệt độ liên tục trực tiếp 1800ºF (982ºC).",
+        "Độ bền điện môi cao",
+        "Độ dẫn nhiệt thấp",
+        "Thay thế tuyệt vời cho những giải pháp thất bại khi sử dụng vải sợi thủy tinh fiberglass loại E."
+      ],
+      "catalogue_tables": [
+        {
+          "id": "vai-chiu-nhiet-khang-hoa-chat-kiduco-high-silica-blanket-t1",
+          "rows": [
+            [
+              {
+                "text": "Property",
+                "colspan": 2
+              },
+              {
+                "text": "Description, Value and Tolerance",
+                "colspan": 3
+              }
+            ],
+            [
+              {
+                "text": "Weave Type",
+                "colspan": 2
+              },
+              {
+                "text": "Stain",
+                "colspan": 3
+              }
+            ],
+            [
+              {
+                "text": "Selvage",
+                "colspan": 2
+              },
+              {
+                "text": "Woven",
+                "colspan": 3
+              }
+            ],
+            [
+              {
+                "text": "Yarn Type, Fill yarn",
+                "colspan": 2
+              },
+              {
+                "text": "ECG 150 4/2, ECG 150 4/4 (EC9 33 4×2, EC9 33 4×4)",
+                "colspan": 3
+              }
+            ],
+            [
+              {
+                "text": "Filament Diameter",
+                "colspan": 2
+              },
+              {
+                "text": "9um",
+                "colspan": 3
+              }
+            ],
+            [
+              {
+                "text": "Temp. Continuous",
+                "colspan": 2
+              },
+              {
+                "text": "1800ºF (982ºC)",
+                "colspan": 3
+              }
+            ],
+            [
+              {
+                "text": "Temp. Intermittent",
+                "colspan": 2
+              },
+              {
+                "text": "2300ºF (1260ºC)",
+                "colspan": 3
+              }
+            ],
+            [
+              {
+                "text": "Temp. Melting Point",
+                "colspan": 2
+              },
+              {
+                "text": "3100ºF (1704ºC)",
+                "colspan": 3
+              }
+            ],
+            [
+              {
+                "text": "Linear Shrinkage",
+                "colspan": 2
+              },
+              {
+                "text": "At 30 minutes: ≤17% at 1800ºF(982ºC)",
+                "colspan": 3
+              }
+            ],
+            [
+              {
+                "text": "Tensile Strength",
+                "colspan": 2
+              },
+              {
+                "text": "465lb/in (800N/cm)",
+                "colspan": 3
+              }
+            ],
+            [
+              {
+                "text": "Chemical Composition",
+                "colspan": 2
+              },
+              {
+                "text": "SiO2: ≥96%, Al2O3: 3.5%±0.5",
+                "colspan": 3
+              }
+            ],
+            [
+              "Description/Style NO.",
+              {
+                "text": "Silica84",
+                "colspan": 2
+              },
+              "Silica86",
+              "Silica88"
+            ],
+            [
+              "Weight",
+              {
+                "text": "16oz/y2 (600g/m2)",
+                "colspan": 2
+              },
+              "24oz/y2 (800g/m2)",
+              "33oz/y2 (1200g/m2)"
+            ],
+            [
+              "Thickness",
+              {
+                "text": "0.03inch (0.76mm)",
+                "colspan": 2
+              },
+              "0.04inch (1.02mm)",
+              "0.05inch (1.35mm)"
+            ],
+            [
+              "Width",
+              {
+                "text": "36inch (915mm)",
+                "colspan": 2
+              },
+              "36inch (915mm)",
+              "36inch (915mm)"
+            ],
+            [
+              "Temperature",
+              {
+                "text": "2624ºF (1440ºC)",
+                "colspan": 4
+              }
+            ],
+            [
+              "Coating",
+              {
+                "text": "Silicon, Vermiculite, PU",
+                "colspan": 4
+              }
+            ],
+            [
+              "Color",
+              {
+                "text": "Red, Yellow, White",
+                "colspan": 4
+              }
+            ]
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Chăn cách nhiệt High Silica Blanket — KIDUCO",
+        "url": "https://www.kiduco.com.vn/vai-chiu-nhiet-khang-hoa-chat-kiduco-high-silica-blanket",
+        "document": "database/sources/kiduco/heat-insulation/vai-chiu-nhiet-khang-hoa-chat-kiduco-high-silica-blanket.txt",
+        "page": null,
+        "accessedAt": "2026-11-26",
+        "notes": "Trang sản phẩm KIDUCO; thông số cần nhà cung cấp xác nhận"
+      }
+    ],
+    "notes": [],
+    "updatedAt": "2026-11-26",
+    "images": [
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/high-silica-blanket.jpg?v=1727081363443",
+        "pageUrl": "https://www.kiduco.com.vn/vai-chiu-nhiet-khang-hoa-chat-kiduco-high-silica-blanket",
+        "title": "Chăn cách nhiệt High Silica Blanket",
+        "retrievedAt": "2026-11-26"
+      },
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/chan-silica-cach-nhiet-chong-chay.jpg?v=1727081366127",
+        "pageUrl": "https://www.kiduco.com.vn/vai-chiu-nhiet-khang-hoa-chat-kiduco-high-silica-blanket",
+        "title": "Chăn cách nhiệt High Silica Blanket",
+        "retrievedAt": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "vai-chiu-nhiet-vai-chong-chay-kiduco-silicone-coated-fiberglass",
+    "categoryId": "heat-resistant-fabric",
+    "brandId": "kiduco",
+    "name": "Vải sợi thủy tinh phủ silicone (Kiduco Silicone Coated Fiberglass)",
+    "model": "Vải chịu nhiệt, vải chống cháy Kiduco Silicone Coated Fiberglass",
+    "description": "",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "product",
+      "data_authority": "kiduco",
+      "data_authority_note": "Thông số lấy từ trang sản phẩm KIDUCO (hàng nhãn riêng Kiduco, không ghi nhà sản xuất gốc); cần nhà cung cấp xác nhận trước khi cam kết với khách.",
+      "material": "fiberglass",
+      "coating": "silicone",
+      "temperature_limits": [
+        {
+          "label": "Style 3800",
+          "continuous": {
+            "value": 560,
+            "unit": "°C",
+            "literal": "Chịu nhiệt độ liên tục trực tiếp 560ºC"
+          },
+          "peak": {
+            "value": 1650,
+            "unit": "°C",
+            "literal": "Chịu nhiệt độ môi trường xung quanh lên đến 1650ºC"
+          },
+          "rating": null
+        }
+      ],
+      "temp_continuous_max_c": 560,
+      "features": [
+        "Vải sợi thủy tinh bọc silicone đỏ chịu nhiệt cao \"Kiduco Silicone Coated Fiberglass\" được dệt từ sợi thủy tinh cách nhiệt, phủ bằng một lớp cao su silicone đỏ tổng hợp đặc biệt ở cả hai mặt hoặc một mặt. Là lý tưởng để bọc ngoài bảo vệ chống cháy tuyệt đối trong môi trường nhiệt độ cao, ngọn lửa trực tiếp, tia lửa hàn, ánh sáng mặt trời.",
+        "\"Kiduco Silicone Coated Fiberglass\" có thể chịu được nhiệt độ môi trường xung quanh lên đến 1650ºC và nhiệt độ liên tục trực tiếp 560ºC.",
+        "Vải sợi thủy tinh phủ silicone đỏ chịu nhiệt cao được cung cấp dưới dạng tấm cuộn tròn với kích thước tiêu chuẩn đầy đủ các độ dày hoặc theo kích thước yêu cầu của khách hàng",
+        "Chống ẩm, chống thấm nước, chống bụi bẩn, chống dầu thủy lực, corona, ánh sáng mặt trời.",
+        "Cách nhiệt, chống cháy, tia lửa hàn, tia lửa chập điện.",
+        "Vật liệu: vải sợi thủy tinh với lớp phủ silicone đỏ hai mặt.",
+        "Chịu nhiệt độ môi trường xung quanh lên đến 1650ºC.",
+        "Chịu nhiệt độ liên tục trực tiếp 560ºC."
+      ],
+      "catalogue_tables": [
+        {
+          "id": "vai-chiu-nhiet-vai-chong-chay-kiduco-silicone-coated-fiberglass-t1",
+          "rows": [
+            [
+              "Đặc tính",
+              "Mô tả",
+              {
+                "text": "Giá trị và dung sai",
+                "colspan": 2
+              }
+            ],
+            [
+              "Đơn vị Inch",
+              "Đơn vị Mét"
+            ],
+            [
+              "Sức căng",
+              "Warp",
+              "200-400ibs/in min. avg.",
+              "35-70n/mm min. avg."
+            ],
+            [
+              "Fill",
+              "100-200ibs/in min. avg.",
+              "17.5-35n/mm min. avg."
+            ],
+            [
+              "Lực xé rách",
+              "Warp",
+              "50ibs min. avg",
+              "8.75n/mm min. avg."
+            ],
+            [
+              "Fill",
+              "25ilbs min. avg",
+              "4.375n/mm min. avg."
+            ],
+            [
+              "Độ chịu bục",
+              "-",
+              "200ibs/in 2min. avg",
+              "14.0618kg/cm2 min. avg"
+            ],
+            [
+              "Kháng thủy tĩnh",
+              "-",
+              "200ibs/in 2min. avg",
+              "14.0618kg/cm2 min. avg"
+            ]
+          ]
+        },
+        {
+          "id": "vai-chiu-nhiet-vai-chong-chay-kiduco-silicone-coated-fiberglass-t2",
+          "rows": [
+            [
+              {
+                "text": "Kiduco Style NO.",
+                "colspan": 2
+              },
+              "3800-08 Silicone",
+              "3800-10 Silicone",
+              "3800-15 Silicone",
+              "3800-20 Silicone",
+              "3800-30 Silicone"
+            ],
+            [
+              "Trọng lượng vải cơ bản",
+              "Ounce/yard2",
+              "18 oz/y2",
+              "24 oz/y2",
+              "30 oz/y2",
+              "36 oz/y2",
+              "52 oz/y2"
+            ],
+            [
+              "Gam/metter2",
+              "650 g/m2",
+              "800 g/m2",
+              "1000 g/m2",
+              "1250 g/m2",
+              "1800 g/m2"
+            ],
+            [
+              "Độ dày",
+              "Inch",
+              "0.03 inch",
+              "0.04 inch",
+              "0.06 inch",
+              "0.07 inch",
+              "0.10 inch"
+            ],
+            [
+              "Mét (m)",
+              "0.8 mm",
+              "1.0 mm",
+              "1.5 mm",
+              "2.0 mm",
+              "3.0 mm"
+            ],
+            [
+              "Độ rộng",
+              "Inch",
+              "40-70 inch",
+              "40-78 inch",
+              "40-78 inch",
+              "40-78 inch",
+              "40-78 inch"
+            ],
+            [
+              "Mét (m)",
+              "1-1.8 m",
+              "1-2 m",
+              "1-2 m",
+              "1-2 m",
+              "1-2 m"
+            ],
+            [
+              "Nhiệt độ",
+              "Vải thủy tinh trần",
+              {
+                "text": "535ºC (1000ºF)",
+                "colspan": 5
+              }
+            ],
+            [
+              "Lớp phủ vải",
+              {
+                "text": "260ºF (500ºF)",
+                "colspan": 5
+              }
+            ],
+            [
+              {
+                "text": "Cách dệt",
+                "colspan": 2
+              },
+              {
+                "text": "Kiểu cơ bản (Plain)",
+                "colspan": 5
+              }
+            ],
+            [
+              "Cách nhiệt",
+              "Hằng số điện môi",
+              {
+                "text": "3-3.2",
+                "colspan": 5
+              }
+            ],
+            [
+              "Điện áp đánh thủng",
+              {
+                "text": "20 - 50 KV/mm",
+                "colspan": 5
+              }
+            ],
+            [
+              {
+                "text": "Màu sắc",
+                "colspan": 2
+              },
+              {
+                "text": "Đỏ (hoặc xám)",
+                "colspan": 5
+              }
+            ]
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "Vải chịu nhiệt, vải chống cháy Kiduco Silicone Coated Fiberglass — KIDUCO",
+        "url": "https://www.kiduco.com.vn/vai-chiu-nhiet-vai-chong-chay-kiduco-silicone-coated-fiberglass",
+        "document": "database/sources/kiduco/heat-insulation/vai-chiu-nhiet-vai-chong-chay-kiduco-silicone-coated-fiberglass.txt",
+        "page": null,
+        "accessedAt": "2026-11-26",
+        "notes": "Trang sản phẩm KIDUCO; thông số cần nhà cung cấp xác nhận"
+      }
+    ],
+    "notes": [],
+    "updatedAt": "2026-11-26",
+    "images": [
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/high-temperature-material-kiduco-h0104-red-silicone-coated-fiberglass-cloth.jpg?v=1719567753807",
+        "pageUrl": "https://www.kiduco.com.vn/vai-chiu-nhiet-vai-chong-chay-kiduco-silicone-coated-fiberglass",
+        "title": "Vải chịu nhiệt, vải chống cháy Kiduco Silicone Coated Fiberglass",
+        "retrievedAt": "2026-11-26"
+      },
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/kiduco-silicone-coated-fiberglass-min.jpg?v=1719567756510",
+        "pageUrl": "https://www.kiduco.com.vn/vai-chiu-nhiet-vai-chong-chay-kiduco-silicone-coated-fiberglass",
+        "title": "Vải chịu nhiệt, vải chống cháy Kiduco Silicone Coated Fiberglass",
+        "retrievedAt": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "vai-silica-chong-chay-chiu-nhiet",
+    "categoryId": "heat-resistant-fabric",
+    "brandId": "kiduco",
+    "name": "Vải silica chống cháy chịu nhiệt",
+    "model": "Vải Silica Chống Cháy Chịu Nhiệt",
+    "description": "",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "product",
+      "data_authority": "kiduco",
+      "data_authority_note": "Thông số lấy từ trang sản phẩm KIDUCO (hàng nhãn riêng Kiduco, không ghi nhà sản xuất gốc); cần nhà cung cấp xác nhận trước khi cam kết với khách.",
+      "material": "silica",
+      "coating": null,
+      "temperature_limits": [
+        {
+          "label": "Vải silica",
+          "continuous": {
+            "value": 1100,
+            "unit": "°C",
+            "literal": "Dùng liên tục khi nhiệt độ dưới 1100°C"
+          },
+          "peak": {
+            "value": 1450,
+            "unit": "°C",
+            "literal": "Dùng đối đa 10 phút khi nhiệt độ cao hơn 1100°C và thấp hơn 1450°C"
+          },
+          "rating": null
+        }
+      ],
+      "temp_continuous_max_c": 1100,
+      "features": [
+        "Thường vải được phủ thêm các lớp như vermiculite, silicon hoặc nhôm để tăng thêm đặc tính của vải.",
+        "Vải có một lớp sáng bóng trên bề mặt",
+        "Có độ bền kéo rất cao, cao hơn hẳn vải sợi thủy tinh (fiberglass)",
+        "Không bốc cháy khi nhiệt độ môi trường vượt quá ngưỡng chịu đựng (1760°C) hay các ứng dụng có kim loại nóng chảy hoặc hàn.",
+        "Không gây ra hiện tượng nấm mốc khi có hơi ẩm.",
+        "Có khả năng chịu nhiệt cao,thậm chí cao nhất ở các loại vải chống cháy, phù hợp để làm các lớp, áo chịu nhiệt và cách nhiệt.",
+        "Không tạo ra sản phẩm độc hại khi bị đun ở nhiệt độ cao.",
+        "Ít biến dạng về nhiệt, độ co về nhiệt chỉ 3% ở những nhiệt độ cực đoan.",
+        "Hàm lượng SiO2 trên 96%.",
+        "Về nhược điểm, vải silica giòn và dễ gãy, cũng như giá cả thường cao hơn so với các vật liệu khác cùng quy cách."
+      ],
+      "catalogue_tables": [
+        {
+          "id": "vai-silica-chong-chay-chiu-nhiet-t1",
+          "rows": [
+            [
+              "Chiều dài 1 cuộn",
+              "46m và 50m"
+            ],
+            [
+              "Chiều rộng 1 cuộn",
+              "82mm – 1000 mm"
+            ],
+            [
+              "Cấu trúc đan của sợi (weave)",
+              "Trơn (plain) và satin"
+            ],
+            [
+              "Độ bền kéo (N/ 25x100mm)",
+              "Từ 250N đến 1500N"
+            ],
+            [
+              "Lưu ý sử dụng",
+              "Dùng liên tục khi nhiệt độ dưới 1100°C\nDùng đối đa 10 phút khi nhiệt độ cao hơn 1100°C và thấp hơn 1450°C"
+            ],
+            [
+              "Ngưỡng thăng hoa",
+              "1650°C"
+            ]
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    "applications": [
+      "Ứng dụng chống cháy: Làm chăn chống cháy",
+      "Ứng dụng chịu nhiệt: Làm áo bảo hộ trong các ứng dụng hàn ở nhiệt độ rất cao (trên 1000°C)",
+      "Ứng dụng chịu nhiệt: bao quanh vỏ turbin",
+      "Ứng dụng chống ồn: Làm ống giảm thanh ở các ống xả"
+    ],
+    "sources": [
+      {
+        "title": "Vải Silica Chống Cháy Chịu Nhiệt — KIDUCO",
+        "url": "https://www.kiduco.com.vn/vai-silica-chong-chay-chiu-nhiet",
+        "document": "database/sources/kiduco/heat-insulation/vai-silica-chong-chay-chiu-nhiet.txt",
+        "page": null,
+        "accessedAt": "2026-11-26",
+        "notes": "Trang sản phẩm KIDUCO; thông số cần nhà cung cấp xác nhận"
+      }
+    ],
+    "notes": [
+      "Ngưỡng thăng hoa 1650 °C (bảng thông số); đoạn mô tả nêu không bốc cháy khi vượt ngưỡng chịu đựng 1760 °C."
+    ],
+    "updatedAt": "2026-11-26",
+    "images": [
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/vai-silica-chiu-nhiet-chong-chay.png?v=1702953740013",
+        "pageUrl": "https://www.kiduco.com.vn/vai-silica-chong-chay-chiu-nhiet",
+        "title": "Vải Silica Chống Cháy Chịu Nhiệt",
+        "retrievedAt": "2026-11-26"
+      },
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/vai-silica-chiu-nhiet.png?v=1702953896353",
+        "pageUrl": "https://www.kiduco.com.vn/vai-silica-chong-chay-chiu-nhiet",
+        "title": "Vải Silica Chống Cháy Chịu Nhiệt",
+        "retrievedAt": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "vai-silicone-chiu-nhiet-chong-chay-chong-tham-nuoc",
+    "categoryId": "heat-resistant-fabric",
+    "brandId": "kiduco",
+    "name": "Vải silicone chịu nhiệt, chống cháy, chống thấm nước",
+    "model": "Vải Silicone Chịu Nhiệt, Chống Cháy, Chống Thấm Nước",
+    "description": "Vải Silicone chịu nhiệt được tráng phủ hai mặt bằng cao su silicone chống cháy, không chứa các chất halogen hoặc hydro. Nhiệt độ làm việc dao động từ -50 độ C tới 260 độ C. Lớp silicone phủ hai mặt có màu đỏ, màu xám, vải kháng hầu hết với các loại hóa chất, hiệu suất cao.",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "product",
+      "data_authority": "kiduco",
+      "data_authority_note": "Thông số lấy từ trang sản phẩm KIDUCO (hàng nhãn riêng Kiduco, không ghi nhà sản xuất gốc); cần nhà cung cấp xác nhận trước khi cam kết với khách.",
+      "material": "fiberglass",
+      "coating": "silicone",
+      "temperature_limits": [
+        {
+          "label": "Vải sợi thủy tinh phủ silicone",
+          "continuous": {
+            "value": 220,
+            "unit": "°C",
+            "literal": "Nhiệt độ làm việc liên tục 220 độ C"
+          },
+          "peak": {
+            "value": 260,
+            "unit": "°C",
+            "literal": "nhiệt độ chịu tối đa 260 độ C"
+          },
+          "rating": null
+        }
+      ],
+      "temp_continuous_max_c": 220,
+      "features": [
+        "Vải được một lớp cao su Silicone phủ lên bề mặt sợi thủy tinh, tạo nên một loại vải dệt chống cháy hiệu suất cao, có độ tinh khiết tuyệt đối.",
+        "Có độ bền cao so với các tấm vải sợi thủy tinh vô định hình.",
+        "Vải có tính linh hoạt mạnh mẽ được thiết kế để sử dụng với điều kiện nhiệt độ khắc nghiệt.",
+        "Lớp silicone tăng khả năng chịu mài mòn, không cháy lan, thối, mốc hoặc xấu đi và chống lại hầu hết các axit.",
+        "Luôn giữ trạng thái tốt khi nó hoạt động ở 260 độ C trong một thời gian dài.",
+        "Lớp vải thủy tinh bên trong có thể chịu nhiệt độ tối đa 550 độ C.",
+        "Chịu mài mòn cao.",
+        "Kháng hóa chất tốt, chống thấm.",
+        "Tính chất điện môi mạnh."
+      ],
+      "catalogue_tables": [
+        {
+          "id": "vai-silicone-chiu-nhiet-chong-chay-chong-tham-nuoc-t1",
+          "rows": [
+            [
+              "Nhiệt độ chịu đựng",
+              "Nhiệt độ làm việc liên tục 220 độ C, nhiệt độ chịu tối đa 260 độ C"
+            ],
+            [
+              "Độ dãn dài",
+              "300% tới 500% tùy thuộc vào độ cứng silicon"
+            ],
+            [
+              "Chiều dài",
+              "Cuộn 50m, 100m"
+            ],
+            [
+              "Độ dày vải",
+              "0,45mm, 0,75mm, 1mm,1,5mm, 2mm,3mm"
+            ],
+            [
+              "Đặc tính vật liệu",
+              "Chịu mài mòn cao, chịu nhiệt độ cao, cách điện"
+            ],
+            [
+              "Màu sắc",
+              "Màu ghi xám và màu đỏ"
+            ],
+            [
+              "Trọng lượng",
+              "0.8kg/m"
+            ],
+            [
+              "Hóa chất",
+              "Chịu được hóa chất sơn, mạ, không chịu axit, axeton, metanol"
+            ],
+            [
+              "Ứng dụng",
+              "Bao bì bảo vệ hàng hóa, làm băng chuyền, màn che chống cháy, ống gió, khớp nối mềm , rèm cách nhiệt"
+            ],
+            [
+              "Vật liệu",
+              "Fiberglass , Silicone chịu nhiệt"
+            ]
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    "applications": [
+      "Làm khớp nối bù, cổ gió, sản xuất khe co giãn, khớp nối, khớp hơi, ống thổi phi kim và khe co giãn.",
+      "Sử dụng trong sản xuất foam.",
+      "Băng cách điện.",
+      "Rèm cửa an toàn, lều chống cháy, màn che chống cháy.",
+      "Tấm đệm và phân cách.",
+      "Đệm kín cho thực phẩm đóng gói, in ấn, hóa chất và cao su công nghiệp.",
+      "________________",
+      "Địa chỉ: 1 Đường Số 31A, An Phú, Thành phố Thủ Đức, Việt Nam.",
+      "Email: saleadmin@kiduco.com.vn"
+    ],
+    "sources": [
+      {
+        "title": "Vải Silicone Chịu Nhiệt, Chống Cháy, Chống Thấm Nước — KIDUCO",
+        "url": "https://www.kiduco.com.vn/vai-silicone-chiu-nhiet-chong-chay-chong-tham-nuoc",
+        "document": "database/sources/kiduco/heat-insulation/vai-silicone-chiu-nhiet-chong-chay-chong-tham-nuoc.txt",
+        "page": null,
+        "accessedAt": "2026-11-26",
+        "notes": "Trang sản phẩm KIDUCO; thông số cần nhà cung cấp xác nhận"
+      }
+    ],
+    "notes": [],
+    "updatedAt": "2026-11-26",
+    "images": [
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/vai-phu-silicone-chiu-nhiet.webp?v=1754554416977",
+        "pageUrl": "https://www.kiduco.com.vn/vai-silicone-chiu-nhiet-chong-chay-chong-tham-nuoc",
+        "title": "Vải Silicone Chịu Nhiệt, Chống Cháy, Chống Thấm Nước",
+        "retrievedAt": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "vai-soi-gom-chiu-nhiet-cao-kiduco-ceramic-fiber-cloth",
+    "categoryId": "heat-resistant-fabric",
+    "brandId": "kiduco",
+    "name": "Vải sợi gốm (Kiduco Ceramic Fiber Cloth)",
+    "model": "Vải sợi gốm chịu nhiệt cao Kiduco Ceramic Fiber Cloth",
+    "description": "",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "product",
+      "data_authority": "kiduco",
+      "data_authority_note": "Thông số lấy từ trang sản phẩm KIDUCO (hàng nhãn riêng Kiduco, không ghi nhà sản xuất gốc); cần nhà cung cấp xác nhận trước khi cam kết với khách.",
+      "material": "ceramic",
+      "coating": null,
+      "temperature_limits": [
+        {
+          "label": "Style 4400 — gia cố sợi thủy tinh",
+          "continuous": {
+            "value": 850,
+            "unit": "°C",
+            "literal": "1562ºF (850ºC)"
+          },
+          "peak": null,
+          "rating": {
+            "value": 1260,
+            "unit": "°C",
+            "literal": "2300ºF (1260ºC)"
+          }
+        },
+        {
+          "label": "Style 4400S — gia cố thép không gỉ",
+          "continuous": {
+            "value": 1050,
+            "unit": "°C",
+            "literal": "1922ºF (1050ºC)"
+          },
+          "peak": null,
+          "rating": {
+            "value": 1260,
+            "unit": "°C",
+            "literal": "2300ºF (1260ºC)"
+          }
+        }
+      ],
+      "temp_continuous_max_c": 1050,
+      "features": [
+        "Vải sợi gốm chịu nhiệt cao Ceramic Fiber Cloth là một loại vải dệt được sản xuất từ sợi gốm dựa trên alumino-silicate có độ tinh khiết cao, được gia cố bằng sợi thủy tinh hoặc dây thép hợp kim tùy chọn.",
+        "Vải sợi gốm ceramic có màu trắng và không mùi, thích hợp cho các ứng dụng nhiệt độ cao lên đến 2300°F (1260ºC), duy trì độ bền cao.",
+        "Vải ceramic chịu nhiệt, độ ổn định nhiệt cao, dẫn nhiệt thấp, chống sốc nhiệt, chống cháy, sử dụng trong môi trường khắc nghiệt.",
+        "Tương thích với hầu hết các loại hóa chất ăn mòn mạnh, tính ổn định hóa học tuyệt vời, thường được sử dụng trong môi trường axit hoặc kiềm.",
+        "Không độc hại, không mùi, thay thế tốt cho các sản phẩm amiang trong nhiều ứng dụng cách nhiệt và làm kín."
+      ],
+      "catalogue_tables": [
+        {
+          "id": "vai-soi-gom-chiu-nhiet-cao-kiduco-ceramic-fiber-cloth-t1",
+          "rows": [
+            [
+              "Description/Item",
+              "Ceramic Fiber Cloth With Fiber Glass Reinforced",
+              "Ceramic Fiber Cloth With Metal Reinforced"
+            ],
+            [
+              "KIDUCO Style",
+              "4400",
+              "4400S"
+            ],
+            [
+              "Reinforced Material",
+              "Glass Filament",
+              "Stainless Steel"
+            ],
+            [
+              "Classification Temperature",
+              "2300ºF (1260ºC)",
+              "2300ºF (1260ºC)"
+            ],
+            [
+              "Maximum Operating Temperature",
+              "1562ºF (850ºC)",
+              "1922ºF (1050ºC)"
+            ],
+            [
+              "Chemical Stability",
+              "Good",
+              "Good"
+            ],
+            [
+              "Electrical Insualtion Property",
+              "Better",
+              "Good"
+            ],
+            [
+              "Strength",
+              "Good",
+              "Better"
+            ]
+          ]
+        },
+        {
+          "id": "vai-soi-gom-chiu-nhiet-cao-kiduco-ceramic-fiber-cloth-t2",
+          "rows": [
+            [
+              "Description/Item",
+              "Ceramic Fiber Cloth With Fiber",
+              "Ceramic Fiber Cloth With Metal"
+            ],
+            [
+              "KIDUCO Style",
+              "4400",
+              "4400S"
+            ],
+            [
+              "Fiber Diameter",
+              {
+                "text": "2-4 microns",
+                "colspan": 2
+              }
+            ],
+            [
+              "Density",
+              "31.25±0.94 lb/ft3 (500±15 kg/m3)",
+              "31.25±1.88 b/ft3 (500±30 kg/m3)"
+            ],
+            [
+              "Thickness",
+              {
+                "text": "0.06-0.24inch (1.5-6mm)",
+                "colspan": 2
+              }
+            ],
+            [
+              "Width",
+              {
+                "text": "0.79-39.37inch (20-1000mm)",
+                "colspan": 2
+              }
+            ],
+            [
+              "Colour",
+              {
+                "text": "White",
+                "colspan": 2
+              }
+            ],
+            [
+              "Chemical Composition",
+              {
+                "text": "Al2O3 + SiO2: 96%",
+                "colspan": 2
+              }
+            ],
+            [
+              {
+                "text": "Al2O3: 45%",
+                "colspan": 2
+              }
+            ],
+            [
+              {
+                "text": "Fe2O3:",
+                "colspan": 2
+              }
+            ],
+            [
+              "Fiber Diameter",
+              {
+                "text": "2-4 microns",
+                "colspan": 2
+              }
+            ],
+            [
+              "Water Content",
+              {
+                "text": "<1",
+                "colspan": 2
+              }
+            ]
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    "applications": [
+      "Vải sợi gốm Ceramic Fiber Cloth có một loạt các ứng dụng và chủ yếu được sử dụng như chăn an toàn, rèm ngăn, chăn hàn, vỏ bảo vệ và cách điện, tấm chắn, miếng đệm, ống bọc.",
+      "Khi được sử dụng trong các lò công nghiệp, nó có thể đóng vai trò là rào cản nhiệt để phân tách các vùng nhiệt độ khác nhau.",
+      "Khả năng chống ăn mòn axit và kiềm tốt và chống ăn mòn kim loại nóng chảy như nhôm và kẽm. Che chắn bức xạ nhiệt, khe co giãn vải linh hoạt cho đường ống nhiệt độ cao.",
+      "Dùng làm vải bọc cách nhiệt, chất độn khe co giãn nhiệt độ cao, ống khói, ống gia nhiệt đường ống nhiệt độ cao.",
+      "Vải sợi gốm cũng được sử dụng rộng rãi trong hàn, công trình đúc, nhà máy nhôm và thép, nồi hơi cách nhiệt và con dấu, nhà máy đóng tàu, nhà máy lọc dầu, nhà máy điện và nhà máy hóa chất."
+    ],
+    "sources": [
+      {
+        "title": "Vải sợi gốm chịu nhiệt cao Kiduco Ceramic Fiber Cloth — KIDUCO",
+        "url": "https://www.kiduco.com.vn/vai-soi-gom-chiu-nhiet-cao-kiduco-ceramic-fiber-cloth",
+        "document": "database/sources/kiduco/heat-insulation/vai-soi-gom-chiu-nhiet-cao-kiduco-ceramic-fiber-cloth.txt",
+        "page": null,
+        "accessedAt": "2026-11-26",
+        "notes": "Trang sản phẩm KIDUCO; thông số cần nhà cung cấp xác nhận"
+      }
+    ],
+    "notes": [],
+    "updatedAt": "2026-11-26",
+    "images": [
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/high-temperature-material-kiduco-h0303-ceramic-fiber-cloth.jpg?v=1594862581937",
+        "pageUrl": "https://www.kiduco.com.vn/vai-soi-gom-chiu-nhiet-cao-kiduco-ceramic-fiber-cloth",
+        "title": "Vải sợi gốm chịu nhiệt cao Kiduco Ceramic Fiber Cloth",
+        "retrievedAt": "2026-11-26"
+      },
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/high-temperature-material-kiduco-h0303-ceramic-fiber-cloth-1.jpg?v=1594862585903",
+        "pageUrl": "https://www.kiduco.com.vn/vai-soi-gom-chiu-nhiet-cao-kiduco-ceramic-fiber-cloth",
+        "title": "Vải sợi gốm chịu nhiệt cao Kiduco Ceramic Fiber Cloth",
+        "retrievedAt": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "vermiculite-coated-silica-fabric",
+    "categoryId": "heat-resistant-fabric",
+    "brandId": "kiduco",
+    "name": "Vải silica phủ vermiculite (Vermiculite Coated Silica Fabric)",
+    "model": "Vermiculite Coated Silica Fabric",
+    "description": "Vải Silica bọc Vermiculite là dòng vật liệu chịu nhiệt được chế tạo đặc biệt để tăng khả năng chống tia lửa và kim loại nóng chảy ở nhiệt độ cao, đồng thời vẫn giữ được chất lượng linh hoạt, dễ di chuyển, đa năng và dễ sử dụng. Chúng hỗ trợ nhiệt độ hoạt động liên tục là 1400°C với nhiệt độ tối đa ở 1850°C. Lớp vermiculite giúp vải có thêm khả năng chống mài mòn.",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "product",
+      "data_authority": "kiduco",
+      "data_authority_note": "Thông số lấy từ trang sản phẩm KIDUCO (hàng nhãn riêng Kiduco, không ghi nhà sản xuất gốc); cần nhà cung cấp xác nhận trước khi cam kết với khách.",
+      "material": "silica",
+      "coating": "vermiculite",
+      "temperature_limits": [
+        {
+          "label": "Vải silica phủ vermiculite",
+          "continuous": {
+            "value": 1100,
+            "unit": "°C",
+            "literal": "Có thể sử dụng liên tục ở môi trường 2000°F / 1100°C"
+          },
+          "peak": {
+            "value": 1650,
+            "unit": "°C",
+            "literal": "Nhiệt độ nóng chảy: 3000°F / 1650°C"
+          },
+          "rating": null
+        }
+      ],
+      "temp_continuous_max_c": 1100,
+      "features": [
+        "Vải có một lớp phân tán vermiculite đặc chế, tinh mịn bao bọc quanh vải silica, giúp tăng đáng kể khả năng chịu mài mòn và nhiệt độ. Qua nhiều thử nghiệm đốt cháy, vải silica phủ vermiculite vẫn giữ nguyên tính toàn vẹn sau khi tiếp xúc với đèn khò propane trong 60 phút ở nhiệt độ 2000°F / 1100°C.",
+        "Lớp phủ vermiculite tăng khả năng chống mài mòn và độ bền của vải.",
+        "Sản xuất từ sợi silica có độ tinh khiết cao.",
+        "Có thể sử dụng liên tục ở môi trường 2000°F / 1100°C.",
+        "Nhiệt độ nóng chảy: 3000°F / 1650°C.",
+        "Độ dẫn nhiệt: 0,3385 W/mk (Btu in./hr/ft²°F).",
+        "Độ phát xạ ở 1093°C – 0,8",
+        "Hàm lượng SiO2 ≥96%, độ co nhiệt <13%.",
+        "Khả năng chống mài mòn cao và độ bền kéo lớn.",
+        "Khả năng chống bức xạ tuyệt vời.",
+        "Cung cấp khả năng bảo vệ chống xuyên thủng từ kim loại nóng chảy và tia lửa hàn.",
+        "Đây là một loại vải chịu nhiệt độ cực cao, cực kỳ linh hoạt và chỉ bị sờn nhẹ khi cắt. Vải được sử dụng trong hầu hết các ngành công nghiệp để bảo vệ tối đa trước nhiệt độ cao."
+      ],
+      "catalogue_tables": [
+        {
+          "id": "vermiculite-coated-silica-fabric-t1",
+          "rows": [
+            [
+              "Độ dày lớp silica\n(mm)",
+              "Tỷ trọng silica\n( g/m2 )",
+              "Tỷ trọng vermiculite\n( g/m2 )",
+              "Độ rộng\n(mm)",
+              "Chiều dài\n(m)"
+            ],
+            [
+              "0.8",
+              "600",
+              "30",
+              "914 & 1000",
+              "46 & 50"
+            ],
+            [
+              "1.3",
+              "1100",
+              "30",
+              "914 & 1000",
+              "46 & 50"
+            ],
+            [
+              "1.4",
+              "1220",
+              "30",
+              "914",
+              "46"
+            ]
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    "applications": [
+      "Chăn bảo vệ tia lửa hàn: Các tấm vải được sử dụng như một lớp chăn bảo vệ, có tác dụng ngăn tia lửa hàn gây cháy hoặc làm hư hỏng các vật liệu xung quanh.",
+      "Miếng lót cho thợ sửa chữa đường ống: Vật liệu được dùng để làm miếng lót bảo vệ, chống lại tác động của nhiệt khi các kỹ sư đang sửa chữa đường ống làm việc với các thiết bị nhiệt độ cao.",
+      "Bảo vệ chống cháy: Vải có thể được sử dụng để làm lớp bảo vệ cho các khu vực hoặc thiết bị có nguy cơ cháy nổ cao, đảm bảo an toàn cho người và thiết bị.",
+      "Vật liệu bọc cách nhiệt: Dùng để bọc bảo vệ cách nhiệt cho các thiết bị công nghiệp trong nhà máy, đảm bảo hiệu suất hoạt động ở nhiệt độ cao.",
+      "Làm gioăng vải chịu nhiệt: Trong các hệ thống kín, những miếng đệm được bọc vải phủ vermiculite đảm bảo khả năng chịu nhiệt và chống mài mòn trong các thiết bị hoạt động ở nhiệt độ khắc nghiệt."
+    ],
+    "sources": [
+      {
+        "title": "Vermiculite Coated Silica Fabric — KIDUCO",
+        "url": "https://www.kiduco.com.vn/vermiculite-coated-silica-fabric",
+        "document": "database/sources/kiduco/heat-insulation/vermiculite-coated-silica-fabric.txt",
+        "page": null,
+        "accessedAt": "2026-11-26",
+        "notes": "Trang sản phẩm KIDUCO; thông số cần nhà cung cấp xác nhận"
+      }
+    ],
+    "notes": [],
+    "updatedAt": "2026-11-26",
+    "images": [
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/vermiculite-coated-silica-fabric.jpg?v=1727061589163",
+        "pageUrl": "https://www.kiduco.com.vn/vermiculite-coated-silica-fabric",
+        "title": "Vermiculite Coated Silica Fabric",
+        "retrievedAt": "2026-11-26"
+      },
+      {
+        "url": "https://bizweb.dktcdn.net/100/278/568/products/vai-silica-boc-vermiculite.jpg?v=1727061589637",
+        "pageUrl": "https://www.kiduco.com.vn/vermiculite-coated-silica-fabric",
+        "title": "Vermiculite Coated Silica Fabric",
+        "retrievedAt": "2026-11-26"
+      }
+    ]
+  }
+]

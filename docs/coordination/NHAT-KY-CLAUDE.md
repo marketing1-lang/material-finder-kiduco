@@ -13,6 +13,20 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-11-26 · Claude (vật liệu chịu nhiệt: 6 danh mục cách nhiệt lên app)
+- Đã làm (chủ dự án: "Bổ sung tất cả sản phẩm chịu nhiệt"; chọn nguồn trang KIDUCO, bỏ bông gốm, Claude làm hết):
+  - Đọc 27 trang sản phẩm chịu nhiệt trên kiduco.com.vn (`tools/import-kiduco-heat-insulation.py` → `database/_incoming/heat-insulation/kiduco-pages.json`; bản lưu nội dung chính `database/sources/kiduco/heat-insulation/*.txt`).
+  - Phân loại, rà tay trong `curation.json`: nhiệt độ tách liên tục / ngắn hạn-môi trường / phân loại, mỗi giá trị có câu trích được kiểm tra nằm trên trang.
+  - `tools/build-heat-insulation-catalog.js` ghi 6 danh mục: vải 9, băng 6, dây 5, ống bảo ôn 5, kính 1, áo 1 (1.074 sản phẩm).
+  - Thiết kế `docs/superpowers/specs/2026-11-26-heat-insulation-app-design.md`. Một finder dùng chung `app/heat-insulation-finder.js` cho 6 dòng menu; builder `tools/build-heat-insulation-data.js`.
+- Còn dở / bỏ qua và lý do:
+  - Nguồn chỉ là trang KIDUCO (hàng nhãn riêng), chưa có catalogue nhà sản xuất gốc: mọi bản ghi ghi "cần nhà cung cấp xác nhận".
+  - Các trang KIDUCO ghi khác nhau cho sợi thủy tinh (593 / 573 / 550 / 537 °C): giữ nguyên từng trang.
+  - "Vải silica co rút sẵn" không có giới hạn nhiệt trên trang. Áo cách nhiệt duy nhất là áo trùm turbo / động cơ, trang không nêu dùng cho van / bích.
+  - 4 mã bông gốm (tấm, chăn, giấy, khối) bỏ qua theo quyết định chủ dự án.
+- Kiểm tra: `tools/tests/heat-insulation-data.test.js` 5 test; `test-heat-insulation-ui.js` đạt; cập nhật test menu / so sánh / trích dẫn; `node tools/run-tests.js` 35/35 bước đạt; validator 1.074 sản phẩm / 40 hãng.
+- Yêu cầu cho bên kia: chủ dự án — nếu có catalogue / datasheet nhà cung cấp gốc của hàng Kiduco, đặt vào `database/sources/kiduco/` để đối chiếu thông số.
+
 ### 2026-11-26 · Claude (khớp nối xoay: làm nốt phần của Codex, đưa lên app)
 - Đã làm (chủ dự án: "Làm nốt phần của codex"):
   - Merge nhánh `codex/rotary-joint-research` (`c29e671`), rồi làm Task 5: đếm lại `index.json` (125 họ, 248 bảng, 1.993 hàng); script kiểm tra cấu trúc / nguồn không ra lỗi.
