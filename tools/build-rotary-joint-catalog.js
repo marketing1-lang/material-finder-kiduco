@@ -116,6 +116,9 @@ function imagesOf(f, brandId, sources, crops) {
       crops.push({ file, document: doc, page: src.pdfPage, bbox: src.region.bbox, unit: src.region.unit || 'pt', kind: im.kind });
       if (rejected.has(file)) continue;
       out.push({ file, ...(pageUrl && /^https:/.test(pageUrl) ? { pageUrl } : {}), document: doc, page: src.pdfPage, title: `${clean(im.caption || f.name)} — ảnh trong catalogue (trang PDF ${src.pdfPage})`, kind: im.kind, retrievedAt: '2026-11-20' });
+    } else if (brandId === 'tengzhou-daxuan' && im.url && fs.existsSync(path.join(ROOT, 'app', 'assets', 'rotary-joint', `${f.id}.webp`)) && pageUrl && /^https:/.test(pageUrl)) {
+      // made-in-china chặn hiện ảnh từ trang khác: ảnh gallery đã tải về (chủ dự án đồng ý 2026-11-26), giữ link gốc
+      out.push({ file: `assets/rotary-joint/${f.id}.webp`, pageUrl, sourceUrl: im.url, title: clean(im.caption || f.name), kind: im.kind, retrievedAt: '2026-11-26' });
     } else if (im.url && /^https:/.test(im.url) && pageUrl && /^https:/.test(pageUrl)) {
       out.push({ url: im.url, pageUrl, title: clean(im.caption || f.name), kind: im.kind, retrievedAt: '2026-11-20' });
     }

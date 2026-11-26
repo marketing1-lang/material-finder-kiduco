@@ -56,7 +56,7 @@ async function scenario() {
     planned: !document.getElementById('linePlaceholder').hidden,
     cardCount: cards().length,
     cardsWithPhoto: cards().filter(c => c.querySelector('.material-image img')).length,
-    daxuanPhotos: cards().filter(c => c.dataset.productId.startsWith('daxuan-') && c.querySelector('.material-image img')).length,
+    daxuanPhotos: cards().filter(c => c.dataset.productId.startsWith('daxuan-') && c.querySelector('.material-image img[src^="data:image/webp"]')).length,
     inlinePhotos: cards().filter(c => c.querySelector('.material-image img[src^="data:image/webp"]')).length,
     compareButtons: host.querySelectorAll('#rotaryCards [data-compare-id]').length,
     outline: [...filters.querySelectorAll('.criteria-group-title, .gland-field > span')].map(el => (el.matches('.criteria-group-title') ? '# ' : '') + el.textContent.replace(/\s+/g, ' ').trim()),
@@ -136,8 +136,8 @@ function check(r) {
   assert.equal(r.resultsVisible, true);
   assert.equal(r.planned, false, 'line is active, not a placeholder');
   assert.equal(r.cardCount, 125);
-  assert.ok(r.cardsWithPhoto >= 90, `photos: ${r.cardsWithPhoto}`); // ảnh Daxuan (made-in-china chặn tải từ trang khác) chưa dùng
-  assert.equal(r.daxuanPhotos, 0, 'no broken hotlinked Daxuan photos');
+  assert.ok(r.cardsWithPhoto >= 105, `photos: ${r.cardsWithPhoto}`);
+  assert.equal(r.daxuanPhotos, 14, 'Daxuan gallery photos are embedded (made-in-china blocks hotlinking)');
   assert.ok(r.inlinePhotos >= 30, `catalogue crops embedded: ${r.inlinePhotos}`);
   assert.equal(r.compareButtons, 125);
   assert.deepEqual(r.outline, ['# Điều kiện vận hành', 'Môi chất', 'Áp suất làm việc (bar)', 'Tốc độ quay (vòng/phút)', 'Nhiệt độ (°C)', '# Kích thước và cấu hình', 'Cỡ danh nghĩa (DN)', 'Số đường', 'Kiểu đầu nối', '# Hãng', 'Hãng sản xuất', 'KIDUCO đang bán']);

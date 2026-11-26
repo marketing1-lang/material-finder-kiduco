@@ -22,7 +22,7 @@ Mẫu một mục (mới nhất ở trên cùng):
   - Bản dịch `translations.vi.json` (193 mục + cụm từ cho tiêu đề bảng). Builder `tools/build-rotary-joint-data.js`, finder `app/rotary-joint-finder.js`, gắn vào `app.js` / `index.template` / `styles.css` / `INLINE_IMAGE_FILES`.
   - Validator nhận ảnh cắt từ PDF lưu trong `database/sources/` khi trang hãng không có https (KJC).
 - Còn dở / bỏ qua và lý do:
-  - Chưa có ảnh cho 14 họ Daxuan: made-in-china chặn tải ảnh từ trang khác, bản lưu trang không chứa ảnh; muốn có ảnh phải tải về (cần chủ dự án đồng ý).
+  - Ảnh 14 họ Daxuan: made-in-china chặn hiện ảnh từ trang khác và bản lưu trang không chứa ảnh; chủ dự án đồng ý ("Ok") nên đã tải 14 ảnh gallery (1,5 MB gốc → 240 KB webp) về `app/assets/rotary-joint/daxuan-*.webp`, database giữ link gốc (`sourceUrl`). Đã xem từng ảnh: đúng sản phẩm, chỉ có watermark của hãng, không có băng rôn quảng cáo.
   - Mâu thuẫn tốc độ Deublin 1005 (3.500 / 35.000 vòng/phút) cần hỏi hãng.
   - Không chạy review độc lập riêng như kế hoạch Codex bước 5.5; thay bằng kiểm tra cấu trúc và test dữ liệu.
   - Các quyết định khác ghi ở mục 9b của thiết kế.

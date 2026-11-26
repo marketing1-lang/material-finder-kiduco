@@ -184,7 +184,7 @@ Chủ dự án giao Claude làm luôn phần dữ liệu và code ("Làm nốt p
 - **Ảnh**:
   - Deublin ưu tiên ảnh web hãng. Ảnh cắt từ catalogue tự xén phần chữ; 5 ảnh không dùng được bị loại, có lý do.
   - KJC lấy ảnh cắt từ PDF đã lưu. Trang KJC chỉ có http, nên validator chấp nhận `document` (bản lưu trong `database/sources/`) thay cho `pageUrl`.
-  - Ảnh Daxuan trên made-in-china không tải được từ trang khác, và bản lưu trang không chứa ảnh, nên thẻ Daxuan hiện ô ảnh trống. Muốn có ảnh phải tải 14 ảnh (cần chủ dự án đồng ý).
+  - Ảnh Daxuan trên made-in-china không hiện được khi nhúng từ trang khác, và bản lưu trang không chứa ảnh. Chủ dự án đồng ý tải 14 ảnh gallery về `app/assets/rotary-joint/`; ảnh được nhúng vào HTML, database giữ link gốc.
 - **Bộ lọc tốc độ / nhiệt độ khi chưa chọn môi chất**: họ qua nếu có ít nhất một môi chất thỏa mọi số đã nhập. Ô áp suất khóa cho đến khi chọn môi chất.
 - 32 họ (đều là Deublin) nguồn công khai chưa có số vận hành, hiện mục "Chưa công bố" và không qua bộ lọc số.
 
