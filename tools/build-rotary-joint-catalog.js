@@ -69,7 +69,7 @@ function literalTable(t, extra = {}) {
     source_id: src.sourceId || null,
     page: Number.isInteger(src.pdfPage) ? src.pdfPage : null,
     printed_page: src.printedPage ?? null,
-    columns: Array.isArray(t.columns) && t.columns.some(Boolean) ? t.columns.map((c) => (c == null ? '' : String(c))) : null,
+    columns: Array.isArray(t.columns) && t.columns.some(Boolean) ? t.columns.map((c) => clean(c)) : null,
     rows: (t.rows || []).map((r) => ({ id: r.rowId || String(r.row), cells: (r.cells || []).map((c) => (typeof c === 'object' && c ? String(c.text ?? '') : c == null ? '' : String(c))) })),
     ...(t.conditions && t.conditions.length ? { conditions: t.conditions } : {}),
     ...(t.unitLiteral ? { unit: t.unitLiteral } : {}),
@@ -175,6 +175,15 @@ function buildRecord(f, brand, ledger, sources, sharedTables, review, crops) {
     }
   }
 
+  // bảng làm nguồn cho một giới hạn luôn có mặt trong bản ghi (để trích dẫn được)
+  if (brand.kind !== 'daxuan') {
+    const have = new Set(tables.map((t) => t.id));
+    for (const l of limits) for (const q of ['pressure_max', 'speed_max', 'temp_max']) {
+      const tid = l[q] && String(l[q].source_row).split('#')[0];
+      if (tid && !have.has(tid) && sharedTables.has(tid)) { tables.push(literalTable(sharedTables.get(tid), { shared: true })); have.add(tid); }
+    }
+  }
+
   // nhận dạng cấu hình
   const spec = f.specifications || {};
   const text = [f.name, f.model, f.series, f.subtype, ...(spec.configurationsLiteral || []), ...(spec.connectionsLiteral || []),
@@ -228,7 +237,7 @@ function buildRecord(f, brand, ledger, sources, sharedTables, review, crops) {
       operating_limits: limits,
       configurations_literal: spec.configurationsLiteral || [],
       connections_literal: spec.connectionsLiteral || [],
-      features: tables.length ? [...new Set((f.catalogueTables || []).flatMap((t) => (t.rows || []).flatMap((r) => r.features || [])).map(clean).filter((x) => x && !/[ㄱ-힝]/.test(x)))] : [],
+      features: tables.length ? [...new Set((f.catalogueTables || []).flatMap((t) => (t.rows || []).flatMap((r) => r.features || [])).map((x) => clean(x).replace(/^[•\-–]\s*/, '')).filter((x) => x && !/[ㄱ-힝]/.test(x)))] : [],
       catalogue_tables: tables,
       charts,
       warnings: warningsOf(f, ledger),
@@ -280,7 +289,6 @@ function main() {
   const withLimits = records.filter((r) => r.specifications.operating_limits.length).length;
   console.log(`${records.length} họ; ${withLimits} có giới hạn vận hành; ${records.filter((r) => r.images.length).length} có ảnh; ${crops.length} ảnh cần cắt từ PDF`);
   if (process.argv.includes('--check')) return;
-  for (const r of records) for (const s of r.sources) delete s.sourceId;
   fs.writeFileSync(path.join(CATALOG, 'products.json'), `${JSON.stringify(records, null, 2)}\n`);
   fs.writeFileSync(path.join(INCOMING, 'image-crops.json'), `${JSON.stringify(crops, null, 2)}\n`);
   console.log(`Đã ghi ${path.relative(ROOT, path.join(CATALOG, 'products.json'))} (${(fs.statSync(path.join(CATALOG, 'products.json')).size / 1048576).toFixed(1)} MB)`);

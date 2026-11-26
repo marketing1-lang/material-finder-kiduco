@@ -169,6 +169,25 @@ Theo khuôn các dòng mới (màng bơm, Cardan):
 - `node tools/run-tests.js` đạt toàn bộ; `node tools/build/build-standalone-html.js --check` khớp.
 - Ghi nhật ký kèm "Yêu cầu cho bên kia: Claude rà soát". Claude rà soát giao diện so với thiết kế này.
 
+## 9b. Quyết định khi làm (Claude, 2026-11-26)
+
+Chủ dự án giao Claude làm luôn phần dữ liệu và code ("Làm nốt phần của codex"). Những điểm khác hoặc chi tiết hơn so với mục 4–7:
+
+- **Dạng `operating_limits`**: mỗi phần tử là một môi chất, gồm `pressure_max` / `speed_max` / `temp_max`, mỗi đại lượng có `literal` và `source_row` riêng, thay vì "một môi chất + một hàng nguồn". Lý do: áp suất, tốc độ, nhiệt độ thường nằm ở các hàng khác nhau. Giá trị lọc là số lớn nhất của hàng nguồn ("tùy model"); literal giữ đủ nhóm model nên không tách `applies_to_models`. Nếu sai: bộ lọc giữ một họ khi chỉ một nhóm model đạt, điều đã ghi trong ghi chú trên màn hình.
+- **Bóc theo quy tắc**: dùng `tools/lib/rotary-joint-limits.js`, rà tay từng họ; chỗ sửa tay ghi trong `database/_incoming/rotary-joint/operating-limits-review.json` kèm lý do. Các quy tắc:
+  - Giá trị ghi rõ môi chất thắng giá trị chung.
+  - Bảng có hàng "Media" thì áp suất chung chỉ áp cho môi chất lỏng; khí và MQL chỉ nhận số ghi riêng ("Air up to 10 bar").
+  - Môi chất lấy theo tên mục hoặc tên tài liệu ("for Steam", "Hot Media").
+  - Bảng dùng chung chỉ lấy dòng có model của họ.
+- **Mâu thuẫn nguồn Deublin 1005**: catalogue GI254 ghi 3.500 vòng/phút, brochure Automation ghi 35.000. Bộ lọc dùng catalogue kỹ thuật, hai số đều hiện trong ghi chú.
+- **Cỡ KJC "A"**: ánh xạ sang DN theo đúng số (15A = DN15), ghi trong `notes`.
+- **Ảnh**:
+  - Deublin ưu tiên ảnh web hãng. Ảnh cắt từ catalogue tự xén phần chữ; 5 ảnh không dùng được bị loại, có lý do.
+  - KJC lấy ảnh cắt từ PDF đã lưu. Trang KJC chỉ có http, nên validator chấp nhận `document` (bản lưu trong `database/sources/`) thay cho `pageUrl`.
+  - Ảnh Daxuan trên made-in-china không tải được từ trang khác, và bản lưu trang không chứa ảnh, nên thẻ Daxuan hiện ô ảnh trống. Muốn có ảnh phải tải 14 ảnh (cần chủ dự án đồng ý).
+- **Bộ lọc tốc độ / nhiệt độ khi chưa chọn môi chất**: họ qua nếu có ít nhất một môi chất thỏa mọi số đã nhập. Ô áp suất khóa cho đến khi chọn môi chất.
+- 32 họ (đều là Deublin) nguồn công khai chưa có số vận hành, hiện mục "Chưa công bố" và không qua bộ lọc số.
+
 ## 10. Để người làm tự quyết
 
 - Tên và nhãn tiếng Việt của loại khớp; cách gom subtype KJC / Daxuan vào `kind`.

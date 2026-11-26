@@ -3981,3 +3981,17 @@ sup.cite { font-size: .72em; line-height: 0; margin-left: 2px; color: var(--mute
   .gland-card-footer { flex-direction: column; }
   .gland-card-footer button { width: 100%; }
 }
+
+/* Khớp nối xoay (app/rotary-joint-finder.js) */
+#rotaryResults, #rotaryResults .materials-scroll-pane { min-width: 0; max-width: 100%; }
+.rotary-hint { display: block; margin-top: 2px; color: var(--muted, #5f6b7a); font-size: .78rem; }
+.rotary-limits-table, .rotary-catalogue-table { width: 100%; border-collapse: collapse; }
+.profile-section-card .ps-body .rotary-limits-table td, .profile-section-card .ps-body .rotary-catalogue-table td { white-space: normal; vertical-align: top; min-width: 56px; }
+.rotary-limits-table tr.is-highlight td { background: rgba(255, 196, 0, .16); }
+.rotary-limits-table tr.is-muted td { opacity: .5; }
+.rotary-catalogue-table.is-collapsed .rotary-extra-row { display: none; }
+.rotary-expand { margin: 4px 0 10px; }
+@media print { .rotary-catalogue-table.is-collapsed .rotary-extra-row { display: table-row; } .rotary-expand { display: none; } }
+.rotary-detail-dialog .detail-layout > *, .rotary-detail-dialog .detail-main-content, .rotary-detail-dialog .profile-section-card, .rotary-detail-dialog .ps-body { min-width: 0; max-width: 100%; }
+.rotary-detail-dialog .wide-table-wrap { max-width: 100%; overflow-x: auto; }
+.rotary-literal { color: var(--muted, #5f6b7a); }

@@ -26,7 +26,7 @@ const chrome = spawn(chromePath, [
 ], { stdio: 'ignore' });
 
 const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
-const LINES = ['gasket_sheet', 'gland_packing', 'spiral_wound_gasket', 'seal', 'cinchseal', 'bearing_isolator', 'coupling_insert', 'shaft_coupling', 'locking_assembly', 'nozzle', 'gear_motor', 'oxygen_burning_equipment', 'cable_drag_chain', 'steel_hydraulics_metallurgy', 'cardan_shaft', 'steel_equipment', 'rubber_diaphragm'];
+const LINES = ['gasket_sheet', 'gland_packing', 'spiral_wound_gasket', 'seal', 'cinchseal', 'bearing_isolator', 'coupling_insert', 'shaft_coupling', 'locking_assembly', 'nozzle', 'gear_motor', 'oxygen_burning_equipment', 'cable_drag_chain', 'steel_hydraulics_metallurgy', 'cardan_shaft', 'steel_equipment', 'rubber_diaphragm', 'rotary_joint'];
 
 async function connect(filter) {
   for (let attempt = 0; attempt < 80; attempt += 1) {

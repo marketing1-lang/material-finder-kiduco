@@ -13,6 +13,22 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-11-26 · Claude (khớp nối xoay: làm nốt phần của Codex, đưa lên app)
+- Đã làm (chủ dự án: "Làm nốt phần của codex"):
+  - Merge nhánh `codex/rotary-joint-research` (`c29e671`), rồi làm Task 5: đếm lại `index.json` (125 họ, 248 bảng, 1.993 hàng); script kiểm tra cấu trúc / nguồn không ra lỗi.
+  - Bóc giới hạn vận hành theo môi chất (`tools/lib/rotary-joint-limits.js`, rà tay từng họ, sửa tay có lý do trong `operating-limits-review.json`): 93/125 họ có giới hạn; 32 họ Deublin nguồn công khai chưa có số.
+  - Đưa 125 họ vào `database/catalogs/industrial/rotary-joint/` bằng `tools/build-rotary-joint-catalog.js`; đăng ký 3 hãng (40 hãng, 1.047 sản phẩm).
+  - Ảnh: cắt 32 ảnh từ catalogue PDF đã lưu (`tools/crop-rotary-joint-images.py`, tự xén phần chữ, loại 5 ảnh hỏng); dùng 62 ảnh web Deublin.
+  - Bản dịch `translations.vi.json` (193 mục + cụm từ cho tiêu đề bảng). Builder `tools/build-rotary-joint-data.js`, finder `app/rotary-joint-finder.js`, gắn vào `app.js` / `index.template` / `styles.css` / `INLINE_IMAGE_FILES`.
+  - Validator nhận ảnh cắt từ PDF lưu trong `database/sources/` khi trang hãng không có https (KJC).
+- Còn dở / bỏ qua và lý do:
+  - Chưa có ảnh cho 14 họ Daxuan: made-in-china chặn tải ảnh từ trang khác, bản lưu trang không chứa ảnh; muốn có ảnh phải tải về (cần chủ dự án đồng ý).
+  - Mâu thuẫn tốc độ Deublin 1005 (3.500 / 35.000 vòng/phút) cần hỏi hãng.
+  - Không chạy review độc lập riêng như kế hoạch Codex bước 5.5; thay bằng kiểm tra cấu trúc và test dữ liệu.
+  - Các quyết định khác ghi ở mục 9b của thiết kế.
+- Kiểm tra: `tools/tests` 117/117 (gồm `rotary-joint-data.test.js` 9 test); `test-rotary-joint-build.js`, `test-rotary-joint-ui.js` đạt; `node tools/run-tests.js` 34/34 bước đạt; validator 1.047 sản phẩm / 40 hãng; `build-standalone-html.js --check` khớp.
+- Yêu cầu cho bên kia: Codex — nhánh `codex/rotary-joint-research` đã merge; worktree `.worktrees/rotary-joint-research` còn thư mục `tmp/` 1,3 GB, Codex tự dọn. Không cần làm tiếp phần khớp nối xoay.
+
 ### 2026-11-26 · Claude (thiết kế khớp nối xoay lên app)
 - Đã làm: đọc dữ liệu nghiên cứu trên nhánh `codex/rotary-joint-research` (`6a6c64b`, chỉ đọc), gồm KJC 13 họ, Daxuan 14 họ, Deublin 98 họ, rồi viết `docs/superpowers/specs/2026-11-26-rotary-joint-app-design.md`. Một bản ghi là một họ. Bộ lọc bắt buộc chọn môi chất trước, và áp suất / tốc độ / nhiệt độ chỉ so với giới hạn của đúng môi chất và nhóm model đó (`operating_limits`). Quy đổi về bar chỉ để so sánh, luôn hiện kèm literal nguồn. Chi tiết gồm bảng giới hạn theo môi chất, bảng model thu gọn có nút "Hiện đủ", mục "Chưa công bố" và nguồn [n].
 - Còn dở / bỏ qua và lý do: không sửa file nào của Codex. Phát hiện chính: Deublin chưa có dải áp suất / tốc độ / nhiệt độ chuẩn hóa (chỉ có cỡ DN), nên nếu không bổ sung `operating_limits` thì bộ lọc sẽ bỏ sót 98 họ. Task 5 (đối chiếu, review, bàn giao) của kế hoạch Codex chưa làm; `index.json` còn `families: 0`.

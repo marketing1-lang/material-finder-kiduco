@@ -39,7 +39,7 @@ async function pageTarget() {
 async function scenario() {
   const wait = ms => new Promise(r => setTimeout(r, ms));
   for (let i = 0; i < 60 && !document.querySelector('[data-line-id="gasket_sheet"]'); i += 1) await wait(200);
-  const LINES = { gasket_sheet: /C-4430/, spiral_wound_gasket: /MAXIFLEX/, gland_packing: /K10/, seal: /./, cinchseal: /7520/, bearing_isolator: /FLOOD/, shaft_coupling: /Gear/, coupling_insert: /ROTEX 14/, locking_assembly: /./, cardan_shaft: /UB/, gear_motor: /./, cable_drag_chain: /CK07/, nozzle: /./, rubber_diaphragm: /Rolling/, oxygen_burning_equipment: /./, steel_hydraulics_metallurgy: /Coolectro/, steel_equipment: /Mold Level/ };
+  const LINES = { gasket_sheet: /C-4430/, spiral_wound_gasket: /MAXIFLEX/, gland_packing: /K10/, seal: /./, cinchseal: /7520/, bearing_isolator: /FLOOD/, shaft_coupling: /Gear/, coupling_insert: /ROTEX 14/, locking_assembly: /./, cardan_shaft: /UB/, gear_motor: /./, cable_drag_chain: /CK07/, nozzle: /./, rubber_diaphragm: /Rolling/, rotary_joint: /57 Series/, oxygen_burning_equipment: /./, steel_hydraulics_metallurgy: /Coolectro/, steel_equipment: /Mold Level/ };
   const out = {};
   for (const [id, pattern] of Object.entries(LINES)) {
     document.querySelector(`[data-line-id="${id}"]`).click(); await wait(600);
