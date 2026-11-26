@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Sửa tay giới hạn vận hành sau khi rà soát kết quả bóc tự động (tools/lib/rotary-joint-limits.js). Mỗi mục ghi lý do và hàng nguồn. Dùng bởi tools/build-rotary-joint-catalog.js.",
+  "reviewedBy": "Claude, 2026-11-26",
+  "rejectImages": {
+    "assets/rotary-joint/deublin-20609.webp": "Vùng ghi trong ledger là đoạn văn bản, không có ảnh sản phẩm.",
+    "assets/rotary-joint/deublin-73xxx.webp": "Ảnh công trường khoan và đoạn văn bản, không phải ảnh khớp xoay.",
+    "assets/rotary-joint/deublin-cm-b-combo.webp": "Vùng cắt trống (chỉ có đường kích thước).",
+    "assets/rotary-joint/deublin-fg-gs.webp": "Ảnh bị cắt lệch, lẫn đoạn văn bản.",
+    "assets/rotary-joint/deublin-ladle-turret.webp": "Chỉ thấy một đoạn ống, không nhận ra sản phẩm."
+  },
+  "families": {
+    "deublin-1005": {
+      "set": {
+        "air.speed": { "value": 3500, "literal": "Maximum Speed: 3,500 RPM | 3,500 /min", "source_row": "de-8d45e9a3d7cd-p026-b01#de-8d45e9a3d7cd-p026-b01-r009" },
+        "hydraulic-oil.speed": { "value": 3500, "literal": "Maximum Speed: 3,500 RPM | 3,500 /min", "source_row": "de-8d45e9a3d7cd-p026-b01#de-8d45e9a3d7cd-p026-b01-r009" }
+      },
+      "note": "Hai tài liệu Deublin ghi khác nhau về tốc độ của 1005 dùng khí / dầu thủy lực: catalogue kỹ thuật GI254 (trang 26) ghi 3.500 vòng/phút, brochure Automation (trang 2) ghi 35.000 vòng/phút. Bộ lọc dùng số của catalogue kỹ thuật; cần hỏi hãng trước khi chọn cho tốc độ trên 3.500 vòng/phút."
+    }
+  }
+}

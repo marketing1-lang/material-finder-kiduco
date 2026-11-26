@@ -110,13 +110,16 @@ function validateProduct(product, category, brands, productIds, productIndex, er
     product.sources.forEach((source, index) => validateSource(source, prefix, index, errors));
   }
   /* images: ảnh thực tế của hãng. Hoặc url (link ảnh trên web hãng), hoặc file (ảnh cắt từ PDF của hãng,
-     lưu trong app/assets/ và nhúng vào HTML khi build). pageUrl luôn là trang/PDF gốc chứa ảnh. */
+     lưu trong app/assets/ và nhúng vào HTML khi build). pageUrl luôn là trang/PDF gốc chứa ảnh.
+     Ảnh cắt từ PDF mà trang hãng không có https (vd. KJC): thay pageUrl bằng document = bản PDF đã lưu trong database/sources/ + page. */
   if (product.images !== undefined) {
     if (!Array.isArray(product.images)) {
       errors.push(`${prefix} images must be an array`);
     } else {
       product.images.forEach((image, index) => {
-        const keys = image?.file !== undefined ? ['pageUrl'] : ['url', 'pageUrl'];
+        const archived = image?.file !== undefined && image?.pageUrl === undefined && typeof image?.document === 'string'
+          && /^database\/sources\/[^:]+\.pdf$/i.test(image.document) && Number.isInteger(image.page) && image.page > 0;
+        const keys = archived ? [] : image?.file !== undefined ? ['pageUrl'] : ['url', 'pageUrl'];
         for (const key of keys) {
           if (typeof image?.[key] !== 'string' || !/^https:\/\//i.test(image[key])) {
             errors.push(`${prefix} images[${index}].${key} must be an https URL`);

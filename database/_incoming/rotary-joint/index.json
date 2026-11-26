@@ -1650,12 +1650,13 @@
     "officialSources": 1225,
     "documents": 279,
     "listings": 798,
-    "families": 0,
-    "tables": 0,
-    "rows": 0,
-    "images": 0,
+    "families": 125,
+    "tables": 248,
+    "rows": 1993,
+    "images": 196,
     "conflicts": 1,
-    "inaccessibleSources": 3
+    "inaccessibleSources": 3,
+    "omissions": 265
   },
   "sourceConflicts": [
     {
@@ -1697,5 +1698,7 @@
       "reason": "Địa chỉ cũ chuyển hướng đến tên máy chủ không hợp lệ www.deublin.comtl_files."
     }
   ],
-  "sourceArchiveNotes": "Bản PDF gốc giữ nguyên byte tải xuống. Với trang web, tệp PDF chứa trang nhận diện có trích đoạn và tệp đính kèm source-response.txt giữ nguyên nội dung HTTP, bao gồm cấu trúc bảng và liên kết ảnh. Bản lưu thư viện Deublin còn đính kèm kết quả phân trang JSON của từng giao diện ngôn ngữ."
+  "sourceArchiveNotes": "Bản PDF gốc giữ nguyên byte tải xuống. Với trang web, tệp PDF chứa trang nhận diện có trích đoạn và tệp đính kèm source-response.txt giữ nguyên nội dung HTTP, bao gồm cấu trúc bảng và liên kết ảnh. Bản lưu thư viện Deublin còn đính kèm kết quả phân trang JSON của từng giao diện ngôn ngữ.",
+  "reconciledAt": "2026-11-26",
+  "reconciliationNote": "Số đếm tính lại từ ba ledger (Task 5, Claude tiếp nhận từ Codex). tables/rows chỉ đếm catalogueTables gắn với từng family; bảng dùng chung đếm riêng trong sharedTablesAndGuidance."
 }

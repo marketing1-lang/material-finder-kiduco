@@ -1,0 +1,483 @@
+[
+  {
+    "file": "assets/rotary-joint/kjc-1000.webp",
+    "document": "database/sources/kjc/kjc-vol-2412.pdf",
+    "page": 10,
+    "bbox": [
+      62,
+      153,
+      313,
+      321
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/kjc-2200.webp",
+    "document": "database/sources/kjc/kjc-vol-2412.pdf",
+    "page": 12,
+    "bbox": [
+      80,
+      157,
+      284,
+      315
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/kjc-2400.webp",
+    "document": "database/sources/kjc/kjc-vol-2412.pdf",
+    "page": 28,
+    "bbox": [
+      67,
+      182,
+      286,
+      411
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/kjc-3000.webp",
+    "document": "database/sources/kjc/kjc-vol-2412.pdf",
+    "page": 15,
+    "bbox": [
+      58,
+      139,
+      291,
+      329
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/kjc-3200.webp",
+    "document": "database/sources/kjc/kjc-vol-2412.pdf",
+    "page": 15,
+    "bbox": [
+      297,
+      152,
+      540,
+      333
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/kjc-3700.webp",
+    "document": "database/sources/kjc/kjc-vol-2412.pdf",
+    "page": 16,
+    "bbox": [
+      84,
+      169,
+      316,
+      349
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/kjc-4000.webp",
+    "document": "database/sources/kjc/kjc-vol-2412.pdf",
+    "page": 18,
+    "bbox": [
+      71,
+      159,
+      317,
+      365
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/kjc-5000.webp",
+    "document": "database/sources/kjc/kjc-vol-2412.pdf",
+    "page": 20,
+    "bbox": [
+      89,
+      171,
+      285,
+      326
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/kjc-6000.webp",
+    "document": "database/sources/kjc/kjc-vol-2412.pdf",
+    "page": 21,
+    "bbox": [
+      79,
+      184,
+      270,
+      326
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/kjc-or6200.webp",
+    "document": "database/sources/kjc/kjc-vol-2412.pdf",
+    "page": 28,
+    "bbox": [
+      83,
+      555,
+      284,
+      729
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/kjc-7200.webp",
+    "document": "database/sources/kjc/kjc-vol-2412.pdf",
+    "page": 27,
+    "bbox": [
+      57,
+      152,
+      283,
+      314
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/kjc-8000.webp",
+    "document": "database/sources/kjc/kjc-vol-2412.pdf",
+    "page": 29,
+    "bbox": [
+      79,
+      179,
+      272,
+      406
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/kjc-expand-shaft.webp",
+    "document": "database/sources/kjc/kjc-vol-2412.pdf",
+    "page": 41,
+    "bbox": [
+      119,
+      618,
+      241,
+      778
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/deublin-657-755-flanged.webp",
+    "document": "database/sources/deublin/de-8d45e9a3d7cd.pdf",
+    "page": 12,
+    "bbox": [
+      22,
+      31,
+      291,
+      258
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/deublin-857.webp",
+    "document": "database/sources/deublin/de-8d45e9a3d7cd.pdf",
+    "page": 15,
+    "bbox": [
+      31,
+      31,
+      299,
+      258
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/deublin-1116.webp",
+    "document": "database/sources/deublin/de-970f1ba0aaad.pdf",
+    "page": 13,
+    "bbox": [
+      39,
+      53,
+      304,
+      229
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/deublin-7100.webp",
+    "document": "database/sources/deublin/de-8d45e9a3d7cd.pdf",
+    "page": 29,
+    "bbox": [
+      31,
+      31,
+      299,
+      258
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/deublin-1108.webp",
+    "document": "database/sources/deublin/de-970f1ba0aaad.pdf",
+    "page": 14,
+    "bbox": [
+      39,
+      53,
+      304,
+      229
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/deublin-autosense-plus.webp",
+    "document": "database/sources/deublin/de-970f1ba0aaad.pdf",
+    "page": 19,
+    "bbox": [
+      39,
+      53,
+      304,
+      229
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/deublin-spindle-shield-1103-1113.webp",
+    "document": "database/sources/deublin/de-970f1ba0aaad.pdf",
+    "page": 20,
+    "bbox": [
+      39,
+      53,
+      304,
+      229
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/deublin-flange-902.webp",
+    "document": "database/sources/deublin/de-970f1ba0aaad.pdf",
+    "page": 22,
+    "bbox": [
+      64,
+      412,
+      218,
+      610
+    ],
+    "unit": "pt",
+    "kind": "catalogue-drawing"
+  },
+  {
+    "file": "assets/rotary-joint/deublin-bearingless-cartridge.webp",
+    "document": "database/sources/deublin/de-970f1ba0aaad.pdf",
+    "page": 28,
+    "bbox": [
+      -16.33,
+      -13.09,
+      274.39,
+      230.08
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/deublin-hybrid-multi-passage.webp",
+    "document": "database/sources/deublin/de-970f1ba0aaad.pdf",
+    "page": 32,
+    "bbox": [
+      33.12,
+      12.35,
+      308.75,
+      253.61
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/deublin-cm-b-combo.webp",
+    "document": "database/sources/deublin/de-970f1ba0aaad.pdf",
+    "page": 33,
+    "bbox": [
+      350,
+      490,
+      580,
+      590
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/deublin-fg-gs.webp",
+    "document": "database/sources/deublin/de-bf9c52da77ba.pdf",
+    "page": 4,
+    "bbox": [
+      48,
+      424,
+      327,
+      742
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/deublin-ck.webp",
+    "document": "database/sources/deublin/de-bf9c52da77ba.pdf",
+    "page": 8,
+    "bbox": [
+      341,
+      539,
+      543,
+      687
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/deublin-5000.webp",
+    "document": "database/sources/deublin/de-56683bfe9757.pdf",
+    "page": 6,
+    "bbox": [
+      44,
+      79,
+      320,
+      345
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/deublin-ladle-turret.webp",
+    "document": "database/sources/deublin/de-56683bfe9757.pdf",
+    "page": 9,
+    "bbox": [
+      46,
+      99,
+      188,
+      275
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/deublin-20504.webp",
+    "document": "database/sources/deublin/de-2a01ea9e6660.pdf",
+    "page": 6,
+    "bbox": [
+      28,
+      42,
+      300,
+      225
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/deublin-20609.webp",
+    "document": "database/sources/deublin/de-79ef6a29d987.pdf",
+    "page": 2,
+    "bbox": [
+      42,
+      274,
+      377,
+      470
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/deublin-73xxx.webp",
+    "document": "database/sources/deublin/de-79ef6a29d987.pdf",
+    "page": 2,
+    "bbox": [
+      42,
+      490,
+      377,
+      711
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/deublin-automation-combo.webp",
+    "document": "database/sources/deublin/de-f8079adf59cb.pdf",
+    "page": 2,
+    "bbox": [
+      773,
+      103,
+      898,
+      207
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/deublin-integrated-packages.webp",
+    "document": "database/sources/deublin/de-52f8953b80b3.pdf",
+    "page": 3,
+    "bbox": [
+      315,
+      30,
+      560,
+      180
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/deublin-bc-54065.webp",
+    "document": "database/sources/deublin/de-4dd377b469d0.pdf",
+    "page": 1,
+    "bbox": [
+      299,
+      252,
+      563,
+      584
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/deublin-bc-54165.webp",
+    "document": "database/sources/deublin/de-04873240fa2f.pdf",
+    "page": 1,
+    "bbox": [
+      299,
+      252,
+      563,
+      584
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/deublin-1177.webp",
+    "document": "database/sources/deublin/de-aa7c3ef4562c.pdf",
+    "page": 3,
+    "bbox": [
+      78,
+      485,
+      132,
+      546
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  },
+  {
+    "file": "assets/rotary-joint/deublin-20709.webp",
+    "document": "database/sources/deublin/de-aa7c3ef4562c.pdf",
+    "page": 3,
+    "bbox": [
+      77,
+      631,
+      142,
+      727
+    ],
+    "unit": "pt",
+    "kind": "catalogue-photo"
+  }
+]

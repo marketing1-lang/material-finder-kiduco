@@ -183,5 +183,20 @@
     "id": "inem",
     "label": "INEM",
     "status": "known"
+  },
+  {
+    "id": "kjc",
+    "label": "KJC",
+    "status": "known"
+  },
+  {
+    "id": "tengzhou-daxuan",
+    "label": "Tengzhou Daxuan",
+    "status": "known"
+  },
+  {
+    "id": "deublin",
+    "label": "Deublin",
+    "status": "known"
   }
 ]

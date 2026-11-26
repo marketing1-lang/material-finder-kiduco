@@ -4,6 +4,5 @@
   "legacyId": "rotary_joint",
   "groupId": "industrial",
   "label": "Khớp nối xoay",
-  "migrationStatus": "pending"
+  "migrationStatus": "partial"
 }
-
