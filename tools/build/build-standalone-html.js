@@ -1,30 +1,38 @@
 'use strict';
 
 /*
- * Đồng bộ MỘT CHIỀU app/ → Material-Finder.html.
- *   node tools/build/build-standalone-html.js
+ * Dựng Material-Finder.html HOÀN TOÀN từ app/ (một chiều, không đọc file HTML cũ):
+ *   node tools/build/build-standalone-html.js            # dựng và ghi file
+ *   node tools/build/build-standalone-html.js --check    # chỉ kiểm tra file hiện có có khớp app/ không
  *
- * Mỗi khối <script|style data-inline-source="<file>?..."> trong HTML được thay bằng nội dung app/<file>.
- * Không bao giờ ghi ngược vào app/ (khác tools/legacy/rebuild-catalog-bundles.js, vốn chép HTML → app/).
+ * Từ app/index.template:
+ *   <link rel="stylesheet" href="x.css?..."> → <style data-inline-source="x.css?...">nội dung app/x.css</style>
+ *   <script src="x.js?..."></script>          → <script data-inline-source="x.js?...">nội dung app/x.js</script>
+ *   <script src="standalone-runtime.js">      → <script data-standalone-runtime> ảnh nhúng (danh sách: embedded-assets.json)
+ *   <script src="data-downloads.js">          → <script data-standalone-downloads> nội dung app/data-downloads.js
+ * Link http(s) (font Google) giữ nguyên.
  */
 const fs = require('node:fs');
 const path = require('node:path');
 
 const { APP, SINGLE_HTML } = require('../lib/workspace-paths.js');
 
-const BLOCK_RE = /<(script|style)\b([^>]*data-inline-source="([^"?]+)(?:\?[^"]*)?"[^>]*)>([\s\S]*?)<\/\1>/gi;
+const EMBEDDED_ASSETS_LIST = path.join(__dirname, 'embedded-assets.json');
 const MIME = { '.png': 'image/png', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg' };
-const STANDALONE_ONLY_SCRIPTS = new Set(['standalone-runtime.js', 'data-downloads.js']);
 
-// Ảnh nội bộ của gioăng xoắn và dây tết chèn (ảnh cắt từ PDF hãng) được nhúng base64 để file HTML tự chạy.
+// Ảnh nội bộ cắt từ PDF hãng của các dòng mới: đường dẫn assets/<thư mục>/… trong file dữ liệu được thay bằng data URI.
 const INLINE_IMAGE_FILES = { 'spiral-wound-data.js': 'spiral-wound', 'gland-packing-data.js': 'gland-packing', 'bearing-isolator-data.js': 'bearing-isolator', 'seal-data.js': 'seal', 'locking-assembly-data.js': 'locking-assembly', 'compare-pdf.js': 'brand', 'oxygen-burning-data.js': 'oxygen-burning', 'cable-drag-chain-data.js': 'cable-drag-chain', 'steel-hydraulics-data.js': 'steel-hydraulics', 'cardan-shaft-data.js': 'cardan-shaft', 'steel-equipment-data.js': 'steel-equipment', 'rubber-diaphragm-data.js': 'rubber-diaphragm' };
+
+function dataUri(absolute) {
+  const mime = MIME[path.extname(absolute).toLowerCase()] || 'image/jpeg';
+  return `data:${mime};base64,${fs.readFileSync(absolute).toString('base64')}`;
+}
 
 function inlineLocalImages(body, appDir, folder) {
   return body.replace(new RegExp(`assets/${folder}/[A-Za-z0-9._-]+`, 'g'), (assetPath) => {
     const absolute = path.join(appDir, ...assetPath.split('/'));
     if (!fs.existsSync(absolute)) throw new Error(`Missing local image: ${assetPath}`);
-    const mime = MIME[path.extname(absolute).toLowerCase()] || 'image/jpeg';
-    return `data:${mime};base64,${fs.readFileSync(absolute).toString('base64')}`;
+    return dataUri(absolute);
   });
 }
 
@@ -37,69 +45,54 @@ function bodyFor(file, appDir) {
   return body;
 }
 
-function syncTemplateMarkup(html, template) {
-  const bodyContentStart = value => {
-    const body = value.search(/<body\b/i);
-    return body < 0 ? -1 : value.indexOf('>', body) + 1;
+/* Khối ảnh nhúng cho các dòng cũ (béc phun, gioăng tấm…): app.js đọc window.EMBEDDED_ASSETS thay cho file ảnh. */
+function runtimeBody(appDir, assetList) {
+  const assets = {};
+  for (const assetPath of assetList) {
+    const absolute = path.join(appDir, ...assetPath.split('/'));
+    if (!fs.existsSync(absolute)) throw new Error(`Missing embedded asset: ${assetPath}`);
+    assets[assetPath] = dataUri(absolute);
+  }
+  return `window.STANDALONE_BUILD=true;\nwindow.EMBEDDED_ASSETS=${JSON.stringify(assets)};`;
+}
+
+function buildStandalone(template, appDir = APP, assetList = JSON.parse(fs.readFileSync(EMBEDDED_ASSETS_LIST, 'utf8'))) {
+  const seen = new Set();
+  const once = (file) => {
+    if (seen.has(file)) throw new Error(`${file} is included twice in index.template`);
+    seen.add(file);
   };
-  const templateStart = bodyContentStart(template);
-  const htmlStart = bodyContentStart(html);
-  const templateScripts = template.indexOf('<script src="standalone-runtime.js"', templateStart);
-  const htmlScripts = html.indexOf('<script data-standalone-runtime', htmlStart);
-  if ([templateStart, htmlStart, templateScripts, htmlScripts].some(index => index < 0)) throw new Error('Cannot locate standalone body markers');
-  return html.slice(0, htmlStart) + template.slice(templateStart, templateScripts) + html.slice(htmlScripts);
-}
-
-function ensureTemplateScripts(html, template, appDir) {
-  const sources = [...template.matchAll(/<script\b[^>]*\bsrc="([^"]+)"[^>]*><\/script>/gi)]
-    .map(match => match[1])
-    .filter(source => !STANDALONE_ONLY_SCRIPTS.has(source.split('?')[0]));
-  const downloads = html.indexOf('<script data-standalone-downloads');
-  if (downloads < 0) throw new Error('Cannot order inline sources: standalone downloads block not found');
-  const marker = '<!-- app-template-script-order -->';
-  html = html.slice(0, downloads) + marker + html.slice(downloads);
-  for (let index = 0; index < sources.length; index += 1) { // mỗi khối chèn ngay trước marker → đi xuôi để giữ đúng thứ tự template
-    const source = sources[index];
-    const [file] = source.split('?');
-    const escaped = file.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const blockPattern = new RegExp(`<script\\b[^>]*data-inline-source="${escaped}(?:\\?[^\"]*)?"[^>]*>[\\s\\S]*?<\\/script>\\s*`, 'gi');
-    let block = null;
-    html = html.replace(blockPattern, match => {
-      if (block === null) block = match.trimEnd();
-      return '';
-    });
-    if (block === null) block = `<script data-inline-source="${source}">\n${bodyFor(file, appDir)}\n</script>`;
-    const markerIndex = html.indexOf(marker);
-    html = html.slice(0, markerIndex) + block + '\n' + html.slice(markerIndex);
-  }
-  return html.replace(marker, '');
-}
-
-function syncStandalone(html, appDir = APP, template = null) {
-  let result = html;
-  if (template) {
-    result = syncTemplateMarkup(result, template);
-    result = ensureTemplateScripts(result, template, appDir);
-  }
-  return result.replace(BLOCK_RE, (_tag, kind, attrs, file) => `<${kind}${attrs}>\n${bodyFor(file, appDir)}\n</${kind}>`);
-}
-
-function staleBlocks(html, appDir = APP) {
-  const stale = [];
-  for (const match of html.matchAll(BLOCK_RE)) {
-    const [, , , file, body] = match;
-    if (body !== `\n${bodyFor(file, appDir)}\n`) stale.push(file);
-  }
-  return stale;
+  let html = template.replace(/<link\b[^>]*\brel="stylesheet"[^>]*\bhref="([^"]+)"[^>]*>/gi, (tag, href) => {
+    if (/^https?:/i.test(href)) return tag;
+    const [file] = href.split('?');
+    once(file);
+    return `<style data-inline-source="${href}">\n${bodyFor(file, appDir)}\n</style>`;
+  });
+  html = html.replace(/<script\b[^>]*\bsrc="([^"]+)"[^>]*><\/script>/gi, (tag, src) => {
+    if (/^https?:/i.test(src)) return tag;
+    const [file] = src.split('?');
+    once(file);
+    if (file === 'standalone-runtime.js') return `<script data-standalone-runtime>\n${runtimeBody(appDir, assetList)}\n</script>`;
+    if (file === 'data-downloads.js') return `<script data-standalone-downloads>\n${bodyFor(file, appDir)}\n</script>`;
+    return `<script data-inline-source="${src}">\n${bodyFor(file, appDir)}\n</script>`;
+  });
+  return html;
 }
 
 if (require.main === module) {
-  const before = fs.readFileSync(SINGLE_HTML, 'utf8');
-  const stale = staleBlocks(before);
   const template = fs.readFileSync(path.join(APP, 'index.template'), 'utf8');
-  const after = syncStandalone(before, APP, template);
-  fs.writeFileSync(SINGLE_HTML, after, 'utf8');
-  console.log(`Updated ${stale.length} inline block(s): ${stale.join(', ') || '(none)'}; ${Buffer.byteLength(after)} bytes`);
+  const html = buildStandalone(template);
+  if (process.argv.includes('--check')) {
+    const current = fs.existsSync(SINGLE_HTML) ? fs.readFileSync(SINGLE_HTML, 'utf8') : '';
+    if (current !== html) {
+      console.error('Material-Finder.html chưa khớp app/ — chạy: node tools/build/build-standalone-html.js');
+      process.exitCode = 1;
+    } else console.log('Material-Finder.html khớp app/');
+  } else {
+    const changed = !fs.existsSync(SINGLE_HTML) || fs.readFileSync(SINGLE_HTML, 'utf8') !== html;
+    fs.writeFileSync(SINGLE_HTML, html, 'utf8');
+    console.log(`${changed ? 'Đã dựng lại' : 'Không đổi'} Material-Finder.html; ${Buffer.byteLength(html)} bytes`);
+  }
 }
 
-module.exports = { syncStandalone, staleBlocks, syncTemplateMarkup, ensureTemplateScripts };
+module.exports = { buildStandalone, runtimeBody, bodyFor };

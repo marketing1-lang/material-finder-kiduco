@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="styles.css?v=20261029-unified-catalog-1">
   <link rel="stylesheet" href="nozzles.css?v=20261029-searchable-dropdowns-1">
 <link rel="stylesheet" href="spiral-wound-priority.css?v=20261109-catalog-1">
+<link rel="stylesheet" href="shaft-coupling.css?v=20261030-1">
 </head>
 <body>
   <a class="skip-link" href="#results">Đến danh sách vật liệu</a>
@@ -372,7 +373,6 @@
 <script src="cinchseal-data.js"></script>
 <script src="bearing-isolator-data.js?v=20261113-1"></script>
 <script src="bearing-isolator-finder.js?v=20261113-1"></script>
-<link rel="stylesheet" href="shaft-coupling.css?v=20261030-1">
 <script src="shaft-coupling-data.js?v=20261030-1"></script>
 <script src="shaft-coupling-finder.js?v=20261030-1"></script>
 <script src="locking-assembly-data.js"></script>
@@ -397,11 +397,10 @@
 <script src="product-compare.js?v=20261117-1"></script>
 <script src="compare-pdf.js?v=20261117-1"></script>
 <script src="spiral-wound-finder.js?v=20261109-catalog-1"></script>
-
 <script src="app.js?v=20261029-unified-catalog-1"></script>
-<script src="data-downloads.js"></script>
 <script src="detail-citations.js"></script>
 <script src="display-translations-data.js"></script>
 <script src="display-translator.js"></script>
+<script src="data-downloads.js"></script>
 </body>
 </html>

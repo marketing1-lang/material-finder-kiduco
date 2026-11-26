@@ -82,7 +82,6 @@ test('Material-Finder remains the only HTML file', () => {
 
 test('live application data no longer references the old top-level source folders', () => {
   const liveFiles = [
-    'app/materials-data.json',
     'app/materials-data.js',
     'Material-Finder.html'
   ];
@@ -102,7 +101,8 @@ test('live application data no longer references the old top-level source folder
 });
 
 test('all relocated source references in live material data resolve to real files', () => {
-  const data = JSON.parse(fs.readFileSync(path.join(root, 'app', 'materials-data.json'), 'utf8'));
+  const { runScripts } = require('../migration/runtime-snapshot.js');
+  const data = runScripts(path.join(root, 'app'), ['materials-data.js']).ADDITIONAL_MATERIALS;
   const sourceReferences = new Set();
   const visit = (value) => {
     if (typeof value === 'string' && value.startsWith('database/sources/')) {

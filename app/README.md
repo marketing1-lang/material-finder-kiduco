@@ -6,7 +6,8 @@ Thư mục này chỉ chứa những gì `Material-Finder.html` dùng khi chạy
 
 - Không đặt báo cáo, ghi chú, file thử hoặc catalogue nguồn vào đây.
 - Dữ liệu chuẩn thuộc `database/catalogs`; catalogue/PDF gốc thuộc `database/sources`.
-- File `*-data.js` / `*-data.json` là file sinh — không sửa tay.
+- File `*-data.js` là file sinh — không sửa tay. Mỗi biến dữ liệu chỉ có một bản `.js` (bản `.json` trùng đã bỏ 2026-11-26).
+- Ảnh của các dòng cũ (béc phun, gioăng tấm…) được nhúng vào HTML theo danh sách `tools/build/embedded-assets.json`; thêm ảnh mới cho các dòng này thì thêm đường dẫn vào danh sách.
 - Không tạo thêm file `.html`; workspace chỉ giữ `Material-Finder.html` ở thư mục gốc.
 
 ## Build và kiểm tra

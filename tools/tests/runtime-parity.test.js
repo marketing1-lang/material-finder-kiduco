@@ -64,15 +64,18 @@ test('assembled globals equal the baseline', () => {
   for (const line of lines) assert.deepEqual(JSON.parse(JSON.stringify(assembleGlobal(line.global))), baseline[line.global], line.global);
 });
 
-test('json-backed runtime scripts agree with their JSON files', () => {
-  for (const line of LINES.filter((entry) => entry.baselineFrom === 'json')) {
-    const fromScript = JSON.parse(JSON.stringify(runScripts(APP, line.scripts)[line.global]));
-    assert.deepEqual(fromScript, readJson(path.join(APP, line.jsonFile)), line.global);
+test('app/ keeps a single generated copy of each runtime global (no duplicate .json files)', () => {
+  for (const line of LINES) {
+    assert.equal(line.baselineFrom, 'scripts', line.global);
+    assert.equal(line.outputs && line.outputs.json, undefined, line.global);
+  }
+  for (const file of ['klinger-data.json', 'garlock-data.json', 'materials-data.json', 'chesterton-data.json', 'nozzle-data.json']) {
+    assert.equal(fs.existsSync(path.join(APP, file)), false, file);
   }
 });
 
 test('two supplementary KLINGER records stay in _incoming and out of the app runtime', () => {
-  const ids = readJson(path.join(APP, 'materials-data.json')).products.map((product) => product.id);
+  const ids = runScripts(APP, ['materials-data.js']).ADDITIONAL_MATERIALS.products.map((product) => product.id);
   const incoming = readJson(path.join(DATABASE, '_incoming', 'gasket-sheet', 'products.json'));
   for (const id of ['k-c-4243', 'k-c-4433']) {
     assert.ok(!ids.includes(id), `${id} must not reach the app runtime`);

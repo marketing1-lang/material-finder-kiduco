@@ -39,13 +39,8 @@ function runScripts(appDir, scripts) {
 function captureRuntime(appDir = APP, lines = LINES) {
   const result = {};
   for (const line of lines) {
-    let value;
-    if (line.baselineFrom === 'json') {
-      value = JSON.parse(fs.readFileSync(path.join(appDir, line.jsonFile), 'utf8'));
-    } else {
-      value = runScripts(appDir, line.scripts)[line.global];
-      if (value === undefined) throw new Error(`${line.global} is not defined by ${line.scripts.join(', ')}`);
-    }
+    const value = runScripts(appDir, line.scripts)[line.global];
+    if (value === undefined) throw new Error(`${line.global} is not defined by ${line.scripts.join(', ')}`);
     assertNoFunctions(value, line.global);
     result[line.global] = normalize(value);
   }

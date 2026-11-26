@@ -5,7 +5,10 @@ const path = require('node:path');
 const crypto = require('node:crypto');
 const root = path.resolve(__dirname, '..');
 const app = path.join(root, 'app');
-const data = require(path.join(app, 'nozzle-data.json'));
+const vm = require('node:vm');
+const sandbox = { window: {} };
+vm.runInNewContext(fs.readFileSync(path.join(app, 'nozzle-data.js'), 'utf8'), sandbox);
+const data = JSON.parse(JSON.stringify(sandbox.window.NOZZLE_DATA)); // đối tượng thường, không mang prototype của sandbox
 const engine = require(path.join(app, 'nozzle-catalog.js'));
 const catalog = engine.create(data);
 const product = id => data.products.find(p => p.id === id);

@@ -7,38 +7,54 @@ const path = require('node:path');
 const test = require('node:test');
 
 const { APP, SINGLE_HTML } = require('../lib/workspace-paths.js');
-const { syncStandalone, staleBlocks } = require('../build/build-standalone-html.js');
+const { buildStandalone } = require('../build/build-standalone-html.js');
 
 function fixture(t, files) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'standalone-'));
   t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
-  for (const [name, body] of Object.entries(files)) fs.writeFileSync(path.join(dir, name), body);
+  for (const [name, body] of Object.entries(files)) {
+    fs.mkdirSync(path.dirname(path.join(dir, name)), { recursive: true });
+    fs.writeFileSync(path.join(dir, name), body);
+  }
   return dir;
 }
 
-test('syncStandalone replaces every inline block with the app file and keeps the attributes', (t) => {
-  const dir = fixture(t, { 'a.js': 'window.A = 2;', 'b.css': 'body{color:red}' });
-  const html = '<style data-inline-source="b.css?v=1">\nold\n</style><script data-inline-source="a.js?v=9">\nwindow.A = 1;\n</script>';
-  const out = syncStandalone(html, dir);
-  assert.equal(out, '<style data-inline-source="b.css?v=1">\nbody{color:red}\n</style><script data-inline-source="a.js?v=9">\nwindow.A = 2;\n</script>');
-  assert.deepEqual(staleBlocks(out, dir), []);
-  assert.deepEqual(staleBlocks(html, dir), ['b.css', 'a.js']);
+test('buildStandalone inlines local CSS and scripts from app/ and keeps remote links', (t) => {
+  const dir = fixture(t, { 'a.js': 'window.A = 2;\n', 'b.css': 'body{color:red}' });
+  const template = '<head><link href="https://fonts.example/x.css" rel="stylesheet"><link rel="stylesheet" href="b.css?v=1"></head><body><script src="a.js?v=9"></script></body>';
+  assert.equal(
+    buildStandalone(template, dir, []),
+    '<head><link href="https://fonts.example/x.css" rel="stylesheet"><style data-inline-source="b.css?v=1">\nbody{color:red}\n</style></head><body><script data-inline-source="a.js?v=9">\nwindow.A = 2;\n</script></body>'
+  );
 });
 
-test('syncStandalone refuses a missing app file or an unsafe script body', (t) => {
-  const dir = fixture(t, { 'bad.js': 'x = "</script>";' });
-  assert.throws(() => syncStandalone('<script data-inline-source="missing.js">\n</script>', dir), /missing\.js/);
-  assert.throws(() => syncStandalone('<script data-inline-source="bad.js">\n</script>', dir), /Unsafe <\/script/);
+test('buildStandalone builds the embedded-asset runtime and download blocks from app/ only', (t) => {
+  const dir = fixture(t, { 'assets/x.webp': 'RIFF', 'data-downloads.js': 'window.D = 1;' });
+  const out = buildStandalone('<script src="standalone-runtime.js"></script><script src="data-downloads.js"></script>', dir, ['assets/x.webp']);
+  assert.equal(out, '<script data-standalone-runtime>\nwindow.STANDALONE_BUILD=true;\nwindow.EMBEDDED_ASSETS={"assets/x.webp":"data:image/webp;base64,UklGRg=="};\n</script><script data-standalone-downloads>\nwindow.D = 1;\n</script>');
+  assert.throws(() => buildStandalone('<script src="standalone-runtime.js"></script>', dir, ['assets/missing.jpg']), /missing\.jpg/);
 });
 
-test('Material-Finder.html is in sync with app/', { skip: !fs.existsSync(SINGLE_HTML) }, () => {
-  assert.deepEqual(staleBlocks(fs.readFileSync(SINGLE_HTML, 'utf8'), APP), []);
+test('buildStandalone refuses a missing app file, an unsafe script body or a file included twice', (t) => {
+  const dir = fixture(t, { 'bad.js': 'x = "</script>";', 'ok.js': '1' });
+  assert.throws(() => buildStandalone('<script src="missing.js"></script>', dir, []), /missing\.js/);
+  assert.throws(() => buildStandalone('<script src="bad.js"></script>', dir, []), /Unsafe <\/script/);
+  assert.throws(() => buildStandalone('<script src="ok.js"></script><script src="ok.js?v=2"></script>', dir, []), /twice/);
 });
 
-test('syncStandalone inlines gland packing images taken from manufacturer PDFs', (t) => {
-  const dir = fixture(t, { 'gland-packing-data.js': 'x={"image_url":"assets/gland-packing/a.webp"};' });
-  fs.mkdirSync(path.join(dir, 'assets', 'gland-packing'), { recursive: true });
-  fs.writeFileSync(path.join(dir, 'assets', 'gland-packing', 'a.webp'), Buffer.from('RIFF'));
-  const out = syncStandalone('<script data-inline-source="gland-packing-data.js">\n</script>', dir);
+test('buildStandalone inlines gland packing images taken from manufacturer PDFs', (t) => {
+  const dir = fixture(t, { 'gland-packing-data.js': 'x={"image_url":"assets/gland-packing/a.webp"};', 'assets/gland-packing/a.webp': 'RIFF' });
+  const out = buildStandalone('<script src="gland-packing-data.js"></script>', dir, []);
   assert.match(out, /"image_url":"data:image\/webp;base64,UklGRg=="/);
+});
+
+test('every embedded asset listed for the standalone build exists in app/', () => {
+  const list = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'build', 'embedded-assets.json'), 'utf8'));
+  assert.ok(list.length > 0);
+  assert.deepEqual(list.filter((asset) => !fs.existsSync(path.join(APP, ...asset.split('/')))), []);
+});
+
+test('Material-Finder.html is exactly what app/ builds', { skip: !fs.existsSync(SINGLE_HTML) }, () => {
+  const expected = buildStandalone(fs.readFileSync(path.join(APP, 'index.template'), 'utf8'));
+  assert.ok(fs.readFileSync(SINGLE_HTML, 'utf8') === expected, 'Material-Finder.html is stale: run node tools/build/build-standalone-html.js');
 });

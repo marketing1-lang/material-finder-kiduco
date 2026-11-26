@@ -8,7 +8,7 @@ const path = require('node:path');
 const vm = require('node:vm');
 
 const { buildLockingAssemblyData } = require('./build-locking-assembly-data.js');
-const { syncStandalone } = require('./build/build-standalone-html.js');
+const { buildStandalone } = require('./build/build-standalone-html.js');
 const database = require('../database/catalogs/industrial/locking-assembly/products.json');
 
 const result = buildLockingAssemblyData({ write: false });
@@ -76,8 +76,8 @@ const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'locking-assembly-order-'));
 try {
   for (const file of ['a.js', 'b.js', 'app.js']) fs.writeFileSync(path.join(temp, file), `window.${file[0].toUpperCase()}=1;\n`, 'utf8');
   const template = '<body><main>new markup</main><script src="standalone-runtime.js"></script><script src="a.js"></script><script src="b.js"></script><script src="app.js"></script><script src="data-downloads.js"></script></body>';
-  const html = '<body><main>old markup</main><script data-standalone-runtime>runtime</script><script data-inline-source="b.js">old b</script><script data-inline-source="app.js">old app</script><script data-standalone-downloads>downloads</script></body>';
-  const synced = syncStandalone(html, temp, template);
+  fs.writeFileSync(path.join(temp, 'data-downloads.js'), 'window.D=1;\n', 'utf8');
+  const synced = buildStandalone(template, temp, []);
   assert.match(synced, /<main>new markup<\/main>/, 'standalone markup comes from template');
   const positions = ['a.js', 'b.js', 'app.js'].map(file => synced.indexOf(`data-inline-source="${file}"`));
   assert.ok(positions.every(position => position >= 0), 'all template scripts exist');

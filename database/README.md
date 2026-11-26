@@ -1,6 +1,6 @@
 # Database Material Finder
 
-`database/` là **nguồn dữ liệu chuẩn**. Các file dữ liệu trong `app/` (`*-data.js`, `*-data.json`) và `Material-Finder.html` đều được **sinh ra từ đây** — không sửa tay.
+`database/` là **nguồn dữ liệu chuẩn**. Các file dữ liệu trong `app/` (`*-data.js`) và `Material-Finder.html` đều được **sinh ra từ đây** — không sửa tay.
 
 ## Chỗ cần nhớ
 
@@ -30,7 +30,7 @@ node tools/build/build-runtime-data.js --all       # dòng đã migrate: sinh l�
 node tools/build-<dòng>-data.js                    # dòng mới: chạy builder của dòng vừa sửa
 node tools/build-display-translations.js           # nếu sửa translations.vi.json chế độ display
 node tools/build/build-stock-policy.js             # sinh lại khối tồn kho trong app/app.js
-node tools/build/build-standalone-html.js          # đồng bộ app/ -> Material-Finder.html (giữ đúng thứ tự script theo index.template)
+node tools/build/build-standalone-html.js          # dựng Material-Finder.html hoàn toàn từ app/index.template + app/ (--check: chỉ kiểm tra)
 node tools/run-tests.js                            # validator + toàn bộ tools/tests + mọi tools/test-*.js (lần lượt)
 node tools/run-tests.js --nhanh                   # bỏ bài giao diện chạy Chrome; thêm tên dòng để lọc, vd. `node tools/run-tests.js cardan`
 ```

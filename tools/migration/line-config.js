@@ -4,22 +4,21 @@
  * Bảng ánh xạ biến dữ liệu runtime của app/ ↔ danh mục database.
  * Xem docs/superpowers/plans/2026-11-17-giai-doan-1-chuyen-du-lieu.md, mục "Ánh xạ".
  *
- * baselineFrom:
- *   'json'    — baseline đọc từ file JSON (bốn biến gioăng tấm: build-single-file dựng HTML từ JSON)
- *   'scripts' — baseline là trạng thái cuối của biến sau khi chạy các script theo thứ tự
+ * baselineFrom: 'scripts' — baseline là trạng thái cuối của biến sau khi chạy các script theo thứ tự.
+ *   (Trước 2026-11-26 bốn biến gioăng tấm và béc phun còn bản .json trùng trong app/; đã bỏ, file .js là bản duy nhất.)
  * migrated: false — biến đã được sinh từ database bằng công cụ riêng (gland packing), không chuyển lại.
  */
 const LINES = Object.freeze([
-  { global: 'KLINGER_DATA', categoryId: 'gasket-sheet', baselineFrom: 'json', jsonFile: 'klinger-data.json',
-    scripts: ['data.js'], defaultBrand: 'klinger', outputs: { json: 'klinger-data.json', js: 'data.js' } },
-  { global: 'GARLOCK_DATA', categoryId: 'gasket-sheet', baselineFrom: 'json', jsonFile: 'garlock-data.json',
-    scripts: ['garlock-data.js'], outputs: { json: 'garlock-data.json', js: 'garlock-data.js' } },
-  { global: 'ADDITIONAL_MATERIALS', categoryId: 'gasket-sheet', baselineFrom: 'json', jsonFile: 'materials-data.json',
-    scripts: ['materials-data.js'], outputs: { json: 'materials-data.json', js: 'materials-data.js' } },
-  { global: 'CHESTERTON_DATA', categoryId: 'gasket-sheet', baselineFrom: 'json', jsonFile: 'chesterton-data.json',
-    scripts: ['chesterton-data.js'], outputs: { json: 'chesterton-data.json', js: 'chesterton-data.js' } },
+  { global: 'KLINGER_DATA', categoryId: 'gasket-sheet', baselineFrom: 'scripts',
+    scripts: ['data.js'], defaultBrand: 'klinger', outputs: { js: 'data.js' } },
+  { global: 'GARLOCK_DATA', categoryId: 'gasket-sheet', baselineFrom: 'scripts',
+    scripts: ['garlock-data.js'], outputs: { js: 'garlock-data.js' } },
+  { global: 'ADDITIONAL_MATERIALS', categoryId: 'gasket-sheet', baselineFrom: 'scripts',
+    scripts: ['materials-data.js'], outputs: { js: 'materials-data.js' } },
+  { global: 'CHESTERTON_DATA', categoryId: 'gasket-sheet', baselineFrom: 'scripts',
+    scripts: ['chesterton-data.js'], outputs: { js: 'chesterton-data.js' } },
   { global: 'NOZZLE_DATA', categoryId: 'nozzle', baselineFrom: 'scripts',
-    scripts: ['nozzle-data.js'], outputs: { json: 'nozzle-data.json', js: 'nozzle-data.js' } },
+    scripts: ['nozzle-data.js'], outputs: { js: 'nozzle-data.js' } },
   { global: 'KTR_SPIDER_DATA', categoryId: 'coupling-insert', baselineFrom: 'scripts',
     scripts: ['ktr-spider-data.js', 'jac-coupling-data.js'], outputs: { js: 'ktr-spider-data.js', jacJs: 'jac-coupling-data.js' } },
   { global: 'NARA_SAMYANG_DATA', categoryId: 'gear-motor', baselineFrom: 'scripts',
@@ -99,13 +98,13 @@ const LOCAL_CATALOGUE_LINKS = Object.freeze({
 
 /*
  * Bản ghi có trong file nguồn nhưng KHÔNG chạy trong app hiện tại → giữ ở _incoming, không phát ra runtime.
- * k-c-4243, k-c-4433: có trong materials-data.json nhưng không có trong materials-data.js/HTML đang chạy;
+ * k-c-4243, k-c-4433: có trong bản materials-data.json cũ (đã bỏ 2026-11-26) nhưng không có trong materials-data.js/HTML đang chạy;
  * app.js coi mọi sản phẩm hãng KLINGER là bản ghi KLINGER_DATA (cần `structures`, `chemicals`, p–T) nên sẽ lỗi khi hiển thị.
  */
 const RUNTIME_EXCLUDED = Object.freeze({
   ADDITIONAL_MATERIALS: {
-    'k-c-4243': 'Có trong materials-data.json nhưng chưa từng chạy trong app; app.js chưa hiển thị được sản phẩm KLINGER ngoài KLINGER_DATA.',
-    'k-c-4433': 'Có trong materials-data.json nhưng chưa từng chạy trong app; app.js chưa hiển thị được sản phẩm KLINGER ngoài KLINGER_DATA.'
+    'k-c-4243': 'Có trong bản materials-data.json cũ nhưng chưa từng chạy trong app; app.js chưa hiển thị được sản phẩm KLINGER ngoài KLINGER_DATA.',
+    'k-c-4433': 'Có trong bản materials-data.json cũ nhưng chưa từng chạy trong app; app.js chưa hiển thị được sản phẩm KLINGER ngoài KLINGER_DATA.'
   }
 });
 
