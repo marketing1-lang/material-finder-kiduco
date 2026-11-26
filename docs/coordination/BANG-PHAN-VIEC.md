@@ -1,6 +1,6 @@
 # Bảng phân việc giữa các AI
 
-File này là nơi duy nhất để các AI (Claude, ChatGPT/Codex, …) **nhận việc** và biết ai đang làm gì.
+File này là nơi duy nhất để các AI (Claude, Codex/ChatGPT, Antigravity) **nhận việc** và biết ai đang làm gì.
 Luật dùng bảng nằm trong `AGENTS.md`, mục "Phối hợp giữa các AI".
 
 Chủ dự án là người quyết định cuối cùng. AI không tự giao việc cho AI khác.
@@ -8,7 +8,7 @@ Chủ dự án là người quyết định cuối cùng. AI không tự giao vi
 ## Đọc gì khi bắt đầu phiên
 
 1. Bảng dưới đây (việc đang làm của AI khác — không sửa file trong đó).
-2. **3 mục mới nhất** của `NHAT-KY-CLAUDE.md` và **3 mục mới nhất** của `NHAT-KY-CODEX.md` — đặc biệt dòng "Yêu cầu cho bên kia".
+2. **3 mục mới nhất** của cả ba nhật ký: `NHAT-KY-CLAUDE.md`, `NHAT-KY-CODEX.md`, `NHAT-KY-ANTIGRAVITY.md` — đặc biệt dòng "Yêu cầu cho bên kia".
 3. Việc nghiên cứu / bổ sung dữ liệu: `HUONG-DAN-NGHIEN-CUU-DU-LIEU.md`.
 
 ## Việc đang làm / đang chờ
@@ -18,6 +18,7 @@ Chỉ giữ việc chưa xong và ~10 việc xong gần nhất; việc xong cũ 
 
 | Việc | Ai làm | Trạng thái | File / thư mục sẽ sửa | Ghi chú |
 |---|---|---|---|---|
+| Cập nhật luật phối hợp cho ba AI (thêm Antigravity), phân vai mới, bổ sung hướng dẫn build | Claude | xong | `AGENTS.md`, `docs/coordination/BANG-PHAN-VIEC.md` (phần đầu), `docs/coordination/HUONG-DAN-NGHIEN-CUU-DU-LIEU.md` (mục 1), `docs/coordination/NHAT-KY-ANTIGRAVITY.md` (mới), `database/README.md` | Chủ dự án 2026-11-26: Antigravity cùng Codex nghiên cứu dữ liệu và lập trình; Claude phụ trách thiết kế phần mềm |
 | Dọn nền: hoàn tất việc dở khóa trục côn, sửa test cấu trúc thư mục và test ảnh gioăng xoắn | Claude | xong | `tools/build/build-standalone-html.js`, `app/locking-assembly-finder.js`, `tools/test-locking-assembly-*.js`, `tools/tests/workspace-layout.test.js`, `tools/test-spiral-images.js`, `docs/coordination/luu-tru/`, `Material-Finder.html` | Chủ dự án: "Dọn nền trước"; mục tiêu toàn bộ test xanh |
 | Giữ bộ lọc Dây tết chèn mở khi chọn thiết bị trên điện thoại | Codex | xong | `app/gland-packing-finder.js`, `tools/test-gland-packing-ui.js`, khối Dây tết chèn trong `Material-Finder.html`, nhật ký Codex | Commit `4b847ba`; đã kiểm tra thao tác trên Chrome |
 | Nghiên cứu đầy đủ khớp nối xoay KJC + Tengzhou Daxuan + Deublin | Codex | đang làm | `docs/superpowers/specs/2026-11-20-rotary-joint-data-design.md`, `docs/superpowers/plans/2026-11-20-rotary-joint-data.md`, `database/sources/kjc/`, `database/sources/tengzhou-daxuan/`, `database/sources/deublin/`, `database/_incoming/rotary-joint/`, `docs/coordination/BANG-PHAN-VIEC.md`, `docs/coordination/NHAT-KY-CODEX.md` | Tách hồ sơ theo hãng và một index tổng hợp; chỉ nghiên cứu vào `_incoming`, chưa sửa registry/catalog/app; không đụng các file Claude đang sửa |

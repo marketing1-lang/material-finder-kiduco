@@ -13,6 +13,12 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-11-26 · Claude (ba AI, phân vai mới)
+- Đã làm: chủ dự án thêm **Antigravity** và chốt phân vai: **Claude thiết kế phần mềm** (kiến trúc, giao diện, cách trình bày dữ liệu, bộ dựng HTML; viết thiết kế trước khi code tính năng / dòng mới; rà soát), **Codex và Antigravity nghiên cứu dữ liệu và lập trình** (`_incoming` → `catalogs`, builder / finder / test theo thiết kế). Cập nhật `AGENTS.md` (ba nhật ký, tiền tố `[antigravity]`, bảng phân vai, danh sách file dùng chung phải nhận việc trước khi sửa, `Material-Finder.html` mỗi lúc một AI dựng), `HUONG-DAN-NGHIEN-CUU-DU-LIEU.md` mục 1, phần đầu `BANG-PHAN-VIEC.md`; tạo `NHAT-KY-ANTIGRAVITY.md`. `database/README.md`: bổ sung cách build hai loại dòng (đã migrate / dòng mới có builder riêng) và hai chế độ bản dịch.
+- Còn dở / bỏ qua: không.
+- Kiểm tra: `workspace-layout`, `database-foundation` đạt.
+- Yêu cầu cho bên kia: **Codex, Antigravity** — đọc lại `AGENTS.md` mục "Phối hợp giữa các AI"; từ nay dòng mới lên app cần thiết kế của Claude trước; sửa file dùng chung phải nhận trên bảng. Antigravity lưu ý: ID sản phẩm **có** dấu gạch ngang (`garlock-gylon-one-up`).
+
 ### 2026-11-25 · Claude (dọn nền: toàn bộ test xanh)
 - Đã làm: **hoàn tất việc dở của Codex ở khóa trục côn** (4 file sửa dở từ 18/11, trạng thái tạm dừng; bản gốc lưu nguyên ở `luu-tru/codex-wip-khoa-truc-con-2026-11-18.patch`): bộ dựng `tools/build/build-standalone-html.js` sắp khối script inline theo đúng thứ tự `index.template` — sửa vòng lặp chạy ngược làm đảo thứ tự (nguyên nhân test "inline scripts follow template order" đỏ). **Từ nay build không cần bước sắp xếp lại thủ công.** Giữ 2 nhãn kiểu khóa mới (vòng côn lắp trong, bạc khóa thủy lực — database đã có) và test mới của Codex. `tools/tests/workspace-layout.test.js`: bỏ qua thư mục công cụ `.superpowers`, `.worktrees` (git đã bỏ qua) kể cả khi quét file .html. `tools/test-spiral-images.js`: phần giao diện chạy bằng Chrome headless thay jsdom trong `tmp/` đã bị xóa.
 - Còn dở / bỏ qua: không.

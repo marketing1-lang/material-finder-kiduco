@@ -9,10 +9,12 @@ Mục tiêu của dữ liệu: kỹ sư bán hàng KIDUCO **chọn được mã 
 
 | Bước | Ai | Đầu ra |
 |---|---|---|
-| Tìm nguồn, bóc tách đầy đủ | AI nghiên cứu (thường là Codex) | `database/_incoming/<category>/<chủ-đề>-research.json` + file nguồn tải về trong `database/sources/<brand>/` (không đưa PDF vào git) |
-| Kiểm tra, đưa vào database, lên app, test giao diện | AI hoàn thiện (thường là Claude) | `database/catalogs/...`, `app/...`, `tools/test-*.js` |
+| Thiết kế cách dữ liệu lên app (bộ lọc, chi tiết, so sánh) cho dòng mới | Claude | `docs/superpowers/specs/<ngày>-<dòng>-...-design.md` |
+| Tìm nguồn, bóc tách đầy đủ | Codex hoặc Antigravity (AI nhận việc trên bảng) | `database/_incoming/<category>/<chủ-đề>-research.json` + file nguồn tải về trong `database/sources/<brand>/` (không đưa PDF vào git) |
+| Đưa vào database, builder / finder, test | Codex hoặc Antigravity, theo thiết kế | `database/catalogs/...`, `tools/build-<dòng>-data.js`, `app/<dòng>-finder.js`, `tools/test-*.js` |
+| Rà soát so với thiết kế | Claude | Ghi kết quả vào `NHAT-KY-CLAUDE.md` |
 
-- AI nghiên cứu **không** tự đưa vào `database/catalogs/` và không viết test khóa cứng số bản ghi, trừ khi chủ dự án giao cả hai bước cho một AI.
+- Phân vai chốt 2026-11-26 (xem `AGENTS.md`). Chưa có thiết kế thì chỉ làm tới `_incoming`; không tự đưa dòng mới lên app.
 - Bước nào xong thì bàn giao trong nhật ký của mình (mục 7), ghi rõ "Yêu cầu cho bên kia".
 
 ## 2. Thứ tự ưu tiên nguồn

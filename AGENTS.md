@@ -39,29 +39,45 @@ Phải đọc theo thứ tự:
 
 ## Phối hợp giữa các AI
 
-Nhiều AI (Claude, ChatGPT/Codex, …) cùng làm trong thư mục này. Các AI không liên lạc trực tiếp được với nhau; phối hợp qua các file trong `docs/coordination/` và lịch sử git. Chủ dự án quyết định cuối cùng.
+Ba AI cùng làm trong thư mục này: **Claude**, **Codex/ChatGPT** và **Antigravity**. Các AI không liên lạc trực tiếp được với nhau; phối hợp qua các file trong `docs/coordination/` và lịch sử git. Chủ dự án quyết định cuối cùng.
 
 File phối hợp:
 
 - `docs/coordination/BANG-PHAN-VIEC.md` — **bảng nhận việc chung** (một chỗ duy nhất): ai đang làm gì, file nào đang bị giữ.
 - `docs/coordination/NHAT-KY-CLAUDE.md` — nhật ký bàn giao của Claude (chỉ Claude ghi).
 - `docs/coordination/NHAT-KY-CODEX.md` — nhật ký bàn giao của Codex/ChatGPT (chỉ Codex/ChatGPT ghi).
+- `docs/coordination/NHAT-KY-ANTIGRAVITY.md` — nhật ký bàn giao của Antigravity (chỉ Antigravity ghi).
 - `docs/coordination/HUONG-DAN-NGHIEN-CUU-DU-LIEU.md` — chuẩn nghiên cứu và bóc tách dữ liệu.
 - `docs/coordination/luu-tru/` — việc xong và nhật ký cũ.
 
-Chia việc mặc định (trừ khi chủ dự án giao khác): AI nghiên cứu (thường là Codex) tìm nguồn và bóc tách **đầy đủ** vào `database/_incoming/`; AI hoàn thiện (thường là Claude) kiểm tra, đưa vào `database/catalogs/`, lên app và viết test giao diện. Chi tiết trong file hướng dẫn nghiên cứu.
+### Phân vai (chủ dự án chốt 2026-11-26)
+
+| Vai | Ai | Việc chính |
+|---|---|---|
+| Thiết kế phần mềm | **Claude** | Kiến trúc app, giao diện và trải nghiệm người dùng, cách trình bày dữ liệu (chi tiết, so sánh, PDF, trích nguồn, bản dịch), bộ dựng HTML. Viết thiết kế (`docs/superpowers/specs/`) cho tính năng mới hoặc dòng sản phẩm mới trước khi code; rà soát việc đã làm so với thiết kế. |
+| Nghiên cứu dữ liệu và lập trình | **Codex**, **Antigravity** | Tìm nguồn, bóc tách **đầy đủ** vào `database/_incoming/` theo hướng dẫn nghiên cứu; đưa dữ liệu vào `database/catalogs/`, viết builder / finder / test theo thiết kế đã có. Hai AI chia việc bằng cách nhận trên bảng; không làm cùng một danh mục hay cùng một file một lúc. |
+
+- Tính năng mới, dòng sản phẩm mới lên app, hoặc thay đổi cách hiển thị dùng chung: **phải có thiết kế của Claude** (hoặc chủ dự án duyệt) trước khi code. Sửa lỗi nhỏ, bổ sung dữ liệu cho dòng đã có thì không cần.
+- Làm xong một tính năng / một dòng: ghi "Yêu cầu cho bên kia: Claude rà soát" trong nhật ký. Claude rà soát, ghi kết quả vào nhật ký của mình.
+
+### File dùng chung — nhận việc trước khi sửa
+
+Các file sau ảnh hưởng mọi dòng sản phẩm: `app/app.js`, `app/index.template`, `app/styles.css`, `app/compare-pdf.js`, `app/detail-citations.js`, `app/display-translator.js`, `tools/build/*`, `tools/lib/*`, `database/_system/*`, và `Material-Finder.html`.
+
+- Muốn sửa phải **ghi tên file vào bảng ở trạng thái `đang làm`** trước; mỗi file chỉ một AI giữ tại một thời điểm.
+- `Material-Finder.html` là file sinh: dựng lại bằng `node tools/build/build-standalone-html.js` **sau khi** đã chạy builder của dòng mình. Không sửa tay. Nếu đang có AI khác giữ `Material-Finder.html` thì chờ.
 
 Trước khi sửa bất kỳ file nào:
 
 1. Chạy `git status` và `git log --oneline -10` để xem trạng thái và việc vừa làm.
-2. Đọc `docs/coordination/BANG-PHAN-VIEC.md`, rồi **3 mục mới nhất** của `NHAT-KY-CLAUDE.md` và **3 mục mới nhất** của `NHAT-KY-CODEX.md` (chú ý dòng "Yêu cầu cho bên kia").
+2. Đọc `docs/coordination/BANG-PHAN-VIEC.md`, rồi **3 mục mới nhất** của **cả ba** nhật ký (`NHAT-KY-CLAUDE.md`, `NHAT-KY-CODEX.md`, `NHAT-KY-ANTIGRAVITY.md`), chú ý dòng "Yêu cầu cho bên kia".
 3. Không sửa file/thư mục đang nằm trong một việc `đang làm` của AI khác. Nếu bắt buộc phải sửa, dừng lại và hỏi chủ dự án.
 4. Ghi việc mình định làm vào bảng: tên AI, trạng thái `đang làm`, danh sách file/thư mục sẽ sửa.
 
 Khi làm xong một bước có thể kiểm tra được (không đợi xong cả việc lớn):
 
-1. Chạy các lệnh kiểm tra bắt buộc bên dưới (nếu có đụng database).
-2. Commit ngay, chỉ gồm file của bước đó. Mở đầu message bằng tên AI, ví dụ `[claude] ...` hoặc `[codex] ...`.
+1. Chạy các lệnh kiểm tra bắt buộc bên dưới (nếu có đụng database), cùng test build / giao diện của dòng liên quan.
+2. Commit ngay, chỉ gồm file của bước đó. Mở đầu message bằng tên AI: `[claude] ...`, `[codex] ...` hoặc `[antigravity] ...`.
 3. Cập nhật trạng thái trong bảng và thêm một mục lên **đầu** nhật ký của mình theo mẫu trong file: đã làm gì, còn dở / bỏ qua gì, kiểm tra gì, **yêu cầu cho bên kia**.
 4. Bảng chỉ giữ việc chưa xong và khoảng 10 việc xong gần nhất; nhật ký chỉ giữ khoảng 2 ngày gần nhất. Phần cũ hơn chuyển nguyên văn sang `docs/coordination/luu-tru/`.
 

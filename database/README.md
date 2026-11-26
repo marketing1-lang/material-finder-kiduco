@@ -15,10 +15,22 @@
 
 ## Sau khi sửa database
 
+Có hai loại dòng sản phẩm, build khác nhau:
+
+- **Dòng đã migrate** (`migrationStatus: complete`: gioăng tấm, gioăng xoắn, béc phun, đệm khớp nối, khớp nối trục, motor giảm tốc, CinchSeal, bạc chắn ổ bi): sinh bằng `build-runtime-data.js` và được test `runtime-parity` so với baseline.
+- **Dòng mới** (`partial`: cáp xích, Cardan, khóa trục côn, màng cao su, phớt, Evertz, BEDA, VUHŽ…): mỗi dòng có builder riêng `tools/build-<dòng>-data.js` → `app/<dòng>-data.js`, kèm `tools/test-<dòng>-build.js` / `-ui.js`. Dây tết chèn cũng có builder riêng (`build-gland-packing-data.js`).
+
+Bản dịch hiển thị tiếng Việt: `catalogs/<nhóm>/<danh mục>/translations.vi.json`, giữ `products.json` nguyên văn.
+
+- Dòng mới: builder áp bản dịch khi xuất dữ liệu (`tools/lib/display-translations.js`).
+- Dòng đã migrate: `"mode": "display"` — dịch ở bước hiển thị (`app/display-translator.js`), **không** dịch trong dữ liệu vì `app.js` dùng chữ tiếng Anh cho bộ lọc, STAMP, bảng hóa chất.
+
 ```powershell
-node tools/build/build-runtime-data.js --all       # sinh lại app/*-data.*
+node tools/build/build-runtime-data.js --all       # dòng đã migrate: sinh lại app/*-data.*
+node tools/build-<dòng>-data.js                    # dòng mới: chạy builder của dòng vừa sửa
+node tools/build-display-translations.js           # nếu sửa translations.vi.json chế độ display
 node tools/build/build-stock-policy.js             # sinh lại khối tồn kho trong app/app.js
-node tools/build/build-standalone-html.js          # đồng bộ app/ -> Material-Finder.html
+node tools/build/build-standalone-html.js          # đồng bộ app/ -> Material-Finder.html (giữ đúng thứ tự script theo index.template)
 node tools/validators/validate-database.js
 node --test tools/tests/database-foundation.test.js tools/tests/runtime-parity.test.js tools/tests/migration.test.js tools/tests/stock-policy.test.js tools/tests/standalone-html.test.js tools/tests/build-runtime.test.js tools/tests/check-links.test.js tools/tests/workspace-layout.test.js
 ```
