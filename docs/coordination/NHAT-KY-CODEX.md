@@ -3,6 +3,19 @@
 Chỉ Codex/ChatGPT ghi vào file này. Claude ghi vào `NHAT-KY-CLAUDE.md`.
 Bảng việc chung: `BANG-PHAN-VIEC.md`. Mục cũ hơn 2 ngày chuyển sang `luu-tru/`.
 
+### 2026-11-27 · Codex (tải tài liệu van công nghiệp)
+- Đã làm: tải 7 tài liệu PDF theo yêu cầu đã làm rõ của chủ dự án. Tệp PDF nằm ngoài Git theo quy tắc dự án. Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT.
+  - `database/sources/klinger/industrial-valve/klinger-kvn-catalogue-2024-en.pdf` (24 trang) — https://www.klinger.kfc.at/files/KLINGER_Fluid_Control/1_downloadarea-public/Catalogues%2C%20Folders/Products/f%20KVN%20Katalog_Englisch_A4_web%20version%202024.pdf
+  - `database/sources/klinger/industrial-valve/klinger-ballostar-kha-catalogue-2024-en.pdf` (32 trang) — https://www.klinger.kfc.at/files/KLINGER_Fluid_Control/1_downloadarea-public/Catalogues%2C%20Folders/Products/c%20EN_KHA_Produktkatalog_2024%20K8%20webversion_update%2005.11.2024.pdf
+  - `database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf` (48 trang) — https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf
+  - `database/sources/garlock/industrial-valve/garlock-butterfly-valves-technical-manual.pdf` (25 trang) — https://www.garlock.com/userfiles/documents/products/ga/rl/oc/k_/bu/tt/er/fl/y_/va/garlock_butterfly_valves_technical_manual.pdf
+  - `database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf` (49 trang) — https://www.reineke-online.com/pdf/armaturen.pdf
+  - `database/sources/reineke/industrial-valve/reineke-control-valves-technical-specifications-en.pdf` (2 trang) — https://www.reineke-online.com/pdf/armaturen_td_en.pdf
+  - `database/sources/sanking/industrial-valve/sanking-true-union-ball-valve-datasheet.pdf` (24 trang) — https://sdt.com.vn/dzung/SANKING/Datasheet-Sanking_Valves.pdf
+- Còn dở / bỏ qua và lý do: phạm vi lần này là tìm và tải tài liệu.
+- Kiểm tra: mở 7 PDF bằng PyMuPDF, đếm 204 trang, render trang đầu và cuối của từng tệp, validator và database-foundation 10/10.
+- Yêu cầu cho bên kia: không.
+
 ### 2026-11-27 · Codex (van công nghiệp, đợt 1 KLINGER)
 - Đã làm: thêm hồ sơ `database/_incoming/industrial-valve/klinger-piston-research.json` với KVN-VIII, KVN-XC, KVMN-III và KVSN-VIII. Đối chiếu từng ô của 30 hàng mã đặt hàng với trang KLINGER Denmark, lưu 4 ảnh hãng ngoài Git và giữ giới hạn áp suất theo từng điều kiện nhiệt độ. Commit dữ liệu `17d93b4`.
 - Còn dở / bỏ qua và lý do: KVN-XC cần xác nhận giới hạn do 500 °C trên trang cấu hình và 400 °C trên trang tổng quan khác phạm vi. Chưa bóc catalogue PDF, các cấu hình piston khác hoặc nhóm van khác. Dữ liệu ở `_incoming` vì danh mục chưa có thiết kế app.
