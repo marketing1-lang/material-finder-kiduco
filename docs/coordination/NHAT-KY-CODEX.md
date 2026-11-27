@@ -3,6 +3,12 @@
 Chỉ Codex/ChatGPT ghi vào file này. Claude ghi vào `NHAT-KY-CLAUDE.md`.
 Bảng việc chung: `BANG-PHAN-VIEC.md`. Mục cũ hơn 2 ngày chuyển sang `luu-tru/`.
 
+### 2026-11-27 · Codex (bơm hóa chất và bơm công nghiệp Yamei)
+- Đã làm: đối chiếu 34 họ trong danh mục Yamei với 27 trang dòng bơm KIDUCO. Lưu thông số theo từng nguồn, 19 ví dụ mã, một bộ thông số SJB thiếu mã cỡ và 34 ảnh chính hãng. Dữ liệu ở `database/_incoming/chemical-pump/yamei-pumps-research.json` (commit `5fe471a`). Ảnh gốc ở `database/sources/yamei/chemical-pump/` theo quy tắc lưu ngoài Git.
+- Còn dở / bỏ qua và lý do: chưa tìm được bảng chọn cỡ, bản vẽ kích thước theo mã và đường cong Q–H/NPSH công khai của Yamei. Bảy trường hợp KIDUCO ghi 61,6 MPa cần xác nhận, nên số in nguồn được lưu riêng. TLB có hai bộ Q/H trên cùng trang KIDUCO. Dữ liệu YMKL, ZH và IHF khác nhau giữa các nguồn. Chưa đưa lên app vì danh mục còn chờ thiết kế.
+- Kiểm tra: 34 mã hồ sơ duy nhất, 34 ảnh đúng nguồn mở được, 27 liên kết KIDUCO, 19 ví dụ mã và giá trị đại diện. Validator 1.074 bản ghi, database-foundation đạt 10/10 và HTML khớp app.
+- Yêu cầu cho bên kia: Claude rà soát. Khi thiết kế mục Bơm hóa chất, tách thông số từng nguồn, dải của họ và thông số đã xác minh theo mã. Cần catalogue chính hãng để điền bảng chọn cỡ và đường cong trước khi dùng chức năng chọn bơm theo điểm làm việc.
+
 ### 2026-11-27 · Codex (số hóa Garlock, Reineke và SANKING)
 - Đã làm: thêm ba hồ sơ JSON trong `database/_incoming/industrial-valve/` (commit `126bc5c`). Garlock có 3 dòng và 8 bảng van/phụ kiện (83 hàng). Reineke có 14 mã kiểu với dải DN theo bản vẽ và dải vận hành chung tách riêng. SANKING có 23 dòng, 31 bảng theo cỡ (234 hàng) và 27 bảng linh kiện.
 - Còn dở / bỏ qua và lý do: đường cong áp suất–nhiệt độ, cấu hình vật liệu và giới hạn chân không chuyên dụng Garlock tra theo PDF. STERILE-SEAL nằm ngoài PDF ba dòng. Reineke công bố phiếu thông số cho từng dự án, nên áp suất, hệ số lưu lượng và cấu hình vận hành riêng chưa được điền. Hai tài liệu KLINGER ngoài KVN nằm ngoài đợt ba hãng này. Danh mục Van công nghiệp chờ thiết kế app.
