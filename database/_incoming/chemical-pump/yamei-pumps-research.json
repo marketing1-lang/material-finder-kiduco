@@ -1,0 +1,2661 @@
+{
+  "manufacturer": "Jiangsu Yamei Pumps Group Co., Ltd.",
+  "categoryId": "chemical-pump",
+  "status": "needs-review",
+  "dataScope": "Các họ bơm trong danh mục trực tuyến Yamei, đối chiếu với mục Bơm hóa chất và trang nhãn Yamei của KIDUCO.",
+  "sourceIndex": [
+    {
+      "type": "manufacturer-index",
+      "url": "https://www.jsyamei.com/product/tlist/24.html"
+    },
+    {
+      "type": "distributor-index",
+      "url": "https://www.kiduco.com.vn/bom-hoa-chat"
+    },
+    {
+      "type": "distributor-index",
+      "url": "https://www.kiduco.com.vn/collections/all/yamei-pump"
+    }
+  ],
+  "notes": [
+    "KIDUCO có 27 trang dòng bơm đối chiếu được với danh mục hãng. Bảy dòng còn lại có trang Yamei và chưa có trang bán riêng được xác minh.",
+    "Nguồn công khai đã kiểm tra chưa có catalogue chọn cỡ, bản vẽ kích thước theo mã và đường cong Q–H, hiệu suất hoặc NPSH theo mã.",
+    "Dải lưu lượng, cột áp, nhiệt độ và áp suất là các mục riêng. Chọn bơm cần đường cong của đúng cỡ, tốc độ và đường kính bánh công tác, cùng điều kiện môi chất.",
+    "Ảnh gốc tải trong phiên làm việc nằm trong database/sources/yamei/chemical-pump. Ảnh từ máy chủ hãng có giới hạn nhúng trực tiếp, vì vậy mỗi ảnh có đường dẫn bản lưu và trang sản phẩm."
+  ],
+  "products": [
+    {
+      "id": "yamei-ycz",
+      "model": "YCZ",
+      "name": "Bơm ly tâm hóa chất YCZ",
+      "manufacturerTitle": "YCZ化工泵",
+      "status": "needs-review",
+      "applications": [],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/bom-hoa-chat-ycz",
+        "title": "Bơm hóa chất YCZ"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/31.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/bom-hoa-chat-ycz"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20240716/20240716174052117468.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-31.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm ly tâm hóa chất",
+        "manufacturer": {
+          "orientation": "Ngang",
+          "stages": 1,
+          "inletDesign": "Hút đơn",
+          "standards": [
+            "DIN 24256",
+            "ISO 2858"
+          ]
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 3.2,
+              "max": 2000
+            },
+            "head_m": {
+              "min": 7,
+              "max": 160
+            },
+            "mediumTemperature_c": {
+              "min": -80,
+              "max": 300
+            },
+            "workingPressure_mpa": {
+              "operator": "<=",
+              "value": 2.5
+            },
+            "wettedMaterials": [
+              "304",
+              "316L",
+              "904",
+              "2507"
+            ],
+            "sealOptions": [
+              "Phớt cơ khí một đầu",
+              "Phớt cơ khí hai đầu",
+              "Phớt dạng hộp mực"
+            ]
+          },
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-ymk",
+      "model": "YMK",
+      "name": "Bơm ly tâm hóa chất YMK",
+      "manufacturerTitle": "YMK化工泵",
+      "status": "needs-review",
+      "applications": [
+        "Môi chất có hạt rắn."
+      ],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/bom-hoa-chat-ymk-duoc-cai-tien-tu-bom-hoa-chat-loai-ih",
+        "title": "Bơm hóa chất YMK"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/38.html"
+        },
+        {
+          "id": "storefront",
+          "type": "manufacturer-storefront",
+          "url": "https://www.tradewheel.com/p/ymk-centrifugal-electric-fuel-end-suctionclean-152477/"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/bom-hoa-chat-ymk-duoc-cai-tien-tu-bom-hoa-chat-loai-ih"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20250120/20250120090227682348.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-38.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm ly tâm hóa chất",
+        "manufacturer": {
+          "impellerType": "Hở",
+          "solidContent_percent": {
+            "operator": "<",
+            "value": 35
+          }
+        },
+        "storefrontEvidence": {
+          "sourceId": "storefront",
+          "values": {
+            "orientation": "Ngang",
+            "stages": 1,
+            "motorVoltage_v": 380,
+            "constructionMaterials": [
+              "Thép không gỉ"
+            ]
+          },
+          "notes": [
+            "Điện áp là giá trị của cấu hình được đăng trên gian hàng."
+          ]
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 1.6,
+              "max": 3000
+            },
+            "head_m": {
+              "min": 5,
+              "max": 125
+            },
+            "wettedMaterials": [
+              "304",
+              "316L",
+              "904",
+              "2507",
+              "CR30A",
+              "CD4MCU"
+            ]
+          },
+          "modelCodeExamples": [
+            {
+              "code": "YM K 80-50-200 A",
+              "values": {
+                "suctionSize_mm": 80,
+                "dischargeSize_mm": 50,
+                "impellerDiameterNominal_mm": 200
+              },
+              "use": "Ví dụ cách đọc ký hiệu. Cần hãng xác nhận mã đặt hàng và thông số vận hành."
+            }
+          ],
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-ihw",
+      "model": "IHW",
+      "name": "Bơm ly tâm hóa chất IHW",
+      "manufacturerTitle": "IHW化工泵",
+      "status": "needs-review",
+      "applications": [
+        "Chất lỏng ăn mòn có độ nhớt tương tự nước."
+      ],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/bom-hoa-chat-ihw",
+        "title": "Bơm hóa chất IHW"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/32.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/bom-hoa-chat-ihw"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20240716/20240716174459621923.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-32.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm ly tâm hóa chất",
+        "manufacturer": {
+          "alias": "ISW",
+          "stages": 1,
+          "inletDesign": "Hút đơn",
+          "mediumTemperature_c": {
+            "min": -20,
+            "max": 105
+          },
+          "temperatureCondition": "Dải thông thường. Nhiệt độ cao hơn cần làm mát phù hợp."
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 1.6,
+              "max": 400
+            },
+            "head_m": {
+              "min": 5,
+              "max": 125
+            },
+            "wettedMaterials": [
+              "304",
+              "316L",
+              "904",
+              "2507"
+            ]
+          },
+          "modelCodeExamples": [
+            {
+              "code": "IHW50-32-160A",
+              "values": {
+                "suctionSize_mm": 50,
+                "dischargeSize_mm": 32,
+                "impellerDiameterNominal_mm": 160
+              },
+              "use": "Ví dụ cách đọc ký hiệu. Cần hãng xác nhận mã đặt hàng và thông số vận hành."
+            }
+          ],
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-ihf",
+      "model": "IHF",
+      "name": "Bơm ly tâm hóa chất IHF",
+      "manufacturerTitle": "IHF型化工衬氟泵",
+      "status": "needs-review",
+      "applications": [],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/may-bom-lot-flo-hoa-hoc-loai-ihf",
+        "title": "Bơm lót flo hóa học loại IHF"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/33.html"
+        },
+        {
+          "id": "storefront",
+          "type": "manufacturer-storefront",
+          "url": "https://www.made-in-china.com/showroom/19910118lj/product-detailLqREOFfhZwAI/China-Ihf-Series-Single-Stage-Fluorine-Plastics-Chemical-Centrifugal-Pump-Water-Motor-Pump-Price.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/may-bom-lot-flo-hoa-hoc-loai-ihf"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20250120/20250120092606181844.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-33.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm ly tâm hóa chất",
+        "manufacturer": {
+          "stages": 1,
+          "inletDesign": "Hút đơn",
+          "wettedMaterials": [
+            "Thép A3 lót F46"
+          ],
+          "sealType": "Phớt cơ khí cacbua silic"
+        },
+        "storefrontEvidence": {
+          "sourceId": "storefront",
+          "values": {
+            "flow_m3_h": {
+              "min": 3.2,
+              "max": 400
+            },
+            "head_m": {
+              "min": 5,
+              "max": 80
+            },
+            "motorPower_kw": {
+              "min": 0.55,
+              "max": 75
+            },
+            "speed_rpm": [
+              1450,
+              2900
+            ],
+            "mediumTemperatureLimit_c": {
+              "operator": "<",
+              "value": 100
+            }
+          },
+          "notes": [
+            "Dải từ phần mô tả kỹ thuật. Mục Max.Head trên cùng trang ghi 80–110 m. Dải lưu lượng trên KIDUCO kết thúc ở 200 m³/h."
+          ]
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 3.2,
+              "max": 200
+            },
+            "head_m": {
+              "min": 5,
+              "max": 80
+            },
+            "mediumTemperature_c": {
+              "min": -20,
+              "max": 80
+            }
+          },
+          "unconfirmedPressureText": "61,6 MPa",
+          "modelCodeExamples": [
+            {
+              "code": "IHF80-50-200A",
+              "values": {
+                "suctionSize_mm": 80,
+                "dischargeSize_mm": 50,
+                "impellerDiameterNominal_mm": 200
+              },
+              "use": "Ví dụ cách đọc ký hiệu. Cần hãng xác nhận mã đặt hàng và thông số vận hành."
+            }
+          ],
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận.",
+            "Trang KIDUCO ghi «61,6 MPa». Giá trị này cần hãng xác nhận và chưa được đưa vào trường áp suất làm việc.",
+            "Dải nhiệt và lưu lượng từ KIDUCO khác dữ liệu gian hàng của hãng."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": [
+        "Dải nhiệt và lưu lượng từ KIDUCO khác dữ liệu gian hàng của hãng."
+      ]
+    },
+    {
+      "id": "yamei-ih",
+      "model": "IH",
+      "name": "Bơm ly tâm hóa chất IH",
+      "manufacturerTitle": "IH系列化工离心泵",
+      "status": "needs-review",
+      "applications": [
+        "Chất lỏng ăn mòn có độ nhớt tương tự nước."
+      ],
+      "kiducoListing": null,
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/25.html"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20250120/20250120093245404093.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-25.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm ly tâm hóa chất",
+        "manufacturer": {
+          "stages": 1,
+          "inletDesign": "Hút đơn",
+          "shaftDesign": "Công xôn"
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-sjb",
+      "model": "SJB",
+      "name": "Bơm ly tâm hóa chất SJB",
+      "manufacturerTitle": "SJB型耐酸耐磨泵",
+      "status": "needs-review",
+      "applications": [
+        "Môi chất ăn mòn và mài mòn."
+      ],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/bom-chiu-axit-va-chong-mai-mon-loai-sjb",
+        "title": "Bơm chịu axit và chống mài mòn loại SJB"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/22.html"
+        },
+        {
+          "id": "storefront",
+          "type": "manufacturer-storefront",
+          "url": "https://www.tradewheel.com/p/sjb-copper-ore-concentrate-tailings-slurry-380264/"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/bom-chiu-axit-va-chong-mai-mon-loai-sjb"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20240716/20240716170605674972.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-22.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm ly tâm hóa chất",
+        "manufacturer": {
+          "stages": 1,
+          "inletDesign": "Hút đơn",
+          "standards": [
+            "GB/T 5656"
+          ]
+        },
+        "storefrontEvidence": {
+          "sourceId": "storefront",
+          "performancePoints": [
+            {
+              "modelCode": null,
+              "flow_m3_h": 3.2,
+              "head_m": 32,
+              "motorPower_kw": 3,
+              "speed_rpm": 2900,
+              "efficiency_percent": 39,
+              "npshPublished_m": 5,
+              "npshSourceLabel": "Permissible NPSH"
+            }
+          ],
+          "notes": [
+            "Gian hàng công bố một bộ thông số nhưng chỉ ghi mã họ SJB. Cần mã cỡ và đường cong tương ứng trước khi chọn bơm."
+          ]
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 1.6,
+              "max": 1200
+            },
+            "head_m": {
+              "min": 5,
+              "max": 80
+            }
+          },
+          "modelCodeExamples": [
+            {
+              "code": "SJB 150-125-315 A",
+              "values": {
+                "suctionSize_mm": 150,
+                "dischargeSize_mm": 125,
+                "impellerDiameterNominal_mm": 315
+              },
+              "use": "Ví dụ cách đọc ký hiệu. Cần hãng xác nhận mã đặt hàng và thông số vận hành."
+            }
+          ],
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận.",
+            "Điểm làm việc trên gian hàng chưa gắn được với mã cỡ. Giá trị NPSH giữ tên do nguồn dùng."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": [
+        "Điểm làm việc trên gian hàng chưa gắn được với mã cỡ. Giá trị NPSH giữ tên do nguồn dùng."
+      ]
+    },
+    {
+      "id": "yamei-cpn",
+      "model": "CPN",
+      "name": "Bơm ly tâm hóa chất CPN",
+      "manufacturerTitle": "CPN型无堵塞碱泵",
+      "status": "needs-review",
+      "applications": [
+        "Dung dịch kiềm, môi chất có hạt rắn hoặc dễ kết tinh."
+      ],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/may-bom-kiem-cpn-chong-tac-nghen",
+        "title": "Bơm kiềm CPN chống tắc nghẽn"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/24.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/may-bom-kiem-cpn-chong-tac-nghen"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20250120/20250120090458474878.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-24.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm ly tâm hóa chất",
+        "manufacturer": {
+          "impellerType": "Bán hở phía sau",
+          "mediumTemperatureLimit_c": {
+            "operator": "<=",
+            "value": 150
+          },
+          "temperatureCondition": "Cần cấp nước làm mát khi sử dụng.",
+          "sealOptions": [
+            "Phớt một mặt",
+            "Phớt hai mặt"
+          ]
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 1.6,
+              "max": 400
+            },
+            "head_m": {
+              "min": 5,
+              "max": 125
+            },
+            "mediumTemperature_c": {
+              "min": -20,
+              "max": 150
+            }
+          },
+          "unconfirmedPressureText": "61,6 MPa",
+          "modelCodeExamples": [
+            {
+              "code": "CPN 80-50-200 A",
+              "values": {
+                "suctionSize_mm": 80,
+                "dischargeSize_mm": 50,
+                "impellerDiameterNominal_mm": 200
+              },
+              "use": "Ví dụ cách đọc ký hiệu. Cần hãng xác nhận mã đặt hàng và thông số vận hành."
+            }
+          ],
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận.",
+            "Trang KIDUCO ghi «61,6 MPa». Giá trị này cần hãng xác nhận và chưa được đưa vào trường áp suất làm việc."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-za-ze",
+      "model": "ZA/ZE",
+      "name": "Bơm ly tâm hóa chất ZA/ZE",
+      "manufacturerTitle": "ZA/ZE系列化工流程泵",
+      "status": "needs-review",
+      "applications": [],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/bom-xu-ly-hoa-chat-dong-za-ze",
+        "title": "Bơm xử lý hóa chất dòng ZA/ZE"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/57.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/bom-xu-ly-hoa-chat-dong-za-ze"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20240717/20240717144428586113.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-57.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm ly tâm hóa chất",
+        "manufacturer": {
+          "orientation": "Ngang",
+          "stages": 1,
+          "inletDesign": "Hút dọc trục",
+          "dischargeDesign": "Xả hướng kính",
+          "rotation": "Cùng chiều kim đồng hồ khi nhìn từ phía động cơ.",
+          "standards": [
+            "API 610",
+            "VDMA 24297 (nhẹ/trung bình)"
+          ],
+          "variants": [
+            {
+              "model": "ZA",
+              "mount": "Chân đỡ"
+            },
+            {
+              "model": "ZE",
+              "mount": "Đỡ theo đường tâm"
+            }
+          ]
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 1.6,
+              "max": 400
+            },
+            "head_m": {
+              "min": 5,
+              "max": 80
+            },
+            "workingPressure_mpa": {
+              "operator": "<=",
+              "value": 1.6
+            },
+            "mediumTemperatureLimit_c": {
+              "operator": "<=",
+              "value": 200
+            }
+          },
+          "modelCodeExamples": [
+            {
+              "code": "ZA/ZE25-200C",
+              "values": {
+                "dischargeSize_mm": 25,
+                "impellerDiameterNominal_mm": 200
+              },
+              "use": "Ví dụ cách đọc ký hiệu. Cần hãng xác nhận mã đặt hàng và thông số vận hành."
+            }
+          ],
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-ymgw",
+      "model": "YMGW",
+      "name": "Bơm ly tâm hóa chất YMGW",
+      "manufacturerTitle": "YMGW系列尿素熔融高温泵",
+      "status": "needs-review",
+      "applications": [
+        "Urê nóng chảy và môi chất dễ kết tinh hoặc đông đặc khi nguội."
+      ],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/may-bom-nhiet-do-cao-nong-chay-ure-dong-ymgw",
+        "title": "Bơm nhiệt độ cao nóng chảy urê dòng YMGW"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/55.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/may-bom-nhiet-do-cao-nong-chay-ure-dong-ymgw"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20250120/20250120090139703547.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-55.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm ly tâm hóa chất",
+        "manufacturer": {
+          "stages": 1,
+          "inletDesign": "Hút đơn"
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 1.6,
+              "max": 400
+            },
+            "head_m": {
+              "min": 5,
+              "max": 125
+            },
+            "connectionSizeListed_mm": {
+              "min": 25,
+              "max": 200
+            },
+            "wettedMaterials": [
+              "SUS304",
+              "SUS316L",
+              "SUS904"
+            ]
+          },
+          "modelCodeExamples": [
+            {
+              "code": "YMGW80-50-250A",
+              "values": {
+                "suctionSize_mm": 80,
+                "dischargeSize_mm": 50,
+                "impellerDiameterNominal_mm": 250
+              },
+              "use": "Ví dụ cách đọc ký hiệu. Cần hãng xác nhận mã đặt hàng và thông số vận hành."
+            }
+          ],
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-yl",
+      "model": "YL",
+      "name": "Bơm ly tâm hóa chất YL",
+      "manufacturerTitle": "YL型压滤机专用泵",
+      "status": "needs-review",
+      "applications": [
+        "Cấp liệu cho máy ép lọc."
+      ],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/may-bom-dac-biet-cho-may-ep-loc-dong-yl",
+        "title": "Bơm đặc biệt cho máy ép lọc dòng YL"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/21.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/may-bom-dac-biet-cho-may-ep-loc-dong-yl"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20250120/20250120092305223062.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-21.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm ly tâm hóa chất",
+        "manufacturer": {
+          "orientation": "Ngang",
+          "stages": 1,
+          "inletDesign": "Hút đơn"
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 1.6,
+              "max": 400
+            },
+            "head_m": {
+              "min": 5,
+              "max": 125
+            },
+            "mediumTemperature_c": {
+              "min": 0,
+              "max": 150
+            }
+          },
+          "unconfirmedPressureText": "61,6 MPa",
+          "modelCodeExamples": [
+            {
+              "code": "YL 80-50-200 A",
+              "values": {
+                "suctionSize_mm": 80,
+                "dischargeSize_mm": 50,
+                "impellerDiameterNominal_mm": 200
+              },
+              "use": "Ví dụ cách đọc ký hiệu. Cần hãng xác nhận mã đặt hàng và thông số vận hành."
+            }
+          ],
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận.",
+            "Trang KIDUCO ghi «61,6 MPa». Giá trị này cần hãng xác nhận và chưa được đưa vào trường áp suất làm việc."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-dy",
+      "model": "DY",
+      "name": "Bơm ly tâm hóa chất DY",
+      "manufacturerTitle": "DY系列电泳泵",
+      "status": "needs-review",
+      "applications": [
+        "Bể sơn điện di; chất lỏng có hạt, nhớt cao hoặc dễ kết tinh."
+      ],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/bom-dien-di-dong-dy",
+        "title": "Bơm điện di dòng DY"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/60.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/bom-dien-di-dong-dy"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20250121/20250121085334727231.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-60.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm ly tâm hóa chất",
+        "manufacturer": {
+          "orientation": "Ngang",
+          "stages": 1,
+          "inletDesign": "Hút đơn",
+          "constructionMaterials": [
+            "304",
+            "316L"
+          ]
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 1.6,
+              "max": 400
+            },
+            "head_m": {
+              "min": 5,
+              "max": 125
+            },
+            "mediumTemperature_c": {
+              "min": 0,
+              "max": 160
+            },
+            "workingPressure_mpa": {
+              "operator": "<=",
+              "value": 1.2
+            }
+          },
+          "modelCodeExamples": [
+            {
+              "code": "DY50-32-160",
+              "values": {
+                "suctionSize_mm": 50,
+                "dischargeSize_mm": 32,
+                "impellerDiameterNominal_mm": 160
+              },
+              "use": "Ví dụ cách đọc ký hiệu. Cần hãng xác nhận mã đặt hàng và thông số vận hành."
+            }
+          ],
+          "familySummaryTable": {
+            "columns": [
+              "Thông Số",
+              "Giá Trị"
+            ],
+            "rows": [
+              [
+                "Dòng chảy (Q)",
+                "1.6-400 m³/giờ"
+              ],
+              [
+                "Lực nâng (H)",
+                "5-125 m"
+              ],
+              [
+                "Nhiệt độ (T)",
+                "0-160°C"
+              ],
+              [
+                "Áp lực (P)",
+                "1.2 MPa"
+              ]
+            ]
+          },
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-fsb",
+      "model": "FSB",
+      "name": "Bơm ly tâm hóa chất FSB",
+      "manufacturerTitle": "FSB氟塑料耐腐蚀泵",
+      "status": "needs-review",
+      "applications": [],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/may-bom-nhua-deo-fsb-chong-an-mon",
+        "title": "Bơm nhựa dẻo FSB chống ăn mòn"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/59.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/may-bom-nhua-deo-fsb-chong-an-mon"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20240717/20240717143620719135.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-59.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm ly tâm hóa chất",
+        "manufacturer": {
+          "constructionMaterials": [
+            "Nhựa flo"
+          ]
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 1.5,
+              "max": 100
+            },
+            "head_m": {
+              "min": 10,
+              "max": 50
+            },
+            "mediumTemperature_c": {
+              "min": -5,
+              "max": 80
+            }
+          },
+          "unconfirmedPressureText": "61,6 MPa",
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận.",
+            "Trang KIDUCO ghi «61,6 MPa». Giá trị này cần hãng xác nhận và chưa được đưa vào trường áp suất làm việc.",
+            "Trang KIDUCO cho họ FSB dùng ví dụ 50FSB-25L. Ví dụ được lưu cùng bản ghi FSB-L."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": [
+        "Trang KIDUCO cho họ FSB dùng ví dụ 50FSB-25L. Ví dụ được lưu cùng bản ghi FSB-L."
+      ]
+    },
+    {
+      "id": "yamei-fsb-l",
+      "model": "FSB-L",
+      "name": "Bơm ly tâm hóa chất FSB-L",
+      "manufacturerTitle": "FSB-L氟塑料耐腐蚀泵",
+      "status": "needs-review",
+      "applications": [],
+      "kiducoListing": null,
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/58.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/may-bom-nhua-deo-fsb-chong-an-mon"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20250121/20250121085652678084.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-58.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm ly tâm hóa chất",
+        "manufacturer": {
+          "constructionMaterials": [
+            "Nhựa flo"
+          ]
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "modelCodeExamples": [
+            {
+              "code": "50FSB-25L",
+              "values": {
+                "suctionSize_mm": 50,
+                "ratedHead_m": 25
+              },
+              "use": "Ví dụ cách đọc ký hiệu. Cần hãng xác nhận mã đặt hàng và thông số vận hành."
+            }
+          ],
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận.",
+            "Trang KIDUCO của họ FSB có ví dụ 50FSB-25L. Chưa thấy một trang bán riêng cho FSB-L."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": [
+        "Trang KIDUCO của họ FSB có ví dụ 50FSB-25L. Chưa thấy một trang bán riêng cho FSB-L."
+      ]
+    },
+    {
+      "id": "yamei-ihg",
+      "model": "IHG",
+      "name": "Bơm ly tâm hóa chất IHG",
+      "manufacturerTitle": "IHG型不锈钢管道泵",
+      "status": "needs-review",
+      "applications": [],
+      "kiducoListing": null,
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/29.html"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20240717/20240717150117518367.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-29.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm ly tâm hóa chất",
+        "manufacturer": {
+          "orientation": "Đứng",
+          "stages": 1,
+          "inletDesign": "Hút đơn",
+          "connectionLayout": "Thẳng hàng",
+          "constructionMaterials": [
+            "Thép không gỉ"
+          ],
+          "standards": [
+            "ISO 2858"
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-ymdf",
+      "model": "YMDF",
+      "name": "Bơm ly tâm hóa chất YMDF",
+      "manufacturerTitle": "YMDF系列卧式单吸多级离心泵",
+      "status": "needs-review",
+      "applications": [],
+      "kiducoListing": null,
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/54.html"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20250121/20250121085902763745.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-54.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm ly tâm hóa chất",
+        "manufacturer": {
+          "orientation": "Ngang",
+          "stageType": "Nhiều tầng",
+          "inletDesign": "Hút đơn"
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": [
+        "Tiêu đề website ghi YMDF. Đoạn mô tả cùng trang dùng MDF. Cần xác nhận mã khi đặt hàng."
+      ]
+    },
+    {
+      "id": "yamei-fjx",
+      "model": "FJX",
+      "name": "Bơm tuần hoàn hướng trục FJX",
+      "manufacturerTitle": "FJX系列强制循环泵",
+      "status": "needs-review",
+      "applications": [
+        "Tuần hoàn trong thiết bị bay hơi và cô đặc."
+      ],
+      "kiducoListing": null,
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/36.html"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20240717/20240717145610931670.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-36.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm tuần hoàn hướng trục",
+        "manufacturer": {},
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-bw",
+      "model": "BW",
+      "name": "Bơm ly tâm hóa chất BW",
+      "manufacturerTitle": "BW保温泵",
+      "status": "needs-review",
+      "applications": [
+        "Môi chất dễ kết tinh hoặc đông đặc khi nguội."
+      ],
+      "kiducoListing": null,
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/48.html"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20250121/20250121090136690054.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-48.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm ly tâm hóa chất",
+        "manufacturer": {
+          "orientation": "Ngang",
+          "stages": 1,
+          "inletDesign": "Hút đơn",
+          "jacket": "Áo giữ nhiệt"
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-ymcq-b",
+      "model": "YMCQ-B",
+      "name": "Bơm truyền động từ YMCQ-B",
+      "manufacturerTitle": "YMCQ-B不锈钢磁力泵",
+      "status": "needs-review",
+      "applications": [],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/may-bom-truyen-dong-tu-dong-ymcq-b",
+        "title": "Bơm truyền động từ dòng YMCQ-B"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/39.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/may-bom-truyen-dong-tu-dong-ymcq-b"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20240719/20240719104922713360.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-39.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm truyền động từ",
+        "manufacturer": {
+          "constructionMaterials": [
+            "Thép không gỉ"
+          ],
+          "couplingType": "Khớp từ nam châm vĩnh cửu"
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 3.6,
+              "max": 200
+            },
+            "head_m": {
+              "min": 5,
+              "max": 50
+            },
+            "mediumTemperature_c": {
+              "min": 0,
+              "max": 250
+            }
+          },
+          "unconfirmedPressureText": "61,6 MPa",
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận.",
+            "Trang KIDUCO ghi «61,6 MPa». Giá trị này cần hãng xác nhận và chưa được đưa vào trường áp suất làm việc."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-ymcq-b-z",
+      "model": "YMCQ-B(Z)",
+      "name": "Bơm truyền động từ YMCQ-B(Z)",
+      "manufacturerTitle": "YMCQ-B(Z)自吸磁力泵",
+      "status": "needs-review",
+      "applications": [],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/may-bom-truyen-dong-tu-ymcq-b-z",
+        "title": "Bơm truyền động từ YMCQ-B(Z)"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/51.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/may-bom-truyen-dong-tu-ymcq-b-z"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20240716/20240716172703815214.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-51.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm truyền động từ",
+        "manufacturer": {
+          "selfPriming": true,
+          "couplingType": "Khớp từ nam châm vĩnh cửu"
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 3.6,
+              "max": 200
+            },
+            "head_m": {
+              "min": 5,
+              "max": 50
+            },
+            "mediumTemperature_c": {
+              "min": 0,
+              "max": 105
+            },
+            "constructionMaterials": [
+              "304",
+              "316L",
+              "TA2"
+            ]
+          },
+          "unconfirmedPressureText": "61,6 MPa",
+          "modelCodeExamples": [
+            {
+              "code": "YM CQ 50-32-160 B(Z)",
+              "values": {
+                "suctionSize_mm": 50,
+                "dischargeSize_mm": 32,
+                "impellerDiameterNominal_mm": 160
+              },
+              "use": "Ví dụ cách đọc ký hiệu. Cần hãng xác nhận mã đặt hàng và thông số vận hành."
+            }
+          ],
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận.",
+            "Trang KIDUCO ghi «61,6 MPa». Giá trị này cần hãng xác nhận và chưa được đưa vào trường áp suất làm việc."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-ymcq-b-w",
+      "model": "YMCQ-B(W)",
+      "name": "Bơm truyền động từ YMCQ-B(W)",
+      "manufacturerTitle": "YMCQ-B(W)保温磁力泵",
+      "status": "needs-review",
+      "applications": [],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/bom-tu-yamei-dong-ymcq-b-w",
+        "title": "Bơm từ Yamei dòng YMCQ-B(W)"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/52.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/bom-tu-yamei-dong-ymcq-b-w"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20240717/20240717140833833675.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-52.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm truyền động từ",
+        "manufacturer": {
+          "jacket": "Áo giữ nhiệt",
+          "couplingType": "Khớp từ nam châm vĩnh cửu"
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 3.6,
+              "max": 200
+            },
+            "head_m": {
+              "min": 5,
+              "max": 50
+            },
+            "mediumTemperature_c": {
+              "min": 0,
+              "max": 150
+            },
+            "workingPressure_mpa": {
+              "min": 0,
+              "max": 1.6
+            }
+          },
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-ymcq-b-l",
+      "model": "YMCQ-B(L)",
+      "name": "Bơm truyền động từ YMCQ-B(L)",
+      "manufacturerTitle": "YMCQ-B(L)立式管道磁力泵",
+      "status": "needs-review",
+      "applications": [],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/bom-tu-duong-ong-ymcq-b-l-the-he-moi-hang-yamei",
+        "title": "Bơm từ đường ống YMCQ-B(L)"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/53.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/bom-tu-duong-ong-ymcq-b-l-the-he-moi-hang-yamei"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20240718/20240718135104436207.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-53.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm truyền động từ",
+        "manufacturer": {
+          "orientation": "Đứng",
+          "connectionLayout": "Thẳng hàng"
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 1.6,
+              "max": 400
+            },
+            "head_m": {
+              "min": 5,
+              "max": 50
+            }
+          },
+          "modelCodeExamples": [
+            {
+              "code": "YMCQ 50–160 B(L)",
+              "values": {
+                "nominalConnection_mm": 50,
+                "impellerDiameterNominal_mm": 160
+              },
+              "use": "Ví dụ cách đọc ký hiệu. Cần hãng xác nhận mã đặt hàng và thông số vận hành."
+            }
+          ],
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-ymcq-f",
+      "model": "YMCQ-F",
+      "name": "Bơm truyền động từ YMCQ-F",
+      "manufacturerTitle": "YMCQ-F衬氟磁力泵",
+      "status": "needs-review",
+      "applications": [
+        "Môi chất ăn mòn gồm axit, kiềm và chất oxy hóa mạnh."
+      ],
+      "kiducoListing": null,
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/50.html"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20240716/20240716175327257895.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-50.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm truyền động từ",
+        "manufacturer": {
+          "wettedMaterials": [
+            "Hợp kim nhựa flo"
+          ],
+          "sealType": "Không dùng phớt trục"
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-ymcq-f-z",
+      "model": "YMCQ-F(Z)",
+      "name": "Bơm truyền động từ YMCQ-F(Z)",
+      "manufacturerTitle": "YMCQ-F(Z)自吸衬氟磁力泵",
+      "status": "needs-review",
+      "applications": [],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/may-bom-tu-tinh-tu-moi-lot-flo-ymcq-f-zmay-bom-tu-tinh-tu-moi-lot-flo-ymcq-f-z-bom-hoa-chat-yamie",
+        "title": "Máy bơm từ tính tự mồi lót flo YMCQ-F(Z)"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/56.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/may-bom-tu-tinh-tu-moi-lot-flo-ymcq-f-zmay-bom-tu-tinh-tu-moi-lot-flo-ymcq-f-z-bom-hoa-chat-yamie"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20240717/20240717144753705333.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-56.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm truyền động từ",
+        "manufacturer": {
+          "selfPriming": true,
+          "lining": "Nhựa flo",
+          "selfPrimingDesign": "Hồi lưu theo trục, hòa trộn ngoài"
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 1.6,
+              "max": 100
+            },
+            "head_m": {
+              "min": 5,
+              "max": 50
+            },
+            "mediumTemperature_c": {
+              "min": -20,
+              "max": 80
+            },
+            "selfPrimingLiftLimit_m": {
+              "operator": "<=",
+              "value": 5
+            }
+          },
+          "unconfirmedPressureText": "61,6 MPa",
+          "modelCodeExamples": [
+            {
+              "code": "YMCQ80-50-200F(Z)",
+              "values": {
+                "suctionSize_mm": 80,
+                "dischargeSize_mm": 50,
+                "impellerDiameterNominal_mm": 200
+              },
+              "use": "Ví dụ cách đọc ký hiệu. Cần hãng xác nhận mã đặt hàng và thông số vận hành."
+            }
+          ],
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận.",
+            "Trang KIDUCO ghi «61,6 MPa». Giá trị này cần hãng xác nhận và chưa được đưa vào trường áp suất làm việc."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-zh",
+      "model": "ZH",
+      "name": "Bơm tự mồi ZH",
+      "manufacturerTitle": "ZH系列化工自吸泵",
+      "status": "needs-review",
+      "applications": [
+        "Vận chuyển chất lỏng có tính chất tương tự nước."
+      ],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/bom-tu-moi-hoa-chat-dong-zh-bom-ly-tam-tu-moi-mot-tang",
+        "title": "Bơm tự mồi hóa chất dòng ZH"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/49.html"
+        },
+        {
+          "id": "storefront",
+          "type": "manufacturer-storefront",
+          "url": "https://www.tradewheel.com/p/zh-type-self-priming-centrifugal-oil-goulds-371259/"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/bom-tu-moi-hoa-chat-dong-zh-bom-ly-tam-tu-moi-mot-tang"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20250121/20250121084458868544.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-49.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm tự mồi",
+        "manufacturer": {
+          "stages": 1,
+          "inletDesign": "Hút đơn",
+          "mediumTemperature_c": {
+            "min": 0,
+            "max": 150
+          },
+          "solidsAllowed": false,
+          "mediumCondition": "Độ nhớt tương tự nước."
+        },
+        "storefrontEvidence": {
+          "sourceId": "storefront",
+          "values": {
+            "flow_m3_h": {
+              "min": 1.6,
+              "max": 400
+            },
+            "head_m": {
+              "min": 5,
+              "max": 125
+            },
+            "suctionLiftLimit_m": {
+              "operator": "<=",
+              "value": 5
+            },
+            "mediumTemperatureLimit_c": {
+              "operator": "<",
+              "value": 150
+            },
+            "solidContent_percent": {
+              "operator": "<",
+              "value": 40
+            }
+          },
+          "notes": [
+            "Website Yamei giới hạn ở chất lỏng không chứa hạt rắn. Cần hãng xác nhận cấu hình trước khi áp dụng thông tin hàm lượng rắn trên gian hàng."
+          ]
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 1.6,
+              "max": 400
+            },
+            "head_m": {
+              "min": 5,
+              "max": 125
+            }
+          },
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận.",
+            "Website và gian hàng Yamei khác nhau về việc cho phép chất rắn."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": [
+        "Website và gian hàng Yamei khác nhau về việc cho phép chất rắn."
+      ]
+    },
+    {
+      "id": "yamei-fzb-fzb-l",
+      "model": "FZB/FZB-L",
+      "name": "Bơm tự mồi FZB/FZB-L",
+      "manufacturerTitle": "FZB型氟塑料自吸泵",
+      "status": "needs-review",
+      "applications": [
+        "Axit, kiềm, muối và chất oxy hóa."
+      ],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/bom-tu-moi-bang-nhua-flo-fzb-fzb-l",
+        "title": "Bơm tự mồi bằng nhựa Flo FZB/FZB-L"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/46.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/bom-tu-moi-bang-nhua-flo-fzb-fzb-l"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20250121/20250121085047423342.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-46.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm tự mồi",
+        "manufacturer": {
+          "mediumTemperature_c": {
+            "min": -5,
+            "max": 80
+          },
+          "wettedMaterials": [
+            "F46",
+            "PE"
+          ],
+          "solidsAllowed": false,
+          "mediumCondition": "Độ nhớt tương tự nước. Tránh môi chất kết tinh cứng nhanh."
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 3.6,
+              "max": 100
+            },
+            "head_m": {
+              "min": 10,
+              "max": 30
+            },
+            "mediumTemperature_c": {
+              "min": -5,
+              "max": 80
+            },
+            "workingPressure_mpa": {
+              "operator": "<=",
+              "value": 1.6
+            }
+          },
+          "modelCodeExamples": [
+            {
+              "code": "80FZB-25L",
+              "values": {
+                "suctionSize_mm": 80,
+                "ratedHead_m": 25
+              },
+              "use": "Ví dụ cách đọc ký hiệu. Cần hãng xác nhận mã đặt hàng và thông số vận hành."
+            }
+          ],
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-wfb",
+      "model": "WFB",
+      "name": "Bơm tự mồi WFB",
+      "manufacturerTitle": "WFB型无泄漏自控自吸泵",
+      "status": "needs-review",
+      "applications": [],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/bom-tu-moi-tu-dieu-khien-wfb",
+        "title": "Bơm tự mồi tự điều khiển WFB"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/30.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/bom-tu-moi-tu-dieu-khien-wfb"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20240718/20240718134045944981.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-30.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm tự mồi",
+        "manufacturer": {
+          "sealType": "Không dùng phớt",
+          "constructionMaterials": [
+            "321",
+            "304",
+            "316",
+            "316L",
+            "A3",
+            "PP gia cường"
+          ]
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 3,
+              "max": 3000
+            },
+            "head_m": {
+              "min": 5,
+              "max": 125
+            },
+            "mediumTemperature_c": {
+              "min": 0,
+              "max": 105
+            },
+            "workingPressure_mpa": {
+              "operator": "<=",
+              "value": 1.6
+            }
+          },
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-zw",
+      "model": "ZW",
+      "name": "Bơm tự mồi ZW",
+      "manufacturerTitle": "ZW系列自吸式污水泵",
+      "status": "needs-review",
+      "applications": [
+        "Bơm nước thải."
+      ],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/bom-nuoc-thai-tu-moi-dong-zw",
+        "title": "Bơm nước thải tự mồi dòng ZW"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/47.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/bom-nuoc-thai-tu-moi-dong-zw"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20250120/20250120091537452124.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-47.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm tự mồi",
+        "manufacturer": {
+          "impellerType": "Hở",
+          "sealType": "Phớt cơ khí có cặp vòng hợp kim cứng"
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 3.2,
+              "max": 400
+            },
+            "head_m": {
+              "min": 20,
+              "max": 80
+            },
+            "mediumTemperature_c": {
+              "min": 0,
+              "max": 105
+            },
+            "workingPressure_mpa": {
+              "operator": "<=",
+              "value": 1.6
+            }
+          },
+          "modelCodeExamples": [
+            {
+              "code": "ZW100-100-20",
+              "values": {
+                "suctionSize_mm": 100,
+                "ratedFlow_m3_h": 100,
+                "ratedHead_m": 20
+              },
+              "use": "Ví dụ cách đọc ký hiệu. Cần hãng xác nhận mã đặt hàng và thông số vận hành."
+            }
+          ],
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-fy-hy",
+      "model": "FY (HY)",
+      "name": "Bơm trục đứng nhúng chìm FY (HY)",
+      "manufacturerTitle": "FY系列液下泵",
+      "status": "needs-review",
+      "applications": [
+        "Môi chất ăn mòn thông thường."
+      ],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/bom-chim-dong-fy-hy",
+        "title": "Bơm chìm dòng FY (HY)"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/43.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/bom-chim-dong-fy-hy"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20240716/20240716171640604865.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-43.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm trục đứng nhúng chìm",
+        "manufacturer": {
+          "orientation": "Đứng",
+          "stages": 1,
+          "inletDesign": "Hút đơn",
+          "shaftDesign": "Trục dài",
+          "mediumTemperature_c": {
+            "min": 0,
+            "max": 105
+          },
+          "solidsAllowed": false,
+          "mediumCondition": "Môi chất không chứa hạt rắn hoặc chất mài mòn."
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 1.6,
+              "max": 400
+            },
+            "head_m": {
+              "min": 5,
+              "max": 80
+            }
+          },
+          "modelCodeExamples": [
+            {
+              "code": "50FY(HY)-25A",
+              "values": {
+                "suctionSize_mm": 50,
+                "ratedHead_m": 25
+              },
+              "use": "Ví dụ cách đọc ký hiệu. Cần hãng xác nhận mã đặt hàng và thông số vận hành."
+            }
+          ],
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-fys",
+      "model": "FYS",
+      "name": "Bơm trục đứng nhúng chìm FYS",
+      "manufacturerTitle": "FYS系列氟塑料液下泵",
+      "status": "needs-review",
+      "applications": [
+        "Môi chất ăn mòn không chứa chất rắn."
+      ],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/bom-chim-truc-dung-bang-nhua-dong-fys",
+        "title": "Bơm chìm trục đứng bằng nhựa dòng FYS"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/28.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/bom-chim-truc-dung-bang-nhua-dong-fys"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20240717/20240717135021274139.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-28.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm trục đứng nhúng chìm",
+        "manufacturer": {
+          "orientation": "Đứng",
+          "stages": 1,
+          "inletDesign": "Hút đơn",
+          "shaftDesign": "Trục dài",
+          "mediumTemperature_c": {
+            "min": 0,
+            "max": 80
+          },
+          "solidsAllowed": false,
+          "mediumCondition": "Môi chất không chứa hạt rắn hoặc chất mài mòn.",
+          "wettedMaterials": [
+            "Lớp bọc nhựa flo"
+          ],
+          "lowerSleeveMaterial": "Cacbua silic"
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 1.6,
+              "max": 100
+            },
+            "head_m": {
+              "min": 5,
+              "max": 50
+            },
+            "mediumTemperature_c": {
+              "min": 0,
+              "max": 80
+            },
+            "workingPressure_mpa": {
+              "operator": "<=",
+              "value": 0.61
+            }
+          },
+          "modelCodeExamples": [
+            {
+              "code": "50FYS-25",
+              "values": {
+                "suctionSize_mm": 50,
+                "ratedHead_m": 25
+              },
+              "use": "Ví dụ cách đọc ký hiệu. Cần hãng xác nhận mã đặt hàng và thông số vận hành."
+            }
+          ],
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-ljya",
+      "model": "LJYA",
+      "name": "Bơm trục đứng nhúng chìm LJYA",
+      "manufacturerTitle": "LJYA型液下料浆泵",
+      "status": "needs-review",
+      "applications": [
+        "Bùn ăn mòn có hạt rắn."
+      ],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/bom-chat-long-ljya-dang-dung",
+        "title": "Bơm chất lỏng LJYA dạng đứng"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/42.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/bom-chat-long-ljya-dang-dung"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20240717/20240717134541579385.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-42.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm trục đứng nhúng chìm",
+        "manufacturer": {
+          "orientation": "Đứng",
+          "shaftDesign": "Công xôn",
+          "mediumTemperature_c": {
+            "min": 0,
+            "max": 105
+          },
+          "solidContent_percent": {
+            "operator": "<",
+            "value": 35
+          },
+          "particleSize_mm": {
+            "operator": "<",
+            "value": 2
+          }
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 5,
+              "max": 400
+            },
+            "head_m": {
+              "min": 5,
+              "max": 50
+            },
+            "mediumTemperature_c": {
+              "min": 0,
+              "max": 105
+            },
+            "workingPressure_mpa": {
+              "operator": "<=",
+              "value": 1.6
+            },
+            "immersionLength_m": {
+              "min": 0.6,
+              "max": 1.5
+            }
+          },
+          "modelCodeExamples": [
+            {
+              "code": "50LJYA-25A",
+              "values": {
+                "ratedHead_m": 25
+              },
+              "use": "Ví dụ cách đọc ký hiệu. Cần hãng xác nhận mã đặt hàng và thông số vận hành."
+            }
+          ],
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-ymkl",
+      "model": "YMKL",
+      "name": "Bơm trục đứng nhúng chìm YMKL",
+      "manufacturerTitle": "YMKL耐腐蚀耐磨液下泵",
+      "status": "needs-review",
+      "applications": [
+        "Môi chất ăn mòn mạnh có hạt rắn và chất mài mòn."
+      ],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/bom-chim-truc-dung-dong-ymkl",
+        "title": "Bơm chìm trục đứng dòng YMKL"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/45.html"
+        },
+        {
+          "id": "storefront",
+          "type": "manufacturer-storefront",
+          "url": "https://www.made-in-china.com/showroom/19910118lj/product-detailJeUEoTabVFfz/China-Ymkl-Anti-Corrosion-Submersible-Pump-Centrifugal-Water-Pump.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/bom-chim-truc-dung-dong-ymkl"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20240717/20240717141326268434.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-45.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm trục đứng nhúng chìm",
+        "manufacturer": {
+          "orientation": "Đứng",
+          "stages": 1,
+          "inletDesign": "Hút đơn",
+          "shaftDesign": "Trục dài",
+          "mediumTemperature_c": {
+            "min": 0,
+            "max": 100
+          },
+          "constructionMaterials": [
+            "Phi kim"
+          ]
+        },
+        "storefrontEvidence": {
+          "sourceId": "storefront",
+          "values": {
+            "flow_m3_h": {
+              "min": 1.6,
+              "max": 400
+            },
+            "head_m": {
+              "min": 5,
+              "max": 80
+            },
+            "speed_rpm": [
+              1450
+            ],
+            "immersionLengthLimit_m": {
+              "operator": "<=",
+              "value": 1.5
+            },
+            "mediumTemperatureLimit_c": {
+              "operator": "<",
+              "value": 100
+            },
+            "wettedMaterials": [
+              "PPH",
+              "UHMWPE"
+            ]
+          },
+          "notes": [
+            "Dải 5–80 m ở phần mô tả kỹ thuật khác dải 5–50 m trên KIDUCO. Giới hạn nhiệt dưới 100 °C của gian hàng cũng khác cách ghi 0–100 °C trên website Yamei."
+          ]
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 1.6,
+              "max": 400
+            },
+            "head_m": {
+              "min": 5,
+              "max": 50
+            },
+            "mediumTemperature_c": {
+              "min": 0,
+              "max": 100
+            },
+            "immersionLengthLimit_m": {
+              "operator": "<=",
+              "value": 1.5
+            },
+            "wettedMaterials": [
+              "F46",
+              "PFA",
+              "PPH"
+            ]
+          },
+          "modelCodeExamples": [
+            {
+              "code": "YMKL 50–32–160",
+              "values": {
+                "suctionSize_mm": 50,
+                "dischargeSize_mm": 32,
+                "impellerDiameterNominal_mm": 160
+              },
+              "use": "Ví dụ cách đọc ký hiệu. Cần hãng xác nhận mã đặt hàng và thông số vận hành."
+            }
+          ],
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận.",
+            "Gian hàng Yamei và KIDUCO công bố cột áp tối đa khác nhau."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": [
+        "Gian hàng Yamei và KIDUCO công bố cột áp tối đa khác nhau."
+      ]
+    },
+    {
+      "id": "yamei-tlb",
+      "model": "TLB",
+      "name": "Bơm khử lưu huỳnh TLB",
+      "manufacturerTitle": "TLB脱硫泵",
+      "status": "needs-review",
+      "applications": [
+        "Tuần hoàn hoặc vận chuyển bùn trong hệ khử lưu huỳnh khói thải ướt."
+      ],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/bom-khu-luu-huynh-tlb-cho-cac-he-thong-xu-ly-khi-thai",
+        "title": "Bơm khử lưu huỳnh TLB"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/40.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/bom-khu-luu-huynh-tlb-cho-cac-he-thong-xu-ly-khi-thai"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20250121/20250121083853868158.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-40.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm khử lưu huỳnh",
+        "manufacturer": {
+          "stages": 1,
+          "inletDesign": "Hút đơn",
+          "standards": [
+            "GB/T 5656"
+          ],
+          "constructionMaterials": [
+            "SAF2507 (1.4410)",
+            "Cr30A"
+          ]
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 1.6,
+              "max": 400
+            },
+            "head_m": {
+              "min": 5,
+              "max": 80
+            },
+            "workingPressure_mpa": {
+              "operator": "<=",
+              "value": 1.6
+            },
+            "headlineMaxFlow_m3_h": 2000,
+            "headlineMaxHead_m": 125,
+            "mediumTemperatureLimit_c": {
+              "operator": "<=",
+              "value": 150
+            }
+          },
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận.",
+            "Cùng trang KIDUCO công bố hai bộ giá trị Q/H khác nhau. Cần đối chiếu dải với đường cong chính thức."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": [
+        "Cùng trang KIDUCO công bố hai bộ giá trị Q/H khác nhau. Cần đối chiếu dải với đường cong chính thức."
+      ]
+    },
+    {
+      "id": "yamei-ytl",
+      "model": "YTL",
+      "name": "Bơm khử lưu huỳnh YTL",
+      "manufacturerTitle": "YTL型液下脱硫泵",
+      "status": "needs-review",
+      "applications": [
+        "Vận chuyển bùn trong hệ thống khử lưu huỳnh."
+      ],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/bom-khu-luu-huynh-chim-loai-ytl",
+        "title": "Bơm Khử Lưu Huỳnh Chìm loại YTL"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/44.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/bom-khu-luu-huynh-chim-loai-ytl"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20240717/20240717142157822798.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-44.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm khử lưu huỳnh",
+        "manufacturer": {
+          "orientation": "Đứng",
+          "installation": "Nhúng chìm",
+          "solidContent_percent": {
+            "operator": "<=",
+            "value": 35
+          }
+        },
+        "distributorEvidence": {
+          "sourceId": "kiduco",
+          "data_authority": "distributor-unconfirmed",
+          "status": "needs-review",
+          "values": {
+            "flow_m3_h": {
+              "min": 1.6,
+              "max": 400
+            },
+            "head_m": {
+              "min": 5,
+              "max": 50
+            },
+            "mediumTemperature_c": {
+              "min": 0,
+              "max": 105
+            },
+            "workingPressure_mpa": {
+              "operator": "<=",
+              "value": 1.6
+            }
+          },
+          "notes": [
+            "Thông số chỉ có ở KIDUCO cần hãng xác nhận."
+          ]
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    },
+    {
+      "id": "yamei-ymtl",
+      "model": "YMTL",
+      "name": "Bơm khử lưu huỳnh YMTL",
+      "manufacturerTitle": "YMTL系列脱硫泵",
+      "status": "needs-review",
+      "applications": [
+        "Môi chất có hàm lượng ion clorua cao, bùn trong hệ khử lưu huỳnh và khử nitrat."
+      ],
+      "kiducoListing": {
+        "url": "https://www.kiduco.com.vn/bom-khu-luu-huynh-ymtl-bom-ly-tam-bom-hoa-chat-yamie",
+        "title": "Bơm khử lưu huỳnh YMTL"
+      },
+      "sources": [
+        {
+          "id": "manufacturer",
+          "type": "manufacturer-product-page",
+          "url": "https://www.jsyamei.com/product/info/41.html"
+        },
+        {
+          "id": "kiduco",
+          "type": "distributor-product-page",
+          "url": "https://www.kiduco.com.vn/bom-khu-luu-huynh-ymtl-bom-ly-tam-bom-hoa-chat-yamie"
+        }
+      ],
+      "images": [
+        {
+          "type": "product-photo",
+          "url": "https://ngz-yameibengye.oss-cn-shanghai.aliyuncs.com/uploads/images/20240717/20240717142936644128.png",
+          "sourceId": "manufacturer",
+          "localPath": "database/sources/yamei/chemical-pump/product-41.png"
+        }
+      ],
+      "specifications": {
+        "pumpType": "Bơm khử lưu huỳnh",
+        "manufacturer": {
+          "stages": 1,
+          "inletDesign": "Hút đơn",
+          "mediumTemperatureLimit_c": {
+            "operator": "<",
+            "value": 80
+          },
+          "solidContent_percent": {
+            "operator": "<=",
+            "value": 35
+          },
+          "wettedMaterials": [
+            "Chủ yếu UHMWPE"
+          ],
+          "housingMaterial": "Thép A3",
+          "sealType": "Phớt cơ khí cacbua silic thiêu kết không áp suất"
+        },
+        "catalogue_size_table": null,
+        "pumpCurves": null
+      },
+      "notes": []
+    }
+  ]
+}
