@@ -1,0 +1,798 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "industrial-valve",
+  "dataScope": "Đợt 1 gồm bốn cấu hình van piston KLINGER với bảng mã trên trang KLINGER Denmark. Danh mục KIDUCO có thêm các nhóm van bướm, van điều khiển và van nhựa; chúng nằm ngoài đợt này.",
+  "distributorContext": {
+    "title": "KIDUCO – Van piston KLINGER",
+    "url": "https://www.kiduco.com.vn/van-piston"
+  },
+  "sourceDifferences": [
+    {
+      "productId": "klinger-kvn-xc",
+      "configurationSource": "https://www.klinger.dk/en/products/valves/shut-off-valves/piston-valves/kvn-xc/",
+      "familySource": "https://www.klinger.kfc.at/en/products/piston-valves",
+      "note": "500 °C tại 22 bar trên trang cấu hình so với 400 °C trên trang tổng quan họ KVN. Không áp số liệu cấp họ cho từng mã."
+    }
+  ],
+  "omissions": [
+    "KVN-III mặt bích, KVN-VI, KVMN-VIII và KVN-ANSI chưa nằm trong đợt này. Không đưa bảng ANSI vào khi chi tiết ØK của một mã Class 300 còn lỗi hiển thị.",
+    "Chưa bóc bảng và đồ thị PDF catalogue hoặc các tùy chọn tự động hóa. Bảng lưu là bảng đặt hàng trên trang hãng cho đúng cấu hình."
+  ],
+  "products": [
+    {
+      "schemaVersion": 1,
+      "id": "klinger-kvn-viii",
+      "categoryId": "industrial-valve",
+      "brandId": "klinger",
+      "name": "Van piston KLINGER KVN-VIII",
+      "model": "KVN-VIII",
+      "status": "needs-review",
+      "specifications": {
+        "valve_type": "Van piston",
+        "control": "Tay quay",
+        "body_material": "Thép đúc 1.0619",
+        "connection": "Mặt bích DIN 2545",
+        "face_to_face_standard": "DIN 3202-F1",
+        "nominal_pressure": "PN 40",
+        "media": [
+          "Hơi nước",
+          "Nước ngưng",
+          "Nước",
+          "Dầu",
+          "Không khí",
+          "Khí"
+        ],
+        "dn_mm": {
+          "min": 15,
+          "max": 200
+        },
+        "kv_m3_h": {
+          "min": 4.5,
+          "max": 582
+        },
+        "pressure_bar": {
+          "min": null,
+          "max": 40
+        },
+        "pressure_temperature": [
+          {
+            "temp_min_c": -10,
+            "temp_max_c": 120,
+            "pressure_max_bar": 40
+          },
+          {
+            "temp_c": 400,
+            "pressure_max_bar": 22
+          }
+        ],
+        "catalogue_size_table": {
+          "page": null,
+          "section": "Bảng mã đặt hàng và kích thước trên trang sản phẩm",
+          "columns": [
+            "Item No.",
+            "DN",
+            "L",
+            "ØA",
+            "H",
+            "D",
+            "ØK",
+            "Weight (kg)",
+            "Kv-value (m³/h)"
+          ],
+          "rows": [
+            {
+              "size": "15",
+              "values": {
+                "Item No.": "05301015",
+                "DN": "15",
+                "L": "130",
+                "ØA": "100",
+                "H": "105",
+                "D": "95",
+                "ØK": "65 x 4 x 14",
+                "Weight (kg)": "2.7",
+                "Kv-value (m³/h)": "4.5"
+              }
+            },
+            {
+              "size": "20",
+              "values": {
+                "Item No.": "05301020",
+                "DN": "20",
+                "L": "150",
+                "ØA": "120",
+                "H": "120",
+                "D": "105",
+                "ØK": "75 x 4 x 14",
+                "Weight (kg)": "4.6",
+                "Kv-value (m³/h)": "8"
+              }
+            },
+            {
+              "size": "25",
+              "values": {
+                "Item No.": "05301025",
+                "DN": "25",
+                "L": "160",
+                "ØA": "140",
+                "H": "139",
+                "D": "115",
+                "ØK": "85 x 4 x 14",
+                "Weight (kg)": "5.9",
+                "Kv-value (m³/h)": "12.5"
+              }
+            },
+            {
+              "size": "32",
+              "values": {
+                "Item No.": "05301032",
+                "DN": "32",
+                "L": "180",
+                "ØA": "160",
+                "H": "156",
+                "D": "140",
+                "ØK": "100 x 4 x 18",
+                "Weight (kg)": "9.1",
+                "Kv-value (m³/h)": "20.5"
+              }
+            },
+            {
+              "size": "40",
+              "values": {
+                "Item No.": "05301040",
+                "DN": "40",
+                "L": "200",
+                "ØA": "180",
+                "H": "186",
+                "D": "150",
+                "ØK": "110 x 4 x 18",
+                "Weight (kg)": "11.4",
+                "Kv-value (m³/h)": "32"
+              }
+            },
+            {
+              "size": "50",
+              "values": {
+                "Item No.": "05301050",
+                "DN": "50",
+                "L": "230",
+                "ØA": "200",
+                "H": "211",
+                "D": "165",
+                "ØK": "125 x 4 x 18",
+                "Weight (kg)": "16.3",
+                "Kv-value (m³/h)": "50"
+              }
+            },
+            {
+              "size": "65",
+              "values": {
+                "Item No.": "05301065",
+                "DN": "65",
+                "L": "290",
+                "ØA": "250",
+                "H": "306",
+                "D": "185",
+                "ØK": "145 x 8 x 18",
+                "Weight (kg)": "26.5",
+                "Kv-value (m³/h)": "69"
+              }
+            },
+            {
+              "size": "80",
+              "values": {
+                "Item No.": "05301080",
+                "DN": "80",
+                "L": "310",
+                "ØA": "250",
+                "H": "327",
+                "D": "200",
+                "ØK": "160 x 8 x 18",
+                "Weight (kg)": "33.6",
+                "Kv-value (m³/h)": "104"
+              }
+            },
+            {
+              "size": "100",
+              "values": {
+                "Item No.": "05301100",
+                "DN": "100",
+                "L": "350",
+                "ØA": "280",
+                "H": "375",
+                "D": "235",
+                "ØK": "190 x 8 x 22",
+                "Weight (kg)": "50.5",
+                "Kv-value (m³/h)": "163"
+              }
+            },
+            {
+              "size": "125",
+              "values": {
+                "Item No.": "05301125",
+                "DN": "125",
+                "L": "400",
+                "ØA": "320",
+                "H": "447",
+                "D": "270",
+                "ØK": "220 x 8 x 26",
+                "Weight (kg)": "80",
+                "Kv-value (m³/h)": "233"
+              }
+            },
+            {
+              "size": "150",
+              "values": {
+                "Item No.": "05301150",
+                "DN": "150",
+                "L": "480",
+                "ØA": "360",
+                "H": "477",
+                "D": "300",
+                "ØK": "250 x 8 x 26",
+                "Weight (kg)": "113.5",
+                "Kv-value (m³/h)": "335"
+              }
+            },
+            {
+              "size": "200",
+              "values": {
+                "Item No.": "05301200",
+                "DN": "200",
+                "L": "600",
+                "ØA": "400",
+                "H": "561",
+                "D": "375",
+                "ØK": "320 x12 x 30",
+                "Weight (kg)": "190.5",
+                "Kv-value (m³/h)": "582"
+              }
+            }
+          ]
+        }
+      },
+      "applications": [
+        "Đóng ngắt",
+        "Tiết lưu"
+      ],
+      "sources": [
+        {
+          "title": "KLINGER Denmark – KVN-VIII",
+          "url": "https://www.klinger.dk/en/products/valves/shut-off-valves/piston-valves/kvn-viii/",
+          "accessedAt": "2026-11-27"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.klinger.dk/media/5561/klinger-danmark-stempelventil_kvn_viii_.jpg",
+          "pageUrl": "https://www.klinger.dk/en/products/valves/shut-off-valves/piston-valves/kvn-viii/",
+          "title": "Ảnh KVN-VIII trên trang KLINGER Denmark"
+        }
+      ],
+      "notes": [
+        "PN là cấp danh nghĩa. Áp suất làm việc và nhiệt độ phải xét theo từng cặp, không nội suy giữa các giá trị ghi trong hồ sơ.",
+        "Kv là hệ số lưu lượng, không phải lưu lượng làm việc đã xác nhận. Trang bảng mã không ghi điều kiện tham chiếu Kv."
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "klinger-kvn-xc",
+      "categoryId": "industrial-valve",
+      "brandId": "klinger",
+      "name": "Van piston KLINGER KVN-XC",
+      "model": "KVN-XC",
+      "status": "needs-review",
+      "specifications": {
+        "valve_type": "Van piston",
+        "control": "Tay quay",
+        "body_material": "Thép không gỉ 1.4581",
+        "connection": "Mặt bích DIN 2545",
+        "face_to_face_standard": "DIN 3202-F1",
+        "nominal_pressure": "PN 40",
+        "media": [
+          "Hơi nước",
+          "Nước ngưng",
+          "Nước",
+          "Dầu",
+          "Không khí",
+          "Khí",
+          "Hóa chất"
+        ],
+        "dn_mm": {
+          "min": 15,
+          "max": 50
+        },
+        "kv_m3_h": {
+          "min": 4.5,
+          "max": 50
+        },
+        "pressure_bar": {
+          "min": null,
+          "max": 32
+        },
+        "pressure_temperature": [
+          {
+            "temp_min_c": -10,
+            "temp_max_c": 120,
+            "pressure_max_bar": 32
+          },
+          {
+            "temp_c": 500,
+            "pressure_max_bar": 22
+          }
+        ],
+        "catalogue_size_table": {
+          "page": null,
+          "section": "Bảng mã đặt hàng và kích thước trên trang sản phẩm",
+          "columns": [
+            "Item No.",
+            "DN",
+            "L",
+            "ØA",
+            "H",
+            "D",
+            "ØK",
+            "Weight (kg)",
+            "Kv-value (m³/h)"
+          ],
+          "rows": [
+            {
+              "size": "15",
+              "values": {
+                "Item No.": "05708011",
+                "DN": "15",
+                "L": "130",
+                "ØA": "100",
+                "H": "105",
+                "D": "95",
+                "ØK": "65 x 4 x 14",
+                "Weight (kg)": "2.7",
+                "Kv-value (m³/h)": "4.5"
+              }
+            },
+            {
+              "size": "20",
+              "values": {
+                "Item No.": "05708010",
+                "DN": "20",
+                "L": "150",
+                "ØA": "120",
+                "H": "120",
+                "D": "105",
+                "ØK": "75 x 4 x 14",
+                "Weight (kg)": "4.6",
+                "Kv-value (m³/h)": "8"
+              }
+            },
+            {
+              "size": "25",
+              "values": {
+                "Item No.": "05708007",
+                "DN": "25",
+                "L": "160",
+                "ØA": "140",
+                "H": "139",
+                "D": "115",
+                "ØK": "85 x 4 x 14",
+                "Weight (kg)": "5.9",
+                "Kv-value (m³/h)": "12.5"
+              }
+            },
+            {
+              "size": "32",
+              "values": {
+                "Item No.": "05708020",
+                "DN": "32",
+                "L": "180",
+                "ØA": "160",
+                "H": "156",
+                "D": "140",
+                "ØK": "100 x 4 x 18",
+                "Weight (kg)": "9.1",
+                "Kv-value (m³/h)": "20.5"
+              }
+            },
+            {
+              "size": "40",
+              "values": {
+                "Item No.": "05708005",
+                "DN": "40",
+                "L": "200",
+                "ØA": "180",
+                "H": "186",
+                "D": "150",
+                "ØK": "110 x 4 x 18",
+                "Weight (kg)": "11.4",
+                "Kv-value (m³/h)": "32"
+              }
+            },
+            {
+              "size": "50",
+              "values": {
+                "Item No.": "05708008",
+                "DN": "50",
+                "L": "230",
+                "ØA": "200",
+                "H": "211",
+                "D": "165",
+                "ØK": "125 x 4 x 18",
+                "Weight (kg)": "16.3",
+                "Kv-value (m³/h)": "50"
+              }
+            }
+          ]
+        }
+      },
+      "applications": [
+        "Đóng ngắt",
+        "Tiết lưu"
+      ],
+      "sources": [
+        {
+          "title": "KLINGER Denmark – KVN-XC",
+          "url": "https://www.klinger.dk/en/products/valves/shut-off-valves/piston-valves/kvn-xc/",
+          "accessedAt": "2026-11-27"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.klinger.dk/media/5572/klinger-danmark-kvn-dn-15-50-kvn-xc.jpg",
+          "pageUrl": "https://www.klinger.dk/en/products/valves/shut-off-valves/piston-valves/kvn-xc/",
+          "title": "Ảnh KVN-XC trên trang KLINGER Denmark"
+        }
+      ],
+      "notes": [
+        "PN là cấp danh nghĩa. Áp suất làm việc và nhiệt độ phải xét theo từng cặp, không nội suy giữa các giá trị ghi trong hồ sơ.",
+        "Kv là hệ số lưu lượng, không phải lưu lượng làm việc đã xác nhận. Trang bảng mã không ghi điều kiện tham chiếu Kv.",
+        "Trang KLINGER Denmark ghi 500 °C tại 22 bar cho KVN-XC. Trang tổng quan KLINGER Fluid Control ghi đến 400 °C cho họ KVN. Phạm vi khác nhau, cần xác nhận giới hạn cho đúng cấu hình và vòng làm kín trước khi sử dụng."
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "klinger-kvmn-iii",
+      "categoryId": "industrial-valve",
+      "brandId": "klinger",
+      "name": "Van piston KLINGER KVMN-III",
+      "model": "KVMN-III",
+      "status": "needs-review",
+      "specifications": {
+        "valve_type": "Van piston",
+        "control": "Tay quay",
+        "body_material": "Gang GG-25",
+        "connection": "Ren DIN 2999 (BSP); tùy chọn NPT",
+        "face_to_face_standard": "DIN 3202-M9",
+        "nominal_pressure": "PN 16",
+        "media": [
+          "Hơi nước",
+          "Nước ngưng",
+          "Nước",
+          "Dầu",
+          "Không khí",
+          "Khí"
+        ],
+        "nominal_size_in": {
+          "min": 0.5,
+          "max": 2
+        },
+        "kv_m3_h": {
+          "min": 4.5,
+          "max": 50
+        },
+        "pressure_bar": {
+          "min": null,
+          "max": 16
+        },
+        "pressure_temperature": [
+          {
+            "temp_min_c": -10,
+            "temp_max_c": 120,
+            "pressure_max_bar": 16
+          },
+          {
+            "temp_c": 300,
+            "pressure_max_bar": 9.6
+          }
+        ],
+        "catalogue_size_table": {
+          "page": null,
+          "section": "Bảng mã đặt hàng và kích thước trên trang sản phẩm",
+          "columns": [
+            "Item No.",
+            "Found",
+            "L",
+            "ØA",
+            "H",
+            "d1",
+            "t1",
+            "Weight (kg)",
+            "Kv-value (m³/h)"
+          ],
+          "rows": [
+            {
+              "size": "1/2\"",
+              "values": {
+                "Item No.": "05103015",
+                "Found": "1/2\"",
+                "L": "100",
+                "ØA": "100",
+                "H": "105",
+                "d1": "R 1/2\"",
+                "t1": "15.5",
+                "Weight (kg)": "1.4",
+                "Kv-value (m³/h)": "4,5"
+              }
+            },
+            {
+              "size": "3/4\"",
+              "values": {
+                "Item No.": "05103020",
+                "Found": "3/4\"",
+                "L": "120",
+                "ØA": "120",
+                "H": "120",
+                "d1": "R 3/4\"",
+                "t1": "16",
+                "Weight (kg)": "2.4",
+                "Kv-value (m³/h)": "8"
+              }
+            },
+            {
+              "size": "1 \"",
+              "values": {
+                "Item No.": "05103025",
+                "Found": "1 \"",
+                "L": "135",
+                "ØA": "140",
+                "H": "138",
+                "d1": "R 1\"",
+                "t1": "17",
+                "Weight (kg)": "3.5",
+                "Kv-value (m³/h)": "12.5"
+              }
+            },
+            {
+              "size": "1.1/4\"",
+              "values": {
+                "Item No.": "05103032",
+                "Found": "1.1/4\"",
+                "L": "160",
+                "ØA": "160",
+                "H": "156",
+                "d1": "R 1.1/4\"",
+                "t1": "19",
+                "Weight (kg)": "5.7",
+                "Kv-value (m³/h)": "20.5"
+              }
+            },
+            {
+              "size": "1.1/2\"",
+              "values": {
+                "Item No.": "05103040",
+                "Found": "1.1/2\"",
+                "L": "185",
+                "ØA": "180",
+                "H": "186",
+                "d1": "R 1.1/2\"",
+                "t1": "19",
+                "Weight (kg)": "8.1",
+                "Kv-value (m³/h)": "32"
+              }
+            },
+            {
+              "size": "2\"",
+              "values": {
+                "Item No.": "05103050",
+                "Found": "2\"",
+                "L": "220",
+                "ØA": "200",
+                "H": "211",
+                "d1": "R 2\"",
+                "t1": "26",
+                "Weight (kg)": "11",
+                "Kv-value (m³/h)": "50"
+              }
+            }
+          ]
+        }
+      },
+      "applications": [
+        "Đóng ngắt",
+        "Tiết lưu"
+      ],
+      "sources": [
+        {
+          "title": "KLINGER Denmark – KVMN-III",
+          "url": "https://www.klinger.dk/en/products/valves/shut-off-valves/piston-valves/kvmn-iii/",
+          "accessedAt": "2026-11-27"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.klinger.dk/media/5573/klinger-danmark-kvmn-iii-viii.png",
+          "pageUrl": "https://www.klinger.dk/en/products/valves/shut-off-valves/piston-valves/kvmn-iii/",
+          "title": "Ảnh KVMN-III trên trang KLINGER Denmark"
+        }
+      ],
+      "notes": [
+        "PN là cấp danh nghĩa. Áp suất làm việc và nhiệt độ phải xét theo từng cặp, không nội suy giữa các giá trị ghi trong hồ sơ.",
+        "Kv là hệ số lưu lượng, không phải lưu lượng làm việc đã xác nhận. Trang bảng mã không ghi điều kiện tham chiếu Kv.",
+        "Bảng mã trên trang hãng ghi tiêu đề cỡ là Found. Các cỡ trong bảng thuộc kết nối ren BSP."
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "klinger-kvsn-viii",
+      "categoryId": "industrial-valve",
+      "brandId": "klinger",
+      "name": "Van piston KLINGER KVSN-VIII",
+      "model": "KVSN-VIII",
+      "status": "needs-review",
+      "specifications": {
+        "valve_type": "Van piston",
+        "control": "Tay quay",
+        "body_material": "Thép đúc 1.0619",
+        "connection": "Hàn đối đầu EN 12627",
+        "face_to_face_standard": "Tiêu chuẩn KLINGER",
+        "nominal_pressure": "PN 63",
+        "media": [
+          "Hơi nước",
+          "Nước ngưng",
+          "Nước",
+          "Dầu",
+          "Không khí",
+          "Khí"
+        ],
+        "dn_mm": {
+          "min": 15,
+          "max": 50
+        },
+        "kv_m3_h": {
+          "min": 4.5,
+          "max": 50
+        },
+        "pressure_bar": {
+          "min": null,
+          "max": 40
+        },
+        "pressure_temperature": [
+          {
+            "temp_min_c": -10,
+            "temp_max_c": 120,
+            "pressure_max_bar": 40
+          },
+          {
+            "temp_c": 400,
+            "pressure_max_bar": 22
+          }
+        ],
+        "catalogue_size_table": {
+          "page": null,
+          "section": "Bảng mã đặt hàng và kích thước trên trang sản phẩm",
+          "columns": [
+            "Item No.",
+            "DN",
+            "L",
+            "ØA",
+            "H",
+            "d1",
+            "t1",
+            "Weight (kg)",
+            "Kv-value (m³/h)"
+          ],
+          "rows": [
+            {
+              "size": "15",
+              "values": {
+                "Item No.": "05308051",
+                "DN": "15",
+                "L": "145",
+                "ØA": "100",
+                "H": "105",
+                "d1": "21.3",
+                "t1": "3.25",
+                "Weight (kg)": "1.7",
+                "Kv-value (m³/h)": "4.5"
+              }
+            },
+            {
+              "size": "20",
+              "values": {
+                "Item No.": "05308052",
+                "DN": "20",
+                "L": "170",
+                "ØA": "120",
+                "H": "120",
+                "d1": "26.9",
+                "t1": "3.25",
+                "Weight (kg)": "2.55",
+                "Kv-value (m³/h)": "8"
+              }
+            },
+            {
+              "size": "25",
+              "values": {
+                "Item No.": "05308053",
+                "DN": "25",
+                "L": "200",
+                "ØA": "140",
+                "H": "138",
+                "d1": "33.7",
+                "t1": "4",
+                "Weight (kg)": "3.8",
+                "Kv-value (m³/h)": "12.5"
+              }
+            },
+            {
+              "size": "32",
+              "values": {
+                "Item No.": "05308115",
+                "DN": "32",
+                "L": "230",
+                "ØA": "160",
+                "H": "156",
+                "d1": "42.4",
+                "t1": "4",
+                "Weight (kg)": "6.2",
+                "Kv-value (m³/h)": "20.5"
+              }
+            },
+            {
+              "size": "40",
+              "values": {
+                "Item No.": "05308116",
+                "DN": "40",
+                "L": "270",
+                "ØA": "180",
+                "H": "186",
+                "d1": "48.3",
+                "t1": "4",
+                "Weight (kg)": "8.9",
+                "Kv-value (m³/h)": "32"
+              }
+            },
+            {
+              "size": "50",
+              "values": {
+                "Item No.": "05308079",
+                "DN": "50",
+                "L": "320",
+                "ØA": "200",
+                "H": "211",
+                "d1": "60.3",
+                "t1": "4.5",
+                "Weight (kg)": "12.2",
+                "Kv-value (m³/h)": "50"
+              }
+            }
+          ]
+        }
+      },
+      "applications": [
+        "Đóng ngắt"
+      ],
+      "sources": [
+        {
+          "title": "KLINGER Denmark – KVSN-VIII",
+          "url": "https://www.klinger.dk/en/products/valves/shut-off-valves/piston-valves/kvsn-viii/",
+          "accessedAt": "2026-11-27"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.klinger.dk/media/5575/klinger-danmark-kvsn-viii.jpg",
+          "pageUrl": "https://www.klinger.dk/en/products/valves/shut-off-valves/piston-valves/kvsn-viii/",
+          "title": "Ảnh nhóm cấu hình kết nối KVSN-VIII trên trang KLINGER Denmark"
+        }
+      ],
+      "notes": [
+        "PN là cấp danh nghĩa. Áp suất làm việc và nhiệt độ phải xét theo từng cặp, không nội suy giữa các giá trị ghi trong hồ sơ.",
+        "Kv là hệ số lưu lượng, không phải lưu lượng làm việc đã xác nhận. Trang bảng mã không ghi điều kiện tham chiếu Kv."
+      ],
+      "updatedAt": "2026-11-27"
+    }
+  ]
+}
+
