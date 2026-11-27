@@ -1,0 +1,762 @@
+{
+  "manufacturer": "Reineke",
+  "categoryId": "industrial-valve",
+  "status": "needs-review",
+  "dataScope": "Mã kiểu van và thông số trên bản vẽ trong catalogue Armaturen. Mỗi kiểu cần xác định điều kiện vận hành theo dự án.",
+  "manufacturerEnvelope": {
+    "source": {
+      "url": "https://www.reineke-online.com/pdf/armaturen_td_en.pdf#page=2",
+      "localPath": "database/sources/reineke/industrial-valve/reineke-control-valves-technical-specifications-en.pdf",
+      "page": 2,
+      "notes": "Đọc từ ảnh scan."
+    },
+    "nominalDn": {
+      "min": 50,
+      "max": 700
+    },
+    "pressurePn": {
+      "min": 10,
+      "max": 400
+    },
+    "ansiClass": {
+      "min": 150,
+      "max": 4500
+    },
+    "temperature_c": {
+      "min": -10,
+      "max": 550
+    },
+    "bodyForms": [
+      "Globe",
+      "Angle",
+      "Z",
+      "T"
+    ],
+    "connections": [
+      "DIN flange",
+      "ANSI flange",
+      "Butt weld"
+    ],
+    "actuation": [
+      "Điện",
+      "Khí nén",
+      "Điện–thủy lực Reineke"
+    ],
+    "notes": [
+      "Dải chung của tài liệu kỹ thuật, tra riêng thông số áp dụng cho từng kiểu."
+    ]
+  },
+  "website": "https://www.reineke-online.com/en/products/control-valves",
+  "products": [
+    {
+      "id": "reineke-k-600-1",
+      "name": "Van bypass áp thấp",
+      "status": "needs-review",
+      "sources": [
+        {
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=16",
+          "localPath": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+          "page": 16,
+          "printedPage": 14,
+          "notes": "Đọc từ ảnh scan."
+        },
+        {
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=31",
+          "localPath": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+          "page": 31,
+          "printedPage": 29,
+          "notes": "Đọc từ ảnh scan."
+        }
+      ],
+      "images": [
+        {
+          "type": "catalogue-page",
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=16",
+          "page": 16
+        },
+        {
+          "type": "catalogue-page",
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=31",
+          "page": 31
+        }
+      ],
+      "specifications": {
+        "model": "K 600-1",
+        "nominalDn": {
+          "min": 50,
+          "max": 600
+        },
+        "variants": [
+          {
+            "page": 16,
+            "nominalDn": {
+              "min": 50,
+              "max": 600
+            },
+            "bodyForm": null
+          },
+          {
+            "page": 31,
+            "nominalDn": null,
+            "bodyForm": null
+          }
+        ],
+        "operatingPressure": null,
+        "temperature_c": null,
+        "flowCoefficient": null,
+        "actuation": null
+      },
+      "notes": [
+        "Trang PDF 31 minh họa cấu hình van kết hợp cùng mã.",
+        "Bản vẽ kiểu van không công bố bảng kích thước theo DN hoặc các giá trị vận hành riêng."
+      ]
+    },
+    {
+      "id": "reineke-e-222-1",
+      "name": "Van bypass áp trung bình và cao",
+      "status": "needs-review",
+      "sources": [
+        {
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=18",
+          "localPath": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+          "page": 18,
+          "printedPage": 16,
+          "notes": "Đọc từ ảnh scan."
+        },
+        {
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=28",
+          "localPath": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+          "page": 28,
+          "printedPage": 26,
+          "notes": "Đọc từ ảnh scan."
+        },
+        {
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=29",
+          "localPath": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+          "page": 29,
+          "printedPage": 27,
+          "notes": "Đọc từ ảnh scan."
+        }
+      ],
+      "images": [
+        {
+          "type": "catalogue-page",
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=18",
+          "page": 18
+        },
+        {
+          "type": "catalogue-page",
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=28",
+          "page": 28
+        },
+        {
+          "type": "catalogue-page",
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=29",
+          "page": 29
+        }
+      ],
+      "specifications": {
+        "model": "E 222-1",
+        "nominalDn": {
+          "min": 80,
+          "max": 600
+        },
+        "variants": [
+          {
+            "page": 18,
+            "nominalDn": {
+              "min": 80,
+              "max": 600
+            },
+            "bodyForm": null
+          },
+          {
+            "page": 28,
+            "nominalDn": {
+              "min": 80,
+              "max": 600
+            },
+            "bodyForm": null
+          },
+          {
+            "page": 29,
+            "nominalDn": {
+              "min": 80,
+              "max": 600
+            },
+            "bodyForm": null
+          }
+        ],
+        "operatingPressure": null,
+        "temperature_c": null,
+        "flowCoefficient": null,
+        "actuation": null
+      },
+      "notes": [
+        "Bản vẽ trang PDF 28 đặt áp suất dưới côn van. Bản vẽ trang 29 đặt áp suất trên côn van.",
+        "Bản vẽ kiểu van không công bố bảng kích thước theo DN hoặc các giá trị vận hành riêng."
+      ]
+    },
+    {
+      "id": "reineke-e-300-1",
+      "name": "Van điều tiết nước phun",
+      "status": "needs-review",
+      "sources": [
+        {
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=20",
+          "localPath": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+          "page": 20,
+          "printedPage": 18,
+          "notes": "Đọc từ ảnh scan."
+        }
+      ],
+      "images": [
+        {
+          "type": "catalogue-page",
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=20",
+          "page": 20
+        }
+      ],
+      "specifications": {
+        "model": "E 300-1",
+        "nominalDn": {
+          "min": 80,
+          "max": 500
+        },
+        "variants": [
+          {
+            "page": 20,
+            "nominalDn": {
+              "min": 80,
+              "max": 500
+            },
+            "bodyForm": "Eck- und Z-Form"
+          }
+        ],
+        "operatingPressure": null,
+        "temperature_c": null,
+        "flowCoefficient": null,
+        "actuation": null
+      },
+      "notes": [
+        "Bản vẽ kiểu van không công bố bảng kích thước theo DN hoặc các giá trị vận hành riêng."
+      ]
+    },
+    {
+      "id": "reineke-e-920-3",
+      "name": "Van xả nước đọng",
+      "status": "needs-review",
+      "sources": [
+        {
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=21",
+          "localPath": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+          "page": 21,
+          "printedPage": 19,
+          "notes": "Đọc từ ảnh scan."
+        }
+      ],
+      "images": [
+        {
+          "type": "catalogue-page",
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=21",
+          "page": 21
+        }
+      ],
+      "specifications": {
+        "model": "E 920-3",
+        "nominalDn": {
+          "min": 25,
+          "max": 80
+        },
+        "variants": [
+          {
+            "page": 21,
+            "nominalDn": {
+              "min": 25,
+              "max": 80
+            },
+            "bodyForm": null
+          }
+        ],
+        "operatingPressure": null,
+        "temperature_c": null,
+        "flowCoefficient": null,
+        "actuation": null
+      },
+      "notes": [
+        "Bản vẽ kiểu van không công bố bảng kích thước theo DN hoặc các giá trị vận hành riêng."
+      ]
+    },
+    {
+      "id": "reineke-s-220-1",
+      "name": "Van an toàn ZÜ",
+      "status": "needs-review",
+      "sources": [
+        {
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=24",
+          "localPath": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+          "page": 24,
+          "printedPage": 22,
+          "notes": "Đọc từ ảnh scan."
+        }
+      ],
+      "images": [
+        {
+          "type": "catalogue-page",
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=24",
+          "page": 24
+        }
+      ],
+      "specifications": {
+        "model": "S 220-1",
+        "nominalDn": {
+          "min": 80,
+          "max": 600
+        },
+        "variants": [
+          {
+            "page": 24,
+            "nominalDn": {
+              "min": 80,
+              "max": 600
+            },
+            "bodyForm": null
+          }
+        ],
+        "operatingPressure": null,
+        "temperature_c": null,
+        "flowCoefficient": null,
+        "actuation": null
+      },
+      "notes": [
+        "Bản vẽ kiểu van không công bố bảng kích thước theo DN hoặc các giá trị vận hành riêng."
+      ]
+    },
+    {
+      "id": "reineke-s-500-1",
+      "name": "Van chặn an toàn",
+      "status": "needs-review",
+      "sources": [
+        {
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=25",
+          "localPath": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+          "page": 25,
+          "printedPage": 23,
+          "notes": "Đọc từ ảnh scan."
+        },
+        {
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=45",
+          "localPath": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+          "page": 45,
+          "printedPage": 43,
+          "notes": "Đọc từ ảnh scan."
+        }
+      ],
+      "images": [
+        {
+          "type": "catalogue-page",
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=25",
+          "page": 25
+        },
+        {
+          "type": "catalogue-page",
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=45",
+          "page": 45
+        }
+      ],
+      "specifications": {
+        "model": "S 500-1",
+        "nominalDn": null,
+        "variants": [
+          {
+            "page": 25,
+            "nominalDn": {
+              "min": 50,
+              "max": 600
+            },
+            "bodyForm": "Eck- und Z-Form"
+          },
+          {
+            "page": 45,
+            "nominalDn": {
+              "min": 80,
+              "max": 500
+            },
+            "bodyForm": null
+          }
+        ],
+        "operatingPressure": null,
+        "temperature_c": null,
+        "flowCoefficient": null,
+        "actuation": null
+      },
+      "notes": [
+        "Hai bản vẽ cùng mã công bố dải DN khác nhau. Tra theo cấu hình và vị trí sử dụng.",
+        "Bản vẽ kiểu van không công bố bảng kích thước theo DN hoặc các giá trị vận hành riêng."
+      ]
+    },
+    {
+      "id": "reineke-e-121-1",
+      "name": "Trạm điều hòa hơi",
+      "status": "needs-review",
+      "sources": [
+        {
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=30",
+          "localPath": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+          "page": 30,
+          "printedPage": 28,
+          "notes": "Đọc từ ảnh scan."
+        }
+      ],
+      "images": [
+        {
+          "type": "catalogue-page",
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=30",
+          "page": 30
+        }
+      ],
+      "specifications": {
+        "model": "E 121-1",
+        "nominalDn": {
+          "min": 80,
+          "max": 600
+        },
+        "variants": [
+          {
+            "page": 30,
+            "nominalDn": {
+              "min": 80,
+              "max": 600
+            },
+            "bodyForm": "Eck- und Z-Form"
+          }
+        ],
+        "operatingPressure": null,
+        "temperature_c": null,
+        "flowCoefficient": null,
+        "actuation": null
+      },
+      "notes": [
+        "Bản vẽ kiểu van không công bố bảng kích thước theo DN hoặc các giá trị vận hành riêng."
+      ]
+    },
+    {
+      "id": "reineke-v-800-1",
+      "name": "Van chuyển đổi",
+      "status": "needs-review",
+      "sources": [
+        {
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=35",
+          "localPath": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+          "page": 35,
+          "printedPage": 33,
+          "notes": "Đọc từ ảnh scan."
+        }
+      ],
+      "images": [
+        {
+          "type": "catalogue-page",
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=35",
+          "page": 35
+        }
+      ],
+      "specifications": {
+        "model": "V 800-1",
+        "nominalDn": {
+          "min": 125,
+          "max": 700
+        },
+        "variants": [
+          {
+            "page": 35,
+            "nominalDn": {
+              "min": 125,
+              "max": 700
+            },
+            "bodyForm": null
+          }
+        ],
+        "operatingPressure": null,
+        "temperature_c": null,
+        "flowCoefficient": null,
+        "actuation": null
+      },
+      "notes": [
+        "Bản vẽ kiểu van không công bố bảng kích thước theo DN hoặc các giá trị vận hành riêng."
+      ]
+    },
+    {
+      "id": "reineke-v-500-1",
+      "name": "Van chặn",
+      "status": "needs-review",
+      "sources": [
+        {
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=36",
+          "localPath": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+          "page": 36,
+          "printedPage": 34,
+          "notes": "Đọc từ ảnh scan."
+        }
+      ],
+      "images": [
+        {
+          "type": "catalogue-page",
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=36",
+          "page": 36
+        }
+      ],
+      "specifications": {
+        "model": "V 500-1",
+        "nominalDn": {
+          "min": 125,
+          "max": 700
+        },
+        "variants": [
+          {
+            "page": 36,
+            "nominalDn": {
+              "min": 125,
+              "max": 700
+            },
+            "bodyForm": null
+          }
+        ],
+        "operatingPressure": null,
+        "temperature_c": null,
+        "flowCoefficient": null,
+        "actuation": null
+      },
+      "notes": [
+        "Bản vẽ kiểu van không công bố bảng kích thước theo DN hoặc các giá trị vận hành riêng."
+      ]
+    },
+    {
+      "id": "reineke-e-100-1",
+      "name": "Van điều tiết nước cấp",
+      "status": "needs-review",
+      "sources": [
+        {
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=38",
+          "localPath": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+          "page": 38,
+          "printedPage": 36,
+          "notes": "Đọc từ ảnh scan."
+        }
+      ],
+      "images": [
+        {
+          "type": "catalogue-page",
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=38",
+          "page": 38
+        }
+      ],
+      "specifications": {
+        "model": "E 100-1",
+        "nominalDn": {
+          "min": 80,
+          "max": 500
+        },
+        "variants": [
+          {
+            "page": 38,
+            "nominalDn": {
+              "min": 80,
+              "max": 500
+            },
+            "bodyForm": "Eck- und Z-Form"
+          }
+        ],
+        "operatingPressure": null,
+        "temperature_c": null,
+        "flowCoefficient": null,
+        "actuation": null
+      },
+      "notes": [
+        "Bản vẽ kiểu van không công bố bảng kích thước theo DN hoặc các giá trị vận hành riêng."
+      ]
+    },
+    {
+      "id": "reineke-z-110-2",
+      "name": "Van điều tiết nước cấp",
+      "status": "needs-review",
+      "sources": [
+        {
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=39",
+          "localPath": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+          "page": 39,
+          "printedPage": 37,
+          "notes": "Đọc từ ảnh scan."
+        }
+      ],
+      "images": [
+        {
+          "type": "catalogue-page",
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=39",
+          "page": 39
+        }
+      ],
+      "specifications": {
+        "model": "Z 110-2",
+        "nominalDn": {
+          "min": 80,
+          "max": 500
+        },
+        "variants": [
+          {
+            "page": 39,
+            "nominalDn": {
+              "min": 80,
+              "max": 500
+            },
+            "bodyForm": "Eck- und Z-Form"
+          }
+        ],
+        "operatingPressure": null,
+        "temperature_c": null,
+        "flowCoefficient": null,
+        "actuation": null
+      },
+      "notes": [
+        "Bản vẽ kiểu van không công bố bảng kích thước theo DN hoặc các giá trị vận hành riêng."
+      ]
+    },
+    {
+      "id": "reineke-e-200-1",
+      "name": "Van xả lò hơi",
+      "status": "needs-review",
+      "sources": [
+        {
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=41",
+          "localPath": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+          "page": 41,
+          "printedPage": 39,
+          "notes": "Đọc từ ảnh scan."
+        }
+      ],
+      "images": [
+        {
+          "type": "catalogue-page",
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=41",
+          "page": 41
+        }
+      ],
+      "specifications": {
+        "model": "E 200-1",
+        "nominalDn": {
+          "min": 80,
+          "max": 300
+        },
+        "variants": [
+          {
+            "page": 41,
+            "nominalDn": {
+              "min": 80,
+              "max": 300
+            },
+            "bodyForm": null
+          }
+        ],
+        "operatingPressure": null,
+        "temperature_c": null,
+        "flowCoefficient": null,
+        "actuation": null
+      },
+      "notes": [
+        "Bản vẽ kiểu van không công bố bảng kích thước theo DN hoặc các giá trị vận hành riêng."
+      ]
+    },
+    {
+      "id": "reineke-d-100-1",
+      "name": "Van điều tiết",
+      "status": "needs-review",
+      "sources": [
+        {
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=42",
+          "localPath": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+          "page": 42,
+          "printedPage": 40,
+          "notes": "Đọc từ ảnh scan."
+        }
+      ],
+      "images": [
+        {
+          "type": "catalogue-page",
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=42",
+          "page": 42
+        }
+      ],
+      "specifications": {
+        "model": "D 100-1",
+        "nominalDn": {
+          "min": 25,
+          "max": 600
+        },
+        "variants": [
+          {
+            "page": 42,
+            "nominalDn": {
+              "min": 25,
+              "max": 600
+            },
+            "bodyForm": null
+          }
+        ],
+        "operatingPressure": null,
+        "temperature_c": null,
+        "flowCoefficient": null,
+        "actuation": null
+      },
+      "notes": [
+        "Bản vẽ kiểu van không công bố bảng kích thước theo DN hoặc các giá trị vận hành riêng."
+      ]
+    },
+    {
+      "id": "reineke-e-120-1",
+      "name": "Van điều tiết",
+      "status": "needs-review",
+      "sources": [
+        {
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=43",
+          "localPath": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+          "page": 43,
+          "printedPage": 41,
+          "notes": "Đọc từ ảnh scan."
+        }
+      ],
+      "images": [
+        {
+          "type": "catalogue-page",
+          "url": "https://www.reineke-online.com/pdf/armaturen.pdf#page=43",
+          "page": 43
+        }
+      ],
+      "specifications": {
+        "model": "E 120-1",
+        "nominalDn": {
+          "min": 80,
+          "max": 500
+        },
+        "variants": [
+          {
+            "page": 43,
+            "nominalDn": {
+              "min": 80,
+              "max": 500
+            },
+            "bodyForm": "Eck- und Z-Form"
+          }
+        ],
+        "operatingPressure": null,
+        "temperature_c": null,
+        "flowCoefficient": null,
+        "actuation": null
+      },
+      "notes": [
+        "Bản vẽ kiểu van không công bố bảng kích thước theo DN hoặc các giá trị vận hành riêng."
+      ]
+    }
+  ],
+  "omissions": [
+    "Phiếu thông số tại trang PDF 47–48 ghi điều kiện và cấu hình dự án cụ thể. Các giá trị đó không áp dụng chung cho mã kiểu."
+  ]
+}
