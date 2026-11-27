@@ -1,0 +1,149 @@
+(function(root){'use strict';
+/*
+ * Khung finder dùng chung có cấu hình (dọn code đợt 3). Một dòng sản phẩm chỉ cần dữ liệu do builder dựng sẵn:
+ *   data.config = { key, title, compareTitle, unit, searchPlaceholder, safetyNote, filters:[{group}|{id,type,label,field,options,placeholder}] }
+ *   data.products[] = { id, name, brand, model, kind, image, stock_status, f:{…giá trị lọc}, tags[], card:[[nhãn, chữ]],
+ *                       sections:[{title, open, kv:[[nhãn, chữ, cite?]], tables:[{title,columns,rows,cite}], list:[], note, empty}],
+ *                       compare:[[nhãn, chữ]], notes[], sources[] }
+ * Kiểu bộ lọc: select (bằng), set (thuộc danh sách), range (giá trị nhập nằm trong {min,max}), atLeast (giá trị tối đa ≥ nhập),
+ *   within (nhập nằm trong ít nhất một dải [{label,min,max}]). Thiếu giá trị → không qua bộ lọc đó (không suy đoán).
+ * Thiết kế: docs/superpowers/specs/2026-11-27-valve-pump-app-design.md. Dùng cho: Van công nghiệp, Bơm hóa chất.
+ */
+const esc=value=>String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+const norm=value=>String(value??'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim();
+const ROW_LIMIT=12;
+
+function passes(p,filter,value){
+  if(value===''||value===undefined||value===null)return true;
+  const v=p.f[filter.field||filter.id];
+  if(filter.type==='select')return String(v)===String(value);
+  if(filter.type==='set')return Array.isArray(v)&&v.includes(value);
+  const n=Number(value);if(!Number.isFinite(n))return true;
+  if(filter.type==='range')return !!v&&(v.min==null||n>=v.min)&&(v.max==null||n<=v.max)&&(v.min!=null||v.max!=null);
+  if(filter.type==='atLeast')return Number.isFinite(v)&&v>=n;
+  if(filter.type==='within')return Array.isArray(v)&&v.some(r=>(r.min==null||n>=r.min)&&(r.max==null||n<=r.max)&&(r.min!=null||r.max!=null));
+  return true;
+}
+function matchesProduct(p,state,config){
+  const corpus=[p.name,p.brand,p.model,p.kind,...(p.tags||[]),...(p.sections||[]).flatMap(s=>[...(s.kv||[]).map(r=>r[1]),...(s.list||[]),...(s.tables||[]).flatMap(t=>t.rows.map(r=>r[0]))])].join(' ');
+  if(state.query&&!norm(corpus).includes(norm(state.query)))return false;
+  return config.filters.filter(f=>f.id).every(f=>passes(p,f,state[f.id]));
+}
+
+function create({data,filters,results,announce}){
+  if(!data||!data.config||!Array.isArray(data.products))throw new Error('Dữ liệu dòng sản phẩm không hợp lệ.');
+  const C=data.config,K=C.key;
+  const state={query:''};C.filters.filter(f=>f.id).forEach(f=>{state[f.id]='';});
+  let initialized=false,active=false,compareApi=null;
+  const id=s=>`${K}${s}`;
+
+  function renderFilters(){
+    const mobile=typeof root.matchMedia==='function'&&root.matchMedia('(max-width: 700px)').matches;
+    const field=f=>{
+      if(f.group)return `<p class="criteria-group-title">${esc(f.group)}</p>`;
+      if(f.type==='select'||f.type==='set'){
+        const count=o=>data.products.filter(p=>passes(p,f,o)).length;
+        return `<label class="gland-field" for="${id('F-'+f.id)}"><span>${esc(f.label)}</span><select id="${id('F-'+f.id)}" data-filter="${esc(f.id)}"><option value="">Tất cả</option>${(f.options||[]).map(o=>`<option value="${esc(o)}"${String(state[f.id])===String(o)?' selected':''}>${esc(o)} (${count(o)})</option>`).join('')}</select></label>`;
+      }
+      return `<label class="gland-field" for="${id('F-'+f.id)}"><span>${esc(f.label)}</span><input id="${id('F-'+f.id)}" data-filter="${esc(f.id)}" type="number" min="0" step="any" inputmode="decimal" placeholder="${esc(f.placeholder||'')}" value="${esc(state[f.id])}"></label>`;
+    };
+    filters.innerHTML=`<details class="gland-filter-disclosure"${mobile?'':' open'}>
+      <summary><span><strong>Bộ lọc kỹ thuật</strong><small>${esc(C.filters.filter(f=>f.id).map(f=>f.label.replace(/\s*\(.*\)/,'')).join(', '))}</small></span><span class="gland-filter-chevron" aria-hidden="true"></span></summary>
+      <div class="gland-filter-body"><form class="gland-filter-grid spec-filter-form" autocomplete="off">${C.filters.map(field).join('')}</form><button type="button" class="gland-reset" data-spec-reset>Đặt lại bộ lọc</button></div>
+    </details>`;
+  }
+  const photo=p=>p.image?`<img class="seal-photo" src="${esc(p.image)}" alt="Ảnh ${esc(p.name)}" loading="lazy" decoding="async" referrerpolicy="no-referrer">`:'<span class="gland-photo-empty" aria-hidden="true"></span>';
+  const limitRow=(l,v)=>`<span class="limit-row"><span class="limit-lbl">${esc(l)}:</span><strong>${esc(v)}</strong></span>`;
+  function renderCard(p){
+    return `<article class="material-card nozzle-card spec-card" data-product-id="${esc(p.id)}">
+      <button type="button" class="material-image" data-spec-detail="${esc(p.id)}" aria-label="Xem chi tiết ${esc(p.name)}">${photo(p)}</button>
+      <div class="card-content">
+        <div class="product-brand-row"><div class="product-brand">${esc(p.brand)} · ${esc(p.kind)}</div><span class="stock-badge stock-unknown">${esc(p.stock_status)}</span></div>
+        <h3><button type="button" data-spec-detail="${esc(p.id)}">${esc(p.name)}</button></h3>
+        <div class="structure-tags">${(p.tags||[]).slice(1).map(t=>`<span class="structure-tag">${esc(t)}</span>`).join('')}</div>
+        <div class="garlock-limits nozzle-limits">${(p.card||[]).map(([l,v])=>limitRow(l,v)).join('')}</div>
+      </div>
+      <div class="card-actions"></div>
+    </article>`;
+  }
+  function renderShell(){
+    results.innerHTML=`<div class="results-header-container nozzle-tools"><div class="catalog-tools"><label for="${id('Search')}">Tìm ${esc(C.title)}</label><div class="search-input-wrap"><svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg><input id="${id('Search')}" data-spec-search type="search" placeholder="${esc(C.searchPlaceholder)}" value="${esc(state.query)}"></div><div class="matched-criteria-badge"><span class="matched-badge-text">Phù hợp:</span><strong class="matched-badge-count" data-spec-count>0</strong></div></div></div>
+      <div class="materials-scroll-pane">
+        <div class="gland-safety-note"><strong>Lưu ý:</strong> ${esc(C.safetyNote)}</div>
+        <div id="${id('Cards')}" class="material-grid nozzle-grid" data-spec-cards></div>
+        <div class="empty-state" data-spec-empty hidden><h3>Không có sản phẩm phù hợp</h3><p>Hãy bỏ bớt điều kiện lọc.</p><button type="button" class="primary-button" data-spec-reset>Đặt lại bộ lọc</button></div>
+      </div>
+      <dialog id="${id('DetailDialog')}" class="detail-dialog spec-detail-dialog" aria-labelledby="${id('DetailTitle')}"><div data-spec-detail-content></div></dialog>`;
+  }
+  function render(){
+    if(!results.querySelector?.('[data-spec-cards]'))renderShell();
+    const matched=data.products.filter(p=>matchesProduct(p,state,C));
+    results.querySelector('[data-spec-cards]').innerHTML=matched.map(renderCard).join('');
+    results.querySelector('[data-spec-count]').textContent=matched.length;
+    results.querySelector('[data-spec-empty]').hidden=!!matched.length;
+    compareApi?.enhance();
+    announce?.(`${matched.length} / ${data.products.length} ${C.unit} phù hợp.`);
+  }
+
+  function renderDetail(p){
+    const refs=[];const refKey=s=>`${s.title}|${s.pdf_page??''}`;
+    const ref=s=>{if(!s||!s.title)return 0;let i=refs.findIndex(r=>refKey(r)===refKey(s));if(i<0){refs.push({...s});i=refs.length-1;}return i+1;};
+    const sup=s=>{const n=ref(s);return n?`<sup class="cite">[${n}]</sup>`:'';};
+    const kv=rows=>`<table><tbody>${rows.map(([l,v,c])=>{const [main,...rest]=String(v).split('\n');return `<tr><th>${esc(l)}</th><td>${esc(main)}${c?sup(c):''}${rest.length?`<br><small class="rotary-literal">${esc(rest.join(' · '))}</small>`:''}</td></tr>`;}).join('')}</tbody></table>`;
+    const grid=t=>{const long=t.rows.length>ROW_LIMIT;return `<h4>${esc(t.title||'Bảng catalogue')}${sup(t.cite)}</h4><div class="wide-table-wrap"><table class="cable-config-table rotary-catalogue-table${long?' is-collapsed':''}" data-rows="${t.rows.length}">${t.columns&&t.columns.length?`<thead><tr>${t.columns.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead>`:''}<tbody>${t.rows.map((r,i)=>`<tr${i>=ROW_LIMIT?' class="rotary-extra-row"':''}>${r.map(v=>`<td>${v===''||v==null?'<span class="detail-note">—</span>':esc(v).replace(/\n/g,'<br>')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${long?`<button type="button" class="sidebar-link rotary-expand" data-spec-expand aria-expanded="false">Hiện đủ ${t.rows.length} hàng</button>`:''}`;};
+    const body=s=>`${s.note?`<p class="detail-note">${esc(s.note)}</p>`:''}${s.kv&&s.kv.length?kv(s.kv):s.kv?`<p class="detail-note">${esc(s.empty||'Chưa công bố.')}</p>`:''}${(s.tables||[]).map(grid).join('')}${s.list?`<ul class="gland-source-list">${s.list.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}`;
+    const sec=(n,s)=>`<details class="profile-section-card"${s.open?' open':''}><summary><span class="ps-number">${n}</span>${esc(s.title)}</summary><div class="ps-body">${body(s)}</div></details>`;
+    const sections=(p.sections||[]).map((s,i)=>sec(i+1,s)).join('');
+    p.sources.forEach(s=>{const i=ref({title:s.title,url:s.url,pdf_page:s.page??null,printed_page:null})-1;if(i>=0&&s.notes&&!refs[i].note)refs[i].note=s.notes;});
+    const refLine=(s,i)=>`<p class="cite-item"><span class="cite-no">[${i+1}]</span> ${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a>`:esc(s.title)}${s.pdf_page?`, trang PDF ${esc(s.pdf_page)}`:''}${s.printed_page&&String(s.printed_page)!==String(s.pdf_page)?` (trang in ${esc(s.printed_page)})`:''}${s.note?`. ${esc(s.note)}`:''}.</p>`;
+    const links=p.sources.filter((s,i,a)=>/^https?:/.test(s.url||'')&&a.findIndex(x=>(x.url||'').split('#')[0]===(s.url||'').split('#')[0])===i).slice(0,3)
+      .map((s,i)=>`<a class="${i===0?'primary-button':'secondary-button'}" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" title="${esc(s.title)}">${/kiduco\.com\.vn/.test(s.url)?'Trang KIDUCO':/\.pdf/i.test(s.url)?'Tài liệu hãng (PDF)':'Trang của hãng'} ↗</a>`).join('');
+    return `<div class="detail-top">
+        <div class="modal-heading"><div><div class="eyebrow">${esc(`${p.kind} / ${p.brand}`.toUpperCase())}</div><h2 id="${id('DetailTitle')}">${esc(p.name)}</h2></div><button type="button" class="icon-button" data-spec-close aria-label="Đóng">×</button></div>
+        <div class="detail-subtitle">${esc(p.model)} <span class="footer-divider">/</span> ${esc(p.kind)} <span class="footer-divider">/</span> ${esc(p.stock_status)}</div>
+      </div>
+      <div class="detail-layout">
+        <aside class="detail-sidebar"><div class="detail-sidebar-image">${photo(p)}</div>${links}<button type="button" class="sidebar-link" data-spec-copy="${esc(p.name)}">Sao chép tên sản phẩm</button><small>Tài liệu mở từ website. Cần kết nối mạng.</small></aside>
+        <section class="detail-main-content">
+          ${p.notes&&p.notes.length?`<div class="gland-safety-note"><strong>Lưu ý dữ liệu:</strong><ul>${p.notes.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}
+          ${sections}
+          ${sec((p.sections||[]).length+1,{title:'Nguồn dữ liệu',kv:null,list:null,tables:null,open:false}).replace('<div class="ps-body"></div>',`<div class="ps-body"><div class="cite-list">${refs.map(refLine).join('')}</div></div>`)}
+        </section>
+      </div>`;
+  }
+  function openDetail(pid){
+    const p=data.products.find(x=>x.id===pid);const d=results.querySelector?.('.spec-detail-dialog');const c=results.querySelector?.('[data-spec-detail-content]');
+    if(!p||!d||!c)return;c.innerHTML=renderDetail(p);if(!d.open)d.showModal();
+  }
+  function reset(){Object.keys(state).forEach(k=>state[k]='');const s=results.querySelector?.('[data-spec-search]');if(s)s.value='';renderFilters();render();}
+  function initialize(){
+    if(initialized)return;initialized=true;
+    results.addEventListener?.('error',event=>{const img=event.target;if(img?.matches?.('img.seal-photo'))img.outerHTML='<span class="gland-photo-empty" aria-hidden="true" data-photo-failed="true"></span>';},true);
+    results.addEventListener?.('input',event=>{if(event.target.matches?.('[data-spec-search]')&&state.query!==event.target.value){state.query=event.target.value;render();}});
+    const onFilter=event=>{const f=event.target.dataset?.filter;if(!f||state[f]===event.target.value)return;state[f]=event.target.value;render();};
+    filters.addEventListener?.('input',event=>{if(event.target.tagName!=='SELECT')onFilter(event);});
+    filters.addEventListener?.('change',onFilter);
+    filters.addEventListener?.('click',event=>{if(event.target.closest?.('[data-spec-reset]'))reset();});
+    results.addEventListener?.('click',async event=>{
+      const detail=event.target.closest?.('[data-spec-detail]');if(detail){openDetail(detail.dataset.specDetail);return;}
+      const expand=event.target.closest?.('[data-spec-expand]');if(expand){const table=expand.previousElementSibling?.querySelector('table');const open=table?.classList.toggle('is-collapsed')===false;expand.setAttribute('aria-expanded',String(open));expand.textContent=open?'Thu gọn bảng':`Hiện đủ ${table?.dataset.rows} hàng`;return;}
+      const copy=event.target.closest?.('[data-spec-copy]');if(copy){try{await navigator.clipboard.writeText(copy.dataset.specCopy);announce?.('Đã sao chép tên sản phẩm.');}catch{announce?.('Không thể sao chép tự động.');}return;}
+      if(event.target.closest?.('[data-spec-reset]')){reset();return;}
+      if(event.target.closest?.('[data-spec-close]'))results.querySelector?.('.spec-detail-dialog')?.close();
+    });
+  }
+  function attachCompare(){
+    const labels=[...new Set(data.products.flatMap(p=>(p.compare||[]).map(r=>r[0])))];
+    compareApi=root.UniversalProductCompare?.attach({key:`spec-${K}`,root:results,cards:'[data-spec-cards]',products:data.products,title:C.compareTitle,name:p=>p.name,brand:p=>p.brand,
+      image:p=>p.image?`<img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" referrerpolicy="no-referrer">`:'',
+      sections:[
+        {title:'Nhận dạng',rows:[['Hãng sản xuất',p=>p.brand],['Model / dòng',p=>p.model],['Tình trạng tồn kho',p=>p.stock_status],['Trạng thái dữ liệu',()=>'Cần xác minh thêm']]},
+        {title:'Thông số chính',rows:labels.map(l=>[l,p=>((p.compare||[]).find(r=>r[0]===l)||[])[1]||'—'])}],
+      extra:p=>[['Lưu ý dữ liệu',p.notes||[],{lines:true}],['Tài liệu',root.CompareTable.links(p.sources),{html:true}]],
+      announce})||null;
+  }
+  return {catalog:data,activate(){initialize();active=true;renderFilters();render();if(!compareApi)attachCompare();},deactivate(){active=false;compareApi?.close();const d=results.querySelector?.('.spec-detail-dialog');if(d?.open)d.close();},reset,get active(){return active;}};
+}
+
+root.SpecLineFinder={create,matchesProduct,passes};
+})(typeof window!=='undefined'?window:globalThis);

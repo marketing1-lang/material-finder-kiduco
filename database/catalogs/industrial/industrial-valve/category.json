@@ -4,6 +4,5 @@
   "legacyId": "industrial_valve",
   "groupId": "industrial",
   "label": "Van công nghiệp",
-  "migrationStatus": "pending"
+  "migrationStatus": "partial"
 }
-

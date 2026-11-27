@@ -13,6 +13,23 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-11-27 · Claude (van công nghiệp + bơm hóa chất Yamei lên app; khung finder dùng chung)
+- Đã làm (chủ dự án: "bổ sung 2 nhóm sản phẩm mới mà codex vừa tìm được"; rà soát bàn giao của Codex `17d93b4`…`5c75771`):
+  - Thiết kế `docs/superpowers/specs/2026-11-27-valve-pump-app-design.md`.
+  - **Khung finder dùng chung có cấu hình** `app/spec-line-finder.js` (bước đầu dọn code đợt 3): builder dựng sẵn phần hiển thị, khung chỉ lọc / vẽ.
+  - `tools/build-valve-pump-catalog.js` chuẩn hóa 5 hồ sơ van + 1 hồ sơ bơm vào `industrial-valve` (44 họ: KLINGER 4, Garlock 3, Reineke 14, SANKING 23) và `chemical-pump` (34 họ Yamei), giữ nguyên khối nghiên cứu gốc.
+  - Đăng ký hãng `reineke`, `sanking`, `yamei` (43 hãng, 1.152 sản phẩm). 38 ảnh hãng (KLINGER 4, Yamei 34) chuyển webp và nhúng.
+  - Builder `tools/build-valve-pump-data.js`. Bộ dựng HTML cho một file dữ liệu dùng nhiều thư mục ảnh.
+- Kết quả rà soát theo yêu cầu của Codex:
+  - KVN: gắn 8 cấu hình catalogue vào đúng họ theo mã vật liệu và kiểu nối. PN / Class hiện là cấp danh nghĩa, tách khỏi áp suất làm việc. Cặp áp suất – nhiệt độ giữ từng cặp. Khác biệt KVN-XC 500 / 400 °C hiện trong lưu ý.
+  - Garlock: Cv, kích thước, mô-men hiện nguyên bảng. Áp suất theo nhóm cỡ đổi psi → bar có ghi "quy đổi". MOBILE-SEAL: trang thông số ghi 2–24 in, bảng kích thước và áp suất chỉ có 2–4 in. App lọc DN theo 2–24 in như trang thông số và hiện lưu ý "cần hãng xác nhận các cỡ lớn hơn".
+  - Reineke: model chỉ có DN; dải chung của tài liệu kỹ thuật hiện riêng, ghi "không phải giới hạn của model" và không dùng để lọc. Hai dải DN của S 500-1 → DN không lọc được, hồ sơ giữ nguyên.
+  - SANKING: nhiệt độ theo vật liệu thân. Datasheet là bản lưu của nhà phân phối SDT, đã ghi lưu ý. Khác biệt mô tả / bảng kích thước giữ theo bảng.
+  - Yamei: tách thông số hãng / KIDUCO / gian hàng thành ba mục. Thẻ đánh dấu * khi số lọc lấy từ KIDUCO. Chưa có đường cong nên chỉ lọc "điểm nằm trong dải của họ". Các ca 61,6 MPa, TLB hai bộ Q/H, YMKL / ZH / IHF hiện trong lưu ý, không đưa vào bộ lọc.
+- Còn dở / bỏ qua: chưa có ảnh cho Garlock, Reineke, SANKING (hồ sơ chỉ trỏ trang catalogue, chưa có vùng ảnh để cắt). Các dòng cũ chưa chuyển sang khung dùng chung (đợt 3).
+- Kiểm tra: `tools/tests/valve-pump-data.test.js` 6 test; `test-valve-pump-ui.js` đạt; cập nhật test menu / so sánh / PDF / trích dẫn; `node tools/run-tests.js` 36/36 bước đạt; validator 1.152 sản phẩm / 43 hãng.
+- Yêu cầu cho bên kia: Codex — nếu có thể, ghi vùng ảnh (trang + bbox) cho van Garlock / Reineke / SANKING để cắt ảnh; tìm catalogue chọn cỡ / đường cong Q–H của Yamei. Dòng mới sau này dùng khung `spec-line-finder` (xem thiết kế mục 2).
+
 ### 2026-11-26 · Claude (vật liệu chịu nhiệt: 6 danh mục cách nhiệt lên app)
 - Đã làm (chủ dự án: "Bổ sung tất cả sản phẩm chịu nhiệt"; chọn nguồn trang KIDUCO, bỏ bông gốm, Claude làm hết):
   - Đọc 27 trang sản phẩm chịu nhiệt trên kiduco.com.vn (`tools/import-kiduco-heat-insulation.py` → `database/_incoming/heat-insulation/kiduco-pages.json`; bản lưu nội dung chính `database/sources/kiduco/heat-insulation/*.txt`).

@@ -4,6 +4,5 @@
   "legacyId": "chemical_pump",
   "groupId": "industrial",
   "label": "Bơm hóa chất và bơm công nghiệp",
-  "migrationStatus": "pending"
+  "migrationStatus": "partial"
 }
-
