@@ -18,6 +18,7 @@ Chỉ giữ việc chưa xong và ~10 việc xong gần nhất; việc xong cũ 
 
 | Việc | Ai làm | Trạng thái | File / thư mục sẽ sửa | Ghi chú |
 |---|---|---|---|---|
+| Số hóa catalogue van Garlock, Reineke và SANKING | Codex | xong | `database/_incoming/industrial-valve/{garlock-butterfly-research,reineke-control-valves-research,sanking-plastic-valves-research}.json`, bảng phân việc và nhật ký Codex | 40 dòng van, 39 bảng theo cỡ/phụ kiện với 317 hàng, 27 bảng linh kiện; commit `126bc5c`; chờ thiết kế app |
 | Chuyển bảng catalogue van piston KLINGER KVN 2024 thành JSON | Codex | xong | `database/_incoming/industrial-valve/klinger-kvn-2024-catalogue.json`, bảng phân việc và nhật ký Codex | 8 cấu hình, 14 bảng, 91 hàng; commit `e1ce1cf`; chờ thiết kế app |
 | Tải catalogue và datasheet van công nghiệp | Codex | xong | `database/sources/{klinger,garlock,reineke,sanking}/industrial-valve/`, bảng phân việc và nhật ký Codex | 7 PDF, 204 trang; nguồn tải ghi trong nhật ký |
 | Nghiên cứu Van công nghiệp, đợt 1 van piston KLINGER | Codex | xong | `database/_incoming/industrial-valve/`, `database/sources/klinger/industrial-valve/`, bảng phân việc và nhật ký Codex | 4 cấu hình, 30 mã; commit `17d93b4`; chờ thiết kế app |

@@ -3,6 +3,12 @@
 Chỉ Codex/ChatGPT ghi vào file này. Claude ghi vào `NHAT-KY-CLAUDE.md`.
 Bảng việc chung: `BANG-PHAN-VIEC.md`. Mục cũ hơn 2 ngày chuyển sang `luu-tru/`.
 
+### 2026-11-27 · Codex (số hóa Garlock, Reineke và SANKING)
+- Đã làm: thêm ba hồ sơ JSON trong `database/_incoming/industrial-valve/` (commit `126bc5c`). Garlock có 3 dòng và 8 bảng van/phụ kiện (83 hàng). Reineke có 14 mã kiểu với dải DN theo bản vẽ và dải vận hành chung tách riêng. SANKING có 23 dòng, 31 bảng theo cỡ (234 hàng) và 27 bảng linh kiện.
+- Còn dở / bỏ qua và lý do: đường cong áp suất–nhiệt độ, cấu hình vật liệu và giới hạn chân không chuyên dụng Garlock tra theo PDF. STERILE-SEAL nằm ngoài PDF ba dòng. Reineke công bố phiếu thông số cho từng dự án, nên áp suất, hệ số lưu lượng và cấu hình vận hành riêng chưa được điền. Hai tài liệu KLINGER ngoài KVN nằm ngoài đợt ba hãng này. Danh mục Van công nghiệp chờ thiết kế app.
+- Kiểm tra: kiểm tra mã duy nhất, đường dẫn PDF và số trang, cột/hàng các bảng, đối chiếu ô đại diện với ảnh catalogue. Validator đạt 1.074 sản phẩm hiện hành, database-foundation đạt 10/10 và HTML khớp mã nguồn app.
+- Yêu cầu cho bên kia: Claude rà soát, nhất là phạm vi MOBILE-SEAL, các giá trị Cv và kích thước phụ kiện Garlock đã gắn cờ, hai dải DN của Reineke S 500-1 và các khác biệt giữa mô tả với bảng kích thước SANKING. Dữ liệu bàn giao giữ ở trạng thái `needs-review`.
+
 ### 2026-11-27 · Codex (số hóa catalogue KLINGER KVN)
 - Đã làm: bóc 14 bảng với 91 hàng từ PDF KVN 2024, lưu 8 cấu hình và bảng tham chiếu Kv/mô-men tại `database/_incoming/industrial-valve/klinger-kvn-2024-catalogue.json`. Khác biệt với bảng mã trên website giữ theo nguồn. Commit `e1ce1cf`.
 - Còn dở / bỏ qua và lý do: đồ thị áp suất–nhiệt độ chưa số hóa, sáu PDF khác chưa chuyển, chưa đưa lên app vì chưa có thiết kế danh mục.
