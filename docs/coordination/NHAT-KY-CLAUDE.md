@@ -13,6 +13,38 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-11-27 · Claude (rà soát toàn diện ảnh + thông số van và bơm Yamei)
+- Đã làm (chủ dự án: "hình ảnh và thông số hình như còn chưa chính xác hoặc thiếu quá nhiều, tiến hành kiểm tra 2 mục trên toàn diện"):
+  - **Van KLINGER: thêm 19 họ** từ 2 PDF Codex đã tải nhưng chưa bóc:
+    - 18 dòng trong *KLINGER Product Overview 2024*: KHD-FSB, KHD, KHD-MS, KHD-M, KHD-SG, KHD-TB, Lined Valve, KKD-81/82/83, District Heating, KSD, KSD-KG, KAD, KAD-BLGB, KRD, KFD, KPD. Bóc bằng `tools/import-klinger-valve-overview.py` → `_incoming/industrial-valve/klinger-overview-2024.json`.
+    - Ballostar KHA (trang 10, 12–15) → `klinger-ballostar-kha.json`.
+    - Nhiệt độ theo đế / lớp lót giữ nguyên văn. PN / Class chỉ là cấp danh nghĩa, không đưa vào bộ lọc áp suất. Khối tóm tắt, chứng nhận, ưu điểm chép nguyên văn. Mã trong dòng giữ kèm trang PDF.
+  - **Ảnh van: từ 4 lên 62 trên 63 họ.** Cắt từ PDF đã lưu bằng `tools/extract-valve-images.py`, không tải thêm gì từ mạng:
+    - SANKING 23: vùng ảnh của datasheet.
+    - KLINGER overview 18: chụp vùng ảnh sau khi gỡ chữ, vì ảnh nhúng là mặt nạ đen.
+    - Garlock 3: vùng khai báo tay trong `valve-image-crops.json`.
+    - Reineke 14: bản vẽ catalogue, đánh dấu `kind: catalogue-drawing`.
+    - Đã xem lại từng ảnh bằng ảnh ghép; ảnh trỏ về trang PDF.
+  - **Bơm Yamei: hiện phần nghiên cứu trước đó bị bỏ sót:**
+    - 19 bảng ví dụ đọc ký hiệu.
+    - Bảng tóm tắt họ DY.
+    - Điểm vận hành SJB trên gian hàng (3,2 m³/h · 32 m · 3 kW · 2900 v/ph · 39 % · NPSH 5 m).
+    - Ghi chú nguồn của 27 họ.
+    - 7 ca KIDUCO ghi "61,6 MPa", đánh dấu bất thường.
+- Còn dở / bỏ qua:
+  - Ballostar KHA chưa có ảnh.
+  - Bảng kích thước KHA và bảng theo mã của 18 dòng overview chưa chép, vì trích chữ bị đảo số / cột; bản ghi chỉ trang PDF.
+  - Đồ thị p–T của KHA chưa số hóa.
+  - Reineke vẫn không có áp suất / nhiệt độ riêng từng model (tài liệu công khai không có).
+  - Yamei vẫn chưa có bảng chọn cỡ / đường cong Q–H của hãng.
+  - Ảnh KHD-FSB còn vài nét kẻ mờ ở đáy.
+- Kiểm tra:
+  - `valve-pump-data.test.js` 9 test (thêm 3).
+  - `test-valve-pump-ui.js`: 63 họ, 62 ảnh.
+  - Validator: 1.171 sản phẩm.
+  - `node tools/run-tests.js`: 36/36 bước đạt.
+- Yêu cầu cho bên kia: Codex / Antigravity — nếu tìm được bảng theo mã KLINGER (dạng Excel / bảng chữ sạch) hoặc catalogue chọn cỡ Yamei thì bóc vào `_incoming`.
+
 ### 2026-11-27 · Claude (van công nghiệp + bơm hóa chất Yamei lên app; khung finder dùng chung)
 - Đã làm (chủ dự án: "bổ sung 2 nhóm sản phẩm mới mà codex vừa tìm được"; rà soát bàn giao của Codex `17d93b4`…`5c75771`):
   - Thiết kế `docs/superpowers/specs/2026-11-27-valve-pump-app-design.md`.

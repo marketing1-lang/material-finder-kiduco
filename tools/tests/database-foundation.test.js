@@ -102,7 +102,7 @@ test('validator accepts the checked-in database and current catalog total', () =
   const result = runValidator(databaseRoot);
   assert.equal(result.status, 0, `${result.stdout}\n${result.stderr}`);
   assert.match(result.stdout, /37 categories/);
-  assert.match(result.stdout, / 1152 products/);
+  assert.match(result.stdout, / 1171 products/);
 });
 
 test('validator rejects a product without a source', (t) => {

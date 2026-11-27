@@ -12,8 +12,8 @@ const pumps = load('chemical-pump');
 const byId = new Map([...valves, ...pumps].map((p) => [p.id, p]));
 const count = (list, brand) => list.filter((p) => p.brandId === brand).length;
 
-test('44 valve families and 34 Yamei pump families, all needs-review with a source', () => {
-  assert.deepEqual([count(valves, 'klinger'), count(valves, 'garlock'), count(valves, 'reineke'), count(valves, 'sanking')], [4, 3, 14, 23]);
+test('63 valve families and 34 Yamei pump families, all needs-review with a source', () => {
+  assert.deepEqual([count(valves, 'klinger'), count(valves, 'garlock'), count(valves, 'reineke'), count(valves, 'sanking')], [23, 3, 14, 23]);
   assert.equal(pumps.length, 34);
   for (const p of [...valves, ...pumps]) {
     assert.equal(p.status, 'needs-review', p.id);
@@ -62,4 +62,35 @@ test('Yamei keeps manufacturer and KIDUCO values apart and tags the source of ev
   assert.equal(ihw.temperature_c.source, 'manufacturer');
   for (const p of pumps) for (const k of ['flow_m3_h', 'head_m', 'temperature_c']) if (p.specifications[k]) assert.ok(['manufacturer', 'kiduco', 'storefront'].includes(p.specifications[k].source), `${p.id} ${k}`);
   for (const p of pumps) for (const s of p.sources) if (/kiduco/.test(s.url)) assert.match(s.notes, /cần hãng xác nhận/);
+});
+
+test('KLINGER Product Overview series: seat / liner temperatures, split connections, page citation, PN kept nominal', () => {
+  const ms = byId.get('klinger-khd-ms').specifications;
+  assert.equal(ms.temperature_c.min, null); // tài liệu chỉ ghi "max to …"
+  assert.equal(ms.temperature_by_material['Tungsten Carbide'].max, 450);
+  assert.equal(ms.temperature_basis, 'seat-or-liner');
+  const krd = byId.get('klinger-krd');
+  assert.ok(krd.specifications.connections.includes('Lug') && krd.specifications.connections.includes('Double-flanged'));
+  assert.equal(krd.specifications.pressure_max_bar, null); // PN là cấp danh nghĩa, không phải áp suất làm việc
+  assert.equal(krd.specifications.pn_max, 160);
+  assert.ok(krd.sources[0].document.endsWith('.pdf') && krd.sources[0].page > 0);
+  assert.ok(!Object.keys(byId.get('klinger-ksd').specifications.temperature_by_material).length, 'single unlabeled range is not "by material"');
+  assert.equal(byId.get('klinger-ballostar-kha').specifications.temperature_c.min, -196);
+});
+
+test('every valve but Ballostar KHA has an image; PDF-cut images point at a PDF page', () => {
+  assert.deepEqual(valves.filter((p) => !p.images.length).map((p) => p.id), ['klinger-ballostar-kha']);
+  for (const p of valves.filter((x) => ['garlock', 'reineke', 'sanking'].includes(x.brandId))) assert.match(p.images[0].pageUrl || p.images[0].document, /#page=\d+|\.pdf$/, p.id);
+  assert.equal(byId.get('reineke-e-100-1').images[0].kind, 'catalogue-drawing');
+});
+
+test('Yamei view shows model-code examples, storefront performance point and unconfirmed pressure text', () => {
+  global.window = {};
+  delete require.cache[require.resolve('../../app/valve-pump-data.js')];
+  require('../../app/valve-pump-data.js');
+  const P = new Map(window.CHEMICAL_PUMP_DATA.products.map((p) => [p.id, p]));
+  const sjb = P.get('yamei-sjb').sections.find((s) => /Bảng tham khảo/.test(s.title));
+  assert.ok(sjb.tables.some((t) => /Điểm vận hành/.test(t.title) && t.rows[0].includes('39')), 'efficiency 39 %');
+  assert.equal([...P.values()].filter((p) => p.sections.some((s) => (s.tables || []).some((t) => /ký hiệu/.test(t.title)))).length, 19);
+  assert.equal([...P.values()].filter((p) => p.sections.some((s) => (s.list || []).some((x) => /61,6 MPa/.test(x)))).length, 7);
 });

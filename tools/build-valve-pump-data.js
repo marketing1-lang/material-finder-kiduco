@@ -29,13 +29,15 @@ const tablesOf = (r) => (r.specifications.tables || []).filter((t) => t.rows && 
 const image = (r) => (r.images[0] ? r.images[0].file : null);
 
 /* ---------------- VAN ---------------- */
+const SUMMARY_LABEL = { type: 'Type', nominal_sizes: 'Nominal sizes', pressure_range: 'Pressure range', temperature: 'Temperature', body_material: 'Material of body', seat_ball_surface: 'Seat / ball surface', disc_material: 'Material of disc', seat_material: 'Material of seat', end_connections: 'End connections', accessories: 'Accessories', operation: 'Operation', seat: 'Seat', media: 'Media', application: 'Application', housing: 'Housing', ball: 'Ball', stem: 'Stem', design: 'Design', pn_note: 'PN note' };
 function valve(r) {
   const s = r.specifications;
   const mats = [...new Set(Object.values(s.materials || {}).flat())];
   const c0 = cite(r.sources[0]);
   const p = s.pressure_max_bar;
   const t = s.temperature_c;
-  const tBy = Object.entries(s.temperature_by_material || {}).map(([m, x]) => ({ label: m, min: x.min, max: x.max }));
+  const tBy = Object.entries(s.temperature_by_material || {}).map(([m, x]) => ({ label: m, min: x.min, max: x.max, literal: x.literal || null }));
+  const tWhat = s.temperature_basis === 'seat-or-liner' ? 'đế / lớp lót' : 'thân';
   const identity = [
     ['Hãng sản xuất', brands.get(r.brandId)], ['Loại van', s.kind], ['Model / dòng', r.model], ['Mô tả', r.description],
     ['Cỡ danh nghĩa', s.dn ? `${s.dn.literal}${s.dn.converted_from === 'NPS' ? ` (≈ DN ${s.dn.min}–${s.dn.max}, quy đổi từ inch)` : ''}` : 'Chưa công bố'],
@@ -43,14 +45,14 @@ function valve(r) {
     ['Vật liệu thân', (s.materials.body || []).join(' · ')], ['Vật liệu lót', (s.materials.liner || []).join(' · ')], ['Vật liệu đế / gioăng', [...(s.materials.seat || []), ...(s.materials.seal || [])].join(' · ')],
     ['Kiểu nối', (s.connections || []).join(' · ')], ['Tiêu chuẩn nối', (s.connection_standards || []).join(' · ')], ['Chiều dài lắp', s.face_to_face || ''],
     ['Điều khiển', (s.actuation || []).join(' · ')], ['Mặt bích lắp bộ điều khiển', (s.actuation_interface || []).join(' · ')], ['Môi chất', (s.media || []).join(' · ')],
-    ['Hệ số Kv (m³/h)', s.kv_m3_h ? range(s.kv_m3_h) : ''], ['Tình trạng tồn kho', 'Chưa xác nhận tồn kho'], ['Trạng thái dữ liệu', 'Cần xác minh thêm']
+    ['Hệ số Kv (m³/h)', s.kv_m3_h ? range(s.kv_m3_h) : ''], ['Phụ kiện', (s.accessories || []).join(' · ')], ['Tình trạng tồn kho', 'Chưa xác nhận tồn kho'], ['Trạng thái dữ liệu', 'Cần xác minh thêm']
   ].filter(([, v]) => v);
   const limits = [
     ...(p ? [['Áp suất tối đa', `${fmt(p.value)} bar${p.converted_from ? ` (quy đổi từ ${p.converted_from})` : ''}`, p.literal]] : []),
     ...(s.pressure_temperature || []).map((x) => ['Áp suất – nhiệt độ', `${fmt(x.pressure_max_bar)} bar`, x.temp_c != null ? `ở ${x.temp_c} °C` : `ở ${x.temp_min_c}…${x.temp_max_c} °C`]),
     ...(s.pressure_by_size || []).map((x) => ['Áp suất theo cỡ', `${fmt(x.value_bar)} bar`, x.literal]),
     ...(t && !tBy.length ? [['Nhiệt độ làm việc', range(t, '°C'), `${t.literal}${t.converted_from ? ` (quy đổi từ ${t.converted_from})` : ''}`]] : []),
-    ...tBy.map((x) => [`Nhiệt độ — thân ${x.label}`, range(x, '°C'), 'Theo vật liệu thân']),
+    ...tBy.map((x) => [`Nhiệt độ — ${tWhat} ${x.label}`, range(x, '°C'), x.literal || `Theo vật liệu ${tWhat}`]),
     ...(s.vacuum_mbar_abs != null ? [['Chân không tới', `${fmt(s.vacuum_mbar_abs)} mbar tuyệt đối`, 'Phụ thuộc cỡ và nhiệt độ']] : [])
   ];
   const sections = [
@@ -58,15 +60,17 @@ function valve(r) {
     { title: 'Giới hạn vận hành', open: true, kv: limits.map(([l, v, lit]) => [l, `${v}${lit ? `\n${lit}` : ''}`, c0]), empty: 'Tài liệu công khai chưa công bố áp suất / nhiệt độ cho model này.' },
     ...(s.manufacturer_envelope ? [{ title: 'Dải chung của hãng (không phải giới hạn model)', open: true, note: s.manufacturer_envelope.note, kv: [['Dải chung', s.manufacturer_envelope.literal, cite(r.sources[r.sources.length - 1])]] }] : []),
     ...(tablesOf(r).length ? [{ title: `Bảng catalogue (${tablesOf(r).length} bảng)`, open: true, tables: tablesOf(r) }] : []),
+    ...(s.literal_summary ? [{ title: 'Khối tóm tắt nguyên văn của hãng', open: false, kv: Object.entries(s.literal_summary).map(([k, v]) => [SUMMARY_LABEL[k] || k, [].concat(v).join('\n'), c0]) }] : []),
+    ...(s.lists || []).map((l) => ({ title: `${l.title} (nguyên văn)`, open: false, list: l.items })),
     ...(r.applications.length ? [{ title: 'Ứng dụng', list: r.applications }] : [])
   ];
   return {
     id: r.id, name: r.name, brand: brands.get(r.brandId), model: r.model, kind: s.kind, image: image(r), status: r.status, stock_status: 'Chưa xác nhận tồn kho',
     f: { kind: s.kind, brand: brands.get(r.brandId), dn: s.dn ? { min: s.dn.min, max: s.dn.max } : null, pressure: p ? p.value : null, temp: tBy.length ? tBy : t ? [{ label: '', min: t.min, max: t.max }] : null, materials: mats, connections: s.connections || [] },
     tags: [s.kind, ...(s.materials.body || s.materials.liner || []).slice(0, 2)].filter(Boolean),
-    card: [['Cỡ', s.dn ? s.dn.literal : 'Chưa công bố'], ['Áp suất', p ? `≤ ${fmt(p.value)} bar${p.converted_from ? ' (quy đổi)' : ''}` : 'Chưa công bố'], ['Nhiệt độ', t ? range(t, '°C') + (tBy.length ? ' (tùy vật liệu)' : '') : 'Chưa công bố']],
+    card: [['Cỡ', s.dn ? s.dn.literal : 'Chưa công bố'], ['Áp suất', p ? `≤ ${fmt(p.value)} bar${p.converted_from ? ' (quy đổi)' : ''}` : s.pn_max ? `tới PN ${fmt(s.pn_max)} (danh nghĩa)` : 'Chưa công bố'], ['Nhiệt độ', t ? range(t, '°C') + (tBy.length ? ' (tùy vật liệu)' : '') : 'Chưa công bố']],
     sections,
-    compare: [['Loại van', s.kind], ['Cỡ', s.dn ? s.dn.literal : ''], ['Áp suất tối đa', p ? `${fmt(p.value)} bar` : ''], ['Nhiệt độ', t ? range(t, '°C') : ''], ['Vật liệu', mats.join(' · ')], ['Kiểu nối', (s.connections || []).join(' · ')], ['Điều khiển', (s.actuation || []).join(' · ')]],
+    compare: [['Loại van', s.kind], ['Cỡ', s.dn ? s.dn.literal : ''], ['Áp suất tối đa', p ? `${fmt(p.value)} bar` : ''], ['Cấp áp danh nghĩa', s.nominal_pressure || ''], ['Nhiệt độ', t ? range(t, '°C') : ''], ['Vật liệu', mats.join(' · ')], ['Kiểu nối', (s.connections || []).join(' · ')], ['Điều khiển', (s.actuation || []).join(' · ')]],
     notes: r.notes,
     sources: r.sources.map((x) => ({ title: x.title, url: x.url || null, page: x.page ?? null, notes: x.notes || null }))
   };
@@ -90,6 +94,32 @@ function valText(v) {
   if (typeof v === 'object') return v.operator ? `${v.operator} ${fmt(v.value)}` : 'min' in v || 'max' in v ? range(v) : Object.values(v).join(' · ');
   return String(v);
 }
+// Phần nghiên cứu của Codex chưa hiện: ví dụ đọc mã, bảng tóm tắt họ, điểm vận hành trên gian hàng, ghi chú, áp suất bất thường
+function pumpExtras(r, srcCite) {
+  const R = r.specifications.research || {};
+  const de = R.distributorEvidence || {};
+  const sf = R.storefrontEvidence || {};
+  const out = [];
+  const tables = [];
+  if ((de.modelCodeExamples || []).length) {
+    tables.push({ title: 'Ví dụ cách đọc ký hiệu (trang KIDUCO, cần hãng xác nhận mã đặt hàng)', columns: ['Mã ví dụ', 'Cửa hút (mm)', 'Cửa xả (mm)', 'Đường kính cánh danh nghĩa (mm)'], rows: de.modelCodeExamples.map((m) => [m.code, fmt(m.values.suctionSize_mm), fmt(m.values.dischargeSize_mm), fmt(m.values.impellerDiameterNominal_mm)]), cite: srcCite('kiduco') });
+  }
+  if (de.familySummaryTable && (de.familySummaryTable.rows || []).length) {
+    tables.push({ title: 'Bảng tóm tắt họ trên trang KIDUCO (cần hãng xác nhận)', columns: de.familySummaryTable.columns, rows: de.familySummaryTable.rows, cite: srcCite('kiduco') });
+  }
+  if ((sf.performancePoints || []).length) {
+    tables.push({ title: 'Điểm vận hành của cấu hình đăng trên gian hàng hãng (một điểm, không phải cả họ)', columns: ['Lưu lượng (m³/h)', 'Cột áp (m)', 'Công suất động cơ (kW)', 'Tốc độ (vòng/phút)', 'Hiệu suất (%)', 'NPSH (m)'], rows: sf.performancePoints.map((x) => [fmt(x.flow_m3_h), fmt(x.head_m), fmt(x.motorPower_kw), fmt(x.speed_rpm), fmt(x.efficiency_percent), `${fmt(x.npshPublished_m)}${x.npshSourceLabel ? ` (${x.npshSourceLabel})` : ''}`]), cite: srcCite('storefront') });
+  }
+  if (tables.length) out.push({ title: `Bảng tham khảo (${tables.length})`, open: true, tables });
+  const notes = [
+    ...(de.unconfirmedPressureText ? [`Trang KIDUCO ghi áp lực "${de.unconfirmedPressureText}" — giá trị bất thường với bơm ly tâm, không dùng để lọc; cần hãng xác nhận.`] : []),
+    ...(de.notes || []).map((n) => `KIDUCO: ${n}`),
+    ...(sf.notes || []).map((n) => `Gian hàng hãng: ${n}`)
+  ];
+  if (notes.length) out.push({ title: 'Ghi chú nguồn', open: false, list: [...new Set(notes)] });
+  return out;
+}
+
 function pump(r) {
   const s = r.specifications;
   const by = s.by_source || {};
@@ -102,6 +132,7 @@ function pump(r) {
     ...(block('manufacturer').length ? [{ title: 'Thông số của hãng (jsyamei.com)', open: true, kv: block('manufacturer') }] : []),
     ...(block('kiduco').length ? [{ title: 'Thông số trên trang KIDUCO (cần hãng xác nhận)', open: true, kv: block('kiduco') }] : []),
     ...(block('storefront').length ? [{ title: 'Thông số trên gian hàng của hãng', open: false, kv: block('storefront') }] : []),
+    ...pumpExtras(r, srcCite),
     ...(r.applications.length ? [{ title: 'Ứng dụng', list: r.applications }] : [])
   ];
   return {

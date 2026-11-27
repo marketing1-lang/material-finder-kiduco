@@ -1,0 +1,207 @@
+{
+  "purpose": "Vùng cắt ảnh van từ PDF scan (Garlock: ảnh sản phẩm trang Applications; Reineke: bản vẽ kiểu van, tự xén theo nội dung). Đã xem ảnh trang trước khi khai báo.",
+  "reviewedBy": "Claude, 2026-11-27",
+  "crops": {
+    "garlock-gar-seal": {
+      "document": "database/sources/garlock/industrial-valve/garlock-butterfly-valves-technical-manual.pdf",
+      "page": 11,
+      "bbox": [
+        360,
+        180,
+        548,
+        340
+      ],
+      "kind": "catalogue-photo"
+    },
+    "garlock-safety-seal": {
+      "document": "database/sources/garlock/industrial-valve/garlock-butterfly-valves-technical-manual.pdf",
+      "page": 12,
+      "bbox": [
+        400,
+        175,
+        535,
+        350
+      ],
+      "kind": "catalogue-photo"
+    },
+    "garlock-mobile-seal": {
+      "document": "database/sources/garlock/industrial-valve/garlock-butterfly-valves-technical-manual.pdf",
+      "page": 13,
+      "bbox": [
+        425,
+        175,
+        545,
+        350
+      ],
+      "kind": "catalogue-photo"
+    },
+    "reineke-k-600-1": {
+      "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+      "page": 16,
+      "bbox": [
+        30,
+        108,
+        570,
+        795
+      ],
+      "kind": "catalogue-drawing",
+      "trim": true
+    },
+    "reineke-e-222-1": {
+      "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+      "page": 18,
+      "bbox": [
+        30,
+        108,
+        570,
+        795
+      ],
+      "kind": "catalogue-drawing",
+      "trim": true
+    },
+    "reineke-e-300-1": {
+      "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+      "page": 20,
+      "bbox": [
+        30,
+        108,
+        570,
+        795
+      ],
+      "kind": "catalogue-drawing",
+      "trim": true
+    },
+    "reineke-e-920-3": {
+      "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+      "page": 21,
+      "bbox": [
+        30,
+        108,
+        570,
+        795
+      ],
+      "kind": "catalogue-drawing",
+      "trim": true
+    },
+    "reineke-s-220-1": {
+      "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+      "page": 24,
+      "bbox": [
+        30,
+        108,
+        570,
+        795
+      ],
+      "kind": "catalogue-drawing",
+      "trim": true
+    },
+    "reineke-s-500-1": {
+      "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+      "page": 25,
+      "bbox": [
+        30,
+        108,
+        570,
+        795
+      ],
+      "kind": "catalogue-drawing",
+      "trim": true
+    },
+    "reineke-e-121-1": {
+      "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+      "page": 30,
+      "bbox": [
+        30,
+        108,
+        570,
+        795
+      ],
+      "kind": "catalogue-drawing",
+      "trim": true
+    },
+    "reineke-v-800-1": {
+      "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+      "page": 35,
+      "bbox": [
+        30,
+        108,
+        570,
+        795
+      ],
+      "kind": "catalogue-drawing",
+      "trim": true
+    },
+    "reineke-v-500-1": {
+      "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+      "page": 36,
+      "bbox": [
+        30,
+        108,
+        570,
+        795
+      ],
+      "kind": "catalogue-drawing",
+      "trim": true
+    },
+    "reineke-e-100-1": {
+      "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+      "page": 38,
+      "bbox": [
+        30,
+        108,
+        570,
+        795
+      ],
+      "kind": "catalogue-drawing",
+      "trim": true
+    },
+    "reineke-z-110-2": {
+      "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+      "page": 39,
+      "bbox": [
+        30,
+        108,
+        570,
+        795
+      ],
+      "kind": "catalogue-drawing",
+      "trim": true
+    },
+    "reineke-e-200-1": {
+      "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+      "page": 41,
+      "bbox": [
+        30,
+        108,
+        570,
+        795
+      ],
+      "kind": "catalogue-drawing",
+      "trim": true
+    },
+    "reineke-d-100-1": {
+      "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+      "page": 42,
+      "bbox": [
+        30,
+        108,
+        570,
+        795
+      ],
+      "kind": "catalogue-drawing",
+      "trim": true
+    },
+    "reineke-e-120-1": {
+      "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+      "page": 43,
+      "bbox": [
+        30,
+        108,
+        570,
+        795
+      ],
+      "kind": "catalogue-drawing",
+      "trim": true
+    }
+  }
+}

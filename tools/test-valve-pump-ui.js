@@ -1,7 +1,7 @@
 'use strict';
 
 /*
- * Van công nghiệp + Bơm hóa chất qua khung finder dùng chung (app/spec-line-finder.js; Chrome headless, cổng 9353): 44 họ van, 34 họ bơm,
+ * Van công nghiệp + Bơm hóa chất qua khung finder dùng chung (app/spec-line-finder.js; Chrome headless, cổng 9353): 63 họ van, 34 họ bơm,
  * lọc loại / DN / áp suất / nhiệt độ / vật liệu (van) và lưu lượng / cột áp / nhiệt độ (bơm), chi tiết có nguồn [n], so sánh, điện thoại không tràn ngang.
  *   node tools/test-valve-pump-ui.js            (thêm --shots <thư mục> để lưu ảnh chụp màn hình)
  */
@@ -102,16 +102,16 @@ async function scenario() {
 }
 
 function check(r) {
-  assert.match(r.valveMenu, /44 mã/);
+  assert.match(r.valveMenu, /63 mã/);
   assert.equal(r.valve.visible, true); assert.equal(r.valve.planned, false);
-  assert.equal(r.valve.cards, 44);
-  assert.equal(r.valve.photos, 4, 'KLINGER photos embedded');
+  assert.equal(r.valve.cards, 63);
+  assert.equal(r.valve.photos, 62, 'valve photos embedded (web + cut from saved PDFs)');
   assert.deepEqual(r.valve.outline, ['# Loại và cỡ', 'Loại van', 'Cỡ danh nghĩa (DN)', '# Điều kiện làm việc', 'Áp suất làm việc (bar)', 'Nhiệt độ làm việc (°C)', '# Vật liệu và kết nối', 'Vật liệu', '# Hãng', 'Hãng sản xuất']);
   assert.equal(r.valve.piston, 4);
   assert.deepEqual([...r.valve.piston30].sort(), ['klinger-kvn-viii', 'klinger-kvn-xc', 'klinger-kvsn-viii']);
   assert.ok(r.valve.dn400.includes('garlock-gar-seal') && r.valve.dn400.includes('reineke-k-600-1') && !r.valve.dn400.some(id => id.startsWith('sanking-')), `DN400: ${r.valve.dn400}`);
   assert.ok(r.valve.temp90 > 20 && r.valve.temp90pvdf < r.valve.temp90, `90 °C: ${r.valve.temp90}, PVDF ${r.valve.temp90pvdf}`);
-  assert.equal(r.valve.afterReset, 44);
+  assert.equal(r.valve.afterReset, 63);
   assert.equal(r.kvn.open, true);
   assert.deepEqual(r.kvn.sections.slice(0, 3), ['Nhận dạng', 'Giới hạn vận hành', 'Bảng catalogue (10 bảng)']);
   assert.ok(r.kvn.sections.includes('Nguồn dữ liệu'));
@@ -179,7 +179,7 @@ async function run() {
   assert.ok(mobile.dOver <= 1, `detail dialog overflows on mobile by ${mobile.dOver}px`);
 
   socket.close();
-  console.log('PASS valve + pump lines via shared spec finder: 44 valve families (type / DN / pressure / temperature / material), 34 Yamei pump families (flow / head / temperature, manufacturer vs KIDUCO sources), [n] sources, compare, mobile');
+  console.log('PASS valve + pump lines via shared spec finder: 63 valve families (type / DN / pressure / temperature / material), 34 Yamei pump families (flow / head / temperature, manufacturer vs KIDUCO sources), [n] sources, compare, mobile');
 }
 
 run()

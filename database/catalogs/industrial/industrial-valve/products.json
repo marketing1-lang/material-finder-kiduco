@@ -3266,6 +3266,3253 @@
   },
   {
     "schemaVersion": 1,
+    "id": "klinger-ballostar-kha",
+    "categoryId": "industrial-valve",
+    "brandId": "klinger",
+    "name": "Van bi 3 mảnh KLINGER Ballostar KHA",
+    "model": "Ballostar KHA",
+    "description": "Three-piece ball valve",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "family",
+      "kind": "Van bi",
+      "dn": {
+        "min": 15,
+        "max": 125,
+        "literal": "DN 15-125 and 1/2“-5“"
+      },
+      "pressure_max_bar": null,
+      "nominal_pressure": "PN 16/25/40/63/100* and ASME CLASS150/300",
+      "pn_max": 100,
+      "temperature_c": {
+        "min": -196,
+        "max": 400,
+        "literal": "-196 °C to +400 °C (xem đồ thị p–T trang 25-29)"
+      },
+      "materials": {
+        "body": [
+          "Thép đúc (M1 / VIII)",
+          "Thép không gỉ (M2 / Xc)",
+          "Duplex (M3 / Xd)"
+        ]
+      },
+      "connections": [
+        "Mặt bích DIN EN 1092-1 / ASME B16.5",
+        "Hàn đối đầu DIN EN 12627",
+        "Ren Rp EN 10226-1 / NPT"
+      ],
+      "actuation": [
+        "Tay gạt",
+        "Khí nén / điện (mặt bích ISO 5211)"
+      ],
+      "media": [],
+      "literal_summary": {
+        "housing": [
+          "Cast steel, rust and acid-proof cast iron, duplex"
+        ],
+        "ball": [
+          "Special materials on demand"
+        ],
+        "stem": [
+          "Rust and acid-proof steel"
+        ],
+        "design": [
+          "Flanges, threaded connection, welding ends"
+        ],
+        "pn_note": [
+          "*) see table, page 12-15 PN and DN assignment"
+        ]
+      },
+      "lists": [
+        {
+          "title": "Ưu điểm",
+          "items": [
+            "Maintenance-free",
+            "Supports pressurization on both sides",
+            "Bidirectional flow",
+            "Ball with a cylindrical full bore",
+            "Standard version Fire Safe certified (FF+FS)",
+            "Standard version TA Luft certified (FF+FS)",
+            "Standard version EN ISO 15848-1, ISO FE BH-CO2-SSA0-tRT (120°C) certified",
+            "Unique pre-stressed and elastic sealing system",
+            "Bidirectional sealing in accordance with EN 12266 – leakage rate A (soft seated)",
+            "Serviceable without removal from the line",
+            "Antistatic design in accordance with ISO 7121 / EN 1983",
+            "Subsequent automation possible at any time (top flange in accordance with EN ISO 5211)"
+          ]
+        },
+        {
+          "title": "Thử nghiệm xuất xưởng",
+          "items": [
+            "Seat leak tightness: EN 12266-1 P12, leakage rate A",
+            "Tightness to atmosphere: EN 12266-1 P11",
+            "Strength: EN 12266-1 P10"
+          ]
+        },
+        {
+          "title": "Tự động hóa",
+          "items": [
+            "Flange connection in accordance with ISO 5211, allows for direct mounting of an actuator or by means of brackets. Pneumatic and electrical actuators utilizable."
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Các kiểu nối (kích thước theo DN: trang 12–15)",
+          "page": 12,
+          "source": {
+            "title": "KLINGER Ballostar KHA — 3-piece ball valves, catalogue 2024",
+            "url": "https://www.klinger.kfc.at/files/KLINGER_Fluid_Control/1_downloadarea-public/Catalogues%2C%20Folders/Products/c%20EN_KHA_Produktkatalog_2024%20K8%20webversion_update%2005.11.2024.pdf#page=12",
+            "document": "database/sources/klinger/industrial-valve/klinger-ballostar-kha-catalogue-2024-en.pdf",
+            "page": 12,
+            "accessedAt": "2026-11-27"
+          },
+          "columns": [
+            "Kiểu",
+            "Thiết kế",
+            "Kết nối",
+            "Kích thước lắp",
+            "Vật liệu",
+            "Nhiệt độ",
+            "Trang"
+          ],
+          "rows": [
+            [
+              "KHA-F",
+              "Flange design",
+              "Flange in accordance with DIN EN 1092-1 or ASME B 16.5",
+              "Face-to-face dimensions in accordance with EN 558-1, series 1 or dimensions in accordance with ANSI B16.10 CL 300",
+              "M1 (VIII) = Carbon steel; M2 (Xc) = Stainless steel",
+              "-196 °C to +400 °C (see pT diagram)",
+              "12"
+            ],
+            [
+              "KHA-S",
+              "Welding ends",
+              "Welding ends in accordance with DIN EN 12627",
+              "Dimensions in accordance with DIN EN 12982, series 67 (DN 15-125)",
+              "M1 (VIII) = Carbon steel; M2 (Xc) = Stainless steel; M3 (Xd) = Duplex",
+              "-196 °C to +400 °C (see pT diagram)",
+              "13"
+            ],
+            [
+              "KHA-SL",
+              "Welding ends long",
+              "Welding ends in accordance with DIN EN 12627",
+              "DN 15-40: in accordance with DIN EN 12982, series 68; DN 50-125: in accordance with manufacturer standard",
+              "M1 (VIII) = Carbon steel; M2 (Xc) = Stainless steel",
+              "-196 °C to +400 °C (see pT diagram)",
+              "14"
+            ],
+            [
+              "KHA-G/N",
+              "Threaded connection",
+              "Internal thread Rp in accordance with EN 10226-1; Internal thread in accordance with NPT ANSI B 1.20.1",
+              "Face-to-face dimensions in accordance with EN 16722-114",
+              "M1 (VIII) = Carbon steel; M2 (Xc) = Stainless steel; M3 (Xd) = Duplex",
+              "-196 °C to +400 °C (see pT diagram)",
+              "15"
+            ]
+          ]
+        }
+      ],
+      "research": {
+        "relatedPages": {
+          "doubleBlockAndBleed": "16-19",
+          "actuators": "20-21",
+          "controlValve": "22-23",
+          "pressureTemperature": "25-29",
+          "flowKv": "30",
+          "billOfMaterials": "31"
+        }
+      }
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KLINGER Ballostar KHA — 3-piece ball valves, catalogue 2024",
+        "url": "https://www.klinger.kfc.at/files/KLINGER_Fluid_Control/1_downloadarea-public/Catalogues%2C%20Folders/Products/c%20EN_KHA_Produktkatalog_2024%20K8%20webversion_update%2005.11.2024.pdf#page=10",
+        "document": "database/sources/klinger/industrial-valve/klinger-ballostar-kha-catalogue-2024-en.pdf",
+        "page": 10,
+        "accessedAt": "2026-11-27"
+      },
+      {
+        "title": "KLINGER Ballostar KHA — 3-piece ball valves, catalogue 2024",
+        "url": "https://www.klinger.kfc.at/files/KLINGER_Fluid_Control/1_downloadarea-public/Catalogues%2C%20Folders/Products/c%20EN_KHA_Produktkatalog_2024%20K8%20webversion_update%2005.11.2024.pdf#page=12",
+        "document": "database/sources/klinger/industrial-valve/klinger-ballostar-kha-catalogue-2024-en.pdf",
+        "page": 12,
+        "accessedAt": "2026-11-27"
+      },
+      {
+        "title": "KLINGER Ballostar KHA — 3-piece ball valves, catalogue 2024",
+        "url": "https://www.klinger.kfc.at/files/KLINGER_Fluid_Control/1_downloadarea-public/Catalogues%2C%20Folders/Products/c%20EN_KHA_Produktkatalog_2024%20K8%20webversion_update%2005.11.2024.pdf#page=13",
+        "document": "database/sources/klinger/industrial-valve/klinger-ballostar-kha-catalogue-2024-en.pdf",
+        "page": 13,
+        "accessedAt": "2026-11-27"
+      },
+      {
+        "title": "KLINGER Ballostar KHA — 3-piece ball valves, catalogue 2024",
+        "url": "https://www.klinger.kfc.at/files/KLINGER_Fluid_Control/1_downloadarea-public/Catalogues%2C%20Folders/Products/c%20EN_KHA_Produktkatalog_2024%20K8%20webversion_update%2005.11.2024.pdf#page=14",
+        "document": "database/sources/klinger/industrial-valve/klinger-ballostar-kha-catalogue-2024-en.pdf",
+        "page": 14,
+        "accessedAt": "2026-11-27"
+      },
+      {
+        "title": "KLINGER Ballostar KHA — 3-piece ball valves, catalogue 2024",
+        "url": "https://www.klinger.kfc.at/files/KLINGER_Fluid_Control/1_downloadarea-public/Catalogues%2C%20Folders/Products/c%20EN_KHA_Produktkatalog_2024%20K8%20webversion_update%2005.11.2024.pdf#page=15",
+        "document": "database/sources/klinger/industrial-valve/klinger-ballostar-kha-catalogue-2024-en.pdf",
+        "page": 15,
+        "accessedAt": "2026-11-27"
+      }
+    ],
+    "notes": [
+      "Bảng kích thước, cấp áp theo DN và khối lượng (trang 12–15) chưa chép: số thập phân bị đảo thứ tự ký tự khi trích chữ từ PDF; tra trang PDF.",
+      "Đồ thị áp suất – nhiệt độ theo vật liệu thân và phần tử làm kín (trang 25–29) chưa số hóa.",
+      "PN 100 chỉ áp cho một số DN (*) — xem bảng PN theo DN trang 12–15."
+    ],
+    "updatedAt": "2026-11-27",
+    "images": []
+  },
+  {
+    "schemaVersion": 1,
+    "id": "klinger-khd-fsb",
+    "categoryId": "industrial-valve",
+    "brandId": "klinger",
+    "name": "KLINGER KHD-FSB — Van bi",
+    "model": "KHD-FSB Series",
+    "description": "Fire Safe Ball Valve",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "family",
+      "kind": "Van bi",
+      "dn": {
+        "min": 8,
+        "max": 200,
+        "literal": "DN8 - DN200 / 1/4\" - 8\""
+      },
+      "pressure_max_bar": null,
+      "nominal_pressure": "PN16/40, 420 BAR (6000 PSI) Class 150 / CLASS 300",
+      "pn_max": 16,
+      "temperature_c": {
+        "min": -20,
+        "max": 180,
+        "literal": "-20°C to 180°C with PTFE / TFM1600 seats; -20°C to 80°C with DELRIN seats",
+        "by_material": true
+      },
+      "temperature_by_material": {
+        "PTFE / TFM1600": {
+          "min": -20,
+          "max": 180,
+          "literal": "-20°C to 180°C with PTFE / TFM1600 seats"
+        },
+        "DELRIN": {
+          "min": -20,
+          "max": 80,
+          "literal": "-20°C to 80°C with DELRIN seats"
+        }
+      },
+      "temperature_basis": "seat-or-liner",
+      "materials": {
+        "body": [
+          "Stainless Steel",
+          "Carbon Steel"
+        ]
+      },
+      "connections": [
+        "Threaded",
+        "Socket-welding",
+        "Butt-welding",
+        "Flanged"
+      ],
+      "actuation": [],
+      "media": [],
+      "accessories": [
+        "Spring-Return Handle",
+        "Extension Stem"
+      ],
+      "literal_summary": {
+        "type": [
+          "Fire Safe Ball Valve"
+        ],
+        "nominal_sizes": [
+          "DN8 - DN200",
+          "1/4\" - 8\""
+        ],
+        "pressure_range": [
+          "PN16/40, 420 BAR (6000 PSI)",
+          "Class 150 / CLASS 300"
+        ],
+        "temperature": [
+          "-20°C to 180°C with PTFE / TFM1600 seats",
+          "-20°C to 80°C with DELRIN seats"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel"
+        ],
+        "end_connections": [
+          "Threaded, Socket-welding",
+          "Butt-welding Flanged"
+        ],
+        "accessories": [
+          "Spring-Return Handle, Extension Stem"
+        ]
+      },
+      "lists": [
+        {
+          "title": "Chứng nhận",
+          "items": [
+            "ISO 10497",
+            "API 607",
+            "ISO 15848-1",
+            "PED 2014/68/EU",
+            "SIL3 (Direct Mount)"
+          ]
+        },
+        {
+          "title": "Thiết kế đặc biệt",
+          "items": [
+            "Fire safe",
+            "Explosive prevention",
+            "Cryogenic option available",
+            "Standard antistatic"
+          ]
+        },
+        {
+          "title": "Ưu điểm",
+          "items": [
+            "Maintenance-free",
+            "Bi-directional ﬂow",
+            "Solid ball with full bore design",
+            "Bidirectional sealing according to EN 12266 - leakage rate A",
+            "Serviceable without removal from the line (3-piece)",
+            "Anti-static design according to ISO 7121 / EN1983",
+            "ISO 5211 top ﬂange with easy automation assembly",
+            "Option available with V-prot"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Các mã trong dòng (bảng kích thước / vật liệu / cấp áp theo mã: trang PDF 6)",
+          "page": 6,
+          "source": {
+            "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+            "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=6",
+            "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+            "page": 6,
+            "accessedAt": "2026-11-27",
+            "notes": "trang PDF 6–7"
+          },
+          "columns": [
+            "Mã",
+            "Mô tả"
+          ],
+          "rows": [
+            [
+              "KHD-FSB2D",
+              "Ball Valve - Fire Safe 2 Piece Flange"
+            ],
+            [
+              "KHD-FSB35",
+              "Ball Valve - Fire Safe 3 Piece Thread / Bw / Sw"
+            ],
+            [
+              "KHD-FSB22",
+              "Ball Valve - Fire Safe 2 Piece Thread"
+            ],
+            [
+              "KHD-FSB23",
+              "Ball Valve - Fire Safe 2 Piece Thread"
+            ],
+            [
+              "KHD-FSB26",
+              "Ball Valve - Fire Safe 2 Piece Thread"
+            ],
+            [
+              "KHD-FSB1D",
+              "Ball Valve - Fire Safe 1 Piece Wafer"
+            ],
+            [
+              "KHD-FSB11",
+              "Ball Valve - Fire Safe 1 Piece Thread"
+            ]
+          ]
+        }
+      ],
+      "research": {
+        "series": "KHD-FSB Series",
+        "pdfPages": [
+          6,
+          7
+        ]
+      }
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+        "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=6",
+        "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+        "page": 6,
+        "accessedAt": "2026-11-27",
+        "notes": "trang PDF 6–7"
+      }
+    ],
+    "notes": [
+      "Khối tóm tắt chép từ KLINGER Product Overview 2024; PN / Class là cấp danh nghĩa, không phải áp suất làm việc ở mọi nhiệt độ.",
+      "Bảng theo mã (cỡ, vật liệu, cấp áp, chiều dài lắp) ở trang đầu của dòng chưa chép vì trích chữ bị đảo cột; tra trang PDF."
+    ],
+    "updatedAt": "2026-11-27",
+    "images": [
+      {
+        "file": "assets/industrial-valve/klinger-khd-fsb.webp",
+        "pageUrl": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=6",
+        "title": "KHD-FSB Series — ảnh trong KLINGER Product Overview (trang PDF 6)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "klinger-khd",
+    "categoryId": "industrial-valve",
+    "brandId": "klinger",
+    "name": "KLINGER KHD — Van bi",
+    "model": "KHD Series",
+    "description": "Soft-Seated Ball Valve, w/ or w/o direct mounting pad",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "family",
+      "kind": "Van bi",
+      "dn": {
+        "min": 8,
+        "max": 300,
+        "literal": "DN8 - DN300 / 1/4\" - 12\""
+      },
+      "pressure_max_bar": null,
+      "nominal_pressure": "PN10, PN16, PN25, PN40, PN63, PN100, PN160 CL150, CL300, CL600, CL900, CL1500, CL2500",
+      "pn_max": 160,
+      "temperature_c": {
+        "min": -20,
+        "max": 200,
+        "literal": "-20°C to 180°C with PTFE seats; -20°C to 200°C with MG1241 seats; -20°C to 180°C with PTFE/RPTFE seats",
+        "by_material": true
+      },
+      "temperature_by_material": {
+        "PTFE": {
+          "min": -20,
+          "max": 180,
+          "literal": "-20°C to 180°C with PTFE seats"
+        },
+        "MG1241": {
+          "min": -20,
+          "max": 200,
+          "literal": "-20°C to 200°C with MG1241 seats"
+        },
+        "PTFE/RPTFE": {
+          "min": -20,
+          "max": 180,
+          "literal": "-20°C to 180°C with PTFE/RPTFE seats"
+        }
+      },
+      "temperature_basis": "seat-or-liner",
+      "materials": {
+        "body": [
+          "Stainless Steel",
+          "Carbon Steel",
+          "Duplex Steel",
+          "Super Alloy"
+        ]
+      },
+      "connections": [
+        "Threaded",
+        "Butt-welding",
+        "Long butt-welding",
+        "Socket-welding",
+        "Flanged",
+        "Combination of end connections also available"
+      ],
+      "actuation": [],
+      "media": [],
+      "accessories": [
+        "Spring-Return Handle",
+        "Extension Stem"
+      ],
+      "literal_summary": {
+        "type": [
+          "Soft-Seated Ball Valve, w/ or w/o direct mounting pad"
+        ],
+        "nominal_sizes": [
+          "DN8 - DN300",
+          "1/4\" - 12\""
+        ],
+        "pressure_range": [
+          "PN10, PN16, PN25, PN40, PN63, PN100, PN160",
+          "CL150, CL300, CL600, CL900, CL1500, CL2500"
+        ],
+        "temperature": [
+          "-20°C to 180°C with PTFE seats",
+          "-20°C to 200°C with MG1241 seats",
+          "-20°C to 180°C with PTFE/RPTFE seats"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel",
+          "Duplex Steel, Super Alloy"
+        ],
+        "end_connections": [
+          "Threaded, Butt-welding, Long butt-welding",
+          "Socket-welding, Flanged",
+          "Combination of end connections also available"
+        ],
+        "accessories": [
+          "Spring-Return Handle, Extension Stem"
+        ]
+      },
+      "lists": [
+        {
+          "title": "Chứng nhận",
+          "items": [
+            "PED 2014/68/EU",
+            "SIL3 (Direct Mount.)"
+          ]
+        },
+        {
+          "title": "Thiết kế đặc biệt",
+          "items": [
+            "Fire safe design",
+            "Explosive prevention",
+            "Standard antistatic",
+            "ISO 15848-1(optional)"
+          ]
+        },
+        {
+          "title": "Ưu điểm",
+          "items": [
+            "Maintenance-free",
+            "Bi-directional ﬂow",
+            "Solid ball with full bore design",
+            "Bi-directional sealing according to EN 12266 - leakage rate A",
+            "Serviceable without removal from the line (3-piece)",
+            "Anti-static design according to ISO 7121 / EN1983",
+            "ISO 5211 top ﬂange with easy automation assembly"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Các mã trong dòng (bảng kích thước / vật liệu / cấp áp theo mã: trang PDF 8)",
+          "page": 8,
+          "source": {
+            "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+            "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=8",
+            "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+            "page": 8,
+            "accessedAt": "2026-11-27",
+            "notes": "trang PDF 8–9"
+          },
+          "columns": [
+            "Mã",
+            "Mô tả"
+          ],
+          "rows": [
+            [
+              "KHD-2E",
+              "Ball Valve - 2pc Flanged"
+            ],
+            [
+              "KHD-2F",
+              "Ball Valve - 2pc Flanged, Mounting Pad"
+            ],
+            [
+              "KHD-2D",
+              "Ball Valve - 2pc Flanged, Direct-mount"
+            ],
+            [
+              "KHD-1F",
+              "Ball Valve - 1pc Flanged, Mounting Pad"
+            ],
+            [
+              "KHD-1DF",
+              "Ball Valve - 1pc Flanged, Direct-mount"
+            ],
+            [
+              "KHD-31",
+              "Ball Valve - 3pc Thread / Bw"
+            ],
+            [
+              "KHD-311",
+              "Ball Valve - 3pc Thread / Bw"
+            ],
+            [
+              "KHD-11",
+              "Ball Valve - 1pc Thread"
+            ],
+            [
+              "KHD-15",
+              "Ball Valve - 1pc Thread, Direct-mount"
+            ],
+            [
+              "KHD-21E",
+              "Ball Valve - 2pc Thread"
+            ],
+            [
+              "KHD-25",
+              "Ball Valve - 2pc Thread, Direct-mount"
+            ],
+            [
+              "KHD-T2",
+              "Ball Valve - 2pc Trunnion"
+            ],
+            [
+              "KHD-T3",
+              "Ball Valve - 3pc Trunnion"
+            ],
+            [
+              "KHD-35",
+              "Ball Valve - 3pc Thread/Bw, Direct-mount"
+            ]
+          ]
+        }
+      ],
+      "research": {
+        "series": "KHD Series",
+        "pdfPages": [
+          8,
+          9
+        ]
+      }
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+        "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=8",
+        "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+        "page": 8,
+        "accessedAt": "2026-11-27",
+        "notes": "trang PDF 8–9"
+      }
+    ],
+    "notes": [
+      "Khối tóm tắt chép từ KLINGER Product Overview 2024; PN / Class là cấp danh nghĩa, không phải áp suất làm việc ở mọi nhiệt độ.",
+      "Bảng theo mã (cỡ, vật liệu, cấp áp, chiều dài lắp) ở trang đầu của dòng chưa chép vì trích chữ bị đảo cột; tra trang PDF."
+    ],
+    "updatedAt": "2026-11-27",
+    "images": [
+      {
+        "file": "assets/industrial-valve/klinger-khd.webp",
+        "pageUrl": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=8",
+        "title": "KHD Series — ảnh trong KLINGER Product Overview (trang PDF 8)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "klinger-khd-ms",
+    "categoryId": "industrial-valve",
+    "brandId": "klinger",
+    "name": "KLINGER KHD-MS — Van bi",
+    "model": "KHD-MS Series",
+    "description": "Metal-Seated Ball Valve",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "family",
+      "kind": "Van bi",
+      "dn": {
+        "min": 8,
+        "max": 1200,
+        "literal": "DN8~DN1200 / 1/4\" - 48\""
+      },
+      "pressure_max_bar": null,
+      "nominal_pressure": "PN10, PN16, PN25, PN40, PN63, PN100, PN160 CL150, CL300, CL600, CL900, CL1500, CL2500",
+      "pn_max": 160,
+      "temperature_c": {
+        "min": null,
+        "max": 450,
+        "literal": "HCr max to 350°C; Nickel Alloy max to 450°C; Tungsten Carbide max to 450°C",
+        "by_material": true
+      },
+      "temperature_by_material": {
+        "HCr": {
+          "min": null,
+          "max": 350,
+          "literal": "HCr max to 350°C"
+        },
+        "Nickel Alloy": {
+          "min": null,
+          "max": 450,
+          "literal": "Nickel Alloy max to 450°C"
+        },
+        "Tungsten Carbide": {
+          "min": null,
+          "max": 450,
+          "literal": "Tungsten Carbide max to 450°C"
+        }
+      },
+      "temperature_basis": "seat-or-liner",
+      "materials": {
+        "body": [],
+        "seat": [
+          "Stellite",
+          "Hard-chromed",
+          "Tungsten Carbide"
+        ]
+      },
+      "connections": [
+        "Flanged"
+      ],
+      "actuation": [],
+      "media": [],
+      "accessories": [
+        "Extension Stem"
+      ],
+      "literal_summary": {
+        "type": [
+          "Metal-Seated Ball Valve"
+        ],
+        "nominal_sizes": [
+          "DN8~DN1200",
+          "1/4\" - 48\""
+        ],
+        "pressure_range": [
+          "PN10, PN16, PN25, PN40, PN63, PN100, PN160",
+          "CL150, CL300, CL600, CL900, CL1500, CL2500"
+        ],
+        "temperature": [
+          "HCr max to 350°C",
+          "Nickel Alloy max to 450°C",
+          "Tungsten Carbide max to 450°C"
+        ],
+        "end_connections": [
+          "Flanged"
+        ],
+        "accessories": [
+          "Extension Stem"
+        ],
+        "seat_ball_surface": [
+          "Mateiral of Seat Surface / Ball Surface",
+          "Stellite / Hard-chromed, Stellite",
+          "Tungsten Carbide"
+        ]
+      },
+      "lists": [
+        {
+          "title": "Chứng nhận",
+          "items": [
+            "PED 2014/68/EU",
+            "SIL3 (Direct Mount.)"
+          ]
+        },
+        {
+          "title": "Thiết kế đặc biệt",
+          "items": [
+            "Fire safe design",
+            "Explosive prevention",
+            "Standard antistatic",
+            "ISO 15848-1(optional)"
+          ]
+        },
+        {
+          "title": "Ưu điểm",
+          "items": [
+            "API 598, ISO 5208 Rate C, EN 12266 Rate C,"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Các mã trong dòng (bảng kích thước / vật liệu / cấp áp theo mã: trang PDF 10)",
+          "page": 10,
+          "source": {
+            "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+            "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=10",
+            "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+            "page": 10,
+            "accessedAt": "2026-11-27",
+            "notes": "trang PDF 10–11"
+          },
+          "columns": [
+            "Mã",
+            "Mô tả"
+          ],
+          "rows": [
+            [
+              "KHD-MS2D",
+              "Ball Valve - 2pc Flanged (Metal Seat)"
+            ],
+            [
+              "KHD-MS35",
+              "Ball Valve - 3pc Thread/Bw/Sw (Metal Seat)"
+            ],
+            [
+              "KHD-MST2",
+              "Ball Valve - 2pc Trunnion Flanged (Metal Seat)"
+            ],
+            [
+              "KHD-MST3",
+              "Ball Valve - 3pc Trunnion Flanged (Metal Seat)"
+            ]
+          ]
+        }
+      ],
+      "research": {
+        "series": "KHD-MS Series",
+        "pdfPages": [
+          10,
+          11
+        ]
+      }
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+        "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=10",
+        "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+        "page": 10,
+        "accessedAt": "2026-11-27",
+        "notes": "trang PDF 10–11"
+      }
+    ],
+    "notes": [
+      "Khối tóm tắt chép từ KLINGER Product Overview 2024; PN / Class là cấp danh nghĩa, không phải áp suất làm việc ở mọi nhiệt độ.",
+      "Bảng theo mã (cỡ, vật liệu, cấp áp, chiều dài lắp) ở trang đầu của dòng chưa chép vì trích chữ bị đảo cột; tra trang PDF."
+    ],
+    "updatedAt": "2026-11-27",
+    "images": [
+      {
+        "file": "assets/industrial-valve/klinger-khd-ms.webp",
+        "pageUrl": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=10",
+        "title": "KHD-MS Series — ảnh trong KLINGER Product Overview (trang PDF 10)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "klinger-khd-m",
+    "categoryId": "industrial-valve",
+    "brandId": "klinger",
+    "name": "KLINGER KHD-M — Van bi",
+    "model": "KHD-M Series",
+    "description": "90°/180° T/L port 3-way Ball Valve 90°/180°/270° T/L/X port 4-way Ball Valve",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "family",
+      "kind": "Van bi",
+      "dn": {
+        "min": 15,
+        "max": 300,
+        "literal": "DN15 - DN300 / 1/2\" - 14\""
+      },
+      "pressure_max_bar": null,
+      "nominal_pressure": "800/1000PSI, PN16, PN40 CL150, CL300, JIS10K, JIS20K",
+      "pn_max": 40,
+      "temperature_c": {
+        "min": -20,
+        "max": 180,
+        "literal": "-20°C to 180°C with PTFE seats",
+        "by_material": false
+      },
+      "temperature_by_material": {
+        "PTFE": {
+          "min": -20,
+          "max": 180,
+          "literal": "-20°C to 180°C with PTFE seats"
+        }
+      },
+      "temperature_basis": "seat-or-liner",
+      "materials": {
+        "body": [
+          "Stainless Steel",
+          "Carbon Steel"
+        ]
+      },
+      "connections": [
+        "Threaded",
+        "Socket-welding",
+        "Butt-welding",
+        "Flanged"
+      ],
+      "actuation": [],
+      "media": [],
+      "accessories": [
+        "Spring-Return Handle",
+        "Extension Stem"
+      ],
+      "literal_summary": {
+        "type": [
+          "90°/180° T/L port 3-way Ball Valve",
+          "90°/180°/270° T/L/X port 4-way Ball Valve"
+        ],
+        "nominal_sizes": [
+          "DN15 - DN300",
+          "1/2\" - 14\""
+        ],
+        "pressure_range": [
+          "800/1000PSI, PN16, PN40",
+          "CL150, CL300, JIS10K, JIS20K"
+        ],
+        "temperature": [
+          "-20°C to 180°C with PTFE seats"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel"
+        ],
+        "end_connections": [
+          "Threaded, Socket-welding",
+          "Butt-welding, Flanged"
+        ],
+        "accessories": [
+          "Spring-Return Handle, Extension Stem"
+        ]
+      },
+      "lists": [
+        {
+          "title": "Chứng nhận",
+          "items": [
+            "PED 2014/68/EU",
+            "SIL3 (Direct Mount.)"
+          ]
+        },
+        {
+          "title": "Thiết kế đặc biệt",
+          "items": [
+            "Anti blow-out proof stem",
+            "Fire safe design",
+            "Explosive prevention",
+            "Standard antistatic",
+            "ISO 15848-1(optional)",
+            "Butt-welding end acc. to SCH40"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Các mã trong dòng (bảng kích thước / vật liệu / cấp áp theo mã: trang PDF 12)",
+          "page": 12,
+          "source": {
+            "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+            "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=12",
+            "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+            "page": 12,
+            "accessedAt": "2026-11-27",
+            "notes": "trang PDF 12–13"
+          },
+          "columns": [
+            "Mã",
+            "Mô tả"
+          ],
+          "rows": [
+            [
+              "KHD-M4",
+              "Ball Valve - 3-way Thread/Bw (Block Type)"
+            ],
+            [
+              "KHD-M4F",
+              "Ball Valve - 3-way Flanged (Block Type)"
+            ]
+          ]
+        }
+      ],
+      "research": {
+        "series": "KHD-M Series",
+        "pdfPages": [
+          12,
+          13
+        ]
+      }
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+        "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=12",
+        "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+        "page": 12,
+        "accessedAt": "2026-11-27",
+        "notes": "trang PDF 12–13"
+      }
+    ],
+    "notes": [
+      "Khối tóm tắt chép từ KLINGER Product Overview 2024; PN / Class là cấp danh nghĩa, không phải áp suất làm việc ở mọi nhiệt độ.",
+      "Bảng theo mã (cỡ, vật liệu, cấp áp, chiều dài lắp) ở trang đầu của dòng chưa chép vì trích chữ bị đảo cột; tra trang PDF."
+    ],
+    "updatedAt": "2026-11-27",
+    "images": [
+      {
+        "file": "assets/industrial-valve/klinger-khd-m.webp",
+        "pageUrl": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=12",
+        "title": "KHD-M Series — ảnh trong KLINGER Product Overview (trang PDF 12)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "klinger-khd-sg",
+    "categoryId": "industrial-valve",
+    "brandId": "klinger",
+    "name": "KLINGER KHD-SG — Van bi",
+    "model": "KHD-SG Series",
+    "description": "V-notch Segmented Ball Valve",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "family",
+      "kind": "Van bi",
+      "dn": {
+        "min": 25,
+        "max": 400,
+        "literal": "DN25 - DN400 / 1\" - 16\""
+      },
+      "pressure_max_bar": null,
+      "nominal_pressure": "PN16, CL150",
+      "pn_max": 16,
+      "temperature_c": {
+        "min": -20,
+        "max": 220,
+        "literal": "-20°C to 150°C with PTFE seat; -20°C to 220°C with Metal seat",
+        "by_material": true
+      },
+      "temperature_by_material": {
+        "PTFE": {
+          "min": -20,
+          "max": 150,
+          "literal": "-20°C to 150°C with PTFE seat"
+        },
+        "Metal": {
+          "min": -20,
+          "max": 220,
+          "literal": "-20°C to 220°C with Metal seat"
+        }
+      },
+      "temperature_basis": "seat-or-liner",
+      "materials": {
+        "body": [
+          "Stainless Steel",
+          "Carbon Steel"
+        ]
+      },
+      "connections": [
+        "Flanged",
+        "Wafer"
+      ],
+      "actuation": [],
+      "media": [],
+      "accessories": [
+        "Extension Bracket"
+      ],
+      "literal_summary": {
+        "type": [
+          "V-notch Segmented Ball Valve"
+        ],
+        "nominal_sizes": [
+          "DN25 - DN400",
+          "1\" - 16\""
+        ],
+        "pressure_range": [
+          "PN16, CL150"
+        ],
+        "temperature": [
+          "-20°C to 150°C with PTFE seat",
+          "-20°C to 220°C with Metal seat"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel"
+        ],
+        "end_connections": [
+          "Flanged, Wafer"
+        ],
+        "accessories": [
+          "Extension Bracket"
+        ]
+      },
+      "lists": [
+        {
+          "title": "Chứng nhận",
+          "items": [
+            "PED 2014/68/EU"
+          ]
+        },
+        {
+          "title": "Thiết kế đặc biệt",
+          "items": [
+            "Fire safe design",
+            "ISO 15848-1(optional)"
+          ]
+        },
+        {
+          "title": "Ưu điểm",
+          "items": [
+            "Uni-body prevents external leakage",
+            "Durable metal seat, or PTFE soft seat depending on application",
+            "ISO 5211 Mounting pad for easy automation",
+            "Extremely low actuator torque"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Các mã trong dòng (bảng kích thước / vật liệu / cấp áp theo mã: trang PDF 14)",
+          "page": 14,
+          "source": {
+            "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+            "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=14",
+            "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+            "page": 14,
+            "accessedAt": "2026-11-27",
+            "notes": "trang PDF 14–15"
+          },
+          "columns": [
+            "Mã",
+            "Mô tả"
+          ],
+          "rows": [
+            [
+              "KHD-SGF",
+              "Ball Valve - Segment V Flanged"
+            ],
+            [
+              "KHD-SGW",
+              "Ball Valve - Segment V Wafer"
+            ]
+          ]
+        }
+      ],
+      "research": {
+        "series": "KHD-SG Series",
+        "pdfPages": [
+          14,
+          15
+        ]
+      }
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+        "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=14",
+        "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+        "page": 14,
+        "accessedAt": "2026-11-27",
+        "notes": "trang PDF 14–15"
+      }
+    ],
+    "notes": [
+      "Khối tóm tắt chép từ KLINGER Product Overview 2024; PN / Class là cấp danh nghĩa, không phải áp suất làm việc ở mọi nhiệt độ.",
+      "Bảng theo mã (cỡ, vật liệu, cấp áp, chiều dài lắp) ở trang đầu của dòng chưa chép vì trích chữ bị đảo cột; tra trang PDF."
+    ],
+    "updatedAt": "2026-11-27",
+    "images": [
+      {
+        "file": "assets/industrial-valve/klinger-khd-sg.webp",
+        "pageUrl": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=14",
+        "title": "KHD-SG Series — ảnh trong KLINGER Product Overview (trang PDF 14)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "klinger-khd-tb",
+    "categoryId": "industrial-valve",
+    "brandId": "klinger",
+    "name": "KLINGER KHD-TB — Van bi",
+    "model": "KHD-TB Series",
+    "description": "Tank Bottom Full Port Ball Valve",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "family",
+      "kind": "Van bi",
+      "dn": {
+        "min": 25,
+        "max": 100,
+        "literal": "DN25 - DN100 / 1\"- 4\""
+      },
+      "pressure_max_bar": null,
+      "nominal_pressure": "PN16, CL150",
+      "pn_max": 16,
+      "temperature_c": {
+        "min": -20,
+        "max": 180,
+        "literal": "-20°C to 180°C with PTFE seats",
+        "by_material": false
+      },
+      "temperature_by_material": {
+        "PTFE": {
+          "min": -20,
+          "max": 180,
+          "literal": "-20°C to 180°C with PTFE seats"
+        }
+      },
+      "temperature_basis": "seat-or-liner",
+      "materials": {
+        "body": [
+          "Stainless Steel",
+          "Carbon Steel"
+        ]
+      },
+      "connections": [
+        "Flanged"
+      ],
+      "actuation": [],
+      "media": [],
+      "accessories": [],
+      "literal_summary": {
+        "type": [
+          "Tank Bottom Full Port Ball Valve"
+        ],
+        "nominal_sizes": [
+          "DN25 - DN100",
+          "1\"- 4\""
+        ],
+        "pressure_range": [
+          "PN16, CL150"
+        ],
+        "temperature": [
+          "-20°C to 180°C with PTFE seats"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel"
+        ],
+        "end_connections": [
+          "Flanged"
+        ]
+      },
+      "lists": [
+        {
+          "title": "Chứng nhận",
+          "items": [
+            "PED 2014/68/EU"
+          ]
+        },
+        {
+          "title": "Tiêu chuẩn",
+          "items": [
+            "Basic design according to ANSI B16.34"
+          ]
+        },
+        {
+          "title": "Thiết kế đặc biệt",
+          "items": [
+            "Anti blow-out proof stem"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Các mã trong dòng (bảng kích thước / vật liệu / cấp áp theo mã: trang PDF 16)",
+          "page": 16,
+          "source": {
+            "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+            "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=16",
+            "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+            "page": 16,
+            "accessedAt": "2026-11-27",
+            "notes": "trang PDF 16–17"
+          },
+          "columns": [
+            "Mã",
+            "Mô tả"
+          ],
+          "rows": [
+            [
+              "KHD-TB",
+              "Ball Valve - Tank Bottom Flanged (Soft Seat)"
+            ]
+          ]
+        }
+      ],
+      "research": {
+        "series": "KHD-TB Series",
+        "pdfPages": [
+          16,
+          17
+        ]
+      }
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+        "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=16",
+        "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+        "page": 16,
+        "accessedAt": "2026-11-27",
+        "notes": "trang PDF 16–17"
+      }
+    ],
+    "notes": [
+      "Khối tóm tắt chép từ KLINGER Product Overview 2024; PN / Class là cấp danh nghĩa, không phải áp suất làm việc ở mọi nhiệt độ.",
+      "Bảng theo mã (cỡ, vật liệu, cấp áp, chiều dài lắp) ở trang đầu của dòng chưa chép vì trích chữ bị đảo cột; tra trang PDF."
+    ],
+    "updatedAt": "2026-11-27",
+    "images": [
+      {
+        "file": "assets/industrial-valve/klinger-khd-tb.webp",
+        "pageUrl": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=16",
+        "title": "KHD-TB Series — ảnh trong KLINGER Product Overview (trang PDF 16)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "klinger-lined-valve",
+    "categoryId": "industrial-valve",
+    "brandId": "klinger",
+    "name": "KLINGER Lined Valve — Van lót (bi, bướm, cổng, cầu, một chiều, nút, màng)",
+    "model": "Lined Valve Series",
+    "description": "Lined Ball Valve, Lined Butterﬂy Valve Lined Gate Valve, Lined Globe Valve LIned Check Valve, Lined Plug Valve Lined Diaphragm Valve",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "family",
+      "kind": "Van lót (bi, bướm, cổng, cầu, một chiều, nút, màng)",
+      "dn": {
+        "min": 15,
+        "max": 500,
+        "literal": "DN15 - DN500 / 1/2\" - 20\""
+      },
+      "pressure_max_bar": null,
+      "nominal_pressure": "PN6, PN10, PN16, PN25, CL150, CL300, JIS10K",
+      "pn_max": 25,
+      "temperature_c": {
+        "min": -29,
+        "max": 180,
+        "literal": "PTFE-lined: -29 °C to +180 °C; PFA-lined: -29 °C to +180 °C; FEP-lined: -29 °C to +150 °C; PO-lined: -10 °C to +80 °C",
+        "by_material": true
+      },
+      "temperature_by_material": {
+        "PTFE": {
+          "min": -29,
+          "max": 180,
+          "literal": "PTFE-lined: -29 °C to +180 °C"
+        },
+        "PFA": {
+          "min": -29,
+          "max": 180,
+          "literal": "PFA-lined: -29 °C to +180 °C"
+        },
+        "FEP": {
+          "min": -29,
+          "max": 150,
+          "literal": "FEP-lined: -29 °C to +150 °C"
+        },
+        "PO": {
+          "min": -10,
+          "max": 80,
+          "literal": "PO-lined: -10 °C to +80 °C"
+        }
+      },
+      "temperature_basis": "seat-or-liner",
+      "materials": {
+        "body": [
+          "Stainless Steel",
+          "Carbon Steel"
+        ]
+      },
+      "connections": [
+        "Flanged",
+        "Wafer",
+        "Lug",
+        "Double-flanged"
+      ],
+      "actuation": [],
+      "media": [],
+      "accessories": [],
+      "literal_summary": {
+        "type": [
+          "Lined Ball Valve, Lined Butterﬂy Valve",
+          "Lined Gate Valve, Lined Globe Valve",
+          "LIned Check Valve, Lined Plug Valve",
+          "Lined Diaphragm Valve"
+        ],
+        "nominal_sizes": [
+          "DN15 - DN500",
+          "1/2\" - 20\""
+        ],
+        "pressure_range": [
+          "PN6, PN10, PN16, PN25, CL150, CL300, JIS10K"
+        ],
+        "temperature": [
+          "PTFE-lined: -29 °C to +180 °C",
+          "PFA-lined: -29 °C to +180 °C",
+          "FEP-lined: -29 °C to +150 °C",
+          "PO-lined: -10 °C to +80 °C"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel"
+        ],
+        "end_connections": [
+          "Flanged, Wafer, Lug, Double-ﬂanged"
+        ]
+      },
+      "lists": [
+        {
+          "title": "Chứng nhận",
+          "items": [
+            "PED 2014/68/EU"
+          ]
+        },
+        {
+          "title": "Ưu điểm",
+          "items": [
+            "PFA lining provides top corrosion resistance.",
+            "Full bore ensures high ﬂow capacity matching the pipeline.",
+            "One-piece ball-stem design prevents damage to PFA lining.",
+            "All lining parts undergo a 15KV spark test to ensure integrity.",
+            "Integral mounting pad design prevents torque inconsistencies."
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Các mã trong dòng (bảng kích thước / vật liệu / cấp áp theo mã: trang PDF 18)",
+          "page": 18,
+          "source": {
+            "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+            "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=18",
+            "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+            "page": 18,
+            "accessedAt": "2026-11-27",
+            "notes": "trang PDF 18–19"
+          },
+          "columns": [
+            "Mã",
+            "Mô tả"
+          ],
+          "rows": [
+            [
+              "KHD-LB",
+              "Ball Valve - Lined"
+            ],
+            [
+              "KHY-LB",
+              "Ball Valve - Lined"
+            ],
+            [
+              "KSY-LGT",
+              "Gate Valve - Lined"
+            ],
+            [
+              "KAY-LGB",
+              "Globe Valve - Lined"
+            ]
+          ]
+        }
+      ],
+      "research": {
+        "series": "Lined Valve Series",
+        "pdfPages": [
+          18,
+          19
+        ]
+      }
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+        "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=18",
+        "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+        "page": 18,
+        "accessedAt": "2026-11-27",
+        "notes": "trang PDF 18–19"
+      }
+    ],
+    "notes": [
+      "Khối tóm tắt chép từ KLINGER Product Overview 2024; PN / Class là cấp danh nghĩa, không phải áp suất làm việc ở mọi nhiệt độ.",
+      "Bảng theo mã (cỡ, vật liệu, cấp áp, chiều dài lắp) ở trang đầu của dòng chưa chép vì trích chữ bị đảo cột; tra trang PDF."
+    ],
+    "updatedAt": "2026-11-27",
+    "images": [
+      {
+        "file": "assets/industrial-valve/klinger-lined-valve.webp",
+        "pageUrl": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=18",
+        "title": "Lined Valve Series — ảnh trong KLINGER Product Overview (trang PDF 18)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "klinger-kkd-82",
+    "categoryId": "industrial-valve",
+    "brandId": "klinger",
+    "name": "KLINGER KKD-82 — Van bướm",
+    "model": "KKD-82 Series",
+    "description": "Double Offset Butterﬂy Valve, Soft-seated Metal-seated and Firesafe-seated",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "family",
+      "kind": "Van bướm",
+      "dn": {
+        "min": 50,
+        "max": 1200,
+        "literal": "DN50 - DN1200 / 2\" - 48\""
+      },
+      "pressure_max_bar": null,
+      "nominal_pressure": "PN16, PN25, PN40, CL150, CL300",
+      "pn_max": 40,
+      "temperature_c": {
+        "min": -20,
+        "max": 425,
+        "literal": "-20°C to 240°C with Soft seat; -20°C to 425°C with Metal seat",
+        "by_material": true
+      },
+      "temperature_by_material": {
+        "Soft": {
+          "min": -20,
+          "max": 240,
+          "literal": "-20°C to 240°C with Soft seat"
+        },
+        "Metal": {
+          "min": -20,
+          "max": 425,
+          "literal": "-20°C to 425°C with Metal seat"
+        }
+      },
+      "temperature_basis": "seat-or-liner",
+      "materials": {
+        "body": [
+          "Stainless Steel",
+          "Carbon Steel"
+        ]
+      },
+      "connections": [
+        "Wafer",
+        "Lug",
+        "Double-flanged"
+      ],
+      "actuation": [],
+      "media": [],
+      "accessories": [],
+      "literal_summary": {
+        "type": [
+          "Double Offset Butterﬂy Valve, Soft-seated",
+          "Metal-seated and Firesafe-seated"
+        ],
+        "nominal_sizes": [
+          "DN50 - DN1200",
+          "2\" - 48\""
+        ],
+        "pressure_range": [
+          "PN16, PN25, PN40, CL150, CL300"
+        ],
+        "temperature": [
+          "-20°C to 240°C with Soft seat",
+          "-20°C to 425°C with Metal seat"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel"
+        ],
+        "end_connections": [
+          "Wafer, Lug, Double-ﬂanged",
+          "Wafer, Lug, Double-ﬂanged"
+        ]
+      },
+      "lists": [
+        {
+          "title": "Chứng nhận",
+          "items": [
+            "ISO 10497",
+            "API 607",
+            "ISO 15848-1",
+            "PED 2014/68/EU"
+          ]
+        },
+        {
+          "title": "Thiết kế đặc biệt",
+          "items": [
+            "Fire safe version",
+            "VOC (Low fugitive emission) version",
+            "Oil, grease and silicone-free",
+            "Oxygen version",
+            "Vacuum version"
+          ]
+        },
+        {
+          "title": "Ưu điểm",
+          "items": [
+            "Double eccentric structure reduces torque"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Các mã trong dòng (bảng kích thước / vật liệu / cấp áp theo mã: trang PDF 20)",
+          "page": 20,
+          "source": {
+            "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+            "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=20",
+            "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+            "page": 20,
+            "accessedAt": "2026-11-27",
+            "notes": "trang PDF 20–21"
+          },
+          "columns": [
+            "Mã",
+            "Mô tả"
+          ],
+          "rows": [
+            [
+              "KKD-82",
+              "Butterﬂy Valve - Double Offset (Soft Seat)"
+            ],
+            [
+              "KKD-82MS",
+              "Butterﬂy Valve - Double Offset (Metal Seat)"
+            ],
+            [
+              "KKD-82FS",
+              "Butterﬂy Valve - Double Offset (Fire Safe Seat)"
+            ]
+          ]
+        }
+      ],
+      "research": {
+        "series": "KKD-82 Series",
+        "pdfPages": [
+          20,
+          21
+        ]
+      }
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+        "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=20",
+        "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+        "page": 20,
+        "accessedAt": "2026-11-27",
+        "notes": "trang PDF 20–21"
+      }
+    ],
+    "notes": [
+      "Khối tóm tắt chép từ KLINGER Product Overview 2024; PN / Class là cấp danh nghĩa, không phải áp suất làm việc ở mọi nhiệt độ.",
+      "Bảng theo mã (cỡ, vật liệu, cấp áp, chiều dài lắp) ở trang đầu của dòng chưa chép vì trích chữ bị đảo cột; tra trang PDF."
+    ],
+    "updatedAt": "2026-11-27",
+    "images": [
+      {
+        "file": "assets/industrial-valve/klinger-kkd-82.webp",
+        "pageUrl": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=20",
+        "title": "KKD-82 Series — ảnh trong KLINGER Product Overview (trang PDF 20)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "klinger-kkd-83",
+    "categoryId": "industrial-valve",
+    "brandId": "klinger",
+    "name": "KLINGER KKD-83 — Van bướm",
+    "model": "KKD-83 Series",
+    "description": "Triple Ofﬁce Butterﬂy Valve with Laminated Seat or Metal Seat Design",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "family",
+      "kind": "Van bướm",
+      "dn": {
+        "min": 50,
+        "max": 2000,
+        "literal": "DN50 - DN2000 / 2\" - 80\""
+      },
+      "pressure_max_bar": null,
+      "nominal_pressure": "PN2.5, PN6, PN10, PN16, PN25, PN40, PN63, PN100 PN160, PN250, CL150, CL300, CL600, CL900, CL1500",
+      "pn_max": 250,
+      "temperature_c": {
+        "min": -196,
+        "max": 600,
+        "literal": "-29°C to 200°C with metal seat; -196°C to 600°C with special design seat",
+        "by_material": true
+      },
+      "temperature_by_material": {
+        "metal": {
+          "min": -29,
+          "max": 200,
+          "literal": "-29°C to 200°C with metal seat"
+        },
+        "special design": {
+          "min": -196,
+          "max": 600,
+          "literal": "-196°C to 600°C with special design seat"
+        }
+      },
+      "temperature_basis": "seat-or-liner",
+      "materials": {
+        "body": [
+          "Stainless Steel",
+          "Carbon Steel",
+          "Duplex Alloy"
+        ]
+      },
+      "connections": [
+        "Wafer",
+        "Lug",
+        "Double-flanged",
+        "Butt-welding",
+        "Coupling",
+        "Flanged"
+      ],
+      "actuation": [],
+      "media": [],
+      "accessories": [],
+      "literal_summary": {
+        "type": [
+          "Triple Ofﬁce Butterﬂy Valve with",
+          "Laminated Seat or Metal Seat Design"
+        ],
+        "nominal_sizes": [
+          "DN50 - DN2000",
+          "2\" - 80\""
+        ],
+        "pressure_range": [
+          "PN2.5, PN6, PN10, PN16, PN25, PN40, PN63, PN100",
+          "PN160, PN250, CL150, CL300, CL600, CL900, CL1500"
+        ],
+        "temperature": [
+          "-29°C to 200°C with metal seat",
+          "-196°C to 600°C with special design seat"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel, Duplex Alloy"
+        ],
+        "end_connections": [
+          "Wafer, Lug, Double-ﬂanged, Butt-welding, Coupling, Flanged"
+        ]
+      },
+      "lists": [
+        {
+          "title": "Chứng nhận",
+          "items": [
+            "ISO 15848-1",
+            "PED 2014/68/EU"
+          ]
+        },
+        {
+          "title": "Thiết kế đặc biệt",
+          "items": [
+            "Fire safe version",
+            "VOC (Low fugitive emission) version",
+            "Oil, grease and silicone-free",
+            "Oxygen version",
+            "Vacuum version",
+            "Cryogenic design",
+            "High temperature design"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Các mã trong dòng (bảng kích thước / vật liệu / cấp áp theo mã: trang PDF 22)",
+          "page": 22,
+          "source": {
+            "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+            "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=22",
+            "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+            "page": 22,
+            "accessedAt": "2026-11-27",
+            "notes": "trang PDF 22–23"
+          },
+          "columns": [
+            "Mã",
+            "Mô tả"
+          ],
+          "rows": [
+            [
+              "KKD-83LA",
+              "Butterﬂy Valve - Triple Offset Laminated Seat"
+            ],
+            [
+              "KKD-83MS",
+              "Butterﬂy Valve - Triple Offset Solid Metal Seat"
+            ],
+            [
+              "KKD-83CLT",
+              "Butterﬂy Valve - Triple Offset for Cryogenic Use"
+            ],
+            [
+              "KKD-83ES",
+              "Butterﬂy Valve - Triple Offset for Fuel Exhaust"
+            ]
+          ]
+        }
+      ],
+      "research": {
+        "series": "KKD-83 Series",
+        "pdfPages": [
+          22,
+          23
+        ]
+      }
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+        "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=22",
+        "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+        "page": 22,
+        "accessedAt": "2026-11-27",
+        "notes": "trang PDF 22–23"
+      }
+    ],
+    "notes": [
+      "Khối tóm tắt chép từ KLINGER Product Overview 2024; PN / Class là cấp danh nghĩa, không phải áp suất làm việc ở mọi nhiệt độ.",
+      "Bảng theo mã (cỡ, vật liệu, cấp áp, chiều dài lắp) ở trang đầu của dòng chưa chép vì trích chữ bị đảo cột; tra trang PDF."
+    ],
+    "updatedAt": "2026-11-27",
+    "images": [
+      {
+        "file": "assets/industrial-valve/klinger-kkd-83.webp",
+        "pageUrl": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=22",
+        "title": "KKD-83 Series — ảnh trong KLINGER Product Overview (trang PDF 22)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "klinger-kkd-81",
+    "categoryId": "industrial-valve",
+    "brandId": "klinger",
+    "name": "KLINGER KKD-81 — Van bướm",
+    "model": "KKD-81 Series",
+    "description": "Concentric Butterﬂy Valve, for manul or automation-use",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "family",
+      "kind": "Van bướm",
+      "dn": {
+        "min": 40,
+        "max": 1200,
+        "literal": "DN40 - DN1200 / 1½\" - 48\""
+      },
+      "pressure_max_bar": null,
+      "nominal_pressure": "PN10, PN16, CL125, CL150",
+      "pn_max": 16,
+      "temperature_c": {
+        "min": -20,
+        "max": 200,
+        "literal": "-20°C to +80°C with NBR seat; -20°C to +120°C with EPDM seat; -10°C to +200°C with VITON seat; -20°C to +150°C with PTFE seat",
+        "by_material": true
+      },
+      "temperature_by_material": {
+        "NBR": {
+          "min": -20,
+          "max": 80,
+          "literal": "-20°C to +80°C with NBR seat"
+        },
+        "EPDM": {
+          "min": -20,
+          "max": 120,
+          "literal": "-20°C to +120°C with EPDM seat"
+        },
+        "VITON": {
+          "min": -10,
+          "max": 200,
+          "literal": "-10°C to +200°C with VITON seat"
+        },
+        "PTFE": {
+          "min": -20,
+          "max": 150,
+          "literal": "-20°C to +150°C with PTFE seat"
+        }
+      },
+      "temperature_basis": "seat-or-liner",
+      "materials": {
+        "body": [
+          "Stainless Steel",
+          "Carbon Steel",
+          "Ductile Iron",
+          "Gray Iron"
+        ]
+      },
+      "connections": [
+        "Wafer",
+        "Lug",
+        "Double-flanged"
+      ],
+      "actuation": [],
+      "media": [],
+      "accessories": [],
+      "literal_summary": {
+        "type": [
+          "Concentric Butterﬂy Valve, for manul or automation-use"
+        ],
+        "nominal_sizes": [
+          "DN40 - DN1200",
+          "1½\" - 48\""
+        ],
+        "pressure_range": [
+          "PN10, PN16, CL125, CL150"
+        ],
+        "temperature": [
+          "-20°C to +80°C with NBR seat",
+          "-20°C to +120°C with EPDM seat",
+          "-10°C to +200°C with VITON seat",
+          "-20°C to +150°C with PTFE seat"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel",
+          "Ductile Iron, Gray Iron"
+        ],
+        "end_connections": [
+          "Wafer, Lug, Double-ﬂanged"
+        ]
+      },
+      "lists": [
+        {
+          "title": "Chứng nhận",
+          "items": [
+            "PED 2014/68/EU"
+          ]
+        },
+        {
+          "title": "Ưu điểm",
+          "items": [
+            "Suitable for use in HVAC, irrigation, industrial"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Các mã trong dòng (bảng kích thước / vật liệu / cấp áp theo mã: trang PDF 24)",
+          "page": 24,
+          "source": {
+            "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+            "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=24",
+            "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+            "page": 24,
+            "accessedAt": "2026-11-27",
+            "notes": "trang PDF 24–25"
+          },
+          "columns": [
+            "Mã",
+            "Mô tả"
+          ],
+          "rows": [
+            [
+              "KKD-81E",
+              "Butterﬂy Valve - Centric Line (Manual)"
+            ],
+            [
+              "KKD-81",
+              "Butterﬂy Valve - Centric Line (Bare Shaft for Automation)"
+            ]
+          ]
+        }
+      ],
+      "research": {
+        "series": "KKD-81 Series",
+        "pdfPages": [
+          24,
+          25
+        ]
+      }
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+        "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=24",
+        "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+        "page": 24,
+        "accessedAt": "2026-11-27",
+        "notes": "trang PDF 24–25"
+      }
+    ],
+    "notes": [
+      "Khối tóm tắt chép từ KLINGER Product Overview 2024; PN / Class là cấp danh nghĩa, không phải áp suất làm việc ở mọi nhiệt độ.",
+      "Bảng theo mã (cỡ, vật liệu, cấp áp, chiều dài lắp) ở trang đầu của dòng chưa chép vì trích chữ bị đảo cột; tra trang PDF."
+    ],
+    "updatedAt": "2026-11-27",
+    "images": [
+      {
+        "file": "assets/industrial-valve/klinger-kkd-81.webp",
+        "pageUrl": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=24",
+        "title": "KKD-81 Series — ảnh trong KLINGER Product Overview (trang PDF 24)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "klinger-district-heating-cooling-valves",
+    "categoryId": "industrial-valve",
+    "brandId": "klinger",
+    "name": "KLINGER District Heating / Cooling Valves — Van cho mạng cấp nhiệt / làm lạnh",
+    "model": "District Heating / Cooling Valves",
+    "description": "Fully Welded Ball Valve, Triple Offset U-Type Flexible Metal Seal Butterﬂy Valve, Triple Offset Solid Metal Seated Butterﬂy Valve",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "family",
+      "kind": "Van cho mạng cấp nhiệt / làm lạnh",
+      "dn": {
+        "min": 15,
+        "max": 2000,
+        "literal": "DN15 - DN2000 / 1/2\" - 80\""
+      },
+      "pressure_max_bar": null,
+      "nominal_pressure": "PN16, PN25, PN40, CL150, CL300",
+      "pn_max": 40,
+      "temperature_c": {
+        "min": -20,
+        "max": 200,
+        "literal": "-20°C to 200°C",
+        "by_material": false
+      },
+      "temperature_by_material": {},
+      "temperature_basis": "seat-or-liner",
+      "materials": {
+        "body": [
+          "Carbon Steel"
+        ]
+      },
+      "connections": [
+        "Threaded",
+        "Double-flanged",
+        "Butt-welding",
+        "Flanged",
+        "Threaded End",
+        "Welding End",
+        "Buttwelding",
+        "Flange"
+      ],
+      "actuation": [],
+      "media": [],
+      "accessories": [],
+      "literal_summary": {
+        "type": [
+          "Fully Welded Ball Valve,",
+          "Triple Offset U-Type Flexible Metal",
+          "Seal Butterﬂy Valve, Triple Offset",
+          "Solid Metal Seated Butterﬂy Valve"
+        ],
+        "nominal_sizes": [
+          "DN15 - DN2000",
+          "1/2\" - 80\""
+        ],
+        "pressure_range": [
+          "PN16, PN25, PN40, CL150, CL300"
+        ],
+        "temperature": [
+          "-20°C to 200°C"
+        ],
+        "body_material": [
+          "Carbon Steel"
+        ],
+        "end_connections": [
+          "Threaded, Double-ﬂanged, Butt-welding, Flanged",
+          "Threaded End, Welding End",
+          "Welding End, Double-ﬂanged",
+          "Buttwelding, Flange"
+        ]
+      },
+      "lists": [
+        {
+          "title": "Chứng nhận",
+          "items": [
+            "PED 2014/68/EU"
+          ]
+        },
+        {
+          "title": "Ưu điểm",
+          "items": [
+            "Fully welded construction avoids leakage",
+            "Lightweight and compact",
+            "Easy to install and insulate",
+            "Long service life, maintenance free",
+            "Anti-blowout stem for safety",
+            "Trunnion-mounted on larger sizes",
+            "Multiple-seal design ensures tightness",
+            "Bi-directorial tight to EN12266-1: Rate A",
+            "Designed to EN 488"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Các mã trong dòng (bảng kích thước / vật liệu / cấp áp theo mã: trang PDF 26)",
+          "page": 26,
+          "source": {
+            "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+            "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=26",
+            "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+            "page": 26,
+            "accessedAt": "2026-11-27",
+            "notes": "trang PDF 26–27"
+          },
+          "columns": [
+            "Mã",
+            "Mô tả"
+          ],
+          "rows": [
+            [
+              "KHD-FW",
+              "Ball Valve - Fully Welded for District Heating"
+            ],
+            [
+              "KKD-FW",
+              "Butterﬂy Valve - Triple Offset U-type Flexible Metal Seal"
+            ],
+            [
+              "KKD-83DH",
+              "Butterﬂy Valve - Triple Offset Solid Metal Seated"
+            ]
+          ]
+        }
+      ],
+      "research": {
+        "series": "District Heating / Cooling Valves",
+        "pdfPages": [
+          26,
+          27
+        ]
+      }
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+        "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=26",
+        "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+        "page": 26,
+        "accessedAt": "2026-11-27",
+        "notes": "trang PDF 26–27"
+      }
+    ],
+    "notes": [
+      "Khối tóm tắt chép từ KLINGER Product Overview 2024; PN / Class là cấp danh nghĩa, không phải áp suất làm việc ở mọi nhiệt độ.",
+      "Bảng theo mã (cỡ, vật liệu, cấp áp, chiều dài lắp) ở trang đầu của dòng chưa chép vì trích chữ bị đảo cột; tra trang PDF."
+    ],
+    "updatedAt": "2026-11-27",
+    "images": [
+      {
+        "file": "assets/industrial-valve/klinger-district-heating-cooling-valves.webp",
+        "pageUrl": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=26",
+        "title": "District Heating / Cooling Valves — ảnh trong KLINGER Product Overview (trang PDF 26)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "klinger-ksd",
+    "categoryId": "industrial-valve",
+    "brandId": "klinger",
+    "name": "KLINGER KSD — Van cổng",
+    "model": "KSD Series",
+    "description": "Gate Valve",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "family",
+      "kind": "Van cổng",
+      "dn": {
+        "min": 15,
+        "max": 1500,
+        "literal": "DN15 - DN1500 / 1/2\" - 48\""
+      },
+      "pressure_max_bar": null,
+      "nominal_pressure": "PN10, PN16, PN25, PN40, PN63, PN100, PN160 CL150, CL300, CL600, CL800, CL900, CL1500, CL2500",
+      "pn_max": 160,
+      "temperature_c": {
+        "min": -29,
+        "max": 425,
+        "literal": "-29°C to 425°C*",
+        "by_material": false
+      },
+      "temperature_by_material": {},
+      "temperature_basis": "seat-or-liner",
+      "materials": {
+        "body": [
+          "Stainless Steel",
+          "Carbon Steel",
+          "Ductile Iron"
+        ]
+      },
+      "connections": [
+        "Threaded",
+        "Socket-welding",
+        "Butt-welding",
+        "RTJ",
+        "Flanged"
+      ],
+      "actuation": [],
+      "media": [],
+      "accessories": [],
+      "literal_summary": {
+        "type": [
+          "Gate Valve"
+        ],
+        "nominal_sizes": [
+          "DN15 - DN1500",
+          "1/2\" - 48\""
+        ],
+        "pressure_range": [
+          "PN10, PN16, PN25, PN40, PN63, PN100, PN160",
+          "CL150, CL300, CL600, CL800, CL900, CL1500, CL2500"
+        ],
+        "temperature": [
+          "-29°C to 425°C*"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel, Ductile Iron"
+        ],
+        "end_connections": [
+          "Threaded, Socket-welding, Butt-welding, RTJ Flanged"
+        ]
+      },
+      "lists": [
+        {
+          "title": "Chứng nhận",
+          "items": [
+            "ISO 15848-1",
+            "PED 2014/68/EU"
+          ]
+        },
+        {
+          "title": "Ưu điểm",
+          "items": [
+            "Cast steel body construction providing liberal strength"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Các mã trong dòng (bảng kích thước / vật liệu / cấp áp theo mã: trang PDF 28)",
+          "page": 28,
+          "source": {
+            "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+            "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=28",
+            "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+            "page": 28,
+            "accessedAt": "2026-11-27",
+            "notes": "trang PDF 28–29"
+          },
+          "columns": [
+            "Mã",
+            "Mô tả"
+          ],
+          "rows": [
+            [
+              "KSD-GTF",
+              "Gate Valve - OS&Y Cast Steel"
+            ],
+            [
+              "KSD-NGTF",
+              "Gate Valve - Non-rising Stem Cast Steel"
+            ],
+            [
+              "KSD-PGT",
+              "Gate Valve - Pressure Sealed Cast Steel"
+            ],
+            [
+              "KSD-TCGT",
+              "Gate Valve - Through Conduit Cast Steel"
+            ],
+            [
+              "KSD-FGT",
+              "Gate Valve - OS&Y Forged Steel"
+            ],
+            [
+              "KSD-IGT",
+              "Gate Valve - NRS Resilient Wedge Ductile Iron"
+            ],
+            [
+              "KSD-RIGT",
+              "Gate Valve - Rising Stem Resilient Wedge Ductile Iron"
+            ]
+          ]
+        }
+      ],
+      "research": {
+        "series": "KSD Series",
+        "pdfPages": [
+          28,
+          29
+        ]
+      }
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+        "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=28",
+        "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+        "page": 28,
+        "accessedAt": "2026-11-27",
+        "notes": "trang PDF 28–29"
+      }
+    ],
+    "notes": [
+      "Khối tóm tắt chép từ KLINGER Product Overview 2024; PN / Class là cấp danh nghĩa, không phải áp suất làm việc ở mọi nhiệt độ.",
+      "Nhiệt độ có dấu * : tài liệu ghi cần nêu nhiệt độ khi hỏi hàng để chọn vật liệu phù hợp.",
+      "Bảng theo mã (cỡ, vật liệu, cấp áp, chiều dài lắp) ở trang đầu của dòng chưa chép vì trích chữ bị đảo cột; tra trang PDF."
+    ],
+    "updatedAt": "2026-11-27",
+    "images": [
+      {
+        "file": "assets/industrial-valve/klinger-ksd.webp",
+        "pageUrl": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=28",
+        "title": "KSD Series — ảnh trong KLINGER Product Overview (trang PDF 28)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "klinger-ksd-kg",
+    "categoryId": "industrial-valve",
+    "brandId": "klinger",
+    "name": "KLINGER KSD-KG — Van dao",
+    "model": "KSD-KG Series",
+    "description": "Knife Gate Valve",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "family",
+      "kind": "Van dao",
+      "dn": {
+        "min": 50,
+        "max": 900,
+        "literal": "DN50 - DN900 / 2\" - 36\""
+      },
+      "pressure_max_bar": null,
+      "nominal_pressure": "PN10, CL150",
+      "pn_max": 10,
+      "temperature_c": {
+        "min": -20,
+        "max": 150,
+        "literal": "-20°C to 150°C",
+        "by_material": false
+      },
+      "temperature_by_material": {},
+      "temperature_basis": "seat-or-liner",
+      "materials": {
+        "body": [
+          "Stainless Steel",
+          "Carbon Steel",
+          "Cast Iron"
+        ]
+      },
+      "connections": [
+        "Wafer",
+        "Lug",
+        "Double-flanged"
+      ],
+      "actuation": [],
+      "media": [],
+      "accessories": [],
+      "literal_summary": {
+        "type": [
+          "Knife Gate Valve"
+        ],
+        "nominal_sizes": [
+          "DN50 - DN900",
+          "2\" - 36\""
+        ],
+        "pressure_range": [
+          "PN10, CL150"
+        ],
+        "temperature": [
+          "-20°C to 150°C"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel, Cast Iron"
+        ],
+        "end_connections": [
+          "Wafer, Lug, Double-ﬂanged"
+        ]
+      },
+      "lists": [
+        {
+          "title": "Chứng nhận",
+          "items": [
+            "PED 2014/68/EU"
+          ]
+        },
+        {
+          "title": "Tiêu chuẩn",
+          "items": [
+            "Design and test standard according to MSS-SP81",
+            "DIN EN 10204 3.1 Certiﬁcate",
+            "PED 97/23/EC; ISO 9001"
+          ]
+        },
+        {
+          "title": "Ưu điểm",
+          "items": [
+            "The slurry knife gate valve is designed for heavy duty to"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Các mã trong dòng (bảng kích thước / vật liệu / cấp áp theo mã: trang PDF 30)",
+          "page": 30,
+          "source": {
+            "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+            "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=30",
+            "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+            "page": 30,
+            "accessedAt": "2026-11-27",
+            "notes": "trang PDF 30–31"
+          },
+          "columns": [
+            "Mã",
+            "Mô tả"
+          ],
+          "rows": [
+            [
+              "KSD-UKG",
+              "Knife Gate Valve - Uni-directional"
+            ],
+            [
+              "KSD-OKG",
+              "Knife Gate Valve - Uni-directional (Advanced)"
+            ],
+            [
+              "KSD-SKG",
+              "Knife Gate Valve - Slurry"
+            ],
+            [
+              "KSD-TKG",
+              "Knife Gate Valve - Through Conduit"
+            ],
+            [
+              "KSD-BKG",
+              "Knife Gate Valve - Bi-directional"
+            ]
+          ]
+        }
+      ],
+      "research": {
+        "series": "KSD-KG Series",
+        "pdfPages": [
+          30,
+          31
+        ]
+      }
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+        "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=30",
+        "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+        "page": 30,
+        "accessedAt": "2026-11-27",
+        "notes": "trang PDF 30–31"
+      }
+    ],
+    "notes": [
+      "Khối tóm tắt chép từ KLINGER Product Overview 2024; PN / Class là cấp danh nghĩa, không phải áp suất làm việc ở mọi nhiệt độ.",
+      "Bảng theo mã (cỡ, vật liệu, cấp áp, chiều dài lắp) ở trang đầu của dòng chưa chép vì trích chữ bị đảo cột; tra trang PDF."
+    ],
+    "updatedAt": "2026-11-27",
+    "images": [
+      {
+        "file": "assets/industrial-valve/klinger-ksd-kg.webp",
+        "pageUrl": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=30",
+        "title": "KSD-KG Series — ảnh trong KLINGER Product Overview (trang PDF 30)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "klinger-kad",
+    "categoryId": "industrial-valve",
+    "brandId": "klinger",
+    "name": "KLINGER KAD — Van cầu",
+    "model": "KAD Series",
+    "description": "Globe Valve",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "family",
+      "kind": "Van cầu",
+      "dn": {
+        "min": 15,
+        "max": 300,
+        "literal": "DN15 - DN300 / 1/2\" - 16\""
+      },
+      "pressure_max_bar": null,
+      "nominal_pressure": "PN10, PN16, PN25, PN40, PN63, PN100, PN160 CL150, CL300, CL600, CL800, CL900, CL1500, CL2500",
+      "pn_max": 160,
+      "temperature_c": {
+        "min": -29,
+        "max": 425,
+        "literal": "-29°C to 425°C*",
+        "by_material": false
+      },
+      "temperature_by_material": {},
+      "temperature_basis": "seat-or-liner",
+      "materials": {
+        "body": [
+          "Stainless Steel",
+          "Carbon Steel",
+          "Ductile Iron"
+        ]
+      },
+      "connections": [
+        "Threaded",
+        "Socket-welding",
+        "Butt-welding",
+        "RTJ",
+        "Flanged"
+      ],
+      "actuation": [],
+      "media": [],
+      "accessories": [],
+      "literal_summary": {
+        "type": [
+          "Globe Valve"
+        ],
+        "nominal_sizes": [
+          "DN15 - DN300",
+          "1/2\" - 16\""
+        ],
+        "pressure_range": [
+          "PN10, PN16, PN25, PN40,",
+          "PN63, PN100, PN160",
+          "CL150, CL300, CL600, CL800,",
+          "CL900, CL1500, CL2500"
+        ],
+        "temperature": [
+          "-29°C to 425°C*"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel,",
+          "Ductile Iron"
+        ],
+        "end_connections": [
+          "Threaded, Socket-welding,",
+          "Butt-welding, RTJ, Flanged"
+        ]
+      },
+      "lists": [
+        {
+          "title": "Chứng nhận",
+          "items": [
+            "PED 2014/68/EU"
+          ]
+        },
+        {
+          "title": "Thiết kế đặc biệt",
+          "items": [
+            "ISO 15848-1(Optional)"
+          ]
+        },
+        {
+          "title": "Ưu điểm",
+          "items": [
+            "Globe valves allow precise control of ﬂuid ﬂow.",
+            "Providing strong sealing, reducing leakage risks.",
+            "Suitable for high-pressure applications,"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Các mã trong dòng (bảng kích thước / vật liệu / cấp áp theo mã: trang PDF 32)",
+          "page": 32,
+          "source": {
+            "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+            "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=32",
+            "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+            "page": 32,
+            "accessedAt": "2026-11-27",
+            "notes": "trang PDF 32–33"
+          },
+          "columns": [
+            "Mã",
+            "Mô tả"
+          ],
+          "rows": [
+            [
+              "KAD-GBF",
+              "Globe Valve - OS&Y Cast Steel"
+            ],
+            [
+              "KAD-PGB",
+              "Globe Valve - Pressure Sealed Cast Steel"
+            ],
+            [
+              "KAD-AGB",
+              "Globe Valve - Angle (T-pattern)"
+            ],
+            [
+              "KAD-FGB",
+              "Globe Valve - OS&Y Forged Steel"
+            ],
+            [
+              "KAD-FYGB",
+              "Globe Valve - OS&Y Y-pattern Forged Steel"
+            ],
+            [
+              "KAD-IGB",
+              "Globe Valve - OS&Y Ductile Iron"
+            ]
+          ]
+        }
+      ],
+      "research": {
+        "series": "KAD Series",
+        "pdfPages": [
+          32,
+          33
+        ]
+      }
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+        "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=32",
+        "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+        "page": 32,
+        "accessedAt": "2026-11-27",
+        "notes": "trang PDF 32–33"
+      }
+    ],
+    "notes": [
+      "Khối tóm tắt chép từ KLINGER Product Overview 2024; PN / Class là cấp danh nghĩa, không phải áp suất làm việc ở mọi nhiệt độ.",
+      "Nhiệt độ có dấu * : tài liệu ghi cần nêu nhiệt độ khi hỏi hàng để chọn vật liệu phù hợp.",
+      "Bảng theo mã (cỡ, vật liệu, cấp áp, chiều dài lắp) ở trang đầu của dòng chưa chép vì trích chữ bị đảo cột; tra trang PDF."
+    ],
+    "updatedAt": "2026-11-27",
+    "images": [
+      {
+        "file": "assets/industrial-valve/klinger-kad.webp",
+        "pageUrl": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=32",
+        "title": "KAD Series — ảnh trong KLINGER Product Overview (trang PDF 32)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "klinger-kad-blgb",
+    "categoryId": "industrial-valve",
+    "brandId": "klinger",
+    "name": "KLINGER KAD-BLGB — Van cầu xếp kim loại (bellows)",
+    "model": "KAD-BLGB Series",
+    "description": "Bellows Sealed Globe Valve",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "family",
+      "kind": "Van cầu xếp kim loại (bellows)",
+      "dn": {
+        "min": 15,
+        "max": 300,
+        "literal": "DN15 - DN300 / 1/2\" - 16\""
+      },
+      "pressure_max_bar": null,
+      "nominal_pressure": "PN16, PN25, PN40, CL150, CL300, CL600",
+      "pn_max": 40,
+      "temperature_c": {
+        "min": -10,
+        "max": 425,
+        "literal": "-10°C to 425°C*",
+        "by_material": false
+      },
+      "temperature_by_material": {},
+      "temperature_basis": "seat-or-liner",
+      "materials": {
+        "body": [
+          "Carbon steel",
+          "Stainless steel"
+        ]
+      },
+      "connections": [
+        "Flanged"
+      ],
+      "actuation": [],
+      "media": [],
+      "accessories": [],
+      "literal_summary": {
+        "type": [
+          "Bellows Sealed Globe Valve"
+        ],
+        "nominal_sizes": [
+          "DN15 - DN300",
+          "1/2\" - 16\""
+        ],
+        "pressure_range": [
+          "PN16, PN25, PN40, CL150, CL300, CL600"
+        ],
+        "temperature": [
+          "-10°C to 425°C*"
+        ],
+        "body_material": [
+          "Carbon steel, Stainless steel"
+        ],
+        "end_connections": [
+          "Flanged"
+        ]
+      },
+      "lists": [
+        {
+          "title": "Chứng nhận",
+          "items": [
+            "PED 2014/68/EU"
+          ]
+        },
+        {
+          "title": "Ưu điểm",
+          "items": [
+            "Bolted bonnet construction with non-rising handwheel",
+            "Non-rotating stem prevents torsion of bellows",
+            "Stem with bellow seal offers reliable tightness",
+            "Seat and disc hardfaced with Cr13",
+            "Fully enclosed spiral wound stainless + graphite gasket",
+            "Position indicator marking as standard"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Các mã trong dòng (bảng kích thước / vật liệu / cấp áp theo mã: trang PDF 34)",
+          "page": 34,
+          "source": {
+            "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+            "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=34",
+            "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+            "page": 34,
+            "accessedAt": "2026-11-27",
+            "notes": "trang PDF 34–35"
+          },
+          "columns": [
+            "Mã",
+            "Mô tả"
+          ],
+          "rows": [
+            [
+              "KAD-BLGB",
+              "Bellows Sealed Globe Valve"
+            ]
+          ]
+        }
+      ],
+      "research": {
+        "series": "KAD-BLGB Series",
+        "pdfPages": [
+          34,
+          35
+        ]
+      }
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+        "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=34",
+        "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+        "page": 34,
+        "accessedAt": "2026-11-27",
+        "notes": "trang PDF 34–35"
+      }
+    ],
+    "notes": [
+      "Khối tóm tắt chép từ KLINGER Product Overview 2024; PN / Class là cấp danh nghĩa, không phải áp suất làm việc ở mọi nhiệt độ.",
+      "Nhiệt độ có dấu * : tài liệu ghi cần nêu nhiệt độ khi hỏi hàng để chọn vật liệu phù hợp.",
+      "Bảng theo mã (cỡ, vật liệu, cấp áp, chiều dài lắp) ở trang đầu của dòng chưa chép vì trích chữ bị đảo cột; tra trang PDF."
+    ],
+    "updatedAt": "2026-11-27",
+    "images": [
+      {
+        "file": "assets/industrial-valve/klinger-kad-blgb.webp",
+        "pageUrl": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=34",
+        "title": "KAD-BLGB Series — ảnh trong KLINGER Product Overview (trang PDF 34)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "klinger-krd",
+    "categoryId": "industrial-valve",
+    "brandId": "klinger",
+    "name": "KLINGER KRD — Van một chiều",
+    "model": "KRD Series",
+    "description": "Swing Check Valve, Lift Check Valve, Dual-plate Swing Check Valve Ball Check Valve, Tilting Disc Check Valve",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "family",
+      "kind": "Van một chiều",
+      "dn": {
+        "min": 15,
+        "max": 1200,
+        "literal": "DN15 - DN1200 / 1/2\" - 66\""
+      },
+      "pressure_max_bar": null,
+      "nominal_pressure": "PN10, PN16, PN25, PN40, PN63, PN100, PN160, CL150, CL300, CL600, CL800, CL900, CL1500, CL2500",
+      "pn_max": 160,
+      "temperature_c": {
+        "min": -29,
+        "max": 425,
+        "literal": "-29°C to 425°C*",
+        "by_material": false
+      },
+      "temperature_by_material": {},
+      "temperature_basis": "seat-or-liner",
+      "materials": {
+        "body": [
+          "Stainless Steel",
+          "Carbon Steel",
+          "Ductile Iron"
+        ]
+      },
+      "connections": [
+        "Threaded",
+        "Socket-welding",
+        "Butt-welding",
+        "RTJ",
+        "Flanged",
+        "Wafer",
+        "Lug",
+        "Double-flanged"
+      ],
+      "actuation": [],
+      "media": [],
+      "accessories": [],
+      "literal_summary": {
+        "type": [
+          "Swing Check Valve, Lift Check Valve,",
+          "Dual-plate Swing Check Valve",
+          "Ball Check Valve, Tilting Disc Check Valve"
+        ],
+        "nominal_sizes": [
+          "DN15 - DN1200",
+          "1/2\" - 66\""
+        ],
+        "pressure_range": [
+          "PN10, PN16, PN25, PN40,",
+          "PN63, PN100, PN160,",
+          "CL150, CL300, CL600, CL800,",
+          "CL900, CL1500, CL2500"
+        ],
+        "temperature": [
+          "-29°C to 425°C*"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel, Ductile Iron"
+        ],
+        "end_connections": [
+          "Threaded, Socket-welding, Butt-welding,",
+          "RTJ, Flanged, Wafer, Lug Double-ﬂanged"
+        ]
+      },
+      "lists": [
+        {
+          "title": "Chứng nhận",
+          "items": [
+            "PED 2014/68/EU"
+          ]
+        },
+        {
+          "title": "Ưu điểm",
+          "items": [
+            "Check valves stop reverse ﬂow, protecting"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Các mã trong dòng (bảng kích thước / vật liệu / cấp áp theo mã: trang PDF 36)",
+          "page": 36,
+          "source": {
+            "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+            "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=36",
+            "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+            "page": 36,
+            "accessedAt": "2026-11-27",
+            "notes": "trang PDF 36–37"
+          },
+          "columns": [
+            "Mã",
+            "Mô tả"
+          ],
+          "rows": [
+            [
+              "KRD-SCF",
+              "Check Valve - Swing Type"
+            ],
+            [
+              "KRD-TSPC",
+              "Check Valve - Tilting Type"
+            ],
+            [
+              "KRD-LCF",
+              "Check Valve - Lift Type"
+            ],
+            [
+              "KRD-PSC",
+              "Check Valve - Pressure Sealed Cast Steel"
+            ],
+            [
+              "KRD-SWS",
+              "Check Valve - Wafer Cast Steel"
+            ],
+            [
+              "KRD-DPC",
+              "Check Valve - Dual Plate Cast Steel"
+            ],
+            [
+              "KRD-FSC",
+              "Check Valve - Swing Type Forged Steel"
+            ],
+            [
+              "KRD-FLC",
+              "Check Valve - Lift Type Forged Steel"
+            ],
+            [
+              "KRD-ISC",
+              "Check Valve - Swing Type Ductile Iron"
+            ],
+            [
+              "KRD-ILC",
+              "Check Valve - Lift Type Ductile Iron"
+            ],
+            [
+              "KRD-IDP",
+              "Check Valve - Dual Plate Ductile Iron"
+            ],
+            [
+              "KRD-IBC",
+              "Check Valve - Ball Type Ductile Iron"
+            ]
+          ]
+        }
+      ],
+      "research": {
+        "series": "KRD Series",
+        "pdfPages": [
+          36,
+          37
+        ]
+      }
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+        "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=36",
+        "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+        "page": 36,
+        "accessedAt": "2026-11-27",
+        "notes": "trang PDF 36–37"
+      }
+    ],
+    "notes": [
+      "Khối tóm tắt chép từ KLINGER Product Overview 2024; PN / Class là cấp danh nghĩa, không phải áp suất làm việc ở mọi nhiệt độ.",
+      "Nhiệt độ có dấu * : tài liệu ghi cần nêu nhiệt độ khi hỏi hàng để chọn vật liệu phù hợp.",
+      "Bảng theo mã (cỡ, vật liệu, cấp áp, chiều dài lắp) ở trang đầu của dòng chưa chép vì trích chữ bị đảo cột; tra trang PDF."
+    ],
+    "updatedAt": "2026-11-27",
+    "images": [
+      {
+        "file": "assets/industrial-valve/klinger-krd.webp",
+        "pageUrl": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=36",
+        "title": "KRD Series — ảnh trong KLINGER Product Overview (trang PDF 36)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "klinger-kfd",
+    "categoryId": "industrial-valve",
+    "brandId": "klinger",
+    "name": "KLINGER KFD — Lọc Y",
+    "model": "KFD Series",
+    "description": "Y Strainer",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "family",
+      "kind": "Lọc Y",
+      "dn": {
+        "min": 15,
+        "max": 600,
+        "literal": "DN15 - DN600 / 1/2\" - 24\""
+      },
+      "pressure_max_bar": null,
+      "nominal_pressure": "PN10, PN16, PN25, PN40, PN63, PN100, PN160 CL150, CL300, CL600, CL800, CL900, CL1500",
+      "pn_max": 160,
+      "temperature_c": {
+        "min": -29,
+        "max": 425,
+        "literal": "-29°C to 425°C*",
+        "by_material": false
+      },
+      "temperature_by_material": {},
+      "temperature_basis": "seat-or-liner",
+      "materials": {
+        "body": [
+          "Stainless Steel",
+          "Carbon Steel",
+          "Ductile Iron"
+        ]
+      },
+      "connections": [
+        "Threaded",
+        "Flanged",
+        "Socket-welding",
+        "Butt-welding"
+      ],
+      "actuation": [],
+      "media": [],
+      "accessories": [],
+      "literal_summary": {
+        "type": [
+          "Y Strainer"
+        ],
+        "nominal_sizes": [
+          "DN15 - DN600",
+          "1/2\" - 24\""
+        ],
+        "pressure_range": [
+          "PN10, PN16, PN25, PN40, PN63, PN100, PN160",
+          "CL150, CL300, CL600, CL800, CL900, CL1500"
+        ],
+        "temperature": [
+          "-29°C to 425°C*"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel, Ductile Iron"
+        ],
+        "end_connections": [
+          "Threaded, Flanged, Socket-welding, Butt-welding"
+        ]
+      },
+      "lists": [
+        {
+          "title": "Chứng nhận",
+          "items": [
+            "PED 2014/68/EU"
+          ]
+        },
+        {
+          "title": "Ưu điểm",
+          "items": [
+            "A strainer increases the permeability of the medium and"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Các mã trong dòng (bảng kích thước / vật liệu / cấp áp theo mã: trang PDF 38)",
+          "page": 38,
+          "source": {
+            "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+            "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=38",
+            "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+            "page": 38,
+            "accessedAt": "2026-11-27",
+            "notes": "trang PDF 38–39"
+          },
+          "columns": [
+            "Mã",
+            "Mô tả"
+          ],
+          "rows": [
+            [
+              "KFD-YSF",
+              "Y Strainer - Cast Steel"
+            ],
+            [
+              "KFD-FYS",
+              "Y Strainer - Forged Steel"
+            ],
+            [
+              "KFD-IYS",
+              "Y Strainer - Ductile Iron"
+            ]
+          ]
+        }
+      ],
+      "research": {
+        "series": "KFD Series",
+        "pdfPages": [
+          38,
+          39
+        ]
+      }
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+        "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=38",
+        "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+        "page": 38,
+        "accessedAt": "2026-11-27",
+        "notes": "trang PDF 38–39"
+      }
+    ],
+    "notes": [
+      "Khối tóm tắt chép từ KLINGER Product Overview 2024; PN / Class là cấp danh nghĩa, không phải áp suất làm việc ở mọi nhiệt độ.",
+      "Nhiệt độ có dấu * : tài liệu ghi cần nêu nhiệt độ khi hỏi hàng để chọn vật liệu phù hợp.",
+      "Bảng theo mã (cỡ, vật liệu, cấp áp, chiều dài lắp) ở trang đầu của dòng chưa chép vì trích chữ bị đảo cột; tra trang PDF."
+    ],
+    "updatedAt": "2026-11-27",
+    "images": [
+      {
+        "file": "assets/industrial-valve/klinger-kfd.webp",
+        "pageUrl": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=38",
+        "title": "KFD Series — ảnh trong KLINGER Product Overview (trang PDF 38)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "klinger-kpd",
+    "categoryId": "industrial-valve",
+    "brandId": "klinger",
+    "name": "KLINGER KPD — Van nút",
+    "model": "KPD Series",
+    "description": "Plug Valve",
+    "status": "needs-review",
+    "specifications": {
+      "product_level": "family",
+      "kind": "Van nút",
+      "dn": {
+        "min": 15,
+        "max": 600,
+        "literal": "DN15 - DN600 / 1/2\" - 24\""
+      },
+      "pressure_max_bar": null,
+      "nominal_pressure": "PN16, PN40, CL150, CL300",
+      "pn_max": 40,
+      "temperature_c": {
+        "min": -10,
+        "max": 180,
+        "literal": "-10°C to 180°C",
+        "by_material": false
+      },
+      "temperature_by_material": {},
+      "temperature_basis": "seat-or-liner",
+      "materials": {
+        "body": [
+          "Stainless Steel",
+          "Carbon Steel",
+          "Duplex Alloy"
+        ]
+      },
+      "connections": [
+        "Flanged"
+      ],
+      "actuation": [],
+      "media": [],
+      "accessories": [
+        "Extension Bracket"
+      ],
+      "literal_summary": {
+        "type": [
+          "Plug Valve"
+        ],
+        "nominal_sizes": [
+          "DN15 - DN600",
+          "1/2\" - 24\""
+        ],
+        "pressure_range": [
+          "PN16, PN40, CL150, CL300"
+        ],
+        "temperature": [
+          "-10°C to 180°C"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel, Duplex Alloy"
+        ],
+        "end_connections": [
+          "Flanged"
+        ],
+        "accessories": [
+          "Extension Bracket"
+        ]
+      },
+      "lists": [
+        {
+          "title": "Chứng nhận",
+          "items": [
+            "PED 2014/68/EU"
+          ]
+        },
+        {
+          "title": "Thiết kế đặc biệt",
+          "items": [
+            "Quarter-Turn Operation: The cylindrical or conical plug"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Các mã trong dòng (bảng kích thước / vật liệu / cấp áp theo mã: trang PDF 40)",
+          "page": 40,
+          "source": {
+            "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+            "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=40",
+            "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+            "page": 40,
+            "accessedAt": "2026-11-27",
+            "notes": "trang PDF 40–41"
+          },
+          "columns": [
+            "Mã",
+            "Mô tả"
+          ],
+          "rows": [
+            [
+              "KPD-PVF",
+              "Plug Valve - Sleeved"
+            ],
+            [
+              "KPD-PVL",
+              "Plug  Valve - Lubricated"
+            ]
+          ]
+        }
+      ],
+      "research": {
+        "series": "KPD Series",
+        "pdfPages": [
+          40,
+          41
+        ]
+      }
+    },
+    "applications": [],
+    "sources": [
+      {
+        "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+        "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=40",
+        "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+        "page": 40,
+        "accessedAt": "2026-11-27",
+        "notes": "trang PDF 40–41"
+      }
+    ],
+    "notes": [
+      "Khối tóm tắt chép từ KLINGER Product Overview 2024; PN / Class là cấp danh nghĩa, không phải áp suất làm việc ở mọi nhiệt độ.",
+      "Bảng theo mã (cỡ, vật liệu, cấp áp, chiều dài lắp) ở trang đầu của dòng chưa chép vì trích chữ bị đảo cột; tra trang PDF."
+    ],
+    "updatedAt": "2026-11-27",
+    "images": [
+      {
+        "file": "assets/industrial-valve/klinger-kpd.webp",
+        "pageUrl": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf#page=40",
+        "title": "KPD Series — ảnh trong KLINGER Product Overview (trang PDF 40)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
     "id": "garlock-gar-seal",
     "categoryId": "industrial-valve",
     "brandId": "garlock",
@@ -4357,7 +7604,15 @@
       "STERILE-SEAL có trong danh sách sản phẩm trên website Garlock và nằm ngoài tài liệu ba dòng này."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/garlock-gar-seal.webp",
+        "pageUrl": "https://www.garlock.com/userfiles/documents/products/ga/rl/oc/k_/bu/tt/er/fl/y_/va/garlock_butterfly_valves_technical_manual.pdf#page=11",
+        "kind": "catalogue-photo",
+        "title": "GAR-SEAL — ảnh trong tài liệu hãng (trang PDF 11)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -5448,7 +8703,15 @@
       "STERILE-SEAL có trong danh sách sản phẩm trên website Garlock và nằm ngoài tài liệu ba dòng này."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/garlock-safety-seal.webp",
+        "pageUrl": "https://www.garlock.com/userfiles/documents/products/ga/rl/oc/k_/bu/tt/er/fl/y_/va/garlock_butterfly_valves_technical_manual.pdf#page=12",
+        "kind": "catalogue-photo",
+        "title": "SAFETY-SEAL — ảnh trong tài liệu hãng (trang PDF 12)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -6532,7 +9795,15 @@
       "STERILE-SEAL có trong danh sách sản phẩm trên website Garlock và nằm ngoài tài liệu ba dòng này."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/garlock-mobile-seal.webp",
+        "pageUrl": "https://www.garlock.com/userfiles/documents/products/ga/rl/oc/k_/bu/tt/er/fl/y_/va/garlock_butterfly_valves_technical_manual.pdf#page=13",
+        "kind": "catalogue-photo",
+        "title": "MOBILE-SEAL — ảnh trong tài liệu hãng (trang PDF 13)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -6623,7 +9894,15 @@
       "Phiếu thông số tại trang PDF 47–48 ghi điều kiện và cấu hình dự án cụ thể. Các giá trị đó không áp dụng chung cho mã kiểu."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/reineke-k-600-1.webp",
+        "pageUrl": "https://www.reineke-online.com/pdf/armaturen.pdf#page=16",
+        "kind": "catalogue-drawing",
+        "title": "K 600-1 — bản vẽ trong tài liệu hãng (trang PDF 16)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -6733,7 +10012,15 @@
       "Phiếu thông số tại trang PDF 47–48 ghi điều kiện và cấu hình dự án cụ thể. Các giá trị đó không áp dụng chung cho mã kiểu."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/reineke-e-222-1.webp",
+        "pageUrl": "https://www.reineke-online.com/pdf/armaturen.pdf#page=18",
+        "kind": "catalogue-drawing",
+        "title": "E 222-1 — bản vẽ trong tài liệu hãng (trang PDF 18)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -6812,7 +10099,15 @@
       "Phiếu thông số tại trang PDF 47–48 ghi điều kiện và cấu hình dự án cụ thể. Các giá trị đó không áp dụng chung cho mã kiểu."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/reineke-e-300-1.webp",
+        "pageUrl": "https://www.reineke-online.com/pdf/armaturen.pdf#page=20",
+        "kind": "catalogue-drawing",
+        "title": "E 300-1 — bản vẽ trong tài liệu hãng (trang PDF 20)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -6889,7 +10184,15 @@
       "Phiếu thông số tại trang PDF 47–48 ghi điều kiện và cấu hình dự án cụ thể. Các giá trị đó không áp dụng chung cho mã kiểu."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/reineke-e-920-3.webp",
+        "pageUrl": "https://www.reineke-online.com/pdf/armaturen.pdf#page=21",
+        "kind": "catalogue-drawing",
+        "title": "E 920-3 — bản vẽ trong tài liệu hãng (trang PDF 21)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -6966,7 +10269,15 @@
       "Phiếu thông số tại trang PDF 47–48 ghi điều kiện và cấu hình dự án cụ thể. Các giá trị đó không áp dụng chung cho mã kiểu."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/reineke-s-220-1.webp",
+        "pageUrl": "https://www.reineke-online.com/pdf/armaturen.pdf#page=24",
+        "kind": "catalogue-drawing",
+        "title": "S 220-1 — bản vẽ trong tài liệu hãng (trang PDF 24)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -7055,7 +10366,15 @@
       "Phiếu thông số tại trang PDF 47–48 ghi điều kiện và cấu hình dự án cụ thể. Các giá trị đó không áp dụng chung cho mã kiểu."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/reineke-s-500-1.webp",
+        "pageUrl": "https://www.reineke-online.com/pdf/armaturen.pdf#page=25",
+        "kind": "catalogue-drawing",
+        "title": "S 500-1 — bản vẽ trong tài liệu hãng (trang PDF 25)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -7134,7 +10453,15 @@
       "Phiếu thông số tại trang PDF 47–48 ghi điều kiện và cấu hình dự án cụ thể. Các giá trị đó không áp dụng chung cho mã kiểu."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/reineke-e-121-1.webp",
+        "pageUrl": "https://www.reineke-online.com/pdf/armaturen.pdf#page=30",
+        "kind": "catalogue-drawing",
+        "title": "E 121-1 — bản vẽ trong tài liệu hãng (trang PDF 30)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -7211,7 +10538,15 @@
       "Phiếu thông số tại trang PDF 47–48 ghi điều kiện và cấu hình dự án cụ thể. Các giá trị đó không áp dụng chung cho mã kiểu."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/reineke-v-800-1.webp",
+        "pageUrl": "https://www.reineke-online.com/pdf/armaturen.pdf#page=35",
+        "kind": "catalogue-drawing",
+        "title": "V 800-1 — bản vẽ trong tài liệu hãng (trang PDF 35)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -7288,7 +10623,15 @@
       "Phiếu thông số tại trang PDF 47–48 ghi điều kiện và cấu hình dự án cụ thể. Các giá trị đó không áp dụng chung cho mã kiểu."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/reineke-v-500-1.webp",
+        "pageUrl": "https://www.reineke-online.com/pdf/armaturen.pdf#page=36",
+        "kind": "catalogue-drawing",
+        "title": "V 500-1 — bản vẽ trong tài liệu hãng (trang PDF 36)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -7367,7 +10710,15 @@
       "Phiếu thông số tại trang PDF 47–48 ghi điều kiện và cấu hình dự án cụ thể. Các giá trị đó không áp dụng chung cho mã kiểu."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/reineke-e-100-1.webp",
+        "pageUrl": "https://www.reineke-online.com/pdf/armaturen.pdf#page=38",
+        "kind": "catalogue-drawing",
+        "title": "E 100-1 — bản vẽ trong tài liệu hãng (trang PDF 38)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -7446,7 +10797,15 @@
       "Phiếu thông số tại trang PDF 47–48 ghi điều kiện và cấu hình dự án cụ thể. Các giá trị đó không áp dụng chung cho mã kiểu."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/reineke-z-110-2.webp",
+        "pageUrl": "https://www.reineke-online.com/pdf/armaturen.pdf#page=39",
+        "kind": "catalogue-drawing",
+        "title": "Z 110-2 — bản vẽ trong tài liệu hãng (trang PDF 39)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -7523,7 +10882,15 @@
       "Phiếu thông số tại trang PDF 47–48 ghi điều kiện và cấu hình dự án cụ thể. Các giá trị đó không áp dụng chung cho mã kiểu."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/reineke-e-200-1.webp",
+        "pageUrl": "https://www.reineke-online.com/pdf/armaturen.pdf#page=41",
+        "kind": "catalogue-drawing",
+        "title": "E 200-1 — bản vẽ trong tài liệu hãng (trang PDF 41)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -7600,7 +10967,15 @@
       "Phiếu thông số tại trang PDF 47–48 ghi điều kiện và cấu hình dự án cụ thể. Các giá trị đó không áp dụng chung cho mã kiểu."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/reineke-d-100-1.webp",
+        "pageUrl": "https://www.reineke-online.com/pdf/armaturen.pdf#page=42",
+        "kind": "catalogue-drawing",
+        "title": "D 100-1 — bản vẽ trong tài liệu hãng (trang PDF 42)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -7679,7 +11054,15 @@
       "Phiếu thông số tại trang PDF 47–48 ghi điều kiện và cấu hình dự án cụ thể. Các giá trị đó không áp dụng chung cho mã kiểu."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/reineke-e-120-1.webp",
+        "pageUrl": "https://www.reineke-online.com/pdf/armaturen.pdf#page=43",
+        "kind": "catalogue-drawing",
+        "title": "E 120-1 — bản vẽ trong tài liệu hãng (trang PDF 43)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -8387,7 +11770,15 @@
       "Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT (sdt.com.vn); cần hãng xác nhận phiên bản."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/sanking-new-compact-ball-valve.webp",
+        "pageUrl": "https://sdt.com.vn/dzung/SANKING/Datasheet-Sanking_Valves.pdf#page=1",
+        "kind": "catalogue-photo",
+        "title": "New Compact Ball Valve — ảnh trong tài liệu hãng (trang PDF 1)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -9502,7 +12893,15 @@
       "Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT (sdt.com.vn); cần hãng xác nhận phiên bản."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/sanking-true-union-ball-valve.webp",
+        "pageUrl": "https://sdt.com.vn/dzung/SANKING/Datasheet-Sanking_Valves.pdf#page=2",
+        "kind": "catalogue-photo",
+        "title": "True Union Ball Valve — ảnh trong tài liệu hãng (trang PDF 2)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -10329,7 +13728,15 @@
       "Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT (sdt.com.vn); cần hãng xác nhận phiên bản."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/sanking-flanged-true-union-ball-valve.webp",
+        "pageUrl": "https://sdt.com.vn/dzung/SANKING/Datasheet-Sanking_Valves.pdf#page=4",
+        "kind": "catalogue-photo",
+        "title": "Flanged True Union Ball Valve — ảnh trong tài liệu hãng (trang PDF 4)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -11463,7 +14870,15 @@
       "Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT (sdt.com.vn); cần hãng xác nhận phiên bản."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/sanking-electric-actuated-ball-valve.webp",
+        "pageUrl": "https://sdt.com.vn/dzung/SANKING/Datasheet-Sanking_Valves.pdf#page=5",
+        "kind": "catalogue-photo",
+        "title": "Electric Actuated Ball Valve — ảnh trong tài liệu hãng (trang PDF 5)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -12557,7 +15972,15 @@
       "Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT (sdt.com.vn); cần hãng xác nhận phiên bản."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/sanking-pneumatic-actuated-ball-valve.webp",
+        "pageUrl": "https://sdt.com.vn/dzung/SANKING/Datasheet-Sanking_Valves.pdf#page=6",
+        "kind": "catalogue-photo",
+        "title": "Pneumatic Actuated Ball Valve — ảnh trong tài liệu hãng (trang PDF 6)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -13521,7 +16944,15 @@
       "Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT (sdt.com.vn); cần hãng xác nhận phiên bản."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/sanking-handle-level-butterfly-valve.webp",
+        "pageUrl": "https://sdt.com.vn/dzung/SANKING/Datasheet-Sanking_Valves.pdf#page=7",
+        "kind": "catalogue-photo",
+        "title": "Handle Level Butterfly Valve — ảnh trong tài liệu hãng (trang PDF 7)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -14076,7 +17507,15 @@
       "Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT (sdt.com.vn); cần hãng xác nhận phiên bản."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/sanking-worm-geared-butterfly-valve.webp",
+        "pageUrl": "https://sdt.com.vn/dzung/SANKING/Datasheet-Sanking_Valves.pdf#page=8",
+        "kind": "catalogue-photo",
+        "title": "Worm Geared Butterfly Valve — ảnh trong tài liệu hãng (trang PDF 8)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -15071,7 +18510,15 @@
       "Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT (sdt.com.vn); cần hãng xác nhận phiên bản."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/sanking-electric-actuated-butterfly-valve.webp",
+        "pageUrl": "https://sdt.com.vn/dzung/SANKING/Datasheet-Sanking_Valves.pdf#page=9",
+        "kind": "catalogue-photo",
+        "title": "Electric Actuated Butterfly Valve — ảnh trong tài liệu hãng (trang PDF 9)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -16066,7 +19513,15 @@
       "Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT (sdt.com.vn); cần hãng xác nhận phiên bản."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/sanking-pneumatic-actuated-butterfly-valve.webp",
+        "pageUrl": "https://sdt.com.vn/dzung/SANKING/Datasheet-Sanking_Valves.pdf#page=10",
+        "kind": "catalogue-photo",
+        "title": "Pneumatic Actuated Butterfly Valve — ảnh trong tài liệu hãng (trang PDF 10)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -16702,7 +20157,15 @@
       "Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT (sdt.com.vn); cần hãng xác nhận phiên bản."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/sanking-new-check-valve.webp",
+        "pageUrl": "https://sdt.com.vn/dzung/SANKING/Datasheet-Sanking_Valves.pdf#page=11",
+        "kind": "catalogue-photo",
+        "title": "New Check Valve — ảnh trong tài liệu hãng (trang PDF 11)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -17256,7 +20719,15 @@
       "Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT (sdt.com.vn); cần hãng xác nhận phiên bản."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/sanking-flanged-new-check-valve.webp",
+        "pageUrl": "https://sdt.com.vn/dzung/SANKING/Datasheet-Sanking_Valves.pdf#page=12",
+        "kind": "catalogue-photo",
+        "title": "Flanged New Check Valve — ảnh trong tài liệu hãng (trang PDF 12)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -17777,7 +21248,15 @@
       "Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT (sdt.com.vn); cần hãng xác nhận phiên bản."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/sanking-ball-check-valve.webp",
+        "pageUrl": "https://sdt.com.vn/dzung/SANKING/Datasheet-Sanking_Valves.pdf#page=13",
+        "kind": "catalogue-photo",
+        "title": "Ball Check Valve — ảnh trong tài liệu hãng (trang PDF 13)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -18215,7 +21694,15 @@
       "Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT (sdt.com.vn); cần hãng xác nhận phiên bản."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/sanking-flanged-ball-check-valve.webp",
+        "pageUrl": "https://sdt.com.vn/dzung/SANKING/Datasheet-Sanking_Valves.pdf#page=14",
+        "kind": "catalogue-photo",
+        "title": "Flanged Ball Check Valve — ảnh trong tài liệu hãng (trang PDF 14)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -18679,7 +22166,15 @@
       "Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT (sdt.com.vn); cần hãng xác nhận phiên bản."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/sanking-swing-check-valve.webp",
+        "pageUrl": "https://sdt.com.vn/dzung/SANKING/Datasheet-Sanking_Valves.pdf#page=15",
+        "kind": "catalogue-photo",
+        "title": "Swing Check Valve — ảnh trong tài liệu hãng (trang PDF 15)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -19282,7 +22777,15 @@
       "Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT (sdt.com.vn); cần hãng xác nhận phiên bản."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/sanking-flanged-swing-check-valve.webp",
+        "pageUrl": "https://sdt.com.vn/dzung/SANKING/Datasheet-Sanking_Valves.pdf#page=16",
+        "kind": "catalogue-photo",
+        "title": "Flanged Swing Check Valve — ảnh trong tài liệu hãng (trang PDF 16)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -20082,7 +23585,15 @@
       "Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT (sdt.com.vn); cần hãng xác nhận phiên bản."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/sanking-foot-valve.webp",
+        "pageUrl": "https://sdt.com.vn/dzung/SANKING/Datasheet-Sanking_Valves.pdf#page=17",
+        "kind": "catalogue-photo",
+        "title": "Foot Valve — ảnh trong tài liệu hãng (trang PDF 17)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -20682,7 +24193,15 @@
       "Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT (sdt.com.vn); cần hãng xác nhận phiên bản."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/sanking-flanged-single-union-foot-valve.webp",
+        "pageUrl": "https://sdt.com.vn/dzung/SANKING/Datasheet-Sanking_Valves.pdf#page=18",
+        "kind": "catalogue-photo",
+        "title": "Flanged Single Union Foot Valve — ảnh trong tài liệu hãng (trang PDF 18)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -21136,7 +24655,15 @@
       "Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT (sdt.com.vn); cần hãng xác nhận phiên bản."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/sanking-flanged-true-union-foot-valve.webp",
+        "pageUrl": "https://sdt.com.vn/dzung/SANKING/Datasheet-Sanking_Valves.pdf#page=19",
+        "kind": "catalogue-photo",
+        "title": "Flanged True Union Foot Valve — ảnh trong tài liệu hãng (trang PDF 19)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -21739,7 +25266,15 @@
       "Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT (sdt.com.vn); cần hãng xác nhận phiên bản."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/sanking-flanged-swing-foot-valve.webp",
+        "pageUrl": "https://sdt.com.vn/dzung/SANKING/Datasheet-Sanking_Valves.pdf#page=20",
+        "kind": "catalogue-photo",
+        "title": "Flanged Swing Foot Valve — ảnh trong tài liệu hãng (trang PDF 20)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -22470,7 +26005,15 @@
       "Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT (sdt.com.vn); cần hãng xác nhận phiên bản."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/sanking-diaphragm-valve-socket-type.webp",
+        "pageUrl": "https://sdt.com.vn/dzung/SANKING/Datasheet-Sanking_Valves.pdf#page=21",
+        "kind": "catalogue-photo",
+        "title": "Diaphragm Valve Socket Type — ảnh trong tài liệu hãng (trang PDF 21)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -23397,7 +26940,15 @@
       "Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT (sdt.com.vn); cần hãng xác nhận phiên bản."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/sanking-flanged-diaphragm-valve.webp",
+        "pageUrl": "https://sdt.com.vn/dzung/SANKING/Datasheet-Sanking_Valves.pdf#page=22",
+        "kind": "catalogue-photo",
+        "title": "Flanged Diaphragm Valve — ảnh trong tài liệu hãng (trang PDF 22)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -24310,7 +27861,15 @@
       "Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT (sdt.com.vn); cần hãng xác nhận phiên bản."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/sanking-true-union-diaphragm-valve.webp",
+        "pageUrl": "https://sdt.com.vn/dzung/SANKING/Datasheet-Sanking_Valves.pdf#page=23",
+        "kind": "catalogue-photo",
+        "title": "True Union Diaphragm Valve — ảnh trong tài liệu hãng (trang PDF 23)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   },
   {
     "schemaVersion": 1,
@@ -24780,6 +28339,14 @@
       "Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT (sdt.com.vn); cần hãng xác nhận phiên bản."
     ],
     "updatedAt": "2026-11-27",
-    "images": []
+    "images": [
+      {
+        "file": "assets/industrial-valve/sanking-sampling-valve.webp",
+        "pageUrl": "https://sdt.com.vn/dzung/SANKING/Datasheet-Sanking_Valves.pdf#page=24",
+        "kind": "catalogue-photo",
+        "title": "Sampling Valve — ảnh trong tài liệu hãng (trang PDF 24)",
+        "retrievedAt": "2026-11-27"
+      }
+    ]
   }
 ]

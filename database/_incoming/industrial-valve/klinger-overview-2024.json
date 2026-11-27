@@ -1,0 +1,1230 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "industrial-valve",
+  "brandId": "klinger",
+  "source": {
+    "title": "KLINGER Product Overview — Industrial Valves (11/2024, KLINGER Denmark)",
+    "url": "https://www.klinger.dk/media/2jufni15/2024-klinger-product-overview-brochure_dk.pdf",
+    "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf"
+  },
+  "note": "Khối tóm tắt chép nguyên văn từ trang thứ hai của mỗi dòng. Bảng theo mã ở trang đầu bị đảo cột khi trích chữ nên chưa bóc; tra trang PDF.",
+  "series": [
+    {
+      "series": "KHD-FSB Series",
+      "title": "2000psi",
+      "pdfPages": [
+        6,
+        7
+      ],
+      "models": [
+        {
+          "code": "KHD-FSB2D",
+          "description": "Ball Valve - Fire Safe 2 Piece Flange"
+        },
+        {
+          "code": "KHD-FSB35",
+          "description": "Ball Valve - Fire Safe 3 Piece Thread / Bw / Sw"
+        },
+        {
+          "code": "KHD-FSB22",
+          "description": "Ball Valve - Fire Safe 2 Piece Thread"
+        },
+        {
+          "code": "KHD-FSB23",
+          "description": "Ball Valve - Fire Safe 2 Piece Thread"
+        },
+        {
+          "code": "KHD-FSB26",
+          "description": "Ball Valve - Fire Safe 2 Piece Thread"
+        },
+        {
+          "code": "KHD-FSB1D",
+          "description": "Ball Valve - Fire Safe 1 Piece Wafer"
+        },
+        {
+          "code": "KHD-FSB11",
+          "description": "Ball Valve - Fire Safe 1 Piece Thread"
+        }
+      ],
+      "summary": {
+        "type": [
+          "Fire Safe Ball Valve"
+        ],
+        "nominal_sizes": [
+          "DN8 - DN200",
+          "1/4\" - 8\""
+        ],
+        "pressure_range": [
+          "PN16/40, 420 BAR (6000 PSI)",
+          "Class 150 / CLASS 300"
+        ],
+        "temperature": [
+          "-20°C to 180°C with PTFE / TFM1600 seats",
+          "-20°C to 80°C with DELRIN seats"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel"
+        ],
+        "end_connections": [
+          "Threaded, Socket-welding",
+          "Butt-welding Flanged"
+        ],
+        "accessories": [
+          "Spring-Return Handle, Extension Stem"
+        ]
+      },
+      "lists": {
+        "CERTIFICATES AND APPROVALS": [
+          "ISO 10497",
+          "API 607",
+          "ISO 15848-1",
+          "PED 2014/68/EU",
+          "SIL3 (Direct Mount)"
+        ],
+        "SPECIAL DESIGNS": [
+          "Fire safe",
+          "Explosive prevention",
+          "Cryogenic option available",
+          "Standard antistatic"
+        ],
+        "PRODUCT ADVANTAGES": [
+          "Maintenance-free",
+          "Bi-directional ﬂow",
+          "Solid ball with full bore design",
+          "Bidirectional sealing according to EN 12266 - leakage rate A",
+          "Serviceable without removal from the line (3-piece)",
+          "Anti-static design according to ISO 7121 / EN1983",
+          "ISO 5211 top ﬂange with easy automation assembly",
+          "Option available with V-prot"
+        ]
+      },
+      "image": "database/sources/klinger/industrial-valve/overview/p06-khd-fsb-series.jpeg"
+    },
+    {
+      "series": "KHD Series",
+      "title": "General Purpose Ball Valve",
+      "pdfPages": [
+        8,
+        9
+      ],
+      "models": [
+        {
+          "code": "KHD-2E",
+          "description": "Ball Valve - 2pc Flanged"
+        },
+        {
+          "code": "KHD-2F",
+          "description": "Ball Valve - 2pc Flanged, Mounting Pad"
+        },
+        {
+          "code": "KHD-2D",
+          "description": "Ball Valve - 2pc Flanged, Direct-mount"
+        },
+        {
+          "code": "KHD-1F",
+          "description": "Ball Valve - 1pc Flanged, Mounting Pad"
+        },
+        {
+          "code": "KHD-1DF",
+          "description": "Ball Valve - 1pc Flanged, Direct-mount"
+        },
+        {
+          "code": "KHD-31",
+          "description": "Ball Valve - 3pc Thread / Bw"
+        },
+        {
+          "code": "KHD-311",
+          "description": "Ball Valve - 3pc Thread / Bw"
+        },
+        {
+          "code": "KHD-11",
+          "description": "Ball Valve - 1pc Thread"
+        },
+        {
+          "code": "KHD-15",
+          "description": "Ball Valve - 1pc Thread, Direct-mount"
+        },
+        {
+          "code": "KHD-21E",
+          "description": "Ball Valve - 2pc Thread"
+        },
+        {
+          "code": "KHD-25",
+          "description": "Ball Valve - 2pc Thread, Direct-mount"
+        },
+        {
+          "code": "KHD-T2",
+          "description": "Ball Valve - 2pc Trunnion"
+        },
+        {
+          "code": "KHD-T3",
+          "description": "Ball Valve - 3pc Trunnion"
+        },
+        {
+          "code": "KHD-35",
+          "description": "Ball Valve - 3pc Thread/Bw, Direct-mount"
+        }
+      ],
+      "summary": {
+        "type": [
+          "Soft-Seated Ball Valve, w/ or w/o direct mounting pad"
+        ],
+        "nominal_sizes": [
+          "DN8 - DN300",
+          "1/4\" - 12\""
+        ],
+        "pressure_range": [
+          "PN10, PN16, PN25, PN40, PN63, PN100, PN160",
+          "CL150, CL300, CL600, CL900, CL1500, CL2500"
+        ],
+        "temperature": [
+          "-20°C to 180°C with PTFE seats",
+          "-20°C to 200°C with MG1241 seats",
+          "-20°C to 180°C with PTFE/RPTFE seats"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel",
+          "Duplex Steel, Super Alloy"
+        ],
+        "end_connections": [
+          "Threaded, Butt-welding, Long butt-welding",
+          "Socket-welding, Flanged",
+          "Combination of end connections also available"
+        ],
+        "accessories": [
+          "Spring-Return Handle, Extension Stem"
+        ]
+      },
+      "lists": {
+        "CERTIFICATES AND APPROVALS": [
+          "PED 2014/68/EU",
+          "SIL3 (Direct Mount.)"
+        ],
+        "SPECIAL DESIGNS": [
+          "Fire safe design",
+          "Explosive prevention",
+          "Standard antistatic",
+          "ISO 15848-1(optional)"
+        ],
+        "PRODUCT ADVANTAGES": [
+          "Maintenance-free",
+          "Bi-directional ﬂow",
+          "Solid ball with full bore design",
+          "Bi-directional sealing according to EN 12266 - leakage rate A",
+          "Serviceable without removal from the line (3-piece)",
+          "Anti-static design according to ISO 7121 / EN1983",
+          "ISO 5211 top ﬂange with easy automation assembly"
+        ]
+      },
+      "image": "database/sources/klinger/industrial-valve/overview/p08-khd-series.png"
+    },
+    {
+      "series": "KHD-MS Series",
+      "title": "Metal-Seated Ball Valve",
+      "pdfPages": [
+        10,
+        11
+      ],
+      "models": [
+        {
+          "code": "KHD-MS2D",
+          "description": "Ball Valve - 2pc Flanged (Metal Seat)"
+        },
+        {
+          "code": "KHD-MS35",
+          "description": "Ball Valve - 3pc Thread/Bw/Sw (Metal Seat)"
+        },
+        {
+          "code": "KHD-MST2",
+          "description": "Ball Valve - 2pc Trunnion Flanged (Metal Seat)"
+        },
+        {
+          "code": "KHD-MST3",
+          "description": "Ball Valve - 3pc Trunnion Flanged (Metal Seat)"
+        }
+      ],
+      "summary": {
+        "type": [
+          "Metal-Seated Ball Valve"
+        ],
+        "nominal_sizes": [
+          "DN8~DN1200",
+          "1/4\" - 48\""
+        ],
+        "pressure_range": [
+          "PN10, PN16, PN25, PN40, PN63, PN100, PN160",
+          "CL150, CL300, CL600, CL900, CL1500, CL2500"
+        ],
+        "temperature": [
+          "HCr max to 350°C",
+          "Nickel Alloy max to 450°C",
+          "Tungsten Carbide max to 450°C"
+        ],
+        "end_connections": [
+          "Flanged"
+        ],
+        "accessories": [
+          "Extension Stem"
+        ],
+        "seat_ball_surface": [
+          "Mateiral of Seat Surface / Ball Surface",
+          "Stellite / Hard-chromed, Stellite",
+          "Tungsten Carbide"
+        ]
+      },
+      "lists": {
+        "CERTIFICATES AND APPROVALS": [
+          "PED 2014/68/EU",
+          "SIL3 (Direct Mount.)"
+        ],
+        "SPECIAL DESIGNS": [
+          "Fire safe design",
+          "Explosive prevention",
+          "Standard antistatic",
+          "ISO 15848-1(optional)"
+        ],
+        "PRODUCT ADVANTAGES": [
+          "API 598, ISO 5208 Rate C, EN 12266 Rate C,"
+        ]
+      },
+      "image": "database/sources/klinger/industrial-valve/overview/p10-khd-ms-series.png"
+    },
+    {
+      "series": "KHD-M Series",
+      "title": "Multi-port ball valves with interchangeable end",
+      "pdfPages": [
+        12,
+        13
+      ],
+      "models": [
+        {
+          "code": "KHD-M4",
+          "description": "Ball Valve - 3-way Thread/Bw (Block Type)"
+        },
+        {
+          "code": "KHD-M4F",
+          "description": "Ball Valve - 3-way Flanged (Block Type)"
+        }
+      ],
+      "summary": {
+        "type": [
+          "90°/180° T/L port 3-way Ball Valve",
+          "90°/180°/270° T/L/X port 4-way Ball Valve"
+        ],
+        "nominal_sizes": [
+          "DN15 - DN300",
+          "1/2\" - 14\""
+        ],
+        "pressure_range": [
+          "800/1000PSI, PN16, PN40",
+          "CL150, CL300, JIS10K, JIS20K"
+        ],
+        "temperature": [
+          "-20°C to 180°C with PTFE seats"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel"
+        ],
+        "end_connections": [
+          "Threaded, Socket-welding",
+          "Butt-welding, Flanged"
+        ],
+        "accessories": [
+          "Spring-Return Handle, Extension Stem"
+        ]
+      },
+      "lists": {
+        "CERTIFICATES AND APPROVALS": [
+          "PED 2014/68/EU",
+          "SIL3 (Direct Mount.)"
+        ],
+        "SPECIAL DESIGNS": [
+          "Anti blow-out proof stem",
+          "Fire safe design",
+          "Explosive prevention",
+          "Standard antistatic",
+          "ISO 15848-1(optional)",
+          "Butt-welding end acc. to SCH40"
+        ]
+      },
+      "image": "database/sources/klinger/industrial-valve/overview/p12-khd-m-series.png"
+    },
+    {
+      "series": "KHD-SG Series",
+      "title": "Lightweight yet rugged segmented ball",
+      "pdfPages": [
+        14,
+        15
+      ],
+      "models": [
+        {
+          "code": "KHD-SGF",
+          "description": "Ball Valve - Segment V Flanged"
+        },
+        {
+          "code": "KHD-SGW",
+          "description": "Ball Valve - Segment V Wafer"
+        }
+      ],
+      "summary": {
+        "type": [
+          "V-notch Segmented Ball Valve"
+        ],
+        "nominal_sizes": [
+          "DN25 - DN400",
+          "1\" - 16\""
+        ],
+        "pressure_range": [
+          "PN16, CL150"
+        ],
+        "temperature": [
+          "-20°C to 150°C with PTFE seat",
+          "-20°C to 220°C with Metal seat"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel"
+        ],
+        "end_connections": [
+          "Flanged, Wafer"
+        ],
+        "accessories": [
+          "Extension Bracket"
+        ]
+      },
+      "lists": {
+        "CERTIFICATES AND APPROVALS": [
+          "PED 2014/68/EU"
+        ],
+        "SPECIAL DESIGNS": [
+          "Fire safe design",
+          "ISO 15848-1(optional)"
+        ],
+        "PRODUCT ADVANTAGES": [
+          "Uni-body prevents external leakage",
+          "Durable metal seat, or PTFE soft seat depending on application",
+          "ISO 5211 Mounting pad for easy automation",
+          "Extremely low actuator torque"
+        ]
+      },
+      "image": "database/sources/klinger/industrial-valve/overview/p14-khd-sg-series.png"
+    },
+    {
+      "series": "KHD-TB Series",
+      "title": "Customizing tank bottom ball valves",
+      "pdfPages": [
+        16,
+        17
+      ],
+      "models": [
+        {
+          "code": "KHD-TB",
+          "description": "Ball Valve - Tank Bottom Flanged (Soft Seat)"
+        }
+      ],
+      "summary": {
+        "type": [
+          "Tank Bottom Full Port Ball Valve"
+        ],
+        "nominal_sizes": [
+          "DN25 - DN100",
+          "1\"- 4\""
+        ],
+        "pressure_range": [
+          "PN16, CL150"
+        ],
+        "temperature": [
+          "-20°C to 180°C with PTFE seats"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel"
+        ],
+        "end_connections": [
+          "Flanged"
+        ]
+      },
+      "lists": {
+        "CERTIFICATES AND APPROVALS": [
+          "PED 2014/68/EU"
+        ],
+        "STANDARDS": [
+          "Basic design according to ANSI B16.34"
+        ],
+        "SPECIAL DESIGNS": [
+          "Anti blow-out proof stem"
+        ]
+      },
+      "image": "database/sources/klinger/industrial-valve/overview/p16-khd-tb-series.png"
+    },
+    {
+      "series": "Lined Valve Series",
+      "title": "Ball Valve - Lined",
+      "pdfPages": [
+        18,
+        19
+      ],
+      "models": [
+        {
+          "code": "KHD-LB",
+          "description": "Ball Valve - Lined"
+        },
+        {
+          "code": "KHY-LB",
+          "description": "Ball Valve - Lined"
+        },
+        {
+          "code": "KSY-LGT",
+          "description": "Gate Valve - Lined"
+        },
+        {
+          "code": "KAY-LGB",
+          "description": "Globe Valve - Lined"
+        }
+      ],
+      "summary": {
+        "type": [
+          "Lined Ball Valve, Lined Butterﬂy Valve",
+          "Lined Gate Valve, Lined Globe Valve",
+          "LIned Check Valve, Lined Plug Valve",
+          "Lined Diaphragm Valve"
+        ],
+        "nominal_sizes": [
+          "DN15 - DN500",
+          "1/2\" - 20\""
+        ],
+        "pressure_range": [
+          "PN6, PN10, PN16, PN25, CL150, CL300, JIS10K"
+        ],
+        "temperature": [
+          "PTFE-lined: -29 °C to +180 °C",
+          "PFA-lined: -29 °C to +180 °C",
+          "FEP-lined: -29 °C to +150 °C",
+          "PO-lined: -10 °C to +80 °C"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel"
+        ],
+        "end_connections": [
+          "Flanged, Wafer, Lug, Double-ﬂanged"
+        ]
+      },
+      "lists": {
+        "CERTIFICATES AND APPROVALS": [
+          "PED 2014/68/EU"
+        ],
+        "PRODUCT ADVANTAGES": [
+          "PFA lining provides top corrosion resistance.",
+          "Full bore ensures high ﬂow capacity matching the pipeline.",
+          "One-piece ball-stem design prevents damage to PFA lining.",
+          "All lining parts undergo a 15KV spark test to ensure integrity.",
+          "Integral mounting pad design prevents torque inconsistencies."
+        ]
+      },
+      "image": "database/sources/klinger/industrial-valve/overview/p18-lined-valve-series.jpx"
+    },
+    {
+      "series": "KKD-82 Series",
+      "title": "Double Offset Butterfly valves are",
+      "pdfPages": [
+        20,
+        21
+      ],
+      "models": [
+        {
+          "code": "KKD-82",
+          "description": "Butterﬂy Valve - Double Offset (Soft Seat)"
+        },
+        {
+          "code": "KKD-82MS",
+          "description": "Butterﬂy Valve - Double Offset (Metal Seat)"
+        },
+        {
+          "code": "KKD-82FS",
+          "description": "Butterﬂy Valve - Double Offset (Fire Safe Seat)"
+        }
+      ],
+      "summary": {
+        "type": [
+          "Double Offset Butterﬂy Valve, Soft-seated",
+          "Metal-seated and Firesafe-seated"
+        ],
+        "nominal_sizes": [
+          "DN50 - DN1200",
+          "2\" - 48\""
+        ],
+        "pressure_range": [
+          "PN16, PN25, PN40, CL150, CL300"
+        ],
+        "temperature": [
+          "-20°C to 240°C with Soft seat",
+          "-20°C to 425°C with Metal seat"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel"
+        ],
+        "end_connections": [
+          "Wafer, Lug, Double-ﬂanged",
+          "Wafer, Lug, Double-ﬂanged"
+        ]
+      },
+      "lists": {
+        "CERTIFICATES AND APPROVALS": [
+          "ISO 10497",
+          "API 607",
+          "ISO 15848-1",
+          "PED 2014/68/EU"
+        ],
+        "SPECIAL DESIGNS": [
+          "Fire safe version",
+          "VOC (Low fugitive emission) version",
+          "Oil, grease and silicone-free",
+          "Oxygen version",
+          "Vacuum version"
+        ],
+        "PRODUCT ADVANTAGES": [
+          "Double eccentric structure reduces torque"
+        ]
+      },
+      "image": "database/sources/klinger/industrial-valve/overview/p20-kkd-82-series.jpx"
+    },
+    {
+      "series": "KKD-83 Series",
+      "title": "Triple Offset Butterfly Valves with metal",
+      "pdfPages": [
+        22,
+        23
+      ],
+      "models": [
+        {
+          "code": "KKD-83LA",
+          "description": "Butterﬂy Valve - Triple Offset Laminated Seat"
+        },
+        {
+          "code": "KKD-83MS",
+          "description": "Butterﬂy Valve - Triple Offset Solid Metal Seat"
+        },
+        {
+          "code": "KKD-83CLT",
+          "description": "Butterﬂy Valve - Triple Offset for Cryogenic Use"
+        },
+        {
+          "code": "KKD-83ES",
+          "description": "Butterﬂy Valve - Triple Offset for Fuel Exhaust"
+        }
+      ],
+      "summary": {
+        "type": [
+          "Triple Ofﬁce Butterﬂy Valve with",
+          "Laminated Seat or Metal Seat Design"
+        ],
+        "nominal_sizes": [
+          "DN50 - DN2000",
+          "2\" - 80\""
+        ],
+        "pressure_range": [
+          "PN2.5, PN6, PN10, PN16, PN25, PN40, PN63, PN100",
+          "PN160, PN250, CL150, CL300, CL600, CL900, CL1500"
+        ],
+        "temperature": [
+          "-29°C to 200°C with metal seat",
+          "-196°C to 600°C with special design seat"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel, Duplex Alloy"
+        ],
+        "end_connections": [
+          "Wafer, Lug, Double-ﬂanged, Butt-welding, Coupling, Flanged"
+        ]
+      },
+      "lists": {
+        "CERTIFICATES AND APPROVALS": [
+          "ISO 15848-1",
+          "PED 2014/68/EU"
+        ],
+        "SPECIAL DESIGNS": [
+          "Fire safe version",
+          "VOC (Low fugitive emission) version",
+          "Oil, grease and silicone-free",
+          "Oxygen version",
+          "Vacuum version",
+          "Cryogenic design",
+          "High temperature design"
+        ]
+      },
+      "image": "database/sources/klinger/industrial-valve/overview/p22-kkd-83-series.png"
+    },
+    {
+      "series": "KKD-81 Series",
+      "title": "Centric Line Butterﬂy Valve",
+      "pdfPages": [
+        24,
+        25
+      ],
+      "models": [
+        {
+          "code": "KKD-81E",
+          "description": "Butterﬂy Valve - Centric Line (Manual)"
+        },
+        {
+          "code": "KKD-81",
+          "description": "Butterﬂy Valve - Centric Line (Bare Shaft for Automation)"
+        }
+      ],
+      "summary": {
+        "type": [
+          "Concentric Butterﬂy Valve, for manul or automation-use"
+        ],
+        "nominal_sizes": [
+          "DN40 - DN1200",
+          "1½\" - 48\""
+        ],
+        "pressure_range": [
+          "PN10, PN16, CL125, CL150"
+        ],
+        "temperature": [
+          "-20°C to +80°C with NBR seat",
+          "-20°C to +120°C with EPDM seat",
+          "-10°C to +200°C with VITON seat",
+          "-20°C to +150°C with PTFE seat"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel",
+          "Ductile Iron, Gray Iron"
+        ],
+        "end_connections": [
+          "Wafer, Lug, Double-ﬂanged"
+        ]
+      },
+      "lists": {
+        "CERTIFICATES AND APPROVALS": [
+          "PED 2014/68/EU"
+        ],
+        "PRODUCT ADVANTAGES": [
+          "Suitable for use in HVAC, irrigation, industrial"
+        ]
+      },
+      "image": "database/sources/klinger/industrial-valve/overview/p24-kkd-81-series.jpx"
+    },
+    {
+      "series": "District Heating / Cooling Valves",
+      "title": "DISTRICT HEATING/",
+      "pdfPages": [
+        26,
+        27
+      ],
+      "models": [
+        {
+          "code": "KHD-FW",
+          "description": "Ball Valve - Fully Welded for District Heating"
+        },
+        {
+          "code": "KKD-FW",
+          "description": "Butterﬂy Valve - Triple Offset U-type Flexible Metal Seal"
+        },
+        {
+          "code": "KKD-83DH",
+          "description": "Butterﬂy Valve - Triple Offset Solid Metal Seated"
+        }
+      ],
+      "summary": {
+        "type": [
+          "Fully Welded Ball Valve,",
+          "Triple Offset U-Type Flexible Metal",
+          "Seal Butterﬂy Valve, Triple Offset",
+          "Solid Metal Seated Butterﬂy Valve"
+        ],
+        "nominal_sizes": [
+          "DN15 - DN2000",
+          "1/2\" - 80\""
+        ],
+        "pressure_range": [
+          "PN16, PN25, PN40, CL150, CL300"
+        ],
+        "temperature": [
+          "-20°C to 200°C"
+        ],
+        "body_material": [
+          "Carbon Steel"
+        ],
+        "end_connections": [
+          "Threaded, Double-ﬂanged, Butt-welding, Flanged",
+          "Threaded End, Welding End",
+          "Welding End, Double-ﬂanged",
+          "Buttwelding, Flange"
+        ]
+      },
+      "lists": {
+        "CERTIFICATES AND APPROVALS": [
+          "PED 2014/68/EU"
+        ],
+        "PRODUCT ADVANTAGES": [
+          "Fully welded construction avoids leakage",
+          "Lightweight and compact",
+          "Easy to install and insulate",
+          "Long service life, maintenance free",
+          "Anti-blowout stem for safety",
+          "Trunnion-mounted on larger sizes",
+          "Multiple-seal design ensures tightness",
+          "Bi-directorial tight to EN12266-1: Rate A",
+          "Designed to EN 488"
+        ]
+      },
+      "image": "database/sources/klinger/industrial-valve/overview/p26-district-heating-cooling-valves.png"
+    },
+    {
+      "series": "KSD Series",
+      "title": "The gate valve offers material and wall",
+      "pdfPages": [
+        28,
+        29
+      ],
+      "models": [
+        {
+          "code": "KSD-GTF",
+          "description": "Gate Valve - OS&Y Cast Steel"
+        },
+        {
+          "code": "KSD-NGTF",
+          "description": "Gate Valve - Non-rising Stem Cast Steel"
+        },
+        {
+          "code": "KSD-PGT",
+          "description": "Gate Valve - Pressure Sealed Cast Steel"
+        },
+        {
+          "code": "KSD-TCGT",
+          "description": "Gate Valve - Through Conduit Cast Steel"
+        },
+        {
+          "code": "KSD-FGT",
+          "description": "Gate Valve - OS&Y Forged Steel"
+        },
+        {
+          "code": "KSD-IGT",
+          "description": "Gate Valve - NRS Resilient Wedge Ductile Iron"
+        },
+        {
+          "code": "KSD-RIGT",
+          "description": "Gate Valve - Rising Stem Resilient Wedge Ductile Iron"
+        }
+      ],
+      "summary": {
+        "type": [
+          "Gate Valve"
+        ],
+        "nominal_sizes": [
+          "DN15 - DN1500",
+          "1/2\" - 48\""
+        ],
+        "pressure_range": [
+          "PN10, PN16, PN25, PN40, PN63, PN100, PN160",
+          "CL150, CL300, CL600, CL800, CL900, CL1500, CL2500"
+        ],
+        "temperature": [
+          "-29°C to 425°C*"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel, Ductile Iron"
+        ],
+        "end_connections": [
+          "Threaded, Socket-welding, Butt-welding, RTJ Flanged"
+        ]
+      },
+      "lists": {
+        "CERTIFICATES AND APPROVALS": [
+          "ISO 15848-1",
+          "PED 2014/68/EU"
+        ],
+        "PRODUCT ADVANTAGES": [
+          "Cast steel body construction providing liberal strength"
+        ]
+      },
+      "image": "database/sources/klinger/industrial-valve/overview/p28-ksd-series.png"
+    },
+    {
+      "series": "KSD-KG Series",
+      "title": "At KLINGER Die Erste, we offer a wide range of knife gate",
+      "pdfPages": [
+        30,
+        31
+      ],
+      "models": [
+        {
+          "code": "KSD-UKG",
+          "description": "Knife Gate Valve - Uni-directional"
+        },
+        {
+          "code": "KSD-OKG",
+          "description": "Knife Gate Valve - Uni-directional (Advanced)"
+        },
+        {
+          "code": "KSD-SKG",
+          "description": "Knife Gate Valve - Slurry"
+        },
+        {
+          "code": "KSD-TKG",
+          "description": "Knife Gate Valve - Through Conduit"
+        },
+        {
+          "code": "KSD-BKG",
+          "description": "Knife Gate Valve - Bi-directional"
+        }
+      ],
+      "summary": {
+        "type": [
+          "Knife Gate Valve"
+        ],
+        "nominal_sizes": [
+          "DN50 - DN900",
+          "2\" - 36\""
+        ],
+        "pressure_range": [
+          "PN10, CL150"
+        ],
+        "temperature": [
+          "-20°C to 150°C"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel, Cast Iron"
+        ],
+        "end_connections": [
+          "Wafer, Lug, Double-ﬂanged"
+        ]
+      },
+      "lists": {
+        "CERTIFICATES AND APPROVALS": [
+          "PED 2014/68/EU"
+        ],
+        "STANDARDS": [
+          "Design and test standard according to MSS-SP81",
+          "DIN EN 10204 3.1 Certiﬁcate",
+          "PED 97/23/EC; ISO 9001"
+        ],
+        "PRODUCT ADVANTAGES": [
+          "The slurry knife gate valve is designed for heavy duty to"
+        ]
+      },
+      "image": "database/sources/klinger/industrial-valve/overview/p30-ksd-kg-series.png"
+    },
+    {
+      "series": "KAD Series",
+      "title": "Globe Valve",
+      "pdfPages": [
+        32,
+        33
+      ],
+      "models": [
+        {
+          "code": "KAD-GBF",
+          "description": "Globe Valve - OS&Y Cast Steel"
+        },
+        {
+          "code": "KAD-PGB",
+          "description": "Globe Valve - Pressure Sealed Cast Steel"
+        },
+        {
+          "code": "KAD-AGB",
+          "description": "Globe Valve - Angle (T-pattern)"
+        },
+        {
+          "code": "KAD-FGB",
+          "description": "Globe Valve - OS&Y Forged Steel"
+        },
+        {
+          "code": "KAD-FYGB",
+          "description": "Globe Valve - OS&Y Y-pattern Forged Steel"
+        },
+        {
+          "code": "KAD-IGB",
+          "description": "Globe Valve - OS&Y Ductile Iron"
+        }
+      ],
+      "summary": {
+        "type": [
+          "Globe Valve"
+        ],
+        "nominal_sizes": [
+          "DN15 - DN300",
+          "1/2\" - 16\""
+        ],
+        "pressure_range": [
+          "PN10, PN16, PN25, PN40,",
+          "PN63, PN100, PN160",
+          "CL150, CL300, CL600, CL800,",
+          "CL900, CL1500, CL2500"
+        ],
+        "temperature": [
+          "-29°C to 425°C*"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel,",
+          "Ductile Iron"
+        ],
+        "end_connections": [
+          "Threaded, Socket-welding,",
+          "Butt-welding, RTJ, Flanged"
+        ]
+      },
+      "lists": {
+        "CERTIFICATES AND APPROVALS": [
+          "PED 2014/68/EU"
+        ],
+        "SPECIAL DESIGNS": [
+          "ISO 15848-1(Optional)"
+        ],
+        "PRODUCT ADVANTAGES": [
+          "Globe valves allow precise control of ﬂuid ﬂow.",
+          "Providing strong sealing, reducing leakage risks.",
+          "Suitable for high-pressure applications,"
+        ]
+      },
+      "image": "database/sources/klinger/industrial-valve/overview/p32-kad-series.png"
+    },
+    {
+      "series": "KAD-BLGB Series",
+      "title": "Bolted Bonnet long cycle life bellow globe valves",
+      "pdfPages": [
+        34,
+        35
+      ],
+      "models": [
+        {
+          "code": "KAD-BLGB",
+          "description": "Bellows Sealed Globe Valve"
+        }
+      ],
+      "summary": {
+        "type": [
+          "Bellows Sealed Globe Valve"
+        ],
+        "nominal_sizes": [
+          "DN15 - DN300",
+          "1/2\" - 16\""
+        ],
+        "pressure_range": [
+          "PN16, PN25, PN40, CL150, CL300, CL600"
+        ],
+        "temperature": [
+          "-10°C to 425°C*"
+        ],
+        "body_material": [
+          "Carbon steel, Stainless steel"
+        ],
+        "end_connections": [
+          "Flanged"
+        ]
+      },
+      "lists": {
+        "CERTIFICATES AND APPROVALS": [
+          "PED 2014/68/EU"
+        ],
+        "PRODUCT ADVANTAGES": [
+          "Bolted bonnet construction with non-rising handwheel",
+          "Non-rotating stem prevents torsion of bellows",
+          "Stem with bellow seal offers reliable tightness",
+          "Seat and disc hardfaced with Cr13",
+          "Fully enclosed spiral wound stainless + graphite gasket",
+          "Position indicator marking as standard"
+        ]
+      },
+      "image": "database/sources/klinger/industrial-valve/overview/p34-kad-blgb-series.png"
+    },
+    {
+      "series": "KRD Series",
+      "title": "2\" - 24\"",
+      "pdfPages": [
+        36,
+        37
+      ],
+      "models": [
+        {
+          "code": "KRD-SCF",
+          "description": "Check Valve - Swing Type"
+        },
+        {
+          "code": "KRD-TSPC",
+          "description": "Check Valve - Tilting Type"
+        },
+        {
+          "code": "KRD-LCF",
+          "description": "Check Valve - Lift Type"
+        },
+        {
+          "code": "KRD-PSC",
+          "description": "Check Valve - Pressure Sealed Cast Steel"
+        },
+        {
+          "code": "KRD-SWS",
+          "description": "Check Valve - Wafer Cast Steel"
+        },
+        {
+          "code": "KRD-DPC",
+          "description": "Check Valve - Dual Plate Cast Steel"
+        },
+        {
+          "code": "KRD-FSC",
+          "description": "Check Valve - Swing Type Forged Steel"
+        },
+        {
+          "code": "KRD-FLC",
+          "description": "Check Valve - Lift Type Forged Steel"
+        },
+        {
+          "code": "KRD-ISC",
+          "description": "Check Valve - Swing Type Ductile Iron"
+        },
+        {
+          "code": "KRD-ILC",
+          "description": "Check Valve - Lift Type Ductile Iron"
+        },
+        {
+          "code": "KRD-IDP",
+          "description": "Check Valve - Dual Plate Ductile Iron"
+        },
+        {
+          "code": "KRD-IBC",
+          "description": "Check Valve - Ball Type Ductile Iron"
+        }
+      ],
+      "summary": {
+        "type": [
+          "Swing Check Valve, Lift Check Valve,",
+          "Dual-plate Swing Check Valve",
+          "Ball Check Valve, Tilting Disc Check Valve"
+        ],
+        "nominal_sizes": [
+          "DN15 - DN1200",
+          "1/2\" - 66\""
+        ],
+        "pressure_range": [
+          "PN10, PN16, PN25, PN40,",
+          "PN63, PN100, PN160,",
+          "CL150, CL300, CL600, CL800,",
+          "CL900, CL1500, CL2500"
+        ],
+        "temperature": [
+          "-29°C to 425°C*"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel, Ductile Iron"
+        ],
+        "end_connections": [
+          "Threaded, Socket-welding, Butt-welding,",
+          "RTJ, Flanged, Wafer, Lug Double-ﬂanged"
+        ]
+      },
+      "lists": {
+        "CERTIFICATES AND APPROVALS": [
+          "PED 2014/68/EU"
+        ],
+        "PRODUCT ADVANTAGES": [
+          "Check valves stop reverse ﬂow, protecting"
+        ]
+      },
+      "image": "database/sources/klinger/industrial-valve/overview/p36-krd-series.png"
+    },
+    {
+      "series": "KFD Series",
+      "title": "Y Strainer",
+      "pdfPages": [
+        38,
+        39
+      ],
+      "models": [
+        {
+          "code": "KFD-YSF",
+          "description": "Y Strainer - Cast Steel"
+        },
+        {
+          "code": "KFD-FYS",
+          "description": "Y Strainer - Forged Steel"
+        },
+        {
+          "code": "KFD-IYS",
+          "description": "Y Strainer - Ductile Iron"
+        }
+      ],
+      "summary": {
+        "type": [
+          "Y Strainer"
+        ],
+        "nominal_sizes": [
+          "DN15 - DN600",
+          "1/2\" - 24\""
+        ],
+        "pressure_range": [
+          "PN10, PN16, PN25, PN40, PN63, PN100, PN160",
+          "CL150, CL300, CL600, CL800, CL900, CL1500"
+        ],
+        "temperature": [
+          "-29°C to 425°C*"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel, Ductile Iron"
+        ],
+        "end_connections": [
+          "Threaded, Flanged, Socket-welding, Butt-welding"
+        ]
+      },
+      "lists": {
+        "CERTIFICATES AND APPROVALS": [
+          "PED 2014/68/EU"
+        ],
+        "PRODUCT ADVANTAGES": [
+          "A strainer increases the permeability of the medium and"
+        ]
+      },
+      "image": "database/sources/klinger/industrial-valve/overview/p38-kfd-series.jpeg"
+    },
+    {
+      "series": "KPD Series",
+      "title": "A plug valve is a quarter-turn rotary motion manual",
+      "pdfPages": [
+        40,
+        41
+      ],
+      "models": [
+        {
+          "code": "KPD-PVF",
+          "description": "Plug Valve - Sleeved"
+        },
+        {
+          "code": "KPD-PVL",
+          "description": "Plug  Valve - Lubricated"
+        }
+      ],
+      "summary": {
+        "type": [
+          "Plug Valve"
+        ],
+        "nominal_sizes": [
+          "DN15 - DN600",
+          "1/2\" - 24\""
+        ],
+        "pressure_range": [
+          "PN16, PN40, CL150, CL300"
+        ],
+        "temperature": [
+          "-10°C to 180°C"
+        ],
+        "body_material": [
+          "Stainless Steel, Carbon Steel, Duplex Alloy"
+        ],
+        "end_connections": [
+          "Flanged"
+        ],
+        "accessories": [
+          "Extension Bracket"
+        ]
+      },
+      "lists": {
+        "CERTIFICATES AND APPROVALS": [
+          "PED 2014/68/EU"
+        ],
+        "SPECIAL DESIGNS": [
+          "Quarter-Turn Operation: The cylindrical or conical plug"
+        ]
+      },
+      "image": "database/sources/klinger/industrial-valve/overview/p40-kpd-series.jpeg"
+    }
+  ]
+}

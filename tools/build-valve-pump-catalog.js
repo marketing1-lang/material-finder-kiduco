@@ -186,6 +186,87 @@ function sanking() {
   });
 }
 
+/* ---------------- KLINGER Product Overview 2024 + Ballostar KHA (Claude bóc, xem tools/import-klinger-valve-overview.py) ---------------- */
+const KIND_VI = [
+  [/Lined/i, 'Van lót (bi, bướm, cổng, cầu, một chiều, nút, màng)'], [/Fully Welded/i, 'Van cho mạng cấp nhiệt / làm lạnh'], [/Bellows/i, 'Van cầu xếp kim loại (bellows)'],
+  [/Knife Gate/i, 'Van dao'], [/Gate Valve/i, 'Van cổng'], [/Globe/i, 'Van cầu'], [/Check Valve/i, 'Van một chiều'], [/Strainer/i, 'Lọc Y'], [/Plug Valve/i, 'Van nút'],
+  [/Butter/i, 'Van bướm'], [/Ball Valve/i, 'Van bi']
+];
+const kindOf = (type) => (KIND_VI.find(([re]) => re.test(type)) || [null, type])[1];
+const splitList = (lines) => [...new Set((lines || []).join(', ').replace(/ﬂ/g, 'fl').split(/,\s*|\s+\/\s+|\s+(?=(?:Flanged|Double-flanged)\b)/).map((s) => s.replace(/ﬂ/g, 'fl').replace(/ﬁ/g, 'fi').trim()).filter(Boolean))];
+const tempLines = (lines) => (lines || []).map((l) => {
+  const m = l.match(/([+-]?\d+)\s*°C\s*to\s*\+?(-?\d+)\s*°C/i);
+  const mx = l.match(/max(?:imum)?\s*to\s*(\d+)\s*°C/i);
+  const seat = (l.match(/with\s+(.+?)\s*seats?$/i) || l.match(/^(.+?)(?:-lined)?:\s/) || l.match(/^(.+?)\s+max/i) || [null, ''])[1];
+  return m ? { label: seat, min: Number(m[1]), max: Number(m[2]), literal: l } : mx ? { label: seat, min: null, max: Number(mx[1]), literal: l } : null;
+}).filter(Boolean);
+const pnMax = (lines) => { const v = (lines || []).join(' ').match(/PN\s?\d+(?:[.,]\d+)?/g) || []; const n = v.map((x) => Number(x.replace(/PN\s?/, '').replace(',', '.'))); return n.length ? Math.max(...n) : null; };
+function dnOf(lines) {
+  const t = (lines || []).join(' ');
+  const m = t.match(/DN\s?(\d+)\s*[-~–]\s*D?N?\s?(\d+)/i);
+  return m ? { min: Number(m[1]), max: Number(m[2]), literal: lines.join(' / ') } : null;
+}
+
+function klingerOverview(images) {
+  const d = read(path.join(IN, 'industrial-valve', 'klinger-overview-2024.json'));
+  const src = (pages) => ({ title: d.source.title, url: `${d.source.url}#page=${pages[0]}`, document: d.source.document, page: pages[0], accessedAt: '2026-11-27', notes: `trang PDF ${pages.join('–')}` });
+  return d.series.map((s) => {
+    const sm = s.summary;
+    const id = 'klinger-' + s.series.toLowerCase().replace(' series', '').replace(' / ', '-').replace(/[ /]/g, '-');
+    const temps = tempLines(sm.temperature);
+    const lists = Object.entries(s.lists || {}).filter(([, v]) => v.length).map(([k, v]) => ({ title: { 'CERTIFICATES AND APPROVALS': 'Chứng nhận', 'SPECIAL DESIGNS': 'Thiết kế đặc biệt', 'PRODUCT ADVANTAGES': 'Ưu điểm', STANDARDS: 'Tiêu chuẩn' }[k] || k, items: v }));
+    return {
+      schemaVersion: 1, id, categoryId: 'industrial-valve', brandId: 'klinger', name: `KLINGER ${s.series.replace(' Series', '')} — ${kindOf(sm.type[0])}`, model: s.series, description: sm.type.join(' '), status: 'needs-review',
+      specifications: {
+        product_level: 'family', kind: kindOf(sm.type[0]),
+        dn: dnOf(sm.nominal_sizes),
+        pressure_max_bar: null,
+        nominal_pressure: (sm.pressure_range || []).join(' '), pn_max: pnMax(sm.pressure_range),
+        temperature_c: temps.length ? { min: temps.some((x) => Number.isFinite(x.min)) ? Math.min(...temps.map((x) => x.min).filter(Number.isFinite)) : null, max: Math.max(...temps.map((x) => x.max)), literal: (sm.temperature || []).join('; '), by_material: temps.length > 1 } : null,
+        temperature_by_material: Object.fromEntries(temps.filter((x) => x.label).map((x) => [x.label, { min: x.min, max: x.max, literal: x.literal }])), temperature_basis: 'seat-or-liner',
+        materials: { body: splitList(sm.body_material), ...(sm.seat_ball_surface ? { seat: splitList(sm.seat_ball_surface.slice(1)) } : {}) },
+        connections: splitList(sm.end_connections), actuation: [], media: [],
+        accessories: splitList(sm.accessories),
+        literal_summary: sm,
+        lists,
+        tables: s.models.length ? [{ title: `Các mã trong dòng (bảng kích thước / vật liệu / cấp áp theo mã: trang PDF ${s.pdfPages[0]})`, page: s.pdfPages[0], source: src(s.pdfPages), columns: ['Mã', 'Mô tả'], rows: s.models.map((m) => [m.code, m.description]) }] : [],
+        research: { series: s.series, pdfPages: s.pdfPages }
+      },
+      applications: [],
+      sources: [src(s.pdfPages)],
+      notes: ['Khối tóm tắt chép từ KLINGER Product Overview 2024; PN / Class là cấp danh nghĩa, không phải áp suất làm việc ở mọi nhiệt độ.', ...((sm.temperature || []).some((l) => /\*/.test(l)) ? ['Nhiệt độ có dấu * : tài liệu ghi cần nêu nhiệt độ khi hỏi hàng để chọn vật liệu phù hợp.'] : []), 'Bảng theo mã (cỡ, vật liệu, cấp áp, chiều dài lắp) ở trang đầu của dòng chưa chép vì trích chữ bị đảo cột; tra trang PDF.'],
+      updatedAt: UPDATED,
+      images: images[id] ? [{ file: images[id].file, pageUrl: `${d.source.url}#page=${images[id].page}`, title: `${s.series} — ảnh trong KLINGER Product Overview (trang PDF ${images[id].page})`, local: false, ready: true }] : []
+    };
+  });
+}
+
+function klingerKha(images) {
+  const d = read(path.join(IN, 'industrial-valve', 'klinger-ballostar-kha.json'));
+  const p = d.product;
+  const src = (page) => ({ title: d.source.title, url: `${d.source.url}#page=${page}`, document: d.source.document, page, accessedAt: '2026-11-27' });
+  return {
+    schemaVersion: 1, id: p.id, categoryId: 'industrial-valve', brandId: 'klinger', name: p.name, model: p.model, description: p.productDetails.type, status: 'needs-review',
+    specifications: {
+      product_level: 'family', kind: 'Van bi',
+      dn: { min: 15, max: 125, literal: `DN ${p.productDetails.dn}` },
+      pressure_max_bar: null, nominal_pressure: `PN ${p.productDetails.pn}`, pn_max: 100,
+      temperature_c: { min: -196, max: 400, literal: `${p.productDetails.temperature} (xem đồ thị p–T trang ${p.relatedPages.pressureTemperature})` },
+      materials: { body: ['Thép đúc (M1 / VIII)', 'Thép không gỉ (M2 / Xc)', 'Duplex (M3 / Xd)'] },
+      connections: ['Mặt bích DIN EN 1092-1 / ASME B16.5', 'Hàn đối đầu DIN EN 12627', 'Ren Rp EN 10226-1 / NPT'], actuation: ['Tay gạt', 'Khí nén / điện (mặt bích ISO 5211)'], media: [],
+      literal_summary: { housing: [p.productDetails.housing], ball: [p.productDetails.ball], stem: [p.productDetails.stem], design: [p.productDetails.design], pn_note: [p.productDetails.pnNote] },
+      lists: [{ title: 'Ưu điểm', items: p.advantages.items }, { title: 'Thử nghiệm xuất xưởng', items: p.acceptanceTesting.items }, { title: 'Tự động hóa', items: [p.automation.text] }],
+      tables: [{ title: 'Các kiểu nối (kích thước theo DN: trang 12–15)', page: 12, source: src(12), columns: ['Kiểu', 'Thiết kế', 'Kết nối', 'Kích thước lắp', 'Vật liệu', 'Nhiệt độ', 'Trang'], rows: p.variants.map((v) => [v.code, v.design, v.connections, v.dimensions, v.materials, v.temperature, String(v.page)]) }],
+      research: { relatedPages: p.relatedPages }
+    },
+    applications: [],
+    sources: [src(10), ...p.variants.map((v) => src(v.page))],
+    notes: [...p.omissions, 'PN 100 chỉ áp cho một số DN (*) — xem bảng PN theo DN trang 12–15.'],
+    updatedAt: UPDATED,
+    images: []
+  };
+}
+
 /* ---------------- BƠM ---------------- */
 const rangeOf = (v) => (v && typeof v === 'object' ? (v.operator ? { min: null, max: v.value, literal: `${v.operator} ${v.value}` } : { min: v.min ?? null, max: v.max ?? null, literal: `${v.min ?? ''}–${v.max ?? ''}` }) : null);
 function yamei() {
@@ -230,7 +311,17 @@ function yamei() {
 }
 
 function build() {
-  const valves = [...klinger(), ...garlock(), ...reineke(), ...sanking()];
+  const imgFile = path.join(IN, 'industrial-valve', 'valve-images.json');
+  const images = fs.existsSync(imgFile) ? read(imgFile) : {};
+  // ảnh cắt từ PDF đã lưu (tools/extract-valve-images.py) cho các họ chưa có ảnh web
+  const withImage = (r) => {
+    const im = images[r.id];
+    if (r.images.length || !im) return r;
+    const src = r.sources.find((s) => s.page === im.page) || r.sources[0];
+    const url = src && /^https:/.test(src.url || '') ? `${src.url.split('#')[0]}#page=${im.page}` : null;
+    return { ...r, images: [{ file: im.file, ...(url ? { pageUrl: url } : { document: im.document, page: im.page }), title: `${r.model} — ${im.kind === 'catalogue-drawing' ? 'bản vẽ' : 'ảnh'} trong tài liệu hãng (trang PDF ${im.page})`, kind: im.kind || 'catalogue-photo', ready: true }] };
+  };
+  const valves = [...klinger(), klingerKha(images), ...klingerOverview(images), ...garlock(), ...reineke(), ...sanking()].map(withImage);
   const pumps = yamei();
   return { valves, pumps };
 }
@@ -243,7 +334,10 @@ function imageJobs(records) {
 /* bản ghi database: ảnh → {file, pageUrl|document} theo validator; bỏ trường tạm */
 function finalize(records) {
   return records.map((r) => {
-    const images = r.images.filter((im) => im.file && fs.existsSync(path.join(ROOT, 'app', im.file))).map((im) => ({ file: im.file, pageUrl: im.pageUrl || (r.sources.find((s) => /^https:/.test(s.url || '')) || {}).url, ...(im.url ? { sourceUrl: im.url } : {}), title: im.title || r.name, retrievedAt: '2026-11-27' }));
+    const images = r.images.filter((im) => im.file && fs.existsSync(path.join(ROOT, 'app', im.file))).map((im) => {
+      const pageUrl = im.pageUrl || (im.document ? null : (r.sources.find((s) => /^https:/.test(s.url || '')) || {}).url);
+      return { file: im.file, ...(pageUrl ? { pageUrl } : { document: im.document, page: im.page }), ...(im.url ? { sourceUrl: im.url } : {}), ...(im.kind ? { kind: im.kind } : {}), title: im.title || r.name, retrievedAt: '2026-11-27' };
+    });
     const { kiduco_listing, ...rest } = r;
     return { ...rest, images, ...(kiduco_listing ? { specifications: { ...rest.specifications, kiduco_listing } } : {}) };
   });

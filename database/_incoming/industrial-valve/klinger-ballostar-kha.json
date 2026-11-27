@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "industrial-valve",
+  "brandId": "klinger",
+  "status": "needs-review",
+  "source": {
+    "title": "KLINGER Ballostar KHA — 3-piece ball valves, catalogue 2024",
+    "url": "https://www.klinger.kfc.at/files/KLINGER_Fluid_Control/1_downloadarea-public/Catalogues%2C%20Folders/Products/c%20EN_KHA_Produktkatalog_2024%20K8%20webversion_update%2005.11.2024.pdf",
+    "document": "database/sources/klinger/industrial-valve/klinger-ballostar-kha-catalogue-2024-en.pdf"
+  },
+  "extractedBy": "Claude, 2026-11-27 — chép nguyên văn phần chữ trang 10, 12–15 (PyMuPDF). Bảng kích thước trang 12–15 không chép vì số thập phân bị đảo thứ tự ký tự khi trích chữ; tra trang PDF.",
+  "product": {
+    "id": "klinger-ballostar-kha",
+    "name": "Van bi 3 mảnh KLINGER Ballostar KHA",
+    "model": "Ballostar KHA",
+    "productDetails": { "page": 10, "type": "Three-piece ball valve", "dn": "15-125 and 1/2“-5“", "pn": "16/25/40/63/100* and ASME CLASS150/300", "pnNote": "*) see table, page 12-15 PN and DN assignment", "housing": "Cast steel, rust and acid-proof cast iron, duplex", "ball": "Special materials on demand", "stem": "Rust and acid-proof steel", "temperature": "-196 °C to +400 °C", "design": "Flanges, threaded connection, welding ends" },
+    "advantages": { "page": 10, "items": ["Maintenance-free", "Supports pressurization on both sides", "Bidirectional flow", "Ball with a cylindrical full bore", "Standard version Fire Safe certified (FF+FS)", "Standard version TA Luft certified (FF+FS)", "Standard version EN ISO 15848-1, ISO FE BH-CO2-SSA0-tRT (120°C) certified", "Unique pre-stressed and elastic sealing system", "Bidirectional sealing in accordance with EN 12266 – leakage rate A (soft seated)", "Serviceable without removal from the line", "Antistatic design in accordance with ISO 7121 / EN 1983", "Subsequent automation possible at any time (top flange in accordance with EN ISO 5211)"] },
+    "variants": [
+      { "code": "KHA-F", "design": "Flange design", "page": 12, "connections": "Flange in accordance with DIN EN 1092-1 or ASME B 16.5", "dimensions": "Face-to-face dimensions in accordance with EN 558-1, series 1 or dimensions in accordance with ANSI B16.10 CL 300", "materials": "M1 (VIII) = Carbon steel; M2 (Xc) = Stainless steel", "temperature": "-196 °C to +400 °C (see pT diagram)" },
+      { "code": "KHA-S", "design": "Welding ends", "page": 13, "connections": "Welding ends in accordance with DIN EN 12627", "dimensions": "Dimensions in accordance with DIN EN 12982, series 67 (DN 15-125)", "materials": "M1 (VIII) = Carbon steel; M2 (Xc) = Stainless steel; M3 (Xd) = Duplex", "temperature": "-196 °C to +400 °C (see pT diagram)" },
+      { "code": "KHA-SL", "design": "Welding ends long", "page": 14, "connections": "Welding ends in accordance with DIN EN 12627", "dimensions": "DN 15-40: in accordance with DIN EN 12982, series 68; DN 50-125: in accordance with manufacturer standard", "materials": "M1 (VIII) = Carbon steel; M2 (Xc) = Stainless steel", "temperature": "-196 °C to +400 °C (see pT diagram)" },
+      { "code": "KHA-G/N", "design": "Threaded connection", "page": 15, "connections": "Internal thread Rp in accordance with EN 10226-1; Internal thread in accordance with NPT ANSI B 1.20.1", "dimensions": "Face-to-face dimensions in accordance with EN 16722-114", "materials": "M1 (VIII) = Carbon steel; M2 (Xc) = Stainless steel; M3 (Xd) = Duplex", "temperature": "-196 °C to +400 °C (see pT diagram)" }
+    ],
+    "acceptanceTesting": { "page": 12, "items": ["Seat leak tightness: EN 12266-1 P12, leakage rate A", "Tightness to atmosphere: EN 12266-1 P11", "Strength: EN 12266-1 P10"] },
+    "automation": { "page": 12, "text": "Flange connection in accordance with ISO 5211, allows for direct mounting of an actuator or by means of brackets. Pneumatic and electrical actuators utilizable." },
+    "relatedPages": { "doubleBlockAndBleed": "16-19", "actuators": "20-21", "controlValve": "22-23", "pressureTemperature": "25-29", "flowKv": "30", "billOfMaterials": "31" },
+    "omissions": ["Bảng kích thước, cấp áp theo DN và khối lượng (trang 12–15) chưa chép: số thập phân bị đảo thứ tự ký tự khi trích chữ từ PDF; tra trang PDF.", "Đồ thị áp suất – nhiệt độ theo vật liệu thân và phần tử làm kín (trang 25–29) chưa số hóa."]
+  }
+}

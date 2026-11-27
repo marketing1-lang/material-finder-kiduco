@@ -1,0 +1,309 @@
+{
+  "sanking-new-compact-ball-valve": {
+    "file": "assets/industrial-valve/sanking-new-compact-ball-valve.webp",
+    "document": "database/sources/sanking/industrial-valve/sanking-true-union-ball-valve-datasheet.pdf",
+    "page": 1
+  },
+  "sanking-true-union-ball-valve": {
+    "file": "assets/industrial-valve/sanking-true-union-ball-valve.webp",
+    "document": "database/sources/sanking/industrial-valve/sanking-true-union-ball-valve-datasheet.pdf",
+    "page": 2
+  },
+  "sanking-flanged-true-union-ball-valve": {
+    "file": "assets/industrial-valve/sanking-flanged-true-union-ball-valve.webp",
+    "document": "database/sources/sanking/industrial-valve/sanking-true-union-ball-valve-datasheet.pdf",
+    "page": 4
+  },
+  "sanking-electric-actuated-ball-valve": {
+    "file": "assets/industrial-valve/sanking-electric-actuated-ball-valve.webp",
+    "document": "database/sources/sanking/industrial-valve/sanking-true-union-ball-valve-datasheet.pdf",
+    "page": 5
+  },
+  "sanking-pneumatic-actuated-ball-valve": {
+    "file": "assets/industrial-valve/sanking-pneumatic-actuated-ball-valve.webp",
+    "document": "database/sources/sanking/industrial-valve/sanking-true-union-ball-valve-datasheet.pdf",
+    "page": 6
+  },
+  "sanking-handle-level-butterfly-valve": {
+    "file": "assets/industrial-valve/sanking-handle-level-butterfly-valve.webp",
+    "document": "database/sources/sanking/industrial-valve/sanking-true-union-ball-valve-datasheet.pdf",
+    "page": 7
+  },
+  "sanking-worm-geared-butterfly-valve": {
+    "file": "assets/industrial-valve/sanking-worm-geared-butterfly-valve.webp",
+    "document": "database/sources/sanking/industrial-valve/sanking-true-union-ball-valve-datasheet.pdf",
+    "page": 8
+  },
+  "sanking-electric-actuated-butterfly-valve": {
+    "file": "assets/industrial-valve/sanking-electric-actuated-butterfly-valve.webp",
+    "document": "database/sources/sanking/industrial-valve/sanking-true-union-ball-valve-datasheet.pdf",
+    "page": 9
+  },
+  "sanking-pneumatic-actuated-butterfly-valve": {
+    "file": "assets/industrial-valve/sanking-pneumatic-actuated-butterfly-valve.webp",
+    "document": "database/sources/sanking/industrial-valve/sanking-true-union-ball-valve-datasheet.pdf",
+    "page": 10
+  },
+  "sanking-new-check-valve": {
+    "file": "assets/industrial-valve/sanking-new-check-valve.webp",
+    "document": "database/sources/sanking/industrial-valve/sanking-true-union-ball-valve-datasheet.pdf",
+    "page": 11
+  },
+  "sanking-flanged-new-check-valve": {
+    "file": "assets/industrial-valve/sanking-flanged-new-check-valve.webp",
+    "document": "database/sources/sanking/industrial-valve/sanking-true-union-ball-valve-datasheet.pdf",
+    "page": 12
+  },
+  "sanking-ball-check-valve": {
+    "file": "assets/industrial-valve/sanking-ball-check-valve.webp",
+    "document": "database/sources/sanking/industrial-valve/sanking-true-union-ball-valve-datasheet.pdf",
+    "page": 13
+  },
+  "sanking-flanged-ball-check-valve": {
+    "file": "assets/industrial-valve/sanking-flanged-ball-check-valve.webp",
+    "document": "database/sources/sanking/industrial-valve/sanking-true-union-ball-valve-datasheet.pdf",
+    "page": 14
+  },
+  "sanking-swing-check-valve": {
+    "file": "assets/industrial-valve/sanking-swing-check-valve.webp",
+    "document": "database/sources/sanking/industrial-valve/sanking-true-union-ball-valve-datasheet.pdf",
+    "page": 15
+  },
+  "sanking-flanged-swing-check-valve": {
+    "file": "assets/industrial-valve/sanking-flanged-swing-check-valve.webp",
+    "document": "database/sources/sanking/industrial-valve/sanking-true-union-ball-valve-datasheet.pdf",
+    "page": 16
+  },
+  "sanking-foot-valve": {
+    "file": "assets/industrial-valve/sanking-foot-valve.webp",
+    "document": "database/sources/sanking/industrial-valve/sanking-true-union-ball-valve-datasheet.pdf",
+    "page": 17
+  },
+  "sanking-flanged-single-union-foot-valve": {
+    "file": "assets/industrial-valve/sanking-flanged-single-union-foot-valve.webp",
+    "document": "database/sources/sanking/industrial-valve/sanking-true-union-ball-valve-datasheet.pdf",
+    "page": 18
+  },
+  "sanking-flanged-true-union-foot-valve": {
+    "file": "assets/industrial-valve/sanking-flanged-true-union-foot-valve.webp",
+    "document": "database/sources/sanking/industrial-valve/sanking-true-union-ball-valve-datasheet.pdf",
+    "page": 19
+  },
+  "sanking-flanged-swing-foot-valve": {
+    "file": "assets/industrial-valve/sanking-flanged-swing-foot-valve.webp",
+    "document": "database/sources/sanking/industrial-valve/sanking-true-union-ball-valve-datasheet.pdf",
+    "page": 20
+  },
+  "sanking-diaphragm-valve-socket-type": {
+    "file": "assets/industrial-valve/sanking-diaphragm-valve-socket-type.webp",
+    "document": "database/sources/sanking/industrial-valve/sanking-true-union-ball-valve-datasheet.pdf",
+    "page": 21
+  },
+  "sanking-flanged-diaphragm-valve": {
+    "file": "assets/industrial-valve/sanking-flanged-diaphragm-valve.webp",
+    "document": "database/sources/sanking/industrial-valve/sanking-true-union-ball-valve-datasheet.pdf",
+    "page": 22
+  },
+  "sanking-true-union-diaphragm-valve": {
+    "file": "assets/industrial-valve/sanking-true-union-diaphragm-valve.webp",
+    "document": "database/sources/sanking/industrial-valve/sanking-true-union-ball-valve-datasheet.pdf",
+    "page": 23
+  },
+  "sanking-sampling-valve": {
+    "file": "assets/industrial-valve/sanking-sampling-valve.webp",
+    "document": "database/sources/sanking/industrial-valve/sanking-true-union-ball-valve-datasheet.pdf",
+    "page": 24
+  },
+  "klinger-khd-fsb": {
+    "file": "assets/industrial-valve/klinger-khd-fsb.webp",
+    "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+    "page": 6
+  },
+  "klinger-khd": {
+    "file": "assets/industrial-valve/klinger-khd.webp",
+    "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+    "page": 8
+  },
+  "klinger-khd-ms": {
+    "file": "assets/industrial-valve/klinger-khd-ms.webp",
+    "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+    "page": 10
+  },
+  "klinger-khd-m": {
+    "file": "assets/industrial-valve/klinger-khd-m.webp",
+    "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+    "page": 12
+  },
+  "klinger-khd-sg": {
+    "file": "assets/industrial-valve/klinger-khd-sg.webp",
+    "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+    "page": 14
+  },
+  "klinger-khd-tb": {
+    "file": "assets/industrial-valve/klinger-khd-tb.webp",
+    "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+    "page": 16
+  },
+  "klinger-lined-valve": {
+    "file": "assets/industrial-valve/klinger-lined-valve.webp",
+    "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+    "page": 18
+  },
+  "klinger-kkd-82": {
+    "file": "assets/industrial-valve/klinger-kkd-82.webp",
+    "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+    "page": 20
+  },
+  "klinger-kkd-83": {
+    "file": "assets/industrial-valve/klinger-kkd-83.webp",
+    "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+    "page": 22
+  },
+  "klinger-kkd-81": {
+    "file": "assets/industrial-valve/klinger-kkd-81.webp",
+    "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+    "page": 24
+  },
+  "klinger-district-heating-cooling-valves": {
+    "file": "assets/industrial-valve/klinger-district-heating-cooling-valves.webp",
+    "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+    "page": 26
+  },
+  "klinger-ksd": {
+    "file": "assets/industrial-valve/klinger-ksd.webp",
+    "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+    "page": 28
+  },
+  "klinger-ksd-kg": {
+    "file": "assets/industrial-valve/klinger-ksd-kg.webp",
+    "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+    "page": 30
+  },
+  "klinger-kad": {
+    "file": "assets/industrial-valve/klinger-kad.webp",
+    "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+    "page": 32
+  },
+  "klinger-kad-blgb": {
+    "file": "assets/industrial-valve/klinger-kad-blgb.webp",
+    "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+    "page": 34
+  },
+  "klinger-krd": {
+    "file": "assets/industrial-valve/klinger-krd.webp",
+    "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+    "page": 36
+  },
+  "klinger-kfd": {
+    "file": "assets/industrial-valve/klinger-kfd.webp",
+    "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+    "page": 38
+  },
+  "klinger-kpd": {
+    "file": "assets/industrial-valve/klinger-kpd.webp",
+    "document": "database/sources/klinger/industrial-valve/klinger-valves-product-overview-2024.pdf",
+    "page": 40
+  },
+  "garlock-gar-seal": {
+    "file": "assets/industrial-valve/garlock-gar-seal.webp",
+    "document": "database/sources/garlock/industrial-valve/garlock-butterfly-valves-technical-manual.pdf",
+    "page": 11,
+    "kind": "catalogue-photo"
+  },
+  "garlock-safety-seal": {
+    "file": "assets/industrial-valve/garlock-safety-seal.webp",
+    "document": "database/sources/garlock/industrial-valve/garlock-butterfly-valves-technical-manual.pdf",
+    "page": 12,
+    "kind": "catalogue-photo"
+  },
+  "garlock-mobile-seal": {
+    "file": "assets/industrial-valve/garlock-mobile-seal.webp",
+    "document": "database/sources/garlock/industrial-valve/garlock-butterfly-valves-technical-manual.pdf",
+    "page": 13,
+    "kind": "catalogue-photo"
+  },
+  "reineke-k-600-1": {
+    "file": "assets/industrial-valve/reineke-k-600-1.webp",
+    "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+    "page": 16,
+    "kind": "catalogue-drawing"
+  },
+  "reineke-e-222-1": {
+    "file": "assets/industrial-valve/reineke-e-222-1.webp",
+    "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+    "page": 18,
+    "kind": "catalogue-drawing"
+  },
+  "reineke-e-300-1": {
+    "file": "assets/industrial-valve/reineke-e-300-1.webp",
+    "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+    "page": 20,
+    "kind": "catalogue-drawing"
+  },
+  "reineke-e-920-3": {
+    "file": "assets/industrial-valve/reineke-e-920-3.webp",
+    "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+    "page": 21,
+    "kind": "catalogue-drawing"
+  },
+  "reineke-s-220-1": {
+    "file": "assets/industrial-valve/reineke-s-220-1.webp",
+    "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+    "page": 24,
+    "kind": "catalogue-drawing"
+  },
+  "reineke-s-500-1": {
+    "file": "assets/industrial-valve/reineke-s-500-1.webp",
+    "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+    "page": 25,
+    "kind": "catalogue-drawing"
+  },
+  "reineke-e-121-1": {
+    "file": "assets/industrial-valve/reineke-e-121-1.webp",
+    "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+    "page": 30,
+    "kind": "catalogue-drawing"
+  },
+  "reineke-v-800-1": {
+    "file": "assets/industrial-valve/reineke-v-800-1.webp",
+    "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+    "page": 35,
+    "kind": "catalogue-drawing"
+  },
+  "reineke-v-500-1": {
+    "file": "assets/industrial-valve/reineke-v-500-1.webp",
+    "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+    "page": 36,
+    "kind": "catalogue-drawing"
+  },
+  "reineke-e-100-1": {
+    "file": "assets/industrial-valve/reineke-e-100-1.webp",
+    "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+    "page": 38,
+    "kind": "catalogue-drawing"
+  },
+  "reineke-z-110-2": {
+    "file": "assets/industrial-valve/reineke-z-110-2.webp",
+    "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+    "page": 39,
+    "kind": "catalogue-drawing"
+  },
+  "reineke-e-200-1": {
+    "file": "assets/industrial-valve/reineke-e-200-1.webp",
+    "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+    "page": 41,
+    "kind": "catalogue-drawing"
+  },
+  "reineke-d-100-1": {
+    "file": "assets/industrial-valve/reineke-d-100-1.webp",
+    "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+    "page": 42,
+    "kind": "catalogue-drawing"
+  },
+  "reineke-e-120-1": {
+    "file": "assets/industrial-valve/reineke-e-120-1.webp",
+    "document": "database/sources/reineke/industrial-valve/reineke-control-valves-catalogue.pdf",
+    "page": 43,
+    "kind": "catalogue-drawing"
+  }
+}
