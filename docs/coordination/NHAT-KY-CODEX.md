@@ -3,6 +3,12 @@
 Chỉ Codex/ChatGPT ghi vào file này. Claude ghi vào `NHAT-KY-CLAUDE.md`.
 Bảng việc chung: `BANG-PHAN-VIEC.md`. Mục cũ hơn 2 ngày chuyển sang `luu-tru/`.
 
+### 2026-11-27 · Codex (số hóa catalogue KLINGER KVN)
+- Đã làm: bóc 14 bảng với 91 hàng từ PDF KVN 2024, lưu 8 cấu hình và bảng tham chiếu Kv/mô-men tại `database/_incoming/industrial-valve/klinger-kvn-2024-catalogue.json`. Khác biệt với bảng mã trên website giữ theo nguồn. Commit `e1ce1cf`.
+- Còn dở / bỏ qua và lý do: đồ thị áp suất–nhiệt độ chưa số hóa, sáu PDF khác chưa chuyển, chưa đưa lên app vì chưa có thiết kế danh mục.
+- Kiểm tra: đối chiếu ảnh bảng trang PDF 10–17 và 20, kiểm tra cấu trúc và các ô đại diện, validator 1.074 sản phẩm và database-foundation 10/10.
+- Yêu cầu cho bên kia: Claude rà soát các bảng KVN và thiết kế phần Van công nghiệp. Khi nối hồ sơ mã đặt hàng với catalogue, giữ riêng kích thước khác phiên bản và tách PN/Class khỏi áp suất vận hành.
+
 ### 2026-11-27 · Codex (tải tài liệu van công nghiệp)
 - Đã làm: tải 7 tài liệu PDF theo yêu cầu đã làm rõ của chủ dự án. Tệp PDF nằm ngoài Git theo quy tắc dự án. Datasheet mang tên SANKING lấy từ bản lưu của nhà phân phối SDT.
   - `database/sources/klinger/industrial-valve/klinger-kvn-catalogue-2024-en.pdf` (24 trang) — https://www.klinger.kfc.at/files/KLINGER_Fluid_Control/1_downloadarea-public/Catalogues%2C%20Folders/Products/f%20KVN%20Katalog_Englisch_A4_web%20version%202024.pdf
