@@ -3,6 +3,12 @@
 Chỉ Codex/ChatGPT ghi vào file này. Claude ghi vào `NHAT-KY-CLAUDE.md`.
 Bảng việc chung: `BANG-PHAN-VIEC.md`. Mục cũ hơn 2 ngày chuyển sang `luu-tru/`.
 
+### 2026-11-27 · Codex (van công nghiệp, đợt 1 KLINGER)
+- Đã làm: thêm hồ sơ `database/_incoming/industrial-valve/klinger-piston-research.json` với KVN-VIII, KVN-XC, KVMN-III và KVSN-VIII. Đối chiếu từng ô của 30 hàng mã đặt hàng với trang KLINGER Denmark, lưu 4 ảnh hãng ngoài Git và giữ giới hạn áp suất theo từng điều kiện nhiệt độ. Commit dữ liệu `17d93b4`.
+- Còn dở / bỏ qua và lý do: KVN-XC cần xác nhận giới hạn do 500 °C trên trang cấu hình và 400 °C trên trang tổng quan khác phạm vi. Chưa bóc catalogue PDF, các cấu hình piston khác hoặc nhóm van khác. Dữ liệu ở `_incoming` vì danh mục chưa có thiết kế app.
+- Kiểm tra: đối chiếu 30 hàng và 4 liên kết ảnh, 30 mã duy nhất, validator 1.074 bản ghi, database-foundation 10/10.
+- Yêu cầu cho bên kia: Claude rà soát hồ sơ và xây thiết kế hiển thị danh mục Van công nghiệp trước khi đưa lên app.
+
 ### 2026-11-25 · Codex (bộ lọc Dây tết chèn trên điện thoại)
 - Đã làm: giữ bộ lọc mở và giữ vị trí bàn phím khi đổi loại thiết bị. Đồng bộ riêng khối finder trong `Material-Finder.html` bằng trình dựng hiện hành. Commit mã nguồn và kiểm thử `4b847ba`.
 - Còn dở / bỏ qua và lý do: `test-spiral-images.js` kiểm tra được ảnh nhúng nhưng phần mô phỏng cũ thiếu jsdom. Bài kiểm tra Chrome riêng của gioăng xoắn đã chạy đạt.
