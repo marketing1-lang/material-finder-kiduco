@@ -31,6 +31,7 @@ node tools/build-<dòng>-data.js                    # dòng mới: chạy builde
 node tools/build-display-translations.js           # nếu sửa translations.vi.json chế độ display
 node tools/build/build-stock-policy.js             # sinh lại khối tồn kho trong app/app.js
 node tools/build/build-standalone-html.js          # dựng Material-Finder.html hoàn toàn từ app/index.template + app/ (--check: chỉ kiểm tra)
+node tools/build/build-web-folder.js               # dựng dist/web/ (web nhiều file, mỗi file ≤ 25 MB) để kéo thả lên Cloudflare Pages; không đưa vào git
 node tools/run-tests.js                            # validator + toàn bộ tools/tests + mọi tools/test-*.js (lần lượt)
 node tools/run-tests.js --nhanh                   # bỏ bài giao diện chạy Chrome; thêm tên dòng để lọc, vd. `node tools/run-tests.js cardan`
 ```

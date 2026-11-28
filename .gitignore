@@ -1,5 +1,6 @@
 # File sinh (dựng lại bằng tools/build/build-standalone-html.js)
 /Material-Finder.html
+/dist/
 
 # Tài liệu gốc dạng nhị phân: chỉ lưu trên máy, không đưa vào git
 # (xem docs/superpowers/specs/2026-11-17-web-tra-cuu-online-design.md, mục 6)

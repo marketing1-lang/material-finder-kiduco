@@ -34,7 +34,7 @@ Phải đọc theo thứ tự:
 - Bản ghi chưa chắc chắn phải dùng `status: "needs-review"`.
 - Không di chuyển dữ liệu cũ sang database mới nếu nhiệm vụ không yêu cầu rõ việc migration.
 - Không xóa tài liệu nguồn hoặc dữ liệu cũ khi chưa có yêu cầu rõ ràng.
-- Không tạo thêm file `.html`; chỉ giữ `Material-Finder.html` ở thư mục gốc.
+- Không tạo thêm file `.html`; chỉ giữ `Material-Finder.html` ở thư mục gốc. Ngoại lệ duy nhất: thư mục sinh `dist/web/` (bản web nhiều file cho Cloudflare Pages / hosting tĩnh, dựng bằng `node tools/build/build-web-folder.js`, không đưa vào git, không sửa tay).
 - Không ghi báo cáo JSON hoặc Markdown mới vào thư mục gốc.
 
 ## Phối hợp giữa các AI

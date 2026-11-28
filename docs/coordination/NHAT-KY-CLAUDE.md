@@ -13,6 +13,27 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-11-28 · Claude (bản web nhiều file `dist/web/` cho Cloudflare Pages)
+- Đã làm:
+  - Chủ dự án hỏi đưa lên Cloudflare. `Material-Finder.html` 32 MB vượt giới hạn 25 MB/file của Cloudflare Pages.
+  - Chủ dự án đồng ý thêm một lệnh dựng riêng: `node tools/build/build-web-folder.js` → `dist/web/`.
+    - Lệnh chỉ đọc `app/`: CSS / JS / ảnh thành file riêng, kèm băm nội dung `?h=` để trình duyệt nạp bản mới.
+    - `runtime.js` cho `EMBEDDED_ASSETS` trỏ về chính file ảnh.
+    - Không chép `app/sources`. Có thêm `_headers` (noindex, `index.html` no-cache).
+    - Kết quả: 778 file, 26,6 MB, file lớn nhất `materials-data.js` 4 MB.
+  - Bản một file và mọi dữ liệu giữ nguyên.
+  - `AGENTS.md` thêm ngoại lệ `.html` duy nhất cho `dist/web/` (chủ dự án duyệt). `.gitignore` thêm `/dist/`. `workspace-layout.test.js` bỏ qua `dist`. `database/README.md` thêm lệnh.
+- Còn dở / bỏ qua:
+  - Chưa tạo tài khoản / project Cloudflare, chưa bật đăng nhập Cloudflare Access: việc của chủ dự án / IT.
+  - Ngoài phạm vi việc này, ghi lại để biết:
+    - 86 đường dẫn ảnh trong dữ liệu cũ trỏ tới file không có trong `app/` (gland-packing, materials pages).
+    - `shaft-coupling-data.js` tự nhúng ảnh base64.
+- Kiểm tra:
+  - `tools/tests/web-folder.test.js` 4 test.
+  - `tools/test-web-folder-ui.js` (cổng 9354): phục vụ `dist/web` qua HTTP, mở cả 36 dòng sản phẩm, không lỗi JS, không file nào trong `app/` bị rơi, 62 ảnh van là file riêng.
+  - `node tools/run-tests.js`: 37/37 bước đạt.
+- Yêu cầu cho bên kia: khi thêm dòng mới, chạy thêm `node tools/build/build-web-folder.js` nếu cần cập nhật bản web; không sửa tay `dist/`.
+
 ### 2026-11-27 · Claude (rà soát toàn diện ảnh + thông số van và bơm Yamei)
 - Đã làm (chủ dự án: "hình ảnh và thông số hình như còn chưa chính xác hoặc thiếu quá nhiều, tiến hành kiểm tra 2 mục trên toàn diện"):
   - **Van KLINGER: thêm 19 họ** từ 2 PDF Codex đã tải nhưng chưa bóc:
