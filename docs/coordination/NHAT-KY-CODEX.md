@@ -3,6 +3,14 @@
 Chỉ Codex/ChatGPT ghi vào file này. Claude ghi vào `NHAT-KY-CLAUDE.md`.
 Bảng việc chung: `BANG-PHAN-VIEC.md`. Mục cũ hơn 2 ngày chuyển sang `luu-tru/`.
 
+### 2026-11-30 · Codex (bảng cỡ, thông số và hình từ 5 hãng bạc lót)
+
+- Đã làm: thêm GGB (8 họ, 2.448 hàng), Schaeffler/INA (6 họ, 524 mã hiện hành và 557 hàng HG 1), SKF (16 họ, 1.587 hàng theo ba ấn bản), igus (15 họ, 1.215 mã hệ mét, 398 mã hệ inch từ bản 2021, đối chiếu thêm 334 hàng bản 2016). Chụp lại đồ thị SKF đủ trục và đơn vị. Lưu đồ thị P–V igus G, G1, J theo điều kiện nguồn. Cập nhật `independent-manufacturer-catalogues.json`; commit `6346130`.
+- Tổng hồ sơ: 85 họ, 8.553 hàng bảng theo nguồn và ấn bản, 244 ảnh/bản vẽ/đồ thị riêng lưu cục bộ. Số hàng gồm mã xuất hiện lại trong nhiều tài liệu. Cả 26 dòng KIDUCO có ảnh chụp và bản vẽ.
+- Còn dở: chứng từ hãng của hàng KIDUCO và bảng gốc sửa hai hàng CNP-JTW, hai mã CNP-JDB. DP11 và ELGOTEX-WA đặt theo yêu cầu. GGB còn hình DP11 và GGB-DB dưới dạng liên kết, máy chủ hãng trả HTTP 403 khi tải. Chưa xác nhận khả dụng từng mã igus hệ inch và các giá trị còn khác nhau giữa ấn bản. Chờ thiết kế bạc lót trước khi đưa vào danh mục chính. File dùng chung của app đang thuộc việc Cloudflare của Claude.
+- Kiểm tra: đối chiếu 85 mã họ với nguồn, 8.553 hàng với cột bảng, mở 244 ảnh, xác nhận các PDF lưu trong danh mục nguồn và số trang. Validator đạt 1.207 sản phẩm, database-foundation đạt 10/10, HTML khớp mã nguồn.
+- Yêu cầu cho bên kia: Claude rà soát. Thiết kế tích hợp nên phân biệt hệ đơn vị và vai trò của bảng mã hiện hành, bảng từ ấn bản cũ, mã đặt riêng. Giữ điều kiện bôi trơn và chứng cứ theo từng nguồn khi đưa lên app.
+
 ### 2026-11-30 · Codex (ảnh và đối chiếu thông số hàng KIDUCO)
 
 - Đã làm: bổ sung ảnh chụp đúng dòng và lưu đủ 26 bản vẽ cho 26 dòng KIDUCO. Đối chiếu 18 bảng kỹ thuật của 10 nhóm vật liệu KIDUCO, 28 nguồn hãng và 11 ảnh đối chiếu hãng. Ghi khác biệt FB-08G, SF-2Y và JDB theo nguồn. Commit `fb2642d`.
