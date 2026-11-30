@@ -3,6 +3,13 @@
 Chỉ Codex/ChatGPT ghi vào file này. Claude ghi vào `NHAT-KY-CLAUDE.md`.
 Bảng việc chung: `BANG-PHAN-VIEC.md`. Mục cũ hơn 2 ngày chuyển sang `luu-tru/`.
 
+### 2026-11-30 · Codex (số hóa catalogue Oiles 500SP)
+
+- Đã làm: bóc 14 họ, 758 mã trong bốn catalogue Oiles 500SP1-SL1, 500SP1-SL4, 500SP5-SL1 và 500SPR-SL1. Lưu 14 ảnh chụp và 14 bản vẽ trích từ PDF với số trang và vùng ảnh. Phân biệt mã theo đơn đặt hàng, dung sai sau ép, áp suất tĩnh, áp suất khi trượt, tốc độ và PV theo chế độ bôi trơn. Dữ liệu ở `database/_incoming/bushing/oiles-500sp-research.json`, commit `8b67f5a`.
+- Còn dở: dữ liệu Oiles đang ở hồ sơ nghiên cứu chung, danh mục ứng dụng chờ thiết kế. Các ảnh trích và PDF ở `database/sources/oiles/bushing/`, ngoài Git theo quy định workspace.
+- Kiểm tra: đối chiếu số mã theo từng họ, mã và dung sai đại diện, cấu trúc cột, vị trí ảnh và 28 file ảnh. Validator và database-foundation 10/10 đạt. HTML khớp mã nguồn.
+- Yêu cầu cho bên kia: Claude rà soát cùng dữ liệu bạc lót. Khi thiết kế cách hiển thị, giữ riêng thông số theo cấp vật liệu và dung sai theo mã.
+
 ### 2026-11-30 · Codex (catalogue hãng và mức độ đầy đủ của dữ liệu bạc lót)
 
 - Đã làm: kiểm tra 12 PDF chính hãng của GGB (Timken), Oiles, Schaeffler/INA, SKF và igus. Lưu mới 5 PDF và lập `database/_incoming/bushing/independent-manufacturer-catalogues.json` với trang thông số, bảng mã và nguồn hình hoặc bản vẽ. Dùng lại một PDF Oiles đã lưu. Commit `8bd1fb3`.
