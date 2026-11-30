@@ -1,0 +1,340 @@
+{
+ "schemaVersion": 1,
+ "brandId": "marzorati",
+ "publisher": "Marzorati Sistemi di Trasmissione (marzorati.it, mục Downloads)",
+ "series": {
+  "ra": {
+   "document": "database/sources/marzorati/gear-motor/marzorati-ra-ita.pdf",
+   "url": "https://www.marzorati.it/gestione/allegati/ra-ita.pdf",
+   "sizes": [
+    "2005",
+    "2010",
+    "2020",
+    "2040",
+    "2080",
+    "2160",
+    "2320",
+    "2640"
+   ],
+   "ratios": [
+    0.5,
+    0.67,
+    1.0,
+    1.5,
+    2.0,
+    3.0,
+    4.0,
+    5.0
+   ],
+   "gammas": [
+    "N",
+    "P",
+    "D",
+    "C",
+    "V",
+    "X",
+    "H",
+    "K"
+   ],
+   "technical": {
+    "housing": "ghisa grigia o sferoidale. (Altri metalli disponibili solo su richiesta",
+    "literal": "www.marzorati.it CASSA ghisa grigia o sferoidale. (Altri metalli disponibili solo su richiesta come optional speciale). 8 Taglie costruttive: 2005 – 2010 – 2020 – 2040 – 2080 – 2160 – 2320 – 2640 8 Rapporti di trasmissione: - 6 rapporti di riduzione di velocità - 2 rapporti di moltiplicazione di velocità INGRANAGGI coppie coniche a dentatura spiroidale GLEASON, carbocementate qualità AGMA Q11. CUSCINETTI radiali a sfere, radiali a contatti obliqui, a rulli conici, a rulli cilindrici. ALBERI acciaio da bonifica. (Acciaio INOX disponibile solo su richiesta) TENUTE mescola in gomma nitrilica NBR.  Disponibili come optional tenute con mescola in gomma fluorurata FPM-Viton oppure con mescola in gomma siliconica SIL. LUBRIFICAZIONE olio sintetico viscosità 40°C 141 mm/s, olio sintetico viscosità 40°C 220 mm/s, olio alimentare omologato H1. Altri lubrificanti per applicazioni speciali su richiesta. RENDIMENTO variabile a seconda del prodotto e dei parametri di progetto nell’intervallo [91% - 99 %]. CARATTERISTICHE TECNICHE 8"
+   },
+   "rows": [
+    {
+     "size": "2005",
+     "thermal_kw_by_ambient_c": {
+      "0": 4.32,
+      "10": 4.03,
+      "20": 3.6,
+      "30": 3.25,
+      "40": 2.88,
+      "50": 2.3,
+      "60": 1.44
+     },
+     "gamma_n_shaft_mm": 14.0,
+     "gamma_n_torque_max_nm": 32.0,
+     "gamma_p_shaft_mm": 20.0,
+     "gamma_p_torque_max_nm": 78.0,
+     "mass_kg": 3.5
+    },
+    {
+     "size": "2010",
+     "thermal_kw_by_ambient_c": {
+      "0": 8.17,
+      "10": 7.62,
+      "20": 6.81,
+      "30": 6.15,
+      "40": 5.45,
+      "50": 4.36,
+      "60": 2.72
+     },
+     "gamma_n_shaft_mm": 22.0,
+     "gamma_n_torque_max_nm": 104.0,
+     "gamma_p_shaft_mm": 35.0,
+     "gamma_p_torque_max_nm": 421.0,
+     "mass_kg": 9.0
+    },
+    {
+     "size": "2020",
+     "thermal_kw_by_ambient_c": {
+      "0": 13.2,
+      "10": 12.3,
+      "20": 11.0,
+      "30": 9.97,
+      "40": 8.82,
+      "50": 7.06,
+      "60": 4.41
+     },
+     "gamma_n_shaft_mm": 32.0,
+     "gamma_n_torque_max_nm": 322.0,
+     "gamma_p_shaft_mm": 40.0,
+     "gamma_p_torque_max_nm": 628.0,
+     "mass_kg": 18.0
+    },
+    {
+     "size": "2040",
+     "thermal_kw_by_ambient_c": {
+      "0": 19.5,
+      "10": 18.2,
+      "20": 16.3,
+      "30": 14.7,
+      "40": 13.0,
+      "50": 10.4,
+      "60": 6.5
+     },
+     "gamma_n_shaft_mm": 42.0,
+     "gamma_n_torque_max_nm": 630.0,
+     "gamma_p_shaft_mm": 50.0,
+     "gamma_p_torque_max_nm": 1064.0,
+     "mass_kg": 32.0
+    },
+    {
+     "size": "2080",
+     "thermal_kw_by_ambient_c": {
+      "0": 29.8,
+      "10": 27.8,
+      "20": 24.8,
+      "30": 22.4,
+      "40": 19.8,
+      "50": 15.8,
+      "60": 9.9
+     },
+     "gamma_n_shaft_mm": 55.0,
+     "gamma_n_torque_max_nm": 1413.0,
+     "gamma_p_shaft_mm": 60.0,
+     "gamma_p_torque_max_nm": 1839.0,
+     "mass_kg": 60.0
+    },
+    {
+     "size": "2160",
+     "thermal_kw_by_ambient_c": {
+      "0": 47.7,
+      "10": 44.6,
+      "20": 39.5,
+      "30": 35.8,
+      "40": 31.6,
+      "50": 25.2,
+      "60": 15.8
+     },
+     "gamma_n_shaft_mm": 65.0,
+     "gamma_n_torque_max_nm": 2361.0,
+     "gamma_p_shaft_mm": 75.0,
+     "gamma_p_torque_max_nm": 3633.0,
+     "mass_kg": 114.0
+    },
+    {
+     "size": "2320",
+     "thermal_kw_by_ambient_c": {
+      "0": 78.7,
+      "10": 73.4,
+      "20": 65.1,
+      "30": 58.9,
+      "40": 52.1,
+      "50": 41.4,
+      "60": 26.0
+     },
+     "gamma_n_shaft_mm": 75.0,
+     "gamma_n_torque_max_nm": 3633.0,
+     "gamma_p_shaft_mm": 90.0,
+     "gamma_p_torque_max_nm": 6274.0,
+     "mass_kg": 220.0
+    },
+    {
+     "size": "2640",
+     "thermal_kw_by_ambient_c": {
+      "0": 132.5,
+      "10": 123.6,
+      "20": 109.5,
+      "30": 99.2,
+      "40": 87.6,
+      "50": 69.6,
+      "60": 43.8
+     },
+     "gamma_n_shaft_mm": 90.0,
+     "gamma_n_torque_max_nm": 6274.0,
+     "gamma_p_shaft_mm": 100.0,
+     "gamma_p_torque_max_nm": 8612.0,
+     "mass_kg": 416.0
+    }
+   ],
+   "pages": {
+    "order": 5,
+    "tech": 8,
+    "thermal": 29,
+    "torque": 31,
+    "curves": "12–27"
+   }
+  },
+  "nra": {
+   "document": "database/sources/marzorati/gear-motor/marzorati-nra-ita.pdf",
+   "url": "https://www.marzorati.it/gestione/allegati/nra-ita.pdf",
+   "sizes": [
+    "100",
+    "125",
+    "150",
+    "170",
+    "210"
+   ],
+   "ratios": [
+    0.5,
+    0.57,
+    0.67,
+    0.8,
+    1.0,
+    1.25,
+    1.5,
+    1.75,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    5.0,
+    6.0
+   ],
+   "gammas": [
+    "N",
+    "P",
+    "C",
+    "V",
+    "X",
+    "H"
+   ],
+   "technical": {
+    "housing": "ghisa grigia o sferoidale. (Altri metalli disponibili solo su richiesta",
+    "literal": "www.marzorati.it CASSA ghisa grigia o sferoidale. (Altri metalli disponibili solo su richiesta come optional speciale). 2 serie: - serie standard - serie “F” ad alte prestazioni 5 Taglie costruttive: - 100 - 125 -150 -170 -210 15 Rapporti di trasmissione: - 11 rapporti di riduzione di velocità - 4 rapporti di moltiplicazione di velocità INGRANAGGI coppie coniche a dentatura spiroidale GLEASON, carbocementate qualità AGMA Q11. CUSCINETTI radiali a sfere, radiali a contatti obliqui, a rulli conici, a rulli cilindrici. ALBERI acciaio da bonifica. (Acciaio INOX disponibile solo su richiesta) TENUTE mescola in gomma nitrilica NBR.  Disponibili come optional tenute con mescola in gomma fluorurata FPM-Viton oppure con mescola in gomma siliconica SIL. LUBRIFICAZIONE olio sintetico viscosità 40°C 141 mm/s, olio sintetico viscosità 40°C 220 mm/s, olio alimentare omologato H1. Altri lubrificanti per applicazioni speciali su richiesta. RENDIMENTO variabile a seconda del prodotto e dei parametri di progetto nell’intervallo [91% - 99 %]. CARATTERISTICHE TECNICHE 10"
+   },
+   "rows": [
+    {
+     "size": "100",
+     "thermal_kw_by_ambient_c": {
+      "0": 4.32,
+      "10": 4.03,
+      "20": 3.6,
+      "30": 3.25,
+      "40": 2.88,
+      "50": 2.3,
+      "60": 1.44
+     },
+     "gamma_n_shaft_mm": 14.0,
+     "gamma_n_torque_max_nm": 32.0,
+     "gamma_p_shaft_mm": 20.0,
+     "gamma_p_torque_max_nm": 78.0,
+     "mass_kg": 4.4
+    },
+    {
+     "size": "125",
+     "thermal_kw_by_ambient_c": {
+      "0": 8.17,
+      "10": 7.62,
+      "20": 6.81,
+      "30": 6.15,
+      "40": 5.45,
+      "50": 4.36,
+      "60": 2.72
+     },
+     "gamma_n_shaft_mm": 22.0,
+     "gamma_n_torque_max_nm": 104.0,
+     "gamma_p_shaft_mm": 35.0,
+     "gamma_p_torque_max_nm": 421.0,
+     "mass_kg": 9.3
+    },
+    {
+     "size": "150",
+     "thermal_kw_by_ambient_c": {
+      "0": 13.2,
+      "10": 12.3,
+      "20": 11.0,
+      "30": 9.97,
+      "40": 8.82,
+      "50": 7.06,
+      "60": 4.41
+     },
+     "gamma_n_shaft_mm": 32.0,
+     "gamma_n_torque_max_nm": 322.0,
+     "gamma_p_shaft_mm": 40.0,
+     "gamma_p_torque_max_nm": 628.0,
+     "mass_kg": 18.8
+    },
+    {
+     "size": "170",
+     "thermal_kw_by_ambient_c": {
+      "0": 19.5,
+      "10": 18.2,
+      "20": 16.3,
+      "30": 14.7,
+      "40": 13.0,
+      "50": 10.4,
+      "60": 6.5
+     },
+     "gamma_n_shaft_mm": 42.0,
+     "gamma_n_torque_max_nm": 630.0,
+     "gamma_p_shaft_mm": 50.0,
+     "gamma_p_torque_max_nm": 1064.0,
+     "mass_kg": 35.0
+    },
+    {
+     "size": "210",
+     "thermal_kw_by_ambient_c": {
+      "0": 29.8,
+      "10": 27.8,
+      "20": 24.8,
+      "30": 22.4,
+      "40": 19.8,
+      "50": 15.8,
+      "60": 9.9
+     },
+     "gamma_n_shaft_mm": 55.0,
+     "gamma_n_torque_max_nm": 1413.0,
+     "gamma_p_shaft_mm": 60.0,
+     "gamma_p_torque_max_nm": 1839.0,
+     "mass_kg": 69.8
+    }
+   ],
+   "pages": {
+    "order": 7,
+    "tech": 10,
+    "thermal": 29,
+    "torque": 32,
+    "curves": "14–28"
+   }
+  },
+  "hygienic": {
+   "document": "database/sources/marzorati/gear-motor/marzorati-wr-italiano.pdf",
+   "url": "https://www.marzorati.it/gestione/allegati/wr-italiano.pdf",
+   "text_pages": {
+    "9": "www.marzorati.it Per gli stessi motivi legati all’ambiente di lavoro ed alla pulizia spiegati nel paragrafo precedente, Marzorati ha realizzato una serie di rinvii angolari dedicata. A questi prodotti è possibile applicare il rivestimento con un procedimento denominato Hyplate (NY) a base di Nickel, oppure il rivestimento denominato FA a base di FEP, andando ad ottenere gli stessi vantaggi di nonstick e di resistenza alla corrosione ottenute nei martinetti. Tali rivestimenti sono idonei al contatto accidentale con gli alimenti secondo le normative NSF, BGA e/o FDA. Rinvii Angolari serie RA2000 NY - FA D r i v e yo u r m ot i o n, e v e ryw h e r e ATTENZIONE: il limite di velocita in entrata è da considerarsi come un valore assoluto. Deve essere quindi verificato in funzione dell’effettiva coppia da trasmettere e dalla durata richiesta prevista per il rinvio angolare. TABELLA PRESTAZIONI COPPIA IN USCITA MT2MAX Nm VELOCITA’ IN INGRESSO N1MAX rpm RENDIMENTO TAGLIA RA2005 RA2010 RA2020 RA2040 RA2005 RA2010 RA2020 RA2040 RA2005 RA2010 RA2020 RA2040 RAPPORTI DI RIDUZIONE 0.5 11.5 20 49 100 1500 1500 1500 1500 0.98 0.98 0.98 0.98 0.66 14.5 41.5 73 131 1500 1500 1500 1500 0.98 0.99 0.99 0.99 1 30 74 138 228 3000 3000 3000 3000 0.99 0.99 0.99 0.99 1.5 46 84 153 286 3000 3000 3000 3000 0.98 0.99 0.99 0.99 2 28 77 133 277 3000 3000 3000 3000 0.98 0.99 0.99 0.99 3 27 77 132 277 3000 3000 3000 3000 0.97 0.98 0.98 0.98 4 61 108 220 3000 3000 3000 0.97 0.97 0.97 5 61 108 220 3000 3000 3000 0.96 0.96 0.96 Esempio di codifica RA 2005 C 1.5 ABCD TAGLIE 2005 - 2010 - 2020 - 2040 GAMMA  RA...N - RA...D RA...P - RA...C - RA...X - RA...V - RA...K - RA...H RAPPORTO DI RIDUZIONE 0.5 - 0.67 - 1 - 1.5 - 2 - 3 - 4 - 5 POSIZIONE ALBERI Alberi sporgenti: X - Y - Z - W Alberi sporgenti maggiorati: E - L Alberi cavi cilindrici: A - B - C - D Alberi cavi scanalati: M - R Alberi con flangia motore: A DISPOSIZIONE INTERNA: 01 - 02 - 03 - 04 - 05 - 06 DESCRIZIONE PER RINVII CON ATTACCO MOTORE ESECUZIONE PAM ESECUZIONE SPECIALE CON EVENTUALE NUMERO DI DISEGNO 6 PAM63B5 6485 FA RIVESTIMENTO NY (NICHEL) - FA (TEFLON) - X (INOX) CODIFICA ORDINE SERIE RA 9",
+    "12": "www.marzorati.it Per prevenire i rischi di corrosione dove l’ambiente di lavoro è più aggressivo, per rispettare le normative igienico-Sanitarie nei settori di mercato dove viene richiesto, Marzorati ha sviluppato una serie dedicata di rinvii angolari interamente costruita in acciaio inox denominata X-AG. Le leghe disponibili AISI 304 ed AISI 316 soddisfano la maggior parte dei settori di mercato e Garantiscono la resistenza alla quasi totalità degli agenti chimici presenti. Rinvii Angolari serie X - AG D r i v e yo u r m ot i o n, e v e ryw h e r e ATTENZIONE: il limite di velocita in entrata è da considerarsi come un valore assoluto. Deve essere quindi verificato in funzione dell’effettiva coppia da trasmettere e dalla durata richiesta prevista per il rinvio angolare. TABELLA PRESTAZIONI COPPIA IN USCITA MT2MAX Nm VELOCITA’ IN INGRESSO N1MAX rpm RENDIMENTO TAGLIA X-AG50 X-AG80 X-AG110 X-AG130 X-AG160 X-AG50 X-AG80 X-AG110 X-AG130 X-AG160 X-AG50 X-AG80 X-AG110 X-AG130 X-AG160 RAPPORTI DI RIDUZIONE 0.5 11.5 20 49 100 1500 1500 1500 1500 0.98 0.98 0.98 0.98 0.66 14.5 41.5 73 131 1500 1500 1500 1500 0.98 0.99 0.99 0.99 1 9 30 74 138 228 3000 3000 3000 3000 3000 0.99 0.99 0.99 0.99 0.99 1.5 9 46 84 153 286 3000 3000 3000 3000 3000 0.99 0.98 0.99 0.99 0.99 2 8 28 77 133 277 3000 3000 3000 3000 3000 0.98 0.98 0.99 0.99 0.99 3 27 77 132 277 3000 3000 3000 3000 0.97 0.98 0.98 0.98 4 61 108 220 3000 3000 3000 0.97 0.97 0.97 5 61 108 220 3000 3000 3000 0.96 0.96 0.96 Esempio di codifica X-AG50 C 1.5 ABCD TAGLIE 50 - 80 - 110 - 130 - 160 GAMMA XAG...S - XAG...D - XAG...P - XAG...C XAG...X - XAG...Z - XAG...R - XAG...B RAPPORTO DI RIDUZIONE 0.5 - 0.67 - 1 - 1.5 - 2 - 3 - 4 - 5 POSIZIONE ALBERI Alberi sporgenti: X - Y - Z - W Alberi sporgenti maggiorati: E - L Alberi cavi cilindrici: A - B - C - D Alberi cavi scanalati: M - R Alberi con flangia motore: A DISPOSIZIONE INTERNA: 01 - 02 - 03 - 04 - 05 - 06 DESCRIZIONE PER RINVII CON ATTACCO MOTORE ESECUZIONE PAM ESECUZIONE SPECIALE CON EVENTUALE NUMERO DI DISEGNO 6 PAM63B5 6485 CODIFICA ORDINE SERIE RA 12"
+   },
+   "dimension_page": 10,
+   "sizes_on_dimension_page": [
+    "2005",
+    "2010",
+    "2020",
+    "2040"
+   ]
+  }
+ },
+ "extractedBy": "Claude 2026-11-30, tools/import-gear-motor-marzorati.py"
+}
