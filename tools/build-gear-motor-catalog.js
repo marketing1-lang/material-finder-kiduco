@@ -10,6 +10,7 @@
  */
 const fs = require('node:fs');
 const path = require('node:path');
+const { applyInBuilder } = require('./lib/corrections.js'); // sổ sửa tay: áp lại trước khi ghi products.json
 
 const ROOT = path.resolve(__dirname, '..');
 const IN = path.join(ROOT, 'database', '_incoming', 'gear-motor');
@@ -241,7 +242,7 @@ function build() {
     const im = images[r.id];
     if (im) r.images = [{ file: im.file, document: im.document, page: im.page, title: `${r.name} — ảnh trong tài liệu hãng (trang PDF ${im.page})`, retrievedAt: UPDATED }];
   }
-  fs.writeFileSync(OUT, JSON.stringify(recs, null, 2) + '\n');
+  fs.writeFileSync(OUT, JSON.stringify(applyInBuilder('gear-motor', recs), null, 2) + '\n');
   const by = {};
   recs.forEach((r) => { by[r.brandId] = (by[r.brandId] || 0) + 1; });
   console.log(`Động cơ & hộp số: ${recs.length} bản ghi`, by, '; có ảnh', recs.filter((r) => r.images.length).length);

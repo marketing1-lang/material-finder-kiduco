@@ -10,6 +10,7 @@
  */
 const fs = require('node:fs');
 const path = require('node:path');
+const { applyInBuilder } = require('./lib/corrections.js'); // sổ sửa tay: áp lại trước khi ghi products.json
 
 const ROOT = path.resolve(__dirname, '..');
 const IN = path.join(ROOT, 'database', '_incoming');
@@ -349,8 +350,8 @@ if (require.main === module) {
   console.log(`Van: ${valves.length} (${count(valves)}); Bơm: ${pumps.length} (${count(pumps)})`);
   fs.writeFileSync(path.join(IN, 'valve-pump-image-jobs.json'), `${JSON.stringify(imageJobs([...valves, ...pumps]), null, 2)}\n`);
   if (!process.argv.includes('--check')) {
-    fs.writeFileSync(path.join(OUT, 'industrial-valve', 'products.json'), `${JSON.stringify(finalize(valves), null, 2)}\n`);
-    fs.writeFileSync(path.join(OUT, 'chemical-pump', 'products.json'), `${JSON.stringify(finalize(pumps), null, 2)}\n`);
+    fs.writeFileSync(path.join(OUT, 'industrial-valve', 'products.json'), `${JSON.stringify(applyInBuilder('industrial-valve', finalize(valves)), null, 2)}\n`);
+    fs.writeFileSync(path.join(OUT, 'chemical-pump', 'products.json'), `${JSON.stringify(applyInBuilder('chemical-pump', finalize(pumps)), null, 2)}\n`);
     for (const cat of ['industrial-valve', 'chemical-pump']) {
       const cf = path.join(OUT, cat, 'category.json');
       const c = read(cf);

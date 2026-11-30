@@ -11,6 +11,7 @@
  */
 const fs = require('node:fs');
 const path = require('node:path');
+const { applyInBuilder } = require('./lib/corrections.js'); // sổ sửa tay: áp lại trước khi ghi products.json
 
 const ROOT = path.resolve(__dirname, '..');
 const INCOMING = path.join(ROOT, 'database', '_incoming', 'heat-insulation');
@@ -125,7 +126,7 @@ if (require.main === module) {
   for (const [cat, list] of Object.entries(byCategory)) console.log(`${cat}: ${list.length}`);
   if (!process.argv.includes('--check')) {
     for (const [cat, list] of Object.entries(byCategory)) {
-      fs.writeFileSync(path.join(CATALOGS, cat, 'products.json'), `${JSON.stringify(list, null, 2)}\n`);
+      fs.writeFileSync(path.join(CATALOGS, cat, 'products.json'), `${JSON.stringify(applyInBuilder(cat, list), null, 2)}\n`);
       const cf = path.join(CATALOGS, cat, 'category.json');
       const category = read(cf);
       if (list.length && category.migrationStatus === 'pending') fs.writeFileSync(cf, `${JSON.stringify({ ...category, migrationStatus: 'partial' }, null, 2)}\n`);

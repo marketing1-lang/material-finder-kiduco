@@ -3,6 +3,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { APP } = require('../lib/workspace-paths.js'); // ảnh trong images[].file luôn nằm ở app/ của workspace
+const { checkLedger } = require('../lib/corrections.js');
 
 const ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const PRODUCT_STATUSES = new Set(['draft', 'needs-review', 'reviewed', 'published', 'deprecated']);
@@ -255,6 +256,18 @@ function validateDatabase(root) {
 
     productCount += products.length;
     products.forEach((product, index) => validateProduct(product, category, brandIds, productIds, index, errors, APP));
+    // Sổ sửa tay (database/corrections/<id>.json): mỗi sửa phải còn trong products.json (không bị builder ghi đè)
+    const ledgerPath = path.join(databaseRoot, 'corrections', `${category.id}.json`);
+    if (fs.existsSync(ledgerPath)) {
+      const ledger = requireArray(readJson(ledgerPath, errors), `corrections/${category.id}.json`, errors);
+      errors.push(...checkLedger(category.id, products, ledger));
+    }
+  }
+  const correctionsDir = path.join(databaseRoot, 'corrections');
+  if (fs.existsSync(correctionsDir)) {
+    for (const f of fs.readdirSync(correctionsDir)) {
+      if (f.endsWith('.json') && !f.startsWith('_') && !categoryIds.has(f.replace(/\.json$/, ''))) errors.push(`corrections/${f} không ứng với danh mục nào trong registry`);
+    }
   }
 
   const legacyRows = [];

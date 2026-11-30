@@ -12,6 +12,7 @@
  */
 const fs = require('node:fs');
 const path = require('node:path');
+const { applyInBuilder } = require('./lib/corrections.js'); // sổ sửa tay: áp lại trước khi ghi products.json
 const L = require('./lib/rotary-joint-limits.js');
 
 const ROOT = path.resolve(__dirname, '..');
@@ -292,7 +293,7 @@ function main() {
   const withLimits = records.filter((r) => r.specifications.operating_limits.length).length;
   console.log(`${records.length} họ; ${withLimits} có giới hạn vận hành; ${records.filter((r) => r.images.length).length} có ảnh; ${crops.length} ảnh cần cắt từ PDF`);
   if (process.argv.includes('--check')) return;
-  fs.writeFileSync(path.join(CATALOG, 'products.json'), `${JSON.stringify(records, null, 2)}\n`);
+  fs.writeFileSync(path.join(CATALOG, 'products.json'), `${JSON.stringify(applyInBuilder('rotary-joint', records), null, 2)}\n`);
   fs.writeFileSync(path.join(INCOMING, 'image-crops.json'), `${JSON.stringify(crops, null, 2)}\n`);
   console.log(`Đã ghi ${path.relative(ROOT, path.join(CATALOG, 'products.json'))} (${(fs.statSync(path.join(CATALOG, 'products.json')).size / 1048576).toFixed(1)} MB)`);
 }
