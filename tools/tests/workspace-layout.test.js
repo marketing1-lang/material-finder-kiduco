@@ -78,7 +78,7 @@ test('Material-Finder remains the only HTML file', () => {
     }
   };
   visit(root);
-  assert.deepEqual(htmlFiles, [path.join(root, 'Material-Finder.html')]);
+  assert.deepEqual(htmlFiles, [path.join(root, 'Material-Finder.html'), path.join(root, 'tools', 'editor', 'index.html')]); // trang công cụ cục bộ của trình biên tập dữ liệu (AGENTS.md)
 });
 
 test('live application data no longer references the old top-level source folders', () => {

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiểm tra & sửa dữ liệu — KIDUCO</title>
+<link rel="stylesheet" href="editor.css">
+</head>
+<body>
+<!-- Công cụ cục bộ (node tools/editor/serve.js), không phải trang app. Thiết kế: docs/superpowers/specs/2026-11-30-data-review-editor-design.md -->
+<header class="ed-top">
+  <h1>KIDUCO · Kiểm tra &amp; sửa dữ liệu</h1>
+  <label>Dòng <select id="edCategory"></select></label>
+  <label class="ed-grow">Tìm <input id="edSearch" type="search" placeholder="Tên, mã, hãng…"></label>
+  <label>Trạng thái <select id="edStatus"><option value="">Tất cả</option><option value="needs-review">Cần xác minh</option><option value="reviewed">Đã kiểm tra</option><option value="draft">Nháp</option><option value="deprecated">Ngừng</option></select></label>
+  <button type="button" id="edImport">Nhập phiếu đề xuất</button>
+  <button type="button" id="edSettingsBtn">Cài đặt</button>
+  <input type="file" id="edImportFile" accept=".json,application/json" hidden>
+</header>
+<main class="ed-main">
+  <aside class="ed-list"><p class="ed-count" id="edCount"></p><ul id="edProducts"></ul></aside>
+  <section class="ed-detail" id="edDetail"><p class="ed-empty">Chọn một sản phẩm ở danh sách bên trái.</p></section>
+</main>
+<dialog id="edSettings" class="ed-dialog">
+  <form method="dialog" id="edSettingsForm">
+    <h2>Cài đặt</h2>
+    <label>Tên người sửa (ghi vào sổ sửa và commit)<input id="edBy" required></label>
+    <label class="ed-check"><input type="checkbox" id="edAutoBuild"> Tự dựng lại app và bản web sau khi lưu</label>
+    <label class="ed-check"><input type="checkbox" id="edAutoCommit"> Tự commit git sau khi lưu</label>
+    <menu><button value="cancel">Hủy</button><button id="edSettingsSave" value="ok">Lưu cài đặt</button></menu>
+  </form>
+</dialog>
+<dialog id="edProposals" class="ed-dialog ed-wide"><div id="edProposalsBody"></div></dialog>
+<dialog id="edProgress" class="ed-dialog"><h2>Đang lưu</h2><ol id="edSteps"></ol><p id="edProgressResult"></p><menu><button id="edProgressClose" disabled>Đóng</button></menu></dialog>
+<script src="editor.js"></script>
+</body>
+</html>

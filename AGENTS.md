@@ -21,6 +21,7 @@ Phải đọc theo thứ tự:
 - Registry hãng: `database/_system/brands.json`
 - Dữ liệu sản phẩm mới: `database/catalogs/<group>/<category>/products.json`
 - Dữ liệu chưa kiểm duyệt: `database/_incoming`
+- Sổ sửa tay của người duyệt (trình biên tập dữ liệu): `database/corrections/<category>.json` — không sửa tay; builder danh mục phải áp lại sổ sửa (`tools/lib/corrections.js`) trước khi ghi `products.json`
 - Catalogue và tài liệu gốc: `database/sources/<brand>/...`
 - Mã nguồn/runtime hiện hành: `app/`
 
@@ -34,7 +35,7 @@ Phải đọc theo thứ tự:
 - Bản ghi chưa chắc chắn phải dùng `status: "needs-review"`.
 - Không di chuyển dữ liệu cũ sang database mới nếu nhiệm vụ không yêu cầu rõ việc migration.
 - Không xóa tài liệu nguồn hoặc dữ liệu cũ khi chưa có yêu cầu rõ ràng.
-- Không tạo thêm file `.html`; chỉ giữ `Material-Finder.html` ở thư mục gốc. Ngoại lệ duy nhất: thư mục sinh `dist/web/` (bản web nhiều file cho Cloudflare Pages / hosting tĩnh, dựng bằng `node tools/build/build-web-folder.js`, không đưa vào git, không sửa tay).
+- Không tạo thêm file `.html`; chỉ giữ `Material-Finder.html` ở thư mục gốc. Ngoại lệ duy nhất: thư mục sinh `dist/web/` (bản web nhiều file cho Cloudflare Pages / hosting tĩnh, dựng bằng `node tools/build/build-web-folder.js`, không đưa vào git, không sửa tay); và trang công cụ cục bộ `tools/editor/index.html` của trình biên tập dữ liệu (`node tools/editor/serve.js`, không phải trang app).
 - Không ghi báo cáo JSON hoặc Markdown mới vào thư mục gốc.
 
 ## Phối hợp giữa các AI
