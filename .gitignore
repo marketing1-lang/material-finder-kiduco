@@ -21,3 +21,6 @@ node_modules/
 *.tmp
 /.superpowers/
 /.worktrees/
+
+# Cài đặt cục bộ của trình biên tập dữ liệu (tên người sửa…)
+/tools/editor/.local.json
