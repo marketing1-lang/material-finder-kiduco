@@ -101,4 +101,4 @@ async function saveEntries({ root, categoryId, entries, build = true, commit = t
   return { ok: true, steps, applied: trial.applied, files: [rel(root, lFile), rel(root, pFile)] };
 }
 
-module.exports = { saveEntries, catalogPath, ledgerPath, describe };
+module.exports = { saveEntries, catalogPath, ledgerPath, describe, nodeRunner, realGit };

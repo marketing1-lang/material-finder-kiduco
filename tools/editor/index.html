@@ -13,7 +13,9 @@
   <label>Dòng <select id="edCategory"></select></label>
   <label class="ed-grow">Tìm <input id="edSearch" type="search" placeholder="Tên, mã, hãng…"></label>
   <label>Trạng thái <select id="edStatus"><option value="">Tất cả</option><option value="needs-review">Cần xác minh</option><option value="reviewed">Đã kiểm tra</option><option value="draft">Nháp</option><option value="deprecated">Ngừng</option></select></label>
-  <button type="button" id="edImport">Nhập phiếu đề xuất</button>
+  <button type="button" id="edPull">Kéo phiếu từ Cloudflare</button>
+  <button type="button" id="edImport">Nhập phiếu từ file</button>
+  <button type="button" id="edRelease">Ghi chú phát hành</button>
   <button type="button" id="edSettingsBtn">Cài đặt</button>
   <input type="file" id="edImportFile" accept=".json,application/json" hidden>
 </header>
@@ -27,6 +29,10 @@
     <label>Tên người sửa (ghi vào sổ sửa và commit)<input id="edBy" required></label>
     <label class="ed-check"><input type="checkbox" id="edAutoBuild"> Tự dựng lại app và bản web sau khi lưu</label>
     <label class="ed-check"><input type="checkbox" id="edAutoCommit"> Tự commit git sau khi lưu</label>
+    <h3>Kho phiếu trên Cloudflare</h3>
+    <label>Địa chỉ app (vd. https://….workers.dev)<input id="edCloudUrl" type="url" placeholder="https://"></label>
+    <label>Client ID của service token<input id="edCfId" autocomplete="off"></label>
+    <label>Client Secret của service token (chỉ lưu trên máy này, không hiện lại)<input id="edCfSecret" type="password" autocomplete="new-password"></label>
     <menu><button value="cancel" formnovalidate>Hủy</button><button id="edSettingsSave" value="ok">Lưu cài đặt</button></menu>
   </form>
 </dialog>

@@ -10,13 +10,14 @@ const fs = require('node:fs');
 const http = require('node:http');
 const path = require('node:path');
 
-const { saveEntries, catalogPath, ledgerPath } = require('./save.js');
+const { saveEntries, catalogPath, ledgerPath, nodeRunner, realGit } = require('./save.js');
+const { FINAL_COMMANDS } = require('./lines.js');
 
 const arg = (k, d) => (process.argv.includes(k) ? process.argv[process.argv.indexOf(k) + 1] : d);
 const ROOT = path.resolve(arg('--root', path.join(__dirname, '..', '..')));
 const PORT = Number(arg('--port', 4317));
 const HERE = __dirname;
-const SETTINGS = path.join(HERE, '.local.json');
+const SETTINGS = path.join(ROOT, 'tools', 'editor', '.local.json'); // git bỏ qua; có Client Secret của service token → không bao giờ trả về trình duyệt
 const NO_BUILD = process.argv.includes('--no-build'); // test: không dựng lại / không commit
 const read = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.pdf': 'application/pdf' };
@@ -25,7 +26,28 @@ const categories = () => read(path.join(ROOT, 'database', '_system', 'categories
 const brands = () => new Map(read(path.join(ROOT, 'database', '_system', 'brands.json')).map((b) => [b.id, b.label]));
 const productsOf = (catId) => { const f = catalogPath(ROOT, catId); return fs.existsSync(f) ? read(f) : []; };
 const ledgerOf = (catId) => { const f = ledgerPath(ROOT, catId); return fs.existsSync(f) ? read(f) : []; };
-const settings = () => ({ by: '', autoBuild: true, autoCommit: true, ...(fs.existsSync(SETTINGS) ? read(SETTINGS) : {}) });
+const settings = () => ({ by: '', autoBuild: true, autoCommit: true, cloudUrl: '', cfClientId: '', cfClientSecret: '', ...(fs.existsSync(SETTINGS) ? read(SETTINGS) : {}) });
+const publicSettings = (s) => { const { cfClientSecret, ...rest } = s; return { ...rest, cfClientSecretSet: !!cfClientSecret }; };
+
+/* ---------- kho phiếu trên Cloudflare (tools/cloud/worker.mjs) qua service token Cloudflare Access ---------- */
+async function cloud(p, opts = {}) {
+  const s = settings();
+  if (!s.cloudUrl || !s.cfClientId || !s.cfClientSecret) throw Object.assign(new Error('Chưa cấu hình kho phiếu Cloudflare (Cài đặt: địa chỉ app, Client ID, Client Secret).'), { status: 400 });
+  const r = await fetch(`${s.cloudUrl.replace(/\/+$/, '')}${p}`, { ...opts, headers: { 'Content-Type': 'application/json', 'CF-Access-Client-Id': s.cfClientId, 'CF-Access-Client-Secret': s.cfClientSecret, 'X-Requested-With': 'kiduco', ...(opts.headers || {}) } });
+  const text = await r.text();
+  let data; try { data = JSON.parse(text); } catch { data = { error: text.slice(0, 200) }; }
+  if (!r.ok) throw Object.assign(new Error(`Kho phiếu trả lỗi ${r.status}: ${data.error || ''}`), { status: 502 });
+  return data;
+}
+/* Ghi chú phát hành (database/_system/release-notes.json): thêm vào mục hôm nay, mới nhất đứng đầu */
+function addReleaseNote(text) {
+  const f = path.join(ROOT, 'database', '_system', 'release-notes.json');
+  const list = fs.existsSync(f) ? read(f) : [];
+  const today = nowIso().slice(0, 10);
+  if (list[0] && list[0].date === today) list[0].items.push(text); else list.unshift({ date: today, items: [text] });
+  fs.writeFileSync(f, `${JSON.stringify(list, null, 2)}\n`);
+  return { file: f, list };
+}
 const norm = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
 function flatten(obj, prefix = '', out = []) {
@@ -98,8 +120,41 @@ async function handle(req, res) {
       return fs.createReadStream(f).pipe(res);
     }
     if (url.pathname === '/api/settings') {
-      if (req.method === 'POST') { const s = { ...settings(), ...(await body(req)) }; fs.writeFileSync(SETTINGS, JSON.stringify(s, null, 2)); return json(res, 200, s); }
-      return json(res, 200, settings());
+      if (req.method === 'POST') {
+        const incoming = await body(req);
+        if (!incoming.cfClientSecret) delete incoming.cfClientSecret; // ô để trống = giữ secret cũ
+        delete incoming.cfClientSecretSet;
+        const s = { ...settings(), ...incoming };
+        fs.mkdirSync(path.dirname(SETTINGS), { recursive: true });
+        fs.writeFileSync(SETTINGS, JSON.stringify(s, null, 2));
+        return json(res, 200, publicSettings(s));
+      }
+      return json(res, 200, publicSettings(settings()));
+    }
+    if (url.pathname === '/api/cloud/feedback' && req.method === 'GET') {
+      const lists = await Promise.all(['new', 'in-progress'].map((st) => cloud(`/api/admin/feedback?status=${st}`)));
+      return json(res, 200, { proposals: lists.flatMap((l) => l.items || []).map((p) => ({ ...p, cloudId: p.id })) });
+    }
+    if (url.pathname === '/api/cloud/feedback/status' && req.method === 'POST') {
+      const { id, status, statusNote } = await body(req);
+      if (!/^fb-[a-z0-9-]+$/.test(id || '')) return json(res, 400, { error: 'Mã phiếu không hợp lệ' });
+      return json(res, 200, await cloud(`/api/admin/feedback/${id}`, { method: 'PATCH', body: JSON.stringify({ status, statusNote }) }));
+    }
+    if (url.pathname === '/api/release-notes' && req.method === 'POST') {
+      if (saving) return json(res, 409, { error: 'Đang lưu một thay đổi khác, chờ xong.' });
+      const { text } = await body(req);
+      const t = String(text || '').trim();
+      if (!t || t.length > 600) return json(res, 400, { error: 'Ghi chú phát hành 1–600 ký tự.' });
+      const s = settings();
+      saving = true;
+      try {
+        const dirtyBefore = new Set(!NO_BUILD && s.autoCommit ? realGit(ROOT).status() : []);
+        addReleaseNote(t);
+        const steps = [];
+        if (!NO_BUILD && s.autoBuild) for (const args of FINAL_COMMANDS) { const r = nodeRunner(ROOT)(args); steps.push({ name: args.join(' '), ok: r.ok }); if (!r.ok) return json(res, 500, { error: `Dựng lỗi: ${r.output}`, steps }); }
+        if (!NO_BUILD && s.autoCommit) { const files = realGit(ROOT).status().filter((f) => !dirtyBefore.has(f)); if (files.length) realGit(ROOT).commit(files, `[chu-du-an] Ghi chú phát hành: ${t.slice(0, 60)}`); }
+        return json(res, 200, { ok: true, steps });
+      } finally { saving = false; }
     }
     if (url.pathname === '/api/proposals/resolve' && req.method === 'POST') {
       const { proposals = [] } = await body(req);
@@ -136,7 +191,7 @@ async function handle(req, res) {
     }
     json(res, 404, { error: 'Không có' });
   } catch (e) {
-    if (!res.headersSent) json(res, 500, { error: String(e.message || e) }); else res.end(JSON.stringify({ result: { ok: false, error: String(e.message || e) } }) + '\n');
+    if (!res.headersSent) json(res, e.status || 500, { error: String(e.message || e) }); else res.end(JSON.stringify({ result: { ok: false, error: String(e.message || e) } }) + '\n');
   }
 }
 

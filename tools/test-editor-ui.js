@@ -81,7 +81,47 @@ async function scenario() {
   return out;
 }
 
+/* Kho phiếu Cloudflare giả: Worker chạy tại chỗ + proxy đóng vai Cloudflare Access (service token → chữ ký JWT) */
+async function fakeCloud() {
+  const http = require('node:http');
+  const { createLocalServer } = require('./cloud/local-server.js');
+  const cloud = await createLocalServer({ webDir: path.join(root, 'app') });
+  const proxy = http.createServer(async (req, res) => {
+    const chunks = []; for await (const c of req) chunks.push(c);
+    const headers = { 'Content-Type': 'application/json', 'X-Requested-With': req.headers['x-requested-with'] || '' };
+    if (req.headers['cf-access-client-id'] === 'svc-local.access' && req.headers['cf-access-client-secret'] === 'sec-test') headers['Cf-Access-Jwt-Assertion'] = await cloud.adminToken({ common_name: 'svc-local.access' });
+    const r = await fetch(`http://127.0.0.1:${cloud.port}${req.url}`, { method: req.method, headers, body: ['GET', 'HEAD'].includes(req.method) ? undefined : Buffer.concat(chunks) });
+    res.writeHead(r.status, { 'Content-Type': 'application/json' }); res.end(Buffer.from(await r.arrayBuffer()));
+  });
+  await new Promise((r) => proxy.listen(0, '127.0.0.1', r));
+  const seeded = await (await fetch(`http://127.0.0.1:${cloud.port}/api/feedback`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Device': 'dev-cloudtest00000000' }, body: JSON.stringify({ lineId: 'gear_motor', productId: 'nara-samyang-ns-max', productName: 'MAX Geared Motor', fieldLabel: 'Dải model', currentValue: 'MG88 – MG270', proposedValue: 'MG88 – MG270 (đối chiếu)', source: 'Catalogue MAX trang 2', reporter: 'Kỹ sư Cloud' }) })).json();
+  fs.writeFileSync(path.join(tmp, 'tools', 'editor', '.local.json'), JSON.stringify({ by: 'Kiểm thử', autoBuild: false, autoCommit: false, cloudUrl: `http://127.0.0.1:${proxy.address().port}`, cfClientId: 'svc-local.access', cfClientSecret: 'sec-test' }));
+  return { cloud, proxy, seededId: seeded.id, close: async () => { proxy.close(); await cloud.close(); } };
+}
+
+async function cloudScenario() {
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  const until = async (fn, ms = 60000) => { const t0 = Date.now(); while (!fn()) { if (Date.now() - t0 > ms) throw new Error('timeout ' + fn); await wait(100); } };
+  const out = {};
+  out.settingsSecret = JSON.stringify(await (await fetch('/api/settings')).json());
+  document.getElementById('edProposals').close?.();
+  document.getElementById('edPull').click();
+  await until(() => [...document.querySelectorAll('.ed-proposal')].some((b) => /Phiếu Cloudflare/.test(b.textContent)));
+  const box = [...document.querySelectorAll('.ed-proposal')].find((b) => /Phiếu Cloudflare/.test(b.textContent));
+  out.target = box.querySelector('[data-target]').value;
+  document.getElementById('edProgressResult').textContent = '';
+  box.querySelector('[data-accept]').click();
+  await until(() => /Đã lưu|✗/.test(document.getElementById('edProgressResult').textContent), 120000);
+  out.accept = document.getElementById('edProgressResult').textContent;
+  document.getElementById('edProgressClose').click();
+  await until(() => box.classList.contains('done'));
+  const rn = await fetch('/api/release-notes', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text: 'Thử ghi chú phát hành' }) });
+  out.releaseNote = rn.status;
+  return out;
+}
+
 async function run() {
+  const fc = await fakeCloud();
   let page;
   for (let i = 0; i < 80 && !page; i += 1) { try { page = (await fetch(`http://127.0.0.1:${CDP}/json/list`).then((r) => r.json())).find((p) => p.type === 'page'); } catch {} if (!page) await delay(100); }
   for (let i = 0; i < 80; i += 1) { try { await fetch(`http://127.0.0.1:${PORT}/api/settings`); break; } catch { await delay(100); } }
@@ -98,7 +138,20 @@ async function run() {
   assert.ok(!e.exceptionDetails, JSON.stringify(e.exceptionDetails || e.result).slice(0, 900));
   const r = e.result.value;
   if (process.argv.includes('--print')) console.log(JSON.stringify(r, null, 1));
+  const ce = await send('Runtime.evaluate', { expression: `(${cloudScenario.toString()})()`, awaitPromise: true, returnByValue: true });
+  assert.ok(!ce.exceptionDetails, JSON.stringify(ce.exceptionDetails || ce.result).slice(0, 900));
+  const c = ce.result.value;
+  if (process.argv.includes('--print')) console.log(JSON.stringify(c, null, 1));
   ws.close();
+  assert.ok(!c.settingsSecret.includes('sec-test') && /"cfClientSecretSet":true/.test(c.settingsSecret), 'service token secret never sent to the browser');
+  assert.equal(c.target, 'specifications.model_range');
+  assert.match(c.accept, /Đã lưu/);
+  const cloudRec = await fc.cloud.env.FEEDBACK.get(`fb:${fc.seededId}`, 'json');
+  assert.equal(cloudRec.status, 'done', 'cloud proposal marked done after accept');
+  assert.equal(cloudRec.handledBy, 'svc-local.access');
+  assert.equal(c.releaseNote, 200);
+  assert.equal(JSON.parse(fs.readFileSync(path.join(tmp, 'database', '_system', 'release-notes.json'), 'utf8'))[0].items.slice(-1)[0], 'Thử ghi chú phát hành');
+  await fc.close();
   assert.deepEqual(errors, []);
   assert.ok(r.categories >= 20, `categories ${r.categories}`);
   assert.ok(r.pdfLinks >= 1, 'saved PDF opens from the editor');
@@ -114,13 +167,14 @@ async function run() {
   assert.match(r.accept, /Đã lưu/);
   const led = (cat) => JSON.parse(fs.readFileSync(path.join(tmp, 'database', 'corrections', `${cat}.json`), 'utf8'));
   const gm = led('gear-motor');
-  assert.deepEqual(gm.map((x) => x.type), ['set', 'review', 'set']);
+  assert.deepEqual(gm.map((x) => x.type), ['set', 'review', 'set', 'set'], 'edit, review, file proposal, Cloudflare proposal');
+  assert.equal(gm[3].proposalId, fc.seededId); assert.equal(gm[3].path, 'specifications.model_range');
   assert.equal(gm[0].path, 'specifications.gear_type'); assert.equal(gm[0].by, 'Kiểm thử'); assert.equal(gm[0].source.page, 2);
   assert.equal(gm[2].proposalId, 'p-1'); assert.equal(gm[2].new, '208-230/460 V');
   const prod = JSON.parse(fs.readFileSync(path.join(tmp, 'database', 'catalogs', 'industrial', 'gear-motor', 'products.json'), 'utf8')).find((p) => p.id === 'nara-samyang-ns-max');
   assert.equal(prod.status, 'reviewed');
   assert.ok(!fs.existsSync(path.join(root, 'database', 'corrections', 'gear-motor.json')), 'real database untouched');
-  console.log('PASS editor UI on a temp copy: edit + validation + save to ledger, number check blocks save, mark reviewed, proposals import (new + legacy id) and accept, PDF link, read-only tables');
+  console.log('PASS editor UI on a temp copy: edit + validation + save to ledger, number check blocks save, mark reviewed, proposals import (new + legacy id) and accept, PDF link, read-only tables, pull from Cloudflare store (service token, secret not exposed) + mark done, release note');
 }
 
 run().catch((err) => { console.error(err.stack || err.message); process.exitCode = 1; }).finally(() => {

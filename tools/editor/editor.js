@@ -148,7 +148,16 @@
   /* ---------- phiếu đề xuất ---------- */
   async function importProposals(file) {
     let data; try { data = JSON.parse(await file.text()); } catch { alert('File không phải JSON hợp lệ.'); return; }
-    const proposals = Array.isArray(data) ? data : data.proposals || [];
+    await showProposals(Array.isArray(data) ? data : data.proposals || []);
+  }
+  async function pullCloud() {
+    let data; try { data = await api('/api/cloud/feedback'); } catch (e) { alert(e.message); return; }
+    if (!data.proposals.length) { alert('Không có phiếu mới / đang xử lý trên Cloudflare.'); return; }
+    await showProposals(data.proposals);
+  }
+  /* phiếu kéo từ Cloudflare có cloudId → sau khi xử lý thì báo trạng thái về kho phiếu (người gửi thấy) */
+  const cloudStatus = async (p, status, statusNote) => { if (!p.cloudId) return; try { await post('/api/cloud/feedback/status', { id: p.cloudId, status, statusNote }); } catch (e) { alert(`Đã xử lý trên máy nhưng chưa báo được về Cloudflare: ${e.message}`); } };
+  async function showProposals(proposals) {
     const resolved = await post('/api/proposals/resolve', { proposals });
     const body = $('edProposalsBody');
     body.innerHTML = `<h2>Phiếu đề xuất (${resolved.length})</h2>` + resolved.map((r, i) => {
@@ -159,7 +168,8 @@
         ${r.found ? `<div class="ed-row"><label>Trường đích <input list="sug-${i}" data-target value="${esc(r.suggestions[0] || '')}" placeholder="vd. specifications.voltage"><datalist id="sug-${i}">${r.suggestions.map((s) => `<option value="${esc(s)}">`).join('')}</datalist></label>
           <label>Giá trị mới <input data-newval value="${esc(p.proposedValue ?? '')}"></label>
           <button type="button" class="primary" data-accept>Chấp nhận &amp; lưu</button>
-          <label>Lý do từ chối <input data-rejreason></label><button type="button" data-reject>Từ chối</button></div>` : ''}
+          <label>Lý do từ chối <input data-rejreason></label><button type="button" data-reject>Từ chối</button></div>` : `<div class="ed-row"><label>Lý do từ chối <input data-rejreason></label><button type="button" data-reject>Từ chối</button></div>`}
+        ${p.cloudId ? `<small>Phiếu Cloudflare ${esc(p.cloudId)} · ${esc(p.status === 'in-progress' ? 'Đang xử lý' : 'Mới')}</small> <button type="button" data-inprogress>Đánh dấu đang xử lý</button>` : ''}
       </div>`;
     }).join('') + '<menu><button type="button" data-close>Đóng</button></menu>';
     body.onclick = async (ev) => {
@@ -168,8 +178,9 @@
       const r = resolved[Number(box.dataset.i)];
       if (ev.target.closest('[data-reject]')) {
         const reason = box.querySelector('[data-rejreason]').value.trim(); if (!reason) { alert('Nhập lý do từ chối.'); return; }
-        await post('/api/proposals/reject', { proposal: r.proposal, reason }); box.classList.add('done'); return;
+        await post('/api/proposals/reject', { proposal: r.proposal, reason }); await cloudStatus(r.proposal, 'wontfix', reason); box.classList.add('done'); return;
       }
+      if (ev.target.closest('[data-inprogress]')) { await cloudStatus(r.proposal, 'in-progress', ''); ev.target.closest('[data-inprogress]').textContent = 'Đã đánh dấu đang xử lý'; return; }
       if (ev.target.closest('[data-accept]')) {
         const target = box.querySelector('[data-target]').value.trim();
         const rec = (await api(`/api/product?${new URLSearchParams({ category: r.categoryId, id: r.productId })}`)).record;
@@ -180,7 +191,7 @@
         if (typeof old === 'number' && !Number.isFinite(val)) { alert('Giá trị mới phải là số.'); return; }
         const p = r.proposal;
         const res = await save(r.categoryId, [{ type: 'set', productId: r.productId, path: target, old, new: val, reason: `Phiếu đề xuất của ${p.reporter || 'người dùng'}: ${p.note || p.fieldLabel || ''}`.trim(), source: { text: p.source || '' }, proposalId: p.id || null }]);
-        if (res && res.ok) box.classList.add('done');
+        if (res && res.ok) { await cloudStatus(p, 'done', `Đã sửa: ${target} = ${JSON.stringify(val)}`); box.classList.add('done'); }
       }
     };
     $('edProposals').showModal();
@@ -209,13 +220,21 @@
     }
     if (e.target.id === 'edProgressClose') $('edProgress').close();
     if (e.target.id === 'edImport') $('edImportFile').click();
+    if (e.target.id === 'edPull') pullCloud();
+    if (e.target.id === 'edRelease') {
+      const text = prompt('Ghi chú phát hành (hiện trong mục "Đã cập nhật gì" của app), vd. "Sửa điện áp động cơ Hyundai HHI30 theo catalogue":');
+      if (!text) return;
+      try { await post('/api/release-notes', { text }); alert('Đã thêm ghi chú phát hành.'); } catch (err) { alert(err.message); }
+    }
     if (e.target.id === 'edSettingsBtn') {
-      const s = await api('/api/settings'); $('edBy').value = s.by || ''; $('edAutoBuild').checked = !!s.autoBuild; $('edAutoCommit').checked = !!s.autoCommit; $('edSettings').showModal();
+      const s = await api('/api/settings'); $('edBy').value = s.by || ''; $('edAutoBuild').checked = !!s.autoBuild; $('edAutoCommit').checked = !!s.autoCommit;
+      $('edCloudUrl').value = s.cloudUrl || ''; $('edCfId').value = s.cfClientId || ''; $('edCfSecret').value = ''; $('edCfSecret').placeholder = s.cfClientSecretSet ? '(đã lưu — để trống nếu không đổi)' : 'Dán Client Secret';
+      $('edSettings').showModal();
     }
   });
   $('edSettingsForm').addEventListener('submit', async (e) => {
     if (e.submitter && e.submitter.value === 'cancel') return;
-    await post('/api/settings', { by: $('edBy').value.trim(), autoBuild: $('edAutoBuild').checked, autoCommit: $('edAutoCommit').checked });
+    await post('/api/settings', { by: $('edBy').value.trim(), autoBuild: $('edAutoBuild').checked, autoCommit: $('edAutoCommit').checked, cloudUrl: $('edCloudUrl').value.trim(), cfClientId: $('edCfId').value.trim(), cfClientSecret: $('edCfSecret').value.trim() });
   });
   $('edImportFile').addEventListener('change', (e) => { const f = e.target.files[0]; e.target.value = ''; if (f) importProposals(f); });
   $('edCategory').addEventListener('change', () => { current = null; changes.clear(); $('edDetail').innerHTML = '<p class="ed-empty">Chọn một sản phẩm ở danh sách bên trái.</p>'; loadList(); });
