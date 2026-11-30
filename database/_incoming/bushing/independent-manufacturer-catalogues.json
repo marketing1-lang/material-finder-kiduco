@@ -1,0 +1,230 @@
+{
+  "categoryId": "bushing",
+  "status": "needs-review",
+  "accessedAt": "2026-11-30",
+  "dataScope": "Danh mục nguồn chính hãng độc lập với KIDUCO để nghiên cứu các họ ưu tiên. Bảng thông số và hình chưa được bóc tách toàn bộ theo họ hoặc mã.",
+  "manufacturers": [
+    {
+      "manufacturer": "GGB (Timken)",
+      "priority": 1,
+      "scope": "Bạc composite kim loại–polymer và bạc hợp kim đồng chèn chất bôi trơn rắn.",
+      "documents": [
+        {
+          "title": "DP4, DP4-B, DP10 and DP11",
+          "url": "https://www.ggbearings.com/sites/default/files/2026-03/GGB-maintenance-and-lead-free-ROHS-metal-polymer-bearings-bushings-DP4-DP10-DP11-03.2026.pdf",
+          "revision": "03/2026",
+          "pdfPageCount": 24,
+          "evidenceByPdfPages": {
+            "6–10": "Vật liệu và hiệu năng theo chế độ chuyển động.",
+            "11–21": "Bản vẽ và bảng mã theo cỡ hệ mét hoặc inch. Mã tiêu chuẩn phụ thuộc biến thể."
+          }
+        },
+        {
+          "title": "DU and DU-B Metal-Polymer Self-Lubricating Bearing Bushings",
+          "url": "https://www.ggbearings.com/sites/default/files/2026-09/GGB-DU-and-DU-B-Metal-Polymer-Self-lubricating-Bearings-Bushings-Catalog-08.2026.pdf",
+          "revision": "08/2026",
+          "pdfPageCount": 48,
+          "evidenceByPdfPages": {
+            "8–19": "Vật liệu, tải riêng P, tốc độ V, PV và nhiệt độ.",
+            "26–30": "Dung sai, khe hở và lắp đặt.",
+            "32–43": "Mã, bản vẽ và kích thước bạc trụ, bạc bích, vòng chặn và tấm trượt."
+          }
+        },
+        {
+          "title": "DX Metal-Polymer Bearings",
+          "url": "https://www.ggbearings.com/sites/default/files/2026-01/GGB-DX-maintenance-free-Metal-Polymer-Bearings-Bushings-01.2026.pdf",
+          "revision": "01/2026",
+          "pdfPageCount": 52,
+          "evidenceByPdfPages": {
+            "7–19": "Đặc tính vật liệu, bôi trơn ban đầu, tải, tốc độ, PV và nhiệt độ.",
+            "23–29": "Dung sai và lắp đặt.",
+            "34–48": "Bảng mã và kích thước bạc trụ, vòng chặn và tấm."
+          }
+        },
+        {
+          "title": "GGB-DB Self-Lubricating Bronze Bearings & Bushings",
+          "url": "https://www.ggbearings.com/sites/default/files/2026-06/ggb-db-self-lubricating-bronze-bearing-solutions-06.2026.pdf",
+          "revision": "06/2026",
+          "pdfPageCount": 28,
+          "evidenceByPdfPages": {
+            "18": "Bản vẽ và kích thước bạc trụ, bạc bích và vòng chặn.",
+            "10–15": "Hợp kim, dung sai, P, V và PV."
+          }
+        }
+      ],
+      "onlineSources": [
+        {
+          "title": "Timken GGB Metal Polymer Bearings",
+          "url": "https://cad.timken.com/en-us/category/ggb-metal-polymer-plain-bearings",
+          "details": "Tra mã theo vật liệu và dạng bạc."
+        },
+        {
+          "title": "DP4 3025DP4",
+          "url": "https://cad.timken.com/item/ggb-dp4/ggb-dp4-bushes---metric/3025dp4",
+          "details": "Ví dụ mã bạc trụ có kích thước, sơ đồ và CAD."
+        }
+      ],
+      "notes": "Đã đọc PDF qua công cụ tra cứu web. Chưa lưu bản cục bộ do tải trực tiếp từ trang hãng bị chặn."
+    },
+    {
+      "manufacturer": "Oiles Corporation",
+      "priority": 2,
+      "scope": "Bạc hợp kim đồng chèn chất bôi trơn rắn.",
+      "documents": [
+        {
+          "title": "Oiles 500SP1-SL1",
+          "url": "https://www.oiles.co.jp/en/products/bearing/files/oiles-500sp1-sl1_en.pdf",
+          "localPath": "database/sources/oiles/bushing/oiles-500sp1-sl1.pdf",
+          "pdfPageCount": 12,
+          "evidenceByPdfPages": {
+            "1": "P, V, PV và nhiệt độ theo chế độ bôi trơn.",
+            "2–3, 5–12": "Mã, kích thước, dung sai và hình cho SPB, SPF, SPFG, SPW, SGF, SWP, SFP, SLP, SLC và SLI. Trang 4 thuộc SPBL của SL4."
+          }
+        },
+        {
+          "title": "Oiles 500SP1-SL4",
+          "url": "https://www.oiles.co.jp/en/products/bearing/assets/oiles-500sp1-sl4_en.pdf",
+          "localPath": "database/sources/oiles/bushing/oiles-500sp1-sl4.pdf",
+          "pdfPageCount": 2,
+          "evidenceByPdfPages": {
+            "1": "Giới hạn vận hành của 500SP1 theo biến thể.",
+            "2": "Ảnh, bản vẽ lắp, dung sai và bảng mã SPBL."
+          }
+        },
+        {
+          "title": "Metallic Bearings Selection Guide",
+          "url": "https://www.oiles.co.jp/en/files/introduction-metallic-bearing.pdf",
+          "localPath": "database/sources/oiles/bushing/oiles-metallic-bearing-selection.pdf",
+          "pdfPageCount": 4,
+          "evidenceByPdfPages": {
+            "1–4": "Bảng chọn theo P, V, PV, nhiệt độ, hợp kim và điều kiện bôi trơn."
+          }
+        }
+      ],
+      "onlineSources": [
+        {
+          "title": "Oiles Catalogs Downloads",
+          "url": "https://www.oiles.co.jp/en/products/catalog/",
+          "details": "Thư viện catalogue theo họ."
+        }
+      ]
+    },
+    {
+      "manufacturer": "Schaeffler / INA",
+      "priority": 3,
+      "scope": "E40/E40-B chạy khô, E50 cần bôi trơn ban đầu, ELGOTEX, ELGOTEX-WA và ELGOGLIDE.",
+      "documents": [
+        {
+          "title": "Metal/Polymer Composite Plain Bearings",
+          "url": "https://www.schaeffler.us/remotemedien/media/_shared_media/08_media_library/01_publications/schaeffler_2/tpi/downloads_8/tpi_211_de_en.pdf",
+          "revision": "TPI 211 · 2017-10",
+          "evidenceByPrintedPages": {
+            "2–3": "Bảng so sánh P, V, PV, nhiệt độ, ma sát và điều kiện làm việc.",
+            "60–68": "Cấu tạo, ảnh minh họa và thông số E40/E40-B.",
+            "69–86": "Bảng mã, kích thước, bản vẽ và tải danh định của E40/E40-B."
+          }
+        },
+        {
+          "title": "Plain Bearings",
+          "url": "https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/schaeffler_2/catalogue_1/downloads_6/hg_1_de_en.pdf",
+          "revision": "HG 1",
+          "evidenceByPrintedPages": {
+            "283–289": "Mục lục bạc composite, ELGOTEX và ELGOGLIDE.",
+            "307–322": "Bảng mã bạc trụ và bạc bích E40/E40-B, lưng thép hoặc đồng."
+          }
+        }
+      ],
+      "onlineSources": [
+        {
+          "title": "Schaeffler medias Plain Bushes",
+          "url": "https://medias.schaeffler.us/en/plp/PlainBushes/ZGB",
+          "details": "Danh mục hãng và điều kiện bôi trơn E40, E50."
+        }
+      ],
+      "notes": "Đã đọc PDF qua công cụ tra cứu web. Chưa tải được bản cục bộ từ máy chủ hãng."
+    },
+    {
+      "manufacturer": "SKF",
+      "priority": 4,
+      "scope": "Bạc composite PTFE, POM, bạc sợi quấn và các nhóm bạc đồng. Chế độ bôi trơn thay đổi theo vật liệu.",
+      "documents": [
+        {
+          "title": "SKF bushings, thrust washers and strips",
+          "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+          "revision": "PUB BU/P2 06225/1 EN · 03/2010",
+          "localPath": "database/sources/skf/bushing/skf-bushings-thrust-washers-and-strips.pdf",
+          "pdfPageCount": 48,
+          "evidenceByPdfPages": {
+            "18–23": "Bảng chọn, tải cho phép, tốc độ, nhiệt độ, dung sai và đặc tính vật liệu.",
+            "24–47": "Bảng mã, kích thước và bản vẽ. Bạc trụ PTFE trang 34–35, bạc bích PTFE trang 36, bạc trụ POM trang 40–41."
+          }
+        }
+      ],
+      "onlineSources": [
+        {
+          "title": "Bushing data",
+          "url": "https://www.skf.com/caribbean/products/plain-bearings/bushings-thrust-washers-strips/bushings/bushing-data",
+          "details": "Đặc tính vật liệu và dung sai theo loại bạc."
+        },
+        {
+          "title": "PCM 303430 E",
+          "url": "https://www.skf.com/group/products/plain-bearings/bushings-thrust-washers-strips/bushings/productid-PCM%20303430%20E?Information=true",
+          "details": "Ví dụ mã có kích thước, dung sai lắp, tải tĩnh và động, tốc độ, nhiệt độ, hình minh họa và bản vẽ."
+        }
+      ],
+      "notes": "Đối chiếu từng mã với trang hãng hiện hành vì PDF phát hành tháng 3/2010."
+    },
+    {
+      "manufacturer": "igus",
+      "priority": 5,
+      "scope": "Bạc polymer iglidur G, G1 và J.",
+      "documents": [
+        {
+          "title": "Product Data Sheet iglidur G1",
+          "url": "https://igus.widen.net/view/pdf/f9xdhi2nsf/BRG_DS_iglidur_G1_product_data_sheet_IA_1.pdf?u=uay49r",
+          "localPath": "database/sources/igus/bushing/igus-iglidur-g1.pdf",
+          "pdfPageCount": 1,
+          "evidenceByPdfPages": {
+            "1": "Đặc tính cơ, nhiệt và tải bề mặt cho phép tại 20 °C."
+          }
+        },
+        {
+          "title": "Product Data Sheet iglidur J",
+          "url": "https://igus.widen.net/view/pdf/jrto817iue/BRG_DS_iglidur_J_product_data_sheet_IA_1.pdf",
+          "localPath": "database/sources/igus/bushing/igus-iglidur-j.pdf",
+          "pdfPageCount": 1,
+          "evidenceByPdfPages": {
+            "1": "Đặc tính cơ, nhiệt và tải bề mặt cho phép tại 20 °C."
+          }
+        }
+      ],
+      "onlineSources": [
+        {
+          "title": "iglidur plain bearing configurator",
+          "url": "https://www.igus.eu/plain-bearing/configurator",
+          "details": "Tra mã theo kiểu bạc, vật liệu và kích thước."
+        },
+        {
+          "title": "iglidur G1 material data",
+          "url": "https://www.igus.eu/plain-bearing/materials/universal-use/iglidur-g1-material-data",
+          "details": "Đồ thị đặc tính làm việc, giới hạn tốc độ và dung sai lắp."
+        },
+        {
+          "title": "iglidur J material data",
+          "url": "https://www.igus.eu/plain-bearing/materials/continuous-operation/iglidur-j-material-data",
+          "details": "Đồ thị đặc tính làm việc, giới hạn tốc độ và dung sai lắp."
+        },
+        {
+          "title": "iglidur G GSM-0203-03",
+          "url": "https://www.igus.eu/iglidur-ibh/sleeve-bearings/product-details/iglidur-g-m?artnr=GSM-0203-03",
+          "details": "Mã đại diện có kích thước, ảnh và bản vẽ của vật liệu G."
+        }
+      ],
+      "notes": "PDF G1 và J là bảng tính chất vật liệu. Tra kích thước và hình theo mã qua danh mục trực tuyến."
+    }
+  ],
+  "notes": [
+    "Ảnh sản phẩm, hình minh họa và bản vẽ kỹ thuật có thể khác nhau theo mã. Độ phủ hình ảnh chưa được kiểm tra trên toàn bộ danh mục của từng hãng.",
+    "Giữ điều kiện bôi trơn, loại chuyển động và điều kiện tham chiếu cùng giới hạn P, V, PV và nhiệt độ khi bóc tách."
+  ]
+}
