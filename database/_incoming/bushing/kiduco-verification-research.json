@@ -1,0 +1,4182 @@
+{
+  "categoryId": "bushing",
+  "status": "needs-review",
+  "accessedAt": "2026-11-30",
+  "productSource": "kiduco-bushing-research.json",
+  "distributorMaterialGroups": [
+    {
+      "model": "FB-08G",
+      "status": "needs-review",
+      "appliesToProductIds": [
+        "kiduco-fb-08g"
+      ],
+      "sources": [
+        {
+          "title": "Bạc đồng tự bôi trơn FB-08G Bimetallic-Wrapped (Solid Lubricating Bearings)",
+          "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-fb-08g-bimetallic-wrapped-solid-lubricating-bearings",
+          "data_authority": "distributor-unconfirmed"
+        }
+      ],
+      "materialStructure": [
+        "Nền thép và hợp kim đồng chì. Chất bôi trơn rắn được chèn trong bề mặt."
+      ],
+      "operatingLimits": {
+        "loadPressureStatic_n_mm2": 150,
+        "loadPressureDynamic_n_mm2": 40,
+        "pvDry_n_mm2_m_s": 2.8,
+        "temperature_c": {
+          "min": -100,
+          "max": 200
+        },
+        "slidingSpeedGrease_m_s": 1.5,
+        "frictionCoefficient": {
+          "min": 0.06,
+          "max": 0.25
+        }
+      },
+      "catalogueTechnicalTables": [
+        {
+          "tableOnPage": 1,
+          "rows": [
+            [
+              {
+                "text": "Max load",
+                "rowspan": 2
+              },
+              {
+                "text": "Static"
+              },
+              {
+                "text": "150N/mm2"
+              }
+            ],
+            [
+              {
+                "text": "Dynamic"
+              },
+              {
+                "text": "40N/mm2"
+              }
+            ],
+            [
+              {
+                "text": "Max. PV (dry running)",
+                "colspan": 2
+              },
+              {
+                "text": "2.8N/mm2.m/s"
+              }
+            ],
+            [
+              {
+                "text": "Temp. limit",
+                "colspan": 2
+              },
+              {
+                "text": "-100ºC ~ +200ºC"
+              }
+            ],
+            [
+              {
+                "text": "Friction coefficient",
+                "colspan": 2
+              },
+              {
+                "text": "0.06 ~ 0.25μ"
+              }
+            ],
+            [
+              {
+                "text": "Max. speed"
+              },
+              {
+                "text": "Grease Lubrication"
+              },
+              {
+                "text": "1.5m/s"
+              }
+            ],
+            [
+              {
+                "text": "Thermal conductivity",
+                "colspan": 2
+              },
+              {
+                "text": "58 W(mxk) -1"
+              }
+            ],
+            [
+              {
+                "text": "Coefficient of thermal expansion",
+                "colspan": 2
+              },
+              {
+                "text": "18×10 -6 K -1"
+              }
+            ],
+            [
+              {
+                "text": "Hardness",
+                "colspan": 2
+              },
+              {
+                "text": "HB > 110-150"
+              }
+            ],
+            [
+              {
+                "text": "Tensile strength",
+                "colspan": 2
+              },
+              {
+                "text": "450N/mm2"
+              }
+            ],
+            [
+              {
+                "text": "Elongation",
+                "colspan": 2
+              },
+              {
+                "text": "40%"
+              }
+            ]
+          ]
+        }
+      ],
+      "notes": [
+        "Tra các bảng cỡ của từng mã liên kết trong hồ sơ KIDUCO.",
+        "Cần xác nhận nhà sản xuất và cấp vật liệu trước khi dùng để chọn hoặc thay bạc."
+      ]
+    },
+    {
+      "model": "FB-090",
+      "status": "needs-review",
+      "appliesToProductIds": [
+        "kiduco-fb-090",
+        "kiduco-fb-090f"
+      ],
+      "sources": [
+        {
+          "title": "Bạc đồng tự bôi trơn FB-090 Bronze-Wrapped (Self Lubricating Bearings)",
+          "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-fb-090-bronze-wrapped-self-lubricating-bearings",
+          "data_authority": "distributor-unconfirmed"
+        }
+      ],
+      "materialStructure": [
+        "Đồng cuốn CuSn8P, bề mặt có các vị trí giữ mỡ hoặc dầu."
+      ],
+      "operatingLimits": null,
+      "catalogueTechnicalTables": [
+        {
+          "tableOnPage": 1,
+          "rows": [
+            [
+              {
+                "text": "Material: CuSn8P"
+              },
+              {
+                "text": "Cu"
+              },
+              {
+                "text": "Sn"
+              },
+              {
+                "text": "P"
+              }
+            ]
+          ]
+        },
+        {
+          "tableOnPage": 2,
+          "rows": [
+            [
+              {
+                "text": "Type"
+              },
+              {
+                "text": "Density"
+              },
+              {
+                "text": "Heat Emission and Expansion"
+              },
+              {
+                "text": "Heat Conducting"
+              },
+              {
+                "text": "Hardness"
+              },
+              {
+                "text": "Compression strength"
+              },
+              {
+                "text": "Extensile"
+              }
+            ],
+            [
+              {
+                "text": "FB-090"
+              },
+              {
+                "text": "8.8g/cm3"
+              },
+              {
+                "text": "18.5x10 -6 K -1"
+              },
+              {
+                "text": "58W(mxk) -1"
+              },
+              {
+                "text": "90 ~ 150HB"
+              },
+              {
+                "text": "470N/mm2"
+              },
+              {
+                "text": "40%"
+              }
+            ]
+          ]
+        }
+      ],
+      "notes": [
+        "Tra các bảng cỡ của từng mã liên kết trong hồ sơ KIDUCO.",
+        "Cần xác nhận nhà sản xuất và cấp vật liệu trước khi dùng để chọn hoặc thay bạc.",
+        "Trang vật liệu không công bố P, V, PV và nhiệt độ vận hành. Cường độ nén vật liệu 470 N/mm² là đại lượng vật liệu."
+      ]
+    },
+    {
+      "model": "FB-092",
+      "status": "needs-review",
+      "appliesToProductIds": [
+        "kiduco-fb-092",
+        "kiduco-fb-092f"
+      ],
+      "sources": [
+        {
+          "title": "Bạc đồng tự bôi trơn FB-092 Bronze-Wrapped (Self Lubricating Bearings)",
+          "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-fb-092-bronze-wrapped-self-lubricating-bearings",
+          "data_authority": "distributor-unconfirmed"
+        }
+      ],
+      "materialStructure": [
+        "Đồng cuốn CuSn8P, bề mặt có các vị trí giữ mỡ hoặc dầu."
+      ],
+      "operatingLimits": null,
+      "catalogueTechnicalTables": [
+        {
+          "tableOnPage": 1,
+          "rows": [
+            [
+              {
+                "text": "Material: CuSn8P"
+              },
+              {
+                "text": "Cu"
+              },
+              {
+                "text": "Sn"
+              },
+              {
+                "text": "P"
+              }
+            ]
+          ]
+        },
+        {
+          "tableOnPage": 2,
+          "rows": [
+            [
+              {
+                "text": "Type"
+              },
+              {
+                "text": "Density"
+              },
+              {
+                "text": "Heat Emission and Expansion"
+              },
+              {
+                "text": "Heat Conducting"
+              },
+              {
+                "text": "Hardness"
+              },
+              {
+                "text": "Compression strength"
+              },
+              {
+                "text": "Extensile"
+              }
+            ],
+            [
+              {
+                "text": "FB-092"
+              },
+              {
+                "text": "8.8g/cm3"
+              },
+              {
+                "text": "18.5x10 -6 K -1"
+              },
+              {
+                "text": "58W(mxk) -1"
+              },
+              {
+                "text": "90 ~ 150HB"
+              },
+              {
+                "text": "470N/mm2"
+              },
+              {
+                "text": "40%"
+              }
+            ]
+          ]
+        }
+      ],
+      "notes": [
+        "Tra các bảng cỡ của từng mã liên kết trong hồ sơ KIDUCO.",
+        "Cần xác nhận nhà sản xuất và cấp vật liệu trước khi dùng để chọn hoặc thay bạc.",
+        "Trang vật liệu không công bố P, V, PV và nhiệt độ vận hành. Cường độ nén vật liệu 470 N/mm² là đại lượng vật liệu."
+      ]
+    },
+    {
+      "model": "FB-09G",
+      "status": "needs-review",
+      "appliesToProductIds": [],
+      "sources": [
+        {
+          "title": "Bạc đồng tự bôi trơn FB-09G Bronze-Wrapped (Self Lubricating Bearings)",
+          "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-fb-09g-bronze-wrapped-self-lubricating-bearings",
+          "data_authority": "distributor-unconfirmed"
+        }
+      ],
+      "materialStructure": [
+        "Đồng cuốn có chất bôi trơn rắn trong vết lõm hình kim cương."
+      ],
+      "operatingLimits": {
+        "loadPressureStatic_n_mm2": 120,
+        "loadPressureDynamic_n_mm2": 40,
+        "pvDry_n_mm2_m_s": 2.8,
+        "temperature_c": {
+          "min": -100,
+          "max": 200
+        },
+        "slidingSpeedGrease_m_s": 2.5,
+        "frictionCoefficient": {
+          "min": 0.05,
+          "max": 0.25
+        }
+      },
+      "recommendedFits": {
+        "housing": "H7",
+        "shaft": "f7"
+      },
+      "catalogueTechnicalTables": [
+        {
+          "tableOnPage": 1,
+          "rows": [
+            [
+              {
+                "text": "Max load",
+                "rowspan": 2
+              },
+              {
+                "text": "Static"
+              },
+              {
+                "text": "120N/mm2"
+              }
+            ],
+            [
+              {
+                "text": "Dynamic"
+              },
+              {
+                "text": "40N/mm2"
+              }
+            ],
+            [
+              {
+                "text": "Max. PV (dry running)",
+                "colspan": 2
+              },
+              {
+                "text": "2.8N/mm2.m/s"
+              }
+            ],
+            [
+              {
+                "text": "Temp. limit",
+                "colspan": 2
+              },
+              {
+                "text": "-100ºC ~ +200ºC"
+              }
+            ],
+            [
+              {
+                "text": "Friction coefficient",
+                "colspan": 2
+              },
+              {
+                "text": "0.05 ~ 0.25μ"
+              }
+            ],
+            [
+              {
+                "text": "Max. speed"
+              },
+              {
+                "text": "Grease Lubrication"
+              },
+              {
+                "text": "2.5m/s"
+              }
+            ],
+            [
+              {
+                "text": "Thermal conductivity",
+                "colspan": 2
+              },
+              {
+                "text": "58 W(mxk) -1"
+              }
+            ],
+            [
+              {
+                "text": "Coefficient of thermal expansion",
+                "colspan": 2
+              },
+              {
+                "text": "18.5×10 -6 K -1"
+              }
+            ],
+            [
+              {
+                "text": "Hardness",
+                "colspan": 2
+              },
+              {
+                "text": "HB > 110"
+              }
+            ],
+            [
+              {
+                "text": "Tensile strength",
+                "colspan": 2
+              },
+              {
+                "text": "450N/mm2"
+              }
+            ],
+            [
+              {
+                "text": "Elongation",
+                "colspan": 2
+              },
+              {
+                "text": "40%"
+              }
+            ]
+          ]
+        }
+      ],
+      "notes": [
+        "Trang vật liệu không công bố bảng cỡ riêng.",
+        "Cần xác nhận nhà sản xuất và cấp vật liệu trước khi dùng để chọn hoặc thay bạc."
+      ]
+    },
+    {
+      "model": "JF-800",
+      "status": "needs-review",
+      "appliesToProductIds": [
+        "kiduco-jf-800",
+        "kiduco-jf-800f"
+      ],
+      "sources": [
+        {
+          "title": "Bạc đồng tự bôi trơn JF-800 Bimetallic-Wrapped (Self Lubricating Bearings)",
+          "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-jf-800-bimetallic-wrapped-self-lubricating-bearings",
+          "data_authority": "distributor-unconfirmed"
+        }
+      ],
+      "materialStructure": [
+        "Lưng thép carbon thấp và lớp đồng thiêu kết. Cấp JF-800 trong bảng KIDUCO là CuPb10Sn10."
+      ],
+      "operatingLimits": {
+        "loadPressureUnspecified_n_mm2": 150,
+        "slidingSpeedOil_m_s": 5,
+        "pvGrease_n_mm2_m_s": 2.8,
+        "pvOil_n_mm2_m_s": 10,
+        "frictionCoefficient": {
+          "min": 0.05,
+          "max": 0.2
+        }
+      },
+      "catalogueTechnicalTables": [
+        {
+          "tableOnPage": 1,
+          "rows": [
+            [
+              {
+                "text": "Material Trademark"
+              },
+              {
+                "text": "Alloy Composition"
+              },
+              {
+                "text": "Alloy Hardness"
+              },
+              {
+                "text": "International Standard"
+              }
+            ],
+            [
+              {
+                "text": "JF-800"
+              },
+              {
+                "text": "CuPb10Sn10"
+              },
+              {
+                "text": "70~100HB"
+              },
+              {
+                "text": "SAE-797. DIN CuPb10Sn. JIS-LBC3. UNS C93700. Clevite F100. Daido L10. D. A. B. D57. Federal Mogul HF2. Glacier SY. Glyco66. Miba2. 1010.Taiho HF2. Kar l Schmiat KS940SSAE-797. DIN CuPb10Sn. JIS-LBC3. UNS C93700. Clevite F100. Daido L10. D. A. B D57. Federal Mogul HF2 Glacier SY. Glyco66. Miba2. 1010. Taiho HF2. Karl Schmiat Ks940s"
+              }
+            ],
+            [
+              {
+                "text": "JF-720"
+              },
+              {
+                "text": "CuPb24Sn4"
+              },
+              {
+                "text": "45~70HB"
+              },
+              {
+                "text": "SAE=799. GLYCO 68. JIS-LBC6. DAIDO L23. Claciersx. ACLF250"
+              }
+            ],
+            [
+              {
+                "text": "JF-700"
+              },
+              {
+                "text": "CuPb30"
+              },
+              {
+                "text": "30~45HB"
+              },
+              {
+                "text": "SAE-783. GLYCO74. JIS-AJL"
+              }
+            ],
+            [
+              {
+                "text": "JF-20"
+              },
+              {
+                "text": "AlSn20Cu"
+              },
+              {
+                "text": "30~40HB"
+              },
+              {
+                "text": "SAE-48. JIS-KJ3"
+              }
+            ],
+            [
+              {
+                "text": "JF-930"
+              },
+              {
+                "text": "CuPb6.5P0.1"
+              },
+              {
+                "text": "69~90HB"
+              },
+              {
+                "text": null
+              }
+            ]
+          ]
+        },
+        {
+          "tableOnPage": 2,
+          "rows": [
+            [
+              {
+                "text": "List"
+              },
+              {
+                "text": "Bronze Surface"
+              },
+              {
+                "text": "Bronze Surface"
+              }
+            ],
+            [
+              {
+                "text": "Bronze Surface"
+              },
+              {
+                "text": "R20.8"
+              },
+              {
+                "text": "R26.3"
+              }
+            ],
+            [
+              {
+                "text": "Steel Backing"
+              },
+              {
+                "text": "R21.6"
+              },
+              {
+                "text": "R210"
+              }
+            ],
+            [
+              {
+                "text": "Other Surface"
+              },
+              {
+                "text": "R22.5"
+              },
+              {
+                "text": "R2100"
+              }
+            ]
+          ]
+        },
+        {
+          "tableOnPage": 3,
+          "rows": [
+            [
+              {
+                "text": "Performance index",
+                "colspan": 2
+              },
+              {
+                "text": "JF-800"
+              },
+              {
+                "text": "CNP-720"
+              },
+              {
+                "text": "CNP-700"
+              },
+              {
+                "text": "CNp-20"
+              },
+              {
+                "text": "CNP-930"
+              }
+            ],
+            [
+              {
+                "text": "Max Load Capacity P (N/mm2)",
+                "colspan": 2
+              },
+              {
+                "text": "150"
+              },
+              {
+                "text": "130"
+              },
+              {
+                "text": "120"
+              },
+              {
+                "text": "100"
+              },
+              {
+                "text": "150"
+              }
+            ],
+            [
+              {
+                "text": "Tensile Strength (N/mm2)",
+                "colspan": 2
+              },
+              {
+                "text": "185"
+              },
+              {
+                "text": "150"
+              },
+              {
+                "text": "200"
+              },
+              {
+                "text": "200"
+              },
+              {
+                "text": "185"
+              }
+            ],
+            [
+              {
+                "text": "Max Sliding Speed (Oil Lubrication) V(m/s)",
+                "colspan": 2
+              },
+              {
+                "text": "5"
+              },
+              {
+                "text": "10"
+              },
+              {
+                "text": "15"
+              },
+              {
+                "text": "25"
+              },
+              {
+                "text": "5"
+              }
+            ],
+            [
+              {
+                "text": "Friction coefficient (μ)",
+                "colspan": 2
+              },
+              {
+                "text": "0.05 ~ 0.20"
+              },
+              {
+                "text": "0.06 ~ 0.16"
+              },
+              {
+                "text": "0.08 ~ 0.16"
+              },
+              {
+                "text": "0.08 ~ 0.17"
+              },
+              {
+                "text": "0.06 ~ 0.16"
+              }
+            ],
+            [
+              {
+                "text": "Max PV Value Limit (N/mm2 m/s)",
+                "rowspan": 2
+              },
+              {
+                "text": "Grease lubrication"
+              },
+              {
+                "text": "2.8"
+              },
+              {
+                "text": "2.8"
+              },
+              {
+                "text": "2.5"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "2.8"
+              }
+            ],
+            [
+              {
+                "text": "Oil lubrication"
+              },
+              {
+                "text": "10"
+              },
+              {
+                "text": "10"
+              },
+              {
+                "text": "8"
+              },
+              {
+                "text": "6"
+              },
+              {
+                "text": "-"
+              }
+            ]
+          ]
+        },
+        {
+          "tableOnPage": 4,
+          "rows": [
+            [
+              {
+                "text": "Material Trademark"
+              },
+              {
+                "text": "Using Conditions"
+              },
+              {
+                "text": "Use Occasions"
+              }
+            ],
+            [
+              {
+                "text": "JF-800"
+              },
+              {
+                "text": "High resistance to fatigue strenth and load capacity, with high shock resistance good wearing and good corrosion resisitance."
+              },
+              {
+                "text": "Fit for middle load, high speed, bushes,washer and connecting rod bearing in internal combustion engine used in machinical equipment and high shock bushing."
+              }
+            ],
+            [
+              {
+                "text": "JF-720"
+              },
+              {
+                "text": "Good resistance to fatigue strength and high load capacity,good performance of sliding, liable to be corrupted by lubricationg oil."
+              },
+              {
+                "text": "Middle load middle speed, principle axis of internal combustion engine."
+              }
+            ],
+            [
+              {
+                "text": "JF-700"
+              },
+              {
+                "text": "Good resistance to fatigue strength, load capacity, shock resistance."
+              },
+              {
+                "text": "Principle axis of internal combustion engine, connecting rod bushing."
+              }
+            ],
+            [
+              {
+                "text": "JF-20"
+              },
+              {
+                "text": "Good performance of anti-seizing, covering eyewinker, soft alloy be plated on working surface."
+              },
+              {
+                "text": "High speed, middle or low load, principle axis internal combustion engine."
+              }
+            ],
+            [
+              {
+                "text": "JF-930"
+              },
+              {
+                "text": "Moderate fatigue strength, and load capacity, good wrrosion resistance good performance of bearing sliding."
+              },
+              {
+                "text": "High speed, low load, internal combustion engine half bearing, bushing used in compressing and refrigerating machine."
+              }
+            ]
+          ]
+        }
+      ],
+      "notes": [
+        "Tra các bảng cỡ của từng mã liên kết trong hồ sơ KIDUCO.",
+        "Cần xác nhận nhà sản xuất và cấp vật liệu trước khi dùng để chọn hoặc thay bạc.",
+        "Trang KIDUCO không ghi nhiệt độ vận hành cho JF-800. Số 150 N/mm² không ghi loại tải ở chính bảng này."
+      ]
+    },
+    {
+      "model": "CNP-10",
+      "status": "needs-review",
+      "appliesToProductIds": [
+        "kiduco-cnp-10",
+        "kiduco-cnp-10f",
+        "kiduco-wc",
+        "kiduco-cnp-1sp"
+      ],
+      "sources": [
+        {
+          "title": "Bạc lót tự bôi trơn CNP-10 Carbon Steel (Self Lubricating Bearings)",
+          "url": "https://www.kiduco.com.vn/bac-lot-tu-boi-tron-cnp-10-carbon-steel-self-lubricating-bearings",
+          "data_authority": "distributor-unconfirmed"
+        }
+      ],
+      "materialStructure": [
+        "Hỗn hợp PTFE dày 0.01–0.03 mm, đồng xốp 0.2–0.3 mm, lưng thép 0.7–2.3 mm. Lớp mạ thiếc 0.005 mm hoặc đồng 0.008 mm."
+      ],
+      "operatingLimits": {
+        "loadPressureStatic_n_mm2": 250,
+        "loadPressureVeryLowSpeed_n_mm2": 140,
+        "loadPressureOscillating_n_mm2": 60,
+        "temperature_c": {
+          "min": -195,
+          "max": 280
+        },
+        "pvDryShortTerm_n_mm2_m_s": 3.6,
+        "slidingSpeedDry_m_s": 2,
+        "slidingSpeedHydrodynamicSourceText": "> 2m/s",
+        "frictionCoefficient": {
+          "min": 0.05,
+          "max": 0.2
+        },
+        "pvDryContinuousSourceText": "1.8N/mm. m/s"
+      },
+      "catalogueTechnicalTables": [
+        {
+          "tableOnPage": 1,
+          "rows": [
+            [
+              {
+                "text": "Max load",
+                "rowspan": 3
+              },
+              {
+                "text": "Static"
+              },
+              {
+                "text": "250N/mm2"
+              }
+            ],
+            [
+              {
+                "text": "Very low speed"
+              },
+              {
+                "text": "140N/mm2"
+              }
+            ],
+            [
+              {
+                "text": "Roatating oscillating"
+              },
+              {
+                "text": "60N/mm2"
+              }
+            ],
+            [
+              {
+                "text": "Max. PV (dry running)",
+                "rowspan": 2
+              },
+              {
+                "text": "Short-term operation"
+              },
+              {
+                "text": "3.6N/mm2.m/s"
+              }
+            ],
+            [
+              {
+                "text": "Continuous operation"
+              },
+              {
+                "text": "1.8N/mm. m/s"
+              }
+            ],
+            [
+              {
+                "text": "Temp. limit",
+                "colspan": 2
+              },
+              {
+                "text": "-195ºC ~ +280ºC"
+              }
+            ],
+            [
+              {
+                "text": "Friction coefficient",
+                "colspan": 2
+              },
+              {
+                "text": "0.05 ~ 0.20μ"
+              }
+            ],
+            [
+              {
+                "text": "Max. speed",
+                "rowspan": 2
+              },
+              {
+                "text": "Dry running"
+              },
+              {
+                "text": "2m/s"
+              }
+            ],
+            [
+              {
+                "text": "Hydrodynamic operation"
+              },
+              {
+                "text": "> 2m/s"
+              }
+            ],
+            [
+              {
+                "text": "Thermal conductivity",
+                "colspan": 2
+              },
+              {
+                "text": "42 W(mxk) -1"
+              }
+            ],
+            [
+              {
+                "text": "Coefficient of thermal expansion",
+                "colspan": 2
+              },
+              {
+                "text": "11×10 -6 K -1"
+              }
+            ]
+          ]
+        }
+      ],
+      "notes": [
+        "Tra các bảng cỡ của từng mã liên kết trong hồ sơ KIDUCO.",
+        "Cần xác nhận nhà sản xuất và cấp vật liệu trước khi dùng để chọn hoặc thay bạc.",
+        "Đơn vị hàng PV liên tục được in là “N/mm. m/s”. Giữ nguyên cách ghi để đối chiếu."
+      ]
+    },
+    {
+      "model": "SF-1B",
+      "status": "needs-review",
+      "appliesToProductIds": [],
+      "sources": [
+        {
+          "title": "Bạc lót tự bôi trơn SF-1B Bronze Pb-free (Self Lubricating Bearings)",
+          "url": "https://www.kiduco.com.vn/bac-lot-tu-boi-tron-sf-1b-bronze-pb-free-self-lubricating-bearings",
+          "data_authority": "distributor-unconfirmed"
+        }
+      ],
+      "materialStructure": [
+        "PTFE và sợi 0.01–0.03 mm, đồng xốp 0.2–0.3 mm, lưng đồng 0.7–2.3 mm."
+      ],
+      "operatingLimits": {
+        "loadPressureStatic_n_mm2": 250,
+        "loadPressureVeryLowSpeed_n_mm2": 140,
+        "loadPressureOscillating_n_mm2": 60,
+        "temperature_c": {
+          "min": -195,
+          "max": 280
+        },
+        "pvDryShortTerm_n_mm2_m_s": 3.6,
+        "slidingSpeedDry_m_s": 2,
+        "slidingSpeedHydrodynamicSourceText": "> 2m/s",
+        "frictionCoefficient": {
+          "min": 0.03,
+          "max": 0.2
+        },
+        "pvDryContinuousSourceText": "1.8N/mm. m/s"
+      },
+      "catalogueTechnicalTables": [
+        {
+          "tableOnPage": 1,
+          "rows": [
+            [
+              {
+                "text": "Max load",
+                "rowspan": 3
+              },
+              {
+                "text": "Static"
+              },
+              {
+                "text": "250N/mm2"
+              }
+            ],
+            [
+              {
+                "text": "Very low speed"
+              },
+              {
+                "text": "140N/mm2"
+              }
+            ],
+            [
+              {
+                "text": "Roatating oscillating"
+              },
+              {
+                "text": "60N/mm2"
+              }
+            ],
+            [
+              {
+                "text": "Max. PV (dry running)",
+                "rowspan": 2
+              },
+              {
+                "text": "Short-term operation"
+              },
+              {
+                "text": "3.6N/mm2.m/s"
+              }
+            ],
+            [
+              {
+                "text": "Continuous operation"
+              },
+              {
+                "text": "1.8N/mm. m/s"
+              }
+            ],
+            [
+              {
+                "text": "Temp. limit",
+                "colspan": 2
+              },
+              {
+                "text": "-195ºC ~ +280ºC"
+              }
+            ],
+            [
+              {
+                "text": "Friction coefficient",
+                "colspan": 2
+              },
+              {
+                "text": "0.03 ~ 0.20μ"
+              }
+            ],
+            [
+              {
+                "text": "Max. speed",
+                "rowspan": 2
+              },
+              {
+                "text": "Dry running"
+              },
+              {
+                "text": "2m/s"
+              }
+            ],
+            [
+              {
+                "text": "Hydrodynamic operation"
+              },
+              {
+                "text": "> 2m/s"
+              }
+            ],
+            [
+              {
+                "text": "Thermal conductivity",
+                "colspan": 2
+              },
+              {
+                "text": "60 W(mxk) -1"
+              }
+            ],
+            [
+              {
+                "text": "Coefficient of thermal expansion",
+                "colspan": 2
+              },
+              {
+                "text": "18×10 -6 K -1"
+              }
+            ]
+          ]
+        }
+      ],
+      "notes": [
+        "Trang vật liệu không công bố bảng cỡ riêng.",
+        "Cần xác nhận nhà sản xuất và cấp vật liệu trước khi dùng để chọn hoặc thay bạc.",
+        "Đơn vị hàng PV liên tục được in là “N/mm. m/s”. Giữ nguyên cách ghi để đối chiếu."
+      ]
+    },
+    {
+      "model": "SF-2Y",
+      "status": "needs-review",
+      "appliesToProductIds": [
+        "kiduco-sf-2y",
+        "kiduco-2wc",
+        "kiduco-cnp-2sp"
+      ],
+      "sources": [
+        {
+          "title": "Bạc lót tự bôi trơn SF-2Y Marginal Pb-free (Self Lubricating Bearings)",
+          "url": "https://www.kiduco.com.vn/bac-lot-tu-boi-tron-sf-2y-carbon-steel-marginal-pb-free-self-lubricating-bearings",
+          "data_authority": "distributor-unconfirmed"
+        }
+      ],
+      "materialStructure": [
+        "POM và sợi 0.3–0.5 mm, đồng xốp 0.2–0.3 mm, lưng thép 0.4–2.2 mm, mạ thiếc 0.005 mm hoặc đồng 0.008 mm."
+      ],
+      "operatingLimits": {
+        "loadPressureStatic_n_mm2": 250,
+        "loadPressureVeryLowSpeed_n_mm2": 140,
+        "loadPressureOscillating_n_mm2": 70,
+        "temperature_c": {
+          "min": -40,
+          "max": 110
+        },
+        "pvDry_n_mm2_m_s": 3,
+        "slidingSpeedGrease_m_s": 2,
+        "slidingSpeedOilSourceText": "> 2m/s",
+        "frictionCoefficient": {
+          "min": 0.05,
+          "max": 0.2
+        }
+      },
+      "catalogueTechnicalTables": [
+        {
+          "tableOnPage": 1,
+          "rows": [
+            [
+              {
+                "text": "Max load",
+                "rowspan": 3
+              },
+              {
+                "text": "Static"
+              },
+              {
+                "text": "250N/mm2"
+              }
+            ],
+            [
+              {
+                "text": "Very low speed"
+              },
+              {
+                "text": "140N/mm2"
+              }
+            ],
+            [
+              {
+                "text": "Roatating oscillating"
+              },
+              {
+                "text": "70N/mm2"
+              }
+            ],
+            [
+              {
+                "text": "Max. PV (dry running)",
+                "colspan": 2
+              },
+              {
+                "text": "3N/mm2.m/s"
+              }
+            ],
+            [
+              {
+                "text": "Temp. limit",
+                "colspan": 2
+              },
+              {
+                "text": "-40ºC ~ +110ºC"
+              }
+            ],
+            [
+              {
+                "text": "Friction coefficient",
+                "colspan": 2
+              },
+              {
+                "text": "0.05 ~ 0.20μ"
+              }
+            ],
+            [
+              {
+                "text": "Max. speed",
+                "rowspan": 2
+              },
+              {
+                "text": "Grease Lubrication"
+              },
+              {
+                "text": "2m/s"
+              }
+            ],
+            [
+              {
+                "text": "Oil continued to"
+              },
+              {
+                "text": "> 2m/s"
+              }
+            ],
+            [
+              {
+                "text": "Thermal conductivity",
+                "colspan": 2
+              },
+              {
+                "text": "50 W(mxk) -1"
+              }
+            ],
+            [
+              {
+                "text": "Coefficient of thermal expansion",
+                "colspan": 2
+              },
+              {
+                "text": "11×10 -6 K -1"
+              }
+            ],
+            [
+              {
+                "text": "Initial pre-lubrication at assembly is strongly recommended",
+                "colspan": 2
+              },
+              {
+                "text": null
+              }
+            ]
+          ]
+        }
+      ],
+      "notes": [
+        "Tra các bảng cỡ của từng mã liên kết trong hồ sơ KIDUCO.",
+        "Cần xác nhận nhà sản xuất và cấp vật liệu trước khi dùng để chọn hoặc thay bạc.",
+        "Trang cùng nhóm nêu khuyến nghị mạnh bôi trơn ban đầu khi lắp."
+      ]
+    },
+    {
+      "model": "SF-2S",
+      "status": "needs-review",
+      "appliesToProductIds": [],
+      "sources": [
+        {
+          "title": "Bạc lót tự bôi trơn SF-2S Marginal Pb-free (Self Lubricating Bearings)",
+          "url": "https://www.kiduco.com.vn/bac-lot-tu-boi-tron-sf-2s-carbon-steel-marginal-pb-free-self-lubricating-bearings",
+          "data_authority": "distributor-unconfirmed"
+        }
+      ],
+      "materialStructure": [
+        "POM và sợi 0.3–0.5 mm, đồng xốp 0.2–0.3 mm, lưng thép 0.4–2.2 mm, mạ thiếc 0.005 mm hoặc đồng 0.008 mm."
+      ],
+      "operatingLimits": {
+        "loadPressureStatic_n_mm2": 250,
+        "loadPressureVeryLowSpeed_n_mm2": 140,
+        "loadPressureOscillating_n_mm2": 70,
+        "temperature_c": {
+          "min": -40,
+          "max": 110
+        },
+        "pvDry_n_mm2_m_s": 3,
+        "slidingSpeedGrease_m_s": 2,
+        "slidingSpeedOilSourceText": "> 2m/s",
+        "frictionCoefficient": {
+          "min": 0.05,
+          "max": 0.2
+        }
+      },
+      "catalogueTechnicalTables": [
+        {
+          "tableOnPage": 1,
+          "rows": [
+            [
+              {
+                "text": "Max load",
+                "rowspan": 3
+              },
+              {
+                "text": "Static"
+              },
+              {
+                "text": "250N/mm2"
+              }
+            ],
+            [
+              {
+                "text": "Very low speed"
+              },
+              {
+                "text": "140N/mm2"
+              }
+            ],
+            [
+              {
+                "text": "Roatating oscillating"
+              },
+              {
+                "text": "70N/mm2"
+              }
+            ],
+            [
+              {
+                "text": "Max. PV (dry running)",
+                "colspan": 2
+              },
+              {
+                "text": "3N/mm2.m/s"
+              }
+            ],
+            [
+              {
+                "text": "Temp. limit",
+                "colspan": 2
+              },
+              {
+                "text": "-40ºC ~ +110ºC"
+              }
+            ],
+            [
+              {
+                "text": "Friction coefficient",
+                "colspan": 2
+              },
+              {
+                "text": "0.05 ~ 0.20μ"
+              }
+            ],
+            [
+              {
+                "text": "Max. speed",
+                "rowspan": 2
+              },
+              {
+                "text": "Grease Lubrication"
+              },
+              {
+                "text": "2m/s"
+              }
+            ],
+            [
+              {
+                "text": "Oil continued to"
+              },
+              {
+                "text": "> 2m/s"
+              }
+            ],
+            [
+              {
+                "text": "Thermal conductivity",
+                "colspan": 2
+              },
+              {
+                "text": "50 W(mxk) -1"
+              }
+            ],
+            [
+              {
+                "text": "Coefficient of thermal expansion",
+                "colspan": 2
+              },
+              {
+                "text": "11×10 -6 K -1"
+              }
+            ],
+            [
+              {
+                "text": "Initial pre-lubrication at assembly is strongly recommended",
+                "colspan": 2
+              },
+              {
+                "text": null
+              }
+            ]
+          ]
+        }
+      ],
+      "notes": [
+        "Trang vật liệu không công bố bảng cỡ riêng.",
+        "Cần xác nhận nhà sản xuất và cấp vật liệu trước khi dùng để chọn hoặc thay bạc.",
+        "Trang cùng nhóm nêu khuyến nghị mạnh bôi trơn ban đầu khi lắp."
+      ]
+    },
+    {
+      "model": "CNP-JDB",
+      "status": "needs-review",
+      "appliesToProductIds": [
+        "kiduco-cnp-jdb",
+        "kiduco-cnp-jfb",
+        "kiduco-cnp-jtw",
+        "kiduco-cnp-jdbb",
+        "kiduco-cnp9834",
+        "kiduco-cnp-josg",
+        "kiduco-cnp-jpbw",
+        "kiduco-cnp-hgb",
+        "kiduco-cnp-jesw",
+        "kiduco-cnp-juwp",
+        "kiduco-cnp-jsp",
+        "kiduco-cnp-jsl"
+      ],
+      "sources": [
+        {
+          "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+          "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings",
+          "data_authority": "distributor-unconfirmed"
+        }
+      ],
+      "materialStructure": [
+        "Nền kim loại với chất bôi trơn rắn. Có bảng riêng cho từng cấp vật liệu và chất bôi trơn."
+      ],
+      "operatingLimits": {
+        "byMaterial": [
+          {
+            "grade": "CNP-JDB-10",
+            "dynamicLoadPressure_n_mm2": 100,
+            "slidingSpeedDry_m_s": 0.4,
+            "slidingSpeedOil_m_s": 0.5,
+            "pvLimit_n_mm2_m_s": 3.8,
+            "temperatureMax_c": 300
+          },
+          {
+            "grade": "CNP-JDB-20",
+            "dynamicLoadPressure_n_mm2": 60,
+            "slidingSpeedUnspecified_m_s": 2,
+            "pvLimit_n_mm2_m_s": 0.5,
+            "temperatureMax_c": 350
+          },
+          {
+            "grade": "CNP-JDB-30",
+            "dynamicLoadPressure_n_mm2": 70,
+            "slidingSpeedUnspecified_m_s": 2,
+            "pvLimit_n_mm2_m_s": 0.6,
+            "temperatureMax_c": 300
+          },
+          {
+            "grade": "CNP-JDB-40",
+            "dynamicLoadPressure_n_mm2": 250,
+            "slidingSpeedUnspecified_m_s": 0.1,
+            "pvLimit_n_mm2_m_s": 2.5,
+            "temperatureMax_c": 350
+          },
+          {
+            "grade": "CNP-JDB-50",
+            "dynamicLoadPressure_n_mm2": 60,
+            "slidingSpeedUnspecified_m_s": 0.5,
+            "pvLimit_n_mm2_m_s": 0.8,
+            "temperatureMax_c": 400
+          }
+        ]
+      },
+      "catalogueTechnicalTables": [
+        {
+          "tableOnPage": 1,
+          "rows": [
+            [
+              {
+                "text": null
+              },
+              {
+                "text": null
+              },
+              {
+                "text": null
+              },
+              {
+                "text": null
+              },
+              {
+                "text": null
+              },
+              {
+                "text": null
+              }
+            ],
+            [
+              {
+                "text": "Corresponding Brands"
+              },
+              {
+                "text": "CNP-JDB-10"
+              },
+              {
+                "text": "CNP-JDB-20"
+              },
+              {
+                "text": "CNP-JDB-30"
+              },
+              {
+                "text": "CNP-JDB-40"
+              },
+              {
+                "text": "CNP-JDB-50"
+              }
+            ],
+            [
+              {
+                "text": "China Brands GB1776-87"
+              },
+              {
+                "text": "ZCuZn25 Al6Fe3Mn3"
+              },
+              {
+                "text": "ZCuSn6 Zn6Pb3"
+              },
+              {
+                "text": "(Steel) + ZCuSn6 Zn6Pb3"
+              },
+              {
+                "text": "GCr15"
+              },
+              {
+                "text": "HT250"
+              }
+            ],
+            [
+              {
+                "text": "International ISO1338"
+              },
+              {
+                "text": "GCuZn25 Al6Fe3Mn3"
+              },
+              {
+                "text": "GCuSn6 Zn6Pb3"
+              },
+              {
+                "text": "(Steel) + CuSn6Zn6Pb3 Fe3Ni5"
+              },
+              {
+                "text": "B1"
+              },
+              {
+                "text": "-"
+              }
+            ],
+            [
+              {
+                "text": "Germany DIN"
+              },
+              {
+                "text": "G-CuZn25 Al5"
+              },
+              {
+                "text": "GB-CuSn5 Zn5Pb5"
+              },
+              {
+                "text": "(Steel) + CuSn6Zn6 Pb3Ni"
+              },
+              {
+                "text": "100Cr6"
+              },
+              {
+                "text": "-"
+              }
+            ],
+            [
+              {
+                "text": "Japan JIS"
+              },
+              {
+                "text": "HBsC4"
+              },
+              {
+                "text": "BC6"
+              },
+              {
+                "text": "BC6"
+              },
+              {
+                "text": "SUJ2"
+              },
+              {
+                "text": "FC250"
+              }
+            ],
+            [
+              {
+                "text": "America ASTM/UNS"
+              },
+              {
+                "text": "C86300"
+              },
+              {
+                "text": "C83600"
+              },
+              {
+                "text": "C83600"
+              },
+              {
+                "text": "52100"
+              },
+              {
+                "text": "Class40"
+              }
+            ],
+            [
+              {
+                "text": "England Standard BS"
+              },
+              {
+                "text": "HTB2"
+              },
+              {
+                "text": "LG2"
+              },
+              {
+                "text": "LG2"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "-"
+              }
+            ],
+            [
+              {
+                "text": null
+              },
+              {
+                "text": null
+              },
+              {
+                "text": null
+              },
+              {
+                "text": null
+              },
+              {
+                "text": null
+              },
+              {
+                "text": null
+              }
+            ]
+          ]
+        },
+        {
+          "tableOnPage": 2,
+          "rows": [
+            [
+              {
+                "text": "Performance index"
+              },
+              {
+                "text": "CNP-JDB-10"
+              },
+              {
+                "text": "CNP-JDB-20"
+              },
+              {
+                "text": "CNP-JDB-30"
+              },
+              {
+                "text": "CNP-JDB-40"
+              },
+              {
+                "text": "CNP-JDB-50"
+              }
+            ],
+            [
+              {
+                "text": "Max Move Load Capacity P (N/mm 2 )"
+              },
+              {
+                "text": "100"
+              },
+              {
+                "text": "60"
+              },
+              {
+                "text": "70"
+              },
+              {
+                "text": "250"
+              },
+              {
+                "text": "60"
+              }
+            ],
+            [
+              {
+                "text": "Max Sliding Speed V(m/s)"
+              },
+              {
+                "text": "dry: 0.4 oil: 0.5"
+              },
+              {
+                "text": "2"
+              },
+              {
+                "text": "2"
+              },
+              {
+                "text": "0.1"
+              },
+              {
+                "text": "0.5"
+              }
+            ],
+            [
+              {
+                "text": "Max PV Value Limit (N/mm 2 -m/s)"
+              },
+              {
+                "text": "3.8"
+              },
+              {
+                "text": "0.5"
+              },
+              {
+                "text": "0.6"
+              },
+              {
+                "text": "2.5"
+              },
+              {
+                "text": "0.8"
+              }
+            ],
+            [
+              {
+                "text": "Density (g/cm 3 )"
+              },
+              {
+                "text": "8.0"
+              },
+              {
+                "text": "8.0"
+              },
+              {
+                "text": "7.6"
+              },
+              {
+                "text": "7.8"
+              },
+              {
+                "text": "7.3"
+              }
+            ],
+            [
+              {
+                "text": "Tensile Strength (N/mm 2 )"
+              },
+              {
+                "text": ">600"
+              },
+              {
+                "text": ">250"
+              },
+              {
+                "text": ">500"
+              },
+              {
+                "text": ">1500"
+              },
+              {
+                "text": ">250"
+              }
+            ],
+            [
+              {
+                "text": "Elongation (%)"
+              },
+              {
+                "text": ">10"
+              },
+              {
+                "text": ">4"
+              },
+              {
+                "text": ">10"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "-"
+              }
+            ],
+            [
+              {
+                "text": "Hardness (HB)"
+              },
+              {
+                "text": ">210"
+              },
+              {
+                "text": ">80"
+              },
+              {
+                "text": ">80"
+              },
+              {
+                "text": "HRC > 55"
+              },
+              {
+                "text": ">160"
+              }
+            ],
+            [
+              {
+                "text": "Max Working Temperature (ºC)"
+              },
+              {
+                "text": "300"
+              },
+              {
+                "text": "350"
+              },
+              {
+                "text": "300"
+              },
+              {
+                "text": "350"
+              },
+              {
+                "text": "400"
+              }
+            ],
+            [
+              {
+                "text": "Friction coefficient"
+              },
+              {
+                "text": "Oil Lubrication: 0.03",
+                "colspan": 3
+              },
+              {
+                "text": "Dry Friction: 0.16",
+                "colspan": 2
+              }
+            ]
+          ]
+        },
+        {
+          "tableOnPage": 3,
+          "rows": [
+            [
+              {
+                "text": "Chemical Elements"
+              },
+              {
+                "text": "CNP-JDB-10"
+              },
+              {
+                "text": "CNP-JDB-20"
+              },
+              {
+                "text": "CNP-JDB-30"
+              },
+              {
+                "text": "CNP-JDB-40"
+              },
+              {
+                "text": "CNP-JDB-50"
+              }
+            ],
+            [
+              {
+                "text": "Cu (%)"
+              },
+              {
+                "text": "Rest"
+              },
+              {
+                "text": "Rest"
+              },
+              {
+                "text": "Rest"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "-"
+              }
+            ],
+            [
+              {
+                "text": "Sn (%)"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "6"
+              },
+              {
+                "text": "6"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "-"
+              }
+            ],
+            [
+              {
+                "text": "Zn (%)"
+              },
+              {
+                "text": "25"
+              },
+              {
+                "text": "6"
+              },
+              {
+                "text": "6"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "-"
+              }
+            ],
+            [
+              {
+                "text": "Ni (%)"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "-"
+              }
+            ],
+            [
+              {
+                "text": "Al (%)"
+              },
+              {
+                "text": "6"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "-"
+              }
+            ],
+            [
+              {
+                "text": "Fe (%)"
+              },
+              {
+                "text": "3"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "Rest"
+              },
+              {
+                "text": "Rest"
+              }
+            ],
+            [
+              {
+                "text": "Mn (%)"
+              },
+              {
+                "text": "3"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "0.20 - 0.40"
+              },
+              {
+                "text": "0.905 - 1.3"
+              }
+            ],
+            [
+              {
+                "text": "Cr (%)"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "1.30 - 1.65"
+              },
+              {
+                "text": "-"
+              }
+            ],
+            [
+              {
+                "text": "C (%)"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "0.95 - 1.05"
+              },
+              {
+                "text": "2.5 - 4"
+              }
+            ],
+            [
+              {
+                "text": "Si (%)"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "0.15 - 0.35"
+              },
+              {
+                "text": "1.0 - 1.3"
+              }
+            ],
+            [
+              {
+                "text": "Pb (%)"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "3"
+              },
+              {
+                "text": "3"
+              },
+              {
+                "text": "-"
+              },
+              {
+                "text": "-"
+              }
+            ]
+          ]
+        },
+        {
+          "tableOnPage": 4,
+          "rows": [
+            [
+              {
+                "text": "Lubricant"
+              },
+              {
+                "text": "SL1 Graphite"
+              },
+              {
+                "text": "SL4+MoS2 PTFE+MoS2+CF"
+              }
+            ],
+            [
+              {
+                "text": "Features"
+              },
+              {
+                "text": "Good wear performanceand chemical stability, temperature limit 400ºC"
+              },
+              {
+                "text": "Lowest friction coefficient and good water lubrication, temperature limit 300ºC"
+              }
+            ],
+            [
+              {
+                "text": "Typical appplication"
+              },
+              {
+                "text": "Suit for general machines and under atmosphere"
+              },
+              {
+                "text": "Suit for water and seawater lubricant, such as ship"
+              }
+            ]
+          ]
+        }
+      ],
+      "notes": [
+        "Tra các bảng cỡ của từng mã liên kết trong hồ sơ KIDUCO.",
+        "Cần xác nhận nhà sản xuất và cấp vật liệu trước khi dùng để chọn hoặc thay bạc.",
+        "Mã hình học của 12 dòng không chỉ rõ cấp hợp kim đã đặt hàng. Các giới hạn chỉ áp dụng khi đã xác nhận được cấp vật liệu.",
+        "Hai giá trị nhãn ma sát của bảng được ghi ở dòng có ô gộp. Không tự gán từng cột cấp vật liệu."
+      ]
+    }
+  ],
+  "manufacturerComparison": [
+    {
+      "productId": "kiduco-fb-08g",
+      "model": "FB-08G",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV FB08G",
+          "url": "https://www.channovprecision.com/product.asp?classcode=102107&html=FB08G-Bimetallic-Graphite-Lubricated-Rolled-Bearing",
+          "data_authority": "manufacturer-reference-only",
+          "publishedTables": [
+            {
+              "tableOnPage": 1,
+              "rows": [
+                [
+                  "Brand",
+                  "CHANNOV"
+                ],
+                [
+                  "SKU",
+                  "FB08G"
+                ],
+                [
+                  "Surface Material",
+                  "CuSn10Pb10+Gr"
+                ],
+                [
+                  "Max Load Capacity P",
+                  "130N/mm²"
+                ],
+                [
+                  "Tensile Strength",
+                  "150N/mm²"
+                ]
+              ]
+            }
+          ],
+          "notes": [
+            "P tối đa 130 N/mm², không ghi loại tải. Các bảng JF trên cùng trang không có cột FB08G."
+          ]
+        },
+        {
+          "title": "Changsheng FB-08G",
+          "url": "https://du-bearing.com/products/JF/2022-05-05/91.html",
+          "data_authority": "manufacturer-reference-only",
+          "publishedTables": [
+            {
+              "tableOnPage": 1,
+              "rows": [
+                [
+                  "最大承载压力N/mm 2",
+                  "150"
+                ],
+                [
+                  "适应温度范围°C",
+                  "-100～+200"
+                ],
+                [
+                  "最高滑动速度m/s",
+                  "1.5"
+                ],
+                [
+                  "摩擦系数μ",
+                  "0.06-0.25"
+                ],
+                [
+                  "允许最高PV值（干）N/mm 2 ·m/s",
+                  "2.5"
+                ],
+                [
+                  "允许最高PV值（油）N/mm 2 ·m/s",
+                  "15"
+                ]
+              ]
+            }
+          ],
+          "operatingLimits": {
+            "loadPressureUnspecified_n_mm2": 150,
+            "temperature_c": {
+              "min": -100,
+              "max": 200
+            },
+            "slidingSpeedUnspecified_m_s": 1.5,
+            "pvDry_n_mm2_m_s": 2.5,
+            "pvOil_n_mm2_m_s": 15,
+            "frictionCoefficient": {
+              "min": 0.06,
+              "max": 0.25
+            }
+          },
+          "notes": [
+            "Giới hạn PV khô 2.5 N/mm²·m/s khác mức 2.8 N/mm²·m/s trên trang nhóm KIDUCO."
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-jf-800f",
+      "model": "JF-800F",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV JF-800",
+          "url": "https://www.channovprecision.com/product.asp?classcode=102101&html=JF-800-Bimetal-Sliding-Bearing",
+          "data_authority": "manufacturer-reference-only",
+          "publishedTables": [
+            {
+              "tableOnPage": 1,
+              "rows": [
+                [
+                  "Brand",
+                  "CHANNOV"
+                ],
+                [
+                  "SKU",
+                  "JF-800"
+                ],
+                [
+                  "Surface Material",
+                  "CuSn6Zn6Pb3/CuSn10Pb10"
+                ],
+                [
+                  "Max Load Capacity P",
+                  "130N/mm²"
+                ],
+                [
+                  "Tensile Strength",
+                  "150N/mm²"
+                ]
+              ]
+            }
+          ],
+          "catalogueReferences": [
+            {
+              "title": "Bạc lưỡng kim và bạc đồng cuốn",
+              "url": "https://www.channovprecision.com/userfiles/Bimetal.pdf",
+              "localPath": "database/sources/channov/bushing/channov-bimetal.pdf",
+              "pdfPages": [
+                8
+              ],
+              "printedPages": [],
+              "productKey": "CNB-MTF – bạc có bích"
+            }
+          ],
+          "notes": [
+            "CNB-MTF là mã bạc bích riêng của Channov. Chưa xác nhận cấp hợp kim và mã tương ứng cho JF-800F KIDUCO."
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-jf-800",
+      "model": "JF-800",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV JF-800",
+          "url": "https://www.channovprecision.com/product.asp?classcode=102101&html=JF-800-Bimetal-Sliding-Bearing",
+          "data_authority": "manufacturer-reference-only",
+          "publishedTables": [
+            {
+              "tableOnPage": 1,
+              "rows": [
+                [
+                  "Brand",
+                  "CHANNOV"
+                ],
+                [
+                  "SKU",
+                  "JF-800"
+                ],
+                [
+                  "Surface Material",
+                  "CuSn6Zn6Pb3/CuSn10Pb10"
+                ],
+                [
+                  "Max Load Capacity P",
+                  "130N/mm²"
+                ],
+                [
+                  "Tensile Strength",
+                  "150N/mm²"
+                ]
+              ]
+            },
+            {
+              "tableOnPage": 2,
+              "rows": [
+                [
+                  "Material Trademark",
+                  "Alloy Composition",
+                  "Alloy Hardness"
+                ],
+                [
+                  "JF-800",
+                  "CuPb10Sn10",
+                  "70~100HB"
+                ],
+                [
+                  "JF-720",
+                  "CuPb24Sn4",
+                  "45~70HB"
+                ],
+                [
+                  "JF-700",
+                  "CuPb30",
+                  "30~45HB"
+                ],
+                [
+                  "JF-20",
+                  "AlSn20Cu",
+                  "30~40HB"
+                ],
+                [
+                  "JF-930",
+                  "CuPb6.5P0.1",
+                  "69~90HB"
+                ]
+              ]
+            },
+            {
+              "tableOnPage": 3,
+              "rows": [
+                [
+                  "Type/Performance Index",
+                  "JF-800",
+                  "JF-720",
+                  "JF-700",
+                  "JF-20",
+                  "JF-930"
+                ],
+                [
+                  "Max Load Capacity P(N/mm²)",
+                  "150",
+                  "130",
+                  "120",
+                  "100",
+                  "150"
+                ],
+                [
+                  "Tensile Strength(N/mm²)",
+                  "185",
+                  "150",
+                  "200",
+                  "200",
+                  "185"
+                ],
+                [
+                  "Max Sliding Speed(Oil Lubrication)V(m/s)",
+                  "5",
+                  "10",
+                  "15",
+                  "25",
+                  "5"
+                ],
+                [
+                  "Friction Coefficient",
+                  "0.05~0.20",
+                  "0.06~0.16",
+                  "0.08~0.16",
+                  "0.08~0.17",
+                  "0.06~0.16"
+                ],
+                [
+                  "Max PV Value Limit(Grease)",
+                  "2.8",
+                  "2.8",
+                  "2.5",
+                  "-",
+                  "2.8"
+                ],
+                [
+                  "Max PV Value Limit(Oil)",
+                  "10",
+                  "10",
+                  "8",
+                  "6",
+                  "-"
+                ]
+              ]
+            }
+          ],
+          "catalogueReferences": [
+            {
+              "title": "Bạc lưỡng kim và bạc đồng cuốn",
+              "url": "https://www.channovprecision.com/userfiles/Bimetal.pdf",
+              "localPath": "database/sources/channov/bushing/channov-bimetal.pdf",
+              "pdfPages": [
+                4,
+                5,
+                6,
+                7
+              ],
+              "printedPages": [],
+              "productKey": "CNB-MT"
+            }
+          ],
+          "notes": [
+            "Mục thông tin SKU ghi tải tối đa 130 N/mm². Bảng nhóm ngay dưới ghi 150 N/mm². Hai mục không chỉ rõ loại tải.",
+            "Bảng CNB-MT là bảng mã Channov."
+          ]
+        },
+        {
+          "title": "ZOB JF-800",
+          "url": "https://www.sf-bearing.com/product/7.html",
+          "data_authority": "manufacturer-reference-only",
+          "catalogueReferences": [
+            {
+              "title": "Catalogue ZOB dòng JF",
+              "url": "https://www.sf-bearing.com/upload/file/2021/11/JF%E6%A0%B7%E6%9C%AC.pdf",
+              "localPath": "database/sources/zob/bushing/zob-jf.pdf",
+              "pdfPages": [
+                4,
+                5,
+                7
+              ],
+              "printedPages": [
+                "05",
+                "07",
+                "11–12"
+              ],
+              "productKey": "JF800",
+              "notes": "Đọc từ ảnh scan. Trang in 05 ghi vật liệu, tải động và nhiệt độ. Trang in 07 ghi tải tĩnh, V và PV."
+            }
+          ],
+          "operatingLimits": {
+            "loadPressureStatic_n_mm2": 150,
+            "loadPressureDynamic_n_mm2": 65,
+            "temperatureMax_c": 260,
+            "slidingSpeedOil_m_s": 5,
+            "pvGrease_n_mm2_m_s": 2.8,
+            "pvOil_n_mm2_m_s": 10,
+            "counterfaceHardness": "53HRC",
+            "alloyHardness_hb": {
+              "min": 70,
+              "max": 100
+            }
+          },
+          "notes": [
+            "Trang hãng ghi tải tối đa 65 N/mm². Catalogue xác định 65 là tải động và 150 là tải tĩnh. Bảng mã PDF là bảng JF chung cho hãng ZOB."
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-fb-092f",
+      "model": "FB-092F",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV FB092F",
+          "url": "https://www.channovprecision.com/pro.asp?keyno=1184&bascode=103&name=",
+          "data_authority": "manufacturer-reference-only",
+          "publishedTables": [
+            {
+              "tableOnPage": 1,
+              "rows": [
+                [
+                  "Base Material",
+                  "CuSn8P0.3/CuSn6.5P0.1"
+                ],
+                [
+                  "Hardness",
+                  "HB90  HB120"
+                ],
+                [
+                  "Temperature Range",
+                  "-100°C   +200°C"
+                ],
+                [
+                  "Resilience",
+                  "60N/mm²x m/s"
+                ],
+                [
+                  "Sliding Speed Limit",
+                  "2.5m/s"
+                ]
+              ]
+            }
+          ],
+          "catalogueReferences": [
+            {
+              "title": "Bạc lưỡng kim và bạc đồng cuốn",
+              "url": "https://www.channovprecision.com/userfiles/Bimetal.pdf",
+              "localPath": "database/sources/channov/bushing/channov-bimetal.pdf",
+              "pdfPages": [
+                19,
+                20,
+                21
+              ],
+              "printedPages": [],
+              "productKey": "CNB092F"
+            }
+          ],
+          "operatingLimits": {
+            "temperature_c": {
+              "min": -100,
+              "max": 200
+            },
+            "slidingSpeedLimit_m_s": 2.5
+          },
+          "notes": [
+            "Ảnh trên trang hãng là bạc không bích, vì vậy không gắn vào hồ sơ dòng này.",
+            "Giá trị 60 N/mm² × m/s mang nhãn “Resilience”. Chưa rõ có phải giới hạn PV hay không."
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-fb-092",
+      "model": "FB-092",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV FB092",
+          "url": "https://www.channovprecision.com/product.asp?classcode=103103&html=FB092-Bronze-Rolled-Bearing",
+          "data_authority": "manufacturer-reference-only",
+          "publishedTables": [
+            {
+              "tableOnPage": 1,
+              "rows": [
+                [
+                  "Brand",
+                  "CHANNOV"
+                ],
+                [
+                  "SKU",
+                  "FB092"
+                ],
+                [
+                  "Base material",
+                  "CuSn8P0.3/CuSn6.5P0.1"
+                ]
+              ]
+            },
+            {
+              "tableOnPage": 2,
+              "rows": [
+                [
+                  "Material",
+                  "CuSn8P0.3",
+                  "CuSn6.5P0.1"
+                ],
+                [
+                  "Cu",
+                  "91.7%",
+                  "93.4%"
+                ],
+                [
+                  "Sn",
+                  "8.5%",
+                  "6.5%"
+                ],
+                [
+                  "P",
+                  "0.2%",
+                  "0.1%"
+                ],
+                [
+                  "Pb",
+                  "-",
+                  "-"
+                ],
+                [
+                  "Zn",
+                  "-",
+                  "-"
+                ]
+              ]
+            }
+          ],
+          "catalogueReferences": [
+            {
+              "title": "Cấu tạo và vật liệu họ FB",
+              "url": "https://www.channovprecision.com/userfiles/Fl202602041805205622.pdf",
+              "localPath": "database/sources/channov/bushing/channov-fb-materials.pdf",
+              "pdfPages": [
+                1
+              ],
+              "printedPages": [],
+              "productKey": "FB092"
+            },
+            {
+              "title": "Bạc lưỡng kim và bạc đồng cuốn",
+              "url": "https://www.channovprecision.com/userfiles/Bimetal.pdf",
+              "localPath": "database/sources/channov/bushing/channov-bimetal.pdf",
+              "pdfPages": [
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18
+              ],
+              "printedPages": [],
+              "productKey": "CNB092"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-fb-090f",
+      "model": "FB-090F",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV FB090F",
+          "url": "https://www.channovprecision.com/pro.asp?keyno=1198&bascode=103&name=",
+          "data_authority": "manufacturer-reference-only",
+          "publishedTables": [
+            {
+              "tableOnPage": 1,
+              "rows": [
+                [
+                  "Base Material",
+                  "CuSn8P0.3/CuSn6.5P0.1"
+                ],
+                [
+                  "Hardness",
+                  "HB90  HB120"
+                ],
+                [
+                  "Temperature Range",
+                  "-80°C   +200°C"
+                ],
+                [
+                  "Resilience",
+                  "75N/mm²"
+                ],
+                [
+                  "Sliding Speed Limit",
+                  "2.5m/s"
+                ]
+              ]
+            }
+          ],
+          "images": [
+            {
+              "kind": "product-photo",
+              "url": "https://www.channovprecision.com/userfiles/Fl201912211550066312.jpg",
+              "pageUrl": "https://www.channovprecision.com/pro.asp?keyno=1198&bascode=103&name=",
+              "localPath": "database/sources/channov/bushing/verified-photos/channov-fb090f.jpg",
+              "model": "CHANNOV FB090F"
+            }
+          ],
+          "catalogueReferences": [
+            {
+              "title": "Bạc lưỡng kim và bạc đồng cuốn",
+              "url": "https://www.channovprecision.com/userfiles/Bimetal.pdf",
+              "localPath": "database/sources/channov/bushing/channov-bimetal.pdf",
+              "pdfPages": [
+                19,
+                20,
+                21
+              ],
+              "printedPages": [],
+              "productKey": "CNB090F"
+            }
+          ],
+          "operatingLimits": {
+            "temperature_c": {
+              "min": -80,
+              "max": 200
+            },
+            "slidingSpeedLimit_m_s": 2.5
+          },
+          "notes": [
+            "Giá trị 75 N/mm² mang nhãn “Resilience”. Loại tải hoặc đại lượng thiết kế không rõ."
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-fb-090",
+      "model": "FB-090",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV FB090",
+          "url": "https://www.channovprecision.com/product.asp?classcode=103101&html=FB090-Bronze-Rolled-Bearing",
+          "data_authority": "manufacturer-reference-only",
+          "publishedTables": [
+            {
+              "tableOnPage": 1,
+              "rows": [
+                [
+                  "Brand",
+                  "CHANNOV"
+                ],
+                [
+                  "SKU",
+                  "FB090"
+                ],
+                [
+                  "Base material",
+                  "CuSn8P0.3/CuSn6.5P0.1"
+                ]
+              ]
+            },
+            {
+              "tableOnPage": 2,
+              "rows": [
+                [
+                  "Material",
+                  "CuSn8P0.3",
+                  "CuSn6.5P0.1"
+                ],
+                [
+                  "Cu",
+                  "91.7%",
+                  "93.4%"
+                ],
+                [
+                  "Sn",
+                  "8.5%",
+                  "6.5%"
+                ],
+                [
+                  "P",
+                  "0.2%",
+                  "0.1%"
+                ],
+                [
+                  "Pb",
+                  "-",
+                  "-"
+                ],
+                [
+                  "Zn",
+                  "-",
+                  "-"
+                ]
+              ]
+            }
+          ],
+          "catalogueReferences": [
+            {
+              "title": "Cấu tạo và vật liệu họ FB",
+              "url": "https://www.channovprecision.com/userfiles/Fl202602041805205622.pdf",
+              "localPath": "database/sources/channov/bushing/channov-fb-materials.pdf",
+              "pdfPages": [
+                1
+              ],
+              "printedPages": [],
+              "productKey": "FB090"
+            },
+            {
+              "title": "Bạc lưỡng kim và bạc đồng cuốn",
+              "url": "https://www.channovprecision.com/userfiles/Bimetal.pdf",
+              "localPath": "database/sources/channov/bushing/channov-bimetal.pdf",
+              "pdfPages": [
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18
+              ],
+              "printedPages": [],
+              "productKey": "CNB090"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-cnp-2sp",
+      "model": "CNP-2SP",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV SF-2",
+          "url": "https://www.channovprecision.com/product.asp?classcode=101102&html=SF-2-Boundary-Lubricated-Bearing",
+          "data_authority": "manufacturer-reference-only",
+          "publishedTables": [
+            {
+              "tableOnPage": 1,
+              "rows": [
+                [
+                  "Brand",
+                  "CHANNOV"
+                ],
+                [
+                  "SKU",
+                  "SF-2"
+                ],
+                [
+                  "Base material",
+                  "Steel/Bronze"
+                ],
+                [
+                  "Maximum temperaturet",
+                  "-40°C-300°C"
+                ],
+                [
+                  "Max Load Capacity P",
+                  "70-250N/mm²"
+                ],
+                [
+                  "Coefficient of friction u",
+                  "0.05-0.20u"
+                ]
+              ]
+            }
+          ],
+          "catalogueReferences": [
+            {
+              "title": "Bạc composite kim loại–polymer SF-1",
+              "url": "https://www.channovprecision.com/userfiles/SF1%20.pdf",
+              "localPath": "database/sources/channov/bushing/channov-sf1.pdf",
+              "pdfPages": [
+                6,
+                22
+              ],
+              "printedPages": [
+                "09",
+                "42"
+              ],
+              "productKey": "CNB-2SP – dải vật liệu hệ mét",
+              "notes": "Đọc từ ảnh scan."
+            }
+          ],
+          "notes": [
+            "Catalogue Channov ghi chạy có bôi trơn ban đầu và khoảng nhiệt độ −40 đến 110 °C cho CNB-2. Trang SF-2 lại ghi nhiệt độ đến 300 °C. Chưa có xác nhận cùng cấp vật liệu hoặc cùng mã."
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-2wc",
+      "model": "2WC",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV SF-2",
+          "url": "https://www.channovprecision.com/product.asp?classcode=101102&html=SF-2-Boundary-Lubricated-Bearing",
+          "data_authority": "manufacturer-reference-only",
+          "publishedTables": [
+            {
+              "tableOnPage": 1,
+              "rows": [
+                [
+                  "Brand",
+                  "CHANNOV"
+                ],
+                [
+                  "SKU",
+                  "SF-2"
+                ],
+                [
+                  "Base material",
+                  "Steel/Bronze"
+                ],
+                [
+                  "Maximum temperaturet",
+                  "-40°C-300°C"
+                ],
+                [
+                  "Max Load Capacity P",
+                  "70-250N/mm²"
+                ],
+                [
+                  "Coefficient of friction u",
+                  "0.05-0.20u"
+                ]
+              ]
+            }
+          ],
+          "catalogueReferences": [
+            {
+              "title": "Bạc composite kim loại–polymer SF-1",
+              "url": "https://www.channovprecision.com/userfiles/SF1%20.pdf",
+              "localPath": "database/sources/channov/bushing/channov-sf1.pdf",
+              "pdfPages": [
+                6,
+                22
+              ],
+              "printedPages": [
+                "09",
+                "41"
+              ],
+              "productKey": "CNB-2WC – vòng chặn hệ mét",
+              "notes": "Đọc từ ảnh scan."
+            }
+          ],
+          "notes": [
+            "Catalogue Channov ghi chạy có bôi trơn ban đầu và khoảng nhiệt độ −40 đến 110 °C cho CNB-2. Trang SF-2 lại ghi nhiệt độ đến 300 °C. Chưa có xác nhận cùng cấp vật liệu hoặc cùng mã."
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-sf-2y",
+      "model": "SF-2Y",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "ZOB SF-2Y",
+          "url": "https://www.sf-bearing.com/product/119.html",
+          "data_authority": "manufacturer-reference-only",
+          "images": [
+            {
+              "kind": "product-photo",
+              "url": "https://www.sf-bearing.com/upload/small/1620625958_2905_614x515.jpg",
+              "pageUrl": "https://www.sf-bearing.com/product/119.html",
+              "localPath": "database/sources/zob/bushing/verified-photos/zob-sf2y.jpg",
+              "model": "ZOB SF-2Y"
+            }
+          ],
+          "catalogueReferences": [
+            {
+              "title": "Catalogue ZOB dòng SF",
+              "url": "https://www.sf-bearing.com/upload/file/2021/11/SF%E6%A0%B7%E6%9C%AC.pdf",
+              "localPath": "database/sources/zob/bushing/zob-sf.pdf",
+              "pdfPages": [
+                11,
+                12,
+                13
+              ],
+              "printedPages": [
+                "20",
+                "22",
+                "23–24"
+              ],
+              "productKey": "SF-2Y",
+              "notes": "Đọc từ ảnh scan. Các giới hạn vật liệu nằm ở trang in 20. Bảng 23–24 dùng cho nhóm SF-2."
+            }
+          ],
+          "operatingLimits": {
+            "loadPressureStatic_n_mm2": 250,
+            "loadPressureDynamic_n_mm2": 70,
+            "loadPressureOscillating_n_mm2": 60,
+            "temperature_c": {
+              "min": -40,
+              "max": 130
+            },
+            "slidingSpeedOil_m_s": 2.5,
+            "pvOil_n_mm2_m_s": 22,
+            "pvDry_n_mm2_m_s": 2.8,
+            "frictionCoefficient": {
+              "min": 0.05,
+              "max": 0.2
+            }
+          },
+          "notes": [
+            "Vật liệu trượt POM + sợi và phụ gia, lớp đồng thiêu kết CuSn8Zn3, lưng SPCC hoặc DC01.",
+            "Giới hạn PV khô của ZOB là 2.8, của KIDUCO là 3 N/mm²·m/s. Nhiệt độ tối đa tương ứng 130 và 110 °C."
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-cnp-1sp",
+      "model": "CNP-1SP",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV SF-1",
+          "url": "https://www.channovprecision.com/product.asp?classcode=101101&html=SF-1-Self-lubricating-Composite-Bearing",
+          "data_authority": "manufacturer-reference-only",
+          "publishedTables": [
+            {
+              "tableOnPage": 1,
+              "rows": [
+                [
+                  "Brand",
+                  "CHANNOV"
+                ],
+                [
+                  "SKU",
+                  "SF-1"
+                ],
+                [
+                  "Base material",
+                  "Steel/Bronze"
+                ],
+                [
+                  "Maximum temperature",
+                  "-195°C-280°C"
+                ],
+                [
+                  "Max Load Capacity P",
+                  "70-250N/mm²"
+                ],
+                [
+                  "Coefficient of friction u",
+                  "0.05-0.40u"
+                ]
+              ]
+            },
+            {
+              "tableOnPage": 2,
+              "rows": [
+                [
+                  "Max load Capacity P",
+                  "140N/mm²"
+                ],
+                [
+                  "Friction Coef μ",
+                  "0.03~0.18"
+                ],
+                [
+                  "Working Temperature",
+                  "-195°C~+280°C"
+                ],
+                [
+                  "Speed limit V",
+                  "10m/s"
+                ],
+                [
+                  "Maximum PV Value",
+                  "(Dry)4.3N/mm² m/s (Oil)60N/mm² m/s"
+                ]
+              ]
+            }
+          ],
+          "catalogueReferences": [
+            {
+              "title": "Bạc composite kim loại–polymer SF-1",
+              "url": "https://www.channovprecision.com/userfiles/SF1%20.pdf",
+              "localPath": "database/sources/channov/bushing/channov-sf1.pdf",
+              "pdfPages": [
+                4,
+                16
+              ],
+              "printedPages": [
+                "05, 30"
+              ],
+              "productKey": "CNB-1SP – dải vật liệu hệ mét",
+              "notes": "Đọc từ ảnh scan."
+            }
+          ],
+          "notes": [
+            "Nguồn Channov SF-1 dùng mã khác KIDUCO. Giới hạn PV và tốc độ trên trang Channov khác trang KIDUCO."
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-wc",
+      "model": "WC",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV SF-1",
+          "url": "https://www.channovprecision.com/product.asp?classcode=101101&html=SF-1-Self-lubricating-Composite-Bearing",
+          "data_authority": "manufacturer-reference-only",
+          "publishedTables": [
+            {
+              "tableOnPage": 1,
+              "rows": [
+                [
+                  "Brand",
+                  "CHANNOV"
+                ],
+                [
+                  "SKU",
+                  "SF-1"
+                ],
+                [
+                  "Base material",
+                  "Steel/Bronze"
+                ],
+                [
+                  "Maximum temperature",
+                  "-195°C-280°C"
+                ],
+                [
+                  "Max Load Capacity P",
+                  "70-250N/mm²"
+                ],
+                [
+                  "Coefficient of friction u",
+                  "0.05-0.40u"
+                ]
+              ]
+            },
+            {
+              "tableOnPage": 2,
+              "rows": [
+                [
+                  "Max load Capacity P",
+                  "140N/mm²"
+                ],
+                [
+                  "Friction Coef μ",
+                  "0.03~0.18"
+                ],
+                [
+                  "Working Temperature",
+                  "-195°C~+280°C"
+                ],
+                [
+                  "Speed limit V",
+                  "10m/s"
+                ],
+                [
+                  "Maximum PV Value",
+                  "(Dry)4.3N/mm² m/s (Oil)60N/mm² m/s"
+                ]
+              ]
+            }
+          ],
+          "catalogueReferences": [
+            {
+              "title": "Bạc composite kim loại–polymer SF-1",
+              "url": "https://www.channovprecision.com/userfiles/SF1%20.pdf",
+              "localPath": "database/sources/channov/bushing/channov-sf1.pdf",
+              "pdfPages": [
+                4,
+                15
+              ],
+              "printedPages": [
+                "05, 29"
+              ],
+              "productKey": "CNB-1WC – vòng chặn hệ mét",
+              "notes": "Đọc từ ảnh scan."
+            }
+          ],
+          "notes": [
+            "Nguồn Channov SF-1 dùng mã khác KIDUCO. Giới hạn PV và tốc độ trên trang Channov khác trang KIDUCO."
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-cnp-10f",
+      "model": "CNP-10F",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV SF-1",
+          "url": "https://www.channovprecision.com/product.asp?classcode=101101&html=SF-1-Self-lubricating-Composite-Bearing",
+          "data_authority": "manufacturer-reference-only",
+          "publishedTables": [
+            {
+              "tableOnPage": 1,
+              "rows": [
+                [
+                  "Brand",
+                  "CHANNOV"
+                ],
+                [
+                  "SKU",
+                  "SF-1"
+                ],
+                [
+                  "Base material",
+                  "Steel/Bronze"
+                ],
+                [
+                  "Maximum temperature",
+                  "-195°C-280°C"
+                ],
+                [
+                  "Max Load Capacity P",
+                  "70-250N/mm²"
+                ],
+                [
+                  "Coefficient of friction u",
+                  "0.05-0.40u"
+                ]
+              ]
+            },
+            {
+              "tableOnPage": 2,
+              "rows": [
+                [
+                  "Max load Capacity P",
+                  "140N/mm²"
+                ],
+                [
+                  "Friction Coef μ",
+                  "0.03~0.18"
+                ],
+                [
+                  "Working Temperature",
+                  "-195°C~+280°C"
+                ],
+                [
+                  "Speed limit V",
+                  "10m/s"
+                ],
+                [
+                  "Maximum PV Value",
+                  "(Dry)4.3N/mm² m/s (Oil)60N/mm² m/s"
+                ]
+              ]
+            }
+          ],
+          "catalogueReferences": [
+            {
+              "title": "Bạc composite kim loại–polymer SF-1",
+              "url": "https://www.channovprecision.com/userfiles/SF1%20.pdf",
+              "localPath": "database/sources/channov/bushing/channov-sf1.pdf",
+              "pdfPages": [
+                4,
+                14,
+                15
+              ],
+              "printedPages": [
+                "05, 27–28"
+              ],
+              "productKey": "CNB-1F – bạc có bích hệ mét",
+              "notes": "Đọc từ ảnh scan."
+            }
+          ],
+          "notes": [
+            "Nguồn Channov SF-1 dùng mã khác KIDUCO. Giới hạn PV và tốc độ trên trang Channov khác trang KIDUCO."
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-cnp-10",
+      "model": "CNP-10",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV SF-1",
+          "url": "https://www.channovprecision.com/product.asp?classcode=101101&html=SF-1-Self-lubricating-Composite-Bearing",
+          "data_authority": "manufacturer-reference-only",
+          "publishedTables": [
+            {
+              "tableOnPage": 1,
+              "rows": [
+                [
+                  "Brand",
+                  "CHANNOV"
+                ],
+                [
+                  "SKU",
+                  "SF-1"
+                ],
+                [
+                  "Base material",
+                  "Steel/Bronze"
+                ],
+                [
+                  "Maximum temperature",
+                  "-195°C-280°C"
+                ],
+                [
+                  "Max Load Capacity P",
+                  "70-250N/mm²"
+                ],
+                [
+                  "Coefficient of friction u",
+                  "0.05-0.40u"
+                ]
+              ]
+            },
+            {
+              "tableOnPage": 2,
+              "rows": [
+                [
+                  "Max load Capacity P",
+                  "140N/mm²"
+                ],
+                [
+                  "Friction Coef μ",
+                  "0.03~0.18"
+                ],
+                [
+                  "Working Temperature",
+                  "-195°C~+280°C"
+                ],
+                [
+                  "Speed limit V",
+                  "10m/s"
+                ],
+                [
+                  "Maximum PV Value",
+                  "(Dry)4.3N/mm² m/s (Oil)60N/mm² m/s"
+                ]
+              ]
+            }
+          ],
+          "catalogueReferences": [
+            {
+              "title": "Bạc composite kim loại–polymer SF-1",
+              "url": "https://www.channovprecision.com/userfiles/SF1%20.pdf",
+              "localPath": "database/sources/channov/bushing/channov-sf1.pdf",
+              "pdfPages": [
+                4,
+                12,
+                13,
+                14,
+                15
+              ],
+              "printedPages": [
+                "05, 21–27"
+              ],
+              "productKey": "CNB-1S – bạc trụ hệ mét",
+              "notes": "Đọc từ ảnh scan."
+            }
+          ],
+          "notes": [
+            "Nguồn Channov SF-1 dùng mã khác KIDUCO. Giới hạn PV và tốc độ trên trang Channov khác trang KIDUCO."
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-cnp-jsl",
+      "model": "CNP-JSL",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV Tấm góc chữ L và tấm trong nhóm CNB650",
+          "url": "https://www.channovprecision.com/userfiles/JDB.pdf",
+          "data_authority": "manufacturer-reference-only",
+          "catalogueReferences": [
+            {
+              "title": "JDB – bạc lót chèn chất bôi trơn rắn",
+              "url": "https://www.channovprecision.com/userfiles/JDB.pdf",
+              "localPath": "database/sources/channov/bushing/channov-jdb.pdf",
+              "pdfPages": [
+                11
+              ],
+              "printedPages": [
+                "19–20"
+              ],
+              "productKey": "Tấm góc chữ L và tấm trong nhóm CNB650"
+            }
+          ],
+          "notes": [
+            "Chưa có trang hãng cùng mã. Dùng catalogue để đối chiếu kiểu sản phẩm."
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-cnp-jsp",
+      "model": "CNP-JSP",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV JSP-20",
+          "url": "https://www.channovprecision.com/pro.asp?keyno=1076&bascode=104&name=",
+          "data_authority": "manufacturer-reference-only",
+          "publishedTables": [
+            {
+              "tableOnPage": 1,
+              "rows": [
+                [
+                  "Base material",
+                  "CuSn5Zn5Pb5"
+                ],
+                [
+                  "Material hardness",
+                  "80-120HB"
+                ],
+                [
+                  "Maximum temperaturet",
+                  "60N/mm²"
+                ],
+                [
+                  "Coefficient of friction u",
+                  "<0.15"
+                ],
+                [
+                  "Max Move Load Capacity",
+                  "60"
+                ],
+                [
+                  "Max Sliding Speed",
+                  "2"
+                ],
+                [
+                  "Max PV Value Limit",
+                  "0.5"
+                ],
+                [
+                  "Density",
+                  "8.0"
+                ],
+                [
+                  "Tensile Strength",
+                  ">250"
+                ],
+                [
+                  "Elongation",
+                  ">4"
+                ]
+              ]
+            }
+          ],
+          "catalogueReferences": [
+            {
+              "title": "JDB – bạc lót chèn chất bôi trơn rắn",
+              "url": "https://www.channovprecision.com/userfiles/JDB.pdf",
+              "localPath": "database/sources/channov/bushing/channov-jdb.pdf",
+              "pdfPages": [
+                10
+              ],
+              "printedPages": [
+                "17"
+              ],
+              "productKey": "CNB650.12"
+            }
+          ],
+          "notes": [
+            "Mã hình học trong catalogue và tên sản phẩm trực tuyến không xác nhận cấp vật liệu thực tế của hàng KIDUCO.",
+            "Trang hãng ghi nhãn nhiệt độ kèm 60 N/mm². Không nhập giá trị đó làm nhiệt độ.",
+            "Ảnh trang JSP-20 giống ảnh bạc trụ JDB-10, nên bỏ khỏi hồ sơ."
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-cnp-juwp",
+      "model": "CNP-JUWP",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV JUWP-20",
+          "url": "https://www.channovprecision.com/pro.asp?keyno=1075&bascode=104&name=",
+          "data_authority": "manufacturer-reference-only",
+          "publishedTables": [
+            {
+              "tableOnPage": 1,
+              "rows": [
+                [
+                  "Base material",
+                  "CuSn5Zn5Pb5"
+                ],
+                [
+                  "Material hardness",
+                  "80-120HB"
+                ],
+                [
+                  "Maximum temperaturet",
+                  "60N/mm²"
+                ],
+                [
+                  "Coefficient of friction u",
+                  "<0.15"
+                ],
+                [
+                  "Max Move Load Capacity",
+                  "60"
+                ],
+                [
+                  "Max Sliding Speed",
+                  "2"
+                ],
+                [
+                  "Max PV Value Limit",
+                  "0.5"
+                ],
+                [
+                  "Density",
+                  "8.0"
+                ],
+                [
+                  "Tensile Strength",
+                  ">250"
+                ],
+                [
+                  "Elongation",
+                  ">4"
+                ]
+              ]
+            }
+          ],
+          "images": [
+            {
+              "kind": "product-photo",
+              "url": "https://www.channovprecision.com/userfiles/Fl202112171840065094.jpg",
+              "pageUrl": "https://www.channovprecision.com/pro.asp?keyno=1075&bascode=104&name=",
+              "localPath": "database/sources/channov/bushing/verified-photos/channov-juwp20.jpg",
+              "model": "CHANNOV JUWP-20"
+            }
+          ],
+          "catalogueReferences": [
+            {
+              "title": "JDB – bạc lót chèn chất bôi trơn rắn",
+              "url": "https://www.channovprecision.com/userfiles/JDB.pdf",
+              "localPath": "database/sources/channov/bushing/channov-jdb.pdf",
+              "pdfPages": [
+                9
+              ],
+              "printedPages": [
+                "16"
+              ],
+              "productKey": "CNB650.11"
+            }
+          ],
+          "notes": [
+            "Mã hình học trong catalogue và tên sản phẩm trực tuyến không xác nhận cấp vật liệu thực tế của hàng KIDUCO.",
+            "Trang hãng ghi nhãn nhiệt độ kèm 60 N/mm². Không nhập giá trị đó làm nhiệt độ."
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-cnp-jesw",
+      "model": "CNP-JESW",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV JESW-20",
+          "url": "https://www.channovprecision.com/pro.asp?keyno=1074&bascode=104&name=",
+          "data_authority": "manufacturer-reference-only",
+          "publishedTables": [
+            {
+              "tableOnPage": 1,
+              "rows": [
+                [
+                  "Base material",
+                  "CuSn5Zn5Pb5"
+                ],
+                [
+                  "Material hardness",
+                  "80-120HB"
+                ],
+                [
+                  "Maximum temperaturet",
+                  "60N/mm²"
+                ],
+                [
+                  "Coefficient of friction u",
+                  "<0.15"
+                ],
+                [
+                  "Max Move Load Capacity",
+                  "60"
+                ],
+                [
+                  "Max Sliding Speed",
+                  "2"
+                ],
+                [
+                  "Max PV Value Limit",
+                  "0.5"
+                ],
+                [
+                  "Density",
+                  "8.0"
+                ],
+                [
+                  "Tensile Strength",
+                  ">250"
+                ],
+                [
+                  "Elongation",
+                  ">4"
+                ]
+              ]
+            }
+          ],
+          "images": [
+            {
+              "kind": "product-photo",
+              "url": "https://www.channovprecision.com/userfiles/Fl202112161928281593.jpg",
+              "pageUrl": "https://www.channovprecision.com/pro.asp?keyno=1074&bascode=104&name=",
+              "localPath": "database/sources/channov/bushing/verified-photos/channov-jesw20.jpg",
+              "model": "CHANNOV JESW-20"
+            }
+          ],
+          "catalogueReferences": [
+            {
+              "title": "JDB – bạc lót chèn chất bôi trơn rắn",
+              "url": "https://www.channovprecision.com/userfiles/JDB.pdf",
+              "localPath": "database/sources/channov/bushing/channov-jdb.pdf",
+              "pdfPages": [
+                9
+              ],
+              "printedPages": [
+                "15"
+              ],
+              "productKey": "CNB650.10"
+            }
+          ],
+          "notes": [
+            "Mã hình học trong catalogue và tên sản phẩm trực tuyến không xác nhận cấp vật liệu thực tế của hàng KIDUCO.",
+            "Trang hãng ghi nhãn nhiệt độ kèm 60 N/mm². Không nhập giá trị đó làm nhiệt độ."
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-cnp-hgb",
+      "model": "CNP-HGB",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV CNB650.16",
+          "url": "https://www.channovprecision.com/userfiles/JDB.pdf",
+          "data_authority": "manufacturer-reference-only",
+          "catalogueReferences": [
+            {
+              "title": "JDB – bạc lót chèn chất bôi trơn rắn",
+              "url": "https://www.channovprecision.com/userfiles/JDB.pdf",
+              "localPath": "database/sources/channov/bushing/channov-jdb.pdf",
+              "pdfPages": [
+                12
+              ],
+              "printedPages": [
+                "21"
+              ],
+              "productKey": "CNB650.16"
+            }
+          ],
+          "notes": [
+            "Chưa có trang hãng cùng mã. Dùng catalogue để đối chiếu kiểu sản phẩm."
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-cnp-jpbw",
+      "model": "CNP-JPBW",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV JPBW-10",
+          "url": "https://www.channovprecision.com/pro.asp?keyno=1047&bascode=104&name=",
+          "data_authority": "manufacturer-reference-only",
+          "images": [
+            {
+              "kind": "product-photo",
+              "url": "https://www.channovprecision.com/userfiles/Fl201912091558213528.jpg",
+              "pageUrl": "https://www.channovprecision.com/pro.asp?keyno=1047&bascode=104&name=",
+              "localPath": "database/sources/channov/bushing/verified-photos/channov-jpbw10.jpg",
+              "model": "CHANNOV JPBW-10"
+            }
+          ],
+          "catalogueReferences": [
+            {
+              "title": "JDB – bạc lót chèn chất bôi trơn rắn",
+              "url": "https://www.channovprecision.com/userfiles/JDB.pdf",
+              "localPath": "database/sources/channov/bushing/channov-jdb.pdf",
+              "pdfPages": [
+                7
+              ],
+              "printedPages": [
+                "12"
+              ],
+              "productKey": "CNB650.07"
+            }
+          ],
+          "notes": [
+            "Mã hình học trong catalogue và tên sản phẩm trực tuyến không xác nhận cấp vật liệu thực tế của hàng KIDUCO."
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-cnp-josg",
+      "model": "CNP-JOSG",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV JOSG-10",
+          "url": "https://www.channovprecision.com/pro.asp?keyno=1046&bascode=104&name=",
+          "data_authority": "manufacturer-reference-only",
+          "images": [
+            {
+              "kind": "product-photo",
+              "url": "https://www.channovprecision.com/userfiles/Fl201912091556587657.jpg",
+              "pageUrl": "https://www.channovprecision.com/pro.asp?keyno=1046&bascode=104&name=",
+              "localPath": "database/sources/channov/bushing/verified-photos/channov-josg10.jpg",
+              "model": "CHANNOV JOSG-10"
+            }
+          ],
+          "catalogueReferences": [
+            {
+              "title": "JDB – bạc lót chèn chất bôi trơn rắn",
+              "url": "https://www.channovprecision.com/userfiles/JDB.pdf",
+              "localPath": "database/sources/channov/bushing/channov-jdb.pdf",
+              "pdfPages": [
+                7
+              ],
+              "printedPages": [
+                "11"
+              ],
+              "productKey": "CNB650.06"
+            }
+          ],
+          "notes": [
+            "Mã hình học trong catalogue và tên sản phẩm trực tuyến không xác nhận cấp vật liệu thực tế của hàng KIDUCO."
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-cnp9834",
+      "model": "CNP9834",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV 9834-10",
+          "url": "https://www.channovprecision.com/pro.asp?keyno=1045&bascode=104&name=",
+          "data_authority": "manufacturer-reference-only",
+          "images": [
+            {
+              "kind": "product-photo",
+              "url": "https://www.channovprecision.com/userfiles/Fl201912091550057716.jpg",
+              "pageUrl": "https://www.channovprecision.com/pro.asp?keyno=1045&bascode=104&name=",
+              "localPath": "database/sources/channov/bushing/verified-photos/channov-983410.jpg",
+              "model": "CHANNOV 9834-10"
+            }
+          ],
+          "catalogueReferences": [
+            {
+              "title": "JDB – bạc lót chèn chất bôi trơn rắn",
+              "url": "https://www.channovprecision.com/userfiles/JDB.pdf",
+              "localPath": "database/sources/channov/bushing/channov-jdb.pdf",
+              "pdfPages": [
+                6
+              ],
+              "printedPages": [
+                "10"
+              ],
+              "productKey": "CNB650.05"
+            }
+          ],
+          "notes": [
+            "Mã hình học trong catalogue và tên sản phẩm trực tuyến không xác nhận cấp vật liệu thực tế của hàng KIDUCO."
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-cnp-jdbb",
+      "model": "CNP-JDBB",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV JDBB-10",
+          "url": "https://www.channovprecision.com/pro.asp?keyno=1044&bascode=104&name=",
+          "data_authority": "manufacturer-reference-only",
+          "images": [
+            {
+              "kind": "product-photo",
+              "url": "https://www.channovprecision.com/userfiles/Fl201912091547476774.jpg",
+              "pageUrl": "https://www.channovprecision.com/pro.asp?keyno=1044&bascode=104&name=",
+              "localPath": "database/sources/channov/bushing/verified-photos/channov-jdbb10.jpg",
+              "model": "CHANNOV JDBB-10"
+            }
+          ],
+          "catalogueReferences": [
+            {
+              "title": "JDB – bạc lót chèn chất bôi trơn rắn",
+              "url": "https://www.channovprecision.com/userfiles/JDB.pdf",
+              "localPath": "database/sources/channov/bushing/channov-jdb.pdf",
+              "pdfPages": [
+                6
+              ],
+              "printedPages": [
+                "09"
+              ],
+              "productKey": "CNB650.04"
+            }
+          ],
+          "notes": [
+            "Mã hình học trong catalogue và tên sản phẩm trực tuyến không xác nhận cấp vật liệu thực tế của hàng KIDUCO."
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-cnp-jtw",
+      "model": "CNP-JTW",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV JTW-10",
+          "url": "https://www.channovprecision.com/pro.asp?keyno=1043&bascode=104&name=",
+          "data_authority": "manufacturer-reference-only",
+          "images": [
+            {
+              "kind": "product-photo",
+              "url": "https://www.channovprecision.com/userfiles/Fl202112160211204906.jpg",
+              "pageUrl": "https://www.channovprecision.com/pro.asp?keyno=1043&bascode=104&name=",
+              "localPath": "database/sources/channov/bushing/verified-photos/channov-jtw10.jpg",
+              "model": "CHANNOV JTW-10"
+            }
+          ],
+          "catalogueReferences": [
+            {
+              "title": "JDB – bạc lót chèn chất bôi trơn rắn",
+              "url": "https://www.channovprecision.com/userfiles/JDB.pdf",
+              "localPath": "database/sources/channov/bushing/channov-jdb.pdf",
+              "pdfPages": [
+                5
+              ],
+              "printedPages": [
+                "08"
+              ],
+              "productKey": "CNB650.03"
+            }
+          ],
+          "notes": [
+            "Mã hình học trong catalogue và tên sản phẩm trực tuyến không xác nhận cấp vật liệu thực tế của hàng KIDUCO."
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-cnp-jfb",
+      "model": "CNP-JFB",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV JFB-10",
+          "url": "https://www.channovprecision.com/pro.asp?keyno=1042&bascode=104&name=",
+          "data_authority": "manufacturer-reference-only",
+          "images": [
+            {
+              "kind": "product-photo",
+              "url": "https://www.channovprecision.com/userfiles/Fl201912091531217604.jpg",
+              "pageUrl": "https://www.channovprecision.com/pro.asp?keyno=1042&bascode=104&name=",
+              "localPath": "database/sources/channov/bushing/verified-photos/channov-jfb10.jpg",
+              "model": "CHANNOV JFB-10"
+            }
+          ],
+          "catalogueReferences": [
+            {
+              "title": "JDB – bạc lót chèn chất bôi trơn rắn",
+              "url": "https://www.channovprecision.com/userfiles/JDB.pdf",
+              "localPath": "database/sources/channov/bushing/channov-jdb.pdf",
+              "pdfPages": [
+                5
+              ],
+              "printedPages": [
+                "07"
+              ],
+              "productKey": "CNB650.02"
+            }
+          ],
+          "notes": [
+            "Mã hình học trong catalogue và tên sản phẩm trực tuyến không xác nhận cấp vật liệu thực tế của hàng KIDUCO."
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    },
+    {
+      "productId": "kiduco-cnp-jdb",
+      "model": "CNP-JDB",
+      "status": "needs-review",
+      "manufacturerOfKiducoStock": null,
+      "manufacturerSources": [
+        {
+          "title": "CHANNOV JDB-10",
+          "url": "https://www.channovprecision.com/pro.asp?keyno=1040&bascode=104&name=",
+          "data_authority": "manufacturer-reference-only",
+          "images": [
+            {
+              "kind": "product-photo",
+              "url": "https://www.channovprecision.com/userfiles/Fl201912091517138525.jpg",
+              "pageUrl": "https://www.channovprecision.com/pro.asp?keyno=1040&bascode=104&name=",
+              "localPath": "database/sources/channov/bushing/verified-photos/channov-jdb10.jpg",
+              "model": "CHANNOV JDB-10"
+            }
+          ],
+          "catalogueReferences": [
+            {
+              "title": "JDB – bạc lót chèn chất bôi trơn rắn",
+              "url": "https://www.channovprecision.com/userfiles/JDB.pdf",
+              "localPath": "database/sources/channov/bushing/channov-jdb.pdf",
+              "pdfPages": [
+                4
+              ],
+              "printedPages": [
+                "05–06"
+              ],
+              "productKey": "CNB650.01"
+            }
+          ],
+          "notes": [
+            "Mã hình học trong catalogue và tên sản phẩm trực tuyến không xác nhận cấp vật liệu thực tế của hàng KIDUCO."
+          ]
+        }
+      ],
+      "notes": [
+        "Cần chứng từ hoặc xác nhận mã của nhà sản xuất để gán vật liệu, dung sai lắp và giới hạn vận hành cho hàng KIDUCO."
+      ]
+    }
+  ],
+  "materialDiscrepancies": [
+    {
+      "models": [
+        "CNP-JDB-40",
+        "CNP-JDB-50"
+      ],
+      "note": "KIDUCO ghi JDB-40 là GCr15 và JDB-50 là HT250. Bảng Channov PDF ghi CNB-JDB-40 là HT250 và CNB-JDB-50 là GCR15, trong khi độ cứng ghi cạnh hai cột có dấu hiệu không phù hợp với tên vật liệu. Giữ hai bảng riêng, chưa quy đồng mã.",
+      "sources": [
+        {
+          "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+          "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings",
+          "data_authority": "distributor-unconfirmed"
+        },
+        {
+          "title": "CHANNOV JDB Solid Lubricating Bushing",
+          "url": "https://www.channovprecision.com/userfiles/Fl202602042229561909.pdf",
+          "localPath": "database/sources/channov/bushing/channov-jdb-materials.pdf",
+          "pdfPage": 2
+        }
+      ]
+    },
+    {
+      "models": [
+        "CNP-JDB-10",
+        "CNP-JDB-20"
+      ],
+      "note": "Cấp -10 có ký hiệu hợp kim khác ở phần Mn. Cấp -20 của KIDUCO ghi ZCuSn6Zn6Pb3, Channov ghi CuSn5Zn5Pb5. Cần xác nhận vật liệu khi đối chiếu.",
+      "sources": [
+        {
+          "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+          "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings",
+          "data_authority": "distributor-unconfirmed"
+        },
+        {
+          "title": "CHANNOV JDB Solid Lubricating Bushing",
+          "url": "https://www.channovprecision.com/userfiles/Fl202602042229561909.pdf",
+          "localPath": "database/sources/channov/bushing/channov-jdb-materials.pdf",
+          "pdfPage": 2
+        }
+      ]
+    }
+  ],
+  "sizeTableReview": [
+    {
+      "productId": "kiduco-cnp-jtw",
+      "sourceRows": [
+        5,
+        6
+      ],
+      "note": "Bảng HTML thiếu ô ở hai hàng. Hai dòng vẫn chờ đối chiếu đúng mã với KIDUCO. Bảng CNB650.03 của Channov dùng mã và kích thước khác, nên không thay số."
+    },
+    {
+      "productId": "kiduco-cnp-jdb",
+      "sourceRows": [
+        9,
+        16
+      ],
+      "note": "182410 và 455560 lặp ở hai cột độ dài trên bảng nguồn. Chưa xác nhận được mã đặt hàng cho từng chiều dài."
+    }
+  ],
+  "notes": [
+    "Mỗi dòng sản phẩm KIDUCO có bản vẽ và ảnh chụp trong hồ sơ sản phẩm riêng. Nguồn ảnh và PDF đối chiếu của hãng nằm trong từng mục tham chiếu.",
+    "P là tải riêng, V là tốc độ trượt và PV là tích tải riêng với tốc độ trượt. Các giới hạn được ghi theo chế độ đã công bố.",
+    "Các trang nhóm vật liệu KIDUCO không xác nhận được hãng hoặc dung sai lắp cho từng mã. Các thông số hãng đối chiếu không phải giấy xác nhận sản phẩm KIDUCO.",
+    "Một số nhóm vật liệu chỉ có trang mô tả và bảng kỹ thuật. KIDUCO không liệt kê mã/cỡ riêng cho ba nhóm này trên trang nhóm."
+  ]
+}
