@@ -2,7 +2,7 @@
   "categoryId": "bushing",
   "status": "needs-review",
   "accessedAt": "2026-11-30",
-  "dataScope": "Danh mục nguồn chính hãng độc lập với KIDUCO để nghiên cứu các họ ưu tiên. Bảng thông số và hình chưa được bóc tách toàn bộ theo họ hoặc mã.",
+  "dataScope": "Nguồn chính hãng cho các dòng bạc lót đã chọn. Mỗi hồ sơ chứa bảng cỡ, thông số và chứng cứ hình ảnh theo phạm vi công bố của từng nguồn.",
   "manufacturers": [
     {
       "manufacturer": "GGB (Timken)",
@@ -64,7 +64,12 @@
           "details": "Ví dụ mã bạc trụ có kích thước, sơ đồ và CAD."
         }
       ],
-      "notes": "Đã đọc PDF qua công cụ tra cứu web. Chưa lưu bản cục bộ do tải trực tiếp từ trang hãng bị chặn."
+      "notes": "Bảng mã và phần lớn hình lưu từ Timken. Bốn PDF GGB có số trang đối chiếu qua web. Máy chủ GGB chặn tải bản cục bộ, kể cả hình DP11 và GGB-DB. DP11 đặt theo yêu cầu.",
+      "researchFile": "database/_incoming/bushing/ggb-bushing-research.json",
+      "dataCoverage": {
+        "families": 8,
+        "rowsAcrossSources": 2448
+      }
     },
     {
       "manufacturer": "Oiles Corporation",
@@ -99,6 +104,24 @@
           "evidenceByPdfPages": {
             "1–4": "Bảng chọn theo P, V, PV, nhiệt độ, hợp kim và điều kiện bôi trơn."
           }
+        },
+        {
+          "title": "Oiles 500SP5-SL1",
+          "url": "https://www.oiles.co.jp/en/products/bearing/assets/oiles-500sp5-sl1_en.pdf",
+          "localPath": "database/sources/oiles/bushing/oiles-500sp5-sl1.pdf",
+          "pdfPageCount": 1,
+          "evidenceByPdfPages": {
+            "1": "Giới hạn vận hành, bảng mã, ảnh và bản vẽ. Tệp PDF một trang chứa hai trang in."
+          }
+        },
+        {
+          "title": "Oiles 500SPR-SL1",
+          "url": "https://www.oiles.co.jp/en/products/bearing/files/oiles-500spr-sl1_en.pdf",
+          "localPath": "database/sources/oiles/bushing/oiles-500spr-sl1.pdf",
+          "pdfPageCount": 1,
+          "evidenceByPdfPages": {
+            "1": "Giới hạn vận hành, bảng mã, ảnh và bản vẽ. Tệp PDF một trang chứa hai trang in."
+          }
         }
       ],
       "onlineSources": [
@@ -107,7 +130,12 @@
           "url": "https://www.oiles.co.jp/en/products/catalog/",
           "details": "Thư viện catalogue theo họ."
         }
-      ]
+      ],
+      "researchFile": "database/_incoming/bushing/oiles-500sp-research.json",
+      "dataCoverage": {
+        "families": 14,
+        "rowsAcrossSources": 758
+      }
     },
     {
       "manufacturer": "Schaeffler / INA",
@@ -127,11 +155,26 @@
         {
           "title": "Plain Bearings",
           "url": "https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/schaeffler_2/catalogue_1/downloads_6/hg_1_de_en.pdf",
-          "revision": "HG 1",
+          "revision": "HG 1 · 03/2016",
           "evidenceByPrintedPages": {
             "283–289": "Mục lục bạc composite, ELGOTEX và ELGOGLIDE.",
             "307–322": "Bảng mã bạc trụ và bạc bích E40/E40-B, lưng thép hoặc đồng."
-          }
+          },
+          "mirrorUrl": "https://medias-library.schaeffler-cdn.com/hcms/v4.1/entity/file/292954/storage/MDI5Mjk1NC8wL21hc3Rlci8vLzMwNDAwNjE0",
+          "localPath": "database/sources/schaeffler/bushing/schaeffler-hg1-plain-bearings.pdf",
+          "pdfPageCount": 442
+        },
+        {
+          "title": "Maintenance-free plain bearing material E40",
+          "url": "https://medias-library.schaeffler-cdn.com/hcms/v4.1/entity/file/579380/storage/MDU3OTM4MC8wL21hc3Rlci8vLzI2NzM4NjQx",
+          "localPath": "database/sources/schaeffler/bushing/ina-e40-material-pdb10.pdf",
+          "pdfPageCount": 2
+        },
+        {
+          "title": "Plain Bearings - For Everything That Moves",
+          "url": "https://medias-library.schaeffler-cdn.com/hcms/v4.1/entity/file/292934/storage/MDI5MjkzNC8wL21hc3Rlci8vLzMwNjk1MzQx",
+          "localPath": "database/sources/schaeffler/bushing/schaeffler-plain-bearings-brochure.pdf",
+          "pdfPageCount": 11
         }
       ],
       "onlineSources": [
@@ -141,7 +184,12 @@
           "details": "Danh mục hãng và điều kiện bôi trơn E40, E50."
         }
       ],
-      "notes": "Đã đọc PDF qua công cụ tra cứu web. Chưa tải được bản cục bộ từ máy chủ hãng."
+      "notes": "Đã lưu HG 1, PDF vật liệu E40 và brochure từ kho Schaeffler medias. TPI 211 tra qua web. Có 524 mã trong Plain Bushes hiện hành, kèm các bảng HG 1 gồm 557 hàng. ELGOTEX-WA đặt theo yêu cầu.",
+      "researchFile": "database/_incoming/bushing/schaeffler-bushing-research.json",
+      "dataCoverage": {
+        "families": 6,
+        "rowsAcrossSources": 1081
+      }
     },
     {
       "manufacturer": "SKF",
@@ -158,6 +206,20 @@
             "18–23": "Bảng chọn, tải cho phép, tốc độ, nhiệt độ, dung sai và đặc tính vật liệu.",
             "24–47": "Bảng mã, kích thước và bản vẽ. Bạc trụ PTFE trang 34–35, bạc bích PTFE trang 36, bạc trụ POM trang 40–41."
           }
+        },
+        {
+          "title": "SKF composite plain bearings",
+          "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680229dfc/pdf_preview_medium/0901d19680229dfc_pdf_preview_medium.pdf",
+          "revision": "PUB BU/P2 11004 EN · 10/2012",
+          "pdfPageCount": 60,
+          "localPath": "database/sources/skf/bushing/skf-composite-plain-bearings.pdf"
+        },
+        {
+          "title": "SKF filament wound bushings",
+          "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154acc/pdf_preview_medium/0901d19680154acc_pdf_preview_medium.pdf",
+          "revision": "6242/I EN · 06/2008",
+          "pdfPageCount": 8,
+          "localPath": "database/sources/skf/bushing/skf-filament-wound-bushings.pdf"
         }
       ],
       "onlineSources": [
@@ -172,7 +234,12 @@
           "details": "Ví dụ mã có kích thước, dung sai lắp, tải tĩnh và động, tốc độ, nhiệt độ, hình minh họa và bản vẽ."
         }
       ],
-      "notes": "Đối chiếu từng mã với trang hãng hiện hành vì PDF phát hành tháng 3/2010."
+      "notes": "Lưu riêng catalogue tổng 2010, catalogue composite 2012 và catalogue bạc sợi quấn 2008. Các điểm khác nhau được ghi theo ấn bản. Đối chiếu trang mã hiện hành khi đặt hàng.",
+      "researchFile": "database/_incoming/bushing/skf-bushings-research.json",
+      "dataCoverage": {
+        "families": 16,
+        "rowsAcrossSources": 1587
+      }
     },
     {
       "manufacturer": "igus",
@@ -196,6 +263,54 @@
           "evidenceByPdfPages": {
             "1": "Đặc tính cơ, nhiệt và tải bề mặt cho phép tại 20 °C."
           }
+        },
+        {
+          "title": "igus iglide – catalogue Mỹ 2016",
+          "url": "https://www.igus.com/contentData/Product_Files/Download/pdf/2016%20iglide%20section.pdf",
+          "localPath": "database/sources/igus/bushing/igus-iglide-us-2016.pdf",
+          "revision": "2016",
+          "pdfPageCount": 644,
+          "technicalPdfPages": [
+            39,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            71,
+            75,
+            76,
+            77,
+            78
+          ]
+        },
+        {
+          "title": "igus iglide – catalogue Bắc Mỹ 2021",
+          "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+          "localPath": "database/sources/igus/bushing/igus-iglide-us-2021.pdf",
+          "revision": "2021",
+          "pdfPageCount": 708,
+          "technicalPdfPages": [
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            180,
+            181,
+            182,
+            183,
+            184
+          ]
+        },
+        {
+          "title": "iglidur® G Product Data Sheet",
+          "url": "https://igus.widen.net/s/c7k59nhtmq/brg_ds_iglidur_g_product_data_sheet_ia_29",
+          "localPath": "database/sources/igus/bushing/igus-iglidur-g.pdf",
+          "pdfPageCount": 1
         }
       ],
       "onlineSources": [
@@ -220,11 +335,26 @@
           "details": "Mã đại diện có kích thước, ảnh và bản vẽ của vật liệu G."
         }
       ],
-      "notes": "PDF G1 và J là bảng tính chất vật liệu. Tra kích thước và hình theo mã qua danh mục trực tuyến."
+      "notes": "Có 1.215 mã hệ mét của G, G1 và J. Catalogue Bắc Mỹ năm 2021 có thêm 398 mã hệ inch của G và J. Giá trị khác nhau so với ấn bản 2016 được ghi theo từng mã. Các mã inch cần đối chiếu khả dụng hiện hành.",
+      "researchFile": "database/_incoming/bushing/igus-iglidur-research.json",
+      "dataCoverage": {
+        "families": 15,
+        "rowsAcrossSources": 1947
+      }
     }
   ],
   "notes": [
-    "Ảnh sản phẩm, hình minh họa và bản vẽ kỹ thuật có thể khác nhau theo mã. Độ phủ hình ảnh chưa được kiểm tra trên toàn bộ danh mục của từng hãng.",
-    "Giữ điều kiện bôi trơn, loại chuyển động và điều kiện tham chiếu cùng giới hạn P, V, PV và nhiệt độ khi bóc tách."
-  ]
+    "Số hàng bảng được đếm theo ấn bản và hệ đơn vị. Một mã có thể xuất hiện trong nhiều bảng khi có nhiều nguồn hoặc ấn bản.",
+    "Các bản ghi chỉ có thể đặt theo yêu cầu được giữ với giới hạn vật liệu và thông tin đặt hàng khi nguồn công bố.",
+    "Tình trạng còn thiếu gồm chứng từ nhà sản xuất của hàng KIDUCO, các dòng bất nhất giữa nguồn và thông số chưa được hãng công bố. Xem hồ sơ riêng theo hãng."
+  ],
+  "kiducoResearch": {
+    "sizingAndImages": "database/_incoming/bushing/kiduco-bushing-research.json",
+    "provenanceReview": "database/_incoming/bushing/kiduco-verification-research.json",
+    "families": 26,
+    "sizeRows": 732,
+    "productPhotos": 26,
+    "technicalDrawings": 26,
+    "notes": "Xác nhận nhà sản xuất và cấp vật liệu cho hàng KIDUCO trước khi dùng thông số hãng. Hai hàng CNP-JTW thiếu ô và hai mã CNP-JDB bị lặp ở hai chiều dài cần bảng gốc đã xác nhận."
+  }
 }
