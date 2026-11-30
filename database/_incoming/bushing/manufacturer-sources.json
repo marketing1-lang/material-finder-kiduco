@@ -1,0 +1,195 @@
+{
+  "categoryId": "bushing",
+  "status": "needs-review",
+  "documents": [
+    {
+      "id": "channov-jdb",
+      "manufacturer": "Zhejiang Channov Auto Parts",
+      "title": "JDB – bạc lót chèn chất bôi trơn rắn",
+      "url": "https://www.channovprecision.com/userfiles/JDB.pdf",
+      "localPath": "database/sources/channov/bushing/channov-jdb.pdf",
+      "pdfPageCount": 14,
+      "technicalPdfPages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "scanned": false
+    },
+    {
+      "id": "channov-bimetal",
+      "manufacturer": "Zhejiang Channov Auto Parts",
+      "title": "Bạc lưỡng kim và bạc đồng cuốn",
+      "url": "https://www.channovprecision.com/userfiles/Bimetal.pdf",
+      "localPath": "database/sources/channov/bushing/channov-bimetal.pdf",
+      "pdfPageCount": 22,
+      "technicalPdfPages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "scanned": false
+    },
+    {
+      "id": "channov-sf1",
+      "manufacturer": "Zhejiang Channov Auto Parts",
+      "title": "Bạc composite kim loại–polymer SF-1",
+      "url": "https://www.channovprecision.com/userfiles/SF1%20.pdf",
+      "localPath": "database/sources/channov/bushing/channov-sf1.pdf",
+      "pdfPageCount": 26,
+      "technicalPdfPages": [],
+      "scanned": true
+    },
+    {
+      "id": "channov-fb-materials",
+      "manufacturer": "Zhejiang Channov Auto Parts",
+      "title": "Cấu tạo và vật liệu họ FB",
+      "url": "https://www.channovprecision.com/userfiles/Fl202602041805205622.pdf",
+      "localPath": "database/sources/channov/bushing/channov-fb-materials.pdf",
+      "pdfPageCount": 2,
+      "technicalPdfPages": [
+        1,
+        2
+      ],
+      "scanned": false
+    },
+    {
+      "id": "oiles-500sp1-sl1",
+      "manufacturer": "Oiles Corporation",
+      "title": "Oiles 500SP1: bạc và tấm trượt chèn chất bôi trơn rắn",
+      "url": "https://www.oiles.co.jp/en/products/bearing/files/oiles-500sp1-sl1_en.pdf",
+      "localPath": "database/sources/oiles/bushing/oiles-500sp1-sl1.pdf",
+      "pdfPageCount": 12,
+      "technicalPdfPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "scanned": false
+    },
+    {
+      "id": "zob-sf",
+      "manufacturer": "ZOB / Zhejiang SF Oilless Bearing",
+      "title": "Catalogue ZOB dòng SF",
+      "url": "https://www.sf-bearing.com/upload/file/2021/11/SF%E6%A0%B7%E6%9C%AC.pdf",
+      "localPath": "database/sources/zob/bushing/zob-sf.pdf",
+      "pdfPageCount": 16,
+      "technicalPdfPages": [],
+      "scanned": true
+    },
+    {
+      "id": "zob-jf",
+      "manufacturer": "ZOB / Zhejiang SF Oilless Bearing",
+      "title": "Catalogue ZOB dòng JF",
+      "url": "https://www.sf-bearing.com/upload/file/2021/11/JF%E6%A0%B7%E6%9C%AC.pdf",
+      "localPath": "database/sources/zob/bushing/zob-jf.pdf",
+      "pdfPageCount": 10,
+      "technicalPdfPages": [],
+      "scanned": true
+    }
+  ],
+  "notes": [
+    "Bản ghi kích thước KIDUCO lưu riêng trong kiduco-bushing-research.json. Mốc trang và bảng P, V, PV dưới đây là nguồn tham chiếu của chính họ Oiles.",
+    "Catalogue Channov SF-1 và ZOB SF/JF là bản scan. Cần bóc từ ảnh trước khi dùng số liệu theo mã.",
+    "Channov và Oiles dùng mã riêng, không gộp kích thước, dung sai hoặc giới hạn vận hành theo tên tương tự."
+  ],
+  "referenceFamilies": [
+    {
+      "manufacturer": "Oiles Corporation",
+      "model": "500SP1-SL1",
+      "documentId": "oiles-500sp1-sl1",
+      "sourcePage": 1,
+      "construction": "Hợp kim đồng thau độ bền cao chèn chất bôi trơn rắn.",
+      "operatingRanges": [
+        {
+          "lubrication": "Khô",
+          "temperature_c": {
+            "min": -40,
+            "max": 300
+          },
+          "maxPressure_mpa": 29,
+          "maxSpeed_m_s": 0.5,
+          "maxPV_mpa_m_s": 1.65
+        },
+        {
+          "lubrication": "Bôi trơn định kỳ",
+          "temperature_c": {
+            "min": -40,
+            "max": 150
+          },
+          "maxPressure_mpa": 29,
+          "maxSpeed_m_s": 1.0,
+          "maxPV_mpa_m_s": 3.25
+        }
+      ],
+      "partFamilies": {
+        "SPB": [
+          2,
+          3
+        ],
+        "SPF": [
+          5
+        ],
+        "SPFG": [
+          6
+        ],
+        "SPW": [
+          7
+        ],
+        "SGF": [
+          8
+        ],
+        "SWP": [
+          9
+        ],
+        "SFP": [
+          10
+        ],
+        "SLP": [
+          11
+        ],
+        "SLC": [
+          12
+        ],
+        "SLI": [
+          12
+        ]
+      },
+      "notes": [
+        "Với sản phẩm 500SP1 tiêu chuẩn làm việc từ 150 °C, catalogue yêu cầu trao đổi với Oiles. P là áp suất bề mặt bạc, V là vận tốc trượt."
+      ]
+    }
+  ]
+}
