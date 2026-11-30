@@ -33,6 +33,8 @@ node tools/build/build-stock-policy.js             # sinh lại khối tồn kho
 node tools/build/build-standalone-html.js          # dựng Material-Finder.html hoàn toàn từ app/index.template + app/ (--check: chỉ kiểm tra)
 node tools/editor/serve.js                         # trình biên tập dữ liệu cục bộ http://127.0.0.1:4317: tìm, sửa có lý do + nguồn, đánh dấu Đã kiểm tra, nhập phiếu đề xuất
 node tools/apply-corrections.js                    # áp lại sổ sửa tay database/corrections khi validator báo sửa tay bị ghi đè
+npx wrangler deploy --config tools/cloud/wrangler.toml   # đưa dist/web + kho phiếu phản hồi lên Cloudflare (hướng dẫn: docs/huong-dan/trien-khai-cloudflare.md)
+node tools/cloud/local-server.js                    # chạy thử app + kho phiếu tại chỗ http://127.0.0.1:8787
 node tools/build/build-web-folder.js               # dựng dist/web/ (web nhiều file, mỗi file ≤ 25 MB) để kéo thả lên Cloudflare Pages; không đưa vào git
 node tools/run-tests.js                            # validator + toàn bộ tools/tests + mọi tools/test-*.js (lần lượt)
 node tools/run-tests.js --nhanh                   # bỏ bài giao diện chạy Chrome; thêm tên dòng để lọc, vd. `node tools/run-tests.js cardan`
