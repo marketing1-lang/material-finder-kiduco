@@ -53,16 +53,16 @@ Mục tiêu:
 | # | Việc | Ai |
 |---|---|---|
 | 4.1 | Đăng bản đầu tiên có phản hồi tập trung, kiểm tra trên link thật (gửi thử phiếu, admin thấy thông báo) | A + C |
-| 4.2 | Gửi link + hướng dẫn ngắn cho nhóm dùng thử (cách tra cứu, cách gửi phiếu) | A (Claude soạn sẵn nội dung) |
+| 4.2 | Gửi link + hướng dẫn ngắn cho nhóm dùng thử (cách tra cứu, cách gửi phiếu) | A (nội dung soạn sẵn: `docs/huong-dan/huong-dan-nhom-dung-thu.md`) |
 | 4.3 | Nhịp xử lý: hằng tuần kéo phiếu → duyệt / sửa → dựng lại → đăng → ghi "Đã cập nhật gì" | A |
 
 ## Phần 5 — Việc còn tồn từ trước (không chặn chạy thử)
 
 | # | Việc | Ai | Trạng thái |
 |---|---|---|---|
-| 5.1 | Rà soát nghiên cứu bạc lót tự bôi trơn của Codex + viết thiết kế hiển thị dòng bạc lót (Codex đã nhờ) | C | Chờ |
+| 5.1 | Rà soát nghiên cứu bạc lót tự bôi trơn của Codex + viết thiết kế hiển thị dòng bạc lót (Codex đã nhờ) | C | Xong (commit 5d82ffa) |
 | 5.2 | Báo bộ phận web KIDUCO sửa 3 trang sai: MG135, MG181, HHI30-18-286TS | A | Chờ |
-| 5.3 | Đưa bản `dist/web` mới nhất (có động cơ & hộp số, phiếu đề xuất) lên Cloudflare | A | Chờ (gộp vào 3.4 / 4.1) |
+| 5.3 | Đưa bản `dist/web` mới nhất (có động cơ & hộp số, bạc lót, phiếu đề xuất) lên Cloudflare | A | Chờ (gộp vào 3.4 / 4.1) |
 | 5.4 | Nhãn "Đã kiểm tra" cho các dòng còn lại (gioăng tấm, dây tết, béc phun…) | C | Làm dần |
 | 5.5 | Dọn 86 đường dẫn ảnh hỏng trong dữ liệu cũ; ảnh base64 trong khớp nối trục | C | Làm dần |
 | 5.6 | Trình biên tập giai đoạn 2: sửa ô bảng catalogue, ảnh, thêm / xóa phần tử danh sách | C | Sau chạy thử |
