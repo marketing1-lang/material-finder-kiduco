@@ -13,6 +13,32 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-11-30 · Claude (kho phiếu phản hồi tập trung trên Cloudflare + ngày cập nhật trong app)
+- Đã làm (chủ dự án duyệt `docs/superpowers/specs/2026-11-30-feedback-store-design.md`; checklist `docs/superpowers/plans/2026-11-30-chay-thu-checklist.md` Phần 1 + 2):
+  - **Worker** `tools/cloud/worker.mjs`:
+    - gửi phiếu (kiểm tra trường, độ dài, 30 phiếu / giờ / IP và thiết bị; mã thiết bị chỉ lưu bản băm);
+    - "Phiếu của tôi";
+    - API admin kiểm chữ ký Cloudflare Access RS256 (team, AUD, hạn, email trong `ADMIN_EMAILS` hoặc service token trong `ADMIN_SERVICE_TOKENS`; không tin tiêu đề email trần); đổi trạng thái cần `X-Requested-With`.
+    - `wrangler.toml` (assets `dist/web`, KV `FEEDBACK`); `local-server.js` chạy tại chỗ.
+  - **App:**
+    - `proposal.js` gửi thẳng khi có máy chủ (bản một file không máy chủ → lưu tạm + xuất file như cũ);
+    - "Phiếu của tôi" có trạng thái + ghi chú;
+    - chuông 🔔 + bảng phiếu cho admin; `release-info.js` hiện ngày cập nhật + phiên bản + "Đã cập nhật gì".
+  - **Phiên bản = băm nội dung app** (`tools/build/build-info.js`) để bản một file vẫn dựng y hệt (`--check`). Ghi chú phát hành ở `database/_system/release-notes.json`.
+  - **Trình biên tập:**
+    - "Kéo phiếu từ Cloudflare" qua service token (Client Secret chỉ lưu `tools/editor/.local.json`, không trả về trình duyệt), chấp nhận / từ chối → báo trạng thái về kho;
+    - nút "Ghi chú phát hành".
+  - **Hướng dẫn chủ dự án:** `docs/huong-dan/trien-khai-cloudflare.md`.
+- Còn dở / bỏ qua:
+  - Chưa đưa lên Cloudflare thật: cần chủ dự án làm Bước 1–5 của hướng dẫn (Access, service token, AUD / team domain, kho KV).
+  - Đổi cách đưa lên: từ kéo thả sang `npx wrangler deploy` (kéo thả không gắn được kho phiếu).
+- Kiểm tra:
+  - `worker.test.js` 7 test (chữ ký giả / hết hạn / sai AUD / email lạ / tiêu đề email trần → 403).
+  - `test-feedback-ui.js`: gửi → Mới → admin đổi Đã sửa → người gửi thấy; HTML trong phiếu hiện dạng chữ; không chữ ký thì không có chuông.
+  - `test-editor-ui.js`: kéo phiếu qua proxy giả Access, secret không lộ, đánh dấu Đã sửa, ghi chú phát hành.
+  - `node tools/run-tests.js`: xem commit.
+- Yêu cầu cho bên kia: không.
+
 ### 2026-11-30 · Claude (hệ thống kiểm tra & chỉnh sửa dữ liệu — thay nút bánh răng cũ)
 - Đã làm (chủ dự án duyệt thiết kế `docs/superpowers/specs/2026-11-30-data-review-editor-design.md`, kế hoạch `docs/superpowers/plans/2026-11-30-data-review-editor.md`):
   - **Sổ sửa** `database/corrections/<category>.json` + `tools/lib/corrections.js` (set / review / note).

@@ -20,23 +20,23 @@ Mục tiêu:
 
 | # | Việc | Ai | Tiêu chí xong |
 |---|---|---|---|
-| 1.1 | Viết thiết kế ngắn: kho phiếu trên Cloudflare (Worker + KV), các API, trạng thái phiếu, bảo vệ phần admin; API giữ giống thiết kế phân quyền để sau này đổi sang máy chủ riêng không phải sửa app | C | File trong `docs/superpowers/specs/`, chủ dự án duyệt |
-| 1.2 | Máy chủ Cloudflare (Worker): nhận phiếu `POST /api/feedback` — kiểm tra trường, giới hạn độ dài, chống gửi dồn (giới hạn mỗi máy / mỗi giờ), lưu KV | C | Test chạy trên máy với kho giả |
-| 1.3 | Người gửi xem trạng thái phiếu của mình (theo mã thiết bị, không cần đăng nhập) | C | "Phiếu của tôi" hiện Mới / Đang xử lý / Đã sửa / Không sửa + lý do |
-| 1.4 | API admin `/api/admin/feedback`: danh sách, lọc, đổi trạng thái + ghi chú; chỉ chạy khi Cloudflare Access xác nhận đúng email admin (thiếu xác nhận → từ chối) | C | Test: không có xác nhận → 403 |
-| 1.5 | App: nút "Đề xuất sửa dữ liệu" gửi thẳng lên máy chủ khi chạy trên web; mở file `Material-Finder.html` không có mạng → lưu tạm + xuất file như hiện nay | C | Test giao diện cả hai trường hợp |
-| 1.6 | App: chuông thông báo cho admin (số phiếu mới) + bảng phiếu: xem, lọc theo dòng / trạng thái, đổi trạng thái, mở thẳng sản phẩm liên quan | C | Chỉ hiện khi đăng nhập admin qua Access |
-| 1.7 | Trình biên tập trên máy: nút "Kéo phiếu từ Cloudflare" → duyệt / sửa như nhập file → tự đánh dấu "Đã sửa" / "Không sửa" trên máy chủ | C | Test với máy chủ giả |
-| 1.8 | Cấu hình đưa lên: `wrangler.toml` (thư mục `dist/web`, kho KV), lệnh `npx wrangler deploy`, hướng dẫn từng bước bằng tiếng Việt | C | Hướng dẫn trong `database/README.md` |
-| 1.9 | Chạy test toàn bộ, dựng lại, commit, nhật ký | C | `node tools/run-tests.js` đạt |
+| ☑ 1.1 | Viết thiết kế ngắn: kho phiếu trên Cloudflare (Worker + KV), các API, trạng thái phiếu, bảo vệ phần admin; API giữ giống thiết kế phân quyền để sau này đổi sang máy chủ riêng không phải sửa app | C | File trong `docs/superpowers/specs/`, chủ dự án duyệt |
+| ☑ 1.2 | Máy chủ Cloudflare (Worker): nhận phiếu `POST /api/feedback` — kiểm tra trường, giới hạn độ dài, chống gửi dồn (giới hạn mỗi máy / mỗi giờ), lưu KV | C | Test chạy trên máy với kho giả |
+| ☑ 1.3 | Người gửi xem trạng thái phiếu của mình (theo mã thiết bị, không cần đăng nhập) | C | "Phiếu của tôi" hiện Mới / Đang xử lý / Đã sửa / Không sửa + lý do |
+| ☑ 1.4 | API admin `/api/admin/feedback`: danh sách, lọc, đổi trạng thái + ghi chú; chỉ chạy khi Cloudflare Access xác nhận đúng email admin (thiếu xác nhận → từ chối) | C | Test: không có xác nhận → 403 |
+| ☑ 1.5 | App: nút "Đề xuất sửa dữ liệu" gửi thẳng lên máy chủ khi chạy trên web; mở file `Material-Finder.html` không có mạng → lưu tạm + xuất file như hiện nay | C | Test giao diện cả hai trường hợp |
+| ☑ 1.6 | App: chuông thông báo cho admin (số phiếu mới) + bảng phiếu: xem, lọc theo dòng / trạng thái, đổi trạng thái, mở thẳng sản phẩm liên quan | C | Chỉ hiện khi đăng nhập admin qua Access |
+| ☑ 1.7 | Trình biên tập trên máy: nút "Kéo phiếu từ Cloudflare" → duyệt / sửa như nhập file → tự đánh dấu "Đã sửa" / "Không sửa" trên máy chủ | C | Test với máy chủ giả |
+| ☑ 1.8 | Cấu hình đưa lên: `wrangler.toml` (thư mục `dist/web`, kho KV), lệnh `npx wrangler deploy`, hướng dẫn từng bước bằng tiếng Việt | C | Hướng dẫn trong `database/README.md` |
+| ☑ 1.9 | Chạy test toàn bộ, dựng lại, commit, nhật ký | C | `node tools/run-tests.js` đạt |
 
 ## Phần 2 — Ngày cập nhật dữ liệu trong app (ưu tiên 2)
 
 | # | Việc | Ai | Tiêu chí xong |
 |---|---|---|---|
-| 2.1 | App hiện "Dữ liệu cập nhật dd/mm/yyyy · phiên bản <mã>" (lấy tự động khi dựng) | C | Hiện ở chân trang / mục "Về bộ dữ liệu" |
-| 2.2 | Mục "Đã cập nhật gì" cho mỗi lần đăng bản mới (admin ghi vài dòng; app hiện cho mọi người) | C | Ghi trong trình biên tập, hiện trong app |
-| 2.3 | Phiếu gửi kèm phiên bản app để biết gửi từ bản nào | C | Có trong dữ liệu phiếu |
+| ☑ 2.1 | App hiện "Dữ liệu cập nhật dd/mm/yyyy · phiên bản <mã>" (lấy tự động khi dựng) | C | Hiện ở chân trang / mục "Về bộ dữ liệu" |
+| ☑ 2.2 | Mục "Đã cập nhật gì" cho mỗi lần đăng bản mới (admin ghi vài dòng; app hiện cho mọi người) | C | Ghi trong trình biên tập, hiện trong app |
+| ☑ 2.3 | Phiếu gửi kèm phiên bản app để biết gửi từ bản nào | C | Có trong dữ liệu phiếu |
 
 ## Phần 3 — Việc trên tài khoản Cloudflare (chủ dự án)
 
