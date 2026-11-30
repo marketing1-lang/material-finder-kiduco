@@ -1,0 +1,29 @@
+# Cấu hình đưa app + kho phiếu phản hồi lên Cloudflare (thiết kế docs/superpowers/specs/2026-11-30-feedback-store-design.md).
+# Chạy từ thư mục outputs:
+#   node tools/build/build-web-folder.js
+#   npx wrangler deploy --config tools/cloud/wrangler.toml
+# Hướng dẫn từng bước: database/README.md, mục "Đưa lên Cloudflare".
+
+name = "curly-thunder-23d1"            # tên Worker hiện có trên Cloudflare; đổi nếu đã đổi tên trong Cloudflare
+main = "worker.mjs"
+compatibility_date = "2026-11-01"
+
+[assets]
+directory = "../../dist/web"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+# Kho phiếu. Lần đầu: npx wrangler kv namespace create FEEDBACK --config tools/cloud/wrangler.toml
+# rồi dán "id" in ra vào dòng dưới.
+[[kv_namespaces]]
+binding = "FEEDBACK"
+id = "DIEN_ID_KHO_KV_VAO_DAY"
+
+[vars]
+# Lấy trong Cloudflare Zero Trust → Access → Applications → (ứng dụng của app) → Overview. Đây là giá trị công khai, không phải bí mật.
+ACCESS_TEAM_DOMAIN = "DIEN_TEN_NHOM.cloudflareaccess.com"
+ACCESS_AUD = "DIEN_AUD_CUA_UNG_DUNG_ACCESS"
+# Email được quyền quản trị phiếu (phân cách bằng dấu phẩy)
+ADMIN_EMAILS = "DIEN_EMAIL_CHU_DU_AN"
+# Client ID của service token dùng cho trình biên tập trên máy (Zero Trust → Access → Service Auth). Chỉ ID, KHÔNG ghi Client Secret ở đây.
+ADMIN_SERVICE_TOKENS = ""
