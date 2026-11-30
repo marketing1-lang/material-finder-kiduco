@@ -17,6 +17,7 @@ const read = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 const brands = new Map(read(path.join(ROOT, 'database', '_system', 'brands.json')).map((b) => [b.id, b.label]));
 const fmt = (v) => (v === null || v === undefined || v === '' ? '' : Number(v).toLocaleString('vi-VN', { maximumFractionDigits: 2 }));
 const range = (r, unit) => (r && (r.min != null || r.max != null) ? `${r.min != null ? fmt(r.min) : ''}${r.min != null && r.max != null ? '–' : r.max != null ? '≤ ' : ''}${r.max != null ? fmt(r.max) : ''}${unit ? ` ${unit}` : ''}` : '');
+const reviewText = (r) => (r.status === 'reviewed' && r.review ? `Đã kiểm tra · ${r.review.by} · ${String(r.review.at).slice(0, 10)}` : 'Cần xác minh thêm'); // sổ sửa: tools/editor
 const cite = (s) => (s ? { title: s.title, url: s.url || null, pdf_page: s.page ?? null, printed_page: null } : null);
 
 function sourceCite(r, t) {
@@ -45,7 +46,7 @@ function valve(r) {
     ['Vật liệu thân', (s.materials.body || []).join(' · ')], ['Vật liệu lót', (s.materials.liner || []).join(' · ')], ['Vật liệu đế / gioăng', [...(s.materials.seat || []), ...(s.materials.seal || [])].join(' · ')],
     ['Kiểu nối', (s.connections || []).join(' · ')], ['Tiêu chuẩn nối', (s.connection_standards || []).join(' · ')], ['Chiều dài lắp', s.face_to_face || ''],
     ['Điều khiển', (s.actuation || []).join(' · ')], ['Mặt bích lắp bộ điều khiển', (s.actuation_interface || []).join(' · ')], ['Môi chất', (s.media || []).join(' · ')],
-    ['Hệ số Kv (m³/h)', s.kv_m3_h ? range(s.kv_m3_h) : ''], ['Phụ kiện', (s.accessories || []).join(' · ')], ['Tình trạng tồn kho', 'Chưa xác nhận tồn kho'], ['Trạng thái dữ liệu', 'Cần xác minh thêm']
+    ['Hệ số Kv (m³/h)', s.kv_m3_h ? range(s.kv_m3_h) : ''], ['Phụ kiện', (s.accessories || []).join(' · ')], ['Tình trạng tồn kho', 'Chưa xác nhận tồn kho'], ['Trạng thái dữ liệu', reviewText(r)]
   ].filter(([, v]) => v);
   const limits = [
     ...(p ? [['Áp suất tối đa', `${fmt(p.value)} bar${p.converted_from ? ` (quy đổi từ ${p.converted_from})` : ''}`, p.literal]] : []),
@@ -65,7 +66,7 @@ function valve(r) {
     ...(r.applications.length ? [{ title: 'Ứng dụng', list: r.applications }] : [])
   ];
   return {
-    id: r.id, name: r.name, brand: brands.get(r.brandId), model: r.model, kind: s.kind, image: image(r), status: r.status, stock_status: 'Chưa xác nhận tồn kho',
+    id: r.id, name: r.name, review: r.status === 'reviewed' ? r.review || null : null, brand: brands.get(r.brandId), model: r.model, kind: s.kind, image: image(r), status: r.status, stock_status: 'Chưa xác nhận tồn kho',
     f: { kind: s.kind, brand: brands.get(r.brandId), dn: s.dn ? { min: s.dn.min, max: s.dn.max } : null, pressure: p ? p.value : null, temp: tBy.length ? tBy : t ? [{ label: '', min: t.min, max: t.max }] : null, materials: mats, connections: s.connections || [] },
     tags: [s.kind, ...(s.materials.body || s.materials.liner || []).slice(0, 2)].filter(Boolean),
     card: [['Cỡ', s.dn ? s.dn.literal : 'Chưa công bố'], ['Áp suất', p ? `≤ ${fmt(p.value)} bar${p.converted_from ? ' (quy đổi)' : ''}` : s.pn_max ? `tới PN ${fmt(s.pn_max)} (danh nghĩa)` : 'Chưa công bố'], ['Nhiệt độ', t ? range(t, '°C') + (tBy.length ? ' (tùy vật liệu)' : '') : 'Chưa công bố']],
@@ -128,7 +129,7 @@ function pump(r) {
   const tag = (x) => (x ? ` (nguồn ${SRC[x.source]})` : '');
   const fl = s.flow_m3_h, hd = s.head_m, tp = s.temperature_c, pr = s.pressure_max_bar;
   const sections = [
-    { title: 'Nhận dạng', open: true, kv: [['Hãng sản xuất', 'Yamei'], ['Loại bơm', s.kind], ['Model / dòng', r.model], ['Trang KIDUCO', s.kiduco_listing ? s.kiduco_listing.title : 'Chưa có trang bán riêng'], ['Tình trạng tồn kho', 'Chưa xác nhận tồn kho'], ['Trạng thái dữ liệu', 'Cần xác minh thêm']] },
+    { title: 'Nhận dạng', open: true, kv: [['Hãng sản xuất', 'Yamei'], ['Loại bơm', s.kind], ['Model / dòng', r.model], ['Trang KIDUCO', s.kiduco_listing ? s.kiduco_listing.title : 'Chưa có trang bán riêng'], ['Tình trạng tồn kho', 'Chưa xác nhận tồn kho'], ['Trạng thái dữ liệu', reviewText(r)]] },
     ...(block('manufacturer').length ? [{ title: 'Thông số của hãng (jsyamei.com)', open: true, kv: block('manufacturer') }] : []),
     ...(block('kiduco').length ? [{ title: 'Thông số trên trang KIDUCO (cần hãng xác nhận)', open: true, kv: block('kiduco') }] : []),
     ...(block('storefront').length ? [{ title: 'Thông số trên gian hàng của hãng', open: false, kv: block('storefront') }] : []),
@@ -136,7 +137,7 @@ function pump(r) {
     ...(r.applications.length ? [{ title: 'Ứng dụng', list: r.applications }] : [])
   ];
   return {
-    id: r.id, name: r.name, brand: 'Yamei', model: r.model, kind: s.kind, image: image(r), status: r.status, stock_status: 'Chưa xác nhận tồn kho',
+    id: r.id, name: r.name, review: r.status === 'reviewed' ? r.review || null : null, brand: 'Yamei', model: r.model, kind: s.kind, image: image(r), status: r.status, stock_status: 'Chưa xác nhận tồn kho',
     f: { kind: s.kind, brand: 'Yamei', flow: fl ? { min: fl.min, max: fl.max } : null, head: hd ? { min: hd.min, max: hd.max } : null, temp: tp ? [{ label: '', min: tp.min, max: tp.max }] : null, pressure: pr ? pr.value : null, materials: s.materials },
     tags: [s.kind, ...(s.kiduco_listing ? ['KIDUCO đang bán'] : [])],
     card: [['Lưu lượng', fl ? `${range(fl, 'm³/h')}${fl.source !== 'manufacturer' ? ' *' : ''}` : 'Chưa công bố'], ['Cột áp', hd ? `${range(hd, 'm')}${hd.source !== 'manufacturer' ? ' *' : ''}` : 'Chưa công bố'], ['Nhiệt độ', tp ? `${range(tp, '°C')}${tp.source !== 'manufacturer' ? ' *' : ''}` : 'Chưa công bố']],

@@ -13,6 +13,33 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-11-30 · Claude (hệ thống kiểm tra & chỉnh sửa dữ liệu — thay nút bánh răng cũ)
+- Đã làm (chủ dự án duyệt thiết kế `docs/superpowers/specs/2026-11-30-data-review-editor-design.md`, kế hoạch `docs/superpowers/plans/2026-11-30-data-review-editor.md`):
+  - **Sổ sửa** `database/corrections/<category>.json` + `tools/lib/corrections.js` (set / review / note).
+    - Áp lại sau mỗi lần builder dựng; xung đột thì không áp.
+    - 4 builder danh mục (gear-motor, valve-pump, rotary-joint, heat-insulation) gọi `applyInBuilder` trước khi ghi `products.json`.
+    - Validator báo lỗi khi một sửa tay không còn trong `products.json`; sửa bằng `node tools/apply-corrections.js`.
+  - **Trình biên tập cục bộ** `node tools/editor/serve.js` (127.0.0.1:4317):
+    - Tìm sản phẩm mọi dòng; sửa trường có kiểm tra kiểu số và min ≤ max; Lý do + Nguồn bắt buộc.
+    - Mở PDF đã lưu đúng trang; xem lịch sử sửa; đánh dấu Đã kiểm tra; thêm ghi chú.
+    - Lưu tuần tự: sổ sửa → `products.json` → validator + database-foundation (lỗi thì hoàn tác y nguyên) → builder dòng (dòng migrate thêm baseline runtime) → HTML + `dist/web` → commit `[chu-du-an]`, chỉ gồm file sạch trước khi lưu.
+    - Cảnh báo khi bảng phân việc có AI đang giữ danh mục.
+  - **Nhập phiếu đề xuất:** tra id runtime của dòng cũ qua `legacy`, gợi ý trường đích, chấp nhận / từ chối (`_rejected.json`).
+  - **App:**
+    - Bỏ `initAdmin` (mật khẩu `KIDUCO` trong mã, chỉ lưu bộ nhớ, chỉ gioăng tấm) cùng hộp thoại và CSS `admin-*`.
+    - `app/proposal.js`: nút "Đề xuất sửa dữ liệu" tự gắn vào mọi hộp chi tiết (lấy id qua `data-*-detail` / `data-product-id`). Nút bánh răng mở "Phiếu của tôi" và xuất file JSON.
+    - Nhãn "Đã kiểm tra · người · ngày" cho dòng van, bơm, động cơ (thẻ, chi tiết, so sánh).
+  - `AGENTS.md`: ngoại lệ `.html` cho `tools/editor/index.html`; mô tả `database/corrections/`.
+- Còn dở / bỏ qua (theo thiết kế giai đoạn 1):
+  - Chưa sửa từng ô bảng catalogue, chưa sửa ảnh, chưa thêm / xóa phần tử mảng.
+  - Nhãn "Đã kiểm tra" mới có ở 3 dòng dùng khung chung + dữ liệu; các finder riêng (gioăng tấm…) vẫn ghi cứng "Cần xác minh" — làm dần.
+- Kiểm tra:
+  - `corrections.test.js` 5 test; `editor-save.test.js` 5 test.
+  - `test-editor-ui.js` (bản sao tạm, cổng 9356/4398) và `test-proposal-ui.js` (cổng 9357) đạt.
+  - Thử đầu-cuối: sổ sửa → builder dựng lại vẫn giữ sửa → validator đạt.
+  - `node tools/run-tests.js`: 40/40 bước đạt.
+- Yêu cầu cho bên kia: Codex / Antigravity — builder danh mục mới nào ghi `products.json` phải gọi `applyInBuilder(categoryId, records)` từ `tools/lib/corrections.js` trước khi ghi (validator sẽ chặn nếu quên). Không sửa tay `database/corrections/`.
+
 ### 2026-11-30 · Claude (Động cơ & hộp số giảm tốc: 6 họ → 42 mục, gợi ý cỡ theo bảng chọn hãng)
 - Đã làm (chủ dự án: "codex đang làm bạc lót rồi, bạn làm cái động cơ và hộp số này đi"; chủ dự án cho phép tải 19 catalogue):
   - Nguồn: 44 trang KIDUCO + catalogue Nara Samyang (sygear.co.kr), Hyundai Crown Triton (bản lưu nhà phân phối), Marzorati RA / NRA / Hygienic. PDF ở `database/sources/{nara-samyang,hyundai,marzorati}/gear-motor/`, không vào git.

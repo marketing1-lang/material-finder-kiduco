@@ -89,7 +89,7 @@ function create({data,filters,results,announce}){
     return `<article class="material-card nozzle-card spec-card" data-product-id="${esc(p.id)}">
       <button type="button" class="material-image" data-spec-detail="${esc(p.id)}" aria-label="Xem chi tiết ${esc(p.name)}">${photo(p)}</button>
       <div class="card-content">
-        <div class="product-brand-row"><div class="product-brand">${esc(p.brand)} · ${esc(p.kind)}</div><span class="stock-badge stock-unknown">${esc(p.stock_status)}</span></div>
+        <div class="product-brand-row"><div class="product-brand">${esc(p.brand)} · ${esc(p.kind)}</div><span class="stock-badge stock-unknown">${esc(p.stock_status)}</span>${p.review?`<span class="spec-reviewed" title="${esc(p.review.by)} · ${esc(String(p.review.at).slice(0,10))}">Đã kiểm tra</span>`:''}</div>
         <h3><button type="button" data-spec-detail="${esc(p.id)}">${esc(p.name)}</button></h3>
         <div class="structure-tags">${(p.tags||[]).slice(1).map(t=>`<span class="structure-tag">${esc(t)}</span>`).join('')}</div>
         <div class="garlock-limits nozzle-limits">${(p.card||[]).map(([l,v])=>limitRow(l,v)).join('')}</div>
@@ -169,7 +169,7 @@ function create({data,filters,results,announce}){
     compareApi=root.UniversalProductCompare?.attach({key:`spec-${K}`,root:results,cards:'[data-spec-cards]',products:data.products,title:C.compareTitle,name:p=>p.name,brand:p=>p.brand,
       image:p=>p.image?`<img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" referrerpolicy="no-referrer">`:'',
       sections:[
-        {title:'Nhận dạng',rows:[['Hãng sản xuất',p=>p.brand],['Model / dòng',p=>p.model],['Tình trạng tồn kho',p=>p.stock_status],['Trạng thái dữ liệu',()=>'Cần xác minh thêm']]},
+        {title:'Nhận dạng',rows:[['Hãng sản xuất',p=>p.brand],['Model / dòng',p=>p.model],['Tình trạng tồn kho',p=>p.stock_status],['Trạng thái dữ liệu',p=>p.review?`Đã kiểm tra · ${p.review.by} · ${String(p.review.at).slice(0,10)}`:'Cần xác minh thêm']]},
         {title:'Thông số chính',rows:labels.map(l=>[l,p=>((p.compare||[]).find(r=>r[0]===l)||[])[1]||'—'])}],
       extra:p=>[['Lưu ý dữ liệu',p.notes||[],{lines:true}],['Tài liệu',root.CompareTable.links(p.sources),{html:true}]],
       announce})||null;

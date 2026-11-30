@@ -319,42 +319,9 @@
   </dialog>
   <dialog id="requestedDialog" class="comparison-dialog" aria-labelledby="requestedTitle"><div class="modal-heading"><h2 id="requestedTitle">Đối chiếu danh mục trong ảnh</h2><button type="button" class="icon-button" data-close="requestedDialog" aria-label="Đóng danh mục">×</button></div><div id="requestedContent"></div></dialog>
   <dialog id="aboutDialog" class="about-dialog" aria-labelledby="aboutTitle"><div class="modal-heading"><div><div class="eyebrow">NGUỒN & PHẠM VI</div><h2 id="aboutTitle">Về bộ dữ liệu này</h2></div><button type="button" class="icon-button" data-close="aboutDialog" aria-label="Đóng thông tin">×</button></div><p>Danh mục tổng hợp dữ liệu công khai của <strong>KLINGER, Garlock, Champion và Chesterton</strong>. Mỗi hãng dùng quy tắc riêng; kết quả sàng lọc không phải chứng nhận hai vật liệu tương đương.</p><div class="about-numbers"><div><strong>25</strong><span>vật liệu KLINGER</span></div><div><strong id="garlockTotal">…</strong><span>vật liệu Garlock</span></div><div><strong id="garlockChemTotal">…</strong><span>dòng môi chất Garlock</span></div><div><strong id="chestertonTotal">12</strong><span>vật liệu Chesterton</span></div></div><h3>Danh mục bổ sung từ ảnh</h3><p>18 tên được đối chiếu: 8 đã có và được giữ nguyên, 10 được bổ sung. Champion AF120 GP và AF154 Super có TDS hãng; AF170 chưa xác minh. Dữ liệu được tổ chức theo 3 phân khúc xuất xứ: EU/G7 cao, EU trung bình và Asian. Các nguồn tham khảo loại vật liệu không xác nhận hàng thực tế là sản phẩm của nhà cung cấp đó.</p><h3>Khung STAMP</h3><p>Ứng dụng được chọn từ danh sách và lưu trong hồ sơ. Nhiệt độ, môi chất và áp suất được đánh giá theo dữ liệu hãng. Yêu cầu đặc thù chỉ áp dụng ở bước 2.</p><h3>KLINGER</h3><p>Giữ bộ lọc gốc: danh sách môi chất, nội suy p–T, mọi chứng nhận đã chọn và mức hiệu suất. Khi chỉ nhập một trong T/P, dùng mặc định KLINGER 20 °C hoặc 10 bar.</p><h3>Garlock</h3><p>Thang hóa chất: A ít hoặc không có ảnh hưởng bất lợi; B có thể ảnh hưởng nhẹ đến trung bình; C không phù hợp; dấu gạch là thiếu dữ liệu. Rating B, thiếu dữ liệu, dòng có điều kiện hoặc chú thích đều cần đối chiếu. Không gộp các dòng khác nồng độ hay trạng thái.</p><p>Giới hạn T và P riêng lẻ không chứng minh chúng đạt đồng thời. Khi có cả T/P, cần độ dày và quy tắc P×T tương ứng. Không dùng giá trị mặc định KLINGER cho Garlock. Giới hạn vận hành lý tưởng, xung đột nguồn và cảnh báo của hãng được hiển thị trong chi tiết.</p><div class="data-note"><strong>Nguồn và phiên bản</strong><div id="garlockSources"></div><p>Nhãn chứng nhận KLINGER chưa đối chiếu thời hạn. Chứng chỉ Garlock chưa được nhập để lọc. Không tự quy đổi hiệu suất 1/2/3 giữa hai hãng.</p></div><div class="about-actions"><a class="secondary-button" href="#" data-offline-download="KLINGER_DATA" download="klinger-data.json">Dữ liệu KLINGER ↓</a><a class="secondary-button" href="#" data-offline-download="GARLOCK_DATA" download="garlock-data.json">Dữ liệu Garlock ↓</a><a class="secondary-button" href="#" data-offline-download="ADDITIONAL_MATERIALS" download="materials-data.json">Danh mục bổ sung ↓</a><a class="secondary-button" href="#" data-offline-download="CHESTERTON_DATA" download="chesterton-data.json">Dữ liệu Chesterton ↓</a></div></dialog>
-  <button type="button" class="admin-fab" id="adminFab" title="Quản trị thông số sản phẩm" aria-label="Mở bảng quản trị">
+  <button type="button" class="admin-fab" id="adminFab" title="Phiếu đề xuất sửa dữ liệu của tôi" aria-label="Mở phiếu đề xuất sửa dữ liệu">
     <svg viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
   </button>
-  <dialog id="adminAuthDialog" class="admin-auth-dialog" aria-labelledby="adminAuthTitle">
-    <div class="admin-auth-inner">
-      <h3 id="adminAuthTitle">🔐 Xác thực quản trị</h3>
-      <p class="admin-auth-sub">Nhập mật khẩu để mở chế độ chỉnh sửa thông số sản phẩm trực tiếp.</p>
-      <div class="admin-pass-wrap">
-        <input type="password" id="adminPassInput" placeholder="Nhập mật khẩu..." autocomplete="off">
-      </div>
-      <p class="admin-pass-error" id="adminPassError"></p>
-      <div class="admin-auth-actions">
-        <button type="button" class="admin-cancel-btn" id="adminAuthCancel">Hủy</button>
-        <button type="button" class="admin-login-btn" id="adminAuthSubmit">Đăng nhập</button>
-      </div>
-    </div>
-  </dialog>
-  <dialog id="adminEditorDialog" class="admin-editor-dialog" aria-labelledby="adminEditorTitle">
-    <div class="admin-editor-top">
-      <h3 id="adminEditorTitle">⚙ Chỉnh sửa thông số sản phẩm</h3>
-      <button type="button" class="admin-editor-close" id="adminEditorClose" aria-label="Đóng editor">×</button>
-    </div>
-    <div class="admin-product-selector">
-      <label for="adminProductSelect">Chọn sản phẩm cần chỉnh sửa</label>
-      <select id="adminProductSelect"></select>
-    </div>
-    <div class="admin-fields" id="adminFields"></div>
-    <div class="admin-editor-footer">
-      <span class="admin-change-count" id="adminChangeCount">Chưa có thay đổi</span>
-      <div>
-        <button type="button" class="admin-reset-btn" id="adminResetBtn">Hoàn tác tất cả</button>
-        <button type="button" class="admin-save-btn" id="adminSaveBtn" disabled>Lưu thay đổi</button>
-      </div>
-    </div>
-  </dialog>
-  <div class="admin-toast" id="adminToast"></div>
   <noscript><div class="noscript">Vui lòng bật JavaScript để sử dụng bộ chọn vật liệu.</div></noscript>
 <!-- Standalone build: generated from app/index.html; 13 scripts and 298 assets embedded; source PDFs use official online links. -->
 <script src="standalone-runtime.js"></script>
@@ -406,6 +373,7 @@
 <script src="valve-pump-data.js"></script>
 <script src="gear-motor-data.js"></script>
 <script src="spec-line-finder.js"></script>
+<script src="proposal.js"></script>
 <script src="spiral-wound-data.js?v=20261109-images-2"></script>
 <script src="product-compare.js?v=20261117-1"></script>
 <script src="compare-pdf.js?v=20261117-1"></script>

@@ -17,6 +17,7 @@ const brands = new Map(read(path.join(ROOT, 'database', '_system', 'brands.json'
 const fmt = (v) => (v === null || v === undefined || v === '' ? '' : Number(v).toLocaleString('vi-VN', { maximumFractionDigits: 3 }));
 const rng = (r, unit) => (r && (r.min != null || r.max != null) ? `${fmt(r.min)}${r.max != null && r.max !== r.min ? `–${fmt(r.max)}` : ''}${unit ? ` ${unit}` : ''}` : '');
 const ratioRng = (r) => (r && r.min != null ? (r.min === r.max ? `1/${fmt(r.min)}` : `1/${fmt(r.min)} – 1/${fmt(r.max)}`) : '');
+const reviewText = (r) => (r.status === 'reviewed' && r.review ? `Đã kiểm tra · ${r.review.by} · ${String(r.review.at).slice(0, 10)}` : 'Cần xác minh thêm'); // sổ sửa: tools/editor
 const cite = (s) => (s ? { title: s.title, url: s.url || null, pdf_page: s.page ?? null, printed_page: null } : null);
 const STOCK = 'Chưa xác nhận tồn kho';
 
@@ -36,7 +37,7 @@ function view(r) {
     ['Số cực', (s.poles || []).join(' · ')], ['Khung', (s.frames || []).slice(0, 12).join(' · ') + ((s.frames || []).length > 12 ? ` … (${s.frames.length} khung)` : '')],
     ['Tốc độ đầy tải', s.rated_rpm ? `${fmt(s.rated_rpm)} v/ph${s.sync_rpm ? ` (đồng bộ ${fmt(s.sync_rpm)} v/ph)` : ''}` : ''], ['Điện áp', s.voltage || ''],
     ['Hiệu suất đầy tải', s.efficiency_full_load_pct ? `${fmt(s.efficiency_full_load_pct)} %` : ''], ['Kiểu vỏ', s.enclosure || ''],
-    ['Kiểu lắp', (s.mounting || []).join(' · ')], ['Tình trạng tồn kho', STOCK], ['Trạng thái dữ liệu', 'Cần xác minh thêm']
+    ['Kiểu lắp', (s.mounting || []).join(' · ')], ['Tình trạng tồn kho', STOCK], ['Trạng thái dữ liệu', reviewText(r)]
   ].filter(([, v]) => v);
   const sections = [{ title: 'Nhận dạng', open: true, kv: identity.map(([l, v]) => [l, v]) }];
   if (s.kiduco_discrepancies && s.kiduco_discrepancies.length) sections.push({ title: `Chỗ lệch giữa trang KIDUCO và catalogue hãng (${s.kiduco_discrepancies.length})`, open: true, list: s.kiduco_discrepancies, note: 'App dùng số của catalogue hãng; trang KIDUCO cần sửa lại.' });
@@ -55,7 +56,7 @@ function view(r) {
     ? [['Công suất', s.power_kw ? `${rng(s.power_kw, 'kW')}${s.power_kw.converted_from ? ` (${s.power_kw.converted_from})` : ''}` : '—'], ['Số cực', (s.poles || []).join(', ') || '—'], [s.rated_rpm ? 'Tốc độ' : 'Khung', s.rated_rpm ? `${fmt(s.rated_rpm)} v/ph` : (s.frames || []).slice(0, 4).join(', ') + ((s.frames || []).length > 4 ? '…' : '')]]
     : [['Công suất', s.power_kw ? rng(s.power_kw, 'kW') : 'Chưa công bố'], ['Tỉ số', s.ratio ? ratioRng(s.ratio) : 'Chưa công bố'], ['Bảng chọn', points.length ? `${points.length} điểm` : 'Chưa có (tra catalogue)']];
   return {
-    id: r.id, name: r.name, brand, model: s.model_range || r.name, kind: s.kind, image: r.images[0] ? r.images[0].file : null, status: r.status, stock_status: STOCK,
+    id: r.id, name: r.name, review: r.status === 'reviewed' ? r.review || null : null, brand, model: s.model_range || r.name, kind: s.kind, image: r.images[0] ? r.images[0].file : null, status: r.status, stock_status: STOCK,
     f: { kind: s.kind, brand, power: s.power_kw ? { min: s.power_kw.min, max: s.power_kw.max } : null, ratio: s.ratio ? { min: s.ratio.min, max: s.ratio.max } : null, points, poles: (s.poles || []).map(String), frames: s.frames || [] },
     tags: [s.kind, s.gear_type, ...(s.kiduco_discrepancies && s.kiduco_discrepancies.length ? ['KIDUCO lệch catalogue'] : [])].filter(Boolean),
     card, sections,
