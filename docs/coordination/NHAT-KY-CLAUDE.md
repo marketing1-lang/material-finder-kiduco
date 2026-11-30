@@ -36,7 +36,7 @@ Mẫu một mục (mới nhất ở trên cùng):
   - `worker.test.js` 7 test (chữ ký giả / hết hạn / sai AUD / email lạ / tiêu đề email trần → 403).
   - `test-feedback-ui.js`: gửi → Mới → admin đổi Đã sửa → người gửi thấy; HTML trong phiếu hiện dạng chữ; không chữ ký thì không có chuông.
   - `test-editor-ui.js`: kéo phiếu qua proxy giả Access, secret không lộ, đánh dấu Đã sửa, ghi chú phát hành.
-  - `node tools/run-tests.js`: xem commit.
+  - `node tools/run-tests.js`: 41/41 bước đạt.
 - Yêu cầu cho bên kia: không.
 
 ### 2026-11-30 · Claude (hệ thống kiểm tra & chỉnh sửa dữ liệu — thay nút bánh răng cũ)
