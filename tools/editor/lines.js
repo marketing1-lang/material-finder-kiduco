@@ -15,6 +15,7 @@ const DATA_BUILDERS = {
   'cardan-shaft': 'tools/build-cardan-shaft-data.js',
   'rotary-joint': 'tools/build-rotary-joint-data.js',
   'gear-motor': 'tools/build-gear-motor-data.js',
+  bushing: 'tools/build-bushing-data.js',
   'cable-drag-chain': 'tools/build-cable-drag-chain-data.js',
   'industrial-valve': 'tools/build-valve-pump-data.js',
   'chemical-pump': 'tools/build-valve-pump-data.js',

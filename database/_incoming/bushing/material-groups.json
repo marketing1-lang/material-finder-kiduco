@@ -1,0 +1,43 @@
+{
+  "note": "Nhóm vật liệu để LỌC (Claude lập 2026-11-30 theo thiết kế docs/superpowers/specs/2026-11-30-bushing-design.md §2). Gán theo câu chữ vật liệu trong hồ sơ Codex — vật liệu nguyên văn vẫn giữ trong từng bản ghi. Không dùng để kết luận tương đương giữa hãng.",
+  "groups": {
+    "solid-lubricant-bronze": {
+      "label": "Hợp kim đồng chèn chất bôi trơn rắn",
+      "basis": "Câu chữ nguồn: \"chèn chất bôi trơn rắn\", \"nút graphite hoặc PTFE\", \"Chất bôi trơn rắn được chèn trong bề mặt\".",
+      "ids": ["kiduco-fb-08g", "kiduco-cnp-jsl", "kiduco-cnp-jsp", "kiduco-cnp-juwp", "kiduco-cnp-jesw", "kiduco-cnp-hgb", "kiduco-cnp-jpbw", "kiduco-cnp-josg", "kiduco-cnp9834", "kiduco-cnp-jdbb", "kiduco-cnp-jtw", "kiduco-cnp-jfb", "kiduco-cnp-jdb",
+        "oiles-spb", "oiles-spbl", "oiles-spf", "oiles-spfg", "oiles-spw", "oiles-sgf", "oiles-sgb", "oiles-swp", "oiles-sfp", "oiles-slp", "oiles-slc", "oiles-sli", "oiles-sp5b", "oiles-sprb", "ggb-db"]
+    },
+    "metal-polymer-ptfe": {
+      "label": "Kim loại – polymer, lớp trượt PTFE (chạy khô)",
+      "basis": "Câu chữ nguồn: lưng thép / đồng + đồng thiêu kết xốp + lớp trượt PTFE.",
+      "ids": ["kiduco-cnp-1sp", "kiduco-wc", "kiduco-cnp-10f", "kiduco-cnp-10", "skf-ptfe-straight", "skf-ptfe-flanged", "skf-ptfe-washer", "skf-ptfe-strip",
+        "ggb-du", "ggb-du-b", "ggb-dp4", "ggb-dp4-b", "ggb-dp10", "ggb-dp11", "ina-e40", "ina-e40-b"]
+    },
+    "metal-polymer-pom": {
+      "label": "Kim loại – polymer, lớp POM / ô giữ mỡ (cần mỡ ban đầu)",
+      "basis": "Câu chữ nguồn: lớp POM, \"lớp trượt có ô giữ mỡ\", \"lớp trượt có túi chứa chất bôi trơn\".",
+      "ids": ["kiduco-cnp-2sp", "kiduco-2wc", "kiduco-sf-2y", "skf-pom-straight", "skf-pom-washer", "skf-pom-strip", "ggb-dx", "ina-e50"]
+    },
+    "bronze-needs-lubrication": {
+      "label": "Đồng cuốn / đồng đặc / lưỡng kim (cần bôi trơn)",
+      "basis": "Câu chữ nguồn: đồng cuốn CuSn8 / CuSn8P có vị trí giữ mỡ hoặc dầu; đồng đặc CuSn7Zn4Pb7; lưng thép + đồng thiêu kết (JF-800).",
+      "ids": ["kiduco-fb-090", "kiduco-fb-090f", "kiduco-fb-092", "kiduco-fb-092f", "kiduco-jf-800", "kiduco-jf-800f", "skf-solid-straight", "skf-solid-flanged", "skf-wrapped-straight", "skf-wrapped-flanged"]
+    },
+    "sintered-oil-impregnated": {
+      "label": "Đồng thiêu kết ngậm dầu",
+      "basis": "Câu chữ nguồn: SINT A51, nền đồng thiêu kết có graphite, độ xốp ngậm dầu.",
+      "ids": ["skf-sintered-straight", "skf-sintered-flanged"]
+    },
+    "engineering-polymer": {
+      "label": "Polymer kỹ thuật",
+      "basis": "Câu chữ nguồn: iglidur (polymer chứa chất bôi trơn rắn); nhựa nhiệt dẻo có PTFE gia cường sợi thủy tinh.",
+      "ids": ["igus-g-straight", "igus-g1-straight", "igus-j-straight", "igus-g-flanged", "igus-g1-flanged", "igus-j-flanged", "igus-g-two-hole-flanged", "igus-j-two-hole-flanged", "igus-j-preloaded-two-hole-flanged",
+        "igus-g-washer", "igus-j-washer", "igus-j-guide-ring", "igus-j-disc-spring", "igus-j-preloaded-flanged", "igus-j-preloaded", "skf-polyamide-straight", "skf-polyamide-flanged"]
+    },
+    "filament-wound": {
+      "label": "Composite sợi quấn / vải dệt",
+      "basis": "Câu chữ nguồn: lưng sợi thủy tinh và epoxy, lớp trượt sợi PTFE; ELGOTEX cuốn sợi; ELGOGLIDE lớp trượt dệt.",
+      "ids": ["skf-filament-straight", "ina-elgotex", "ina-elgotex-wa", "ina-elgoglide"]
+    }
+  }
+}

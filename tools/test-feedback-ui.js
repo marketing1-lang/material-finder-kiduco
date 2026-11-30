@@ -106,7 +106,7 @@ async function run() {
     assert.deepEqual(errors, []);
     assert.equal(u.online, true); assert.equal(u.admin, false); assert.equal(u.bell, false, 'no bell without Access signature');
     assert.match(u.footer, /^Dữ liệu cập nhật \d{2}\/\d{2}\/\d{4} · [0-9a-f]{7}$/);
-    assert.match(u.notes, /Động cơ & hộp số/);
+    assert.match(u.notes, /Bạc lót tự bôi trơn/);
     assert.equal(u.submitLabel, 'Gửi phiếu');
     assert.equal(u.pendingLocal, 0, 'sent to server, nothing queued');
     assert.match(u.mine, /MAX Geared Motor.*Mới$/);

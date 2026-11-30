@@ -13,6 +13,38 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-11-30 · Claude (Bạc lót tự bôi trơn lên catalog + app)
+- Đã làm (theo `docs/superpowers/specs/2026-11-30-bushing-design.md`, chủ dự án duyệt "Duyệt, làm đi"; dữ liệu nguồn là bản bóc của Codex, không sửa `*-research.json`):
+  - `database/_incoming/bushing/material-groups.json` (mới): 7 nhóm vật liệu, mỗi họ đúng một nhóm, kèm câu trích nguồn làm căn cứ.
+  - `database/_system/brands.json`: thêm oiles, skf, ggb, schaeffler ("Schaeffler (INA)"), igus → 50 hãng.
+  - `tools/build-bushing-catalog.js` (mới) → `database/catalogs/industrial/bushing/products.json`:
+    - 85 họ (KIDUCO 26, Oiles 14, SKF 16, GGB 8, Schaeffler 6, igus 15), 9.989 hàng chỉ mục cỡ; áp sổ sửa;
+    - mỗi điều kiện bôi trơn là một hàng giới hạn riêng (khô / có bôi trơn), không gộp;
+    - bảng hệ inch quy đổi ×25,4 và gắn cờ `inch`; bảng ấn bản cũ / đặt riêng gắn cờ và mặc định không tìm.
+    - `category.json` chuyển `complete`.
+  - `tools/extract-bushing-images.py` (mới): 83 ảnh `app/assets/bushing/` (81 ảnh sản phẩm, 2 bản vẽ); GGB DP11 và GGB-DB không có ảnh.
+  - `tools/build-bushing-data.js` (mới) → `app/bushing-data.js`.
+  - `app/spec-line-finder.js`: thêm kiểu lọc `sizePick` / `sizeOld` / `limitsPick`, ô chọn có nhãn (`choices`), dòng "Mã khớp" và "Đạt: <điều kiện>" trên thẻ.
+  - Nối vào `app/app.js` (ACTIVE_LINE_CONFIG, SPEC_LINES, nguồn đếm), `app/index.template`, `build-standalone-html.js` (ảnh nhúng), `tools/editor/lines.js`; ghi chú phát hành.
+- Còn dở / bỏ qua:
+  - 17 họ chưa có giới hạn P/V vì nguồn không công bố (16 họ KIDUCO FB-09x / CNP-… và GGB-DB) → chi tiết ghi "Tài liệu chưa công bố", lọc theo điều kiện không hiện các họ này.
+  - Chỗ lệch giữa trang KIDUCO và tài liệu hãng chỉ hiển thị, chưa quy đồng.
+  - Chưa có tồn kho; mọi bản ghi `needs-review`.
+- Kiểm tra:
+  - `validate-database.js`: 1292 sản phẩm, 50 hãng.
+  - `database-foundation.test.js` 10/10 (cập nhật số đếm).
+  - `tools/tests/bushing-data.test.js` (mới) 4/4.
+  - `tools/test-bushing-ui.js` (mới, cổng 9359):
+    - 40 × 50 × 40 ra 12 họ, 5 hãng;
+    - 40 × 44 × 40 → GGB 4040DU;
+    - Oiles SPB ở 0,8 m/s chỉ đạt khi có bôi trơn;
+    - tìm "4040DU" → đúng GGB DU;
+    - so sánh, điện thoại không tràn ngang.
+  - `node tools/run-tests.js`: 40/42 lần đầu (test-feedback-ui và test-product-line-menu-ui còn kỳ vọng cũ: ghi chú phát hành đầu tiên, bạc lót là ví dụ "chưa có dữ liệu" → đổi sang Thước đo); sửa xong chạy lại 6/6 bước liên quan đạt.
+- Yêu cầu cho bên kia:
+  - Codex: xin chứng từ hãng cho các họ KIDUCO đang lệch; bổ sung giới hạn P/V cho 17 họ trên nếu có nguồn; tìm ảnh GGB DP11 / GGB-DB.
+  - Chủ dự án: kỹ thuật KIDUCO duyệt bản ghi qua trình biên tập.
+
 ### 2026-11-30 · Claude (kho phiếu phản hồi tập trung trên Cloudflare + ngày cập nhật trong app)
 - Đã làm (chủ dự án duyệt `docs/superpowers/specs/2026-11-30-feedback-store-design.md`; checklist `docs/superpowers/plans/2026-11-30-chay-thu-checklist.md` Phần 1 + 2):
   - **Worker** `tools/cloud/worker.mjs`:

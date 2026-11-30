@@ -30,7 +30,28 @@ function bestPick(p,state){
   const I=num(state.ratio);
   return pts.slice().sort((a,b)=>a[0]-b[0]||(I==null?0:Math.abs(a[1]-I)-Math.abs(b[1]-I)))[0];
 }
+/* Bạc lót (thiết kế 2026-11-30-bushing-design.md §3):
+ * - Tìm theo kích thước: p.f.sizes = [[d, D, L, mã, cờ]] (mm; cờ: inch / made-to-order / older-edition); ô id sd / sD / sL (mm), sOld ('yes' = gồm ấn bản cũ + đặt riêng).
+ *   Khớp khi mọi ô đã nhập lệch ≤ 0,05 mm. Mặc định bỏ hàng ấn bản cũ / đặt riêng.
+ * - Điều kiện làm việc: p.f.limits = [{lub:'dry'|'lubricated', label, p, v, pv, tmin, tmax}]; ô id lp (MPa) / lv (m/s) / lt (°C) / llub.
+ *   Khớp khi CÓ một điều kiện (đúng chế độ bôi trơn nếu chọn) thỏa: P ≤ p, V ≤ v, P×V ≤ pv (nếu hãng công bố pv), nhiệt độ trong dải.
+ *   Ô đã nhập mà điều kiện không công bố giá trị đó → không coi là thỏa (không suy đoán). */
+const SIZE_TOL=0.05;
+function sizeRows(p,state){
+  const d=num(state.sd),D=num(state.sD),L=num(state.sL);
+  if(d==null&&D==null&&L==null)return null;
+  const all=state.sOld==='yes';
+  return (p.f.sizes||[]).filter(r=>(all||!/older-edition|made-to-order/.test(r[4]||''))&&(d==null||(r[0]!=null&&Math.abs(r[0]-d)<=SIZE_TOL))&&(D==null||(r[1]!=null&&Math.abs(r[1]-D)<=SIZE_TOL))&&(L==null||(r[2]!=null&&Math.abs(r[2]-L)<=SIZE_TOL)));
+}
+function limitConds(p,state){
+  const P=num(state.lp),V=num(state.lv),T=num(state.lt),lub=state.llub||'';
+  if(P==null&&V==null&&T==null&&!lub)return null;
+  return (p.f.limits||[]).filter(c=>(!lub||c.lub===lub)&&(P==null||(c.p!=null&&P<=c.p))&&(V==null||(c.v!=null&&V<=c.v))&&(P==null||V==null||c.pv==null||P*V<=c.pv+1e-9)&&(T==null||((c.tmin!=null||c.tmax!=null)&&(c.tmin==null||T>=c.tmin)&&(c.tmax==null||T<=c.tmax))));
+}
 function passes(p,filter,value,state={}){
+  if(filter.type==='sizePick'){const rows=sizeRows(p,state);return rows===null||rows.length>0;}
+  if(filter.type==='sizeOld')return true;
+  if(filter.type==='limitsPick'){const cs=limitConds(p,state);return cs===null||cs.length>0;}
   if(filter.type==='pickPower'||filter.type==='pickRatio'){
     if(value===''||value===undefined||value===null)return true;
     const n=num(value);if(n==null)return true;
@@ -67,6 +88,9 @@ function create({data,filters,results,announce}){
     const mobile=typeof root.matchMedia==='function'&&root.matchMedia('(max-width: 700px)').matches;
     const field=f=>{
       if(f.group)return `<p class="criteria-group-title">${esc(f.group)}</p>`;
+      if(f.choices){ // ô chọn có nhãn riêng, không đếm (sOld, llub)
+        return `<label class="gland-field" for="${id('F-'+f.id)}"><span>${esc(f.label)}</span><select id="${id('F-'+f.id)}" data-filter="${esc(f.id)}">${f.choices.map(([v,l])=>`<option value="${esc(v)}"${String(state[f.id])===String(v)?' selected':''}>${esc(l)}</option>`).join('')}</select></label>`;
+      }
       if(f.type==='select'||f.type==='set'){
         const count=o=>data.products.filter(p=>passes(p,f,o)).length;
         return `<label class="gland-field" for="${id('F-'+f.id)}"><span>${esc(f.label)}</span><select id="${id('F-'+f.id)}" data-filter="${esc(f.id)}"><option value="">Tất cả</option>${(f.options||[]).map(o=>`<option value="${esc(o)}"${String(state[f.id])===String(o)?' selected':''}>${esc(o)} (${count(o)})</option>`).join('')}</select></label>`;
@@ -85,6 +109,17 @@ function create({data,filters,results,announce}){
     const fmt=v=>Number(v).toLocaleString('vi-VN',{maximumFractionDigits:2});
     return `<div class="spec-pick" data-spec-pick><strong>Gợi ý cỡ: ${esc(b[2])}</strong> · ${esc(fmt(b[0]))} kW · 1/${esc(fmt(b[1]))}${b[3]?` · ${esc(b[3])}`:''}<small>Theo bảng chọn của hãng ở S.F = 1,0 (điều kiện trong chi tiết); kiểm tra hệ số làm việc trước khi chốt.</small></div>`;
   }
+  function sizeLine(p){
+    const rows=sizeRows(p,state);if(!rows||!rows.length)return '';
+    const codes=[...new Set(rows.map(r=>r[3]))];
+    return `<div class="spec-pick" data-spec-size><strong>Mã khớp (${codes.length}):</strong> ${esc(codes.slice(0,5).join(' · '))}${codes.length>5?' …':''}${rows.some(r=>/inch/.test(r[4]||''))?'<small>Có mã hệ inch (kích thước đã quy đổi sang mm).</small>':''}<small>Chỉ trùng kích thước — kiểm tra vật liệu và điều kiện làm việc trước khi thay thế.</small></div>`;
+  }
+  function limitLine(p){
+    const cs=limitConds(p,state);if(!cs||!cs.length)return '';
+    const fmt=v=>Number(v).toLocaleString('vi-VN',{maximumFractionDigits:3});
+    const c=cs[0];
+    return `<div class="spec-pick" data-spec-limit><strong>Đạt: ${esc(c.label)}</strong> · P ≤ ${c.p!=null?fmt(c.p):'—'} MPa · V ≤ ${c.v!=null?fmt(c.v):'—'} m/s${c.pv!=null?` · PV ≤ ${fmt(c.pv)}`:''}${cs.length>1?`<small>+${cs.length-1} điều kiện khác cũng đạt.</small>`:''}<small>Theo giới hạn hãng công bố cho điều kiện này; kiểm tra tải phối hợp trước khi chốt.</small></div>`;
+  }
   function renderCard(p){
     return `<article class="material-card nozzle-card spec-card" data-product-id="${esc(p.id)}">
       <button type="button" class="material-image" data-spec-detail="${esc(p.id)}" aria-label="Xem chi tiết ${esc(p.name)}">${photo(p)}</button>
@@ -93,7 +128,7 @@ function create({data,filters,results,announce}){
         <h3><button type="button" data-spec-detail="${esc(p.id)}">${esc(p.name)}</button></h3>
         <div class="structure-tags">${(p.tags||[]).slice(1).map(t=>`<span class="structure-tag">${esc(t)}</span>`).join('')}</div>
         <div class="garlock-limits nozzle-limits">${(p.card||[]).map(([l,v])=>limitRow(l,v)).join('')}</div>
-        ${pickLine(p)}
+        ${pickLine(p)}${sizeLine(p)}${limitLine(p)}
       </div>
       <div class="card-actions"></div>
     </article>`;
@@ -177,5 +212,5 @@ function create({data,filters,results,announce}){
   return {catalog:data,activate(){initialize();active=true;renderFilters();render();if(!compareApi)attachCompare();},deactivate(){active=false;compareApi?.close();const d=results.querySelector?.('.spec-detail-dialog');if(d?.open)d.close();},reset,get active(){return active;}};
 }
 
-root.SpecLineFinder={create,matchesProduct,passes,bestPick};
+root.SpecLineFinder={create,matchesProduct,passes,bestPick,sizeRows,limitConds};
 })(typeof window!=='undefined'?window:globalThis);

@@ -223,5 +223,30 @@
     "id": "marzorati",
     "label": "Marzorati",
     "status": "known"
+  },
+  {
+    "id": "oiles",
+    "label": "Oiles",
+    "status": "known"
+  },
+  {
+    "id": "skf",
+    "label": "SKF",
+    "status": "known"
+  },
+  {
+    "id": "ggb",
+    "label": "GGB",
+    "status": "known"
+  },
+  {
+    "id": "schaeffler",
+    "label": "Schaeffler (INA)",
+    "status": "known"
+  },
+  {
+    "id": "igus",
+    "label": "igus",
+    "status": "known"
   }
 ]

@@ -166,6 +166,7 @@
     sight_glass:{global:'HEAT_INSULATION_GLASS_DATA',inputs:['Nhiệt độ','Vật liệu'],note:'Kính quan sát chịu nhiệt KIDUCO theo trang sản phẩm kiduco.com.vn; cần nhà cung cấp xác nhận.'},
     insulation_jacket:{global:'HEAT_INSULATION_JACKET_DATA',inputs:['Nhiệt độ','Vật liệu'],note:'Áo cách nhiệt KIDUCO theo trang sản phẩm kiduco.com.vn; cần nhà cung cấp xác nhận.'},
     industrial_valve:{global:'INDUSTRIAL_VALVE_DATA',inputs:['Loại van','Cỡ DN','Áp suất làm việc','Nhiệt độ','Vật liệu','Hãng'],note:'Van piston KLINGER, van bướm Garlock, van điều khiển Reineke, van nhựa SANKING từ catalogue và trang chính hãng.'},
+    bushing:{global:'BUSHING_DATA',inputs:['Dạng bạc','Nhóm vật liệu','Kích thước d × D × L','Tải P / vận tốc V / nhiệt độ theo bôi trơn','Hãng'],note:'Bạc lót tự bôi trơn KIDUCO, Oiles, SKF, GGB, Schaeffler (INA) và igus từ catalogue / trang chính hãng; tìm mã trùng cỡ giữa các hãng và so giới hạn P, V, PV theo điều kiện bôi trơn.'},
     chemical_pump:{global:'CHEMICAL_PUMP_DATA',inputs:['Loại bơm','Lưu lượng','Cột áp','Nhiệt độ môi chất','Vật liệu'],note:'Bơm hóa chất và bơm công nghiệp Yamei từ trang hãng; thông số trang KIDUCO tách riêng, cần hãng xác nhận.'},
     rotary_joint:{global:'ROTARY_JOINT_DATA',inputs:['Môi chất','Áp suất theo môi chất','Tốc độ quay','Nhiệt độ','Cỡ DN','Số đường','Kiểu đầu nối','Hãng'],note:'Dữ liệu khớp nối xoay KJC (catalogue VOL. 2412), Deublin (catalogue và trang sản phẩm chính hãng) và Tengzhou Daxuan (gian hàng chính thức); giới hạn vận hành tách theo từng môi chất.'},
     steel_equipment:{global:'STEEL_EQUIPMENT_DATA',inputs:['Khu vực công đoạn','Mức thông số công bố','Hãng','Tồn kho'],note:'Dữ liệu thiết bị VUHŽ (đúc liên tục, luyện & xử lý kim loại lỏng, cán thép) từ catalogue và trang sản phẩm chính hãng.'},
@@ -486,7 +487,7 @@
   let diaphragmFinder = null;
   let rotaryJointFinder = null;
   // Khung finder dùng chung (app/spec-line-finder.js): mỗi dòng một instance, cấu hình nằm trong dữ liệu
-  const SPEC_LINES = { industrial_valve: { global: 'INDUSTRIAL_VALVE_DATA', box: 'valve' }, chemical_pump: { global: 'CHEMICAL_PUMP_DATA', box: 'pump' }, gear_motor: { global: 'GEAR_MOTOR_DATA', box: 'gearMotor' } };
+  const SPEC_LINES = { industrial_valve: { global: 'INDUSTRIAL_VALVE_DATA', box: 'valve' }, chemical_pump: { global: 'CHEMICAL_PUMP_DATA', box: 'pump' }, gear_motor: { global: 'GEAR_MOTOR_DATA', box: 'gearMotor' }, bushing: { global: 'BUSHING_DATA', box: 'bushing' } };
   const specFinders = {};
   let insulationFinder = null; // một finder dùng chung cho 6 dòng vật liệu cách nhiệt
   const INSULATION_LINES = ['heat_resistant_fabric', 'fiber_tape', 'insulation_rope', 'insulation_sleeve', 'sight_glass', 'insulation_jacket'];
@@ -1645,7 +1646,7 @@
      hiện bộ đầu vào tiêu chuẩn dự kiến; KHÔNG tạo sản phẩm giả để lấp chỗ. */
   function productLineStatus(line){
     if(line.status!=='active')return `${line.inputs.length} tiêu chí · Chưa dữ liệu`;
-    const sources={nozzle:'NOZZLE_DATA',coupling_insert:'KTR_SPIDER_DATA',cinchseal:'CINCHSEAL_DATA',gear_motor:'GEAR_MOTOR_DATA',shaft_coupling:'SHAFT_COUPLING_DATA',locking_assembly:'LOCKING_ASSEMBLY_DATA',gland_packing:'GLAND_PACKING_DATA',spiral_wound_gasket:'SPIRAL_WOUND_DATA',bearing_isolator:'BEARING_ISOLATOR_DATA',seal:'SEAL_DATA',oxygen_burning_equipment:'OXYGEN_BURNING_DATA',cable_drag_chain:'CABLE_DRAG_CHAIN_DATA',steel_hydraulics_metallurgy:'STEEL_HYDRAULICS_DATA',cardan_shaft:'CARDAN_SHAFT_DATA',steel_equipment:'STEEL_EQUIPMENT_DATA',rubber_diaphragm:'RUBBER_DIAPHRAGM_DATA',rotary_joint:'ROTARY_JOINT_DATA',industrial_valve:'INDUSTRIAL_VALVE_DATA',chemical_pump:'CHEMICAL_PUMP_DATA',heat_resistant_fabric:'HEAT_INSULATION_FABRIC_DATA',fiber_tape:'HEAT_INSULATION_TAPE_DATA',insulation_rope:'HEAT_INSULATION_ROPE_DATA',insulation_sleeve:'HEAT_INSULATION_SLEEVE_DATA',sight_glass:'HEAT_INSULATION_GLASS_DATA',insulation_jacket:'HEAT_INSULATION_JACKET_DATA'};
+    const sources={nozzle:'NOZZLE_DATA',coupling_insert:'KTR_SPIDER_DATA',cinchseal:'CINCHSEAL_DATA',gear_motor:'GEAR_MOTOR_DATA',bushing:'BUSHING_DATA',shaft_coupling:'SHAFT_COUPLING_DATA',locking_assembly:'LOCKING_ASSEMBLY_DATA',gland_packing:'GLAND_PACKING_DATA',spiral_wound_gasket:'SPIRAL_WOUND_DATA',bearing_isolator:'BEARING_ISOLATOR_DATA',seal:'SEAL_DATA',oxygen_burning_equipment:'OXYGEN_BURNING_DATA',cable_drag_chain:'CABLE_DRAG_CHAIN_DATA',steel_hydraulics_metallurgy:'STEEL_HYDRAULICS_DATA',cardan_shaft:'CARDAN_SHAFT_DATA',steel_equipment:'STEEL_EQUIPMENT_DATA',rubber_diaphragm:'RUBBER_DIAPHRAGM_DATA',rotary_joint:'ROTARY_JOINT_DATA',industrial_valve:'INDUSTRIAL_VALVE_DATA',chemical_pump:'CHEMICAL_PUMP_DATA',heat_resistant_fabric:'HEAT_INSULATION_FABRIC_DATA',fiber_tape:'HEAT_INSULATION_TAPE_DATA',insulation_rope:'HEAT_INSULATION_ROPE_DATA',insulation_sleeve:'HEAT_INSULATION_SLEEVE_DATA',sight_glass:'HEAT_INSULATION_GLASS_DATA',insulation_jacket:'HEAT_INSULATION_JACKET_DATA'};
     const count=sources[line.id]?window[sources[line.id]]?.products?.length:catalog.products.length;
     return `${count||0} mã`;
   }
