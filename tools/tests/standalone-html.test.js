@@ -31,7 +31,7 @@ test('buildStandalone inlines local CSS and scripts from app/ and keeps remote l
 test('buildStandalone builds the embedded-asset runtime and download blocks from app/ only', (t) => {
   const dir = fixture(t, { 'assets/x.webp': 'RIFF', 'data-downloads.js': 'window.D = 1;' });
   const out = buildStandalone('<script src="standalone-runtime.js"></script><script src="data-downloads.js"></script>', dir, ['assets/x.webp']);
-  assert.equal(out, '<script data-standalone-runtime>\nwindow.STANDALONE_BUILD=true;\nwindow.EMBEDDED_ASSETS={"assets/x.webp":"data:image/webp;base64,UklGRg=="};\n</script><script data-standalone-downloads>\nwindow.D = 1;\n</script>');
+  assert.match(out, /^<script data-standalone-runtime>\nwindow\.STANDALONE_BUILD=true;\nwindow\.EMBEDDED_ASSETS=\{"assets\/x\.webp":"data:image\/webp;base64,UklGRg=="\};\nwindow\.APP_BUILD=\{"version":"[0-9a-f]{7}",[^\n]*\};\n<\/script><script data-standalone-downloads>\nwindow\.D = 1;\n<\/script>$/);
   assert.throws(() => buildStandalone('<script src="standalone-runtime.js"></script>', dir, ['assets/missing.jpg']), /missing\.jpg/);
 });
 
