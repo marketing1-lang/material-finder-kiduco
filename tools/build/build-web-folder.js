@@ -21,6 +21,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const { APP } = require('../lib/workspace-paths.js');
+const { buildInfo, buildInfoScript } = require('./build-info.js');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const WEB_DIR = path.join(ROOT, 'dist', 'web');
@@ -58,7 +59,7 @@ function planWebFolder(template, appDir = APP, assetList = JSON.parse(fs.readFil
     if (/^https?:/i.test(src)) return tag;
     if (src.split('?')[0] === 'standalone-runtime.js') {
       for (const p of assetList) if (!fs.existsSync(path.join(appDir, ...p.split('/')))) throw new Error(`Missing embedded asset: ${p}`);
-      const body = Buffer.from(`window.STANDALONE_BUILD=true;\nwindow.WEB_FOLDER_BUILD=true;\nwindow.EMBEDDED_ASSETS=${JSON.stringify(Object.fromEntries(assetList.map((p) => [p, p])))};\n`);
+      const body = Buffer.from(`window.STANDALONE_BUILD=true;\nwindow.WEB_FOLDER_BUILD=true;\nwindow.EMBEDDED_ASSETS=${JSON.stringify(Object.fromEntries(assetList.map((p) => [p, p])))};\n${buildInfoScript(buildInfo(template, appDir))}\n`);
       files.set('runtime.js', body);
       return `${a}runtime.js?h=${hash(body)}${b}`;
     }

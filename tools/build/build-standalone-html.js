@@ -16,6 +16,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const { APP, SINGLE_HTML } = require('../lib/workspace-paths.js');
+const { buildInfo, buildInfoScript } = require('./build-info.js'); // window.APP_BUILD: phiên bản theo nội dung + ghi chú phát hành
 
 const EMBEDDED_ASSETS_LIST = path.join(__dirname, 'embedded-assets.json');
 const MIME = { '.png': 'image/png', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg' };
@@ -72,7 +73,7 @@ function buildStandalone(template, appDir = APP, assetList = JSON.parse(fs.readF
     if (/^https?:/i.test(src)) return tag;
     const [file] = src.split('?');
     once(file);
-    if (file === 'standalone-runtime.js') return `<script data-standalone-runtime>\n${runtimeBody(appDir, assetList)}\n</script>`;
+    if (file === 'standalone-runtime.js') return `<script data-standalone-runtime>\n${runtimeBody(appDir, assetList)}\n${buildInfoScript(buildInfo(template, appDir))}\n</script>`;
     if (file === 'data-downloads.js') return `<script data-standalone-downloads>\n${bodyFor(file, appDir)}\n</script>`;
     return `<script data-inline-source="${src}">\n${bodyFor(file, appDir)}\n</script>`;
   });
