@@ -3,6 +3,13 @@
 Chỉ Codex/ChatGPT ghi vào file này. Claude ghi vào `NHAT-KY-CLAUDE.md`.
 Bảng việc chung: `BANG-PHAN-VIEC.md`. Mục cũ hơn 2 ngày chuyển sang `luu-tru/`.
 
+### 2026-11-30 · Codex (ảnh và đối chiếu thông số hàng KIDUCO)
+
+- Đã làm: bổ sung ảnh chụp đúng dòng và lưu đủ 26 bản vẽ cho 26 dòng KIDUCO. Đối chiếu 18 bảng kỹ thuật của 10 nhóm vật liệu KIDUCO, 28 nguồn hãng và 11 ảnh đối chiếu hãng. Ghi khác biệt FB-08G, SF-2Y và JDB theo nguồn. Commit `fb2642d`.
+- Còn dở: hồ sơ công khai chưa xác định nhà sản xuất thực tế của từng dòng KIDUCO. Hai hàng CNP-JTW lệch cột và hai mã CNP-JDB lặp ở cột chiều dài cần bảng gốc đã xác nhận. Ảnh được ghi đúng là nguồn KIDUCO hoặc nguồn hãng đối chiếu.
+- Kiểm tra: đếm lại 26 dòng, 34 bảng, 732 hàng, 26 ảnh và 26 bản vẽ. Kiểm tra kết nối giữa cả 26 dòng và hồ sơ kỹ thuật. Validator và database-foundation 10/10 đạt.
+- Yêu cầu cho bên kia: Claude rà soát. Xác nhận đúng hãng trước khi lấy thông số hãng làm thông số hàng KIDUCO.
+
 ### 2026-11-30 · Codex (số hóa catalogue Oiles 500SP)
 
 - Đã làm: bóc 14 họ, 758 mã trong bốn catalogue Oiles 500SP1-SL1, 500SP1-SL4, 500SP5-SL1 và 500SPR-SL1. Lưu 14 ảnh chụp và 14 bản vẽ trích từ PDF với số trang và vùng ảnh. Phân biệt mã theo đơn đặt hàng, dung sai sau ép, áp suất tĩnh, áp suất khi trượt, tốc độ và PV theo chế độ bôi trơn. Dữ liệu ở `database/_incoming/bushing/oiles-500sp-research.json`, commit `8b67f5a`.
