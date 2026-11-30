@@ -4009,3 +4009,6 @@ sup.cite { font-size: .72em; line-height: 0; margin-left: 2px; color: var(--mute
 .spec-detail-dialog .detail-layout > *, .spec-detail-dialog .detail-main-content, .spec-detail-dialog .profile-section-card, .spec-detail-dialog .ps-body { min-width: 0; max-width: 100%; }
 .spec-detail-dialog .wide-table-wrap { max-width: 100%; overflow-x: auto; }
 .profile-section-card .ps-body .spec-detail-dialog td, .spec-detail-dialog .rotary-catalogue-table td { white-space: normal; vertical-align: top; }
+/* Động cơ & hộp số: dòng "Gợi ý cỡ" trên thẻ khi nhập công suất / tỉ số (spec-line-finder pickPower / pickRatio) */
+.spec-pick { margin-top: 10px; padding: 8px 10px; border-radius: 8px; background: var(--color-primary-container, #e3f1ec); color: var(--color-on-primary-container, #103c38); font-size: 0.86rem; line-height: 1.35; }
+.spec-pick small { display: block; margin-top: 2px; opacity: 0.8; font-size: 0.76rem; }

@@ -7,6 +7,8 @@
  * baselineFrom: 'scripts' — baseline là trạng thái cuối của biến sau khi chạy các script theo thứ tự.
  *   (Trước 2026-11-26 bốn biến gioăng tấm và béc phun còn bản .json trùng trong app/; đã bỏ, file .js là bản duy nhất.)
  * migrated: false — biến đã được sinh từ database bằng công cụ riêng (gland packing), không chuyển lại.
+ * NARA_SAMYANG_DATA (Động cơ hộp số) đã bỏ 2026-11-30: dòng chuyển sang tools/build-gear-motor-data.js → GEAR_MOTOR_DATA (khung spec-line-finder);
+ *   file runtime cũ lưu nguyên văn ở database/legacy/app-cu/.
  */
 const LINES = Object.freeze([
   { global: 'KLINGER_DATA', categoryId: 'gasket-sheet', baselineFrom: 'scripts',
@@ -21,8 +23,6 @@ const LINES = Object.freeze([
     scripts: ['nozzle-data.js'], outputs: { js: 'nozzle-data.js' } },
   { global: 'KTR_SPIDER_DATA', categoryId: 'coupling-insert', baselineFrom: 'scripts',
     scripts: ['ktr-spider-data.js', 'jac-coupling-data.js'], outputs: { js: 'ktr-spider-data.js', jacJs: 'jac-coupling-data.js' } },
-  { global: 'NARA_SAMYANG_DATA', categoryId: 'gear-motor', baselineFrom: 'scripts',
-    scripts: ['nara-samyang-data.js'], outputs: { js: 'nara-samyang-data.js' } },
   { global: 'CINCHSEAL_DATA', categoryId: 'cinchseal', baselineFrom: 'scripts',
     scripts: ['cinchseal-data.js'], outputs: { js: 'cinchseal-data.js', keepCodeAfterFirstLine: true } },
   { global: 'BEARING_ISOLATOR_DATA', categoryId: 'bearing-isolator', baselineFrom: 'scripts',

@@ -213,5 +213,15 @@
     "id": "yamei",
     "label": "Yamei",
     "status": "known"
+  },
+  {
+    "id": "hyundai",
+    "label": "Hyundai",
+    "status": "known"
+  },
+  {
+    "id": "marzorati",
+    "label": "Marzorati",
+    "status": "known"
   }
 ]

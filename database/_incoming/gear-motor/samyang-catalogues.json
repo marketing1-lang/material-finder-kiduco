@@ -1132,7 +1132,7 @@
        "code": "F88",
        "mounting": "Chân đế (F)",
        "power_kw": 0.2,
-       "ratio_text": "1/5 ~ 1/100",
+       "ratio_text": "1/5~1/100",
        "rpm_text": "360 ~ 18",
        "mass_kg": 9.0,
        "page": 23
@@ -1141,7 +1141,7 @@
        "code": "F105",
        "mounting": "Chân đế (F)",
        "power_kw": 0.4,
-       "ratio_text": "1/5 ~ 1/100",
+       "ratio_text": "1/5~1/100",
        "rpm_text": "360 ~ 18",
        "mass_kg": 12.0,
        "page": 23
@@ -1150,7 +1150,7 @@
        "code": "V105",
        "mounting": "Mặt bích (V)",
        "power_kw": 0.4,
-       "ratio_text": "1/5 ~ 1/100",
+       "ratio_text": "1/5~1/100",
        "rpm_text": "360 ~ 18",
        "mass_kg": 12.0,
        "page": 23
@@ -1159,7 +1159,7 @@
        "code": "V88",
        "mounting": "Mặt bích (V)",
        "power_kw": 0.2,
-       "ratio_text": "1/5 ~ 1/100",
+       "ratio_text": "1/5~1/100",
        "rpm_text": "360 ~ 18",
        "mass_kg": 9.0,
        "page": 23
@@ -1168,7 +1168,7 @@
        "code": "F88",
        "mounting": "Chân đế (F)",
        "power_kw": 0.2,
-       "ratio_text": "1/5 ~ 1/100",
+       "ratio_text": "1/5~1/100",
        "rpm_text": "360 ~ 18",
        "mass_kg": 10.0,
        "page": 23
@@ -1177,7 +1177,7 @@
        "code": "F105",
        "mounting": "Chân đế (F)",
        "power_kw": 0.4,
-       "ratio_text": "1/5 ~ 1/100",
+       "ratio_text": "1/5~1/100",
        "rpm_text": "360 ~ 18",
        "mass_kg": 16.0,
        "page": 23
@@ -1186,7 +1186,7 @@
        "code": "V105",
        "mounting": "Mặt bích (V)",
        "power_kw": 0.4,
-       "ratio_text": "1/5 ~ 1/100",
+       "ratio_text": "1/5~1/100",
        "rpm_text": "360 ~ 18",
        "mass_kg": 16.0,
        "page": 23
@@ -1195,7 +1195,7 @@
        "code": "V88",
        "mounting": "Mặt bích (V)",
        "power_kw": 0.2,
-       "ratio_text": "1/5 ~ 1/100",
+       "ratio_text": "1/5~1/100",
        "rpm_text": "360 ~ 18",
        "mass_kg": 10.0,
        "page": 23
@@ -1204,7 +1204,7 @@
        "code": "L88",
        "mounting": "Line power (L)",
        "power_kw": 0.2,
-       "ratio_text": "1/5 ~ 1/100",
+       "ratio_text": "1/5~1/100",
        "rpm_text": "360 ~ 18",
        "mass_kg": 5.2,
        "page": 24
@@ -1213,7 +1213,7 @@
        "code": "L105",
        "mounting": "Line power (L)",
        "power_kw": 0.4,
-       "ratio_text": "1/5 ~ 1/100",
+       "ratio_text": "1/5~1/100",
        "rpm_text": "360 ~ 18",
        "mass_kg": 7.1,
        "page": 24
@@ -1222,7 +1222,7 @@
        "code": "F115",
        "mounting": "Chân đế (F)",
        "power_kw": 0.4,
-       "ratio_text": "1/5 ~ 1/100",
+       "ratio_text": "1/5~1/100",
        "rpm_text": "360 ~ 18",
        "mass_kg": 21.0,
        "page": 24
@@ -1231,10 +1231,100 @@
        "code": "L115",
        "mounting": "Line power (L)",
        "power_kw": 0.4,
-       "ratio_text": "1/5 ~ 1/100",
+       "ratio_text": "1/5~1/100",
        "rpm_text": "360 ~ 18",
        "mass_kg": 16.0,
        "page": 24
+      },
+      {
+       "code": "F153",
+       "mounting": "Chân đế (F)",
+       "power_kw": 0.75,
+       "ratio_text": "1/120, 1/60, 1/40",
+       "rpm_text": "15, 30, 45",
+       "mass_kg": 39.0,
+       "page": 25
+      },
+      {
+       "code": "F153",
+       "mounting": "Chân đế (F)",
+       "power_kw": 0.75,
+       "ratio_text": "1/120, 1/60, 1/40",
+       "rpm_text": "15, 30, 45",
+       "mass_kg": 40.0,
+       "page": 25
+      },
+      {
+       "code": "V153",
+       "mounting": "Mặt bích (V)",
+       "power_kw": 0.75,
+       "ratio_text": "1/120, 1/160, 1/40",
+       "rpm_text": "15, 30, 45",
+       "mass_kg": 40.0,
+       "page": 25
+      },
+      {
+       "code": "F135",
+       "mounting": "Chân đế (F)",
+       "power_kw": 0.75,
+       "ratio_text": "1/30, 1/20, 1/15, 1/10",
+       "rpm_text": "60, 90, 120, 180",
+       "mass_kg": 29.0,
+       "page": 25
+      },
+      {
+       "code": "F135",
+       "mounting": "Chân đế (F)",
+       "power_kw": 0.75,
+       "ratio_text": "1/30, 1/20, 1/15, 1/10",
+       "rpm_text": "60, 90, 120, 180",
+       "mass_kg": 29.0,
+       "page": 25
+      },
+      {
+       "code": "V135",
+       "mounting": "Mặt bích (V)",
+       "power_kw": 0.75,
+       "ratio_text": "1/30, 1/20, 1/15, 1/10",
+       "rpm_text": "60, 90, 120, 180",
+       "mass_kg": 28.0,
+       "page": 25
+      },
+      {
+       "code": "L153",
+       "mounting": "Line power (L)",
+       "power_kw": 0.75,
+       "ratio_text": "1/120, 1/60, 1/40",
+       "rpm_text": "15, 30, 45",
+       "mass_kg": 29.0,
+       "page": 26
+      },
+      {
+       "code": "V153",
+       "mounting": "Mặt bích (V)",
+       "power_kw": 0.75,
+       "ratio_text": "1/120, 1/160, 1/40",
+       "rpm_text": "15, 30, 45",
+       "mass_kg": 36.0,
+       "page": 26
+      },
+      {
+       "code": "L135",
+       "mounting": "Line power (L)",
+       "power_kw": 0.75,
+       "ratio_text": "1/30, 1/20, 1/15, 1/10",
+       "rpm_text": "60, 90, 120, 180",
+       "mass_kg": 20.0,
+       "page": 26
+      },
+      {
+       "code": "V135",
+       "mounting": "Mặt bích (V)",
+       "power_kw": 0.75,
+       "ratio_text": "1/30, 1/20, 1/15, 1/10",
+       "rpm_text": "60, 90, 120, 180",
+       "mass_kg": 28.0,
+       "page": 26
       },
       {
        "code": "F235",
@@ -1252,6 +1342,42 @@
        "ratio_text": "1/90",
        "rpm_text": "20",
        "mass_kg": 98.0,
+       "page": 27
+      },
+      {
+       "code": "F172",
+       "mounting": "Chân đế (F)",
+       "power_kw": 1.5,
+       "ratio_text": "1/60, 1/50, 1/45",
+       "rpm_text": "30, 36, 40",
+       "mass_kg": 65.0,
+       "page": 27
+      },
+      {
+       "code": "V172",
+       "mounting": "Mặt bích (V)",
+       "power_kw": 1.5,
+       "ratio_text": "1/60, 1/50, 1/45",
+       "rpm_text": "30, 36, 40",
+       "mass_kg": 81.0,
+       "page": 27
+      },
+      {
+       "code": "F153",
+       "mounting": "Chân đế (F)",
+       "power_kw": 1.5,
+       "ratio_text": "1/30, 1/20, 1/15, 1/10",
+       "rpm_text": "60, 90, 120, 180",
+       "mass_kg": 51.0,
+       "page": 27
+      },
+      {
+       "code": "V153",
+       "mounting": "Mặt bích (V)",
+       "power_kw": 1.5,
+       "ratio_text": "1/30, 1/20, 1/15, 1/10",
+       "rpm_text": "60, 90, 120, 180",
+       "mass_kg": 50.0,
        "page": 27
       },
       {
@@ -1291,6 +1417,24 @@
        "page": 28
       },
       {
+       "code": "L172",
+       "mounting": "Line power (L)",
+       "power_kw": 1.5,
+       "ratio_text": "1/60, 1/50, 1/45",
+       "rpm_text": "30, 36, 40",
+       "mass_kg": 43.0,
+       "page": 28
+      },
+      {
+       "code": "L153",
+       "mounting": "Line power (L)",
+       "power_kw": 1.5,
+       "ratio_text": "1/30, 1/20, 1/15, 1/10",
+       "rpm_text": "60, 90, 120, 180",
+       "mass_kg": 27.0,
+       "page": 28
+      },
+      {
        "code": "F270",
        "mounting": "Chân đế (F)",
        "power_kw": 2.2,
@@ -1318,6 +1462,24 @@
        "page": 29
       },
       {
+       "code": "F181",
+       "mounting": "Chân đế (F)",
+       "power_kw": 2.2,
+       "ratio_text": "1/50, 1/40",
+       "rpm_text": "36, 45",
+       "mass_kg": 88.0,
+       "page": 29
+      },
+      {
+       "code": "F172",
+       "mounting": "Chân đế (F)",
+       "power_kw": 2.2,
+       "ratio_text": "1/30, 1/20, 1/15, 1/10",
+       "rpm_text": "60, 90, 120, 180",
+       "mass_kg": 73.0,
+       "page": 29
+      },
+      {
        "code": "V270",
        "mounting": "Mặt bích (V)",
        "power_kw": 2.2,
@@ -1336,12 +1498,30 @@
        "page": 30
       },
       {
+       "code": "V181",
+       "mounting": "Mặt bích (V)",
+       "power_kw": 2.2,
+       "ratio_text": "1/50, 1/40",
+       "rpm_text": "36, 45",
+       "mass_kg": 92.0,
+       "page": 30
+      },
+      {
        "code": "V235",
        "mounting": "Mặt bích (V)",
        "power_kw": 2.2,
        "ratio_text": "1/90",
        "rpm_text": "20",
        "mass_kg": 142.0,
+       "page": 30
+      },
+      {
+       "code": "V172",
+       "mounting": "Mặt bích (V)",
+       "power_kw": 2.2,
+       "ratio_text": "1/30, 1/20, 1/15, 1/10",
+       "rpm_text": "60, 90, 120, 180",
+       "mass_kg": 85.0,
        "page": 30
       },
       {
@@ -1372,6 +1552,24 @@
        "page": 31
       },
       {
+       "code": "L181",
+       "mounting": "Line power (L)",
+       "power_kw": 2.2,
+       "ratio_text": "1/50, 1/40",
+       "rpm_text": "36, 45",
+       "mass_kg": 59.0,
+       "page": 31
+      },
+      {
+       "code": "L172",
+       "mounting": "Line power (L)",
+       "power_kw": 2.2,
+       "ratio_text": "1/30, 1/20, 1/15, 1/10",
+       "rpm_text": "60, 90, 120, 180",
+       "mass_kg": 45.0,
+       "page": 31
+      },
+      {
        "code": "F270",
        "mounting": "Chân đế (F)",
        "power_kw": 3.7,
@@ -1396,6 +1594,24 @@
        "ratio_text": "1/60",
        "rpm_text": "30",
        "mass_kg": 150.0,
+       "page": 32
+      },
+      {
+       "code": "F205",
+       "mounting": "Chân đế (F)",
+       "power_kw": 3.7,
+       "ratio_text": "1/50, 1/40",
+       "rpm_text": "36, 45",
+       "mass_kg": 118.0,
+       "page": 32
+      },
+      {
+       "code": "F172",
+       "mounting": "Chân đế (F)",
+       "power_kw": 3.7,
+       "ratio_text": "1/20, 1/15, 1/10",
+       "rpm_text": "90, 120, 180",
+       "mass_kg": 80.0,
        "page": 32
       },
       {
@@ -1426,6 +1642,24 @@
        "page": 33
       },
       {
+       "code": "V205",
+       "mounting": "Mặt bích (V)",
+       "power_kw": 3.7,
+       "ratio_text": "1/50, 1/40",
+       "rpm_text": "36, 45",
+       "mass_kg": 118.0,
+       "page": 33
+      },
+      {
+       "code": "V172",
+       "mounting": "Mặt bích (V)",
+       "power_kw": 3.7,
+       "ratio_text": "1/20, 1/15, 1/10",
+       "rpm_text": "90, 120, 180",
+       "mass_kg": 89.0,
+       "page": 33
+      },
+      {
        "code": "L270",
        "mounting": "Line power (L)",
        "power_kw": 3.7,
@@ -1450,6 +1684,24 @@
        "ratio_text": "1/60",
        "rpm_text": "30",
        "mass_kg": 121.0,
+       "page": 34
+      },
+      {
+       "code": "L205",
+       "mounting": "Line power (L)",
+       "power_kw": 3.7,
+       "ratio_text": "1/50, 1/40",
+       "rpm_text": "36, 45",
+       "mass_kg": 86.0,
+       "page": 34
+      },
+      {
+       "code": "L172",
+       "mounting": "Line power (L)",
+       "power_kw": 3.7,
+       "ratio_text": "1/20, 1/15, 1/10",
+       "rpm_text": "90, 120, 180",
+       "mass_kg": 50.0,
        "page": 34
       },
       {
@@ -1480,6 +1732,33 @@
        "page": 35
       },
       {
+       "code": "F235",
+       "mounting": "Chân đế (F)",
+       "power_kw": 5.5,
+       "ratio_text": "1/50, 1/40",
+       "rpm_text": "36, 45",
+       "mass_kg": 150.0,
+       "page": 35
+      },
+      {
+       "code": "F181",
+       "mounting": "Chân đế (F)",
+       "power_kw": 5.5,
+       "ratio_text": "1/20, 1/15, 1/10",
+       "rpm_text": "90, 120, 180",
+       "mass_kg": 118.0,
+       "page": 35
+      },
+      {
+       "code": "V181",
+       "mounting": "Mặt bích (V)",
+       "power_kw": 5.5,
+       "ratio_text": "1/20, 1/15, 1/10",
+       "rpm_text": "90, 120, 180",
+       "mass_kg": 105.0,
+       "page": 35
+      },
+      {
        "code": "V270",
        "mounting": "Mặt bích (V)",
        "power_kw": 5.5,
@@ -1504,6 +1783,33 @@
        "ratio_text": "1/30",
        "rpm_text": "60",
        "mass_kg": 84.0,
+       "page": 36
+      },
+      {
+       "code": "L235",
+       "mounting": "Line power (L)",
+       "power_kw": 5.5,
+       "ratio_text": "1/50, 1/40",
+       "rpm_text": "36, 45",
+       "mass_kg": 98.0,
+       "page": 36
+      },
+      {
+       "code": "V235",
+       "mounting": "Mặt bích (V)",
+       "power_kw": 5.5,
+       "ratio_text": "1/50, 1/40",
+       "rpm_text": "36, 45",
+       "mass_kg": 152.0,
+       "page": 36
+      },
+      {
+       "code": "L181",
+       "mounting": "Line power (L)",
+       "power_kw": 5.5,
+       "ratio_text": "1/20, 1/15, 1/10",
+       "rpm_text": "90, 120, 180",
+       "mass_kg": 60.0,
        "page": 36
       },
       {
@@ -1534,6 +1840,33 @@
        "page": 37
       },
       {
+       "code": "F270",
+       "mounting": "Chân đế (F)",
+       "power_kw": 7.5,
+       "ratio_text": "1/50, 1/40",
+       "rpm_text": "36, 45",
+       "mass_kg": 200.0,
+       "page": 37
+      },
+      {
+       "code": "F205",
+       "mounting": "Chân đế (F)",
+       "power_kw": 7.5,
+       "ratio_text": "1/20, 1/15",
+       "rpm_text": "90, 120",
+       "mass_kg": 149.0,
+       "page": 37
+      },
+      {
+       "code": "V205",
+       "mounting": "Mặt bích (V)",
+       "power_kw": 7.5,
+       "ratio_text": "1/20, 1/15",
+       "rpm_text": "90, 120",
+       "mass_kg": 149.0,
+       "page": 37
+      },
+      {
        "code": "V235",
        "mounting": "Mặt bích (V)",
        "power_kw": 7.5,
@@ -1558,6 +1891,33 @@
        "ratio_text": "1/10",
        "rpm_text": "180",
        "mass_kg": 60.0,
+       "page": 38
+      },
+      {
+       "code": "L270",
+       "mounting": "Line power (L)",
+       "power_kw": 7.5,
+       "ratio_text": "1/50, 1/40",
+       "rpm_text": "36, 45",
+       "mass_kg": 132.0,
+       "page": 38
+      },
+      {
+       "code": "L205",
+       "mounting": "Line power (L)",
+       "power_kw": 7.5,
+       "ratio_text": "1/20, 1/15",
+       "rpm_text": "90, 120",
+       "mass_kg": 84.0,
+       "page": 38
+      },
+      {
+       "code": "V270",
+       "mounting": "Mặt bích (V)",
+       "power_kw": 7.5,
+       "ratio_text": "1/50, 1/40",
+       "rpm_text": "36, 45",
+       "mass_kg": 200.0,
        "page": 38
       },
       {
@@ -1597,6 +1957,24 @@
        "page": 39
       },
       {
+       "code": "F270",
+       "mounting": "Chân đế (F)",
+       "power_kw": 15.0,
+       "ratio_text": "1/20, 1/15",
+       "rpm_text": "90, 120",
+       "mass_kg": 240.0,
+       "page": 39
+      },
+      {
+       "code": "F235",
+       "mounting": "Chân đế (F)",
+       "power_kw": 11.0,
+       "ratio_text": "1/20, 1/15",
+       "rpm_text": "90, 120",
+       "mass_kg": 197.0,
+       "page": 39
+      },
+      {
        "code": "V270",
        "mounting": "Mặt bích (V)",
        "power_kw": 11.0,
@@ -1624,6 +2002,24 @@
        "page": 40
       },
       {
+       "code": "V235",
+       "mounting": "Mặt bích (V)",
+       "power_kw": 11.0,
+       "ratio_text": "1/20, 1/15",
+       "rpm_text": "90, 120",
+       "mass_kg": 197.0,
+       "page": 40
+      },
+      {
+       "code": "V270",
+       "mounting": "Mặt bích (V)",
+       "power_kw": 15.0,
+       "ratio_text": "1/20, 1/15",
+       "rpm_text": "90, 120",
+       "mass_kg": 240.0,
+       "page": 40
+      },
+      {
        "code": "L205",
        "mounting": "Line power (L)",
        "power_kw": 11.0,
@@ -1648,6 +2044,24 @@
        "ratio_text": "1/10",
        "rpm_text": "180",
        "mass_kg": 100.0,
+       "page": 41
+      },
+      {
+       "code": "L270",
+       "mounting": "Line power (L)",
+       "power_kw": 15.0,
+       "ratio_text": "1/20, 1/15",
+       "rpm_text": "90, 120",
+       "mass_kg": 115.0,
+       "page": 41
+      },
+      {
+       "code": "L235",
+       "mounting": "Line power (L)",
+       "power_kw": 11.0,
+       "ratio_text": "1/20, 1/15",
+       "rpm_text": "90, 120",
+       "mass_kg": 95.0,
        "page": 41
       },
       {
@@ -1694,8 +2108,18 @@
        "rpm_text": "30",
        "mass_kg": 90.0,
        "page": 42
+      },
+      {
+       "code": "F172",
+       "mounting": "Chân đế (F)",
+       "power_kw": 1.5,
+       "ratio_text": "1/60, 1/90, 1/100",
+       "rpm_text": "30, 20, 18",
+       "mass_kg": 68.0,
+       "page": 42
       }
-     ]
+     ],
+     "problems": []
     }
    ]
   },

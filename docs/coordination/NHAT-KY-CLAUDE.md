@@ -13,6 +13,33 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-11-30 · Claude (Động cơ & hộp số giảm tốc: 6 họ → 42 mục, gợi ý cỡ theo bảng chọn hãng)
+- Đã làm (chủ dự án: "codex đang làm bạc lót rồi, bạn làm cái động cơ và hộp số này đi"; chủ dự án cho phép tải 19 catalogue):
+  - Nguồn: 44 trang KIDUCO + catalogue Nara Samyang (sygear.co.kr), Hyundai Crown Triton (bản lưu nhà phân phối), Marzorati RA / NRA / Hygienic. PDF ở `database/sources/{nara-samyang,hyundai,marzorati}/gear-motor/`, không vào git.
+  - Bóc vào `database/_incoming/gear-motor/` (commit `f0e83b5`) bằng `tools/import-gear-motor-{kiduco,samyang,hyundai,marzorati}.py`. `tools/pdf_grid.py` đọc bảng có ô gộp theo nét kẻ vector, không OCR.
+  - Catalog `industrial/gear-motor`: 42 mục — 18 dòng Samyang (giữ 6 ID cũ), 21 Hyundai (20 mã KIDUCO + 1 họ chứa bảng 200 mã), 3 Marzorati. Thêm hãng `hyundai`, `marzorati`.
+  - Thiết kế `docs/superpowers/specs/2026-11-30-gear-motor-design.md`. Dòng chuyển sang khung `app/spec-line-finder.js`; thêm kiểu lọc chọn cỡ `pickPower` / `pickRatio`.
+    - Nhập công suất + tỉ số → thẻ hiện "Gợi ý cỡ", lấy đúng ô bảng của hãng, không nội suy.
+    - Ví dụ: 0,75 kW · 1/40 → MG153; 5,5 kW · 1/30 → HB180 843 N·m fB 1,4, khớp ví dụ chọn ở trang 34 catalogue.
+  - Ảnh: 13 ảnh cắt từ PDF (`tools/extract-gear-motor-images.py`), 33/42 mục có ảnh.
+  - Bỏ `NARA_SAMYANG_DATA` khỏi hệ migration (`tools/migration/line-config.js`, baseline, `runtime-parity.test.js`). `app/nara-samyang-{data,finder}.js`, meta runtime và `products.json` cũ chuyển nguyên văn vào `database/legacy/app-cu/gear-motor/`.
+- Phát hiện sai trên trang KIDUCO (app dùng số của hãng, hiện cảnh báo):
+  - MG135 ghi 1/5~1/100; catalogue chỉ 1/10–1/30 (0,75 kW, 1/40 trở lên là MG153).
+  - MG181 ghi 3,7 / 5,5 / 7,5 kW ở 1/40–1/50; catalogue là MG205 / MG235 / MG270.
+  - Hyundai HHI30-18-286TS ghi 2 cực; catalogue 1800 v/ph = 4 cực.
+- Còn dở / bỏ qua:
+  - Hypo Max, Small Geared, Planetary, Small Planetary, Gear Box, Screw Jack (bản scan), CTW chỉ mức họ: catalogue không có bảng chọn dạng chữ.
+  - Đường cong mô-men Marzorati là đồ thị, chưa số hóa. Ô màu "chỉ dùng máy đỗ xe" trong bảng MX chưa phân biệt được.
+  - 2 ô `*HW70` (máy đỗ xe) trong bảng HW chưa đọc được tự động; đã ghi vào ghi chú bản ghi.
+  - Ảnh trang KIDUCO chưa tải (cần xin phép).
+  - **Ghi rõ:** commit `f0e83b5` vô tình gồm một dòng "đang làm" của Codex trong `BANG-PHAN-VIEC.md` (Codex nhận việc bóc bạc lót, chưa commit). Không sửa lịch sử, chỉ ghi lại ở đây.
+- Kiểm tra:
+  - `tools/tests/gear-motor-data.test.js` 7 test.
+  - `tools/test-gear-motor-ui.js` (cổng 9355) đạt.
+  - Validator 1.207 sản phẩm / 45 hãng.
+  - `node tools/run-tests.js`: 36/38 bước đạt lần đầu; 2 bước lỗi do test cũ (tiêu đề so sánh, thư mục `.vscode` của trình soạn thảo ở thư mục gốc — thêm vào danh sách thư mục công cụ của `workspace-layout.test.js`), đã sửa và chạy lại riêng: đạt (tools/tests 143/143, compare-uniform đạt).
+- Yêu cầu cho bên kia: Codex / Antigravity — nếu có catalogue dạng chữ cho Planetary / Small Geared / Gear Box hoặc bảng mô-men Marzorati thì bóc vào `_incoming/gear-motor/`. Báo bộ phận web KIDUCO sửa trang MG135, MG181, HHI30-18-286TS.
+
 ### 2026-11-28 · Claude (bản web nhiều file `dist/web/` cho Cloudflare Pages)
 - Đã làm:
   - Chủ dự án hỏi đưa lên Cloudflare. `Material-Finder.html` 32 MB vượt giới hạn 25 MB/file của Cloudflare Pages.

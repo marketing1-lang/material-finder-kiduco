@@ -1,0 +1,136 @@
+{
+  "note": "Vùng cắt ảnh sản phẩm (pt, trang PDF) chọn tay sau khi xem ảnh trang — Claude 2026-11-30. 'shared' = một ảnh dòng dùng cho nhiều bản ghi.",
+  "crops": {
+    "nara-samyang-ns-max": {
+      "document": "database/sources/nara-samyang/gear-motor/samyang-max-geared-motor.pdf",
+      "page": 3,
+      "bbox": [
+        120,
+        390,
+        476,
+        775
+      ]
+    },
+    "nara-samyang-ns-max2": {
+      "document": "database/sources/nara-samyang/gear-motor/samyang-max2-geared-motor.pdf",
+      "page": 1,
+      "bbox": [
+        425,
+        648,
+        595,
+        790
+      ]
+    },
+    "nara-samyang-ns-super-max": {
+      "document": "database/sources/nara-samyang/gear-motor/samyang-super-max-geared-motor.pdf",
+      "page": 1,
+      "bbox": [
+        45,
+        490,
+        387,
+        775
+      ]
+    },
+    "nara-samyang-ns-hypo-max": {
+      "document": "database/sources/nara-samyang/gear-motor/samyang-hypo-max.pdf",
+      "page": 2,
+      "bbox": [
+        181,
+        520,
+        590,
+        806
+      ]
+    },
+    "nara-samyang-ns-helical-worm": {
+      "document": "database/sources/nara-samyang/gear-motor/samyang-helical-worm-reducer.pdf",
+      "page": 1,
+      "bbox": [
+        360,
+        478,
+        502,
+        772
+      ]
+    },
+    "nara-samyang-ns-standard-worm": {
+      "document": "database/sources/nara-samyang/gear-motor/samyang-standard-worm-reducer.pdf",
+      "page": 1,
+      "bbox": [
+        78,
+        459,
+        259,
+        667
+      ]
+    },
+    "nara-samyang-ns-stage-worm": {
+      "document": "database/sources/nara-samyang/gear-motor/samyang-stage-worm-reducer.pdf",
+      "page": 1,
+      "bbox": [
+        120,
+        183,
+        333,
+        430
+      ]
+    },
+    "nara-samyang-ns-century-worm": {
+      "document": "database/sources/nara-samyang/gear-motor/samyang-catalog-2025.pdf",
+      "page": 1,
+      "bbox": [
+        8,
+        205,
+        300,
+        527
+      ]
+    },
+    "nara-samyang-ns-gear-box": {
+      "document": "database/sources/nara-samyang/gear-motor/samyang-gear-box-guide.pdf",
+      "page": 2,
+      "bbox": [
+        0,
+        143,
+        549,
+        585
+      ]
+    },
+    "hyundai-crown-triton": {
+      "document": "database/sources/hyundai/gear-motor/wwe-hyundai-crown-triton-premium-efficiency.pdf",
+      "page": 1,
+      "bbox": [
+        73,
+        126,
+        275,
+        276
+      ],
+      "shared": "hyundai"
+    },
+    "marzorati-ra": {
+      "document": "database/sources/marzorati/gear-motor/marzorati-ra-ita.pdf",
+      "page": 1,
+      "bbox": [
+        4,
+        192,
+        523,
+        626
+      ]
+    },
+    "marzorati-nra": {
+      "document": "database/sources/marzorati/gear-motor/marzorati-nra-ita.pdf",
+      "page": 1,
+      "bbox": [
+        0,
+        192,
+        538,
+        600
+      ]
+    },
+    "marzorati-hygienic": {
+      "document": "database/sources/marzorati/gear-motor/marzorati-wr-italiano.pdf",
+      "page": 1,
+      "bbox": [
+        0,
+        192,
+        538,
+        612
+      ]
+    }
+  }
+}

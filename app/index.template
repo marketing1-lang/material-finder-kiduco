@@ -375,9 +375,7 @@
 <script src="ktr-spider-ui.js?v=20261029-ktr-rotex-1"></script>
 <script src="jac-coupling-data.js?v=20261029-jac-official-1"></script>
 <script src="ktr-spider-ui-extended.js?v=20261029-jac-official-1"></script>
-<script src="nara-samyang-data.js"></script>
 <script src="criteria-dropdown.js?v=20261029-unified-1"></script>
-<script src="nara-samyang-finder.js?v=20261030-1"></script>
 <script src="cinchseal-data.js"></script>
 <script src="bearing-isolator-data.js?v=20261113-1"></script>
 <script src="bearing-isolator-finder.js?v=20261113-1"></script>
@@ -406,6 +404,7 @@
 <script src="heat-insulation-data.js"></script>
 <script src="heat-insulation-finder.js"></script>
 <script src="valve-pump-data.js"></script>
+<script src="gear-motor-data.js"></script>
 <script src="spec-line-finder.js"></script>
 <script src="spiral-wound-data.js?v=20261109-images-2"></script>
 <script src="product-compare.js?v=20261117-1"></script>

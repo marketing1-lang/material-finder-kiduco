@@ -1,0 +1,188 @@
+{
+  "nara-samyang-ns-max": {
+    "file": "assets/gear-motor/nara-samyang-ns-max.webp",
+    "document": "database/sources/nara-samyang/gear-motor/samyang-max-geared-motor.pdf",
+    "page": 3
+  },
+  "nara-samyang-ns-max2": {
+    "file": "assets/gear-motor/nara-samyang-ns-max2.webp",
+    "document": "database/sources/nara-samyang/gear-motor/samyang-max2-geared-motor.pdf",
+    "page": 1
+  },
+  "nara-samyang-ns-super-max": {
+    "file": "assets/gear-motor/nara-samyang-ns-super-max.webp",
+    "document": "database/sources/nara-samyang/gear-motor/samyang-super-max-geared-motor.pdf",
+    "page": 1
+  },
+  "nara-samyang-ns-hypo-max": {
+    "file": "assets/gear-motor/nara-samyang-ns-hypo-max.webp",
+    "document": "database/sources/nara-samyang/gear-motor/samyang-hypo-max.pdf",
+    "page": 2
+  },
+  "nara-samyang-ns-helical-worm": {
+    "file": "assets/gear-motor/nara-samyang-ns-helical-worm.webp",
+    "document": "database/sources/nara-samyang/gear-motor/samyang-helical-worm-reducer.pdf",
+    "page": 1
+  },
+  "nara-samyang-ns-standard-worm": {
+    "file": "assets/gear-motor/nara-samyang-ns-standard-worm.webp",
+    "document": "database/sources/nara-samyang/gear-motor/samyang-standard-worm-reducer.pdf",
+    "page": 1
+  },
+  "nara-samyang-ns-stage-worm": {
+    "file": "assets/gear-motor/nara-samyang-ns-stage-worm.webp",
+    "document": "database/sources/nara-samyang/gear-motor/samyang-stage-worm-reducer.pdf",
+    "page": 1
+  },
+  "nara-samyang-ns-century-worm": {
+    "file": "assets/gear-motor/nara-samyang-ns-century-worm.webp",
+    "document": "database/sources/nara-samyang/gear-motor/samyang-catalog-2025.pdf",
+    "page": 1
+  },
+  "nara-samyang-ns-gear-box": {
+    "file": "assets/gear-motor/nara-samyang-ns-gear-box.webp",
+    "document": "database/sources/nara-samyang/gear-motor/samyang-gear-box-guide.pdf",
+    "page": 2
+  },
+  "hyundai-crown-triton-premium-efficiency": {
+    "file": "assets/gear-motor/hyundai-crown-triton.webp",
+    "document": "database/sources/hyundai/gear-motor/wwe-hyundai-crown-triton-premium-efficiency.pdf",
+    "page": 1,
+    "kind": "series-photo"
+  },
+  "hyundai-hhi40-36-324t": {
+    "file": "assets/gear-motor/hyundai-crown-triton.webp",
+    "document": "database/sources/hyundai/gear-motor/wwe-hyundai-crown-triton-premium-efficiency.pdf",
+    "page": 1,
+    "kind": "series-photo"
+  },
+  "hyundai-hhi1-5-12-182t": {
+    "file": "assets/gear-motor/hyundai-crown-triton.webp",
+    "document": "database/sources/hyundai/gear-motor/wwe-hyundai-crown-triton-premium-efficiency.pdf",
+    "page": 1,
+    "kind": "series-photo"
+  },
+  "hyundai-hhi10-12-256t": {
+    "file": "assets/gear-motor/hyundai-crown-triton.webp",
+    "document": "database/sources/hyundai/gear-motor/wwe-hyundai-crown-triton-premium-efficiency.pdf",
+    "page": 1,
+    "kind": "series-photo"
+  },
+  "hyundai-hhi150-36-445ts": {
+    "file": "assets/gear-motor/hyundai-crown-triton.webp",
+    "document": "database/sources/hyundai/gear-motor/wwe-hyundai-crown-triton-premium-efficiency.pdf",
+    "page": 1,
+    "kind": "series-photo"
+  },
+  "hyundai-hhi2-18-145t": {
+    "file": "assets/gear-motor/hyundai-crown-triton.webp",
+    "document": "database/sources/hyundai/gear-motor/wwe-hyundai-crown-triton-premium-efficiency.pdf",
+    "page": 1,
+    "kind": "series-photo"
+  },
+  "hyundai-hhi30-12-326t": {
+    "file": "assets/gear-motor/hyundai-crown-triton.webp",
+    "document": "database/sources/hyundai/gear-motor/wwe-hyundai-crown-triton-premium-efficiency.pdf",
+    "page": 1,
+    "kind": "series-photo"
+  },
+  "hyundai-hhi60-18-364ts": {
+    "file": "assets/gear-motor/hyundai-crown-triton.webp",
+    "document": "database/sources/hyundai/gear-motor/wwe-hyundai-crown-triton-premium-efficiency.pdf",
+    "page": 1,
+    "kind": "series-photo"
+  },
+  "hyundai-hhi1-5-18-145t": {
+    "file": "assets/gear-motor/hyundai-crown-triton.webp",
+    "document": "database/sources/hyundai/gear-motor/wwe-hyundai-crown-triton-premium-efficiency.pdf",
+    "page": 1,
+    "kind": "series-photo"
+  },
+  "hyundai-hhi125-12-445t": {
+    "file": "assets/gear-motor/hyundai-crown-triton.webp",
+    "document": "database/sources/hyundai/gear-motor/wwe-hyundai-crown-triton-premium-efficiency.pdf",
+    "page": 1,
+    "kind": "series-photo"
+  },
+  "hyundai-hhi30-18-286ts": {
+    "file": "assets/gear-motor/hyundai-crown-triton.webp",
+    "document": "database/sources/hyundai/gear-motor/wwe-hyundai-crown-triton-premium-efficiency.pdf",
+    "page": 1,
+    "kind": "series-photo"
+  },
+  "hyundai-hhi2-36-145t": {
+    "file": "assets/gear-motor/hyundai-crown-triton.webp",
+    "document": "database/sources/hyundai/gear-motor/wwe-hyundai-crown-triton-premium-efficiency.pdf",
+    "page": 1,
+    "kind": "series-photo"
+  },
+  "hyundai-hhi10-36-215t": {
+    "file": "assets/gear-motor/hyundai-crown-triton.webp",
+    "document": "database/sources/hyundai/gear-motor/wwe-hyundai-crown-triton-premium-efficiency.pdf",
+    "page": 1,
+    "kind": "series-photo"
+  },
+  "hyundai-hhi30-18-286t": {
+    "file": "assets/gear-motor/hyundai-crown-triton.webp",
+    "document": "database/sources/hyundai/gear-motor/wwe-hyundai-crown-triton-premium-efficiency.pdf",
+    "page": 1,
+    "kind": "series-photo"
+  },
+  "hyundai-hhi1-5-36-143t": {
+    "file": "assets/gear-motor/hyundai-crown-triton.webp",
+    "document": "database/sources/hyundai/gear-motor/wwe-hyundai-crown-triton-premium-efficiency.pdf",
+    "page": 1,
+    "kind": "series-photo"
+  },
+  "hyundai-hhi1-12-145t": {
+    "file": "assets/gear-motor/hyundai-crown-triton.webp",
+    "document": "database/sources/hyundai/gear-motor/wwe-hyundai-crown-triton-premium-efficiency.pdf",
+    "page": 1,
+    "kind": "series-photo"
+  },
+  "hyundai-hhi7-5-12-254t": {
+    "file": "assets/gear-motor/hyundai-crown-triton.webp",
+    "document": "database/sources/hyundai/gear-motor/wwe-hyundai-crown-triton-premium-efficiency.pdf",
+    "page": 1,
+    "kind": "series-photo"
+  },
+  "hyundai-hhi125-18-444tsbb": {
+    "file": "assets/gear-motor/hyundai-crown-triton.webp",
+    "document": "database/sources/hyundai/gear-motor/wwe-hyundai-crown-triton-premium-efficiency.pdf",
+    "page": 1,
+    "kind": "series-photo"
+  },
+  "hyundai-hhi30-36-286ts": {
+    "file": "assets/gear-motor/hyundai-crown-triton.webp",
+    "document": "database/sources/hyundai/gear-motor/wwe-hyundai-crown-triton-premium-efficiency.pdf",
+    "page": 1,
+    "kind": "series-photo"
+  },
+  "hyundai-hhi60-18-364t": {
+    "file": "assets/gear-motor/hyundai-crown-triton.webp",
+    "document": "database/sources/hyundai/gear-motor/wwe-hyundai-crown-triton-premium-efficiency.pdf",
+    "page": 1,
+    "kind": "series-photo"
+  },
+  "hyundai-hhi1-18-143t": {
+    "file": "assets/gear-motor/hyundai-crown-triton.webp",
+    "document": "database/sources/hyundai/gear-motor/wwe-hyundai-crown-triton-premium-efficiency.pdf",
+    "page": 1,
+    "kind": "series-photo"
+  },
+  "marzorati-ra": {
+    "file": "assets/gear-motor/marzorati-ra.webp",
+    "document": "database/sources/marzorati/gear-motor/marzorati-ra-ita.pdf",
+    "page": 1
+  },
+  "marzorati-nra": {
+    "file": "assets/gear-motor/marzorati-nra.webp",
+    "document": "database/sources/marzorati/gear-motor/marzorati-nra-ita.pdf",
+    "page": 1
+  },
+  "marzorati-hygienic": {
+    "file": "assets/gear-motor/marzorati-hygienic.webp",
+    "document": "database/sources/marzorati/gear-motor/marzorati-wr-italiano.pdf",
+    "page": 1
+  }
+}

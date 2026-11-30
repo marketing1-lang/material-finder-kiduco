@@ -133,15 +133,23 @@ def helical_bevel():
 
 
 def max_boxes():
+    """Hộp thông số ở trang kích thước MAX: Output(kW) → Weight (kg) → Gear Ratio <một dải hoặc nhiều tỉ số> → RPM <các giá trị> → khối lượng → mã (F/V/L…)."""
     d = pymupdf.open(SRC / 'samyang-max-geared-motor.pdf')
-    out = []
+    out, problems = [], []
     for pno in range(1, d.page_count + 1):
         t = ' | '.join(l.strip() for l in d[pno - 1].get_text().split('\n') if l.strip())
-        for m in re.finditer(r'Output\s*\(kW\) \| ([\d.]+) \| Weight \| \(kg\) \| Gear Ratio \| ([^|]+) \| RPM \| ([^|]+) \| ([\d.]+) \| ([A-Z]{1,3}\s?\d+[A-Z0-9+]*)', t):
-            kw, ratio, rpm, kg, code = m.groups()
+        for m in re.finditer(r'Output\s*\(kW\) \| ([\d.]+) \| Weight \| \(kg\) \| Gear Ratio(.*?)\| RPM \|(.*?)\| ([FVLH]{1,2}\s?\d{2,3}[A-Z0-9+]*)(?= \||$)', t):
+            kw, ratio_part, rpm_part, code = m.groups()
+            ratios = re.findall(r'1/\s?[\d.]+(?:\s?~\s?1/\s?[\d.]+)?', ratio_part)
+            nums = [x.strip() for x in rpm_part.split('|') if x.strip()]
+            if not ratios or not nums:
+                problems.append(f'trang {pno} {code}')
+                continue
+            kg = nums[-1]
+            rpm = nums[:-1]
             out.append({'code': code.replace(' ', ''), 'mounting': {'F': 'Chân đế (F)', 'V': 'Mặt bích (V)', 'L': 'Line power (L)'}.get(code[0], code[0]), 'power_kw': float(kw),
-                        'ratio_text': ratio.strip(), 'rpm_text': rpm.strip(), 'mass_kg': float(kg), 'page': pno})
-    return {'kind': 'models', 'document': DOC('max-geared-motor'), 'rows': out}
+                        'ratio_text': ', '.join(r.replace(' ', '') for r in ratios), 'rpm_text': ', '.join(rpm), 'mass_kg': float(kg) if re.fullmatch(r'[\d.]+', kg) else None, 'page': pno})
+    return {'kind': 'models', 'document': DOC('max-geared-motor'), 'rows': out, 'problems': problems}
 
 
 def motor_table(page_no):

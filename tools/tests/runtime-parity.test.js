@@ -26,7 +26,6 @@ test('baseline has the expected product counts', () => {
     CHESTERTON_DATA: 11,
     NOZZLE_DATA: 250,
     KTR_SPIDER_DATA: 64,
-    NARA_SAMYANG_DATA: 6,
     CINCHSEAL_DATA: 10,
     BEARING_ISOLATOR_DATA: 7,
     SHAFT_COUPLING_DATA: 17,

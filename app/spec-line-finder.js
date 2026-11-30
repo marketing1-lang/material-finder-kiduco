@@ -6,14 +6,40 @@
  *                       sections:[{title, open, kv:[[nhãn, chữ, cite?]], tables:[{title,columns,rows,cite}], list:[], note, empty}],
  *                       compare:[[nhãn, chữ]], notes[], sources[] }
  * Kiểu bộ lọc: select (bằng), set (thuộc danh sách), range (giá trị nhập nằm trong {min,max}), atLeast (giá trị tối đa ≥ nhập),
- *   within (nhập nằm trong ít nhất một dải [{label,min,max}]). Thiếu giá trị → không qua bộ lọc đó (không suy đoán).
- * Thiết kế: docs/superpowers/specs/2026-11-27-valve-pump-app-design.md. Dùng cho: Van công nghiệp, Bơm hóa chất.
+ *   within (nhập nằm trong ít nhất một dải [{label,min,max}]), pickPower + pickRatio (chọn cỡ theo bảng chọn, id bắt buộc 'power' / 'ratio').
+ *   Thiếu giá trị → không qua bộ lọc đó (không suy đoán).
+ * Thiết kế: docs/superpowers/specs/2026-11-27-valve-pump-app-design.md, 2026-11-30-gear-motor-design.md.
+ * Dùng cho: Van công nghiệp, Bơm hóa chất, Động cơ & hộp số giảm tốc.
  */
 const esc=value=>String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const norm=value=>String(value??'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim();
 const ROW_LIMIT=12;
 
-function passes(p,filter,value){
+/* Chọn cỡ theo điểm làm việc (Động cơ & hộp số, thiết kế 2026-11-30-gear-motor-design.md):
+ * p.f.points = [[công suất kW, tỉ số i, mã cỡ, chú thích]] lấy từ bảng chọn của hãng; p.f.power / p.f.ratio = dải {min,max}.
+ * Điểm khớp: công suất ≥ P (bảng ghi cỡ động cơ hoặc công suất cho phép tối đa) và tỉ số trong ±10 % của i. Không nội suy. */
+const RATIO_TOL=0.1;
+const num=v=>{const n=Number(v);return v===''||v==null||!Number.isFinite(n)?null:n;};
+function pickPoints(p,state){
+  const P=num(state.power),I=num(state.ratio);
+  if(P==null&&I==null)return null;
+  return (p.f.points||[]).filter(([kw,i])=>(P==null||kw>=P)&&(I==null||Math.abs(i-I)<=I*RATIO_TOL));
+}
+function bestPick(p,state){
+  const pts=pickPoints(p,state);if(!pts||!pts.length)return null;
+  const I=num(state.ratio);
+  return pts.slice().sort((a,b)=>a[0]-b[0]||(I==null?0:Math.abs(a[1]-I)-Math.abs(b[1]-I)))[0];
+}
+function passes(p,filter,value,state={}){
+  if(filter.type==='pickPower'||filter.type==='pickRatio'){
+    if(value===''||value===undefined||value===null)return true;
+    const n=num(value);if(n==null)return true;
+    const pts=p.f.points||[];
+    if(pts.length)return pickPoints(p,state).length>0;
+    const r=filter.type==='pickPower'?p.f.power:p.f.ratio;
+    if(!r||r.max==null)return false;
+    return filter.type==='pickPower'?n<=r.max:(n>=r.min*(1-RATIO_TOL)&&n<=r.max*(1+RATIO_TOL));
+  }
   if(value===''||value===undefined||value===null)return true;
   const v=p.f[filter.field||filter.id];
   if(filter.type==='select')return String(v)===String(value);
@@ -27,7 +53,7 @@ function passes(p,filter,value){
 function matchesProduct(p,state,config){
   const corpus=[p.name,p.brand,p.model,p.kind,...(p.tags||[]),...(p.sections||[]).flatMap(s=>[...(s.kv||[]).map(r=>r[1]),...(s.list||[]),...(s.tables||[]).flatMap(t=>t.rows.map(r=>r[0]))])].join(' ');
   if(state.query&&!norm(corpus).includes(norm(state.query)))return false;
-  return config.filters.filter(f=>f.id).every(f=>passes(p,f,state[f.id]));
+  return config.filters.filter(f=>f.id).every(f=>passes(p,f,state[f.id],state));
 }
 
 function create({data,filters,results,announce}){
@@ -54,6 +80,11 @@ function create({data,filters,results,announce}){
   }
   const photo=p=>p.image?`<img class="seal-photo" src="${esc(p.image)}" alt="Ảnh ${esc(p.name)}" loading="lazy" decoding="async" referrerpolicy="no-referrer">`:'<span class="gland-photo-empty" aria-hidden="true"></span>';
   const limitRow=(l,v)=>`<span class="limit-row"><span class="limit-lbl">${esc(l)}:</span><strong>${esc(v)}</strong></span>`;
+  function pickLine(p){
+    const b=bestPick(p,state);if(!b)return '';
+    const fmt=v=>Number(v).toLocaleString('vi-VN',{maximumFractionDigits:2});
+    return `<div class="spec-pick" data-spec-pick><strong>Gợi ý cỡ: ${esc(b[2])}</strong> · ${esc(fmt(b[0]))} kW · 1/${esc(fmt(b[1]))}${b[3]?` · ${esc(b[3])}`:''}<small>Theo bảng chọn của hãng ở S.F = 1,0 (điều kiện trong chi tiết); kiểm tra hệ số làm việc trước khi chốt.</small></div>`;
+  }
   function renderCard(p){
     return `<article class="material-card nozzle-card spec-card" data-product-id="${esc(p.id)}">
       <button type="button" class="material-image" data-spec-detail="${esc(p.id)}" aria-label="Xem chi tiết ${esc(p.name)}">${photo(p)}</button>
@@ -62,6 +93,7 @@ function create({data,filters,results,announce}){
         <h3><button type="button" data-spec-detail="${esc(p.id)}">${esc(p.name)}</button></h3>
         <div class="structure-tags">${(p.tags||[]).slice(1).map(t=>`<span class="structure-tag">${esc(t)}</span>`).join('')}</div>
         <div class="garlock-limits nozzle-limits">${(p.card||[]).map(([l,v])=>limitRow(l,v)).join('')}</div>
+        ${pickLine(p)}
       </div>
       <div class="card-actions"></div>
     </article>`;
@@ -145,5 +177,5 @@ function create({data,filters,results,announce}){
   return {catalog:data,activate(){initialize();active=true;renderFilters();render();if(!compareApi)attachCompare();},deactivate(){active=false;compareApi?.close();const d=results.querySelector?.('.spec-detail-dialog');if(d?.open)d.close();},reset,get active(){return active;}};
 }
 
-root.SpecLineFinder={create,matchesProduct,passes};
+root.SpecLineFinder={create,matchesProduct,passes,bestPick};
 })(typeof window!=='undefined'?window:globalThis);

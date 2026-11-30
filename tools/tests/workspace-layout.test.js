@@ -9,7 +9,7 @@ const root = path.resolve(__dirname, '..', '..');
 
 // Thư mục công cụ của AI (git bỏ qua): .superpowers (kế hoạch / sổ theo dõi), .worktrees (bản làm việc tách riêng). Không phải nội dung dự án.
 // dist/: thư mục web sinh bởi tools/build/build-web-folder.js (git bỏ qua; ngoại lệ .html duy nhất theo AGENTS.md).
-const TOOL_DIRS = new Set(['.git', '.superpowers', '.worktrees', 'dist']);
+const TOOL_DIRS = new Set(['.git', '.superpowers', '.worktrees', 'dist', '.vscode']); // .vscode: cấu hình trình soạn thảo trên máy, không phải nội dung dự án
 
 const expectedRootEntries = [
   'AGENTS.md',
