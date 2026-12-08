@@ -13,6 +13,18 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-12-08 · Claude (điền nốt khớp nối trục từ catalogue KTR và JAC Disc)
+- Đã làm (chủ dự án đồng ý tải hai catalogue; PDF ở `database/sources/{ktr,jac}/shaft-coupling/`, không vào git):
+  - Bảng theo cỡ cho ROTEX (trang 29, 34, 36), RIGIFLEX-N (176–178), POLY-NORM (61, 63), JAC Disc A3 / E4 / G4 (trang in 23, 24). Cả 17 họ đã có mô-men, tốc độ, lỗ trục.
+  - Nhiệt độ POLY-NORM: −30 đến +80 °C liên tục (NBR 78 Shore A).
+  - Sửa số cũ: JAC Disc 74.700 → 128.173 Nm (số cũ là của cỡ 50, bảng còn tới cỡ 65), kèm tải hướng kính A3 và dịch dọc trục E4; lỗ trục RIGIFLEX-N 405 → 400 mm theo bảng trang 178.
+- Còn dở / bỏ qua:
+  - Nhiệt độ của 10 họ: JAC Gear, Grid, Disc, Flex, Composite, Rubber & Tire; Kyushu CBS, BS, FM, HR. Chưa tìm thấy trong nguồn đang có; app ẩn dòng này.
+  - RADEX-N: bản ghi 20.400 rpm, catalogue trang 164 và 168 ghi 20.000. Chưa sửa vì chưa đối chiếu nguồn của số cũ.
+  - RIGIFLEX-N cỡ 166: TKmax 38.000 (trang 176) và 32.000 (trang 178), ghi chú trong bảng.
+- Kiểm tra: đối chiếu hàng KTR với lớp chữ PDF (RIGIFLEX-N, POLY-NORM, tốc độ ROTEX) không lệch; lỗ và mô-men ROTEX, bảng JAC đọc từ ảnh trang. `tools/test-shaft-coupling-ui.js` (thêm ROTEX, lỗ 285 mm), `node tools/run-tests.js` 45/45 bước đạt, validator 1.292 sản phẩm, foundation 10/10.
+- Yêu cầu cho bên kia: Không.
+
 ### 2026-12-08 · Claude (điền số thay cho "Tra bảng chọn hãng")
 - Đã làm (chủ dự án: "vẫn có thể điền vào mà, sao phải tra"):
   - Khớp nối trục: bỏ hẳn câu "Tra bảng chọn hãng". Điền mô-men, tốc độ, lỗ trục theo từng cỡ cho Kyushu Hasec NS, CBS, BS, FM, HR (bảng ảnh trên web hãng) và JAC Composite (catalogue trang 4). Có bảng theo cỡ thì cả ba yêu cầu phải đạt trên cùng một cỡ; thẻ hiện "Cỡ đạt". Thông số chưa có thì ẩn dòng.
