@@ -84,7 +84,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố."
       ],
       "updated_at": "2026-11-19"
     },
@@ -182,7 +182,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố."
       ],
       "updated_at": "2026-11-19"
     },
@@ -302,7 +302,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố."
       ],
       "updated_at": "2026-11-19"
     },
@@ -422,7 +422,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố."
       ],
       "updated_at": "2026-11-19"
     },
@@ -542,7 +542,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố."
       ],
       "updated_at": "2026-11-19"
     },
@@ -663,7 +663,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Danh sách bán kính uốn trong bảng kích thước (38, 75, 100 mm) khác bảng bán kính uốn/H trên cùng trang (38 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
       "updated_at": "2026-11-19"
@@ -785,7 +785,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Danh sách bán kính uốn trong bảng kích thước (38, 75, 100 mm) khác bảng bán kính uốn/H trên cùng trang (38 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
       "updated_at": "2026-11-19"
@@ -862,7 +862,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Danh sách bán kính uốn trong bảng kích thước (38, 75, 100 mm) khác bảng bán kính uốn/H trên cùng trang (38 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
       "updated_at": "2026-11-19"
@@ -935,7 +935,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố."
       ],
       "updated_at": "2026-11-19"
     },
@@ -1046,7 +1046,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố."
       ],
       "updated_at": "2026-11-19"
     },
@@ -1200,7 +1200,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố."
       ],
       "updated_at": "2026-11-19"
     },
@@ -1354,7 +1354,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố."
       ],
       "updated_at": "2026-11-19"
     },
@@ -1492,7 +1492,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố."
       ],
       "updated_at": "2026-11-19"
     },
@@ -1673,7 +1673,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố."
       ],
       "updated_at": "2026-11-19"
     },
@@ -1745,7 +1745,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố."
       ],
       "updated_at": "2026-11-19"
     },
@@ -1899,7 +1899,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố."
       ],
       "updated_at": "2026-11-19"
     },
@@ -2053,7 +2053,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố."
       ],
       "updated_at": "2026-11-19"
     },
@@ -2336,7 +2336,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố."
       ],
       "updated_at": "2026-11-19"
     },
@@ -2492,7 +2492,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Danh sách bán kính uốn trong bảng kích thước (75, 100, 125, 150 mm) khác bảng bán kính uốn/H trên cùng trang (50, 75, 100, 125, 150 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
       "updated_at": "2026-11-19"
@@ -2649,7 +2649,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Danh sách bán kính uốn trong bảng kích thước (75, 100, 125, 150 mm) khác bảng bán kính uốn/H trên cùng trang (50, 75, 100, 125, 150 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
       "updated_at": "2026-11-19"
@@ -2756,7 +2756,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố."
       ],
       "updated_at": "2026-11-19"
     },
@@ -3052,7 +3052,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Danh sách bán kính uốn trong bảng kích thước (75, 100, 125, 150, 200, 250 mm) khác bảng bán kính uốn/H trên cùng trang (75, 100, 150, 200, 250 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
       "updated_at": "2026-11-19"
@@ -3195,7 +3195,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Danh sách bán kính uốn trong bảng kích thước (100, 150, 200, 250 mm) khác bảng bán kính uốn/H trên cùng trang (75, 100, 150, 200, 250 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
       "updated_at": "2026-11-19"
@@ -3338,7 +3338,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Danh sách bán kính uốn trong bảng kích thước (100, 150, 200, 250 mm) khác bảng bán kính uốn/H trên cùng trang (75, 100, 150, 200, 250 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
       "updated_at": "2026-11-19"
@@ -3561,7 +3561,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố."
       ],
       "updated_at": "2026-11-19"
     },
@@ -3665,7 +3665,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Danh sách bán kính uốn trong bảng kích thước (125, 150, 200, 250, 300 mm) khác bảng bán kính uốn/H trên cùng trang (75, 100, 125, 150, 200, 250, 300 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
       "updated_at": "2026-11-19"
@@ -3770,7 +3770,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Danh sách bán kính uốn trong bảng kích thước (125, 150, 200, 250, 300 mm) khác bảng bán kính uốn/H trên cùng trang (75, 100, 125, 150, 200, 250, 300 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
       "updated_at": "2026-11-19"
@@ -3936,7 +3936,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố."
       ],
       "updated_at": "2026-11-19"
     },
@@ -4091,7 +4091,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Danh sách bán kính uốn trong bảng kích thước (125, 150, 200, 250, 300 mm) khác bảng bán kính uốn/H trên cùng trang (75, 100, 125, 150, 200, 250, 300 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
       "updated_at": "2026-11-19"
@@ -4290,7 +4290,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố."
       ],
       "updated_at": "2026-11-19"
     },
@@ -4416,7 +4416,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Danh sách bán kính uốn trong bảng kích thước (150, 200, 250, 300 mm) khác bảng bán kính uốn/H trên cùng trang (100, 150, 200, 250, 300 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
       "updated_at": "2026-11-19"
@@ -4543,7 +4543,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Danh sách bán kính uốn trong bảng kích thước (150, 200, 250, 300 mm) khác bảng bán kính uốn/H trên cùng trang (100, 150, 200, 250, 300 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
       "updated_at": "2026-11-19"
@@ -4691,7 +4691,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố."
       ],
       "updated_at": "2026-11-19"
     },
@@ -4833,7 +4833,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Danh sách bán kính uốn trong bảng kích thước (150, 200, 250, 300 mm) khác bảng bán kính uốn/H trên cùng trang (100, 150, 200, 250, 300 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
       "updated_at": "2026-11-19"
@@ -5004,7 +5004,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Danh sách bán kính uốn trong bảng kích thước (100, 125, 150, 200, 250, 300 mm) khác bảng bán kính uốn/H trên cùng trang (100, 150, 200, 250, 300 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
       "updated_at": "2026-11-19"
@@ -5191,7 +5191,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố."
       ],
       "updated_at": "2026-11-19"
     },
@@ -5329,7 +5329,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố."
       ],
       "updated_at": "2026-11-19"
     },
@@ -5483,7 +5483,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null."
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố."
       ],
       "updated_at": "2026-11-19"
     },
@@ -5597,7 +5597,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m).",
         "Danh sách bán kính uốn trong bảng kích thước (75, 100, 150, 200, 250, 300, 400 mm) khác bảng bán kính uốn/H trên cùng trang (75, 100, 150, 200, 250, 300, 450 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
@@ -5707,7 +5707,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m).",
         "Danh sách bán kính uốn trong bảng kích thước (200, 250, 300, 450 mm) khác bảng bán kính uốn/H trên cùng trang (75, 100, 150, 200, 250, 300, 450 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
@@ -5817,7 +5817,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m).",
         "Danh sách bán kính uốn trong bảng kích thước (200, 250, 300, 450 mm) khác bảng bán kính uốn/H trên cùng trang (75, 100, 150, 200, 250, 300, 450 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
@@ -5933,7 +5933,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố chiều cao trong (ô \"-\").",
         "Hãng không công bố khối lượng (kg/m)."
       ],
@@ -6049,7 +6049,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m)."
       ],
       "updated_at": "2026-11-19"
@@ -6160,7 +6160,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m).",
         "Danh sách bán kính uốn trong bảng kích thước (200, 250, 300, 350, 450 mm) khác bảng bán kính uốn/H trên cùng trang (100, 150, 200, 250, 300, 350, 450 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
@@ -6272,7 +6272,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m).",
         "Danh sách bán kính uốn trong bảng kích thước (200, 250, 300, 350, 450 mm) khác bảng bán kính uốn/H trên cùng trang (100, 150, 200, 250, 300, 350, 450 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
@@ -6388,7 +6388,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố chiều cao trong (ô \"-\").",
         "Hãng không công bố khối lượng (kg/m)."
       ],
@@ -6494,7 +6494,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m).",
         "Danh sách bán kính uốn trong bảng kích thước (150, 200, 250, 300, 350, 450 mm) khác bảng bán kính uốn/H trên cùng trang (150, 200, 250, 300, 350 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
@@ -6598,7 +6598,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m).",
         "Danh sách bán kính uốn trong bảng kích thước (200, 250, 300, 350, 450 mm) khác bảng bán kính uốn/H trên cùng trang (150, 200, 250, 300, 350 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
@@ -6702,7 +6702,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m).",
         "Danh sách bán kính uốn trong bảng kích thước (200, 250, 300, 350, 450 mm) khác bảng bán kính uốn/H trên cùng trang (150, 200, 250, 300, 350 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
@@ -6808,7 +6808,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố chiều cao trong (ô \"-\").",
         "Hãng không công bố khối lượng (kg/m).",
         "Danh sách bán kính uốn trong bảng kích thước (150, 200, 250, 300, 350, 450 mm) khác bảng bán kính uốn/H trên cùng trang (150, 200, 250, 300, 350 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
@@ -6901,7 +6901,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m)."
       ],
       "updated_at": "2026-11-19"
@@ -6990,7 +6990,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m).",
         "Danh sách bán kính uốn trong bảng kích thước (300, 600 mm) khác bảng bán kính uốn/H trên cùng trang (200, 300, 600 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
@@ -7080,7 +7080,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m).",
         "Danh sách bán kính uốn trong bảng kích thước (300, 600 mm) khác bảng bán kính uốn/H trên cùng trang (200, 300, 600 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
       ],
@@ -7172,7 +7172,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố chiều cao trong (ô \"-\").",
         "Hãng không công bố khối lượng (kg/m)."
       ],
@@ -7252,7 +7252,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m).",
         "Hãng không công bố nhiệt độ làm việc cho dòng thép."
       ],
@@ -7332,7 +7332,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố chiều cao trong (ô \"-\").",
         "Hãng không công bố khối lượng (kg/m).",
         "Hãng không công bố nhiệt độ làm việc cho dòng thép."
@@ -7419,7 +7419,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m).",
         "Hãng không công bố nhiệt độ làm việc cho dòng thép."
       ],
@@ -7503,7 +7503,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m).",
         "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
         "Danh sách bán kính uốn trong bảng kích thước (150 mm) khác bảng bán kính uốn/H trên cùng trang (75, 150 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
@@ -7590,7 +7590,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố chiều cao trong (ô \"-\").",
         "Hãng không công bố khối lượng (kg/m).",
         "Hãng không công bố nhiệt độ làm việc cho dòng thép."
@@ -7695,7 +7695,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m).",
         "Hãng không công bố nhiệt độ làm việc cho dòng thép."
       ],
@@ -7795,7 +7795,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m).",
         "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
         "Danh sách bán kính uốn trong bảng kích thước (150, 200, 250 mm) khác bảng bán kính uốn/H trên cùng trang (75, 100, 150, 200, 250 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
@@ -7900,7 +7900,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố chiều cao trong (ô \"-\").",
         "Hãng không công bố khối lượng (kg/m).",
         "Hãng không công bố nhiệt độ làm việc cho dòng thép."
@@ -8011,7 +8011,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m).",
         "Hãng không công bố nhiệt độ làm việc cho dòng thép."
       ],
@@ -8117,7 +8117,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m).",
         "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
         "Danh sách bán kính uốn trong bảng kích thước (200, 250, 300, 400 mm) khác bảng bán kính uốn/H trên cùng trang (100, 150, 200, 250, 300, 400 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
@@ -8228,7 +8228,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố chiều cao trong (ô \"-\").",
         "Hãng không công bố khối lượng (kg/m).",
         "Hãng không công bố nhiệt độ làm việc cho dòng thép."
@@ -8333,7 +8333,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m).",
         "Hãng không công bố nhiệt độ làm việc cho dòng thép."
       ],
@@ -8435,7 +8435,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m).",
         "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
         "Danh sách bán kính uốn trong bảng kích thước (200, 250, 300, 450 mm) khác bảng bán kính uốn/H trên cùng trang (150, 200, 250, 300, 450 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
@@ -8540,7 +8540,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố chiều cao trong (ô \"-\").",
         "Hãng không công bố khối lượng (kg/m).",
         "Hãng không công bố nhiệt độ làm việc cho dòng thép."
@@ -8663,7 +8663,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m).",
         "Hãng không công bố nhiệt độ làm việc cho dòng thép."
       ],
@@ -8779,7 +8779,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m).",
         "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
         "Danh sách bán kính uốn trong bảng kích thước (400, 500, 600, 800, 1000 mm) khác bảng bán kính uốn/H trên cùng trang (250, 300, 350, 400, 500, 600, 800, 1000 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
@@ -8902,7 +8902,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố chiều cao trong (ô \"-\").",
         "Hãng không công bố khối lượng (kg/m).",
         "Hãng không công bố nhiệt độ làm việc cho dòng thép."
@@ -9023,7 +9023,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m).",
         "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
         "Danh sách bán kính uốn trong bảng kích thước (400, 500, 600, 700, 900, 1100, 1400 mm) khác bảng bán kính uốn/H trên cùng trang (400, 500, 600, 700, 800, 900, 1100, 1400 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
@@ -9144,7 +9144,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m).",
         "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
         "Danh sách bán kính uốn trong bảng kích thước (400, 500, 600, 700, 900, 1100, 1400 mm) khác bảng bán kính uốn/H trên cùng trang (400, 500, 600, 700, 800, 900, 1100, 1400 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
@@ -9231,7 +9231,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Trang hãng không công bố bảng kích thước cho mã này; cần catalogue CKS để bổ sung.",
         "Hãng không công bố nhiệt độ làm việc cho dòng thép."
       ],
@@ -9345,7 +9345,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố khối lượng (kg/m).",
         "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
         "Danh sách bán kính uốn trong bảng kích thước (500, 600, 700, 900, 1100, 1400 mm) khác bảng bán kính uốn/H trên cùng trang (500, 600, 700, 800, 900, 1100, 1400 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
@@ -9460,7 +9460,7 @@ root.CABLE_DRAG_CHAIN_DATA={
         }
       ],
       "notes": [
-        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" được giữ là null.",
+        "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
         "Hãng không công bố chiều cao trong (ô \"-\").",
         "Hãng không công bố khối lượng (kg/m).",
         "Hãng không công bố nhiệt độ làm việc cho dòng thép.",

@@ -52,7 +52,7 @@ async function scenario() {
   const out = {
     menuText,
     resultsVisible: !!host && !host.hidden,
-    planned: !document.getElementById('linePlaceholder').hidden,
+    planned: !!document.getElementById('linePlaceholder'),
     cardCount: cards().length,
     cardsWithPhoto: cards().filter(c => c.querySelector('.material-image img[src^="data:image/webp"]')).length,
     compareButtons: host.querySelectorAll('#diaphragmCards [data-compare-id]').length,

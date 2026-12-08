@@ -43,38 +43,32 @@ async function scenario() {
   const groups = [...document.querySelectorAll('#productLineGroups .product-line-group')];
   const summary = groups.map(g => {
     const direct = g.querySelector(':scope > .product-line-options');
-    const planned = g.querySelector('.product-line-planned');
     return {
       title: g.querySelector('h2').textContent.trim(),
       subgroups: [...direct.querySelectorAll('.product-line-subgroup')].map(p => p.textContent.trim()),
       activeIds: [...direct.querySelectorAll('[data-line-id]')].map(b => b.dataset.lineId),
-      activeStatus: [...direct.querySelectorAll('.product-line-option-status')].map(s => s.textContent.trim()),
-      plannedIds: planned ? [...planned.querySelectorAll('[data-line-id]')].map(b => b.dataset.lineId) : [],
-      plannedOpen: planned ? planned.open : null,
-      plannedTitle: planned ? planned.querySelector('.product-line-planned-title').textContent.trim() : ''
+      activeStatus: [...direct.querySelectorAll('.product-line-option-status')].map(s => s.textContent.trim())
     };
   });
   const allIds = [...document.querySelectorAll('#productLineGroups [data-line-id]')].map(b => b.dataset.lineId);
   const labelOf = id => document.querySelector(`[data-line-id="${id}"] .product-line-option-name`)?.textContent.trim();
   const labels = Object.fromEntries(['gasket_sheet', 'steel_hydraulics_metallurgy', 'oxygen_burning_equipment', 'cable_drag_chain'].map(id => [id, labelOf(id)]));
-  // Chọn một dòng chưa có dữ liệu → khối "Chưa có dữ liệu" mở ra, hiện trang giữ chỗ.
-  document.querySelector('[data-line-id="industrial_gauge"]').click(); await wait(400);
-  const valve = {
-    placeholder: !document.getElementById('linePlaceholder').hidden,
-    plannedOpen: document.querySelector('[data-line-id="industrial_gauge"]').closest('details').open,
-    label: document.getElementById('currentLineLabel').textContent.trim()
-  };
+  // Không còn dấu vết dòng chưa có dữ liệu; nút phiếu hiện ở mọi dòng.
+  const leftovers = document.querySelectorAll('.product-line-planned, #linePlaceholder, #plannedFilters').length;
+  const menuText = document.getElementById('productLineMenu').textContent;
+  const fabHidden = [];
+  for (const id of allIds) { document.querySelector(`[data-line-id="${id}"]`).click(); await wait(60); if (!document.getElementById('adminFab').offsetParent && getComputedStyle(document.getElementById('adminFab')).display === 'none') fabHidden.push(id); }
   document.getElementById('productLineToggle').click(); await wait(200);
   document.querySelector('[data-line-id="steel_hydraulics_metallurgy"]').click(); await wait(400);
   const evertzLabel = document.getElementById('currentLineLabel').textContent.trim();
-  return { summary, allIds, labels, valve, evertzLabel };
+  return { summary, allIds, labels, leftovers, menuText, fabHidden, evertzLabel };
 }
 
 function check(r) {
   const [sealing, industrial, insulation, steel] = r.summary;
   assert.deepEqual(r.summary.map(g => g.title), ['Giải pháp làm kín', 'Thiết bị công nghiệp', 'Vật liệu cách nhiệt', 'Thiết bị ngành thép']);
   assert.equal(r.allIds.includes('custom_gasket_service'), false, 'service line removed from the technical menu');
-  assert.equal(r.allIds.length, 36, '36 product lines (37 categories minus the service)');
+  assert.equal(r.allIds.length, 27, '27 product lines, only lines that have data');
   // Mục có dữ liệu đứng trước, nhóm con theo chức năng.
   assert.deepEqual(sealing.subgroups, ['Gioăng', 'Dây tết chèn & phớt']);
   assert.deepEqual(sealing.activeIds, ['gasket_sheet', 'spiral_wound_gasket', 'gland_packing', 'seal', 'cinchseal', 'bearing_isolator']);
@@ -82,14 +76,11 @@ function check(r) {
   assert.deepEqual(industrial.activeIds, ['shaft_coupling', 'coupling_insert', 'locking_assembly', 'cardan_shaft', 'gear_motor', 'cable_drag_chain', 'bushing', 'nozzle', 'industrial_valve', 'chemical_pump', 'rubber_diaphragm', 'rotary_joint']);
   assert.deepEqual(steel.activeIds, ['oxygen_burning_equipment', 'steel_hydraulics_metallurgy', 'steel_equipment']);
   assert.deepEqual(insulation.activeIds, ['heat_resistant_fabric', 'fiber_tape', 'insulation_rope', 'insulation_sleeve', 'sight_glass', 'insulation_jacket']);
-  // Mục chưa có dữ liệu gom vào khối thu gọn cuối nhóm.
-  assert.deepEqual(r.summary.map(g => g.plannedIds.length), [3, 3, 0, 3]);
-  assert.ok(r.summary.every(g => g.plannedIds.length === 0 || g.plannedOpen === false), 'planned blocks start collapsed');
-  assert.equal(industrial.plannedTitle, 'Chưa có dữ liệu (3)');
-  assert.ok(r.summary.every(g => g.activeStatus.every(s => /^\d+ mã$/.test(s))), `one count unit: ${r.summary.flatMap(g => g.activeStatus)}`);
+  // Mục chưa có dữ liệu không hiện (chủ dự án 2026-12-08).
+  assert.equal(r.leftovers, 0); assert.doesNotMatch(r.menuText, /Chưa (có )?dữ liệu/i);
+  assert.deepEqual(r.fabHidden, [], 'proposal button available on every line');
+  assert.ok(r.summary.every(g => g.activeStatus.every(s => /^[1-9]\d* mã$/.test(s))), `one count unit: ${r.summary.flatMap(g => g.activeStatus)}`);
   assert.deepEqual(r.labels, { gasket_sheet: 'Gioăng tấm (phi kim loại)', steel_hydraulics_metallurgy: 'Tẩy gỉ & làm mát trục cán (Evertz)', oxygen_burning_equipment: 'Thiết bị đốt & phun oxy (BEDA)', cable_drag_chain: 'Cáp xích & xích tải' });
-  assert.equal(r.valve.placeholder, true, 'planned line shows the placeholder');
-  assert.equal(r.valve.plannedOpen, true, 'selected planned line opens its block');
   assert.equal(r.evertzLabel, 'Tẩy gỉ & làm mát trục cán');
 }
 

@@ -67,7 +67,7 @@ async function run() {
       const out = {
         resultsVisible: !!host && !host.hidden,
         filtersVisible: !!filters && !filters.hidden,
-        planned: !!document.getElementById('linePlaceholder') && !document.getElementById('linePlaceholder').hidden,
+        planned: !!document.getElementById('linePlaceholder'),
         lineLabel: document.getElementById('currentLineLabel').textContent.trim()
       };
       if (!host || !filters || host.hidden || filters.hidden) return out;

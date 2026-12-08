@@ -40716,23 +40716,23 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf"
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf"
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 18 (trang in 15)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 18,
           "printed_page": 15
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 19 (trang in 16)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 19,
           "printed_page": 16
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 21 (trang in 18)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 21,
           "printed_page": 18
         }
@@ -40790,7 +40790,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "19 %",
           "raw": "compressibility: 19 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -40798,7 +40798,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "12 %",
           "raw": "compressibility: 12 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -40806,7 +40806,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "51 %",
           "raw": "recovery: 51 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -40814,7 +40814,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "64 %",
           "raw": "recovery: 64 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -40838,7 +40838,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "75.9 %",
           "raw": "creep_relaxation: 75.9 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -40846,7 +40846,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "88.4 %",
           "raw": "creep_relaxation: 88.4 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -40854,7 +40854,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "92.4 %",
           "raw": "creep_relaxation: 92.4 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -40862,7 +40862,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "97.3 %",
           "raw": "creep_relaxation: 97.3 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         }
       ],
@@ -40953,23 +40953,23 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf"
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf"
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 18 (trang in 15)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 18,
           "printed_page": 15
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 19 (trang in 16)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 19,
           "printed_page": 16
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 21 (trang in 18)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 21,
           "printed_page": 18
         }
@@ -41027,7 +41027,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "20 %",
           "raw": "compressibility: 20 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -41035,7 +41035,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "12 %",
           "raw": "compressibility: 12 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -41043,7 +41043,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "63 %",
           "raw": "recovery: 63 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -41051,7 +41051,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "48 %",
           "raw": "recovery: 48 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -41075,7 +41075,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "63.7 %",
           "raw": "creep_relaxation: 63.7 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -41083,7 +41083,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "79.6 %",
           "raw": "creep_relaxation: 79.6 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -41091,7 +41091,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "86 %",
           "raw": "creep_relaxation: 86.0 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -41099,7 +41099,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "90.8 %",
           "raw": "creep_relaxation: 90.8 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         }
       ],
@@ -41190,23 +41190,23 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf"
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf"
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 18 (trang in 15)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 18,
           "printed_page": 15
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 19 (trang in 16)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 19,
           "printed_page": 16
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 21 (trang in 18)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 21,
           "printed_page": 18
         }
@@ -41264,7 +41264,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "4 %",
           "raw": "compressibility: 4 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -41272,7 +41272,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "5 %",
           "raw": "compressibility: 5 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -41280,7 +41280,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "69 %",
           "raw": "recovery: 69 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -41288,7 +41288,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "54 %",
           "raw": "recovery: 54 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -41312,7 +41312,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "37.2 %",
           "raw": "creep_relaxation: 37.2 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -41320,7 +41320,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "55 %",
           "raw": "creep_relaxation: 55.0 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -41328,7 +41328,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "66.7 %",
           "raw": "creep_relaxation: 66.7 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -41336,7 +41336,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "81 %",
           "raw": "creep_relaxation: 81.0 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         }
       ],
@@ -41426,23 +41426,23 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf"
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf"
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 18 (trang in 15)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 18,
           "printed_page": 15
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 19 (trang in 16)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 19,
           "printed_page": 16
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 21 (trang in 18)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 21,
           "printed_page": 18
         }
@@ -41500,7 +41500,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "4 %",
           "raw": "compressibility: 4 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -41508,7 +41508,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "5 %",
           "raw": "compressibility: 5 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -41516,7 +41516,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "67 %",
           "raw": "recovery: 67 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -41524,7 +41524,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "63 %",
           "raw": "recovery: 63 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -41548,7 +41548,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "42.8 %",
           "raw": "creep_relaxation: 42.8 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -41556,7 +41556,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "60.8 %",
           "raw": "creep_relaxation: 60.8 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -41564,7 +41564,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "79.3 %",
           "raw": "creep_relaxation: 79.3 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -41572,7 +41572,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "85.5 %",
           "raw": "creep_relaxation: 85.5 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         }
       ],
@@ -41662,23 +41662,23 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf"
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf"
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 18 (trang in 15)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 18,
           "printed_page": 15
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 19 (trang in 16)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 19,
           "printed_page": 16
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 21 (trang in 18)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 21,
           "printed_page": 18
         }
@@ -41800,23 +41800,23 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf"
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf"
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 18 (trang in 15)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 18,
           "printed_page": 15
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 19 (trang in 16)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 19,
           "printed_page": 16
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 21 (trang in 18)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 21,
           "printed_page": 18
         }
@@ -41938,23 +41938,23 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf"
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf"
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 18 (trang in 15)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 18,
           "printed_page": 15
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 19 (trang in 16)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 19,
           "printed_page": 16
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 21 (trang in 18)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 21,
           "printed_page": 18
         }
@@ -42012,7 +42012,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "69 %",
           "raw": "compressibility: 69 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -42020,7 +42020,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "71 %",
           "raw": "compressibility: 71 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -42028,7 +42028,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "15 %",
           "raw": "recovery: 15 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -42036,7 +42036,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "16 %",
           "raw": "recovery: 16 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -42060,7 +42060,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "51.9 %",
           "raw": "creep_relaxation: 51.9 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -42068,7 +42068,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "68.3 %",
           "raw": "creep_relaxation: 68.3 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -42076,7 +42076,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "59.3 %",
           "raw": "creep_relaxation: 59.3 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         },
         {
@@ -42084,7 +42084,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "75.3 %",
           "raw": "creep_relaxation: 75.3 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 19 (trang in 16)."
         }
       ],
@@ -42180,23 +42180,23 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf"
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf"
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 18 (trang in 15)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 18,
           "printed_page": 15
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 19 (trang in 16)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 19,
           "printed_page": 16
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 21 (trang in 18)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 21,
           "printed_page": 18
         }
@@ -42325,11 +42325,11 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf"
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf"
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 46 (trang in 43)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 46,
           "printed_page": 43
         }
@@ -42445,29 +42445,29 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf"
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf"
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 10 (trang in 7)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 10,
           "printed_page": 7
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 12 (trang in 9)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 12,
           "printed_page": 9
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 16 (trang in 13)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 16,
           "printed_page": 13
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 17 (trang in 14)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 17,
           "printed_page": 14
         }
@@ -42525,7 +42525,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "5 %",
           "raw": "compressibility: 5 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -42533,7 +42533,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "4 %",
           "raw": "compressibility: 4 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -42541,7 +42541,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "53 %",
           "raw": "recovery: 53 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -42549,7 +42549,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "54 %",
           "raw": "recovery: 54 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -42573,7 +42573,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "16.2 %",
           "raw": "creep_relaxation: 16.2 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -42581,7 +42581,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "37 %",
           "raw": "creep_relaxation: 37.0 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -42589,7 +42589,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "35.3 %",
           "raw": "creep_relaxation: 35.3 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -42597,7 +42597,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "65.8 %",
           "raw": "creep_relaxation: 65.8 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         }
       ],
@@ -42723,11 +42723,11 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf"
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf"
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 46 (trang in 43)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 46,
           "printed_page": 43
         }
@@ -42843,11 +42843,11 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf"
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf"
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 46 (trang in 43)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 46,
           "printed_page": 43
         }
@@ -42963,29 +42963,29 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf"
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf"
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 11 (trang in 8)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 11,
           "printed_page": 8
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 12 (trang in 9)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 12,
           "printed_page": 9
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 16 (trang in 13)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 16,
           "printed_page": 13
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 17 (trang in 14)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 17,
           "printed_page": 14
         }
@@ -43043,7 +43043,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "5 %",
           "raw": "compressibility: 5 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -43051,7 +43051,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "4 %",
           "raw": "compressibility: 4 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -43059,7 +43059,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "32 %",
           "raw": "recovery: 32 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -43067,7 +43067,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "36 %",
           "raw": "recovery: 36 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -43091,7 +43091,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "16.9 %",
           "raw": "creep_relaxation: 16.9 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -43099,7 +43099,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "30.2 %",
           "raw": "creep_relaxation: 30.2 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -43107,7 +43107,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "35.8 %",
           "raw": "creep_relaxation: 35.8 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -43115,7 +43115,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "55 %",
           "raw": "creep_relaxation: 55.0 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         }
       ],
@@ -43242,11 +43242,11 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf"
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf"
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 46 (trang in 43)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 46,
           "printed_page": 43
         }
@@ -43361,11 +43361,11 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf"
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf"
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 46 (trang in 43)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 46,
           "printed_page": 43
         }
@@ -43480,29 +43480,29 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf"
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf"
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 13 (trang in 10)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 13,
           "printed_page": 10
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 15 (trang in 12)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 15,
           "printed_page": 12
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 16 (trang in 13)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 16,
           "printed_page": 13
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 17 (trang in 14)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 17,
           "printed_page": 14
         }
@@ -43579,7 +43579,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "10 %",
           "raw": "compressibility: 10 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -43587,7 +43587,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "10 %",
           "raw": "compressibility: 10 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -43595,7 +43595,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "57 %",
           "raw": "recovery: 57 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -43603,7 +43603,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "55 %",
           "raw": "recovery: 55 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -43627,7 +43627,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "27.5 %",
           "raw": "creep_relaxation: 27.5 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -43635,7 +43635,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "47 %",
           "raw": "creep_relaxation: 47.0 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -43643,7 +43643,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "52 %",
           "raw": "creep_relaxation: 52.0 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -43651,7 +43651,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "78.8 %",
           "raw": "creep_relaxation: 78.8 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         }
       ],
@@ -43779,29 +43779,29 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf"
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf"
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 13 (trang in 10)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 13,
           "printed_page": 10
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 15 (trang in 12)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 15,
           "printed_page": 12
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 16 (trang in 13)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 16,
           "printed_page": 13
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 17 (trang in 14)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 17,
           "printed_page": 14
         }
@@ -43981,29 +43981,29 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf"
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf"
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 13 (trang in 10)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 13,
           "printed_page": 10
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 15 (trang in 12)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 15,
           "printed_page": 12
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 16 (trang in 13)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 16,
           "printed_page": 13
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 17 (trang in 14)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 17,
           "printed_page": 14
         }
@@ -44080,7 +44080,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "9 %",
           "raw": "compressibility: 9 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -44088,7 +44088,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "10 %",
           "raw": "compressibility: 10 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -44096,7 +44096,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "67 %",
           "raw": "recovery: 67 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -44104,7 +44104,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "64 %",
           "raw": "recovery: 64 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -44128,7 +44128,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "23.5 %",
           "raw": "creep_relaxation: 23.5 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -44136,7 +44136,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "37.8 %",
           "raw": "creep_relaxation: 37.8 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -44144,7 +44144,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "41.1 %",
           "raw": "creep_relaxation: 41.1 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -44152,7 +44152,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "65.5 %",
           "raw": "creep_relaxation: 65.5 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         }
       ],
@@ -44281,29 +44281,29 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf"
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf"
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 14 (trang in 11)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 14,
           "printed_page": 11
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 15 (trang in 12)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 15,
           "printed_page": 12
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 16 (trang in 13)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 16,
           "printed_page": 13
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 17 (trang in 14)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 17,
           "printed_page": 14
         }
@@ -44380,7 +44380,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "9 %",
           "raw": "compressibility: 9 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -44388,7 +44388,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "6 %",
           "raw": "compressibility: 6 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -44396,7 +44396,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "60 %",
           "raw": "recovery: 60 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -44404,7 +44404,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "61 %",
           "raw": "recovery: 61 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -44428,7 +44428,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "27.3 %",
           "raw": "creep_relaxation: 27.3 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -44436,7 +44436,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "45 %",
           "raw": "creep_relaxation: 45.0 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -44444,7 +44444,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "43.6 %",
           "raw": "creep_relaxation: 43.6 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -44452,7 +44452,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "60.5 %",
           "raw": "creep_relaxation: 60.5 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         }
       ],
@@ -44581,29 +44581,29 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf"
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf"
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 14 (trang in 11)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 14,
           "printed_page": 11
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 15 (trang in 12)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 15,
           "printed_page": 12
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 16 (trang in 13)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 16,
           "printed_page": 13
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 17 (trang in 14)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 17,
           "printed_page": 14
         }
@@ -44784,29 +44784,29 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf"
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf"
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 11 (trang in 8)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 11,
           "printed_page": 8
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 12 (trang in 9)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 12,
           "printed_page": 9
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 16 (trang in 13)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 16,
           "printed_page": 13
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 17 (trang in 14)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 17,
           "printed_page": 14
         }
@@ -44864,7 +44864,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "5 %",
           "raw": "compressibility: 5 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -44872,7 +44872,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "6 %",
           "raw": "compressibility: 6 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -44880,7 +44880,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "42 %",
           "raw": "recovery: 42 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -44888,7 +44888,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "50 %",
           "raw": "recovery: 50 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -44912,7 +44912,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "16.1 %",
           "raw": "creep_relaxation: 16.1 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -44920,7 +44920,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "42.7 %",
           "raw": "creep_relaxation: 42.7 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -44928,7 +44928,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "40.5 %",
           "raw": "creep_relaxation: 40.5 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -44936,7 +44936,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "68.8 %",
           "raw": "creep_relaxation: 68.8 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         }
       ],
@@ -45062,29 +45062,29 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf"
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf"
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 10 (trang in 7)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 10,
           "printed_page": 7
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 12 (trang in 9)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 12,
           "printed_page": 9
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 16 (trang in 13)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 16,
           "printed_page": 13
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 17 (trang in 14)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 17,
           "printed_page": 14
         }
@@ -45142,7 +45142,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "4 %",
           "raw": "compressibility: 4 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -45150,7 +45150,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "4 %",
           "raw": "compressibility: 4 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -45158,7 +45158,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "49 %",
           "raw": "recovery: 49 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -45166,7 +45166,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "46 %",
           "raw": "recovery: 46 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -45190,7 +45190,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "20.3 %",
           "raw": "creep_relaxation: 20.3 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -45198,7 +45198,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "44.5 %",
           "raw": "creep_relaxation: 44.5 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -45206,7 +45206,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "44.7 %",
           "raw": "creep_relaxation: 44.7 %",
-          "condition": "chiều dày mẫu (mm): 1.5, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.5, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         },
         {
@@ -45214,7 +45214,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "Chưa nêu phép thử",
           "value": "71.9 %",
           "raw": "creep_relaxation: 71.9 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 16 (trang in 13)."
         }
       ],
@@ -45340,23 +45340,23 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf"
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf"
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 26 (trang in 23)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 26,
           "printed_page": 23
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 27 (trang in 24)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 27,
           "printed_page": 24
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 28 (trang in 25)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 28,
           "printed_page": 25
         }
@@ -45414,7 +45414,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "45 %",
           "raw": "compressibility: 45 %",
-          "condition": "chiều dày mẫu (mm): 1.6, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.6, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 27 (trang in 24)."
         },
         {
@@ -45422,7 +45422,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "43 %",
           "raw": "compressibility: 43 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 27 (trang in 24)."
         },
         {
@@ -45430,7 +45430,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "11 %",
           "raw": "recovery: 11 %",
-          "condition": "chiều dày mẫu (mm): 1.6, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.6, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 27 (trang in 24)."
         },
         {
@@ -45438,7 +45438,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "12 %",
           "raw": "recovery: 12 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 27 (trang in 24)."
         },
         {
@@ -45462,7 +45462,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "7.3 %",
           "raw": "creep_relaxation: 7.3 %",
-          "condition": "chiều dày mẫu (mm): 1.6, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.6, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 27 (trang in 24)."
         },
         {
@@ -45470,7 +45470,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "12.4 %",
           "raw": "creep_relaxation: 12.4 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 27 (trang in 24)."
         },
         {
@@ -45478,7 +45478,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "10.7 %",
           "raw": "creep_relaxation: 10.7 %",
-          "condition": "chiều dày mẫu (mm): 1.6, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.6, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 27 (trang in 24)."
         },
         {
@@ -45486,7 +45486,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "14.4 %",
           "raw": "creep_relaxation: 14.4 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 27 (trang in 24)."
         }
       ],
@@ -45595,23 +45595,23 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf"
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf"
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 26 (trang in 23)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 26,
           "printed_page": 23
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 27 (trang in 24)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 27,
           "printed_page": 24
         },
         {
           "title": "VALQUA Gasket Catalogue ZY03 (2016.1) — PDF trang 28 (trang in 25)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/valqua/catalogue/source/Valwa.pdf",
+          "url": "https://justin.jp/home/wp-content/themes/justin_theme/pdf/product/valqua_item/en/pdf01.pdf",
           "pdf_page": 28,
           "printed_page": 25
         }
@@ -45669,7 +45669,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "42 %",
           "raw": "compressibility: 42 %",
-          "condition": "chiều dày mẫu (mm): 1.6, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.6, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 27 (trang in 24)."
         },
         {
@@ -45677,7 +45677,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "42 %",
           "raw": "compressibility: 42 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 27 (trang in 24)."
         },
         {
@@ -45685,7 +45685,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "12 %",
           "raw": "recovery: 12 %",
-          "condition": "chiều dày mẫu (mm): 1.6, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.6, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 27 (trang in 24)."
         },
         {
@@ -45693,7 +45693,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "13 %",
           "raw": "recovery: 13 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, ứng suất ép (MPa): 34.3",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 27 (trang in 24)."
         },
         {
@@ -45717,7 +45717,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "9.5 %",
           "raw": "creep_relaxation: 9.5 %",
-          "condition": "chiều dày mẫu (mm): 1.6, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.6, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 27 (trang in 24)."
         },
         {
@@ -45725,7 +45725,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "9.2 %",
           "raw": "creep_relaxation: 9.2 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 100, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 27 (trang in 24)."
         },
         {
@@ -45733,7 +45733,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "10.2 %",
           "raw": "creep_relaxation: 10.2 %",
-          "condition": "chiều dày mẫu (mm): 1.6, [object Object]",
+          "condition": "chiều dày mẫu (mm): 1.6, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 27 (trang in 24)."
         },
         {
@@ -45741,7 +45741,7 @@ window.ADDITIONAL_MATERIALS = {
           "standard": "JIS R 3453",
           "value": "16.4 %",
           "raw": "creep_relaxation: 16.4 %",
-          "condition": "chiều dày mẫu (mm): 3, [object Object]",
+          "condition": "chiều dày mẫu (mm): 3, nhiệt độ (°C): 200, thời gian (h): 22, ứng suất ép (MPa): 20.6",
           "basis": "Số đo phòng thí nghiệm, không phải giá trị quy định. Nguồn: PDF trang 27 (trang in 24)."
         }
       ],
@@ -45849,19 +45849,17 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 59 (trang in 58)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 59,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 59 (trang in 58) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 58
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 61 (trang in 60)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 61,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 61 (trang in 60) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 60
         }
       ],
@@ -46211,19 +46209,17 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 59 (trang in 58)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 59,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 59 (trang in 58) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 58
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 61 (trang in 60)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 61,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 61 (trang in 60) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 60
         }
       ],
@@ -46442,25 +46438,22 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 17 (trang in 16)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 17,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 17 (trang in 16) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 16
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 19 (trang in 18)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 19,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 19 (trang in 18) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 18
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 20 (trang in 19)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 20,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 20 (trang in 19) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 19
         }
       ],
@@ -46652,37 +46645,32 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 14 (trang in 13)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 14,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 14 (trang in 13) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 13
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 15 (trang in 14)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 15,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 15 (trang in 14) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 14
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 16 (trang in 15)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 16,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 16 (trang in 15) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 15
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 21 (trang in 20)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 21,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 21 (trang in 20) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 20
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 25 (trang in 24)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 25,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 25 (trang in 24) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 24
         }
       ],
@@ -47066,19 +47054,17 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 34 (trang in 33)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 34,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 34 (trang in 33) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 33
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 35 (trang in 34)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 35,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 35 (trang in 34) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 34
         }
       ],
@@ -47222,13 +47208,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 33 (trang in 32)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 33,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 33 (trang in 32) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 32
         }
       ],
@@ -47338,13 +47323,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 33 (trang in 32)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 33,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 33 (trang in 32) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 32
         }
       ],
@@ -47571,25 +47555,22 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 18 (trang in 17)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 18,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 18 (trang in 17) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 17
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 19 (trang in 18)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 19,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 19 (trang in 18) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 18
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 20 (trang in 19)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 20,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 20 (trang in 19) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 19
         }
       ],
@@ -47781,25 +47762,22 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 18 (trang in 17)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 18,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 18 (trang in 17) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 17
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 19 (trang in 18)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 19,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 19 (trang in 18) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 18
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 20 (trang in 19)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 20,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 20 (trang in 19) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 19
         }
       ],
@@ -47992,25 +47970,22 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 17 (trang in 16)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 17,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 17 (trang in 16) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 16
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 19 (trang in 18)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 19,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 19 (trang in 18) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 18
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 20 (trang in 19)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 20,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 20 (trang in 19) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 19
         }
       ],
@@ -48210,25 +48185,22 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 17 (trang in 16)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 17,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 17 (trang in 16) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 16
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 19 (trang in 18)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 19,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 19 (trang in 18) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 18
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 20 (trang in 19)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 20,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 20 (trang in 19) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 19
         }
       ],
@@ -48419,13 +48391,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 26 (trang in 25)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 26,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 26 (trang in 25) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 25
         }
       ],
@@ -48609,13 +48580,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 26 (trang in 25)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 26,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 26 (trang in 25) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 25
         }
       ],
@@ -48800,19 +48770,17 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 23 (trang in 22)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 23,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 23 (trang in 22) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 22
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 25 (trang in 24)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 25,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 25 (trang in 24) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 24
         }
       ],
@@ -49053,19 +49021,17 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 22 (trang in 21)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 22,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 22 (trang in 21) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 21
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 25 (trang in 24)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 25,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 25 (trang in 24) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 24
         }
       ],
@@ -49264,19 +49230,17 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 24 (trang in 23)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 24,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 24 (trang in 23) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 23
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 25 (trang in 24)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 25,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 25 (trang in 24) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 24
         }
       ],
@@ -49492,19 +49456,17 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 22 (trang in 21)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 22,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 22 (trang in 21) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 21
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 25 (trang in 24)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 25,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 25 (trang in 24) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 24
         }
       ],
@@ -49697,19 +49659,17 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 21 (trang in 20)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 21,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 21 (trang in 20) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 20
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 25 (trang in 24)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 25,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 25 (trang in 24) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 24
         }
       ],
@@ -50020,19 +49980,17 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 24 (trang in 23)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 24,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 24 (trang in 23) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 23
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 25 (trang in 24)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 25,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 25 (trang in 24) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 24
         }
       ],
@@ -50216,19 +50174,17 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 23 (trang in 22)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 23,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 23 (trang in 22) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 22
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 25 (trang in 24)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 25,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 25 (trang in 24) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 24
         }
       ],
@@ -50423,19 +50379,17 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 21 (trang in 20)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 21,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 21 (trang in 20) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 20
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 25 (trang in 24)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 25,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 25 (trang in 24) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 24
         }
       ],
@@ -50745,19 +50699,17 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 23 (trang in 22)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 23,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 23 (trang in 22) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 22
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 25 (trang in 24)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 25,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 25 (trang in 24) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 24
         }
       ],
@@ -50963,19 +50915,17 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 22 (trang in 21)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 22,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 22 (trang in 21) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 21
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 25 (trang in 24)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 25,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 25 (trang in 24) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 24
         }
       ],
@@ -51227,25 +51177,22 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 17 (trang in 16)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 17,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 17 (trang in 16) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 16
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 19 (trang in 18)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 19,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 19 (trang in 18) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 18
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 20 (trang in 19)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 20,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 20 (trang in 19) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 19
         }
       ],
@@ -51366,25 +51313,22 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 17 (trang in 16)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 17,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 17 (trang in 16) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 16
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 19 (trang in 18)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 19,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 19 (trang in 18) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 18
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 20 (trang in 19)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 20,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 20 (trang in 19) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 19
         }
       ],
@@ -51497,19 +51441,17 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 33 (trang in 32)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 33,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 33 (trang in 32) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 32
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 35 (trang in 34)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 35,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 35 (trang in 34) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 34
         }
       ],
@@ -51652,19 +51594,17 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://www.nichias.co.jp/products/gasket/",
       "sources": [
         {
-          "title": "NICHIAS Gaskets English Catalogue",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf"
+          "title": "NICHIAS Gaskets English Catalogue (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf"
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 33 (trang in 32)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 33,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 33 (trang in 32) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 32
         },
         {
-          "title": "NICHIAS Gaskets English Catalogue — PDF trang 35 (trang in 34)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/tombo/catalogue/source/TOMBO-Gaskets-English.pdf",
-          "pdf_page": 35,
+          "title": "NICHIAS Gaskets English Catalogue — PDF trang 35 (trang in 34) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.nichias.co.jp/cms/nichias/pdf/catalog/en/E03.pdf",
           "printed_page": 34
         }
       ],
@@ -51807,13 +51747,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://taehwa.onplusweb.com/TH3000",
       "sources": [
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf"
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files"
         },
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 8 (trang in 8)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf",
-          "pdf_page": 8,
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 8 (trang in 8) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files",
           "printed_page": 8
         }
       ],
@@ -53451,13 +53390,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://taehwa.onplusweb.com/TH3000W",
       "sources": [
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf"
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files"
         },
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 9 (trang in 9)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf",
-          "pdf_page": 9,
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 9 (trang in 9) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files",
           "printed_page": 9
         }
       ],
@@ -55098,13 +55036,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://taehwa.onplusweb.com/TH3200",
       "sources": [
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf"
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files"
         },
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 10 (trang in 10)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf",
-          "pdf_page": 10,
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 10 (trang in 10) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files",
           "printed_page": 10
         }
       ],
@@ -56733,13 +56670,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://taehwa.onplusweb.com/TH3200W",
       "sources": [
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf"
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files"
         },
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 11 (trang in 11)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf",
-          "pdf_page": 11,
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 11 (trang in 11) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files",
           "printed_page": 11
         }
       ],
@@ -58368,13 +58304,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://taehwa.onplusweb.com/TH3600",
       "sources": [
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf"
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files"
         },
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 12 (trang in 12)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf",
-          "pdf_page": 12,
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 12 (trang in 12) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files",
           "printed_page": 12
         }
       ],
@@ -58615,13 +58550,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://taehwa.onplusweb.com/TH3600W",
       "sources": [
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf"
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files"
         },
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 13 (trang in 13)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf",
-          "pdf_page": 13,
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 13 (trang in 13) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files",
           "printed_page": 13
         }
       ],
@@ -60250,13 +60184,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://taehwa.onplusweb.com/",
       "sources": [
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf"
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files"
         },
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 14 (trang in 14)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf",
-          "pdf_page": 14,
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 14 (trang in 14) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files",
           "printed_page": 14
         }
       ],
@@ -60384,13 +60317,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://taehwa.onplusweb.com/TH4000Series",
       "sources": [
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf"
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files"
         },
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 15 (trang in 15)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf",
-          "pdf_page": 15,
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 15 (trang in 15) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files",
           "printed_page": 15
         }
       ],
@@ -61978,13 +61910,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://taehwa.onplusweb.com/TH4000Series",
       "sources": [
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf"
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files"
         },
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 15 (trang in 15)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf",
-          "pdf_page": 15,
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 15 (trang in 15) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files",
           "printed_page": 15
         }
       ],
@@ -63572,13 +63503,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://taehwa.onplusweb.com/TH4000Series",
       "sources": [
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf"
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files"
         },
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 15 (trang in 15)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf",
-          "pdf_page": 15,
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 15 (trang in 15) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files",
           "printed_page": 15
         }
       ],
@@ -65166,13 +65096,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://taehwa.onplusweb.com/",
       "sources": [
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf"
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files"
         },
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 4 (trang in 4)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf",
-          "pdf_page": 4,
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 4 (trang in 4) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files",
           "printed_page": 4
         }
       ],
@@ -66676,13 +66605,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://taehwa.onplusweb.com/TH4010",
       "sources": [
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf"
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files"
         },
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 14 (trang in 14)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf",
-          "pdf_page": 14,
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 14 (trang in 14) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files",
           "printed_page": 14
         }
       ],
@@ -66813,13 +66741,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://taehwa.onplusweb.com/TH4027",
       "sources": [
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf"
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files"
         },
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 18 (trang in 18)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf",
-          "pdf_page": 18,
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 18 (trang in 18) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files",
           "printed_page": 18
         }
       ],
@@ -68322,13 +68249,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://taehwa.onplusweb.com/",
       "sources": [
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf"
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files"
         },
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 19 (trang in 19)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf",
-          "pdf_page": 19,
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 19 (trang in 19) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files",
           "printed_page": 19
         }
       ],
@@ -68548,13 +68474,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://taehwa.onplusweb.com/",
       "sources": [
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf"
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files"
         },
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 22 (trang in 22)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf",
-          "pdf_page": 22,
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 22 (trang in 22) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files",
           "printed_page": 22
         }
       ],
@@ -68683,13 +68608,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://taehwa.onplusweb.com/",
       "sources": [
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf"
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files"
         },
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 22 (trang in 22)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf",
-          "pdf_page": 22,
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 22 (trang in 22) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files",
           "printed_page": 22
         }
       ],
@@ -68818,13 +68742,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://taehwa.onplusweb.com/",
       "sources": [
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf"
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files"
         },
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 22 (trang in 22)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf",
-          "pdf_page": 22,
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 22 (trang in 22) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files",
           "printed_page": 22
         }
       ],
@@ -68953,13 +68876,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://taehwa.onplusweb.com/",
       "sources": [
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf"
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files"
         },
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 22 (trang in 22)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf",
-          "pdf_page": 22,
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 22 (trang in 22) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files",
           "printed_page": 22
         }
       ],
@@ -69088,13 +69010,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://taehwa.onplusweb.com/",
       "sources": [
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf"
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files"
         },
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 22 (trang in 22)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf",
-          "pdf_page": 22,
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 22 (trang in 22) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files",
           "printed_page": 22
         }
       ],
@@ -69223,13 +69144,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://taehwa.onplusweb.com/",
       "sources": [
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf"
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files"
         },
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 22 (trang in 22)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf",
-          "pdf_page": 22,
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 22 (trang in 22) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files",
           "printed_page": 22
         }
       ],
@@ -69358,13 +69278,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://taehwa.onplusweb.com/",
       "sources": [
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf"
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files"
         },
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 22 (trang in 22)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf",
-          "pdf_page": 22,
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 22 (trang in 22) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files",
           "printed_page": 22
         }
       ],
@@ -69493,13 +69412,12 @@ window.ADDITIONAL_MATERIALS = {
       "source_url": "https://taehwa.onplusweb.com/TH4000Series",
       "sources": [
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf"
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files"
         },
         {
-          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 15 (trang in 15)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/taehwa/catalogue/source/TAEHWA-Catalogue-Rev201805.pdf",
-          "pdf_page": 15,
+          "title": "TaeHwa Kalpa Seal Gasket Catalogue Rev.201805 — PDF trang 15 (trang in 15) (link mở ấn bản khác bản đã trích)",
+          "url": "https://www.komachine.com/en/companies/taehwa-kalpa-seal/files",
           "printed_page": 15
         }
       ],
@@ -71105,7 +71023,7 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "JEIL E&S - JES-SEAL catalogue (PDF người dùng cung cấp, 73 trang)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf"
+          "url": null
         }
       ],
       "tds_revision": "Chưa xác định phiên bản catalogue (chỉ trang JIC 4201-HT in Revised Date 04/03/2014)",
@@ -72898,7 +72816,7 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "JEIL E&S - JES-SEAL catalogue (PDF người dùng cung cấp, 73 trang)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf"
+          "url": null
         }
       ],
       "tds_revision": "Chưa xác định phiên bản catalogue (chỉ trang JIC 4201-HT in Revised Date 04/03/2014)",
@@ -74691,7 +74609,7 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "JEIL E&S - JES-SEAL catalogue (PDF người dùng cung cấp, 73 trang)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf"
+          "url": null
         }
       ],
       "tds_revision": "Chưa xác định phiên bản catalogue (chỉ trang JIC 4201-HT in Revised Date 04/03/2014)",
@@ -75001,7 +74919,7 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "JEIL E&S - JES-SEAL catalogue (PDF người dùng cung cấp, 73 trang)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf"
+          "url": null
         }
       ],
       "tds_revision": "Chưa xác định phiên bản catalogue (chỉ trang JIC 4201-HT in Revised Date 04/03/2014)",
@@ -76794,7 +76712,7 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "JEIL E&S - JES-SEAL catalogue (PDF người dùng cung cấp, 73 trang)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf"
+          "url": null
         }
       ],
       "tds_revision": "Chưa xác định phiên bản catalogue (chỉ trang JIC 4201-HT in Revised Date 04/03/2014)",
@@ -78587,7 +78505,7 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "JEIL E&S - JES-SEAL catalogue (PDF người dùng cung cấp, 73 trang)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf"
+          "url": null
         }
       ],
       "tds_revision": "Chưa xác định phiên bản catalogue (chỉ trang JIC 4201-HT in Revised Date 04/03/2014)",
@@ -80380,7 +80298,7 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "JEIL E&S - JES-SEAL catalogue (PDF người dùng cung cấp, 73 trang)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf"
+          "url": null
         }
       ],
       "tds_revision": "Chưa xác định phiên bản catalogue (chỉ trang JIC 4201-HT in Revised Date 04/03/2014)",
@@ -80661,7 +80579,7 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "JEIL E&S - JES-SEAL catalogue (PDF người dùng cung cấp, 73 trang)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf"
+          "url": null
         }
       ],
       "tds_revision": "Chưa xác định phiên bản catalogue (chỉ trang JIC 4201-HT in Revised Date 04/03/2014)",
@@ -80942,7 +80860,7 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "JEIL E&S - JES-SEAL catalogue (PDF người dùng cung cấp, 73 trang)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf"
+          "url": null
         }
       ],
       "tds_revision": "Chưa xác định phiên bản catalogue (chỉ trang JIC 4201-HT in Revised Date 04/03/2014)",
@@ -81223,7 +81141,7 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "JEIL E&S - JES-SEAL catalogue (PDF người dùng cung cấp, 73 trang)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf"
+          "url": null
         }
       ],
       "tds_revision": "Chưa xác định phiên bản catalogue (chỉ trang JIC 4201-HT in Revised Date 04/03/2014)",
@@ -81504,7 +81422,7 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "JEIL E&S - JES-SEAL catalogue (PDF người dùng cung cấp, 73 trang)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf"
+          "url": null
         }
       ],
       "tds_revision": "Chưa xác định phiên bản catalogue (chỉ trang JIC 4201-HT in Revised Date 04/03/2014)",
@@ -81785,7 +81703,7 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "JEIL E&S - JES-SEAL catalogue (PDF người dùng cung cấp, 73 trang)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf"
+          "url": null
         }
       ],
       "tds_revision": "Chưa xác định phiên bản catalogue (chỉ trang JIC 4201-HT in Revised Date 04/03/2014)",
@@ -83527,7 +83445,7 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "JEIL E&S - JES-SEAL catalogue (PDF người dùng cung cấp, 73 trang)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf"
+          "url": null
         }
       ],
       "tds_revision": "Chưa xác định phiên bản catalogue (chỉ trang JIC 4201-HT in Revised Date 04/03/2014)",
@@ -83777,7 +83695,7 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "JEIL E&S - JES-SEAL catalogue (PDF người dùng cung cấp, 73 trang)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf"
+          "url": null
         }
       ],
       "tds_revision": "Chưa xác định phiên bản catalogue (chỉ trang JIC 4201-HT in Revised Date 04/03/2014)",
@@ -84027,7 +83945,7 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "JEIL E&S - JES-SEAL catalogue (PDF người dùng cung cấp, 73 trang)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf"
+          "url": null
         }
       ],
       "tds_revision": "Chưa xác định phiên bản catalogue (chỉ trang JIC 4201-HT in Revised Date 04/03/2014)",
@@ -84277,7 +84195,7 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "JEIL E&S - JES-SEAL catalogue (PDF người dùng cung cấp, 73 trang)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf"
+          "url": null
         }
       ],
       "tds_revision": "Chưa xác định phiên bản catalogue (chỉ trang JIC 4201-HT in Revised Date 04/03/2014)",
@@ -84477,7 +84395,7 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "JEIL E&S - JES-SEAL catalogue (PDF người dùng cung cấp, 73 trang)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf"
+          "url": null
         }
       ],
       "tds_revision": "Chưa xác định phiên bản catalogue (chỉ trang JIC 4201-HT in Revised Date 04/03/2014)",
@@ -84628,7 +84546,7 @@ window.ADDITIONAL_MATERIALS = {
       "warnings": [
         "Dữ liệu lấy từ catalogue JEIL E&S (JES-SEAL) do người dùng cung cấp. Chưa xác minh thông số và chứng chỉ còn hiệu lực ở thời điểm hiện tại.",
         "Ứng dụng không tự kết luận vật liệu phù hợp (automatic_acceptance_enabled = false). Cần kỹ sư xác nhận thiết kế mặt bích, tải bu-lông và quy trình lắp.",
-        "Bất nhất nguồn được giữ nguyên: JIC8312 tensile strength printed 47.56 (13.7) has ambiguous units/equivalence; numeric normalized value null."
+        "Bất nhất trong nguồn: độ bền kéo của JIC8312 in là 47.56 (13.7), đơn vị và quy đổi không rõ nên không quy về một con số."
       ],
       "notes": [
         "Mã catalogue: JIC 8312 (model_key 8312).",
@@ -84687,7 +84605,7 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "JEIL E&S - JES-SEAL catalogue (PDF người dùng cung cấp, 73 trang)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf"
+          "url": null
         }
       ],
       "tds_revision": "Chưa xác định phiên bản catalogue (chỉ trang JIC 4201-HT in Revised Date 04/03/2014)",
@@ -84876,7 +84794,7 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "JEIL E&S - JES-SEAL catalogue (PDF người dùng cung cấp, 73 trang)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf"
+          "url": null
         }
       ],
       "tds_revision": "Chưa xác định phiên bản catalogue (chỉ trang JIC 4201-HT in Revised Date 04/03/2014)",
@@ -85332,7 +85250,7 @@ window.ADDITIONAL_MATERIALS = {
       "sources": [
         {
           "title": "JEIL E&S - JES-SEAL catalogue (PDF người dùng cung cấp, 73 trang)",
-          "url": "C:/Users/Admin/Documents/Codex/2026-10-14/b-n/outputs/database/sources/jeil/catalogue/source/JEIL-JES-SEAL.pdf"
+          "url": null
         }
       ],
       "tds_revision": "Chưa xác định phiên bản catalogue (chỉ trang JIC 4201-HT in Revised Date 04/03/2014)",
@@ -86637,7 +86555,7 @@ window.ADDITIONAL_MATERIALS = {
         "Hạn chế của gói dữ liệu: Ammonium carbamide is in medium list; no saved grade response. Keep unknown, not unsuitable.",
         "Hạn chế của gói dữ liệu: Brochure chart images are not digitized. Numeric profiles come directly from archived selector responses and have different source/query scope.",
         "Hạn chế của gói dữ liệu: TDS claims, planned approvals, web links and downloaded PDFs are separate. Certificate validity has not been verified.",
-        "Hạn chế của gói dữ liệu: TDS text parsing retains raw rows and thickness mapping status. Slash-separated alternatives and unresolved values stay null; test data is not a process-pressure rating.",
+        "Hạn chế của dữ liệu: bảng TDS được giữ nguyên theo hàng gốc. Ô ghi nhiều giá trị cách nhau bằng dấu \"/\" hoặc chưa rõ độ dày thì không quy về một con số. Số liệu thử nghiệm không phải áp suất làm việc cho phép.",
         "Hạn chế của gói dữ liệu: Unmodified family brochures and original selector response files may mention excluded products. They are source evidence only; the products array and filtered mapping files are the complete import allowlist."
       ],
       "notes": [
@@ -87652,7 +87570,7 @@ window.ADDITIONAL_MATERIALS = {
         "Hạn chế của gói dữ liệu: Ammonium carbamide is in medium list; no saved grade response. Keep unknown, not unsuitable.",
         "Hạn chế của gói dữ liệu: Brochure chart images are not digitized. Numeric profiles come directly from archived selector responses and have different source/query scope.",
         "Hạn chế của gói dữ liệu: TDS claims, planned approvals, web links and downloaded PDFs are separate. Certificate validity has not been verified.",
-        "Hạn chế của gói dữ liệu: TDS text parsing retains raw rows and thickness mapping status. Slash-separated alternatives and unresolved values stay null; test data is not a process-pressure rating.",
+        "Hạn chế của dữ liệu: bảng TDS được giữ nguyên theo hàng gốc. Ô ghi nhiều giá trị cách nhau bằng dấu \"/\" hoặc chưa rõ độ dày thì không quy về một con số. Số liệu thử nghiệm không phải áp suất làm việc cho phép.",
         "Hạn chế của gói dữ liệu: Unmodified family brochures and original selector response files may mention excluded products. They are source evidence only; the products array and filtered mapping files are the complete import allowlist."
       ],
       "notes": [
@@ -87662,7 +87580,7 @@ window.ADDITIONAL_MATERIALS = {
         "Thông số vật lý là giá trị điển hình của mẫu theo TDS, không phải giới hạn áp suất trong đường ống.",
         "Chưa nội suy hoặc số hóa biểu đồ áp suất–nhiệt độ từ brochure; cần dữ liệu ứng dụng tương ứng hoặc novaDISC.",
         "Chiều dày mẫu thử trong TDS: 0.5 / 1 / 1.5 / 2 / 3 mm. Chiều dày thử không áp chung cho mọi chiều dày cung cấp.",
-        "Tên grade trong novaDISC: [object Object].",
+        "Tên grade trong novaDISC: novaform 2300.",
         "ID cũ trong ứng dụng: f-novapress-850.",
         "Trường chưa có dữ liệu: universal_pressure_limit_not_published_or_not_normalized."
       ],
@@ -88679,7 +88597,7 @@ window.ADDITIONAL_MATERIALS = {
         "Hạn chế của gói dữ liệu: Ammonium carbamide is in medium list; no saved grade response. Keep unknown, not unsuitable.",
         "Hạn chế của gói dữ liệu: Brochure chart images are not digitized. Numeric profiles come directly from archived selector responses and have different source/query scope.",
         "Hạn chế của gói dữ liệu: TDS claims, planned approvals, web links and downloaded PDFs are separate. Certificate validity has not been verified.",
-        "Hạn chế của gói dữ liệu: TDS text parsing retains raw rows and thickness mapping status. Slash-separated alternatives and unresolved values stay null; test data is not a process-pressure rating.",
+        "Hạn chế của dữ liệu: bảng TDS được giữ nguyên theo hàng gốc. Ô ghi nhiều giá trị cách nhau bằng dấu \"/\" hoặc chưa rõ độ dày thì không quy về một con số. Số liệu thử nghiệm không phải áp suất làm việc cho phép.",
         "Hạn chế của gói dữ liệu: Unmodified family brochures and original selector response files may mention excluded products. They are source evidence only; the products array and filtered mapping files are the complete import allowlist."
       ],
       "notes": [
@@ -89672,7 +89590,7 @@ window.ADDITIONAL_MATERIALS = {
         "Hạn chế của gói dữ liệu: Ammonium carbamide is in medium list; no saved grade response. Keep unknown, not unsuitable.",
         "Hạn chế của gói dữ liệu: Brochure chart images are not digitized. Numeric profiles come directly from archived selector responses and have different source/query scope.",
         "Hạn chế của gói dữ liệu: TDS claims, planned approvals, web links and downloaded PDFs are separate. Certificate validity has not been verified.",
-        "Hạn chế của gói dữ liệu: TDS text parsing retains raw rows and thickness mapping status. Slash-separated alternatives and unresolved values stay null; test data is not a process-pressure rating.",
+        "Hạn chế của dữ liệu: bảng TDS được giữ nguyên theo hàng gốc. Ô ghi nhiều giá trị cách nhau bằng dấu \"/\" hoặc chưa rõ độ dày thì không quy về một con số. Số liệu thử nghiệm không phải áp suất làm việc cho phép.",
         "Hạn chế của gói dữ liệu: Unmodified family brochures and original selector response files may mention excluded products. They are source evidence only; the products array and filtered mapping files are the complete import allowlist."
       ],
       "notes": [
@@ -90577,7 +90495,7 @@ window.ADDITIONAL_MATERIALS = {
         "Hạn chế của gói dữ liệu: Ammonium carbamide is in medium list; no saved grade response. Keep unknown, not unsuitable.",
         "Hạn chế của gói dữ liệu: Brochure chart images are not digitized. Numeric profiles come directly from archived selector responses and have different source/query scope.",
         "Hạn chế của gói dữ liệu: TDS claims, planned approvals, web links and downloaded PDFs are separate. Certificate validity has not been verified.",
-        "Hạn chế của gói dữ liệu: TDS text parsing retains raw rows and thickness mapping status. Slash-separated alternatives and unresolved values stay null; test data is not a process-pressure rating.",
+        "Hạn chế của dữ liệu: bảng TDS được giữ nguyên theo hàng gốc. Ô ghi nhiều giá trị cách nhau bằng dấu \"/\" hoặc chưa rõ độ dày thì không quy về một con số. Số liệu thử nghiệm không phải áp suất làm việc cho phép.",
         "Hạn chế của gói dữ liệu: Unmodified family brochures and original selector response files may mention excluded products. They are source evidence only; the products array and filtered mapping files are the complete import allowlist."
       ],
       "notes": [
@@ -90588,7 +90506,7 @@ window.ADDITIONAL_MATERIALS = {
         "Chưa nội suy hoặc số hóa biểu đồ áp suất–nhiệt độ từ brochure; cần dữ liệu ứng dụng tương ứng hoặc novaDISC.",
         "Chiều dày mẫu thử trong TDS: 0.5 / 1 / 1.5 / 2 / 3 mm. Chiều dày thử không áp chung cho mọi chiều dày cung cấp.",
         "ID cũ trong ứng dụng: f-novapress-multi-ii.",
-        "Biến thể: {\"title\":\"novapress MULTI II EG\",\"description\":\"Tùy chọn lưới thép không gỉ theo yêu cầu.\",\"source\":{\"url\":\"https://www.frenzelit.com/en/products/gaskets/gasket-materials/novapress-gasket-materials\",\"title\":\"Frenzelit novapress\",\"pdf_page\":null,\"revision\":null},\"independent_tds_found\":false}.",
+        "Biến thể novapress MULTI II EG: Tùy chọn lưới thép không gỉ theo yêu cầu. Chưa tìm thấy TDS riêng. (Nguồn: Frenzelit novapress)",
         "Trường chưa có dữ liệu: universal_pressure_limit_not_published_or_not_normalized."
       ],
       "source_conflicts": [],
@@ -91252,7 +91170,7 @@ window.ADDITIONAL_MATERIALS = {
         "Hạn chế của gói dữ liệu: Ammonium carbamide is in medium list; no saved grade response. Keep unknown, not unsuitable.",
         "Hạn chế của gói dữ liệu: Brochure chart images are not digitized. Numeric profiles come directly from archived selector responses and have different source/query scope.",
         "Hạn chế của gói dữ liệu: TDS claims, planned approvals, web links and downloaded PDFs are separate. Certificate validity has not been verified.",
-        "Hạn chế của gói dữ liệu: TDS text parsing retains raw rows and thickness mapping status. Slash-separated alternatives and unresolved values stay null; test data is not a process-pressure rating.",
+        "Hạn chế của dữ liệu: bảng TDS được giữ nguyên theo hàng gốc. Ô ghi nhiều giá trị cách nhau bằng dấu \"/\" hoặc chưa rõ độ dày thì không quy về một con số. Số liệu thử nghiệm không phải áp suất làm việc cho phép.",
         "Hạn chế của gói dữ liệu: Unmodified family brochures and original selector response files may mention excluded products. They are source evidence only; the products array and filtered mapping files are the complete import allowlist."
       ],
       "notes": [
@@ -91557,7 +91475,7 @@ window.ADDITIONAL_MATERIALS = {
         "Hạn chế của gói dữ liệu: Ammonium carbamide is in medium list; no saved grade response. Keep unknown, not unsuitable.",
         "Hạn chế của gói dữ liệu: Brochure chart images are not digitized. Numeric profiles come directly from archived selector responses and have different source/query scope.",
         "Hạn chế của gói dữ liệu: TDS claims, planned approvals, web links and downloaded PDFs are separate. Certificate validity has not been verified.",
-        "Hạn chế của gói dữ liệu: TDS text parsing retains raw rows and thickness mapping status. Slash-separated alternatives and unresolved values stay null; test data is not a process-pressure rating.",
+        "Hạn chế của dữ liệu: bảng TDS được giữ nguyên theo hàng gốc. Ô ghi nhiều giá trị cách nhau bằng dấu \"/\" hoặc chưa rõ độ dày thì không quy về một con số. Số liệu thử nghiệm không phải áp suất làm việc cho phép.",
         "Hạn chế của gói dữ liệu: Unmodified family brochures and original selector response files may mention excluded products. They are source evidence only; the products array and filtered mapping files are the complete import allowlist."
       ],
       "notes": [
@@ -91569,7 +91487,7 @@ window.ADDITIONAL_MATERIALS = {
         "Mâu thuẫn nguồn: TDS 11.11.2025 ghi FDA, EG 1935/2004 và TA Luft là coming soon; brochure và trang sản phẩm liệt kê FDA/EG. Chứng nhận cần kiểm tra riêng, không tự kết luận đạt.",
         "Chiều dày mẫu thử trong TDS: 2 mm. Chiều dày thử không áp chung cho mọi chiều dày cung cấp.",
         "ID cũ trong ứng dụng: f-novaone-blue.",
-        "Phạm vi ứng dụng (nguồn): {\"minimum_c\":-100,\"maximum_c\":260,\"kind\":\"manufacturer_application_temperature_range\",\"scope\":\"Approximate application range; chemical medium and joint conditions still required.\",\"source\":{\"url\":\"https://www.frenzelit.com/fileadmin/fileadmin/produkte/dichtungen/novaone/BLUE/de_en/Brochure_novaone_BLUE_EN.pdf\",\"title\":\"Brochure novaone® BLUE\",\"pdf_page\":2,\"revision\":null,\"sha256\":\"a4fa04d751c27df34b86260aa93523a21d56c910382654a35eb4bb8ad5995571\"}}",
+        "Phạm vi ứng dụng theo hãng: -100 … 260 °C. Dải ứng dụng gần đúng; vẫn phải xét môi chất và điều kiện mối ghép. (Nguồn: Brochure novaone® BLUE, trang 2)",
         "Trường chưa có dữ liệu: universal_pressure_limit_not_published_or_not_normalized."
       ],
       "source_conflicts": [
@@ -92161,7 +92079,7 @@ window.ADDITIONAL_MATERIALS = {
         "Hạn chế của gói dữ liệu: Ammonium carbamide is in medium list; no saved grade response. Keep unknown, not unsuitable.",
         "Hạn chế của gói dữ liệu: Brochure chart images are not digitized. Numeric profiles come directly from archived selector responses and have different source/query scope.",
         "Hạn chế của gói dữ liệu: TDS claims, planned approvals, web links and downloaded PDFs are separate. Certificate validity has not been verified.",
-        "Hạn chế của gói dữ liệu: TDS text parsing retains raw rows and thickness mapping status. Slash-separated alternatives and unresolved values stay null; test data is not a process-pressure rating.",
+        "Hạn chế của dữ liệu: bảng TDS được giữ nguyên theo hàng gốc. Ô ghi nhiều giá trị cách nhau bằng dấu \"/\" hoặc chưa rõ độ dày thì không quy về một con số. Số liệu thử nghiệm không phải áp suất làm việc cho phép.",
         "Hạn chế của gói dữ liệu: Unmodified family brochures and original selector response files may mention excluded products. They are source evidence only; the products array and filtered mapping files are the complete import allowlist."
       ],
       "notes": [
@@ -92173,7 +92091,7 @@ window.ADDITIONAL_MATERIALS = {
         "Trang hiện tại mô tả khoảng 250 °C; brochure cũ mô tả tối đa 300 °C. Giữ hai giá trị và xuất xứ riêng, không coi 300 °C là giới hạn kết hợp áp suất.",
         "Chiều dày mẫu thử trong TDS: 2 mm. Chiều dày thử không áp chung cho mọi chiều dày cung cấp.",
         "ID cũ trong ứng dụng: f-novatec-premium-xp.",
-        "Phạm vi ứng dụng (nguồn): {\"maximum_c\":300,\"kind\":\"brochure_maximum\",\"scope\":\"General applications, not combined p/T envelope; live web page describes approx. 250 °C.\",\"source\":{\"url\":\"https://www.frenzelit.com/fileadmin/produkte/dichtungen/novatec/premium_xp/de_en/novatec_PREMIUM_XP_brochure_en.pdf\",\"title\":\"Brochure novatec® PREMIUM XP\",\"pdf_page\":3,\"revision\":null,\"sha256\":\"df4f82fa70a28d4a3d653e02aeef2366044f536bc6bc96c0474714da7b7ef702\"}}",
+        "Phạm vi ứng dụng theo hãng: tối đa 300 °C. Ứng dụng chung, không phải vùng kết hợp áp suất – nhiệt độ; trang web của hãng ghi khoảng 250 °C. (Nguồn: Brochure novatec® PREMIUM XP, trang 3)",
         "Trường chưa có dữ liệu: universal_pressure_limit_not_published_or_not_normalized."
       ],
       "source_conflicts": [
@@ -92813,7 +92731,7 @@ window.ADDITIONAL_MATERIALS = {
         "Hạn chế của gói dữ liệu: Ammonium carbamide is in medium list; no saved grade response. Keep unknown, not unsuitable.",
         "Hạn chế của gói dữ liệu: Brochure chart images are not digitized. Numeric profiles come directly from archived selector responses and have different source/query scope.",
         "Hạn chế của gói dữ liệu: TDS claims, planned approvals, web links and downloaded PDFs are separate. Certificate validity has not been verified.",
-        "Hạn chế của gói dữ liệu: TDS text parsing retains raw rows and thickness mapping status. Slash-separated alternatives and unresolved values stay null; test data is not a process-pressure rating.",
+        "Hạn chế của dữ liệu: bảng TDS được giữ nguyên theo hàng gốc. Ô ghi nhiều giá trị cách nhau bằng dấu \"/\" hoặc chưa rõ độ dày thì không quy về một con số. Số liệu thử nghiệm không phải áp suất làm việc cho phép.",
         "Hạn chế của gói dữ liệu: Unmodified family brochures and original selector response files may mention excluded products. They are source evidence only; the products array and filtered mapping files are the complete import allowlist."
       ],
       "notes": [
@@ -92824,10 +92742,10 @@ window.ADDITIONAL_MATERIALS = {
         "Chưa nội suy hoặc số hóa biểu đồ áp suất–nhiệt độ từ brochure; cần dữ liệu ứng dụng tương ứng hoặc novaDISC.",
         "Khoảng nhiệt độ chung của họ novaphit trên trang hãng; brochure SSTC/MST ghi -200 đến 550 °C. Phạm vi môi chất/điều kiện cụ thể phải đối chiếu riêng.",
         "Chiều dày mẫu thử trong TDS: 2 / 3 mm. Chiều dày thử không áp chung cho mọi chiều dày cung cấp.",
-        "Tên grade trong novaDISC: [object Object].",
+        "Tên grade trong novaDISC: MST / XP.",
         "ID cũ trong ứng dụng: f-novaphit-mst.",
-        "Phạm vi ứng dụng (nguồn): {\"minimum_c\":-270,\"maximum_c\":550,\"kind\":\"family_application_range\",\"scope\":\"Family claim on live manufacturer page; actual medium, oxidation, thickness and flange conditions required.\",\"source\":{\"url\":\"https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit\",\"title\":\"Frenzelit novaphit\",\"pdf_page\":null,\"revision\":null}}",
-        "Phạm vi ứng dụng (nguồn): {\"pressure_max_bar\":250,\"kind\":\"manufacturer_internal_pressure_claim\",\"scope\":\"MST product description; temperature/thickness/joint combination not specified by this scalar.\",\"source\":{\"url\":\"https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit\",\"title\":\"Frenzelit novaphit\",\"pdf_page\":null,\"revision\":null}}"
+        "Phạm vi ứng dụng theo hãng: -270 … 550 °C. Hãng công bố cho cả họ trên trang web; phải xét môi chất, oxy hóa, độ dày và điều kiện mặt bích thực tế. (Nguồn: Frenzelit novaphit)",
+        "Phạm vi ứng dụng theo hãng: tối đa 250 bar. Theo mô tả sản phẩm MST; con số này không nêu nhiệt độ, độ dày và mối ghép đi kèm. (Nguồn: Frenzelit novaphit)"
       ],
       "source_conflicts": [
         {
@@ -93758,7 +93676,7 @@ window.ADDITIONAL_MATERIALS = {
         "Hạn chế của gói dữ liệu: Ammonium carbamide is in medium list; no saved grade response. Keep unknown, not unsuitable.",
         "Hạn chế của gói dữ liệu: Brochure chart images are not digitized. Numeric profiles come directly from archived selector responses and have different source/query scope.",
         "Hạn chế của gói dữ liệu: TDS claims, planned approvals, web links and downloaded PDFs are separate. Certificate validity has not been verified.",
-        "Hạn chế của gói dữ liệu: TDS text parsing retains raw rows and thickness mapping status. Slash-separated alternatives and unresolved values stay null; test data is not a process-pressure rating.",
+        "Hạn chế của dữ liệu: bảng TDS được giữ nguyên theo hàng gốc. Ô ghi nhiều giá trị cách nhau bằng dấu \"/\" hoặc chưa rõ độ dày thì không quy về một con số. Số liệu thử nghiệm không phải áp suất làm việc cho phép.",
         "Hạn chế của gói dữ liệu: Unmodified family brochures and original selector response files may mention excluded products. They are source evidence only; the products array and filtered mapping files are the complete import allowlist."
       ],
       "notes": [
@@ -93769,10 +93687,10 @@ window.ADDITIONAL_MATERIALS = {
         "Chưa nội suy hoặc số hóa biểu đồ áp suất–nhiệt độ từ brochure; cần dữ liệu ứng dụng tương ứng hoặc novaDISC.",
         "Khoảng nhiệt độ chung của họ novaphit trên trang hãng; brochure SSTC/MST ghi -200 đến 550 °C. Phạm vi môi chất/điều kiện cụ thể phải đối chiếu riêng.",
         "Chiều dày mẫu thử trong TDS: 1 / 1.6 / 2 / 3 mm. Chiều dày thử không áp chung cho mọi chiều dày cung cấp.",
-        "Tên grade trong novaDISC: [object Object].",
+        "Tên grade trong novaDISC: TA-L / XP.",
         "ID cũ trong ứng dụng: f-novaphit-sstc-ta-l.",
-        "Biến thể: {\"title\":\"novaphit SSTC TA-L XP\",\"description\":\"Công nghệ XP tùy chọn; phạm vi độ dày/điều kiện theo trang hãng, không tạo SKU độc lập.\",\"source\":{\"url\":\"https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit\",\"title\":\"Frenzelit novaphit\",\"pdf_page\":null,\"revision\":null},\"independent_tds_found\":false}.",
-        "Phạm vi ứng dụng (nguồn): {\"minimum_c\":-270,\"maximum_c\":550,\"kind\":\"family_application_range\",\"scope\":\"Family claim on live manufacturer page; actual medium, oxidation, thickness and flange conditions required.\",\"source\":{\"url\":\"https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit\",\"title\":\"Frenzelit novaphit\",\"pdf_page\":null,\"revision\":null}}",
+        "Biến thể novaphit SSTC TA-L XP: Công nghệ XP tùy chọn; phạm vi độ dày/điều kiện theo trang hãng. Chưa tìm thấy TDS riêng. (Nguồn: Frenzelit novaphit)",
+        "Phạm vi ứng dụng theo hãng: -270 … 550 °C. Hãng công bố cho cả họ trên trang web; phải xét môi chất, oxy hóa, độ dày và điều kiện mặt bích thực tế. (Nguồn: Frenzelit novaphit)",
         "Trường chưa có dữ liệu: universal_pressure_limit_not_published_or_not_normalized."
       ],
       "source_conflicts": [
@@ -94635,7 +94553,7 @@ window.ADDITIONAL_MATERIALS = {
         "Hạn chế của gói dữ liệu: Ammonium carbamide is in medium list; no saved grade response. Keep unknown, not unsuitable.",
         "Hạn chế của gói dữ liệu: Brochure chart images are not digitized. Numeric profiles come directly from archived selector responses and have different source/query scope.",
         "Hạn chế của gói dữ liệu: TDS claims, planned approvals, web links and downloaded PDFs are separate. Certificate validity has not been verified.",
-        "Hạn chế của gói dữ liệu: TDS text parsing retains raw rows and thickness mapping status. Slash-separated alternatives and unresolved values stay null; test data is not a process-pressure rating.",
+        "Hạn chế của dữ liệu: bảng TDS được giữ nguyên theo hàng gốc. Ô ghi nhiều giá trị cách nhau bằng dấu \"/\" hoặc chưa rõ độ dày thì không quy về một con số. Số liệu thử nghiệm không phải áp suất làm việc cho phép.",
         "Hạn chế của gói dữ liệu: Unmodified family brochures and original selector response files may mention excluded products. They are source evidence only; the products array and filtered mapping files are the complete import allowlist."
       ],
       "notes": [
@@ -94646,10 +94564,10 @@ window.ADDITIONAL_MATERIALS = {
         "Chưa nội suy hoặc số hóa biểu đồ áp suất–nhiệt độ từ brochure; cần dữ liệu ứng dụng tương ứng hoặc novaDISC.",
         "Khoảng nhiệt độ chung của họ novaphit trên trang hãng; brochure SSTC/MST ghi -200 đến 550 °C. Phạm vi môi chất/điều kiện cụ thể phải đối chiếu riêng.",
         "Chiều dày mẫu thử trong TDS: 1 / 1.5 / 2 / 3 mm. Chiều dày thử không áp chung cho mọi chiều dày cung cấp.",
-        "Tên grade trong novaDISC: [object Object].",
+        "Tên grade trong novaDISC: SSTC / XP.",
         "ID cũ trong ứng dụng: f-novaphit-sstc.",
-        "Biến thể: {\"title\":\"novaphit SSTC XP\",\"description\":\"Công nghệ XP tùy chọn; phạm vi độ dày/điều kiện theo trang hãng, không tạo SKU độc lập.\",\"source\":{\"url\":\"https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit\",\"title\":\"Frenzelit novaphit\",\"pdf_page\":null,\"revision\":null},\"independent_tds_found\":false}.",
-        "Phạm vi ứng dụng (nguồn): {\"minimum_c\":-270,\"maximum_c\":550,\"kind\":\"family_application_range\",\"scope\":\"Family claim on live manufacturer page; actual medium, oxidation, thickness and flange conditions required.\",\"source\":{\"url\":\"https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit\",\"title\":\"Frenzelit novaphit\",\"pdf_page\":null,\"revision\":null}}",
+        "Biến thể novaphit SSTC XP: Công nghệ XP tùy chọn; phạm vi độ dày/điều kiện theo trang hãng. Chưa tìm thấy TDS riêng. (Nguồn: Frenzelit novaphit)",
+        "Phạm vi ứng dụng theo hãng: -270 … 550 °C. Hãng công bố cho cả họ trên trang web; phải xét môi chất, oxy hóa, độ dày và điều kiện mặt bích thực tế. (Nguồn: Frenzelit novaphit)",
         "Trường chưa có dữ liệu: universal_pressure_limit_not_published_or_not_normalized."
       ],
       "source_conflicts": [
@@ -95034,7 +94952,7 @@ window.ADDITIONAL_MATERIALS = {
         "Hạn chế của gói dữ liệu: Ammonium carbamide is in medium list; no saved grade response. Keep unknown, not unsuitable.",
         "Hạn chế của gói dữ liệu: Brochure chart images are not digitized. Numeric profiles come directly from archived selector responses and have different source/query scope.",
         "Hạn chế của gói dữ liệu: TDS claims, planned approvals, web links and downloaded PDFs are separate. Certificate validity has not been verified.",
-        "Hạn chế của gói dữ liệu: TDS text parsing retains raw rows and thickness mapping status. Slash-separated alternatives and unresolved values stay null; test data is not a process-pressure rating.",
+        "Hạn chế của dữ liệu: bảng TDS được giữ nguyên theo hàng gốc. Ô ghi nhiều giá trị cách nhau bằng dấu \"/\" hoặc chưa rõ độ dày thì không quy về một con số. Số liệu thử nghiệm không phải áp suất làm việc cho phép.",
         "Hạn chế của gói dữ liệu: Unmodified family brochures and original selector response files may mention excluded products. They are source evidence only; the products array and filtered mapping files are the complete import allowlist."
       ],
       "notes": [
@@ -95047,9 +94965,9 @@ window.ADDITIONAL_MATERIALS = {
         "Thiết kế chuyên dụng cho nắp đóng oval bình áp lực/hơi; hãng ghi khoảng 150 bar tùy độ dày, kiểm tra VdTÜV Gasket 100 lớp d.",
         "Chiều dày mẫu thử trong TDS: 2 mm. Chiều dày thử không áp chung cho mọi chiều dày cung cấp.",
         "ID cũ trong ứng dụng: f-novaphit-sstc-trd-401.",
-        "Biến thể: {\"title\":\"novaphit SSTC TRD 401 XP\",\"description\":\"Công nghệ XP tùy chọn; phạm vi độ dày/điều kiện theo trang hãng, không tạo SKU độc lập.\",\"source\":{\"url\":\"https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit\",\"title\":\"Frenzelit novaphit\",\"pdf_page\":null,\"revision\":null},\"independent_tds_found\":false}.",
-        "Phạm vi ứng dụng (nguồn): {\"minimum_c\":-270,\"maximum_c\":550,\"kind\":\"family_application_range\",\"scope\":\"Family claim on live manufacturer page; actual medium, oxidation, thickness and flange conditions required.\",\"source\":{\"url\":\"https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit\",\"title\":\"Frenzelit novaphit\",\"pdf_page\":null,\"revision\":null}}",
-        "Phạm vi ứng dụng (nguồn): {\"pressure_max_bar\":150,\"temperature_max_c\":550,\"kind\":\"conditional_application_claim\",\"scope\":\"Approx. 150 bar for oval closure lid gaskets, depending on gasket thickness; do not treat as rectangular combined p/T rating.\",\"source\":{\"url\":\"https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit\",\"title\":\"Frenzelit novaphit\",\"pdf_page\":null,\"revision\":null}}",
+        "Biến thể novaphit SSTC TRD 401 XP: Công nghệ XP tùy chọn; phạm vi độ dày/điều kiện theo trang hãng. Chưa tìm thấy TDS riêng. (Nguồn: Frenzelit novaphit)",
+        "Phạm vi ứng dụng theo hãng: -270 … 550 °C. Hãng công bố cho cả họ trên trang web; phải xét môi chất, oxy hóa, độ dày và điều kiện mặt bích thực tế. (Nguồn: Frenzelit novaphit)",
+        "Phạm vi ứng dụng theo hãng: tối đa 150 bar; tối đa 550 °C. Khoảng 150 bar cho gioăng nắp cửa hình oval, tùy độ dày gioăng; không dùng như giới hạn kết hợp áp suất – nhiệt độ. (Nguồn: Frenzelit novaphit)",
         "Trường chưa có dữ liệu: individual_product_image."
       ],
       "source_conflicts": [],
@@ -95670,7 +95588,7 @@ window.ADDITIONAL_MATERIALS = {
         "Hạn chế của gói dữ liệu: Ammonium carbamide is in medium list; no saved grade response. Keep unknown, not unsuitable.",
         "Hạn chế của gói dữ liệu: Brochure chart images are not digitized. Numeric profiles come directly from archived selector responses and have different source/query scope.",
         "Hạn chế của gói dữ liệu: TDS claims, planned approvals, web links and downloaded PDFs are separate. Certificate validity has not been verified.",
-        "Hạn chế của gói dữ liệu: TDS text parsing retains raw rows and thickness mapping status. Slash-separated alternatives and unresolved values stay null; test data is not a process-pressure rating.",
+        "Hạn chế của dữ liệu: bảng TDS được giữ nguyên theo hàng gốc. Ô ghi nhiều giá trị cách nhau bằng dấu \"/\" hoặc chưa rõ độ dày thì không quy về một con số. Số liệu thử nghiệm không phải áp suất làm việc cho phép.",
         "Hạn chế của gói dữ liệu: Unmodified family brochures and original selector response files may mention excluded products. They are source evidence only; the products array and filtered mapping files are the complete import allowlist."
       ],
       "notes": [
@@ -95682,8 +95600,8 @@ window.ADDITIONAL_MATERIALS = {
         "Khoảng nhiệt độ chung của họ novaphit trên trang hãng; brochure SSTC/MST ghi -200 đến 550 °C. Phạm vi môi chất/điều kiện cụ thể phải đối chiếu riêng.",
         "Chiều dày mẫu thử trong TDS: 0.5 / 0.75 / 1 / 2 mm. Chiều dày thử không áp chung cho mọi chiều dày cung cấp.",
         "ID cũ trong ứng dụng: f-novaphit-400.",
-        "Biến thể: {\"title\":\"novaphit 400 XP\",\"description\":\"Công nghệ XP tùy chọn; phạm vi độ dày/điều kiện theo trang hãng, không tạo SKU độc lập.\",\"source\":{\"url\":\"https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit\",\"title\":\"Frenzelit novaphit\",\"pdf_page\":null,\"revision\":null},\"independent_tds_found\":false}.",
-        "Phạm vi ứng dụng (nguồn): {\"minimum_c\":-270,\"maximum_c\":550,\"kind\":\"family_application_range\",\"scope\":\"Family claim on live manufacturer page; actual medium, oxidation, thickness and flange conditions required.\",\"source\":{\"url\":\"https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit\",\"title\":\"Frenzelit novaphit\",\"pdf_page\":null,\"revision\":null}}",
+        "Biến thể novaphit 400 XP: Công nghệ XP tùy chọn; phạm vi độ dày/điều kiện theo trang hãng. Chưa tìm thấy TDS riêng. (Nguồn: Frenzelit novaphit)",
+        "Phạm vi ứng dụng theo hãng: -270 … 550 °C. Hãng công bố cho cả họ trên trang web; phải xét môi chất, oxy hóa, độ dày và điều kiện mặt bích thực tế. (Nguồn: Frenzelit novaphit)",
         "Trường chưa có dữ liệu: universal_pressure_limit_not_published_or_not_normalized."
       ],
       "source_conflicts": [],
@@ -96140,7 +96058,7 @@ window.ADDITIONAL_MATERIALS = {
         "Hạn chế của gói dữ liệu: Ammonium carbamide is in medium list; no saved grade response. Keep unknown, not unsuitable.",
         "Hạn chế của gói dữ liệu: Brochure chart images are not digitized. Numeric profiles come directly from archived selector responses and have different source/query scope.",
         "Hạn chế của gói dữ liệu: TDS claims, planned approvals, web links and downloaded PDFs are separate. Certificate validity has not been verified.",
-        "Hạn chế của gói dữ liệu: TDS text parsing retains raw rows and thickness mapping status. Slash-separated alternatives and unresolved values stay null; test data is not a process-pressure rating.",
+        "Hạn chế của dữ liệu: bảng TDS được giữ nguyên theo hàng gốc. Ô ghi nhiều giá trị cách nhau bằng dấu \"/\" hoặc chưa rõ độ dày thì không quy về một con số. Số liệu thử nghiệm không phải áp suất làm việc cho phép.",
         "Hạn chế của gói dữ liệu: Unmodified family brochures and original selector response files may mention excluded products. They are source evidence only; the products array and filtered mapping files are the complete import allowlist."
       ],
       "notes": [
@@ -96152,8 +96070,8 @@ window.ADDITIONAL_MATERIALS = {
         "Khoảng nhiệt độ chung của họ novaphit trên trang hãng; brochure SSTC/MST ghi -200 đến 550 °C. Phạm vi môi chất/điều kiện cụ thể phải đối chiếu riêng.",
         "Chiều dày mẫu thử trong TDS: 1 / 2 mm. Chiều dày thử không áp chung cho mọi chiều dày cung cấp.",
         "ID cũ trong ứng dụng: f-novaphit-vs.",
-        "Biến thể: {\"title\":\"novaphit VS XP\",\"description\":\"Công nghệ XP tùy chọn; phạm vi độ dày/điều kiện theo trang hãng, không tạo SKU độc lập.\",\"source\":{\"url\":\"https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit\",\"title\":\"Frenzelit novaphit\",\"pdf_page\":null,\"revision\":null},\"independent_tds_found\":false}.",
-        "Phạm vi ứng dụng (nguồn): {\"minimum_c\":-270,\"maximum_c\":550,\"kind\":\"family_application_range\",\"scope\":\"Family claim on live manufacturer page; actual medium, oxidation, thickness and flange conditions required.\",\"source\":{\"url\":\"https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaphit\",\"title\":\"Frenzelit novaphit\",\"pdf_page\":null,\"revision\":null}}",
+        "Biến thể novaphit VS XP: Công nghệ XP tùy chọn; phạm vi độ dày/điều kiện theo trang hãng. Chưa tìm thấy TDS riêng. (Nguồn: Frenzelit novaphit)",
+        "Phạm vi ứng dụng theo hãng: -270 … 550 °C. Hãng công bố cho cả họ trên trang web; phải xét môi chất, oxy hóa, độ dày và điều kiện mặt bích thực tế. (Nguồn: Frenzelit novaphit)",
         "Trường chưa có dữ liệu: universal_pressure_limit_not_published_or_not_normalized."
       ],
       "source_conflicts": [],
@@ -96571,7 +96489,7 @@ window.ADDITIONAL_MATERIALS = {
         "Hạn chế của gói dữ liệu: Ammonium carbamide is in medium list; no saved grade response. Keep unknown, not unsuitable.",
         "Hạn chế của gói dữ liệu: Brochure chart images are not digitized. Numeric profiles come directly from archived selector responses and have different source/query scope.",
         "Hạn chế của gói dữ liệu: TDS claims, planned approvals, web links and downloaded PDFs are separate. Certificate validity has not been verified.",
-        "Hạn chế của gói dữ liệu: TDS text parsing retains raw rows and thickness mapping status. Slash-separated alternatives and unresolved values stay null; test data is not a process-pressure rating.",
+        "Hạn chế của dữ liệu: bảng TDS được giữ nguyên theo hàng gốc. Ô ghi nhiều giá trị cách nhau bằng dấu \"/\" hoặc chưa rõ độ dày thì không quy về một con số. Số liệu thử nghiệm không phải áp suất làm việc cho phép.",
         "Hạn chế của gói dữ liệu: Unmodified family brochures and original selector response files may mention excluded products. They are source evidence only; the products array and filtered mapping files are the complete import allowlist."
       ],
       "notes": [
@@ -96583,8 +96501,8 @@ window.ADDITIONAL_MATERIALS = {
         "Khoảng pH hoặc mô tả kháng hóa chất chung không thay cho rating của từng môi chất/nồng độ/nhiệt độ.",
         "Chiều dày mẫu thử trong TDS: 2 mm. Chiều dày thử không áp chung cho mọi chiều dày cung cấp.",
         "ID cũ trong ứng dụng: f-novaflon-500.",
-        "Phạm vi ứng dụng (nguồn): {\"minimum_c\":-210,\"maximum_c\":260,\"kind\":\"family_application_range\",\"scope\":\"Live family page and family brochure p2; medium-specific resistance and combined p/T still required.\",\"source\":{\"url\":\"https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaflon\",\"title\":\"Frenzelit novaflon\",\"pdf_page\":null,\"revision\":null}}",
-        "Phạm vi ứng dụng (nguồn): {\"pressure_max_bar\":100,\"kind\":\"manufacturer_internal_pressure_claim\",\"scope\":\"Vacuum to stated pressure in product description, not combined with maximum temperature.\",\"source\":{\"url\":\"https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/Brochure_novaflon_en.pdf\",\"title\":\"Brochure novaflon®\",\"pdf_page\":3,\"revision\":null,\"sha256\":\"8004d99cfcb91baa8e03ebd28af5526546a0e63002f5692b600235d30afd0334\"}}"
+        "Phạm vi ứng dụng theo hãng: -210 … 260 °C. Theo trang web của họ và brochure trang 2; vẫn phải xét độ bền với môi chất và kết hợp áp suất – nhiệt độ. (Nguồn: Frenzelit novaflon)",
+        "Phạm vi ứng dụng theo hãng: tối đa 100 bar. Từ chân không đến áp suất nêu trong mô tả sản phẩm, không kết hợp với nhiệt độ tối đa. (Nguồn: Brochure novaflon®, trang 3)"
       ],
       "source_conflicts": [],
       "segment": [],
@@ -97188,7 +97106,7 @@ window.ADDITIONAL_MATERIALS = {
         "Hạn chế của gói dữ liệu: Ammonium carbamide is in medium list; no saved grade response. Keep unknown, not unsuitable.",
         "Hạn chế của gói dữ liệu: Brochure chart images are not digitized. Numeric profiles come directly from archived selector responses and have different source/query scope.",
         "Hạn chế của gói dữ liệu: TDS claims, planned approvals, web links and downloaded PDFs are separate. Certificate validity has not been verified.",
-        "Hạn chế của gói dữ liệu: TDS text parsing retains raw rows and thickness mapping status. Slash-separated alternatives and unresolved values stay null; test data is not a process-pressure rating.",
+        "Hạn chế của dữ liệu: bảng TDS được giữ nguyên theo hàng gốc. Ô ghi nhiều giá trị cách nhau bằng dấu \"/\" hoặc chưa rõ độ dày thì không quy về một con số. Số liệu thử nghiệm không phải áp suất làm việc cho phép.",
         "Hạn chế của gói dữ liệu: Unmodified family brochures and original selector response files may mention excluded products. They are source evidence only; the products array and filtered mapping files are the complete import allowlist."
       ],
       "notes": [
@@ -97201,9 +97119,9 @@ window.ADDITIONAL_MATERIALS = {
         "Trang hãng nêu kiềm mạnh tới 85 °C; brochure loại trừ hydrofluorides trong mô tả dùng với acid đậm đặc.",
         "Chiều dày mẫu thử trong TDS: 1.5 / 2 / 3 mm. Chiều dày thử không áp chung cho mọi chiều dày cung cấp.",
         "ID cũ trong ứng dụng: f-novaflon-300.",
-        "Biến thể: {\"title\":\"novaflon 300 WHITE\",\"description\":\"Biến thể WHITE được brochure liệt kê; không tìm thấy TDS riêng.\",\"source\":{\"url\":\"https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/Brochure_novaflon_en.pdf\",\"title\":\"Brochure novaflon®\",\"pdf_page\":6,\"revision\":null,\"sha256\":\"8004d99cfcb91baa8e03ebd28af5526546a0e63002f5692b600235d30afd0334\"},\"independent_tds_found\":false}.",
-        "Phạm vi ứng dụng (nguồn): {\"minimum_c\":-210,\"maximum_c\":260,\"kind\":\"family_application_range\",\"scope\":\"Live family page and family brochure p2; medium-specific resistance and combined p/T still required.\",\"source\":{\"url\":\"https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaflon\",\"title\":\"Frenzelit novaflon\",\"pdf_page\":null,\"revision\":null}}",
-        "Phạm vi ứng dụng (nguồn): {\"pressure_max_bar\":83,\"kind\":\"manufacturer_internal_pressure_claim\",\"scope\":\"Vacuum to stated pressure in product description, not combined with maximum temperature.\",\"source\":{\"url\":\"https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/Brochure_novaflon_en.pdf\",\"title\":\"Brochure novaflon®\",\"pdf_page\":3,\"revision\":null,\"sha256\":\"8004d99cfcb91baa8e03ebd28af5526546a0e63002f5692b600235d30afd0334\"}}"
+        "Biến thể novaflon 300 WHITE: Biến thể WHITE được brochure liệt kê; không tìm thấy TDS riêng. (Nguồn: Brochure novaflon®, trang 6)",
+        "Phạm vi ứng dụng theo hãng: -210 … 260 °C. Theo trang web của họ và brochure trang 2; vẫn phải xét độ bền với môi chất và kết hợp áp suất – nhiệt độ. (Nguồn: Frenzelit novaflon)",
+        "Phạm vi ứng dụng theo hãng: tối đa 83 bar. Từ chân không đến áp suất nêu trong mô tả sản phẩm, không kết hợp với nhiệt độ tối đa. (Nguồn: Brochure novaflon®, trang 3)"
       ],
       "source_conflicts": [],
       "segment": [],
@@ -97645,7 +97563,7 @@ window.ADDITIONAL_MATERIALS = {
         "Hạn chế của gói dữ liệu: Ammonium carbamide is in medium list; no saved grade response. Keep unknown, not unsuitable.",
         "Hạn chế của gói dữ liệu: Brochure chart images are not digitized. Numeric profiles come directly from archived selector responses and have different source/query scope.",
         "Hạn chế của gói dữ liệu: TDS claims, planned approvals, web links and downloaded PDFs are separate. Certificate validity has not been verified.",
-        "Hạn chế của gói dữ liệu: TDS text parsing retains raw rows and thickness mapping status. Slash-separated alternatives and unresolved values stay null; test data is not a process-pressure rating.",
+        "Hạn chế của dữ liệu: bảng TDS được giữ nguyên theo hàng gốc. Ô ghi nhiều giá trị cách nhau bằng dấu \"/\" hoặc chưa rõ độ dày thì không quy về một con số. Số liệu thử nghiệm không phải áp suất làm việc cho phép.",
         "Hạn chế của gói dữ liệu: Unmodified family brochures and original selector response files may mention excluded products. They are source evidence only; the products array and filtered mapping files are the complete import allowlist."
       ],
       "notes": [
@@ -97657,8 +97575,8 @@ window.ADDITIONAL_MATERIALS = {
         "Khoảng pH hoặc mô tả kháng hóa chất chung không thay cho rating của từng môi chất/nồng độ/nhiệt độ.",
         "Chiều dày mẫu thử trong TDS: 2 mm. Chiều dày thử không áp chung cho mọi chiều dày cung cấp.",
         "ID cũ trong ứng dụng: f-novaflon-200.",
-        "Phạm vi ứng dụng (nguồn): {\"minimum_c\":-210,\"maximum_c\":260,\"kind\":\"family_application_range\",\"scope\":\"Live family page and family brochure p2; medium-specific resistance and combined p/T still required.\",\"source\":{\"url\":\"https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaflon\",\"title\":\"Frenzelit novaflon\",\"pdf_page\":null,\"revision\":null}}",
-        "Phạm vi ứng dụng (nguồn): {\"pressure_max_bar\":83,\"kind\":\"manufacturer_internal_pressure_claim\",\"scope\":\"Vacuum to stated pressure in product description, not combined with maximum temperature.\",\"source\":{\"url\":\"https://www.frenzelit.com/fileadmin/produkte/dichtungen/novaflon/Brochure_novaflon_en.pdf\",\"title\":\"Brochure novaflon®\",\"pdf_page\":3,\"revision\":null,\"sha256\":\"8004d99cfcb91baa8e03ebd28af5526546a0e63002f5692b600235d30afd0334\"}}"
+        "Phạm vi ứng dụng theo hãng: -210 … 260 °C. Theo trang web của họ và brochure trang 2; vẫn phải xét độ bền với môi chất và kết hợp áp suất – nhiệt độ. (Nguồn: Frenzelit novaflon)",
+        "Phạm vi ứng dụng theo hãng: tối đa 83 bar. Từ chân không đến áp suất nêu trong mô tả sản phẩm, không kết hợp với nhiệt độ tối đa. (Nguồn: Brochure novaflon®, trang 3)"
       ],
       "source_conflicts": [],
       "segment": [],
@@ -98043,7 +97961,7 @@ window.ADDITIONAL_MATERIALS = {
         "Hạn chế của gói dữ liệu: Ammonium carbamide is in medium list; no saved grade response. Keep unknown, not unsuitable.",
         "Hạn chế của gói dữ liệu: Brochure chart images are not digitized. Numeric profiles come directly from archived selector responses and have different source/query scope.",
         "Hạn chế của gói dữ liệu: TDS claims, planned approvals, web links and downloaded PDFs are separate. Certificate validity has not been verified.",
-        "Hạn chế của gói dữ liệu: TDS text parsing retains raw rows and thickness mapping status. Slash-separated alternatives and unresolved values stay null; test data is not a process-pressure rating.",
+        "Hạn chế của dữ liệu: bảng TDS được giữ nguyên theo hàng gốc. Ô ghi nhiều giá trị cách nhau bằng dấu \"/\" hoặc chưa rõ độ dày thì không quy về một con số. Số liệu thử nghiệm không phải áp suất làm việc cho phép.",
         "Hạn chế của gói dữ liệu: Unmodified family brochures and original selector response files may mention excluded products. They are source evidence only; the products array and filtered mapping files are the complete import allowlist."
       ],
       "notes": [
@@ -98055,7 +97973,7 @@ window.ADDITIONAL_MATERIALS = {
         "Khoảng pH hoặc mô tả kháng hóa chất chung không thay cho rating của từng môi chất/nồng độ/nhiệt độ.",
         "Chiều dày mẫu thử trong TDS: 2 mm. Chiều dày thử không áp chung cho mọi chiều dày cung cấp.",
         "ID cũ trong ứng dụng: f-novaflon-100.",
-        "Phạm vi ứng dụng (nguồn): {\"minimum_c\":-210,\"maximum_c\":260,\"kind\":\"family_application_range\",\"scope\":\"Live family page and family brochure p2; medium-specific resistance and combined p/T still required.\",\"source\":{\"url\":\"https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaflon\",\"title\":\"Frenzelit novaflon\",\"pdf_page\":null,\"revision\":null}}",
+        "Phạm vi ứng dụng theo hãng: -210 … 260 °C. Theo trang web của họ và brochure trang 2; vẫn phải xét độ bền với môi chất và kết hợp áp suất – nhiệt độ. (Nguồn: Frenzelit novaflon)",
         "Trường chưa có dữ liệu: universal_pressure_limit_not_published_or_not_normalized."
       ],
       "source_conflicts": [],
@@ -98559,7 +98477,7 @@ window.ADDITIONAL_MATERIALS = {
         "Hạn chế của gói dữ liệu: Ammonium carbamide is in medium list; no saved grade response. Keep unknown, not unsuitable.",
         "Hạn chế của gói dữ liệu: Brochure chart images are not digitized. Numeric profiles come directly from archived selector responses and have different source/query scope.",
         "Hạn chế của gói dữ liệu: TDS claims, planned approvals, web links and downloaded PDFs are separate. Certificate validity has not been verified.",
-        "Hạn chế của gói dữ liệu: TDS text parsing retains raw rows and thickness mapping status. Slash-separated alternatives and unresolved values stay null; test data is not a process-pressure rating.",
+        "Hạn chế của dữ liệu: bảng TDS được giữ nguyên theo hàng gốc. Ô ghi nhiều giá trị cách nhau bằng dấu \"/\" hoặc chưa rõ độ dày thì không quy về một con số. Số liệu thử nghiệm không phải áp suất làm việc cho phép.",
         "Hạn chế của gói dữ liệu: Unmodified family brochures and original selector response files may mention excluded products. They are source evidence only; the products array and filtered mapping files are the complete import allowlist."
       ],
       "notes": [
@@ -98571,7 +98489,7 @@ window.ADDITIONAL_MATERIALS = {
         "Hãng khuyến nghị novamica phù hợp nhất ở mức từ 400 °C; độ kín ổn định sau lần gia nhiệt đầu, không suy từ thử kín ở nhiệt độ phòng.",
         "Chiều dày mẫu thử trong TDS: 1.5 / 2 / 3 mm. Chiều dày thử không áp chung cho mọi chiều dày cung cấp.",
         "ID cũ trong ứng dụng: f-novamica-thermex.",
-        "Phạm vi ứng dụng (nguồn): {\"maximum_c\":1000,\"kind\":\"manufacturer_high_temperature_claim\",\"scope\":\"High-temperature mica gasket/insulation applications; no independent internal-pressure ceiling published here.\",\"source\":{\"url\":\"https://www.frenzelit.com/en/products/gaskets/gasket-materials/novamica\",\"title\":\"Frenzelit novamica\",\"pdf_page\":null,\"revision\":null}}",
+        "Phạm vi ứng dụng theo hãng: tối đa 1000 °C. Ứng dụng gioăng / cách nhiệt mica nhiệt độ cao; nguồn này không công bố giới hạn áp suất trong. (Nguồn: Frenzelit novamica)",
         "Trường chưa có dữ liệu: universal_pressure_limit_not_published_or_not_normalized."
       ],
       "source_conflicts": [],
@@ -98866,7 +98784,7 @@ window.ADDITIONAL_MATERIALS = {
         "Hạn chế của gói dữ liệu: Ammonium carbamide is in medium list; no saved grade response. Keep unknown, not unsuitable.",
         "Hạn chế của gói dữ liệu: Brochure chart images are not digitized. Numeric profiles come directly from archived selector responses and have different source/query scope.",
         "Hạn chế của gói dữ liệu: TDS claims, planned approvals, web links and downloaded PDFs are separate. Certificate validity has not been verified.",
-        "Hạn chế của gói dữ liệu: TDS text parsing retains raw rows and thickness mapping status. Slash-separated alternatives and unresolved values stay null; test data is not a process-pressure rating.",
+        "Hạn chế của dữ liệu: bảng TDS được giữ nguyên theo hàng gốc. Ô ghi nhiều giá trị cách nhau bằng dấu \"/\" hoặc chưa rõ độ dày thì không quy về một con số. Số liệu thử nghiệm không phải áp suất làm việc cho phép.",
         "Hạn chế của gói dữ liệu: Unmodified family brochures and original selector response files may mention excluded products. They are source evidence only; the products array and filtered mapping files are the complete import allowlist."
       ],
       "notes": [
@@ -98878,7 +98796,7 @@ window.ADDITIONAL_MATERIALS = {
         "Hãng khuyến nghị novamica phù hợp nhất ở mức từ 400 °C; độ kín ổn định sau lần gia nhiệt đầu, không suy từ thử kín ở nhiệt độ phòng.",
         "Chiều dày mẫu thử trong TDS: 2 mm. Chiều dày thử không áp chung cho mọi chiều dày cung cấp.",
         "ID cũ trong ứng dụng: f-novamica-200.",
-        "Phạm vi ứng dụng (nguồn): {\"maximum_c\":1000,\"kind\":\"manufacturer_high_temperature_claim\",\"scope\":\"High-temperature mica gasket/insulation applications; no independent internal-pressure ceiling published here.\",\"source\":{\"url\":\"https://www.frenzelit.com/en/products/gaskets/gasket-materials/novamica\",\"title\":\"Frenzelit novamica\",\"pdf_page\":null,\"revision\":null}}",
+        "Phạm vi ứng dụng theo hãng: tối đa 1000 °C. Ứng dụng gioăng / cách nhiệt mica nhiệt độ cao; nguồn này không công bố giới hạn áp suất trong. (Nguồn: Frenzelit novamica)",
         "Trường chưa có dữ liệu: universal_pressure_limit_not_published_or_not_normalized."
       ],
       "source_conflicts": [],
@@ -99442,7 +99360,7 @@ window.ADDITIONAL_MATERIALS = {
         "Hạn chế của gói dữ liệu: Ammonium carbamide is in medium list; no saved grade response. Keep unknown, not unsuitable.",
         "Hạn chế của gói dữ liệu: Brochure chart images are not digitized. Numeric profiles come directly from archived selector responses and have different source/query scope.",
         "Hạn chế của gói dữ liệu: TDS claims, planned approvals, web links and downloaded PDFs are separate. Certificate validity has not been verified.",
-        "Hạn chế của gói dữ liệu: TDS text parsing retains raw rows and thickness mapping status. Slash-separated alternatives and unresolved values stay null; test data is not a process-pressure rating.",
+        "Hạn chế của dữ liệu: bảng TDS được giữ nguyên theo hàng gốc. Ô ghi nhiều giá trị cách nhau bằng dấu \"/\" hoặc chưa rõ độ dày thì không quy về một con số. Số liệu thử nghiệm không phải áp suất làm việc cho phép.",
         "Hạn chế của gói dữ liệu: Unmodified family brochures and original selector response files may mention excluded products. They are source evidence only; the products array and filtered mapping files are the complete import allowlist."
       ],
       "notes": [
@@ -99455,7 +99373,7 @@ window.ADDITIONAL_MATERIALS = {
         "Import the explicitly listed 1000x1000 mm sheet only; roll/reel supply forms are outside this handoff.",
         "Chiều dày mẫu thử trong TDS: 1 / 1.5 / 2 / 3 mm. Chiều dày thử không áp chung cho mọi chiều dày cung cấp.",
         "ID cũ trong ứng dụng: f-novaform-sk.",
-        "Phạm vi ứng dụng (nguồn): {\"maximum_c\":600,\"kind\":\"manufacturer_exhaust_application_maximum\",\"scope\":\"Exhaust service; not a universal fluid/steam operating ceiling.\",\"source\":{\"url\":\"https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaform-exhaust-gaskets\",\"title\":\"Frenzelit novaform-exhaust-gaskets\",\"pdf_page\":null,\"revision\":null}}",
+        "Phạm vi ứng dụng theo hãng: tối đa 600 °C. Dùng cho khí xả; không phải giới hạn chung cho chất lỏng / hơi. (Nguồn: Frenzelit novaform-exhaust-gaskets)",
         "Trường chưa có dữ liệu: universal_pressure_limit_not_published_or_not_normalized."
       ],
       "source_conflicts": [],
@@ -99801,7 +99719,7 @@ window.ADDITIONAL_MATERIALS = {
         "Hạn chế của gói dữ liệu: Ammonium carbamide is in medium list; no saved grade response. Keep unknown, not unsuitable.",
         "Hạn chế của gói dữ liệu: Brochure chart images are not digitized. Numeric profiles come directly from archived selector responses and have different source/query scope.",
         "Hạn chế của gói dữ liệu: TDS claims, planned approvals, web links and downloaded PDFs are separate. Certificate validity has not been verified.",
-        "Hạn chế của gói dữ liệu: TDS text parsing retains raw rows and thickness mapping status. Slash-separated alternatives and unresolved values stay null; test data is not a process-pressure rating.",
+        "Hạn chế của dữ liệu: bảng TDS được giữ nguyên theo hàng gốc. Ô ghi nhiều giá trị cách nhau bằng dấu \"/\" hoặc chưa rõ độ dày thì không quy về một con số. Số liệu thử nghiệm không phải áp suất làm việc cho phép.",
         "Hạn chế của gói dữ liệu: Unmodified family brochures and original selector response files may mention excluded products. They are source evidence only; the products array and filtered mapping files are the complete import allowlist."
       ],
       "notes": [
@@ -99814,7 +99732,7 @@ window.ADDITIONAL_MATERIALS = {
         "Import the explicitly listed 1000x1000 mm sheet only; roll/reel supply forms are outside this handoff.",
         "Chiều dày mẫu thử trong TDS: 1 / 2 mm. Chiều dày thử không áp chung cho mọi chiều dày cung cấp.",
         "ID cũ trong ứng dụng: f-novaform-stf.",
-        "Phạm vi ứng dụng (nguồn): {\"maximum_c\":600,\"kind\":\"manufacturer_exhaust_application_maximum\",\"scope\":\"Exhaust service; not a universal fluid/steam operating ceiling.\",\"source\":{\"url\":\"https://www.frenzelit.com/en/products/gaskets/gasket-materials/novaform-exhaust-gaskets\",\"title\":\"Frenzelit novaform-exhaust-gaskets\",\"pdf_page\":null,\"revision\":null}}",
+        "Phạm vi ứng dụng theo hãng: tối đa 600 °C. Dùng cho khí xả; không phải giới hạn chung cho chất lỏng / hơi. (Nguồn: Frenzelit novaform-exhaust-gaskets)",
         "Trường chưa có dữ liệu: individual_product_image, native_novadisc_grade_mapping, universal_pressure_limit_not_published_or_not_normalized."
       ],
       "source_conflicts": [],

@@ -63,7 +63,7 @@ Mục tiêu:
 | 5.1 | Rà soát nghiên cứu bạc lót tự bôi trơn của Codex + viết thiết kế hiển thị dòng bạc lót (Codex đã nhờ) | C | Xong (commit 5d82ffa) |
 | 5.2 | Báo bộ phận web KIDUCO sửa 3 trang sai: MG135, MG181, HHI30-18-286TS | A | Chờ |
 | 5.3 | Đưa bản `dist/web` mới nhất (có động cơ & hộp số, bạc lót, phiếu đề xuất) lên Cloudflare | A | Chờ (gộp vào 3.4 / 4.1) |
-| 5.4 | Nhãn "Đã kiểm tra" cho các dòng còn lại (gioăng tấm, dây tết, béc phun…) | C | Làm dần |
+| 5.4 | Nhãn "Đã kiểm tra" cho các dòng còn lại (gioăng tấm, dây tết, béc phun…) | C | Xong 2026-12-08: nhãn hiện ở mọi dòng khi bản ghi được duyệt; hiện chưa có bản ghi nào được duyệt |
 | 5.5 | Dọn 86 đường dẫn ảnh hỏng trong dữ liệu cũ; ảnh base64 trong khớp nối trục | C | Đã rà 2026-11-30: quét 36 dòng trên trình duyệt, không ảnh nào hỏng. Các đường dẫn "hỏng" là trường tham chiếu không hiển thị (49 đường dẫn tương đối trang KLINGER `product_image` / `chart_image`; 122 ảnh trang catalogue Valqua `source_page_images` có trong `database/sources`). Khớp nối trục: 17 ảnh webp nhúng, 266 KB, hiển thị đúng → giữ nguyên |
 | 5.6 | Trình biên tập giai đoạn 2: sửa ô bảng catalogue, ảnh, thêm / xóa phần tử danh sách | C | Sau chạy thử |
 | 5.7 | Dữ liệu còn thiếu: bảng theo mã KLINGER, đường cong Q–H Yamei, catalogue chữ cho Planetary / Gear Box… | Codex / Antigravity | Chờ nguồn |

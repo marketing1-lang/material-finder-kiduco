@@ -79,7 +79,7 @@ async function run() {
         menuText,
         resultsVisible: !!host && !host.hidden,
         filtersVisible: !!filters && !filters.hidden,
-        planned: !!document.getElementById('linePlaceholder') && !document.getElementById('linePlaceholder').hidden,
+        planned: !!document.getElementById('linePlaceholder'),
         cardCount: cards().length,
         drawnVisuals: host.querySelectorAll('.material-image svg').length,
         cardsWithPhoto: cards().filter(c => c.querySelector('.material-image img[src^="data:image/webp"]')).length,

@@ -14,7 +14,7 @@ const ROOT = path.resolve(__dirname, '..');
 const args = process.argv.slice(2);
 const quick = args.includes('--nhanh');
 const filters = args.filter((arg) => !arg.startsWith('--'));
-const SLOW_TESTS = new Set(['test-detail-images-ui.js']);
+const SLOW_TESTS = new Set(['test-detail-images-ui.js', 'test-all-details-ui.js']);
 const isChromeTest =(file) => /-ui\.js$/.test(file) || file === 'test-spiral-images.js';
 
 const unitTests = fs.readdirSync(path.join(ROOT, 'tools', 'tests'))

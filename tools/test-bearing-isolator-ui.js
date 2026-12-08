@@ -72,7 +72,7 @@ async function run() {
       const out = {
         resultsVisible: !host.hidden,
         filtersVisible: !document.getElementById('bearingIsolatorFilters').hidden,
-        planned: !!document.getElementById('linePlaceholder') && !document.getElementById('linePlaceholder').hidden,
+        planned: !!document.getElementById('linePlaceholder'),
         cardCount: cards().length,
         cardsWithPhoto: cards().filter(c => c.querySelector('.material-image img[src^="data:image/webp"]')).length,
         drawnVisuals: host.querySelectorAll('.material-image svg').length,

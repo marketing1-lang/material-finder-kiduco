@@ -21,6 +21,22 @@ const reviewText = (r) => (r.status === 'reviewed' && r.review ? `Đã kiểm tr
 const STOCK = 'Chưa xác nhận tồn kho';
 const ROLE = { current: 'bảng mã hiện hành', 'older-edition': 'ấn bản cũ — chỉ đối chiếu' };
 
+const LUB = { dry: 'khô', oil: 'dầu', grease: 'mỡ' };
+const unknown = (v) => { throw new Error(`Dạng dữ liệu lắp ghép chưa biết: ${JSON.stringify(v).slice(0, 200)}`); };
+/* Trị số theo chế độ bôi trơn: {"dry":"0.3 - 0.5"} → "khô: 0.3 - 0.5" */
+const byLub = (v) => (v === null || v === undefined ? '' : typeof v !== 'object' ? String(v) : Object.entries(v).map(([q, x]) => (LUB[q] && typeof x !== 'object' ? `${LUB[q]}: ${x}` : unknown(v))).join(' · '));
+/* Lắp ghép: chuỗi nguyên văn, bảng dung sai (trục / lỗ lắp / lỗ bạc sau lắp) hoặc chỉ dẫn tới trang catalogue */
+function fitRows(v) {
+  if (!v) return [];
+  if (typeof v === 'string') return [['Lắp ghép tham khảo', v]];
+  const { source, sourceUrl, shaft, housing, installed_bore, aluminium_housing, title, url, revision, printedPages, notes, ...rest } = v;
+  if (Object.keys(rest).length) unknown(v);
+  const ref = cite(source) || (sourceUrl ? { title: 'Trang vật liệu của hãng', url: sourceUrl, pdf_page: null, printed_page: null } : title ? { title, url: url || null, pdf_page: null, printed_page: null } : null);
+  const tol = (x) => (!x ? '' : typeof x === 'string' ? x : x.map((r) => `${r.dW_mm || r.dG_mm || unknown(v)} mm: ${r.tolerance}`).join(' · '));
+  return [['Dung sai trục', tol(shaft), ref], ['Dung sai lỗ lắp', tol(housing), ref], ['Dung sai lỗ lắp bằng nhôm', aluminium_housing || '', ref], ['Dung sai lỗ bạc sau lắp', installed_bore || '', ref],
+    ['Lắp ghép tham khảo', title ? `${notes || ''} Xem ${title}${revision ? ` (${revision})` : ''}${printedPages ? `, trang ${printedPages}` : ''}.`.trim() : '', ref]];
+}
+
 function view(r) {
   const s = r.specifications;
   const brand = brands.get(r.brandId);
@@ -42,7 +58,7 @@ function view(r) {
       rows: limits.map((c) => [c.lubrication, fmt(c.p_max_mpa), fmt(c.p_static_max_mpa), fmt(c.v_max_m_s), fmt(c.pv_max), rng(c.temp_c), c.friction || '', (c.literal || []).join(' · ')]), cite: cite(limits[0].source) }] : [],
     kv: limits.length ? undefined : []
   });
-  const fit = [['Lắp ghép tham khảo', typeof s.fit === 'string' ? s.fit : s.fit ? JSON.stringify(s.fit).slice(0, 400) : ''], ['Độ nhám trục Ra (µm)', s.shaft_roughness_ra_um != null ? JSON.stringify(s.shaft_roughness_ra_um) : ''], ['Độ cứng trục (HB)', s.shaft_hardness_hb != null ? JSON.stringify(s.shaft_hardness_hb) : '']].filter(([, v]) => v);
+  const fit = [...fitRows(s.fit), ['Độ nhám trục Ra (µm)', byLub(s.shaft_roughness_ra_um)], ['Độ cứng trục (HB)', byLub(s.shaft_hardness_hb)]].filter(([, v]) => v);
   if (fit.length) sections.push({ title: 'Lắp ghép', open: false, kv: fit });
   if ((s.kiduco_discrepancies || []).length) sections.push({ title: `Chỗ lệch giữa trang KIDUCO và tài liệu hãng (${s.kiduco_discrepancies.length})`, open: true, list: s.kiduco_discrepancies, note: 'Chưa quy đồng mã / vật liệu; hỏi hãng trước khi báo khách.' });
   const tables = s.size_tables.map((t) => ({ title: `${t.title} · ${ROLE[t.role] || t.role}${t.unit_system === 'inch' ? ' · hệ inch' : ''}`, columns: t.columns, rows: t.rows, cite: cite(t.source) }));

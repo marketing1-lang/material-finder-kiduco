@@ -127,7 +127,7 @@ if (process.argv.includes('--dom')) {
     assert.equal(document.querySelector('#nozzleResults').hidden,false);
     assert.equal(document.querySelector('#nozzleFilters').hidden,false);
     assert.equal(document.querySelector('#filterForm').style.display,'none');
-    assert.equal(document.querySelector('#linePlaceholder').hidden,true);
+    assert.equal(document.querySelector('#linePlaceholder'),null);
     assert.equal(document.querySelector('#nozzleResultCount').textContent,'250');
     assert.equal(document.querySelectorAll('.nozzle-card').length,250);
     assert.doesNotMatch(document.querySelector('#liveStatus').textContent,/chưa có dữ liệu/);
@@ -156,7 +156,7 @@ if (process.argv.includes('--dom')) {
     assert.match(document.querySelector('#nozzleCompareContent').textContent,/Lechler/);
     assert.match(document.querySelector('#nozzleCompareContent').textContent,/CYCO/);
   });
-  test('Switching back preserves gasket functionality; planned lines remain placeholders', () => {
+  test('Switching back preserves gasket functionality; lines without data are not listed', () => {
     document.querySelector('#productLineToggle').click();
     document.querySelector('[data-line-id="gasket_sheet"]').click();
     assert.equal(document.querySelector('#nozzleResults').hidden,true);
@@ -165,9 +165,7 @@ if (process.argv.includes('--dom')) {
     assert.ok(document.querySelectorAll('#materials .material-card').length > 200);
     document.querySelector('#productLineToggle').click();document.querySelector('[data-line-id="nozzle"]').click();
     assert.equal(document.querySelector('#nozzleResultCount').textContent,'250');
-    document.querySelector('#productLineToggle').click();document.querySelector('[data-line-id="expansion_joint"]').click();
-    assert.equal(document.querySelector('#nozzleResults').hidden,true);
-    assert.equal(document.querySelector('#linePlaceholder').hidden,false);
+    assert.equal(document.querySelector('[data-line-id="expansion_joint"]'),null);
     assert.deepEqual(errors,[]);
   });
   if (process.argv.includes('--presentation')) {

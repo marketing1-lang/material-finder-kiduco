@@ -49,7 +49,7 @@ async function scenario() {
   menu.click(); await wait(500);
   let host = document.getElementById('valveResults');
   const vids = () => cardsIn(host).map(c => c.dataset.productId);
-  out.valve = { visible: !host.hidden, planned: !document.getElementById('linePlaceholder').hidden, cards: cardsIn(host).length, photos: cardsIn(host).filter(c => c.querySelector('img[src^="data:image/webp"]')).length,
+  out.valve = { visible: !host.hidden, planned: !!document.getElementById('linePlaceholder'), cards: cardsIn(host).length, photos: cardsIn(host).filter(c => c.querySelector('img[src^="data:image/webp"]')).length,
     outline: [...document.getElementById('valveFilters').querySelectorAll('.criteria-group-title, .gland-field > span')].map(el => (el.matches('.criteria-group-title') ? '# ' : '') + el.textContent.replace(/\s+/g, ' ').trim()) };
   await set('valveF-kind', 'Van piston'); out.valve.piston = vids().length;
   await set('valveF-pressure', '30', 'input'); out.valve.piston30 = vids();

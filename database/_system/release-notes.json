@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-08",
+    "items": [
+      "Danh mục chỉ còn các dòng đã có dữ liệu (27 dòng, 1.292 mục).",
+      "Nhãn \"Đã kiểm tra\" hiện trên thẻ ở mọi dòng khi bản ghi đã được duyệt.",
+      "Nút phiếu đề xuất mở được ở mọi dòng, không chỉ Gioăng tấm."
+    ]
+  },
+  {
     "date": "2026-11-30",
     "items": [
       "Bạc lót tự bôi trơn lên app: 85 họ từ KIDUCO, Oiles, SKF, GGB, Schaeffler (INA), igus; nhập d × D × L để tìm mã trùng cỡ giữa các hãng, nhập tải P / vận tốc V theo điều kiện bôi trơn để lọc theo giới hạn hãng công bố.",

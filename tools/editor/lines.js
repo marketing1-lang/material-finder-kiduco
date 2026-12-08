@@ -38,6 +38,6 @@ function categoryBuild(categoryId) {
   const b = DATA_BUILDERS[categoryId];
   return { migrated: false, commands: b ? [[b]] : [] };
 }
-const FINAL_COMMANDS = [['tools/build/build-standalone-html.js'], ['tools/build/build-web-folder.js']];
+const FINAL_COMMANDS = [['tools/build-review-data.js'], ['tools/build/build-standalone-html.js'], ['tools/build/build-web-folder.js']];
 
 module.exports = { categoryBuild, FINAL_COMMANDS, DATA_BUILDERS, MIGRATED };

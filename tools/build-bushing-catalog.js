@@ -157,7 +157,7 @@ function record(brand, p, ctx) {
     const docSrc = ctx.docSource(t);
     return { title: t.title || (i === 0 ? 'Bảng cỡ catalogue' : `Bảng cỡ ${i + 1}`), role: tableRole(t), unit_system: tableInch(t) ? 'inch' : 'metric', columns: ['Mã / cỡ', ...cols],
       rows: (t.rows || []).map((r) => [String(r.size || ''), ...keys.map((k) => { const v = (r.values || {})[k]; return v === null || v === undefined ? '' : String(v); })]),
-      notes: [].concat(t.notes || []).concat((t.reviewFlags || []).map((f) => (typeof f === 'string' ? f : `Hàng ${f.sourceRow}: ${f.reason} ${(f.values || []).join(', ')}`))).filter(Boolean), source: docSrc };
+      notes: [].concat(t.notes || []).concat((t.reviewFlags || []).map((f) => (typeof f === 'string' ? f : `${f.size ? `Mã ${f.size}` : `Hàng ${f.sourceRow}`}: ${f.reason || f.note} ${(f.values || []).join(', ')}`.trim()))).filter(Boolean), source: docSrc };
   });
   const sizeIndex = rawTables.flatMap((t, i) => indexRows(p, t, i, familyMTO));
   const ds = sizeIndex.filter((r) => !/inch/.test(r[5])).map((r) => r[0]).filter(Number.isFinite);

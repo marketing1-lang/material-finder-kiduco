@@ -13,6 +13,25 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-12-08 · Claude (hoàn thiện app trước khi triển khai)
+- Đã làm (chủ dự án: "bỏ hết mấy mục chưa có dữ liệu này đi, hoàn thiện phần mềm, test lỗi trước khi triển khai lên cloudflare và github"):
+  - Menu chỉ còn 27 dòng đã có dữ liệu (1.292 mục). Định nghĩa dòng và danh mục trong database vẫn giữ; có dữ liệu thì dòng tự hiện lại.
+  - Nhãn "Đã kiểm tra" ở mọi dòng: `tools/build-review-data.js` → `app/review-data.js`, hiện bằng `app/review-badge.js`. Nút phiếu đề xuất mở được ở mọi dòng.
+  - Bài quét mới `tools/test-all-details-ui.js`: mở mọi hộp chi tiết ở mọi dòng, bắt link hỏng, chữ hỏng, JSON thô, lỗi JavaScript; kèm mọi cặp gioăng × môi chất.
+  - Lỗi bài quét tìm ra, đã sửa ở nguồn:
+    - 339 link trỏ vào ổ đĩa máy (Valqua, TOMBO, TAEHWA, JEIL) đổi sang link công khai; JEIL không có link công khai thì bỏ link.
+    - 116 giá trị `[object Object]` của gioăng tấm khôi phục từ bản bóc gốc trong `database/sources`.
+    - 51 ghi chú Frenzelit / JEIL là JSON thô hoặc tiếng Anh nội bộ, 76 ghi chú cáp xích có chữ "null": viết lại, giữ nguyên số.
+    - Bạc lót: cảnh báo igus "undefined", mục lắp ghép và độ nhám hiện JSON thô.
+  - Deublin 54 Series (yêu cầu của Codex): hàng "only if … ≤10 bar" và hàng chỉ cho ren NPT không còn là giới hạn chung. Giới hạn lấy từ brochure GIB 252 trang 3 (150 psi, 1.500 rpm). Đối chiếu trước / sau: chỉ họ này đổi giới hạn.
+  - Dựng lại catalog khớp nối xoay từ hồ sơ Codex đã sửa: cập nhật 2620, HPS, 157 và hết cảnh báo mất dấu tiếng Việt ở 54, 1108, Type Super G / GR / GRX / CXF.
+- Còn dở / bỏ qua:
+  - Đồ thị áp suất – tốc độ trang 18 của 54 Series chưa số hóa theo cỡ; bộ lọc dùng số của brochure. Mốc 1.000 RPM cho Duoflow hiện ở cảnh báo, chưa vào bộ lọc.
+  - Chưa triển khai: `tools/cloud/wrangler.toml` còn các chỗ `DIEN_…` chủ dự án phải điền; repo chưa có remote GitHub.
+  - Chưa bản ghi nào được duyệt nên chưa thấy nhãn "Đã kiểm tra" trên dữ liệu thật.
+- Kiểm tra: `node tools/run-tests.js` 44/44 bước đạt; validator 1.292 sản phẩm; foundation 10/10; bài quét 1.292 hộp chi tiết và 424.116 cặp gioăng × môi chất không còn lỗi.
+- Yêu cầu cho bên kia: Codex sửa 3 chuỗi còn mất dấu tiếng Việt trong `database/_incoming/rotary-joint/` (2 ở `deublin-research.json`, 1 ở `kjc-research.json`; chưa lên app).
+
 ### 2026-11-30 · Claude (Bạc lót tự bôi trơn lên catalog + app)
 - Đã làm (theo `docs/superpowers/specs/2026-11-30-bushing-design.md`, chủ dự án duyệt "Duyệt, làm đi"; dữ liệu nguồn là bản bóc của Codex, không sửa `*-research.json`):
   - `database/_incoming/bushing/material-groups.json` (mới): 7 nhóm vật liệu, mỗi họ đúng một nhóm, kèm câu trích nguồn làm căn cứ.

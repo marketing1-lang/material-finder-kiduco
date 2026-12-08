@@ -18872,18 +18872,17 @@
         {
           "medium": "water",
           "pressure_max": {
-            "value": 10,
+            "value": 10.34,
             "unit": "bar",
-            "literal": "For higher temperature, please consult Deublin. Temperature > 71 °C / 160 °F – max. 90 °C / 194 °F only if max. pressure ≤10 bar (150 PSI) and media is liquid (not gaseous).: ",
-            "source_row": "de-8d45e9a3d7cd-p017-t01#de-8d45e9a3d7cd-p017-t01-r004",
-            "shared": true
+            "literal": "Max Pressure (54 Series): 150 psi",
+            "source_row": "de-153bf0c94814-p003-t01#de-153bf0c94814-p003-t01-r004",
+            "converted_from": "PSI"
           },
           "speed_max": {
             "value": 1500,
             "unit": "rpm",
-            "literal": "Max. Speed NPT Threads: 1,500 rpm | 1,500 min-1",
-            "source_row": "de-8d45e9a3d7cd-p017-t01#de-8d45e9a3d7cd-p017-t01-r002",
-            "shared": true
+            "literal": "Max Speed (54 Series): 1,500 rpm",
+            "source_row": "de-153bf0c94814-p003-t01#de-153bf0c94814-p003-t01-r005"
           },
           "temp_max": {
             "value": 71,
@@ -19501,7 +19500,8 @@
       "warnings": [
         "Mục Important cấm dùng với hydrocarbon hoặc môi chất dễ cháy và yêu cầu phê duyệt trước với môi chất lạ hoặc ăn mòn. Mục WARNING nêu ngưỡng điểm chớp cháy, yêu cầu thông gió và cấm môi chất nguy hiểm hoặc ăn mòn. Liên hệ kỹ thuật Deublin trước khi vận hành ngoài điều kiện catalogue hoặc bản vẽ IC.",
         "Tra điều kiện vận hành kèm áp suất nước và tốc độ, và đường cong trang 18 theo cỡ DN.",
-        "?i?u ki?n t?ng nhi?t ?? ch? ?p d?ng khi m?i ch?t ? th? l?ng v? ?p su?t kh?ng v??t 10 bar. ??c ???ng bao c?a c? t??ng ?ng."
+        "Điều kiện tăng nhiệt độ áp dụng cho môi chất lỏng ở áp suất không vượt 10 bar. Tra thông số theo đúng cấu hình và kích cỡ.",
+        "Giới hạn 1.000 RPM áp dụng cho cấu hình Duoflow trang 18. Đọc kèm đường cong nước theo DN."
       ],
       "omissions": [
         "Thông số ngoài phần công bố và các dung sai thiếu cần đối chiếu bản vẽ IC theo đúng mã."
@@ -43607,7 +43607,7 @@
       "warnings": [
         "Mục Important cấm dùng với hydrocarbon hoặc môi chất dễ cháy và yêu cầu phê duyệt trước với môi chất lạ hoặc ăn mòn. Mục WARNING nêu ngưỡng điểm chớp cháy, yêu cầu thông gió và cấm môi chất nguy hiểm hoặc ăn mòn. Liên hệ kỹ thuật Deublin trước khi vận hành ngoài điều kiện catalogue hoặc bản vẽ IC.",
         "Đọc đường bao áp suất–tốc độ theo màu, model và chế độ trên biểu đồ. Không ghép các giá trị cực đại riêng lẻ.",
-        "Gi?i h?n t?ch l?y 1.000.000 v?ng gi?a c?c l?n b?i tr?n. ??c ?? th? trang 3 v? x?c nh?n gi?i h?n th?p h?n gi?a 24.000 RPM v?i RPM c?a model theo b?n v? IC."
+        "Giới hạn tích lũy 1.000.000 vòng giữa các lần bôi trơn. Đọc đồ thị trang 3 và xác nhận giới hạn thấp hơn giữa 24.000 RPM với RPM của model theo bản vẽ IC."
       ],
       "omissions": [
         "Thông số ngoài phần công bố và các dung sai thiếu cần đối chiếu bản vẽ IC theo đúng mã.",
@@ -46493,6 +46493,15 @@
         "accessedAt": "2026-11-20",
         "notes": "1103 and 1113 series with SpindleShield®",
         "sourceId": "de-aa7c3ef4562c"
+      },
+      {
+        "title": "Wireless Leak Sensor - Machine Tools - Industries - Deublin",
+        "url": "https://www.deublin.com/en/industries/machine-tools/wlsb",
+        "document": "database/sources/deublin/de-wlsb-product.pdf",
+        "page": null,
+        "accessedAt": "2026-11-20",
+        "notes": "Wireless Leak Sensor",
+        "sourceId": "de-wlsb-product"
       }
     ],
     "notes": [],
@@ -50162,9 +50171,9 @@
           ],
           "conditions": [
             "Các giới hạn phải đọc theo môi chất, cấu hình và điều kiện ghi tại nguồn. Bảng không biểu thị một điểm vận hành đồng thời.",
-            "Môi chất và giới hạn theo đường dẫn cụ thể của mỗi mã."
-          ],
-          "unit": "mm, except as noted"
+            "Môi chất và giới hạn theo đường dẫn cụ thể của mỗi mã.",
+            "Catalogue MT 252 không ghi đơn vị trong hai cột Max. Pressure của bảng này. Đơn vị bar/psi ở trang mã thuộc đúng thông số trang đó."
+          ]
         },
         {
           "id": "de-970f1ba0aaad-p029-b01",
@@ -50242,7 +50251,9 @@
       "kiduco_listed": false,
       "kiduco_listings": [],
       "source_conflict_ids": [
-        "deublin-2620-08"
+        "deublin-2620-08",
+        "deublin-2620-2620-040-157-catalogue-web",
+        "deublin-2620-2620-520-157-catalogue-web"
       ],
       "research_ref": {
         "ledger": "database/_incoming/rotary-joint/deublin-research.json",
@@ -54832,7 +54843,9 @@
         "Saturated Steam"
       ],
       "passages": [],
-      "connections": [],
+      "connections": [
+        "thread"
+      ],
       "nominal_size": null,
       "operating_limits": [
         {
@@ -54981,7 +54994,7 @@
                 "HPS\nC",
                 "See above*",
                 "3/4\"",
-                "11/4\"",
+                "1¼\"",
                 "3/4\"",
                 "53/64\"",
                 "111/4\"",
@@ -55162,6 +55175,350 @@
           "conditions": [
             "Các giới hạn phải đọc theo môi chất, cấu hình và điều kiện ghi tại nguồn. Bảng không biểu thị một điểm vận hành đồng thời."
           ]
+        },
+        {
+          "id": "de-6927d88d8001-p007-t01",
+          "title": "FR | ©2026 DEUBLIN Company",
+          "role": "model-dimensions",
+          "source_id": "de-6927d88d8001",
+          "page": 7,
+          "printed_page": null,
+          "columns": [
+            "Joint tournant",
+            "Référence de commande",
+            "Siphon",
+            "B",
+            "O",
+            "C Ø",
+            "D",
+            "E",
+            "F1 Ø",
+            "F2 Ø",
+            "F3 Ø",
+            "G Ø",
+            "J",
+            "L",
+            "M",
+            "N",
+            "P",
+            "Q",
+            "R",
+            "S Ø",
+            "Z",
+            "kg"
+          ],
+          "rows": [
+            {
+              "id": "de-6927d88d8001-p007-t01-r001",
+              "cells": [
+                "HPS\nA",
+                "HPS600012",
+                "1⁄2\"",
+                "11⁄2\"",
+                "3⁄4\"",
+                "523⁄64\"",
+                "1323⁄64\"",
+                "5⁄8\"",
+                "1.870\" /\n1.868\"",
+                "43⁄4\" or 315⁄16\"\n(4x) 9⁄16\" Flexibles",
+                "561⁄64\"",
+                "119⁄64\"",
+                "827⁄64\"",
+                "67⁄64\"",
+                "31⁄2\"",
+                "255⁄64\"",
+                "1⁄2\"\nNPT",
+                "27⁄8\"",
+                "101⁄4\"",
+                "21⁄32\"",
+                "3⁄4\"",
+                "17,2"
+              ]
+            },
+            {
+              "id": "de-6927d88d8001-p007-t01-r002",
+              "cells": [
+                "HPS\nB",
+                "H40-052-220737",
+                "3⁄4\"",
+                "11⁄4\"",
+                "3⁄4\"",
+                "51⁄32\"",
+                "115⁄32\"",
+                "35⁄64\"",
+                "1.870\" /\n1.868\"",
+                "315⁄16\"\n(4x) 9⁄16\" Flexibles",
+                "533⁄64\"",
+                "11⁄2\"",
+                "513⁄64\"",
+                "57⁄16\"",
+                "35⁄32\"",
+                "37⁄8\"",
+                "3⁄4\"\nNPT",
+                "3\"",
+                "731⁄32\"",
+                "9⁄16\"",
+                "3⁄4\"",
+                "17,2"
+              ]
+            },
+            {
+              "id": "de-6927d88d8001-p007-t01-r003",
+              "cells": [
+                "HPS\nB",
+                "H40-058-223741",
+                "3⁄4\"",
+                "11⁄4\"",
+                "3⁄4\"",
+                "5\"",
+                "95⁄8\"",
+                "35⁄64\"",
+                "1.870\" /\n1.868\"",
+                "315⁄16\"\n(4x) 9⁄16\" Flexibles",
+                "533⁄64\"",
+                "11⁄2\"",
+                "513⁄64\"",
+                "57⁄16\"",
+                "35⁄32\"",
+                "35⁄8\"",
+                "1.017\"/\n1.015\"",
+                "3\"",
+                "77⁄64\"",
+                "9⁄16\"",
+                "3⁄4\"",
+                "17,2"
+              ]
+            },
+            {
+              "id": "de-6927d88d8001-p007-t01-r004",
+              "cells": [
+                "HPS\nC",
+                "See above*",
+                "3⁄4\"",
+                "1v\"",
+                "3⁄4\"",
+                "53⁄64\"",
+                "111⁄4\"",
+                "5⁄16\"",
+                "1.870\" /\n1.868\"",
+                "315⁄16\"\n(4x) 9⁄16\" Flexibles",
+                "533⁄64\"",
+                "11⁄2\"",
+                "513⁄64\"",
+                "413⁄32\"",
+                "35⁄32\"",
+                "35⁄8\"",
+                "3⁄4\"\nNPT",
+                "21⁄4\"",
+                "85⁄16\"",
+                "N\\A",
+                "3⁄4\"",
+                "20,5"
+              ]
+            },
+            {
+              "id": "de-6927d88d8001-p007-t01-r005",
+              "cells": [
+                "HPS\nC",
+                "See above**",
+                "1\"",
+                "11⁄4\"",
+                "3⁄4\"",
+                "53⁄64\"",
+                "1011⁄64\"",
+                "35⁄64\"",
+                "1.870\" /\n1.868\"",
+                "315⁄16\"\n(4x) 9⁄16\" Flexibles",
+                "533⁄64\"",
+                "11⁄2\"",
+                "513⁄64\"",
+                "413⁄32\"",
+                "35⁄32\"",
+                "35⁄8\"",
+                "1.187\"/\n1.185\"",
+                "81⁄16\"",
+                "71⁄32\"",
+                "N\\A",
+                "45⁄64\"",
+                "20,5"
+              ]
+            }
+          ],
+          "conditions": [
+            "Phiếu này ghi khối lượng theo kg và giữ các kích thước có ký hiệu inch theo bản in."
+          ]
+        },
+        {
+          "id": "de-af2da9806fcc-p007-t01",
+          "title": "BR-PT | ©2026 DEUBLIN Company",
+          "role": "model-dimensions",
+          "source_id": "de-af2da9806fcc",
+          "page": 7,
+          "printed_page": null,
+          "columns": [
+            "Junta",
+            "Número de encomenda",
+            "Tamanho do sifão",
+            "B",
+            "O",
+            "C Ø",
+            "D",
+            "E",
+            "F1 Ø",
+            "F2 Ø",
+            "F3 Ø",
+            "G Ø",
+            "J",
+            "L",
+            "M",
+            "N",
+            "P",
+            "Q",
+            "R",
+            "S Ø",
+            "Z",
+            "kg"
+          ],
+          "rows": [
+            {
+              "id": "de-af2da9806fcc-p007-t01-r001",
+              "cells": [
+                "HPS\nA",
+                "HPS600012",
+                "1⁄2\"",
+                "11⁄2\"",
+                "3⁄4\"",
+                "523⁄64\"",
+                "1323⁄64\"",
+                "5⁄8\"",
+                "1.870\" /\n1.868\"",
+                "43⁄4\" or 315⁄16\"\n(4x) 9⁄16\" Furos",
+                "561⁄64\"",
+                "119⁄64\"",
+                "827⁄64\"",
+                "67⁄64\"",
+                "31⁄2\"",
+                "255⁄64\"",
+                "1⁄2\"\nNPT",
+                "27⁄8\"",
+                "101⁄4\"",
+                "21⁄32\"",
+                "3⁄4\"",
+                "17,2"
+              ]
+            },
+            {
+              "id": "de-af2da9806fcc-p007-t01-r002",
+              "cells": [
+                "HPS\nB",
+                "H40-052-220737",
+                "3⁄4\"",
+                "11⁄4\"",
+                "3⁄4\"",
+                "51⁄32\"",
+                "115⁄32\"",
+                "35⁄64\"",
+                "1.870\" /\n1.868\"",
+                "315⁄16\"\n(4x) 9⁄16\" Furos",
+                "533⁄64\"",
+                "11⁄2\"",
+                "513⁄64\"",
+                "57⁄16\"",
+                "35⁄32\"",
+                "37⁄8\"",
+                "3⁄4\"\nNPT",
+                "3\"",
+                "731⁄32\"",
+                "9⁄16\"",
+                "3⁄4\"",
+                "17,2"
+              ]
+            },
+            {
+              "id": "de-af2da9806fcc-p007-t01-r003",
+              "cells": [
+                "HPS\nB",
+                "H40-058-223741",
+                "3⁄4\"",
+                "11⁄4\"",
+                "3⁄4\"",
+                "5\"",
+                "95⁄8\"",
+                "35⁄64\"",
+                "1.870\" /\n1.868\"",
+                "315⁄16\"\n(4x) 9⁄16\" Furos",
+                "533⁄64\"",
+                "11⁄2\"",
+                "513⁄64\"",
+                "57⁄16\"",
+                "35⁄32\"",
+                "35⁄8\"",
+                "1.017\"/\n1.015\"",
+                "3\"",
+                "77⁄64\"",
+                "9⁄16\"",
+                "3⁄4\"",
+                "17,2"
+              ]
+            },
+            {
+              "id": "de-af2da9806fcc-p007-t01-r004",
+              "cells": [
+                "HPS\nC",
+                "See above*",
+                "3⁄4\"",
+                "1v\"",
+                "3⁄4\"",
+                "53⁄64\"",
+                "111⁄4\"",
+                "5⁄16\"",
+                "1.870\" /\n1.868\"",
+                "315⁄16\"\n(4x) 9⁄16\" v",
+                "533⁄64\"",
+                "11⁄2\"",
+                "513⁄64\"",
+                "413⁄32\"",
+                "35⁄32\"",
+                "35⁄8\"",
+                "3⁄4\"\nNPT",
+                "21⁄4\"",
+                "85⁄16\"",
+                "N\\A",
+                "3⁄4\"",
+                "20,5"
+              ]
+            },
+            {
+              "id": "de-af2da9806fcc-p007-t01-r005",
+              "cells": [
+                "HPS\nC",
+                "See above**",
+                "1\"",
+                "11⁄4\"",
+                "3⁄4\"",
+                "53⁄64\"",
+                "1011⁄64\"",
+                "35⁄64\"",
+                "1.870\" /\n1.868\"",
+                "315⁄16\"\n(4x) 9⁄16\" Furos",
+                "533⁄64\"",
+                "11⁄2\"",
+                "513⁄64\"",
+                "413⁄32\"",
+                "35⁄32\"",
+                "35⁄8\"",
+                "1.187\"/\n1.185\"",
+                "81⁄16\"",
+                "71⁄32\"",
+                "N\\A",
+                "45⁄64\"",
+                "20,5"
+              ]
+            }
+          ],
+          "conditions": [
+            "Phiếu này ghi khối lượng theo kg và giữ các kích thước có ký hiệu inch theo bản in."
+          ]
         }
       ],
       "charts": [],
@@ -55173,7 +55530,10 @@
       ],
       "kiduco_listed": false,
       "kiduco_listings": [],
-      "source_conflict_ids": [],
+      "source_conflict_ids": [
+        "deublin-hps-c-fixed-b-cor252-editions",
+        "deublin-hps-c-fixed-f2-cor252-editions"
+      ],
       "research_ref": {
         "ledger": "database/_incoming/rotary-joint/deublin-research.json",
         "family_id": "deublin-hps"
@@ -55234,6 +55594,24 @@
         "accessedAt": "2026-11-23",
         "notes": "HPS Series",
         "sourceId": "deublin-web-steam-and-condensate"
+      },
+      {
+        "title": "Corrugating Brochure",
+        "url": "https://www.deublin.com/_Resources/Persistent/6/9/2/7/6927d88d8001441a9b16c32e1b5ac09313f1e01b/COR252%20FR.pdf",
+        "document": "database/sources/deublin/de-6927d88d8001.pdf",
+        "page": 7,
+        "accessedAt": "2026-11-20",
+        "notes": "HPS A / B / C",
+        "sourceId": "de-6927d88d8001"
+      },
+      {
+        "title": "Corrugating Brochure",
+        "url": "https://www.deublin.com/_Resources/Persistent/a/f/2/d/af2da9806fccd4cf66bd72e0525484f2d86fd286/COR252%20BR-PT.pdf",
+        "document": "database/sources/deublin/de-af2da9806fcc.pdf",
+        "page": 7,
+        "accessedAt": "2026-11-20",
+        "notes": "HPS A / B / C",
+        "sourceId": "de-af2da9806fcc"
       }
     ],
     "notes": [],
@@ -59960,9 +60338,7 @@
       ],
       "omissions": [
         "Nguồn công khai chưa công bố giới hạn áp suất, tốc độ và nhiệt độ cho họ này; cần bản vẽ IC hoặc catalogue kỹ thuật của hãng.",
-        "Nguồn công khai đã rà chưa đủ bảng theo mã hoặc cấu hình. Cần bản vẽ IC/catalogue kỹ thuật của hãng.",
-        "Chưa có đủ kích thước theo mã đặt hàng.",
-        "Chưa kiểm kê đủ các trang mã riêng trong Product Selector. Thông số tổng quan giữ đúng phạm vi của mục hãng."
+        "Chưa xác nhận được phạm vi các mã khác trong mục website 157 Series. Mã ảnh 157-130-151 đã có hàng riêng trong catalogue 57."
       ],
       "kiduco_listed": false,
       "kiduco_listings": [],
@@ -59982,6 +60358,22 @@
         "accessedAt": "2026-11-23",
         "notes": "157 Series",
         "sourceId": "deublin-web-water"
+      },
+      {
+        "title": "General Industry Catalog",
+        "url": "https://www.deublin.com/_Resources/Persistent/8/d/4/5/8d45e9a3d7cdb86bfe0a3ffc68a3a616f4c7361d/GI254_US.pdf",
+        "document": "database/sources/deublin/de-8d45e9a3d7cd.pdf",
+        "page": 6,
+        "accessedAt": "2026-11-20",
+        "sourceId": "de-8d45e9a3d7cd"
+      },
+      {
+        "title": "Union, G 1/2\" RH, G 1/2\"",
+        "url": "https://www.deublin.com/en/products/157-130-151",
+        "document": "database/sources/deublin/de-model-157-130-151.pdf",
+        "page": null,
+        "accessedAt": "2026-11-23",
+        "sourceId": "de-model-157-130-151"
       }
     ],
     "notes": [],
@@ -60717,7 +61109,7 @@
       ],
       "omissions": [
         "Nguồn công khai chưa công bố giới hạn áp suất, tốc độ và nhiệt độ cho họ này; cần bản vẽ IC hoặc catalogue kỹ thuật của hãng.",
-        "Tr?ng th?i v? c?u h?nh ch? theo c?c m? c?ng b?. C?n ki?m duy?t quan h? v?i c?c Type C, Type G kh?c tr??c khi l?p b?ng chung."
+        "Thông số và cấu hình áp dụng theo từng mã công bố. Cần xác nhận quan hệ với các Type C hoặc Type G khác trước khi dùng bảng chung."
       ],
       "kiduco_listed": false,
       "kiduco_listings": [],
@@ -60823,7 +61215,7 @@
       ],
       "omissions": [
         "Nguồn công khai chưa công bố giới hạn áp suất, tốc độ và nhiệt độ cho họ này; cần bản vẽ IC hoặc catalogue kỹ thuật của hãng.",
-        "Tr?ng th?i v? c?u h?nh ch? theo c?c m? c?ng b?. C?n ki?m duy?t quan h? v?i c?c Type C, Type G kh?c tr??c khi l?p b?ng chung."
+        "Thông số và cấu hình áp dụng theo từng mã công bố. Cần xác nhận quan hệ với các Type C hoặc Type G khác trước khi dùng bảng chung."
       ],
       "kiduco_listed": false,
       "kiduco_listings": [],
@@ -60904,7 +61296,7 @@
       ],
       "omissions": [
         "Nguồn công khai chưa công bố giới hạn áp suất, tốc độ và nhiệt độ cho họ này; cần bản vẽ IC hoặc catalogue kỹ thuật của hãng.",
-        "Tr?ng th?i v? c?u h?nh ch? theo c?c m? c?ng b?. C?n ki?m duy?t quan h? v?i c?c Type C, Type G kh?c tr??c khi l?p b?ng chung."
+        "Thông số và cấu hình áp dụng theo từng mã công bố. Cần xác nhận quan hệ với các Type C hoặc Type G khác trước khi dùng bảng chung."
       ],
       "kiduco_listed": false,
       "kiduco_listings": [],
@@ -60977,7 +61369,7 @@
       ],
       "omissions": [
         "Nguồn công khai chưa công bố giới hạn áp suất, tốc độ và nhiệt độ cho họ này; cần bản vẽ IC hoặc catalogue kỹ thuật của hãng.",
-        "Tr?ng th?i v? c?u h?nh ch? theo c?c m? c?ng b?. C?n ki?m duy?t quan h? v?i c?c Type C, Type G kh?c tr??c khi l?p b?ng chung."
+        "Thông số và cấu hình áp dụng theo từng mã công bố. Cần xác nhận quan hệ với các Type C hoặc Type G khác trước khi dùng bảng chung."
       ],
       "kiduco_listed": false,
       "kiduco_listings": [],

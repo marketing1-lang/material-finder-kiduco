@@ -1,5 +1,7 @@
 (function (root) {
   'use strict';
+  // Nồng độ trong bảng môi chất: chữ, hoặc { percent_as_printed } (JEIL in kèm tên môi chất).
+  const concentrationText = c => c && typeof c === 'object' ? (c.percent_as_printed != null ? `${c.percent_as_printed}%` : '') : c;
 
   function esc(s) {
     if (s == null) return '';
@@ -653,7 +655,7 @@
         c1Status = 'pass';
         c1Reason = `Bảng kháng hóa chất cột ${p.chemical_column}: "${row.title}" xếp mức A (phù hợp theo bảng).` +
           (row.concentration || row.temperature_c != null
-            ? ` Điều kiện thử in trong nguồn: ${[row.concentration, row.temperature_c != null ? row.temperature_c + ' °C' : null, row.duration_days ? row.duration_days + ' ngày' : null].filter(Boolean).join(', ')}.`
+            ? ` Điều kiện thử in trong nguồn: ${[concentrationText(row.concentration), row.temperature_c != null ? row.temperature_c + ' °C' : null, row.duration_days ? row.duration_days + ' ngày' : null].filter(Boolean).join(', ')}.`
             : ' Catalogue chưa nêu nhiệt độ và nồng độ thử; nồng độ trong tên môi chất không áp dụng cho mọi nồng độ khác.') +
           ` ${row.source || ''}`.trimEnd();
         missingPoints.push(`Xác nhận nồng độ và nhiệt độ thực tế của "${medObj.title}" với ${vendorName(p)}.`);
@@ -1090,6 +1092,7 @@
 
   const api = {
     getMaterialProfile,
+    concentrationText,
     evaluateApplication,
     getStatusLabel,
     esc

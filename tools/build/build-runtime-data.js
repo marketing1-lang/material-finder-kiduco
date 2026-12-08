@@ -12,7 +12,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const { APP, DATABASE } = require('../lib/workspace-paths.js');
-const { LINES } = require('../migration/line-config.js');
+const { LINES, LOCAL_CATALOGUE_LINKS } = require('../migration/line-config.js');
 
 const readJson = (file) => JSON.parse(fs.readFileSync(file, 'utf8'));
 
@@ -43,6 +43,24 @@ function derive(global, key, products) {
   throw new Error(`No rule to derive ${global}.${key}`);
 }
 
+/*
+ * Link nguồn trỏ về PDF trên ổ đĩa máy dựng (không mở được trên web) → link công khai đã tra ở LOCAL_CATALOGUE_LINKS.
+ * Ấn bản trên mạng khác ấn bản đã trích: ghi rõ ở tên và bỏ số trang PDF (nhảy trang sẽ sai). Không có bản trên mạng: bỏ link, giữ tên tài liệu.
+ */
+function publicLinks(node) {
+  if (Array.isArray(node)) return node.map(publicLinks);
+  if (!node || typeof node !== 'object') return node;
+  const out = Object.fromEntries(Object.entries(node).map(([key, value]) => [key, publicLinks(value)]));
+  const local = typeof out.url === 'string' && out.url.match(/^[A-Za-z]:\/.*?\/(database\/sources\/[^#]+)(#.*)?$/);
+  if (!local) return out;
+  const link = LOCAL_CATALOGUE_LINKS[local[1]];
+  if (!link) throw new Error(`No public link rule for ${local[1]}`);
+  if (!link.url) { out.url = null; return out; }
+  out.url = link.url + (link.sameEdition ? local[2] || '' : '');
+  if (!link.sameEdition) { out.title = `${out.title} (link mở ấn bản khác bản đã trích)`; delete out.pdf_page; }
+  return out;
+}
+
 function assembleGlobal(global, options = {}) {
   const line = lineOf(global);
   const meta = readJson(path.join(categoryDir(options.databaseRoot || DATABASE, line.categoryId), 'runtime', `${global}.meta.json`));
@@ -53,7 +71,7 @@ function assembleGlobal(global, options = {}) {
     else if (meta.derived.includes(key)) out[key] = derive(global, key, products);
     else out[key] = meta.value[key];
   }
-  return out;
+  return publicLinks(out);
 }
 
 const pretty = (value) => JSON.stringify(value, null, 2);

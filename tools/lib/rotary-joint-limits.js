@@ -256,6 +256,8 @@ function deublinLimits(f, sharedTables, sourceTitles = new Map()) {
         if (nq && !/\d/.test(next.slice(1).join(''))) { q = nq; valueText = cells.join(' | '); label = next[0]; }
       }
       if (!q) return;
+      // hàng chỉ đúng trong điều kiện riêng ("> 71 °C … only if max. pressure ≤10 bar", "Max. Speed NPT Threads") không phải giới hạn chung của họ
+      if (/\bonly if\b|\bNPT threads\b/i.test(label)) return;
       if (q === 'pressure' && taggedPressures(rowText).length) return; // đã lấy theo cặp môi chất
       let { values, converted } = valuesOf(q, valueText + ' ' + label.replace(/.*?(\d)/, '$1'));
       // bảng dùng chung có cột model nhiều dòng: chỉ lấy dòng thuộc họ này
@@ -285,6 +287,24 @@ function deublinLimits(f, sharedTables, sourceTitles = new Map()) {
       const literal = `${label.replace(/\s+/g, ' ').trim()}: ${valueText.replace(/\s+/g, ' ').replace(/^[|\s]+/, '').trim()}`;
       for (const m of targets) c.add(m, q, { value: Math.max(...values), literal, source_row: `${tableId}#${r.rowId}`, ...(converted ? { converted } : {}), ...(sharedFlag ? { shared: true } : {}) });
     });
+  }
+  // bảng chọn chung của brochure ("Features 57 Series * 755 Series … 54 Series"): mỗi series một cột, chỉ bù đại lượng chưa có ở bảng riêng
+  for (const sid of f.sharedTableIds || []) {
+    const t = sharedTables.get(sid);
+    if (!t || t.role !== 'shared-selection') continue;
+    const series = [...String((t.columns || [])[0] || '').matchAll(/(\d+) Series/g)].map(m => m[1]);
+    const col = series.findIndex(s => myModels.includes(s)) + 1;
+    if (!col || t.rows.some(r => r.cells.length !== series.length + 1)) continue;
+    const mediaRow = t.rows.find(r => /^media$/i.test(r.cells[0] || ''));
+    const media = mediaRow ? mediaOf(mediaRow.cells[col]).filter(m => familyMedia.includes(m)) : [];
+    if (media.length !== 1) continue; // cột ghi nhiều môi chất: không biết số thuộc môi chất nào
+    for (const r of t.rows) {
+      const q = quantityOf(r.cells[0] || ''); if (!q) continue;
+      const have = c.result().find(l => l.medium === media[0]);
+      if (have && have[`${q}_max`]) continue;
+      const { values, converted } = valuesOf(q, r.cells[col]);
+      if (values.length) c.add(media[0], q, { value: Math.max(...values), literal: `${r.cells[0]} (${series[col - 1]} Series): ${r.cells[col]}`, source_row: `${sid}#${r.rowId}`, ...(converted ? { converted } : {}) });
+    }
   }
   return c.result();
 }

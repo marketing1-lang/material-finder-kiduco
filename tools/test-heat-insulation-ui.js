@@ -51,7 +51,7 @@ async function scenario() {
     const menu = document.querySelector(`[data-line-id="${line}"]`);
     const menuText = menu.textContent.replace(/\s+/g, ' ').trim();
     menu.click(); await wait(400);
-    out.lines[line] = { menuText, visible: !host.hidden, planned: !document.getElementById('linePlaceholder').hidden, cards: cards().length };
+    out.lines[line] = { menuText, visible: !host.hidden, planned: !!document.getElementById('linePlaceholder'), cards: cards().length };
   }
   document.querySelector('[data-line-id="heat_resistant_fabric"]').click(); await wait(400);
   out.outline = [...filters.querySelectorAll('.criteria-group-title, .gland-field > span')].map(el => (el.matches('.criteria-group-title') ? '# ' : '') + el.textContent.replace(/\s+/g, ' ').trim());

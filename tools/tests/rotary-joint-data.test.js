@@ -56,6 +56,22 @@ test('a limit published for one medium is never borrowed by another', () => {
   assert.equal(limit('deublin-bc-54000', 'thermal-oil').temp_max.value, 232);
 });
 
+test('a row that only holds under a special condition is not the general limit', () => {
+  // 54 Series: "≤10 bar" chỉ là điều kiện khi > 71 °C, 1.500 rpm ở catalogue chỉ cho ren NPT; giới hạn chung lấy từ brochure GIB 252 trang 3
+  const water = limit('deublin-54', 'water');
+  assert.match(water.pressure_max.literal, /^Max Pressure \(54 Series\): 150 psi$/);
+  assert.match(water.speed_max.literal, /^Max Speed \(54 Series\): 1,500 rpm$/);
+  assert.equal(water.temp_max.value, 71);
+  for (const p of products) for (const l of p.specifications.operating_limits) for (const q of ['pressure_max', 'speed_max', 'temp_max']) if (l[q]) assert.doesNotMatch(l[q].literal, /only if|NPT threads/i, p.id);
+});
+
+test('Vietnamese text in the catalogue is not corrupted', () => {
+  const bad = [];
+  const walk = (o, id) => { if (o && typeof o === 'object') Object.values(o).forEach(v => walk(v, id)); else if (typeof o === 'string' && !/https?:/.test(o) && /[A-Za-z]\?[a-z]|\?{3,}|�/.test(o)) bad.push(`${id}: ${o.slice(0, 60)}`); };
+  products.forEach(p => walk(p, p.id));
+  assert.deepEqual(bad, []);
+});
+
 test('shared catalogue tables only lend the rows of the family\'s own models', () => {
   // bảng chung 1005…452: 1205 = 750 PSI / 50 bar, 1115 = 500 PSI / 34 bar
   assert.equal(limit('deublin-1205', 'hydraulic-oil').pressure_max.value, 50);

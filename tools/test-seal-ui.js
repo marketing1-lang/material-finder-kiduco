@@ -76,7 +76,7 @@ async function run() {
       const out = {
         resultsVisible: !!host && !host.hidden,
         filtersVisible: !!filters && !filters.hidden,
-        planned: !!document.getElementById('linePlaceholder') && !document.getElementById('linePlaceholder').hidden,
+        planned: !!document.getElementById('linePlaceholder'),
         lineLabel: document.getElementById('currentLineLabel').textContent.trim(),
         cardCount: cards().length,
         drawnVisuals: host ? host.querySelectorAll('.material-image svg').length : -1,

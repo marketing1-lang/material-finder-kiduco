@@ -2,7 +2,7 @@
 # Chạy từ thư mục outputs:
 #   node tools/build/build-web-folder.js
 #   npx wrangler deploy --config tools/cloud/wrangler.toml
-# Hướng dẫn từng bước: database/README.md, mục "Đưa lên Cloudflare".
+# Hướng dẫn từng bước: docs/huong-dan/trien-khai-cloudflare.md
 
 name = "curly-thunder-23d1"            # tên Worker hiện có trên Cloudflare; đổi nếu đã đổi tên trong Cloudflare
 main = "worker.mjs"
