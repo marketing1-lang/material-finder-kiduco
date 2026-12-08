@@ -12,6 +12,7 @@ const contains=(value,query)=>!query||norm(value).includes(norm(query));
 const fmt=v=>Number(v).toLocaleString('vi-VN',{maximumFractionDigits:2});
 const PASSAGE_LABELS={1:'Một đường',2:'Hai đường',many:'Nhiều đường (≥ 3)'};
 const CONNECTION_LABELS={thread:'Ren',flange:'Mặt bích'};
+const LIMIT_FIELDS=[['pressure','Áp suất tối đa','bar'],['speed','Tốc độ tối đa','vòng/phút'],['temp','Nhiệt độ tối đa','°C']];
 const ROW_LIMIT=12;
 // ORIGINAL=true khi người dùng bấm "Xem nguyên văn" trong hộp chi tiết; data.original: bản dịch → nguyên văn.
 let ORIGINAL=false,ORIG={};
@@ -46,7 +47,6 @@ function create({data,filters,results,announce}){
   const mediumLabel=m=>ML[m]||m,kindLabel=k=>KL[k]||k||'Khác';
   const state={query:'',medium:'',pressure:'',speed:'',temp:'',dn:'',passages:'',connection:'',brand:'',kiduco:''};
   let initialized=false,active=false,compareApi=null,currentId=null;
-  const NA='Chưa công bố';
   const statusLabel=p=>p.status==='reviewed'||p.status==='published'?'Đã đối chiếu nguồn hãng':'Cần xác minh thêm';
   const isStorefront=p=>p.brand_id==='tengzhou-daxuan';
 
@@ -82,30 +82,35 @@ function create({data,filters,results,announce}){
   }
 
   const photo=p=>p.image?`<img class="seal-photo" src="${esc(p.image)}" alt="Ảnh ${esc(p.name)}" loading="lazy" decoding="async" referrerpolicy="no-referrer">`:'<span class="gland-photo-empty" aria-hidden="true"></span>';
-  const valueText=v=>v?`${fmt(v.value)}${v.converted_from?' (quy đổi)':''}`:'—';
+  const limitValues=(limit,prefix='')=>limit?LIMIT_FIELDS.flatMap(([key,,unit])=>limit[key]?[`${prefix}${fmt(limit[key].value)} ${unit}`]:[]):[];
   function limitLine(p){
-    const l=state.medium?limitOf(p,state.medium):null;
-    if(l)return `${mediumLabel(l.medium)}: ${l.pressure?`≤ ${fmt(l.pressure.value)} bar`:'áp suất chưa công bố'} · ${l.speed?`≤ ${fmt(l.speed.value)} vòng/phút`:'tốc độ —'} · ${l.temp?`≤ ${fmt(l.temp.value)} °C`:'nhiệt độ —'}`;
-    if(!p.limits.length)return 'Chưa công bố giới hạn vận hành';
-    const max=q=>Math.max(...p.limits.map(x=>x[q]?x[q].value:-Infinity));
-    const part=(q,u)=>Number.isFinite(max(q))?`≤ ${fmt(max(q))} ${u}`:null;
-    return `Tùy môi chất: ${[part('pressure','bar'),part('speed','vòng/phút'),part('temp','°C')].filter(Boolean).join(' · ')}`;
+    if(state.medium){
+      const parts=limitValues(limitOf(p,state.medium),'≤ ');
+      return parts.length?`${mediumLabel(state.medium)}: ${parts.join(' · ')}`:'';
+    }
+    const parts=LIMIT_FIELDS.flatMap(([key,,unit])=>{
+      const max=Math.max(...p.limits.map(l=>l[key]?.value??-Infinity));
+      return Number.isFinite(max)?[`≤ ${fmt(max)} ${unit}`]:[];
+    });
+    return parts.length?`Tùy môi chất: ${parts.join(' · ')}`:'';
   }
   const limitRow=(label,value)=>`<span class="limit-row"><span class="limit-lbl">${esc(label)}:</span><strong>${esc(value)}</strong></span>`;
   function renderCard(p){
     const media=[...new Set([...p.limits.map(l=>l.medium),...p.media])];
     const tags=[...p.passages.map(v=>PASSAGE_LABELS[v]),...p.connections.map(c=>CONNECTION_LABELS[c])].filter(Boolean);
+    const limits=limitLine(p);
+    const facts=[
+      media.length?limitRow('Môi chất',media.slice(0,4).map(mediumLabel).join(' · ')+(media.length>4?` +${media.length-4}`:'')):'',
+      limits?limitRow('Giới hạn',limits):'',
+      p.nominal_size?.literal?limitRow('Cỡ',p.nominal_size.literal):''
+    ].join('');
     return `<article class="material-card nozzle-card rotary-card" data-product-id="${esc(p.id)}">
       <button type="button" class="material-image" data-rotary-detail="${esc(p.id)}" aria-label="Xem chi tiết ${esc(p.name)}">${photo(p)}</button>
       <div class="card-content">
         <div class="product-brand-row"><div class="product-brand">${esc(p.brand)} · ${esc(kindLabel(p.kind))}</div><span class="stock-badge stock-unknown">${esc(p.stock_status)}</span></div>
         <h3><button type="button" data-rotary-detail="${esc(p.id)}">${esc(p.name)}</button></h3>
         <div class="structure-tags">${tags.map(t=>`<span class="structure-tag">${esc(t)}</span>`).join('')}${p.kiduco_listed?'<span class="structure-tag">KIDUCO đang bán</span>':''}${isStorefront(p)?'<span class="structure-tag">Nguồn gian hàng</span>':''}${p.limits.some(l=>l.conditional)?'<span class="structure-tag">Có môi chất có điều kiện</span>':''}</div>
-        <div class="garlock-limits nozzle-limits">
-          ${limitRow('Môi chất',media.length?media.slice(0,4).map(mediumLabel).join(' · ')+(media.length>4?` +${media.length-4}`:''):NA)}
-          ${limitRow('Giới hạn',limitLine(p))}
-          ${limitRow('Cỡ',p.nominal_size?p.nominal_size.literal:NA)}
-        </div>
+        ${facts?`<div class="garlock-limits nozzle-limits">${facts}</div>`:''}
       </div>
       <div class="card-actions"></div>
     </article>`;
@@ -139,12 +144,13 @@ function create({data,filters,results,announce}){
     const sup=list=>{const nums=[...new Set((Array.isArray(list)?list:[list]).map(ref).filter(Boolean))];return nums.length?`<sup class="cite">[${nums.join(', ')}]</sup>`:'';};
     const refLine=(s,i)=>`<p class="cite-item"><span class="cite-no">[${i+1}]</span> ${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a>`:esc(s.title)}${s.pdf_page?`, trang PDF ${esc(s.pdf_page)}`:''}${s.printed_page&&String(s.printed_page)!==String(s.pdf_page)?` (trang in ${esc(s.printed_page)})`:''}${s.note?`. ${esc(s.note)}`:''}.</p>`;
     // ô giới hạn: số dùng để lọc (in đậm) + nguyên văn nguồn (chữ nhỏ, giữ nhóm model) + trích dẫn
-    const lim=(v,unit)=>v?`<strong>≤ ${esc(fmt(v.value))} ${unit}</strong>${v.converted_from?` <small>(quy đổi từ ${esc(v.converted_from)})</small>`:''}${sup(v.cite)}<br><small class="rotary-literal">${esc(tx(v.literal))}</small>${v.reviewed?'<br><small>Đã rà soát tay</small>':''}`:'<span class="detail-note">Chưa công bố</span>';
+    const lim=(v,unit)=>v?`<strong>≤ ${esc(fmt(v.value))} ${unit}</strong>${v.converted_from?` <small>(quy đổi từ ${esc(v.converted_from)})</small>`:''}${sup(v.cite)}<br><small class="rotary-literal">${esc(tx(v.literal))}</small>${v.reviewed?'<br><small>Đã rà soát tay</small>':''}`:'';
     const fails=l=>{const p0=Number(state.pressure)||0,s0=Number(state.speed)||0,t0=Number(state.temp)||0;return (p0&&!(l.pressure&&l.pressure.value>=p0))||(s0&&!(l.speed&&l.speed.value>=s0))||(t0&&!(l.temp&&l.temp.value>=t0));};
-    const limitsTable=p.limits.length?`<div class="wide-table-wrap"><table class="cable-config-table rotary-limits-table"><thead><tr><th>Môi chất</th><th>Áp suất tối đa</th><th>Tốc độ tối đa</th><th>Nhiệt độ tối đa</th></tr></thead><tbody>${p.limits.map(l=>`<tr class="${l.medium===state.medium?'is-highlight':''}${fails(l)?' is-muted':''}"><td><strong>${esc(mediumLabel(l.medium))}</strong>${l.medium_literal?`<br><small>${esc(tx(l.medium_literal))}</small>`:''}${l.conditional?'<br><small>Có điều kiện (xem nguyên văn)</small>':''}</td><td>${lim(l.pressure,'bar')}</td><td>${lim(l.speed,'vòng/phút')}</td><td>${lim(l.temp,'°C')}</td></tr>`).join('')}</tbody></table></div>
+    const columns=LIMIT_FIELDS.filter(([key])=>p.limits.some(l=>l[key]));
+    const limitsTable=columns.length?`<div class="wide-table-wrap"><table class="cable-config-table rotary-limits-table"><thead><tr><th>Môi chất</th>${columns.map(([,label])=>`<th>${esc(label)}</th>`).join('')}</tr></thead><tbody>${p.limits.map(l=>`<tr class="${l.medium===state.medium?'is-highlight':''}${fails(l)?' is-muted':''}"><td><strong>${esc(mediumLabel(l.medium))}</strong>${l.medium_literal?`<br><small>${esc(tx(l.medium_literal))}</small>`:''}${l.conditional?'<br><small>Có điều kiện (xem nguyên văn)</small>':''}</td>${columns.map(([key,,unit])=>`<td>${lim(l[key],unit)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
       <p class="detail-note">Mỗi ô là mức tối đa công bố riêng; hãng không xác lập một điểm vận hành kết hợp các mức tối đa. Ô có nhiều nhóm model: giới hạn tùy model như nguyên văn.</p>
-      ${p.limits.some(l=>['pressure','speed','temp'].some(q=>l[q]&&l[q].shared))?'<p class="detail-note">Giới hạn không ghi riêng môi chất trong nguồn được hiện cho từng môi chất của chính bảng / trang đó.</p>':''}
-      ${p.charts.length?`<p class="detail-note">Biểu đồ áp suất – tốc độ trong catalogue: ${p.charts.map(c=>`trang PDF ${esc(c.page)}${sup(c.cite)}`).join(', ')}. Đọc biểu đồ khi vận hành gần mức tối đa.</p>`:''}`:'<p class="detail-note">Nguồn công khai chưa công bố giới hạn áp suất, tốc độ, nhiệt độ cho họ này.</p>';
+      ${p.limits.some(l=>['pressure','speed','temp'].some(q=>l[q]&&l[q].shared))?'<p class="detail-note">Giới hạn không ghi riêng môi chất trong nguồn được hiện cho từng môi chất của chính bảng / trang đó.</p>':''}`:'';
+    const charts=p.charts.length?`<p class="detail-note">Biểu đồ áp suất – tốc độ trong catalogue: ${p.charts.map(c=>`trang PDF ${esc(c.page)}${sup(c.cite)}`).join(', ')}. Đọc biểu đồ khi vận hành gần mức tối đa.</p>`:'';
     const gridTable=t=>{
       const long=t.rows.length>ROW_LIMIT;
       return `<h4>${esc(tx(t.title)||'Bảng catalogue')}${sup(t.cite)}</h4><div class="wide-table-wrap"><table class="cable-config-table rotary-catalogue-table${long?' is-collapsed':''}" data-rows="${t.rows.length}">${t.columns?`<thead><tr>${t.columns.map(c=>`<th>${esc(tx(c))}</th>`).join('')}</tr></thead>`:''}<tbody>${t.rows.map((r,i)=>`<tr${i>=ROW_LIMIT?' class="rotary-extra-row"':''}>${r.map(v=>`<td>${cell(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${long?`<button type="button" class="sidebar-link rotary-expand" data-rotary-expand aria-expanded="false">Hiện đủ ${t.rows.length} hàng</button>`:''}${(t.conditions||[]).map(c=>`<p class="detail-note">${esc(c)}</p>`).join('')}`;
@@ -170,12 +176,11 @@ function create({data,filters,results,announce}){
         </aside>
         <section class="detail-main-content">
           ${p.notes.length?`<div class="gland-safety-note"><strong>Lưu ý dữ liệu:</strong><ul>${p.notes.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}
-          ${section(++n,'Nhận dạng',kv([['Hãng sản xuất',p.brand],['Loại khớp',kindLabel(p.kind)],['Series / model',p.model],['Mô tả',tx(p.description)||''],['Số đường',p.passages.map(v=>PASSAGE_LABELS[v]).join(' · ')||NA],['Kiểu đầu nối',p.connections.map(c=>CONNECTION_LABELS[c]).join(' · ')||NA],['Cấu hình nguyên văn',p.configurations.join('\n')],['Cỡ danh nghĩa',p.nominal_size?p.nominal_size.literal:NA],['Môi chất',p.media_literal.map(tx).join(' · ')||NA],['KIDUCO đang bán',p.kiduco_listed?'Có trang trên website KIDUCO':'Chưa thấy trên website KIDUCO'],['Tình trạng tồn kho',p.stock_status],['Trạng thái dữ liệu',statusLabel(p)]]),true)}
-          ${section(++n,'Giới hạn vận hành theo môi chất',limitsTable,true)}
+          ${section(++n,'Nhận dạng',kv([['Hãng sản xuất',p.brand],['Loại khớp',kindLabel(p.kind)],['Series / model',p.model],['Mô tả',tx(p.description)||''],['Số đường',p.passages.map(v=>PASSAGE_LABELS[v]).join(' · ')],['Kiểu đầu nối',p.connections.map(c=>CONNECTION_LABELS[c]).join(' · ')],['Cấu hình nguyên văn',p.configurations.join('\n')],['Cỡ danh nghĩa',p.nominal_size?.literal],['Môi chất',p.media_literal.map(tx).join(' · ')],['KIDUCO đang bán',p.kiduco_listed?'Có trang trên website KIDUCO':null],['Tình trạng tồn kho',p.stock_status],['Trạng thái dữ liệu',statusLabel(p)]]),true)}
+          ${limitsTable||charts?section(++n,'Giới hạn vận hành theo môi chất',limitsTable+charts,true):''}
           ${p.tables.length?section(++n,`Bảng model / kích thước catalogue (${p.tables.length} bảng)`,p.tables.map(gridTable).join(''),true):''}
           ${p.features.length||p.applications.length?section(++n,'Đặc điểm và ứng dụng',`${p.features.length?`<ul class="gland-source-list">${p.features.map(f=>`<li>${esc(tx(f))}</li>`).join('')}</ul>`:''}${p.applications.length?`<h4>Ứng dụng</h4><ul class="gland-source-list">${p.applications.map(a=>`<li>${esc(tx(a))}</li>`).join('')}</ul>`:''}`,false):''}
           ${p.warnings.length?section(++n,'Cảnh báo của hãng',`<ul class="gland-source-list">${p.warnings.map(w=>`<li>${esc(w)}</li>`).join('')}</ul>`,false):''}
-          ${p.omissions.length?section(++n,'Chưa công bố',`<ul class="gland-source-list">${p.omissions.map(o=>`<li>${esc(o)}</li>`).join('')}</ul>`,false):''}
           ${section(++n,'Nguồn dữ liệu',(p.sources.forEach(s=>{const i=ref({title:s.title,url:s.url,pdf_page:s.page??null,printed_page:null})-1;if(i>=0&&s.notes&&!/^trang in/i.test(s.notes)&&!refs[i].note)refs[i].note=s.notes;}),`<div class="cite-list">${refs.map(refLine).join('')}</div>`),false)}
         </section>
       </div>`;
@@ -208,16 +213,16 @@ function create({data,filters,results,announce}){
       if(event.target.closest?.('[data-rotary-close]')){ORIGINAL=false;results.querySelector?.('#rotaryDetailDialog')?.close();}
     });
   }
-  const limitsFor=(p,medium)=>{const l=limitOf(p,medium);return l?`${l.pressure?fmt(l.pressure.value)+' bar':'—'} · ${l.speed?fmt(l.speed.value)+' vòng/phút':'—'} · ${l.temp?fmt(l.temp.value)+' °C':'—'}`:'—';};
+  const limitsFor=(p,medium)=>limitValues(limitOf(p,medium)).join(' · ');
   function attachCompare(){
     compareApi=root.UniversalProductCompare?.attach({key:'rotary-joint',root:results,cards:'#rotaryCards',products:data.products,title:'So sánh khớp nối xoay',name:p=>p.name,brand:p=>p.brand,
       image:p=>p.image?`<img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" referrerpolicy="no-referrer">`:'',
       sections:[
-        {title:'Nhận dạng',rows:[['Hãng sản xuất',p=>p.brand],['Loại khớp',p=>kindLabel(p.kind)],['Series / model',p=>p.model],['Số đường',p=>p.passages.map(v=>PASSAGE_LABELS[v]).join(' · ')||NA],['Kiểu đầu nối',p=>p.connections.map(c=>CONNECTION_LABELS[c]).join(' · ')||NA],['Cỡ danh nghĩa',p=>p.nominal_size?p.nominal_size.literal:NA],['KIDUCO đang bán',p=>p.kiduco_listed?'Có':'Chưa thấy'],['Tình trạng tồn kho',p=>p.stock_status],['Trạng thái dữ liệu',statusLabel]]},
+        {title:'Nhận dạng',rows:[['Hãng sản xuất',p=>p.brand],['Loại khớp',p=>kindLabel(p.kind)],['Series / model',p=>p.model],['Số đường',p=>p.passages.map(v=>PASSAGE_LABELS[v]).join(' · ')],['Kiểu đầu nối',p=>p.connections.map(c=>CONNECTION_LABELS[c]).join(' · ')],['Cỡ danh nghĩa',p=>p.nominal_size?.literal],['KIDUCO đang bán',p=>p.kiduco_listed?'Có':null],['Tình trạng tồn kho',p=>p.stock_status],['Trạng thái dữ liệu',statusLabel]]},
         // getter: tính lại theo môi chất đang lọc mỗi lần mở bảng so sánh
-        {title:'Giới hạn vận hành (áp suất · tốc độ · nhiệt độ)',get rows(){return state.medium?[[mediumLabel(state.medium),p=>limitsFor(p,state.medium)]]:[['Theo từng môi chất',p=>p.limits.length?p.limits.map(l=>`<strong>${esc(mediumLabel(l.medium))}</strong>: ${esc(limitsFor(p,l.medium))}`).join('<br>'):NA,{html:true}]];}},
-        {title:'Môi chất',rows:[['Môi chất công bố',p=>p.media_literal.join(' · ')||NA]]}],
-      extra:p=>[['Mô tả',p.description],['Đặc điểm',p.features,{lines:true}],['Ứng dụng',p.applications,{lines:true}],['Cảnh báo',p.warnings,{lines:true}],['Chưa công bố',p.omissions,{lines:true}],['Tài liệu',root.CompareTable.links(p.sources),{html:true}]],
+        {title:'Giới hạn vận hành (áp suất · tốc độ · nhiệt độ)',get rows(){return state.medium?[[mediumLabel(state.medium),p=>limitsFor(p,state.medium)]]:[['Theo từng môi chất',p=>p.limits.map(l=>[l.medium,limitsFor(p,l.medium)]).filter(([,values])=>values).map(([medium,values])=>`<strong>${esc(mediumLabel(medium))}</strong>: ${esc(values)}`).join('<br>'),{html:true}]];}},
+        {title:'Môi chất',rows:[['Môi chất công bố',p=>p.media_literal.join(' · ')]]}],
+      extra:p=>[['Mô tả',p.description],['Đặc điểm',p.features,{lines:true}],['Ứng dụng',p.applications,{lines:true}],['Cảnh báo',p.warnings,{lines:true}],['Tài liệu',root.CompareTable.links(p.sources),{html:true}]],
       announce})||null;
   }
   return {catalog:data,activate(){initialize();active=true;renderFilters();render();if(!compareApi)attachCompare();},deactivate(){active=false;compareApi?.close();const d=results.querySelector?.('#rotaryDetailDialog');if(d?.open)d.close();},reset,get active(){return active;}};

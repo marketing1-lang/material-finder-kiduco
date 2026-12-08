@@ -115,7 +115,14 @@ async function scenario() {
   out.d1005 = { note: /35\.000/.test(d.querySelector('.gland-safety-note')?.textContent || ''), reviewed: /Đã rà soát tay/.test(d.textContent) };
   d.querySelector('[data-rotary-close]').click(); await wait(100);
   d = await open('deublin-6005');
-  out.d6005 = { noLimits: /chưa công bố giới hạn/.test(d.textContent) };
+  const noSpecsCard = cards().find(c => c.dataset.productId === 'deublin-6005');
+  out.d6005 = {
+    cardPlaceholders: /chưa công bố/i.test(noSpecsCard.querySelector('.garlock-limits')?.textContent ?? ''),
+    limitsSection: [...d.querySelectorAll('summary')].some(s => s.textContent.includes('Giới hạn vận hành theo môi chất')),
+    omissionsSection: [...d.querySelectorAll('summary')].some(s => s.textContent.includes('Chưa công bố')),
+    sources: !!d.querySelector('.cite-list a'),
+    warnings: [...d.querySelectorAll('summary')].some(s => s.textContent.includes('Cảnh báo của hãng'))
+  };
   d.querySelector('[data-rotary-close]').click(); await wait(100);
   d = await open('daxuan-qd');
   out.daxuan = { storefront: /Trang gian hàng của hãng/.test(d.querySelector('.detail-sidebar').textContent), basicInfo: /Basic Info/.test(d.textContent) };
@@ -126,7 +133,7 @@ async function scenario() {
   for (const id of ['kjc-3000', 'deublin-57', 'daxuan-qd']) { pick(id).click(); await wait(200); }
   [...document.querySelectorAll('button')].find(b => b.offsetParent && !b.closest('.material-card') && /So sánh đã chọn/.test(b.textContent))?.click(); await wait(400);
   const cmp = [...document.querySelectorAll('dialog.comparison-dialog')].find(x => x.open);
-  out.compare = cmp ? { title: cmp.querySelector('.modal-heading h2')?.textContent.trim(), columns: cmp.querySelectorAll('table thead th').length - 1, limits: /Theo từng môi chất/.test(cmp.textContent), pdf: !!cmp.querySelector('[data-compare-pdf]') } : null;
+  out.compare = cmp ? { title: cmp.querySelector('.modal-heading h2')?.textContent.trim(), columns: cmp.querySelectorAll('table thead th').length - 1, limits: /Theo từng môi chất/.test(cmp.textContent), omissionsRow: [...cmp.querySelectorAll('tbody th')].some(th => th.textContent.trim() === 'Chưa công bố'), pdf: !!cmp.querySelector('[data-compare-pdf]') } : null;
   cmp?.close();
   return out;
 }
@@ -176,13 +183,14 @@ function check(r) {
   assert.equal(r.kjc1000.backToVi, true);
   assert.equal(r.d1005.note, true, 'source conflict note');
   assert.equal(r.d1005.reviewed, true);
-  assert.equal(r.d6005.noLimits, true);
+  assert.deepEqual(r.d6005, { cardPlaceholders: false, limitsSection: false, omissionsSection: false, sources: true, warnings: true }, '6005 keeps sources and warnings without empty spec sections');
   assert.equal(r.daxuan.storefront, true);
   assert.equal(r.daxuan.basicInfo, true);
   assert.ok(r.compare, 'comparison opens');
   assert.equal(r.compare.title, 'So sánh khớp nối xoay');
   assert.equal(r.compare.columns, 3);
   assert.equal(r.compare.limits, true);
+  assert.equal(r.compare.omissionsRow, false);
   assert.equal(r.compare.pdf, true);
 }
 
