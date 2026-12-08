@@ -500,14 +500,14 @@
       "manufacturer": "Deublin",
       "stage": "catalogue-extraction",
       "officialSourceCount": 1900,
-      "documentCount": 1790,
+      "documentCount": 1791,
       "listingCount": 761,
       "archivedSourceCount": 1899,
       "unavailableSourceCount": 1,
       "familyCount": 98,
-      "tableCount": 228,
-      "rowCount": 2160,
-      "note": "GI 254 US và MT 252 US đã ánh xạ theo trang. Có bảng chuyên ngành giấy, thép, gió, carton sóng, dầu khí và Type C. Các ấn bản và cấu hình chưa bóc hoặc chưa xác nhận có omission. Đã lưu kết quả Product Selector theo mã, cả hai hệ đơn vị, bản vẽ IC và đồ thị công khai; kiểm tra các trang lỗi, mã chưa gắn họ và nhãn OCR trước khi dùng.",
+      "tableCount": 230,
+      "rowCount": 2170,
+      "note": "Phạm vi nghiên cứu Deublin đang ở needs-review. Catalogue, trang model và biến thể ấn bản có bằng chứng tại nguồn; giữ các mâu thuẫn và mã chưa xác nhận để đối chiếu.",
       "resourceLibraryDistinctFileUrls": 380,
       "libraryLocales": [
         "en",
@@ -535,22 +535,26 @@
       "canonicalTableCount": 191,
       "canonicalRowCount": 1729,
       "imageCount": 155,
-      "omissionCount": 1590,
-      "sourceConflictCount": 15,
+      "omissionCount": 378,
+      "sourceConflictCount": 19,
       "coveredCataloguePages": 52,
       "cataloguePageCount": 52,
       "documentPageCount": 3599,
       "documentPageClassifications": {
         "excluded": 47,
-        "family": 125,
+        "family": 127,
         "shared-guidance": 1372,
-        "omission": 1400,
+        "variant-cover": 41,
+        "variant-technical-layout": 1164,
+        "variant-guidance-layout": 34,
+        "omission": 157,
+        "variant-scan-evidence": 2,
         "model-drawing": 655
       },
-      "warningCount": 274,
+      "warningCount": 275,
       "excludedCount": 16,
-      "unresolvedCount": 3,
-      "modelCrossReferenceCount": 116,
+      "unresolvedCount": 36,
+      "modelCrossReferenceCount": 118,
       "commercialFamilyCount": 0,
       "catalogueChartCount": 20,
       "families": [
@@ -570,7 +574,8 @@
           "sharedTableCount": 1,
           "imageCount": 4,
           "omissionCount": 1,
-          "selectorModelCount": 193
+          "selectorModelCount": 94,
+          "selectorCandidateModelCount": 99
         },
         {
           "familyId": "deublin-657-755-flanged",
@@ -583,7 +588,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 1,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-755",
@@ -595,7 +601,8 @@
           "sharedTableCount": 1,
           "imageCount": 2,
           "omissionCount": 1,
-          "selectorModelCount": 9
+          "selectorModelCount": 7,
+          "selectorCandidateModelCount": 2
         },
         {
           "familyId": "deublin-857",
@@ -608,7 +615,8 @@
           "sharedTableCount": 1,
           "imageCount": 1,
           "omissionCount": 1,
-          "selectorModelCount": 13
+          "selectorModelCount": 6,
+          "selectorCandidateModelCount": 7
         },
         {
           "familyId": "deublin-54",
@@ -621,7 +629,8 @@
           "sharedTableCount": 1,
           "imageCount": 2,
           "omissionCount": 1,
-          "selectorModelCount": 5
+          "selectorModelCount": 1,
+          "selectorCandidateModelCount": 4
         },
         {
           "familyId": "deublin-6000",
@@ -636,7 +645,8 @@
           "sharedTableCount": 1,
           "imageCount": 2,
           "omissionCount": 1,
-          "selectorModelCount": 23
+          "selectorModelCount": 12,
+          "selectorCandidateModelCount": 11
         },
         {
           "familyId": "deublin-f",
@@ -648,7 +658,8 @@
           "sharedTableCount": 0,
           "imageCount": 3,
           "omissionCount": 1,
-          "selectorModelCount": 1
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 1
         },
         {
           "familyId": "deublin-1005",
@@ -662,7 +673,8 @@
           "sharedTableCount": 5,
           "imageCount": 4,
           "omissionCount": 2,
-          "selectorModelCount": 42
+          "selectorModelCount": 10,
+          "selectorCandidateModelCount": 32
         },
         {
           "familyId": "deublin-1102",
@@ -677,7 +689,8 @@
           "sharedTableCount": 3,
           "imageCount": 2,
           "omissionCount": 1,
-          "selectorModelCount": 15
+          "selectorModelCount": 6,
+          "selectorCandidateModelCount": 9
         },
         {
           "familyId": "deublin-1115",
@@ -691,7 +704,8 @@
           "sharedTableCount": 3,
           "imageCount": 2,
           "omissionCount": 1,
-          "selectorModelCount": 21
+          "selectorModelCount": 5,
+          "selectorCandidateModelCount": 16
         },
         {
           "familyId": "deublin-1205",
@@ -704,7 +718,8 @@
           "sharedTableCount": 3,
           "imageCount": 2,
           "omissionCount": 2,
-          "selectorModelCount": 17
+          "selectorModelCount": 7,
+          "selectorCandidateModelCount": 10
         },
         {
           "familyId": "deublin-250",
@@ -717,7 +732,8 @@
           "sharedTableCount": 3,
           "imageCount": 2,
           "omissionCount": 2,
-          "selectorModelCount": 8
+          "selectorModelCount": 6,
+          "selectorCandidateModelCount": 2
         },
         {
           "familyId": "deublin-355-air-hydraulic",
@@ -730,7 +746,8 @@
           "sharedTableCount": 3,
           "imageCount": 2,
           "omissionCount": 2,
-          "selectorModelCount": 11
+          "selectorModelCount": 5,
+          "selectorCandidateModelCount": 6
         },
         {
           "familyId": "deublin-452",
@@ -743,7 +760,8 @@
           "sharedTableCount": 3,
           "imageCount": 1,
           "omissionCount": 2,
-          "selectorModelCount": 3
+          "selectorModelCount": 3,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-1116",
@@ -755,7 +773,8 @@
           "sharedTableCount": 3,
           "imageCount": 1,
           "omissionCount": 2,
-          "selectorModelCount": 28
+          "selectorModelCount": 10,
+          "selectorCandidateModelCount": 18
         },
         {
           "familyId": "deublin-ap",
@@ -767,7 +786,8 @@
           "sharedTableCount": 0,
           "imageCount": 4,
           "omissionCount": 2,
-          "selectorModelCount": 2
+          "selectorModelCount": 2,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-7100",
@@ -779,7 +799,8 @@
           "sharedTableCount": 1,
           "imageCount": 3,
           "omissionCount": 1,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-1690",
@@ -792,7 +813,8 @@
           "sharedTableCount": 3,
           "imageCount": 2,
           "omissionCount": 2,
-          "selectorModelCount": 6
+          "selectorModelCount": 4,
+          "selectorCandidateModelCount": 2
         },
         {
           "familyId": "deublin-1790",
@@ -805,7 +827,8 @@
           "sharedTableCount": 3,
           "imageCount": 2,
           "omissionCount": 2,
-          "selectorModelCount": 4
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 4
         },
         {
           "familyId": "deublin-1890",
@@ -818,7 +841,8 @@
           "sharedTableCount": 3,
           "imageCount": 2,
           "omissionCount": 1,
-          "selectorModelCount": 6
+          "selectorModelCount": 4,
+          "selectorCandidateModelCount": 2
         },
         {
           "familyId": "deublin-17",
@@ -830,7 +854,8 @@
           "sharedTableCount": 3,
           "imageCount": 2,
           "omissionCount": 2,
-          "selectorModelCount": 7
+          "selectorModelCount": 5,
+          "selectorCandidateModelCount": 2
         },
         {
           "familyId": "deublin-21",
@@ -842,7 +867,8 @@
           "sharedTableCount": 3,
           "imageCount": 2,
           "omissionCount": 2,
-          "selectorModelCount": 4
+          "selectorModelCount": 2,
+          "selectorCandidateModelCount": 2
         },
         {
           "familyId": "deublin-2117",
@@ -854,7 +880,8 @@
           "sharedTableCount": 2,
           "imageCount": 2,
           "omissionCount": 1,
-          "selectorModelCount": 5
+          "selectorModelCount": 3,
+          "selectorCandidateModelCount": 2
         },
         {
           "familyId": "deublin-1379",
@@ -866,7 +893,8 @@
           "sharedTableCount": 2,
           "imageCount": 2,
           "omissionCount": 2,
-          "selectorModelCount": 4
+          "selectorModelCount": 3,
+          "selectorCandidateModelCount": 1
         },
         {
           "familyId": "deublin-1479",
@@ -878,7 +906,8 @@
           "sharedTableCount": 2,
           "imageCount": 1,
           "omissionCount": 2,
-          "selectorModelCount": 1
+          "selectorModelCount": 1,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-1500",
@@ -890,7 +919,8 @@
           "sharedTableCount": 1,
           "imageCount": 3,
           "omissionCount": 1,
-          "selectorModelCount": 3
+          "selectorModelCount": 2,
+          "selectorCandidateModelCount": 1
         },
         {
           "familyId": "deublin-1579",
@@ -902,7 +932,8 @@
           "sharedTableCount": 3,
           "imageCount": 1,
           "omissionCount": 2,
-          "selectorModelCount": 3
+          "selectorModelCount": 3,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-1590",
@@ -914,7 +945,8 @@
           "sharedTableCount": 3,
           "imageCount": 1,
           "omissionCount": 2,
-          "selectorModelCount": 1
+          "selectorModelCount": 1,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-bc-54000",
@@ -929,7 +961,8 @@
           "sharedTableCount": 1,
           "imageCount": 2,
           "omissionCount": 1,
-          "selectorModelCount": 30
+          "selectorModelCount": 30,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-bc-54100",
@@ -942,7 +975,8 @@
           "sharedTableCount": 1,
           "imageCount": 2,
           "omissionCount": 1,
-          "selectorModelCount": 21
+          "selectorModelCount": 20,
+          "selectorCandidateModelCount": 1
         },
         {
           "familyId": "deublin-bc-54205-54206",
@@ -955,7 +989,8 @@
           "sharedTableCount": 1,
           "imageCount": 2,
           "omissionCount": 1,
-          "selectorModelCount": 11
+          "selectorModelCount": 9,
+          "selectorCandidateModelCount": 2
         },
         {
           "familyId": "deublin-1101",
@@ -965,7 +1000,8 @@
           "sharedTableCount": 3,
           "imageCount": 2,
           "omissionCount": 2,
-          "selectorModelCount": 16
+          "selectorModelCount": 6,
+          "selectorCandidateModelCount": 10
         },
         {
           "familyId": "deublin-1108",
@@ -975,7 +1011,8 @@
           "sharedTableCount": 1,
           "imageCount": 1,
           "omissionCount": 2,
-          "selectorModelCount": 6
+          "selectorModelCount": 2,
+          "selectorCandidateModelCount": 4
         },
         {
           "familyId": "deublin-1109",
@@ -985,7 +1022,8 @@
           "sharedTableCount": 3,
           "imageCount": 3,
           "omissionCount": 2,
-          "selectorModelCount": 36
+          "selectorModelCount": 15,
+          "selectorCandidateModelCount": 21
         },
         {
           "familyId": "deublin-1111",
@@ -995,7 +1033,8 @@
           "sharedTableCount": 2,
           "imageCount": 1,
           "omissionCount": 3,
-          "selectorModelCount": 1
+          "selectorModelCount": 1,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-1114",
@@ -1005,7 +1044,8 @@
           "sharedTableCount": 3,
           "imageCount": 4,
           "omissionCount": 2,
-          "selectorModelCount": 10
+          "selectorModelCount": 8,
+          "selectorCandidateModelCount": 2
         },
         {
           "familyId": "deublin-autosense-plus",
@@ -1015,17 +1055,19 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 1,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-spindle-shield-1103-1113",
           "pages": [],
-          "technicalSourceCount": 6,
+          "technicalSourceCount": 7,
           "tableCount": 8,
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 1,
-          "selectorModelCount": 1
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 1
         },
         {
           "familyId": "deublin-flange-902",
@@ -1035,7 +1077,8 @@
           "sharedTableCount": 3,
           "imageCount": 1,
           "omissionCount": 3,
-          "selectorModelCount": 6
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 6
         },
         {
           "familyId": "deublin-1117",
@@ -1045,7 +1088,8 @@
           "sharedTableCount": 1,
           "imageCount": 2,
           "omissionCount": 2,
-          "selectorModelCount": 15
+          "selectorModelCount": 5,
+          "selectorCandidateModelCount": 10
         },
         {
           "familyId": "deublin-1121",
@@ -1055,7 +1099,8 @@
           "sharedTableCount": 1,
           "imageCount": 2,
           "omissionCount": 2,
-          "selectorModelCount": 13
+          "selectorModelCount": 10,
+          "selectorCandidateModelCount": 3
         },
         {
           "familyId": "deublin-1124",
@@ -1065,7 +1110,8 @@
           "sharedTableCount": 1,
           "imageCount": 2,
           "omissionCount": 2,
-          "selectorModelCount": 3
+          "selectorModelCount": 2,
+          "selectorCandidateModelCount": 1
         },
         {
           "familyId": "deublin-1154",
@@ -1075,7 +1121,8 @@
           "sharedTableCount": 1,
           "imageCount": 2,
           "omissionCount": 2,
-          "selectorModelCount": 8
+          "selectorModelCount": 7,
+          "selectorCandidateModelCount": 1
         },
         {
           "familyId": "deublin-1159",
@@ -1085,7 +1132,8 @@
           "sharedTableCount": 1,
           "imageCount": 2,
           "omissionCount": 2,
-          "selectorModelCount": 4
+          "selectorModelCount": 2,
+          "selectorCandidateModelCount": 2
         },
         {
           "familyId": "deublin-bearingless-cartridge",
@@ -1095,7 +1143,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 1,
-          "selectorModelCount": 1
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 1
         },
         {
           "familyId": "deublin-2620",
@@ -1105,7 +1154,8 @@
           "sharedTableCount": 0,
           "imageCount": 4,
           "omissionCount": 1,
-          "selectorModelCount": 19
+          "selectorModelCount": 4,
+          "selectorCandidateModelCount": 15
         },
         {
           "familyId": "deublin-2630-2650",
@@ -1115,7 +1165,8 @@
           "sharedTableCount": 0,
           "imageCount": 4,
           "omissionCount": 1,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-260x",
@@ -1125,7 +1176,8 @@
           "sharedTableCount": 0,
           "imageCount": 4,
           "omissionCount": 1,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-hybrid-multi-passage",
@@ -1135,7 +1187,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 1,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-cm-b-combo",
@@ -1145,7 +1198,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 1,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-fsu",
@@ -1155,7 +1209,8 @@
           "sharedTableCount": 0,
           "imageCount": 2,
           "omissionCount": 1,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-h",
@@ -1165,7 +1220,8 @@
           "sharedTableCount": 0,
           "imageCount": 4,
           "omissionCount": 1,
-          "selectorModelCount": 1
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 1
         },
         {
           "familyId": "deublin-fg-gs",
@@ -1175,7 +1231,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 1,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-ck",
@@ -1185,7 +1242,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 1,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-2400",
@@ -1195,7 +1253,8 @@
           "sharedTableCount": 0,
           "imageCount": 3,
           "omissionCount": 1,
-          "selectorModelCount": 31
+          "selectorModelCount": 1,
+          "selectorCandidateModelCount": 30
         },
         {
           "familyId": "deublin-ccm-bearingless",
@@ -1205,7 +1264,8 @@
           "sharedTableCount": 0,
           "imageCount": 3,
           "omissionCount": 1,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-5000",
@@ -1215,7 +1275,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 1,
-          "selectorModelCount": 2
+          "selectorModelCount": 1,
+          "selectorCandidateModelCount": 1
         },
         {
           "familyId": "deublin-steel-coil-winding",
@@ -1225,7 +1286,8 @@
           "sharedTableCount": 1,
           "imageCount": 1,
           "omissionCount": 1,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-ladle-turret",
@@ -1235,7 +1297,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 1,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-bd",
@@ -1245,7 +1308,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 4,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-be",
@@ -1255,7 +1319,8 @@
           "sharedTableCount": 0,
           "imageCount": 2,
           "omissionCount": 4,
-          "selectorModelCount": 1
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 1
         },
         {
           "familyId": "deublin-cms50",
@@ -1265,17 +1330,19 @@
           "sharedTableCount": 0,
           "imageCount": 2,
           "omissionCount": 1,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-hps",
           "pages": [],
-          "technicalSourceCount": 6,
-          "tableCount": 4,
+          "technicalSourceCount": 8,
+          "tableCount": 6,
           "sharedTableCount": 0,
           "imageCount": 2,
           "omissionCount": 1,
-          "selectorModelCount": 2
+          "selectorModelCount": 2,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-20504",
@@ -1285,7 +1352,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 1,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-20609",
@@ -1295,7 +1363,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 1,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-73xxx",
@@ -1305,7 +1374,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 1,
-          "selectorModelCount": 3
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 3
         },
         {
           "familyId": "deublin-automation-combo",
@@ -1315,7 +1385,8 @@
           "sharedTableCount": 0,
           "imageCount": 2,
           "omissionCount": 1,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-integrated-packages",
@@ -1325,7 +1396,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 2,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-bc-54065",
@@ -1335,7 +1407,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 1,
-          "selectorModelCount": 17
+          "selectorModelCount": 15,
+          "selectorCandidateModelCount": 2
         },
         {
           "familyId": "deublin-bc-54165",
@@ -1345,7 +1418,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 1,
-          "selectorModelCount": 2
+          "selectorModelCount": 2,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-6005",
@@ -1355,7 +1429,8 @@
           "sharedTableCount": 0,
           "imageCount": 0,
           "omissionCount": 4,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-6500-6700-ht",
@@ -1365,7 +1440,8 @@
           "sharedTableCount": 0,
           "imageCount": 0,
           "omissionCount": 3,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-9000",
@@ -1375,7 +1451,8 @@
           "sharedTableCount": 0,
           "imageCount": 0,
           "omissionCount": 3,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-1600",
@@ -1385,7 +1462,8 @@
           "sharedTableCount": 0,
           "imageCount": 0,
           "omissionCount": 4,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-9200",
@@ -1395,7 +1473,8 @@
           "sharedTableCount": 0,
           "imageCount": 0,
           "omissionCount": 4,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-1800",
@@ -1405,7 +1484,8 @@
           "sharedTableCount": 0,
           "imageCount": 0,
           "omissionCount": 4,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-1895",
@@ -1415,7 +1495,8 @@
           "sharedTableCount": 0,
           "imageCount": 0,
           "omissionCount": 4,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-1129",
@@ -1425,7 +1506,8 @@
           "sharedTableCount": 1,
           "imageCount": 0,
           "omissionCount": 3,
-          "selectorModelCount": 5
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 5
         },
         {
           "familyId": "deublin-903",
@@ -1435,7 +1517,8 @@
           "sharedTableCount": 1,
           "imageCount": 0,
           "omissionCount": 3,
-          "selectorModelCount": 2
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 2
         },
         {
           "familyId": "deublin-904",
@@ -1445,7 +1528,8 @@
           "sharedTableCount": 1,
           "imageCount": 0,
           "omissionCount": 3,
-          "selectorModelCount": 2
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 2
         },
         {
           "familyId": "deublin-1177",
@@ -1455,7 +1539,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 1,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-20709",
@@ -1465,7 +1550,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 1,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-d",
@@ -1475,17 +1561,19 @@
           "sharedTableCount": 0,
           "imageCount": 3,
           "omissionCount": 4,
-          "selectorModelCount": 1
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 1
         },
         {
           "familyId": "deublin-157",
           "pages": [],
-          "technicalSourceCount": 1,
+          "technicalSourceCount": 3,
           "tableCount": 0,
-          "sharedTableCount": 0,
+          "sharedTableCount": 1,
           "imageCount": 1,
-          "omissionCount": 3,
-          "selectorModelCount": 0
+          "omissionCount": 1,
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-22",
@@ -1495,7 +1583,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 3,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-927",
@@ -1505,7 +1594,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 3,
-          "selectorModelCount": 1
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 1
         },
         {
           "familyId": "deublin-zap",
@@ -1515,7 +1605,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 3,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-2200",
@@ -1525,7 +1616,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 3,
-          "selectorModelCount": 2
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 2
         },
         {
           "familyId": "deublin-1300",
@@ -1535,7 +1627,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 3,
-          "selectorModelCount": 2
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 2
         },
         {
           "familyId": "deublin-1139",
@@ -1545,7 +1638,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 2,
-          "selectorModelCount": 6
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 6
         },
         {
           "familyId": "deublin-7000",
@@ -1555,7 +1649,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 3,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-n",
@@ -1565,7 +1660,8 @@
           "sharedTableCount": 0,
           "imageCount": 2,
           "omissionCount": 3,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-fs",
@@ -1575,7 +1671,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 3,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-dms",
@@ -1585,7 +1682,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 3,
-          "selectorModelCount": 0
+          "selectorModelCount": 0,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-type-super-g",
@@ -1595,7 +1693,8 @@
           "sharedTableCount": 0,
           "imageCount": 2,
           "omissionCount": 1,
-          "selectorModelCount": 5
+          "selectorModelCount": 5,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-type-gr",
@@ -1605,7 +1704,8 @@
           "sharedTableCount": 0,
           "imageCount": 1,
           "omissionCount": 1,
-          "selectorModelCount": 3
+          "selectorModelCount": 3,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-type-grx",
@@ -1615,7 +1715,8 @@
           "sharedTableCount": 0,
           "imageCount": 0,
           "omissionCount": 1,
-          "selectorModelCount": 3
+          "selectorModelCount": 3,
+          "selectorCandidateModelCount": 0
         },
         {
           "familyId": "deublin-type-cxf",
@@ -1625,7 +1726,8 @@
           "sharedTableCount": 0,
           "imageCount": 0,
           "omissionCount": 1,
-          "selectorModelCount": 1
+          "selectorModelCount": 1,
+          "selectorCandidateModelCount": 0
         }
       ],
       "selectorModelDetailCount": 761,
@@ -1641,22 +1743,34 @@
       "selectorTechnicalDocumentCount": 715,
       "historicalModelCount": 5,
       "catalogueContinuationCount": 5,
-      "selectorNearMaximaWarningCount": 174
+      "selectorNearMaximaWarningCount": 174,
+      "documentEntryCount": 1898,
+      "alternatePageCount": 1243,
+      "alternatePageClassifications": {
+        "variant-cover": 41,
+        "variant-technical-layout": 1164,
+        "family": 2,
+        "variant-guidance-layout": 34,
+        "variant-scan-evidence": 2
+      },
+      "selectorCandidateFamilyCount": 372,
+      "selectorConfirmedFamilyCount": 356,
+      "unrecoveredSelectorCount": 5
     }
   ],
   "counts": {
     "manufacturerLedgers": 3,
     "commercialSources": 3,
-    "officialSources": 1225,
-    "documents": 279,
-    "listings": 798,
+    "officialSources": 2739,
+    "documents": 1794,
+    "listings": 1559,
     "families": 125,
-    "tables": 248,
-    "rows": 1993,
+    "tables": 753,
+    "rows": 5342,
     "images": 196,
-    "conflicts": 1,
+    "conflicts": 437,
     "inaccessibleSources": 3,
-    "omissions": 265
+    "omissions": 1538
   },
   "sourceConflicts": [
     {
@@ -1700,5 +1814,5 @@
   ],
   "sourceArchiveNotes": "Bản PDF gốc giữ nguyên byte tải xuống. Với trang web, tệp PDF chứa trang nhận diện có trích đoạn và tệp đính kèm source-response.txt giữ nguyên nội dung HTTP, bao gồm cấu trúc bảng và liên kết ảnh. Bản lưu thư viện Deublin còn đính kèm kết quả phân trang JSON của từng giao diện ngôn ngữ.",
   "reconciledAt": "2026-11-26",
-  "reconciliationNote": "Số đếm tính lại từ ba ledger (Task 5, Claude tiếp nhận từ Codex). tables/rows chỉ đếm catalogueTables gắn với từng family; bảng dùng chung đếm riêng trong sharedTablesAndGuidance."
+  "reconciliationNote": "Tổng hợp từ số đếm của ba hồ sơ hãng. documents đếm mục tài liệu cấp đầu của từng hãng, riêng Deublin có documentEntryCount gồm cả ấn bản liên quan. tables/rows dùng số đếm bảng và hàng nguyên văn theo từng hồ sơ. Dòng Dimensions và Operating Specifications của Deublin Product Selector có số đếm riêng. conflicts đếm các mục đối chiếu trong hồ sơ hãng."
 }
