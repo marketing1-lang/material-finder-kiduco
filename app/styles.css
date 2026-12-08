@@ -3645,6 +3645,11 @@ sup.cite { font-size: .72em; line-height: 0; margin-left: 2px; color: var(--mute
 .profile-section-card .ps-body .insulation-temp-table td, .profile-section-card .ps-body .insulation-spec-table td { white-space: normal; vertical-align: top; min-width: 56px; }
 .insulation-temp-table tr.is-muted td { opacity: .5; }
 
+/* Khớp nối trục: bảng thông số theo cỡ cuộn ngang trong khung, không đẩy rộng hộp chi tiết */
+#shaftDetailDialog .detail-layout > *, #shaftDetailDialog .detail-main-content, #shaftDetailDialog .profile-section-card, #shaftDetailDialog .ps-body { min-width: 0; max-width: 100%; }
+#shaftDetailDialog .wide-table-wrap { max-width: 100%; overflow-x: auto; }
+#shaftDetailDialog tr.is-highlight td { background: rgba(255, 196, 0, .16); }
+
 /* Khung finder dùng chung (app/spec-line-finder.js): van công nghiệp, bơm hóa chất */
 #valveResults, #pumpResults, #valveResults .materials-scroll-pane, #pumpResults .materials-scroll-pane { min-width: 0; max-width: 100%; }
 .spec-detail-dialog .detail-layout > *, .spec-detail-dialog .detail-main-content, .spec-detail-dialog .profile-section-card, .spec-detail-dialog .ps-body { min-width: 0; max-width: 100%; }

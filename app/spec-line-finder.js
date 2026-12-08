@@ -57,6 +57,7 @@ function passes(p,filter,value,state={}){
     const n=num(value);if(n==null)return true;
     const pts=p.f.points||[];
     if(pts.length)return pickPoints(p,state).length>0;
+    if(num(state.power)!=null&&num(state.ratio)!=null)return false; // nhập cả hai: chỉ dòng có bảng chọn mới khẳng định được
     const r=filter.type==='pickPower'?p.f.power:p.f.ratio;
     if(!r||r.max==null)return false;
     return filter.type==='pickPower'?n<=r.max:(n>=r.min*(1-RATIO_TOL)&&n<=r.max*(1+RATIO_TOL));

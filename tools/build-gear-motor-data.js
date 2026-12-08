@@ -32,8 +32,8 @@ function view(r) {
   const kdSrc = r.sources.find((x) => /kiduco\.com\.vn/.test(x.url || ''));
   const identity = [
     ['Hãng sản xuất', brand], ['Loại', s.kind], ['Kiểu truyền động', s.gear_type || ''], ['Model / dòng', s.model_range || ''],
-    ['Công suất', s.power_kw ? `${rng(s.power_kw, 'kW')}${s.power_kw.converted_from ? ` (quy đổi từ ${s.power_kw.converted_from})` : ''}${s.power_kw.literal ? `\n${s.power_kw.literal}` : ''}${s.selection_kind === 'capacity' || s.selection_kind === 'thermal' ? '\nCông suất đầu vào cho phép theo cỡ (xem bảng)' : ''}` : 'Chưa công bố'],
-    ['Tỉ số truyền', s.ratio ? `${ratioRng(s.ratio)}${s.ratio.literal ? `\n${s.ratio.literal}` : ''}${s.ratio.includes_step_up ? '\nTỉ số < 1 là tăng tốc' : ''}` : isMotor ? '' : 'Chưa công bố'],
+    ['Công suất', s.power_kw ? `${rng(s.power_kw, 'kW')}${s.power_kw.converted_from ? ` (quy đổi từ ${s.power_kw.converted_from})` : ''}${s.power_kw.literal ? `\n${s.power_kw.literal}` : ''}${s.selection_kind === 'capacity' || s.selection_kind === 'thermal' ? '\nCông suất đầu vào cho phép theo cỡ (xem bảng)' : ''}` : ''],
+    ['Tỉ số truyền', s.ratio ? `${ratioRng(s.ratio)}${s.ratio.literal ? `\n${s.ratio.literal}` : ''}${s.ratio.includes_step_up ? '\nTỉ số < 1 là tăng tốc' : ''}` : ''], ...(s.card_extra || []),
     ['Số cực', (s.poles || []).join(' · ')], ['Khung', (s.frames || []).slice(0, 12).join(' · ') + ((s.frames || []).length > 12 ? ` … (${s.frames.length} khung)` : '')],
     ['Tốc độ đầy tải', s.rated_rpm ? `${fmt(s.rated_rpm)} v/ph${s.sync_rpm ? ` (đồng bộ ${fmt(s.sync_rpm)} v/ph)` : ''}` : ''], ['Điện áp', s.voltage || ''],
     ['Hiệu suất đầy tải', s.efficiency_full_load_pct ? `${fmt(s.efficiency_full_load_pct)} %` : ''], ['Kiểu vỏ', s.enclosure || ''],
@@ -54,7 +54,7 @@ function view(r) {
   const points = (s.selection_points || []).map((p) => [p.power_kw, p.ratio, p.frame, [p.variant, p.torque_nm != null ? `${fmt(p.torque_nm)} N·m` : '', p.service_factor != null ? `fB ${fmt(p.service_factor)}` : '', p.capacity ? 'công suất cho phép' : ''].filter(Boolean).join(' · ')]);
   const card = isMotor
     ? [['Công suất', s.power_kw ? `${rng(s.power_kw, 'kW')}${s.power_kw.converted_from ? ` (${s.power_kw.converted_from})` : ''}` : '—'], ['Số cực', (s.poles || []).join(', ') || '—'], [s.rated_rpm ? 'Tốc độ' : 'Khung', s.rated_rpm ? `${fmt(s.rated_rpm)} v/ph` : (s.frames || []).slice(0, 4).join(', ') + ((s.frames || []).length > 4 ? '…' : '')]]
-    : [['Công suất', s.power_kw ? rng(s.power_kw, 'kW') : 'Chưa công bố'], ['Tỉ số', s.ratio ? ratioRng(s.ratio) : 'Chưa công bố'], ['Bảng chọn', points.length ? `${points.length} điểm` : 'Chưa có (tra catalogue)']];
+    : [['Công suất', s.power_kw ? rng(s.power_kw, 'kW') : ''], ['Tỉ số', s.ratio ? ratioRng(s.ratio) : ''], ...(s.card_extra || []), ['Bảng chọn', points.length ? `${points.length} điểm` : ''], ...(s.power_kw || s.ratio ? [] : [['Kiểu truyền động', s.gear_type || ''], ['Model / dòng', s.model_range || '']])].filter(([, v]) => v);
   return {
     id: r.id, name: r.name, review: r.status === 'reviewed' ? r.review || null : null, brand, model: s.model_range || r.name, kind: s.kind, image: r.images[0] ? r.images[0].file : null, status: r.status, stock_status: STOCK,
     f: { kind: s.kind, brand, power: s.power_kw ? { min: s.power_kw.min, max: s.power_kw.max } : null, ratio: s.ratio ? { min: s.ratio.min, max: s.ratio.max } : null, points, poles: (s.poles || []).map(String), frames: s.frames || [] },

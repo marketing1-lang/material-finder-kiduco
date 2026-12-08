@@ -3,7 +3,7 @@
 /*
  * Dựng catalog Động cơ & hộp số giảm tốc từ hồ sơ đã bóc (database/_incoming/gear-motor/) — một chiều:
  *   node tools/build-gear-motor-catalog.js
- * Vào: samyang-catalogues.json, hyundai-motors.json, marzorati-bevel-gearboxes.json, kiduco-pages.json, gear-motor-images.json (nếu có)
+ * Vào: samyang-catalogues.json, samyang-outline-tables.json (Hypo Max, Gear Box, CTW, Screw Jack), hyundai-motors.json, marzorati-bevel-gearboxes.json, kiduco-pages.json, gear-motor-images.json (nếu có)
  *      + 6 bản ghi Samyang cũ (giữ ID, giữ dải / ứng dụng cũ khi chưa có bảng chọn mới).
  * Ra:  database/catalogs/industrial/gear-motor/products.json.
  * Thiết kế: docs/superpowers/specs/2026-11-30-gear-motor-design.md. Không suy diễn; HP → kW ghi "quy đổi".
@@ -23,6 +23,7 @@ const uniqSort = (a) => [...new Set(a)].sort((x, y) => x - y);
 const range = (vals) => (vals.length ? { min: Math.min(...vals), max: Math.max(...vals) } : null);
 
 const sam = read(path.join(IN, 'samyang-catalogues.json'));
+const X = read(path.join(IN, 'samyang-outline-tables.json')).series;
 const hy = read(path.join(IN, 'hyundai-motors.json'));
 const mz = read(path.join(IN, 'marzorati-bevel-gearboxes.json'));
 const kd = read(path.join(IN, 'kiduco-pages.json'));
@@ -93,7 +94,9 @@ function samyang(id, key, extra) {
   if (t0 && t0.kind === 'duty') pts = t0.points.map((p) => ({ power_kw: p.power_kw, ratio: p.ratio, frame: p.frame, ...(p.variant ? { variant: p.variant } : {}), page: p.page }));
   if (t0 && t0.kind === 'capacity') pts = t0.points.map((p) => ({ power_kw: p.input_kw_max, ratio: p.ratio, frame: `${p.frame}${p.group ? ' (' + p.group + ')' : ''}`, page: p.page, capacity: true }));
   if (t0 && t0.kind === 'selection') pts = t0.rows.map((r) => ({ power_kw: r.power_kw, ratio: r.ratio, frame: r.model, output_rpm: r.output_rpm, torque_nm: r.torque_nm, service_factor: r.service_factor, page: r.page }));
-  const tables = [];
+  const x = X[extra.extracted] || null;
+  if (x) pts = x.points;
+  const tables = x ? [...x.tables] : [];
   if (t0 && t0.kind === 'duty') tables.push(dutyGrid(t0, `Bảng chọn ${s.title}: công suất động cơ × tỉ số → mã cỡ`));
   if (t0 && t0.kind === 'capacity') tables.push(...capacityGrid(t0, `Bảng ${s.title}`));
   if (t0 && t0.kind === 'selection') {
@@ -114,11 +117,11 @@ function samyang(id, key, extra) {
   const spec = {
     product_level: 'family', kind: extra.kind, gear_type: extra.gear_type || (o && o.specifications.gear_type) || null,
     model_range: extra.model_range || (o && o.specifications.model_range) || null,
-    power_kw: pts.length && !(t0.kind === 'capacity') ? range(powers) : t0 && t0.kind === 'capacity' ? range(powers) : o ? { min: o.specifications.power_min_kw, max: o.specifications.power_max_kw, source: 'bản ghi cũ' } : extra.power_kw || null,
-    ratio: ratios.length ? range(ratios) : o ? { min: o.specifications.ratio_min, max: o.specifications.ratio_max, source: 'bản ghi cũ' } : extra.ratio || null,
-    selection_kind: t0 ? t0.kind : null, selection_conditions: t0 ? t0.conditions : null, selection_points: pts,
+    power_kw: pts.length ? range(powers) : (x && x.power_kw) || extra.power_kw || null,
+    ratio: ratios.length ? range(ratios) : (x && x.ratio) || extra.ratio || null,
+    selection_kind: t0 ? t0.kind : x ? x.kind : null, selection_conditions: t0 ? t0.conditions : x ? x.conditions : null, selection_points: pts,
     mounting: (o && o.specifications.mounting) || extra.mounting || [], features: (o && o.specifications.features) || [], summary: (o && o.specifications.summary) || extra.summary || null,
-    tables, literal: extra.literal || null, research: { incoming: s ? key : null }
+    card_extra: (x && x.card) || extra.card || [], tables, literal: extra.literal || null, research: { incoming: s ? key : extra.extracted || null }
   };
   return { schemaVersion: 1, id: `nara-samyang-${id}`, categoryId: 'gear-motor', brandId: 'nara-samyang', name: extra.name || (o && o.name) || s.title, status: 'needs-review',
     specifications: spec, applications: (o && o.applications) || (o && o.specifications.applications) || [], sources: sources.length ? sources : (o ? o.sources : []),
@@ -143,8 +146,7 @@ function samyangRecords() {
   out.push(samyang('ns-max2', 'max2', { kind: 'Động cơ giảm tốc', gear_type: 'Bánh răng trụ nghiêng (helical), công suất nhỏ', kiduco: ['dong-co-giam-toc-nara-samyang-max-ii-geared-motor'], notes: ['Mã cỡ trong bảng ghi rút gọn (75, 88…); app hiển thị dạng M2075, M2088… theo ký hiệu dòng M2.'] }));
   out.push(samyang('ns-super-max', 'super-max', { kind: 'Động cơ giảm tốc', gear_type: 'Bánh răng trụ nghiêng tải nặng', kiduco: ['dong-co-giam-toc-nara-samyang-super-max-geared-motor'],
     notes: ['Cột con HT / LP / VT theo ký hiệu kiểu lắp của hãng (HT nằm ngang, VT thẳng đứng, LP line power); ô "-" là không có cấu hình.'] }));
-  out.push(samyang('ns-hypo-max', null, { kind: 'Động cơ giảm tốc', gear_type: 'Bánh răng hypoid', kiduco: ['dong-co-giam-toc-hypo-max-samyang-geared-motor-han-quoc'], docs: [['database/sources/nara-samyang/gear-motor/samyang-hypo-max.pdf', 2, 'Hypo Max']],
-    notes: ['Catalogue Hypo Max chỉ có bản vẽ kích thước và ký hiệu mã, không có bảng chọn dạng chữ; dải công suất / tỉ số giữ từ bản ghi cũ.'] }));
+  out.push(samyang('ns-hypo-max', null, { kind: 'Động cơ giảm tốc', gear_type: 'Bánh răng hypoid', kiduco: ['dong-co-giam-toc-hypo-max-samyang-geared-motor-han-quoc'], docs: [['database/sources/nara-samyang/gear-motor/samyang-hypo-max.pdf', 11, 'Hypo Max']], extracted: 'hypo-max', model_range: 'HM25 – HM52', notes: [] }));
   out.push(samyang('ns-helical-bevel', 'helical-bevel', { kind: 'Động cơ giảm tốc', gear_type: 'Bánh răng côn – trụ nghiêng (helical bevel)', kiduco: ['dong-co-giam-toc-helical-bevel-samyang-geared-motor'] }));
   out.push(samyang('ns-helical-worm', 'helical-worm', { kind: 'Hộp số trục vít', gear_type: 'Trục vít – bánh răng nghiêng (helical worm)', kiduco: ['hop-giam-toc-dong-co-nara-samyang-helical-worm-gear-reducer'],
     notes: ['Mã 4 chữ số (vd. 2520) trong bảng HW là cỡ Super Max dùng thay cho cấu hình đó, theo bảng hãng; "*" là cấu hình máy đỗ xe.'] }));
@@ -154,15 +156,14 @@ function samyangRecords() {
   out.push(samyang('ns-standard-worm', 'standard-worm', { kind: 'Hộp số trục vít', gear_type: 'Trục vít tiêu chuẩn (SW)', model_range: 'SW33 – SW140', name: 'Standard Worm Reducer (SW)', kiduco: ['hop-so-giam-toc-samyang-standard-worm-reducer'], notes: ['Catalogue ghi: SW33 tỉ số 1/60 không sản xuất.'] }));
   out.push(samyang('ns-stage-worm', 'stage-worm', { kind: 'Hộp số trục vít', gear_type: 'Trục vít cho sân khấu (SR)', model_range: 'SR88 – SR175', name: 'Stage Worm Reducer (SR)', kiduco: ['hop-so-giam-toc-truc-vit-banh-rang-samyang-stage-worm-reducer'] }));
   out.push(samyang('ns-century-worm', null, { kind: 'Hộp số trục vít', gear_type: 'Trục vít CTW (Century)', model_range: 'CTW25 – CTW150', name: 'Century Worm Reducer (CTW)', kiduco: ['hop-so-giam-toc-samyang-century-worm-reducer'],
-    docs: [['database/sources/nara-samyang/gear-motor/samyang-catalog-2025.pdf', 2, 'CT Worm Reducer 2025']], power_kw: { min: 0.04, max: 7.5, literal: '40W~7.5KW(0.05HP~10HP)' }, ratio: { min: 7.5, max: 100, literal: '1/7.5~1/100 (Double : 1/200~1/5000)' },
+    docs: [['database/sources/nara-samyang/gear-motor/samyang-catalog-2025.pdf', 7, 'CT Worm Reducer 2025']], extracted: 'century-worm', notes: ['Catalogue ghi dải cả dòng 40 W – 7,5 kW, tỉ số 1/7.5 – 1/100 (ghép đôi 1/200 – 1/5000); bảng chọn bắt đầu từ 60 W và không có bảng cho loại ghép đôi.'],
     literal: { catalogue: 'CTW25, CTW30, CTW40, CTW50, CTW63, CTW75, CTW90, CTW110, CTW130, CTW150 · 동력 40W~7.5KW(0.05HP~10HP) · 감속비 1/7.5~1/100 (Double : 1/200~1/5000)' } }));
-  out.push(samyang('ns-small-geared', null, { kind: 'Động cơ giảm tốc', name: 'Small Geared Motor', kiduco: ['dong-co-giam-toc-mini-samyang-small-geared-motor'], notes: ['Chưa có catalogue dạng chữ cho dòng này; chỉ có mô tả trang KIDUCO.'] }));
-  out.push(samyang('ns-planetary', null, { kind: 'Hộp số hành tinh', name: 'Planetary Gear Reducer', kiduco: ['hop-so-samyang-planetary-gear-reducer-han-quoc'], notes: ['Chưa có catalogue dạng chữ; chỉ có mô tả trang KIDUCO.'] }));
-  out.push(samyang('ns-small-planetary', null, { kind: 'Hộp số hành tinh', name: 'Small Planetary Gear Reducer', kiduco: ['hop-so-samyang-small-planetary-gear-reducer-han-quoc'], notes: ['Chưa có catalogue dạng chữ; chỉ có mô tả trang KIDUCO.'] }));
-  out.push(samyang('ns-gear-box', null, { kind: 'Hộp số công nghiệp', name: 'Gear Box (Standard Form)', kiduco: ['hop-so-samyang-dang-tieu-chuan-gear-box-standard-form'], docs: [['database/sources/nara-samyang/gear-motor/samyang-gear-box-guide.pdf', 4, 'Gear Box']],
-    notes: ['Sách hướng dẫn Gear Box chủ yếu là bản vẽ (22/28 trang không có chữ); chưa có bảng chọn dạng chữ.'] }));
-  out.push(samyang('ns-screw-jack', null, { kind: 'Kích vít (screw jack)', name: 'Screw Jack', kiduco: ['hop-so-giam-toc-truc-vit-nang-ha-hop-so-samyang-screw-jack'], docs: [['database/sources/nara-samyang/gear-motor/samyang-screw-jack.pdf', 1, 'Screw Jack']],
-    notes: ['Catalogue Screw Jack là bản scan (19/19 trang ảnh) — chưa bóc bảng; tra PDF.'] }));
+  out.push(samyang('ns-small-geared', null, { kind: 'Động cơ giảm tốc', name: 'Small Geared Motor', kiduco: ['dong-co-giam-toc-mini-samyang-small-geared-motor'], model_range: 'K Series, G Series', power_kw: { min: 0.006, max: 0.2, literal: '6W ~ 200W' }, ratio: { min: 3, max: 200, literal: '1/3 ~ 1/200' }, notes: ['Dải công suất và tỉ số lấy từ trang KIDUCO; cần hãng xác nhận.'] }));
+  out.push(samyang('ns-planetary', null, { kind: 'Hộp số hành tinh', name: 'Planetary Gear Reducer', kiduco: ['hop-so-samyang-planetary-gear-reducer-han-quoc'], model_range: '2, 3, 4 cấp và nhiều cấp', power_kw: { min: 7.5, max: 9, literal: '7.5 kW, 8.4kW, 9 kW' }, card: [['Mô-men', '7.500 – 11.000 N·m']], literal: { kiduco: 'Power: 7.5 kW, 8.4kW, 9 kW · Torque: 7,500 ~ 11,000 Nm · Gear ratio: Wide range of Gear ratio values is possible.' }, notes: ['Công suất và mô-men lấy từ trang KIDUCO; cần hãng xác nhận. Trang không nêu con số tỉ số truyền.'] }));
+  out.push(samyang('ns-small-planetary', null, { kind: 'Hộp số hành tinh', name: 'Small Planetary Gear Reducer', kiduco: ['hop-so-samyang-small-planetary-gear-reducer-han-quoc'], power_kw: { min: 0.05, max: 0.5, literal: '50 ~ 500 W' }, ratio: { min: 3, max: 100, literal: '1/3 ~ 1/100' }, notes: ['Dải công suất và tỉ số lấy từ trang KIDUCO; cần hãng xác nhận.'] }));
+  out.push(samyang('ns-gear-box', null, { kind: 'Hộp số công nghiệp', name: 'Gear Box (Standard Form)', kiduco: ['hop-so-samyang-dang-tieu-chuan-gear-box-standard-form'], docs: [['database/sources/nara-samyang/gear-motor/samyang-gear-box-guide.pdf', 10, 'Gear Box']], extracted: 'gear-box', model_range: '1H – 4H (trục song song), 1B – 4B (trục vuông góc)',
+    notes: X['gear-box'].catalogue_misprints.map((m) => `Chỗ catalogue in có vẻ sai (giữ nguyên văn trong bảng): ${m}`) }));
+  out.push(samyang('ns-screw-jack', null, { kind: 'Kích vít (screw jack)', name: 'Screw Jack', kiduco: ['hop-so-giam-toc-truc-vit-nang-ha-hop-so-samyang-screw-jack'], docs: [['database/sources/nara-samyang/gear-motor/samyang-screw-jack.pdf', 4, 'Screw Jack']], extracted: 'screw-jack', model_range: 'SJ32 – SJ190', notes: [] }));
   out.push(samyang('ns-sk-motor', 'sk-motor', { kind: 'Động cơ điện', name: 'Samyang Motor SK Series (động cơ cảm ứng 3 pha)', kiduco: ['dong-co-dong-sk-nara-samyang-motor-sk-series-han-quoc'] }));
   out.push(samyang('ns-sc-motor', 'sc-motor', { kind: 'Động cơ điện', name: 'Samyang Motor SC Series (động cơ cảm ứng 3 pha)', kiduco: ['dong-co-dong-sc-nara-samyang-motor-sc-series-han-quoc'],
     notes: ['Cột hệ số công suất của bảng SC ghi dạng số thập phân (vd. 0,79) dù tiêu đề ghi (%); giữ nguyên văn.'] }));

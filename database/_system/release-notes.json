@@ -4,7 +4,9 @@
     "items": [
       "Danh mục chỉ còn các dòng đã có dữ liệu (27 dòng, 1.292 mục).",
       "Nhãn \"Đã kiểm tra\" hiện trên thẻ ở mọi dòng khi bản ghi đã được duyệt.",
-      "Nút phiếu đề xuất mở được ở mọi dòng, không chỉ Gioăng tấm."
+      "Nút phiếu đề xuất mở được ở mọi dòng, không chỉ Gioăng tấm.",
+      "Khớp nối trục: điền mô-men, tốc độ, lỗ trục theo từng cỡ cho Kyushu Hasec NS, CBS, BS, FM, HR và JAC Composite; nhập yêu cầu thì app chỉ ra cỡ đạt.",
+      "Động cơ & hộp số: thêm bảng chọn Samyang Hypo Max, Gear Box, CTW và bảng thông số Screw Jack; điền công suất, tỉ số cho các dòng hành tinh và motor mini."
     ]
   },
   {

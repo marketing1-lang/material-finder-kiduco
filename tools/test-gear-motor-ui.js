@@ -49,7 +49,7 @@ async function scenario() {
   const host = document.getElementById('gearMotorResults');
   const ids = () => cardsIn(host).map(c => c.dataset.productId);
   const pickText = pid => cardsIn(host).find(c => c.dataset.productId === pid)?.querySelector('[data-spec-pick]')?.textContent.replace(/\s+/g, ' ').trim() || '';
-  out.cards = cardsIn(host).length;
+  out.cards = cardsIn(host).length; out.cardText = cardsIn(host).map(c => c.textContent).join(' ');
   out.photos = cardsIn(host).filter(c => c.querySelector('img[src^="data:image/webp"]')).length;
   out.visible = !host.hidden;
   out.outline = [...document.getElementById('gearMotorFilters').querySelectorAll('.criteria-group-title, .gland-field > span')].map(el => (el.matches('.criteria-group-title') ? '# ' : '') + el.textContent.replace(/\s+/g, ' ').trim());
@@ -57,6 +57,9 @@ async function scenario() {
   out.p075 = { ids: ids(), max: pickText('nara-samyang-ns-max'), noMotor: !ids().some(id => id.startsWith('hyundai')) };
   await set('gearF-power', '5.5', 'input'); await set('gearF-ratio', '30', 'input');
   out.p55 = pickText('nara-samyang-ns-helical-bevel');
+  await set('gearF-power', '0.75', 'input'); await set('gearF-ratio', '40', 'input');
+  out.hypo = pickText('nara-samyang-ns-hypo-max'); out.ctw = pickText('nara-samyang-ns-century-worm');
+  await set('gearF-power', '400', 'input'); await set('gearF-ratio', '20', 'input'); out.box = pickText('nara-samyang-ns-gear-box');
   document.getElementById('resetBtn').click(); await wait(250);
   out.afterReset = ids().length; out.pickAfterReset = cardsIn(host).some(c => c.querySelector('[data-spec-pick]'));
   await set('gearF-poles', '4'); out.poles4 = ids();
@@ -88,6 +91,10 @@ function check(r) {
   assert.ok(r.p075.noMotor, 'motors have no ratio → not matched');
   assert.ok(r.p075.ids.length >= 5, r.p075.ids.join(','));
   assert.match(r.p55, /HB180 · 5,5 kW · 1\/29,59 · 843 N·m · fB 1,4/);
+  assert.match(r.hypo, /HM35 · 0,75 kW · 1\/40 · 50 Hz · 168 N·m/);
+  assert.match(r.ctw, /CTW-NMRV\d+ · 0,75 kW · 1\/40 · .* · fB 1/);
+  assert.match(r.box, /(2H|3B)-\d+ · [\d.,]+ kW · 1\/(18|20|22,4) · vào \d+ v\/ph · công suất cho phép/);
+  assert.doesNotMatch(r.cardText, /Chưa có \(tra|Chưa công bố|undefined|NaN/);
   assert.equal(r.afterReset, 42); assert.equal(r.pickAfterReset, false);
   assert.ok(r.poles4.includes('hyundai-hhi30-18-286ts') && r.poles4.includes('nara-samyang-ns-sk-motor'), r.poles4.join(','));
   assert.ok(r.maxDetail.sections.some(s => /Chỗ lệch giữa trang KIDUCO/.test(s)) && r.maxDetail.sections.some(s => /Bảng chọn của hãng/.test(s)), JSON.stringify(r.maxDetail.sections));

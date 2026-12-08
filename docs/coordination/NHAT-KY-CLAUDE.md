@@ -13,6 +13,19 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-12-08 · Claude (điền số thay cho "Tra bảng chọn hãng")
+- Đã làm (chủ dự án: "vẫn có thể điền vào mà, sao phải tra"):
+  - Khớp nối trục: bỏ hẳn câu "Tra bảng chọn hãng". Điền mô-men, tốc độ, lỗ trục theo từng cỡ cho Kyushu Hasec NS, CBS, BS, FM, HR (bảng ảnh trên web hãng) và JAC Composite (catalogue trang 4). Có bảng theo cỡ thì cả ba yêu cầu phải đạt trên cùng một cỡ; thẻ hiện "Cỡ đạt". Thông số chưa có thì ẩn dòng.
+  - Động cơ & hộp số: bóc bảng chọn Samyang Hypo Max, Gear Box (8 bảng 1H–4H, 1B–4B), CTW và bảng thông số Screw Jack vào `database/_incoming/gear-motor/samyang-outline-tables.json`. Ghi chú cũ "không có bảng chọn" là sai: chữ trong PDF là nét vẽ, không có lớp chữ.
+  - Sửa builder: khi chạy lại, nó đọc bản ghi đã ghi nên dải công suất / tỉ số của 7 dòng bị rỗng. Small Geared, Planetary, Small Planetary lấy số từ trang KIDUCO, có ghi chú cần hãng xác nhận.
+  - Bộ lọc: nhập cả công suất và tỉ số thì chỉ dòng có bảng chọn mới khớp (đúng thiết kế 2026-11-30).
+- Còn dở / bỏ qua:
+  - Khớp nối trục còn thiếu: tốc độ của ROTEX Standard và RIGIFLEX-N, lỗ trục của JAC Disc, nhiệt độ của 10 họ. Nguồn có khả năng có là catalogue KTR (~24 MB) và JAC Disc (~14 MB), chưa tải.
+  - NFL (Kyushu) in một số cho hai đơn vị nên không đưa vào bộ lọc. Gear Box có vài ô catalogue in sai, giữ nguyên văn và ghi chú.
+  - Chưa đụng: cỡ trục 15 họ khóa trục MAV, đồ thị mô-men Marzorati RA / NRA, bảng kích thước van.
+- Kiểm tra: `tools/test-shaft-coupling-ui.js` (mới), `tools/test-gear-motor-ui.js` (thêm Hypo Max, CTW, Gear Box), `node tools/run-tests.js` 45/45 bước đạt, validator 1.292 sản phẩm, foundation 10/10.
+- Yêu cầu cho bên kia: Không.
+
 ### 2026-12-08 · Claude (hoàn thiện app trước khi triển khai)
 - Đã làm (chủ dự án: "bỏ hết mấy mục chưa có dữ liệu này đi, hoàn thiện phần mềm, test lỗi trước khi triển khai lên cloudflare và github"):
   - Menu chỉ còn 27 dòng đã có dữ liệu (1.292 mục). Định nghĩa dòng và danh mục trong database vẫn giữ; có dữ liệu thì dòng tự hiện lại.
