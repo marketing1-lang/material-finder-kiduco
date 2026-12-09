@@ -57770,10 +57770,240 @@
       "gear_type": "Bánh răng côn, vỏ cho môi trường vệ sinh / ăn mòn",
       "model_range": "RA 2005 · RA 2010 · RA 2020 · RA 2040",
       "power_kw": null,
-      "ratio": null,
+      "ratio": {
+        "min": 0.5,
+        "max": 5,
+        "literal": "0.5 – 0.67 – 1 – 1.5 – 2 – 3 – 4 – 5",
+        "includes_step_up": true
+      },
       "selection_kind": null,
       "selection_points": [],
-      "tables": [],
+      "tables": [
+        {
+          "title": "Mô-men ra tối đa, tốc độ vào tối đa và hiệu suất theo tỉ số",
+          "page": 9,
+          "document": "database/sources/marzorati/gear-motor/marzorati-wr-italiano.pdf",
+          "columns": [
+            "Tỉ số",
+            "Cỡ",
+            "Mô-men ra tối đa (N·m)",
+            "Tốc độ vào tối đa (rpm)",
+            "Hiệu suất"
+          ],
+          "rows": [
+            [
+              "0.5",
+              "RA2005",
+              "11.5",
+              "1500",
+              "0.98"
+            ],
+            [
+              "0.5",
+              "RA2010",
+              "20",
+              "1500",
+              "0.98"
+            ],
+            [
+              "0.5",
+              "RA2020",
+              "49",
+              "1500",
+              "0.98"
+            ],
+            [
+              "0.5",
+              "RA2040",
+              "100",
+              "1500",
+              "0.98"
+            ],
+            [
+              "0.66",
+              "RA2005",
+              "14.5",
+              "1500",
+              "0.98"
+            ],
+            [
+              "0.66",
+              "RA2010",
+              "41.5",
+              "1500",
+              "0.99"
+            ],
+            [
+              "0.66",
+              "RA2020",
+              "73",
+              "1500",
+              "0.99"
+            ],
+            [
+              "0.66",
+              "RA2040",
+              "131",
+              "1500",
+              "0.99"
+            ],
+            [
+              "1",
+              "RA2005",
+              "30",
+              "3000",
+              "0.99"
+            ],
+            [
+              "1",
+              "RA2010",
+              "74",
+              "3000",
+              "0.99"
+            ],
+            [
+              "1",
+              "RA2020",
+              "138",
+              "3000",
+              "0.99"
+            ],
+            [
+              "1",
+              "RA2040",
+              "228",
+              "3000",
+              "0.99"
+            ],
+            [
+              "1.5",
+              "RA2005",
+              "46",
+              "3000",
+              "0.98"
+            ],
+            [
+              "1.5",
+              "RA2010",
+              "84",
+              "3000",
+              "0.99"
+            ],
+            [
+              "1.5",
+              "RA2020",
+              "153",
+              "3000",
+              "0.99"
+            ],
+            [
+              "1.5",
+              "RA2040",
+              "286",
+              "3000",
+              "0.99"
+            ],
+            [
+              "2",
+              "RA2005",
+              "28",
+              "3000",
+              "0.98"
+            ],
+            [
+              "2",
+              "RA2010",
+              "77",
+              "3000",
+              "0.99"
+            ],
+            [
+              "2",
+              "RA2020",
+              "133",
+              "3000",
+              "0.99"
+            ],
+            [
+              "2",
+              "RA2040",
+              "277",
+              "3000",
+              "0.99"
+            ],
+            [
+              "3",
+              "RA2005",
+              "27",
+              "3000",
+              "0.97"
+            ],
+            [
+              "3",
+              "RA2010",
+              "77",
+              "3000",
+              "0.98"
+            ],
+            [
+              "3",
+              "RA2020",
+              "132",
+              "3000",
+              "0.98"
+            ],
+            [
+              "3",
+              "RA2040",
+              "277",
+              "3000",
+              "0.98"
+            ],
+            [
+              "4",
+              "RA2010",
+              "61",
+              "3000",
+              "0.97"
+            ],
+            [
+              "4",
+              "RA2020",
+              "108",
+              "3000",
+              "0.97"
+            ],
+            [
+              "4",
+              "RA2040",
+              "220",
+              "3000",
+              "0.97"
+            ],
+            [
+              "5",
+              "RA2010",
+              "61",
+              "3000",
+              "0.96"
+            ],
+            [
+              "5",
+              "RA2020",
+              "108",
+              "3000",
+              "0.96"
+            ],
+            [
+              "5",
+              "RA2040",
+              "220",
+              "3000",
+              "0.96"
+            ]
+          ]
+        }
+      ],
       "literal": {
         "text": {
           "9": "www.marzorati.it Per gli stessi motivi legati all’ambiente di lavoro ed alla pulizia spiegati nel paragrafo precedente, Marzorati ha realizzato una serie di rinvii angolari dedicata. A questi prodotti è possibile applicare il rivestimento con un procedimento denominato Hyplate (NY) a base di Nickel, oppure il rivestimento denominato FA a base di FEP, andando ad ottenere gli stessi vantaggi di nonstick e di resistenza alla corrosione ottenute nei martinetti. Tali rivestimenti sono idonei al contatto accidentale con gli alimenti secondo le normative NSF, BGA e/o FDA. Rinvii Angolari serie RA2000 NY - FA D r i v e yo u r m ot i o n, e v e ryw h e r e ATTENZIONE: il limite di velocita in entrata è da considerarsi come un valore assoluto. Deve essere quindi verificato in funzione dell’effettiva coppia da trasmettere e dalla durata richiesta prevista per il rinvio angolare. TABELLA PRESTAZIONI COPPIA IN USCITA MT2MAX Nm VELOCITA’ IN INGRESSO N1MAX rpm RENDIMENTO TAGLIA RA2005 RA2010 RA2020 RA2040 RA2005 RA2010 RA2020 RA2040 RA2005 RA2010 RA2020 RA2040 RAPPORTI DI RIDUZIONE 0.5 11.5 20 49 100 1500 1500 1500 1500 0.98 0.98 0.98 0.98 0.66 14.5 41.5 73 131 1500 1500 1500 1500 0.98 0.99 0.99 0.99 1 30 74 138 228 3000 3000 3000 3000 0.99 0.99 0.99 0.99 1.5 46 84 153 286 3000 3000 3000 3000 0.98 0.99 0.99 0.99 2 28 77 133 277 3000 3000 3000 3000 0.98 0.99 0.99 0.99 3 27 77 132 277 3000 3000 3000 3000 0.97 0.98 0.98 0.98 4 61 108 220 3000 3000 3000 0.97 0.97 0.97 5 61 108 220 3000 3000 3000 0.96 0.96 0.96 Esempio di codifica RA 2005 C 1.5 ABCD TAGLIE 2005 - 2010 - 2020 - 2040 GAMMA  RA...N - RA...D RA...P - RA...C - RA...X - RA...V - RA...K - RA...H RAPPORTO DI RIDUZIONE 0.5 - 0.67 - 1 - 1.5 - 2 - 3 - 4 - 5 POSIZIONE ALBERI Alberi sporgenti: X - Y - Z - W Alberi sporgenti maggiorati: E - L Alberi cavi cilindrici: A - B - C - D Alberi cavi scanalati: M - R Alberi con flangia motore: A DISPOSIZIONE INTERNA: 01 - 02 - 03 - 04 - 05 - 06 DESCRIZIONE PER RINVII CON ATTACCO MOTORE ESECUZIONE PAM ESECUZIONE SPECIALE CON EVENTUALE NUMERO DI DISEGNO 6 PAM63B5 6485 FA RIVESTIMENTO NY (NICHEL) - FA (TEFLON) - X (INOX) CODIFICA ORDINE SERIE RA 9",
@@ -57795,7 +58025,8 @@
       }
     ],
     "notes": [
-      "Catalogue Hygienic chỉ có mô tả và bảng kích thước (trang 10), không có bảng công suất riêng."
+      "Catalogue không có bảng công suất (kW); chọn theo mô-men ra và tốc độ vào ở trang 9. Tốc độ vào là giới hạn tuyệt đối, phải kiểm tra theo mô-men thực và tuổi thọ yêu cầu.",
+      "Bảng trang 9 ghi tỉ số 0.66, mã đặt hàng cùng trang ghi 0.67. RA2005 không có tỉ số 4 và 5."
     ],
     "updatedAt": "2026-11-30",
     "images": [

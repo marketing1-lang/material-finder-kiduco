@@ -153,6 +153,28 @@ function normSource(s, fallbackTitle) {
   return { title: s.title || fallbackTitle, ...(url ? { url } : {}), ...(document && /\.pdf$/i.test(document) ? { document } : {}), ...(s.page ? { page: Number.isInteger(s.page) ? s.page : null } : {}), ...(s.revision ? { notes: `Ấn bản ${s.revision}` } : {}), accessedAt: UPDATED };
 }
 
+/* ---------- yêu cầu bề mặt trục (đọc từ catalogue hãng trong database/sources) ---------- */
+const SKF_CAT = { title: 'SKF bushings, thrust washers and strips · Application recommendations', url: 'https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf' };
+const HG1 = { title: 'Schaeffler HG 1 · Plain Bearings', url: 'https://medias-library.schaeffler-cdn.com/hcms/v4.1/entity/file/292954/storage/MDI5Mjk1NC8wL21hc3Rlci8vLzMwNDAwNjE0' };
+const IGLIDE = { title: 'iglide bearings 2021 catalog · Shaft materials', url: 'https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf' };
+const ELGO = { roughness_rz: 'Rz 1 (khuyến nghị); tránh trên Rz 4', hardness_hrc: '≥ 55 khi tải lớn', source: { ...HG1, page: 95 } };
+// SKF: [mẫu ID, dung sai trục, Ra, HB, trang]. Ống POM: trang 13 ghi f7 – h8, bảng tổng trang 20 ghi h7 – h8.
+const SKF_SHAFT = [[/^skf-solid-/, 'e7 – e8', '0 – 1.0', '165 – 400', 5], [/^skf-sintered-/, 'f7 – f8', '0.2 – 0.8', '200 – 300', 7], [/^skf-wrapped-/, 'e7 – f8', '0.4 – 0.8', '150 – 400', 9],
+  [/^skf-ptfe-/, 'f7 – h8', '0 – 0.4', '300 – 600', 11], [/^skf-pom-/, 'f7 – h8 (trang 13); h7 – h8 (bảng tổng trang 20)', '0 – 0.8', '150 – 600', 13], [/^skf-polyamide-/, 'h8 – h9', '0 – 0.8', '100 – 300', 15], [/^skf-filament-/, 'h8', '0.2 – 0.4', '> 490', 17]];
+const E40_SHAFT = { roughness_rz: 'Rz 2 – Rz 3 (chạy khô, tuổi thọ tốt nhất)', source: { ...HG1, page: 303 }, hardness_hrc: 'ít nhất 25 – 50 khi tải lớn', hardness_source: { ...HG1, page: 63 } };
+function shaftSurface(id) {
+  const skf = SKF_SHAFT.find(([re]) => re.test(id));
+  if (skf) return { roughness_ra: skf[2], hardness_hb: skf[3], source: { ...SKF_CAT, page: skf[4] }, ...(/-(straight|flanged)$/.test(id) ? { fit: { shaft: skf[1], housing: 'H7', source: { ...SKF_CAT, page: skf[4] } } } : {}) };
+  if (id === 'ina-e40' || id === 'ina-e40-b') return E40_SHAFT;
+  if (id === 'ina-e50') return { roughness_rz: 'Rz 2 – Rz 3 (tuổi thọ tốt nhất)', source: { ...HG1, page: 361 } };
+  if (id === 'ina-elgotex' || id === 'ina-elgoglide') return ELGO; // ELGOTEX-WA: hãng không nêu riêng, để trống
+  if (id === 'igus-j-disc-spring') return null; // lò xo đĩa, không phải bề mặt trượt trên trục
+  if (/^igus-g-/.test(id)) return { roughness_ra: '0.8 (trục mài)', source: { ...IGLIDE, page: 72 } };
+  if (/^igus-g1-/.test(id)) return { roughness_ra: '0.8 (trục mài)', source: { ...IGLIDE, page: 98 } };
+  if (/^igus-j-/.test(id)) return { roughness_ra: '0.1 – 0.3 (trục mài)', source: { ...IGLIDE, page: 178 } };
+  return null;
+}
+
 /* ---------- bản ghi ---------- */
 const BRANDS = { kiduco: 'kiduco', oiles: 'oiles', skf: 'skf', ggb: 'ggb', schaeffler: 'schaeffler', igus: 'igus' };
 function record(brand, p, ctx) {
@@ -174,6 +196,8 @@ function record(brand, p, ctx) {
   const limits = ctx.limits(p, s);
   const sources = [...(p.sources || []).map((x) => normSource(x, `${p.name}`)).filter(Boolean)];
   if (!sources.length) sources.push(...ctx.fallbackSources);
+  const surface = shaftSurface(p.id) || {};
+  for (const x of [surface.source, surface.hardness_source]) if (x && !sources.some((y) => y.page === x.page && String(y.url).split('#')[0] === x.url)) sources.push({ ...x, accessedAt: '2026-12-09' });
   const img = images[p.id];
   return {
     schemaVersion: 1, id: p.id, categoryId: 'bushing', brandId: BRANDS[brand], name: p.name, model: p.model || p.series || p.id, status: 'needs-review',
@@ -185,7 +209,8 @@ function record(brand, p, ctx) {
       has_inch: sizeIndex.some((r) => /inch/.test(r[5])),
       size_tables: tables, size_index: sizeIndex,
       kiduco_discrepancies: ctx.discrepancies(p), manufacturer_refs: (p.manufacturerReferences || []).map((m) => ({ documentId: m.documentId, pdfPages: m.pdfPages || null, notes: m.notes || '' })),
-      fit: s.fit_reference || s.mounting_fit || s.reference_fits || null, shaft_roughness_ra_um: s.shaft_roughness_ra_um ?? null, shaft_hardness_hb: s.shaft_hardness_hb ?? null,
+      fit: s.fit_reference || s.mounting_fit || s.reference_fits || surface.fit || null, shaft_roughness_ra_um: s.shaft_roughness_ra_um ?? surface.roughness_ra ?? null, shaft_hardness_hb: s.shaft_hardness_hb ?? surface.hardness_hb ?? null,
+      ...(surface.roughness_rz ? { shaft_roughness_rz_um: surface.roughness_rz } : {}), ...(surface.hardness_hrc ? { shaft_hardness_hrc: surface.hardness_hrc } : {}), ...(surface.source ? { shaft_surface_source: surface.source } : {}), ...(surface.hardness_source ? { shaft_hardness_source: surface.hardness_source } : {}),
       research: { incoming: ctx.file }
     },
     applications: p.applications || [], sources, notes: [...(p.notes || [])], updatedAt: UPDATED,

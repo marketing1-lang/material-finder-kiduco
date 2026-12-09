@@ -65,7 +65,7 @@ function view(r) {
       rows: limits.map((c) => [c.lubrication, fmt(c.p_max_mpa), fmt(c.p_static_max_mpa), fmt(c.v_max_m_s), fmt(c.pv_max), rng(c.temp_c), c.friction || '', (c.literal || []).join(' · ')]), cite: cite(limits[0].source) }] : [],
     kv: limits.length ? undefined : []
   });
-  const fit = [...fitRows(s.fit), ['Độ nhám trục Ra (µm)', byLub(s.shaft_roughness_ra_um)], ['Độ cứng trục (HB)', byLub(s.shaft_hardness_hb)]].filter(([, v]) => v);
+  const fit = [...fitRows(s.fit), ...[['Độ nhám trục Ra (µm)', byLub(s.shaft_roughness_ra_um)], ['Độ nhám trục Rz (µm)', s.shaft_roughness_rz_um], ['Độ cứng trục (HB)', byLub(s.shaft_hardness_hb)], ['Độ cứng trục (HRC)', s.shaft_hardness_hrc]].map((x) => (s.shaft_surface_source ? [...x, cite((/cứng/.test(x[0]) && s.shaft_hardness_source) || s.shaft_surface_source)] : x))].filter(([, v]) => v);
   if (fit.length) sections.push({ title: 'Lắp ghép', open: false, kv: fit });
   if ((s.kiduco_discrepancies || []).length) sections.push({ title: `Chỗ lệch giữa trang KIDUCO và tài liệu hãng (${s.kiduco_discrepancies.length})`, open: true, list: s.kiduco_discrepancies, note: 'Chưa quy đồng mã / vật liệu; hỏi hãng trước khi báo khách.' });
   const tables = s.size_tables.map((t) => ({ title: `${t.title} · ${ROLE[t.role] || t.role}${t.unit_system === 'inch' ? ' · hệ inch' : ''}`, columns: t.columns, rows: t.rows, cite: cite(t.source) }));

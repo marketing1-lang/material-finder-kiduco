@@ -13,6 +13,21 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-12-09 · Claude (điền ô trống, đợt 3)
+- Đã làm (chủ dự án: "tiếp tục hoàn thiện các thông tin còn trống"):
+  - Bạc lót: độ nhám trục cho 35 họ và độ cứng trục cho 20 họ (16 SKF, 5 INA trừ độ cứng E50, 14 igus chỉ độ nhám); dung sai trục / lỗ lắp cho 12 họ SKF dạng ống và có vai. Nguồn là catalogue hãng trong `database/sources`, bảng số nằm trong `tools/build-bushing-catalog.js`.
+  - Marzorati Hygienic: tỉ số 0.5–5 và bảng mô-men, tốc độ vào, hiệu suất (trang 9). Ghi chú cũ "chỉ có mô tả và bảng kích thước" là sai, đã sửa.
+  - JAC: đệm CR tối đa 90 °C cho 13 cỡ (hãng trả lời hỏi đáp về CR3545, 2020); kiểu Rubber NBR chịu lạnh tới −45 °C (hãng trả lời 2014). Bộ lọc nhiệt độ: hãng chỉ nêu trần thì nhận từ 20 °C trở lên.
+  - Sửa lỗi có từ trước: cửa sổ chi tiết đệm khớp nối tràn ngang trên điện thoại.
+- Còn trống:
+  - Không thấy số trong nguồn đã đọc: nhiệt độ RINGFEDER, REACH (catalogue ảnh, đọc bằng OCR), xích thép CKS, Kyushu CBS / BS / FM / HR, khớp JAC Grid / Disc / Flex / Composite; nhiệt độ thấp nhất Chesterton; KLINGER K54G (không tìm thấy mã này); CinchSeal 9700.
+  - Trang cũ của Yamei đã mở đều 404; trang VALQUA 7202, 6232 đang bảo trì (503), cần mở lại.
+  - Độ nhám / độ cứng trục: Oiles và KIDUCO chưa có; ELGOTEX-WA hãng không nêu riêng.
+  - FB-090 / FB-092: các nơi bán ghi số khác nhau nên không điền. Catalogue tổng JAC (37 MB) chưa tải, chờ chủ dự án đồng ý.
+- Lệch nguồn, chưa sửa: CKS CS22 bề rộng ngoài bản ghi 65–415 mm (dẫn trang web hãng), catalogue ghi 70–420 (A, trang 168) và 70–415 (B, trang 170).
+- Kiểm tra: `node tools/run-tests.js` 45/45 bước đạt; validator 1.292 sản phẩm.
+- Yêu cầu cho bên kia: Không.
+
 ### 2026-12-09 · Claude (bổ sung tiếp các ô còn trống)
 - Đã làm (chủ dự án: "tiếp tục hoàn thiện các mục còn lại"):
   - Khóa trục côn: đủ bảng kích thước và mô-men cho 67/67 họ. 12 họ MAV theo catalogue MAV Standard C07 (MAV 2005 sửa thành trục 18–1000 mm, mô-men đến 2.488.000 Nm); ETP TECHNO, POWER, MINI, CLASSIC, EXPRESS R theo trang từng cỡ trên etp.se. ETP-POWER 0…70 °C. ETP-MINI kẹp cơ khí, trước ghi nhầm thủy lực.

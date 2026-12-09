@@ -54794,9 +54794,22 @@
       ],
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
-      "fit": null,
-      "shaft_roughness_ra_um": null,
-      "shaft_hardness_hb": null,
+      "fit": {
+        "shaft": "e7 – e8",
+        "housing": "H7",
+        "source": {
+          "title": "SKF bushings, thrust washers and strips · Application recommendations",
+          "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+          "page": 5
+        }
+      },
+      "shaft_roughness_ra_um": "0 – 1.0",
+      "shaft_hardness_hb": "165 – 400",
+      "shaft_surface_source": {
+        "title": "SKF bushings, thrust washers and strips · Application recommendations",
+        "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+        "page": 5
+      },
       "research": {
         "incoming": "skf-bushings-research.json"
       }
@@ -56378,9 +56391,22 @@
       ],
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
-      "fit": null,
-      "shaft_roughness_ra_um": null,
-      "shaft_hardness_hb": null,
+      "fit": {
+        "shaft": "e7 – e8",
+        "housing": "H7",
+        "source": {
+          "title": "SKF bushings, thrust washers and strips · Application recommendations",
+          "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+          "page": 5
+        }
+      },
+      "shaft_roughness_ra_um": "0 – 1.0",
+      "shaft_hardness_hb": "165 – 400",
+      "shaft_surface_source": {
+        "title": "SKF bushings, thrust washers and strips · Application recommendations",
+        "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+        "page": 5
+      },
       "research": {
         "incoming": "skf-bushings-research.json"
       }
@@ -59166,9 +59192,22 @@
       ],
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
-      "fit": null,
-      "shaft_roughness_ra_um": null,
-      "shaft_hardness_hb": null,
+      "fit": {
+        "shaft": "f7 – f8",
+        "housing": "H7",
+        "source": {
+          "title": "SKF bushings, thrust washers and strips · Application recommendations",
+          "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+          "page": 7
+        }
+      },
+      "shaft_roughness_ra_um": "0.2 – 0.8",
+      "shaft_hardness_hb": "200 – 300",
+      "shaft_surface_source": {
+        "title": "SKF bushings, thrust washers and strips · Application recommendations",
+        "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+        "page": 7
+      },
       "research": {
         "incoming": "skf-bushings-research.json"
       }
@@ -60557,9 +60596,22 @@
       ],
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
-      "fit": null,
-      "shaft_roughness_ra_um": null,
-      "shaft_hardness_hb": null,
+      "fit": {
+        "shaft": "f7 – f8",
+        "housing": "H7",
+        "source": {
+          "title": "SKF bushings, thrust washers and strips · Application recommendations",
+          "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+          "page": 7
+        }
+      },
+      "shaft_roughness_ra_um": "0.2 – 0.8",
+      "shaft_hardness_hb": "200 – 300",
+      "shaft_surface_source": {
+        "title": "SKF bushings, thrust washers and strips · Application recommendations",
+        "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+        "page": 7
+      },
       "research": {
         "incoming": "skf-bushings-research.json"
       }
@@ -61510,9 +61562,22 @@
       ],
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
-      "fit": null,
-      "shaft_roughness_ra_um": null,
-      "shaft_hardness_hb": null,
+      "fit": {
+        "shaft": "e7 – f8",
+        "housing": "H7",
+        "source": {
+          "title": "SKF bushings, thrust washers and strips · Application recommendations",
+          "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+          "page": 9
+        }
+      },
+      "shaft_roughness_ra_um": "0.4 – 0.8",
+      "shaft_hardness_hb": "150 – 400",
+      "shaft_surface_source": {
+        "title": "SKF bushings, thrust washers and strips · Application recommendations",
+        "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+        "page": 9
+      },
       "research": {
         "incoming": "skf-bushings-research.json"
       }
@@ -62053,9 +62118,22 @@
       ],
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
-      "fit": null,
-      "shaft_roughness_ra_um": null,
-      "shaft_hardness_hb": null,
+      "fit": {
+        "shaft": "e7 – f8",
+        "housing": "H7",
+        "source": {
+          "title": "SKF bushings, thrust washers and strips · Application recommendations",
+          "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+          "page": 9
+        }
+      },
+      "shaft_roughness_ra_um": "0.4 – 0.8",
+      "shaft_hardness_hb": "150 – 400",
+      "shaft_surface_source": {
+        "title": "SKF bushings, thrust washers and strips · Application recommendations",
+        "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+        "page": 9
+      },
       "research": {
         "incoming": "skf-bushings-research.json"
       }
@@ -70047,9 +70125,22 @@
       ],
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
-      "fit": null,
-      "shaft_roughness_ra_um": null,
-      "shaft_hardness_hb": null,
+      "fit": {
+        "shaft": "f7 – h8",
+        "housing": "H7",
+        "source": {
+          "title": "SKF bushings, thrust washers and strips · Application recommendations",
+          "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+          "page": 11
+        }
+      },
+      "shaft_roughness_ra_um": "0 – 0.4",
+      "shaft_hardness_hb": "300 – 600",
+      "shaft_surface_source": {
+        "title": "SKF bushings, thrust washers and strips · Application recommendations",
+        "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+        "page": 11
+      },
       "research": {
         "incoming": "skf-bushings-research.json"
       }
@@ -71664,9 +71755,22 @@
       ],
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
-      "fit": null,
-      "shaft_roughness_ra_um": null,
-      "shaft_hardness_hb": null,
+      "fit": {
+        "shaft": "f7 – h8",
+        "housing": "H7",
+        "source": {
+          "title": "SKF bushings, thrust washers and strips · Application recommendations",
+          "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+          "page": 11
+        }
+      },
+      "shaft_roughness_ra_um": "0 – 0.4",
+      "shaft_hardness_hb": "300 – 600",
+      "shaft_surface_source": {
+        "title": "SKF bushings, thrust washers and strips · Application recommendations",
+        "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+        "page": 11
+      },
       "research": {
         "incoming": "skf-bushings-research.json"
       }
@@ -72279,8 +72383,13 @@
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
       "fit": null,
-      "shaft_roughness_ra_um": null,
-      "shaft_hardness_hb": null,
+      "shaft_roughness_ra_um": "0 – 0.4",
+      "shaft_hardness_hb": "300 – 600",
+      "shaft_surface_source": {
+        "title": "SKF bushings, thrust washers and strips · Application recommendations",
+        "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+        "page": 11
+      },
       "research": {
         "incoming": "skf-bushings-research.json"
       }
@@ -72535,8 +72644,13 @@
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
       "fit": null,
-      "shaft_roughness_ra_um": null,
-      "shaft_hardness_hb": null,
+      "shaft_roughness_ra_um": "0 – 0.4",
+      "shaft_hardness_hb": "300 – 600",
+      "shaft_surface_source": {
+        "title": "SKF bushings, thrust washers and strips · Application recommendations",
+        "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+        "page": 11
+      },
       "research": {
         "incoming": "skf-bushings-research.json"
       }
@@ -78683,9 +78797,22 @@
       ],
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
-      "fit": null,
-      "shaft_roughness_ra_um": null,
-      "shaft_hardness_hb": null,
+      "fit": {
+        "shaft": "f7 – h8 (trang 13); h7 – h8 (bảng tổng trang 20)",
+        "housing": "H7",
+        "source": {
+          "title": "SKF bushings, thrust washers and strips · Application recommendations",
+          "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+          "page": 13
+        }
+      },
+      "shaft_roughness_ra_um": "0 – 0.8",
+      "shaft_hardness_hb": "150 – 600",
+      "shaft_surface_source": {
+        "title": "SKF bushings, thrust washers and strips · Application recommendations",
+        "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+        "page": 13
+      },
       "research": {
         "incoming": "skf-bushings-research.json"
       }
@@ -79195,8 +79322,13 @@
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
       "fit": null,
-      "shaft_roughness_ra_um": null,
-      "shaft_hardness_hb": null,
+      "shaft_roughness_ra_um": "0 – 0.8",
+      "shaft_hardness_hb": "150 – 600",
+      "shaft_surface_source": {
+        "title": "SKF bushings, thrust washers and strips · Application recommendations",
+        "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+        "page": 13
+      },
       "research": {
         "incoming": "skf-bushings-research.json"
       }
@@ -79452,8 +79584,13 @@
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
       "fit": null,
-      "shaft_roughness_ra_um": null,
-      "shaft_hardness_hb": null,
+      "shaft_roughness_ra_um": "0 – 0.8",
+      "shaft_hardness_hb": "150 – 600",
+      "shaft_surface_source": {
+        "title": "SKF bushings, thrust washers and strips · Application recommendations",
+        "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+        "page": 13
+      },
       "research": {
         "incoming": "skf-bushings-research.json"
       }
@@ -79882,9 +80019,22 @@
       ],
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
-      "fit": null,
-      "shaft_roughness_ra_um": null,
-      "shaft_hardness_hb": null,
+      "fit": {
+        "shaft": "h8 – h9",
+        "housing": "H7",
+        "source": {
+          "title": "SKF bushings, thrust washers and strips · Application recommendations",
+          "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+          "page": 15
+        }
+      },
+      "shaft_roughness_ra_um": "0 – 0.8",
+      "shaft_hardness_hb": "100 – 300",
+      "shaft_surface_source": {
+        "title": "SKF bushings, thrust washers and strips · Application recommendations",
+        "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+        "page": 15
+      },
       "research": {
         "incoming": "skf-bushings-research.json"
       }
@@ -80233,9 +80383,22 @@
       ],
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
-      "fit": null,
-      "shaft_roughness_ra_um": null,
-      "shaft_hardness_hb": null,
+      "fit": {
+        "shaft": "h8 – h9",
+        "housing": "H7",
+        "source": {
+          "title": "SKF bushings, thrust washers and strips · Application recommendations",
+          "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+          "page": 15
+        }
+      },
+      "shaft_roughness_ra_um": "0 – 0.8",
+      "shaft_hardness_hb": "100 – 300",
+      "shaft_surface_source": {
+        "title": "SKF bushings, thrust washers and strips · Application recommendations",
+        "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+        "page": 15
+      },
       "research": {
         "incoming": "skf-bushings-research.json"
       }
@@ -83000,9 +83163,22 @@
       ],
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
-      "fit": null,
-      "shaft_roughness_ra_um": null,
-      "shaft_hardness_hb": null,
+      "fit": {
+        "shaft": "h8",
+        "housing": "H7",
+        "source": {
+          "title": "SKF bushings, thrust washers and strips · Application recommendations",
+          "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+          "page": 17
+        }
+      },
+      "shaft_roughness_ra_um": "0.2 – 0.4",
+      "shaft_hardness_hb": "> 490",
+      "shaft_surface_source": {
+        "title": "SKF bushings, thrust washers and strips · Application recommendations",
+        "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+        "page": 17
+      },
       "research": {
         "incoming": "skf-bushings-research.json"
       }
@@ -135815,6 +135991,18 @@
       },
       "shaft_roughness_ra_um": null,
       "shaft_hardness_hb": null,
+      "shaft_roughness_rz_um": "Rz 2 – Rz 3 (chạy khô, tuổi thọ tốt nhất)",
+      "shaft_hardness_hrc": "ít nhất 25 – 50 khi tải lớn",
+      "shaft_surface_source": {
+        "title": "Schaeffler HG 1 · Plain Bearings",
+        "url": "https://medias-library.schaeffler-cdn.com/hcms/v4.1/entity/file/292954/storage/MDI5Mjk1NC8wL21hc3Rlci8vLzMwNDAwNjE0",
+        "page": 303
+      },
+      "shaft_hardness_source": {
+        "title": "Schaeffler HG 1 · Plain Bearings",
+        "url": "https://medias-library.schaeffler-cdn.com/hcms/v4.1/entity/file/292954/storage/MDI5Mjk1NC8wL21hc3Rlci8vLzMwNDAwNjE0",
+        "page": 63
+      },
       "research": {
         "incoming": "schaeffler-bushing-research.json"
       }
@@ -135833,6 +136021,18 @@
         "title": "Schaeffler medias – Plain Bushes",
         "url": "https://medias.schaeffler.us/en/plp/PlainBushes",
         "accessedAt": "2026-11-30"
+      },
+      {
+        "title": "Schaeffler HG 1 · Plain Bearings",
+        "url": "https://medias-library.schaeffler-cdn.com/hcms/v4.1/entity/file/292954/storage/MDI5Mjk1NC8wL21hc3Rlci8vLzMwNDAwNjE0",
+        "page": 303,
+        "accessedAt": "2026-12-09"
+      },
+      {
+        "title": "Schaeffler HG 1 · Plain Bearings",
+        "url": "https://medias-library.schaeffler-cdn.com/hcms/v4.1/entity/file/292954/storage/MDI5Mjk1NC8wL21hc3Rlci8vLzMwNDAwNjE0",
+        "page": 63,
+        "accessedAt": "2026-12-09"
       }
     ],
     "notes": [
@@ -139653,6 +139853,18 @@
       },
       "shaft_roughness_ra_um": null,
       "shaft_hardness_hb": null,
+      "shaft_roughness_rz_um": "Rz 2 – Rz 3 (chạy khô, tuổi thọ tốt nhất)",
+      "shaft_hardness_hrc": "ít nhất 25 – 50 khi tải lớn",
+      "shaft_surface_source": {
+        "title": "Schaeffler HG 1 · Plain Bearings",
+        "url": "https://medias-library.schaeffler-cdn.com/hcms/v4.1/entity/file/292954/storage/MDI5Mjk1NC8wL21hc3Rlci8vLzMwNDAwNjE0",
+        "page": 303
+      },
+      "shaft_hardness_source": {
+        "title": "Schaeffler HG 1 · Plain Bearings",
+        "url": "https://medias-library.schaeffler-cdn.com/hcms/v4.1/entity/file/292954/storage/MDI5Mjk1NC8wL21hc3Rlci8vLzMwNDAwNjE0",
+        "page": 63
+      },
       "research": {
         "incoming": "schaeffler-bushing-research.json"
       }
@@ -139671,6 +139883,18 @@
         "title": "Schaeffler medias – Plain Bushes",
         "url": "https://medias.schaeffler.us/en/plp/PlainBushes",
         "accessedAt": "2026-11-30"
+      },
+      {
+        "title": "Schaeffler HG 1 · Plain Bearings",
+        "url": "https://medias-library.schaeffler-cdn.com/hcms/v4.1/entity/file/292954/storage/MDI5Mjk1NC8wL21hc3Rlci8vLzMwNDAwNjE0",
+        "page": 303,
+        "accessedAt": "2026-12-09"
+      },
+      {
+        "title": "Schaeffler HG 1 · Plain Bearings",
+        "url": "https://medias-library.schaeffler-cdn.com/hcms/v4.1/entity/file/292954/storage/MDI5Mjk1NC8wL21hc3Rlci8vLzMwNDAwNjE0",
+        "page": 63,
+        "accessedAt": "2026-12-09"
       }
     ],
     "notes": [
@@ -142682,6 +142906,12 @@
       },
       "shaft_roughness_ra_um": null,
       "shaft_hardness_hb": null,
+      "shaft_roughness_rz_um": "Rz 2 – Rz 3 (tuổi thọ tốt nhất)",
+      "shaft_surface_source": {
+        "title": "Schaeffler HG 1 · Plain Bearings",
+        "url": "https://medias-library.schaeffler-cdn.com/hcms/v4.1/entity/file/292954/storage/MDI5Mjk1NC8wL21hc3Rlci8vLzMwNDAwNjE0",
+        "page": 361
+      },
       "research": {
         "incoming": "schaeffler-bushing-research.json"
       }
@@ -142700,6 +142930,12 @@
         "title": "Schaeffler medias – Plain Bushes",
         "url": "https://medias.schaeffler.us/en/plp/PlainBushes",
         "accessedAt": "2026-11-30"
+      },
+      {
+        "title": "Schaeffler HG 1 · Plain Bearings",
+        "url": "https://medias-library.schaeffler-cdn.com/hcms/v4.1/entity/file/292954/storage/MDI5Mjk1NC8wL21hc3Rlci8vLzMwNDAwNjE0",
+        "page": 361,
+        "accessedAt": "2026-12-09"
       }
     ],
     "notes": [
@@ -144933,6 +145169,13 @@
       },
       "shaft_roughness_ra_um": null,
       "shaft_hardness_hb": null,
+      "shaft_roughness_rz_um": "Rz 1 (khuyến nghị); tránh trên Rz 4",
+      "shaft_hardness_hrc": "≥ 55 khi tải lớn",
+      "shaft_surface_source": {
+        "title": "Schaeffler HG 1 · Plain Bearings",
+        "url": "https://medias-library.schaeffler-cdn.com/hcms/v4.1/entity/file/292954/storage/MDI5Mjk1NC8wL21hc3Rlci8vLzMwNDAwNjE0",
+        "page": 95
+      },
       "research": {
         "incoming": "schaeffler-bushing-research.json"
       }
@@ -144951,6 +145194,12 @@
         "title": "Schaeffler medias – Plain Bushes",
         "url": "https://medias.schaeffler.us/en/plp/PlainBushes",
         "accessedAt": "2026-11-30"
+      },
+      {
+        "title": "Schaeffler HG 1 · Plain Bearings",
+        "url": "https://medias-library.schaeffler-cdn.com/hcms/v4.1/entity/file/292954/storage/MDI5Mjk1NC8wL21hc3Rlci8vLzMwNDAwNjE0",
+        "page": 95,
+        "accessedAt": "2026-12-09"
       }
     ],
     "notes": [
@@ -146238,6 +146487,13 @@
       },
       "shaft_roughness_ra_um": null,
       "shaft_hardness_hb": null,
+      "shaft_roughness_rz_um": "Rz 1 (khuyến nghị); tránh trên Rz 4",
+      "shaft_hardness_hrc": "≥ 55 khi tải lớn",
+      "shaft_surface_source": {
+        "title": "Schaeffler HG 1 · Plain Bearings",
+        "url": "https://medias-library.schaeffler-cdn.com/hcms/v4.1/entity/file/292954/storage/MDI5Mjk1NC8wL21hc3Rlci8vLzMwNDAwNjE0",
+        "page": 95
+      },
       "research": {
         "incoming": "schaeffler-bushing-research.json"
       }
@@ -146256,6 +146512,12 @@
         "title": "Schaeffler medias – Plain Bushes",
         "url": "https://medias.schaeffler.us/en/plp/PlainBushes",
         "accessedAt": "2026-11-30"
+      },
+      {
+        "title": "Schaeffler HG 1 · Plain Bearings",
+        "url": "https://medias-library.schaeffler-cdn.com/hcms/v4.1/entity/file/292954/storage/MDI5Mjk1NC8wL21hc3Rlci8vLzMwNDAwNjE0",
+        "page": 95,
+        "accessedAt": "2026-12-09"
       }
     ],
     "notes": [
@@ -155279,8 +155541,13 @@
         "installed_bore": "E10",
         "sourceUrl": "https://www.igus.eu/plain-bearing/materials/universal-use/iglidur-g-material-data"
       },
-      "shaft_roughness_ra_um": null,
+      "shaft_roughness_ra_um": "0.8 (trục mài)",
       "shaft_hardness_hb": null,
+      "shaft_surface_source": {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 72
+      },
       "research": {
         "incoming": "igus-iglidur-research.json"
       }
@@ -155333,6 +155600,12 @@
         "page": 74,
         "notes": "Ấn bản 2021",
         "accessedAt": "2026-11-30"
+      },
+      {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 72,
+        "accessedAt": "2026-12-09"
       }
     ],
     "notes": [
@@ -156521,8 +156794,13 @@
         "installed_bore": "F10",
         "sourceUrl": "https://www.igus.eu/plain-bearing/materials/universal-use/iglidur-g1-material-data"
       },
-      "shaft_roughness_ra_um": null,
+      "shaft_roughness_ra_um": "0.8 (trục mài)",
       "shaft_hardness_hb": null,
+      "shaft_surface_source": {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 98
+      },
       "research": {
         "incoming": "igus-iglidur-research.json"
       }
@@ -156546,6 +156824,12 @@
         "page": 1,
         "notes": "Ấn bản 2019-12-04",
         "accessedAt": "2026-11-30"
+      },
+      {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 98,
+        "accessedAt": "2026-12-09"
       }
     ],
     "notes": [
@@ -162995,8 +163279,13 @@
         "installed_bore": "E10",
         "sourceUrl": "https://www.igus.eu/plain-bearing/materials/continuous-operation/iglidur-j-material-data"
       },
-      "shaft_roughness_ra_um": null,
+      "shaft_roughness_ra_um": "0.1 – 0.3 (trục mài)",
       "shaft_hardness_hb": null,
+      "shaft_surface_source": {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 178
+      },
       "research": {
         "incoming": "igus-iglidur-research.json"
       }
@@ -163054,6 +163343,12 @@
         "page": 180,
         "notes": "Ấn bản 2021",
         "accessedAt": "2026-11-30"
+      },
+      {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 178,
+        "accessedAt": "2026-12-09"
       }
     ],
     "notes": [
@@ -171543,8 +171838,13 @@
         "installed_bore": "E10",
         "sourceUrl": "https://www.igus.eu/plain-bearing/materials/universal-use/iglidur-g-material-data"
       },
-      "shaft_roughness_ra_um": null,
+      "shaft_roughness_ra_um": "0.8 (trục mài)",
       "shaft_hardness_hb": null,
+      "shaft_surface_source": {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 72
+      },
       "research": {
         "incoming": "igus-iglidur-research.json"
       }
@@ -171597,6 +171897,12 @@
         "page": 77,
         "notes": "Ấn bản 2021",
         "accessedAt": "2026-11-30"
+      },
+      {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 72,
+        "accessedAt": "2026-12-09"
       }
     ],
     "notes": [
@@ -172317,8 +172623,13 @@
         "installed_bore": "F10",
         "sourceUrl": "https://www.igus.eu/plain-bearing/materials/universal-use/iglidur-g1-material-data"
       },
-      "shaft_roughness_ra_um": null,
+      "shaft_roughness_ra_um": "0.8 (trục mài)",
       "shaft_hardness_hb": null,
+      "shaft_surface_source": {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 98
+      },
       "research": {
         "incoming": "igus-iglidur-research.json"
       }
@@ -172342,6 +172653,12 @@
         "page": 1,
         "notes": "Ấn bản 2019-12-04",
         "accessedAt": "2026-11-30"
+      },
+      {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 98,
+        "accessedAt": "2026-12-09"
       }
     ],
     "notes": [
@@ -178018,8 +178335,13 @@
         "installed_bore": "E10",
         "sourceUrl": "https://www.igus.eu/plain-bearing/materials/continuous-operation/iglidur-j-material-data"
       },
-      "shaft_roughness_ra_um": null,
+      "shaft_roughness_ra_um": "0.1 – 0.3 (trục mài)",
       "shaft_hardness_hb": null,
+      "shaft_surface_source": {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 178
+      },
       "research": {
         "incoming": "igus-iglidur-research.json"
       }
@@ -178077,6 +178399,12 @@
         "page": 183,
         "notes": "Ấn bản 2021",
         "accessedAt": "2026-11-30"
+      },
+      {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 178,
+        "accessedAt": "2026-12-09"
       }
     ],
     "notes": [
@@ -178389,8 +178717,13 @@
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
       "fit": null,
-      "shaft_roughness_ra_um": null,
+      "shaft_roughness_ra_um": "0.8 (trục mài)",
       "shaft_hardness_hb": null,
+      "shaft_surface_source": {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 72
+      },
       "research": {
         "incoming": "igus-iglidur-research.json"
       }
@@ -178422,6 +178755,12 @@
         "page": 39,
         "notes": "Ấn bản 2016",
         "accessedAt": "2026-11-30"
+      },
+      {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 72,
+        "accessedAt": "2026-12-09"
       }
     ],
     "notes": [
@@ -178712,8 +179051,13 @@
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
       "fit": null,
-      "shaft_roughness_ra_um": null,
+      "shaft_roughness_ra_um": "0.1 – 0.3 (trục mài)",
       "shaft_hardness_hb": null,
+      "shaft_surface_source": {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 178
+      },
       "research": {
         "incoming": "igus-iglidur-research.json"
       }
@@ -178750,6 +179094,12 @@
         "page": 71,
         "notes": "Ấn bản 2016",
         "accessedAt": "2026-11-30"
+      },
+      {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 178,
+        "accessedAt": "2026-12-09"
       }
     ],
     "notes": [
@@ -178952,8 +179302,13 @@
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
       "fit": null,
-      "shaft_roughness_ra_um": null,
+      "shaft_roughness_ra_um": "0.1 – 0.3 (trục mài)",
       "shaft_hardness_hb": null,
+      "shaft_surface_source": {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 178
+      },
       "research": {
         "incoming": "igus-iglidur-research.json"
       }
@@ -178990,6 +179345,12 @@
         "page": 71,
         "notes": "Ấn bản 2016",
         "accessedAt": "2026-11-30"
+      },
+      {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 178,
+        "accessedAt": "2026-12-09"
       }
     ],
     "notes": [
@@ -180736,8 +181097,13 @@
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
       "fit": null,
-      "shaft_roughness_ra_um": null,
+      "shaft_roughness_ra_um": "0.8 (trục mài)",
       "shaft_hardness_hb": null,
+      "shaft_surface_source": {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 72
+      },
       "research": {
         "incoming": "igus-iglidur-research.json"
       }
@@ -180790,6 +181156,12 @@
         "page": 79,
         "notes": "Ấn bản 2021",
         "accessedAt": "2026-11-30"
+      },
+      {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 72,
+        "accessedAt": "2026-12-09"
       }
     ],
     "notes": [
@@ -181205,8 +181577,13 @@
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
       "fit": null,
-      "shaft_roughness_ra_um": null,
+      "shaft_roughness_ra_um": "0.1 – 0.3 (trục mài)",
       "shaft_hardness_hb": null,
+      "shaft_surface_source": {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 178
+      },
       "research": {
         "incoming": "igus-iglidur-research.json"
       }
@@ -181243,6 +181620,12 @@
         "page": 71,
         "notes": "Ấn bản 2016",
         "accessedAt": "2026-11-30"
+      },
+      {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 178,
+        "accessedAt": "2026-12-09"
       }
     ],
     "notes": [
@@ -181751,8 +182134,13 @@
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
       "fit": null,
-      "shaft_roughness_ra_um": null,
+      "shaft_roughness_ra_um": "0.1 – 0.3 (trục mài)",
       "shaft_hardness_hb": null,
+      "shaft_surface_source": {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 178
+      },
       "research": {
         "incoming": "igus-iglidur-research.json"
       }
@@ -181789,6 +182177,12 @@
         "page": 71,
         "notes": "Ấn bản 2016",
         "accessedAt": "2026-11-30"
+      },
+      {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 178,
+        "accessedAt": "2026-12-09"
       }
     ],
     "notes": [
@@ -182299,8 +182693,13 @@
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
       "fit": null,
-      "shaft_roughness_ra_um": null,
+      "shaft_roughness_ra_um": "0.1 – 0.3 (trục mài)",
       "shaft_hardness_hb": null,
+      "shaft_surface_source": {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 178
+      },
       "research": {
         "incoming": "igus-iglidur-research.json"
       }
@@ -182337,6 +182736,12 @@
         "page": 71,
         "notes": "Ấn bản 2016",
         "accessedAt": "2026-11-30"
+      },
+      {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 178,
+        "accessedAt": "2026-12-09"
       }
     ],
     "notes": [
@@ -182564,8 +182969,13 @@
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
       "fit": null,
-      "shaft_roughness_ra_um": null,
+      "shaft_roughness_ra_um": "0.1 – 0.3 (trục mài)",
       "shaft_hardness_hb": null,
+      "shaft_surface_source": {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 178
+      },
       "research": {
         "incoming": "igus-iglidur-research.json"
       }
@@ -182602,6 +183012,12 @@
         "page": 71,
         "notes": "Ấn bản 2016",
         "accessedAt": "2026-11-30"
+      },
+      {
+        "title": "iglide bearings 2021 catalog · Shaft materials",
+        "url": "https://blog.igus.ca/wp-content/uploads/2021/08/iglide-bearings-2021-catalog.pdf",
+        "page": 178,
+        "accessedAt": "2026-12-09"
       }
     ],
     "notes": [

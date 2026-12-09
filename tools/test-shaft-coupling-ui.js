@@ -123,6 +123,14 @@ async function run() {
   await shot('shaft-mobile-detail.png');
   assert.ok(over.page <= 1 && over.dialog <= 1, JSON.stringify(over));
 
+  // Đệm giảm chấn JAC CR: hãng chỉ nêu trần 90 °C.
+  const jac = await evaluate(`(async()=>{const wait=ms=>new Promise(r=>setTimeout(r,ms));document.getElementById('shaftDetailDialog').close();document.querySelector('[data-line-id="coupling_insert"]').click();await wait(600);const s=document.getElementById('ktrSearch');s.value='CR3545';s.dispatchEvent(new Event('input',{bubbles:true}));await wait(500);document.querySelector('[data-ktr-detail="jac-cr-cr3545"]').click();await wait(400);return document.getElementById('ktrDetailContent').innerText})()`);
+  assert.match(jac, /Nhiệt độ tối đa\s+90 °C/i);
+  assert.match(jac, /JAC · trả lời hỏi đáp|không nêu mức thấp nhất/);
+  const jacOver = await evaluate(`(()=>{const d=document.getElementById('ktrDetailDialog');return d.scrollWidth-d.clientWidth})()`);
+  assert.ok(jacOver <= 1, `Chi tiết đệm khớp nối tràn ngang ${jacOver}px trên điện thoại`);
+  await shot('jac-insert-mobile.png');
+
   socket.close();
   console.log('PASS shaft coupling: 17 families, no look-it-up text, size tables shown, numbers matched on the same size, no mobile overflow');
 }

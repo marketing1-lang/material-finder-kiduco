@@ -3647,6 +3647,8 @@ sup.cite { font-size: .72em; line-height: 0; margin-left: 2px; color: var(--mute
 
 /* Khớp nối trục: bảng thông số theo cỡ cuộn ngang trong khung, không đẩy rộng hộp chi tiết */
 #shaftDetailDialog .detail-layout > *, #shaftDetailDialog .detail-main-content, #shaftDetailDialog .profile-section-card, #shaftDetailDialog .ps-body { min-width: 0; max-width: 100%; }
+#ktrDetailDialog .detail-layout > *, #ktrDetailDialog .detail-main-content, #ktrDetailDialog .profile-section-card, #ktrDetailDialog .ps-body { min-width: 0; max-width: 100%; }
+#ktrDetailDialog .ps-body { overflow-x: auto; }
 #shaftDetailDialog .wide-table-wrap { max-width: 100%; overflow-x: auto; }
 #shaftDetailDialog tr.is-highlight td { background: rgba(255, 196, 0, .16); }
 

@@ -229,11 +229,17 @@ function marzoratiRecords() {
       notes: ['Tỉ số < 1 là tăng tốc. Đường cong mô-men theo tốc độ trong catalogue là đồ thị, chưa số hóa — tra trang PDF.', 'KIDUCO có mục Marzorati nhưng chưa đăng sản phẩm; cần xác nhận dòng KIDUCO phân phối.'], updatedAt: UPDATED, images: [] };
   };
   const h = mz.series.hygienic;
+  // Trang 9 "Tabella prestazioni": mô-men ra MT2max (N·m), tốc độ vào N1max (rpm), hiệu suất; RA2005 không có tỉ số 4 và 5.
+  const hygSizes = ['RA2005', 'RA2010', 'RA2020', 'RA2040'];
+  const hygRows = [['0.5', [11.5, 20, 49, 100], 1500, [0.98, 0.98, 0.98, 0.98]], ['0.66', [14.5, 41.5, 73, 131], 1500, [0.98, 0.99, 0.99, 0.99]], ['1', [30, 74, 138, 228], 3000, [0.99, 0.99, 0.99, 0.99]], ['1.5', [46, 84, 153, 286], 3000, [0.98, 0.99, 0.99, 0.99]],
+    ['2', [28, 77, 133, 277], 3000, [0.98, 0.99, 0.99, 0.99]], ['3', [27, 77, 132, 277], 3000, [0.97, 0.98, 0.98, 0.98]], ['4', [null, 61, 108, 220], 3000, [null, 0.97, 0.97, 0.97]], ['5', [null, 61, 108, 220], 3000, [null, 0.96, 0.96, 0.96]]];
+  const hygTable = { title: 'Mô-men ra tối đa, tốc độ vào tối đa và hiệu suất theo tỉ số', page: 9, document: h.document, columns: ['Tỉ số', 'Cỡ', 'Mô-men ra tối đa (N·m)', 'Tốc độ vào tối đa (rpm)', 'Hiệu suất'],
+    rows: hygRows.flatMap(([i, mt, n, e]) => hygSizes.map((s, k) => [i, s, mt[k], n, e[k]]).filter((r) => r[2] !== null).map((r) => r.map(String))) };
   const hyg = { schemaVersion: 1, id: 'marzorati-hygienic', categoryId: 'gear-motor', brandId: 'marzorati', name: 'Hộp số góc côn Marzorati Hygienic (inox / vệ sinh)', status: 'needs-review',
     specifications: { product_level: 'family', kind: 'Hộp số góc côn', gear_type: 'Bánh răng côn, vỏ cho môi trường vệ sinh / ăn mòn', model_range: h.sizes_on_dimension_page.map((s) => 'RA ' + s).join(' · '),
-      power_kw: null, ratio: null, selection_kind: null, selection_points: [], tables: [], literal: { text: h.text_pages }, research: { incoming: 'hygienic' } },
+      power_kw: null, ratio: { min: 0.5, max: 5, literal: '0.5 – 0.67 – 1 – 1.5 – 2 – 3 – 4 – 5', includes_step_up: true }, selection_kind: null, selection_points: [], tables: [hygTable], literal: { text: h.text_pages }, research: { incoming: 'hygienic' } },
     applications: [], sources: [{ title: 'Marzorati — Rinvii angolari Hygienic (catalogue tiếng Ý, marzorati.it)', url: h.url, document: h.document, page: 9, accessedAt: UPDATED }],
-    notes: ['Catalogue Hygienic chỉ có mô tả và bảng kích thước (trang 10), không có bảng công suất riêng.'], updatedAt: UPDATED, images: [] };
+    notes: ['Catalogue không có bảng công suất (kW); chọn theo mô-men ra và tốc độ vào ở trang 9. Tốc độ vào là giới hạn tuyệt đối, phải kiểm tra theo mô-men thực và tuổi thọ yêu cầu.', 'Bảng trang 9 ghi tỉ số 0.66, mã đặt hàng cùng trang ghi 0.67. RA2005 không có tỉ số 4 và 5.'], updatedAt: UPDATED, images: [] };
   return [fam('ra', 'RA', 'RA'), fam('nra', 'NRA', 'NRA'), hyg];
 }
 

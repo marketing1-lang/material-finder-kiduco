@@ -70,3 +70,12 @@ test('app view: pick filter suggests the catalogue frame and refuses lines witho
   assert.ok(hits({ power: '0.75', ratio: '40' }).every((p) => p.f.points.length), 'only lines with a selection table match power + ratio');
   assert.deepEqual(hits({ power: '100', kind: 'Động cơ điện' }).map((p) => p.id).sort(), ['hyundai-crown-triton-premium-efficiency', 'hyundai-hhi150-36-445ts'], '125 HP = 93.2 kW < 100 kW');
 });
+
+test('Marzorati Hygienic: performance table from page 9, RA2005 has no ratio 4 or 5', () => {
+  const list = JSON.parse(require('node:fs').readFileSync(require('node:path').resolve(__dirname, '..', '..', 'database', 'catalogs', 'industrial', 'gear-motor', 'products.json'), 'utf8'));
+  const s = list.find((p) => p.id === 'marzorati-hygienic').specifications;
+  assert.equal(s.ratio.max, 5);
+  assert.equal(s.tables[0].rows.length, 30);
+  assert.deepEqual(s.tables[0].rows.filter((r) => r[1] === 'RA2005').map((r) => r[0]), ['0.5', '0.66', '1', '1.5', '2', '3']);
+  assert.deepEqual(s.tables[0].rows.find((r) => r[0] === '5' && r[1] === 'RA2040'), ['5', 'RA2040', '220', '3000', '0.96']);
+});

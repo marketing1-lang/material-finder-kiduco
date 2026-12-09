@@ -4275,11 +4275,12 @@
       "damping": null,
       "damping_label": "Hấp thụ sốc và rung động",
       "permanent_temperature_min_c": null,
-      "permanent_temperature_max_c": null,
+      "permanent_temperature_max_c": 90,
       "stock_status": "unknown",
       "catalog_key": "JAC CR050",
       "source_ids": [
-        "jac-official-catalogue"
+        "jac-official-catalogue",
+        "jac-qna-tpu"
       ],
       "data_origin": "manufacturer",
       "source_reference": "JAC Product Catalogue · Jaw Coupling · page 41",
@@ -4292,13 +4293,18 @@
         "đệm hoa mai",
         "giảm chấn",
         "CR050"
-      ]
+      ],
+      "temperature_note": "Hãng trả lời cho CR3545: đệm TPU, nhiệt độ tối đa 90 °C; không nêu mức thấp nhất, không ghi là nhiệt độ liên tục."
     },
     "applications": [],
     "sources": [
       {
         "title": "JAC Coupling - Product Catalogue - Jaw Coupling, trang 41",
         "url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-95656192-f88e-47f0-9bec-6c4149c64658/73f755fb-540b-4b62-953b-833387ae409e.pdf"
+      },
+      {
+        "title": "JAC · trả lời hỏi đáp trên trang hãng ngày 2020-06-23 (đệm khớp hàm CR: TPU, tối đa 90 °C)",
+        "url": "https://www.jacoup.co.kr/2022/bbs/board.php?bo_table=qwerasdf&wr_id=10813"
       }
     ],
     "legacy": {
@@ -4307,7 +4313,7 @@
       "order": 51
     },
     "notes": [],
-    "updatedAt": "2026-11-17"
+    "updatedAt": "2026-12-09"
   },
   {
     "schemaVersion": 1,
@@ -4352,11 +4358,12 @@
       "damping": null,
       "damping_label": "Hấp thụ sốc và rung động",
       "permanent_temperature_min_c": null,
-      "permanent_temperature_max_c": null,
+      "permanent_temperature_max_c": 90,
       "stock_status": "unknown",
       "catalog_key": "JAC CR070",
       "source_ids": [
-        "jac-official-catalogue"
+        "jac-official-catalogue",
+        "jac-qna-tpu"
       ],
       "data_origin": "manufacturer",
       "source_reference": "JAC Product Catalogue · Jaw Coupling · page 41",
@@ -4369,13 +4376,18 @@
         "đệm hoa mai",
         "giảm chấn",
         "CR070"
-      ]
+      ],
+      "temperature_note": "Hãng trả lời cho CR3545: đệm TPU, nhiệt độ tối đa 90 °C; không nêu mức thấp nhất, không ghi là nhiệt độ liên tục."
     },
     "applications": [],
     "sources": [
       {
         "title": "JAC Coupling - Product Catalogue - Jaw Coupling, trang 41",
         "url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-95656192-f88e-47f0-9bec-6c4149c64658/73f755fb-540b-4b62-953b-833387ae409e.pdf"
+      },
+      {
+        "title": "JAC · trả lời hỏi đáp trên trang hãng ngày 2020-06-23 (đệm khớp hàm CR: TPU, tối đa 90 °C)",
+        "url": "https://www.jacoup.co.kr/2022/bbs/board.php?bo_table=qwerasdf&wr_id=10813"
       }
     ],
     "legacy": {
@@ -4384,7 +4396,7 @@
       "order": 52
     },
     "notes": [],
-    "updatedAt": "2026-11-17"
+    "updatedAt": "2026-12-09"
   },
   {
     "schemaVersion": 1,
@@ -4429,11 +4441,12 @@
       "damping": null,
       "damping_label": "Hấp thụ sốc và rung động",
       "permanent_temperature_min_c": null,
-      "permanent_temperature_max_c": null,
+      "permanent_temperature_max_c": 90,
       "stock_status": "unknown",
       "catalog_key": "JAC CR090",
       "source_ids": [
-        "jac-official-catalogue"
+        "jac-official-catalogue",
+        "jac-qna-tpu"
       ],
       "data_origin": "manufacturer",
       "source_reference": "JAC Product Catalogue · Jaw Coupling · page 41",
@@ -4446,13 +4459,18 @@
         "đệm hoa mai",
         "giảm chấn",
         "CR090"
-      ]
+      ],
+      "temperature_note": "Hãng trả lời cho CR3545: đệm TPU, nhiệt độ tối đa 90 °C; không nêu mức thấp nhất, không ghi là nhiệt độ liên tục."
     },
     "applications": [],
     "sources": [
       {
         "title": "JAC Coupling - Product Catalogue - Jaw Coupling, trang 41",
         "url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-95656192-f88e-47f0-9bec-6c4149c64658/73f755fb-540b-4b62-953b-833387ae409e.pdf"
+      },
+      {
+        "title": "JAC · trả lời hỏi đáp trên trang hãng ngày 2020-06-23 (đệm khớp hàm CR: TPU, tối đa 90 °C)",
+        "url": "https://www.jacoup.co.kr/2022/bbs/board.php?bo_table=qwerasdf&wr_id=10813"
       }
     ],
     "legacy": {
@@ -4461,7 +4479,7 @@
       "order": 53
     },
     "notes": [],
-    "updatedAt": "2026-11-17"
+    "updatedAt": "2026-12-09"
   },
   {
     "schemaVersion": 1,
@@ -4506,11 +4524,12 @@
       "damping": null,
       "damping_label": "Hấp thụ sốc và rung động",
       "permanent_temperature_min_c": null,
-      "permanent_temperature_max_c": null,
+      "permanent_temperature_max_c": 90,
       "stock_status": "unknown",
       "catalog_key": "JAC CR0010",
       "source_ids": [
-        "jac-official-catalogue"
+        "jac-official-catalogue",
+        "jac-qna-tpu"
       ],
       "data_origin": "manufacturer",
       "source_reference": "JAC Product Catalogue · Jaw Coupling · page 41",
@@ -4523,13 +4542,18 @@
         "đệm hoa mai",
         "giảm chấn",
         "CR0010"
-      ]
+      ],
+      "temperature_note": "Hãng trả lời cho CR3545: đệm TPU, nhiệt độ tối đa 90 °C; không nêu mức thấp nhất, không ghi là nhiệt độ liên tục."
     },
     "applications": [],
     "sources": [
       {
         "title": "JAC Coupling - Product Catalogue - Jaw Coupling, trang 41",
         "url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-95656192-f88e-47f0-9bec-6c4149c64658/73f755fb-540b-4b62-953b-833387ae409e.pdf"
+      },
+      {
+        "title": "JAC · trả lời hỏi đáp trên trang hãng ngày 2020-06-23 (đệm khớp hàm CR: TPU, tối đa 90 °C)",
+        "url": "https://www.jacoup.co.kr/2022/bbs/board.php?bo_table=qwerasdf&wr_id=10813"
       }
     ],
     "legacy": {
@@ -4538,7 +4562,7 @@
       "order": 54
     },
     "notes": [],
-    "updatedAt": "2026-11-17"
+    "updatedAt": "2026-12-09"
   },
   {
     "schemaVersion": 1,
@@ -4583,11 +4607,12 @@
       "damping": null,
       "damping_label": "Hấp thụ sốc và rung động",
       "permanent_temperature_min_c": null,
-      "permanent_temperature_max_c": null,
+      "permanent_temperature_max_c": 90,
       "stock_status": "unknown",
       "catalog_key": "JAC CR0020",
       "source_ids": [
-        "jac-official-catalogue"
+        "jac-official-catalogue",
+        "jac-qna-tpu"
       ],
       "data_origin": "manufacturer",
       "source_reference": "JAC Product Catalogue · Jaw Coupling · page 41",
@@ -4600,13 +4625,18 @@
         "đệm hoa mai",
         "giảm chấn",
         "CR0020"
-      ]
+      ],
+      "temperature_note": "Hãng trả lời cho CR3545: đệm TPU, nhiệt độ tối đa 90 °C; không nêu mức thấp nhất, không ghi là nhiệt độ liên tục."
     },
     "applications": [],
     "sources": [
       {
         "title": "JAC Coupling - Product Catalogue - Jaw Coupling, trang 41",
         "url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-95656192-f88e-47f0-9bec-6c4149c64658/73f755fb-540b-4b62-953b-833387ae409e.pdf"
+      },
+      {
+        "title": "JAC · trả lời hỏi đáp trên trang hãng ngày 2020-06-23 (đệm khớp hàm CR: TPU, tối đa 90 °C)",
+        "url": "https://www.jacoup.co.kr/2022/bbs/board.php?bo_table=qwerasdf&wr_id=10813"
       }
     ],
     "legacy": {
@@ -4615,7 +4645,7 @@
       "order": 55
     },
     "notes": [],
-    "updatedAt": "2026-11-17"
+    "updatedAt": "2026-12-09"
   },
   {
     "schemaVersion": 1,
@@ -4660,11 +4690,12 @@
       "damping": null,
       "damping_label": "Hấp thụ sốc và rung động",
       "permanent_temperature_min_c": null,
-      "permanent_temperature_max_c": null,
+      "permanent_temperature_max_c": 90,
       "stock_status": "unknown",
       "catalog_key": "JAC CR2035A",
       "source_ids": [
-        "jac-official-catalogue"
+        "jac-official-catalogue",
+        "jac-qna-tpu"
       ],
       "data_origin": "manufacturer",
       "source_reference": "JAC Product Catalogue · Jaw Coupling · page 41",
@@ -4677,13 +4708,18 @@
         "đệm hoa mai",
         "giảm chấn",
         "CR2035A"
-      ]
+      ],
+      "temperature_note": "Hãng trả lời cho CR3545: đệm TPU, nhiệt độ tối đa 90 °C; không nêu mức thấp nhất, không ghi là nhiệt độ liên tục."
     },
     "applications": [],
     "sources": [
       {
         "title": "JAC Coupling - Product Catalogue - Jaw Coupling, trang 41",
         "url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-95656192-f88e-47f0-9bec-6c4149c64658/73f755fb-540b-4b62-953b-833387ae409e.pdf"
+      },
+      {
+        "title": "JAC · trả lời hỏi đáp trên trang hãng ngày 2020-06-23 (đệm khớp hàm CR: TPU, tối đa 90 °C)",
+        "url": "https://www.jacoup.co.kr/2022/bbs/board.php?bo_table=qwerasdf&wr_id=10813"
       }
     ],
     "legacy": {
@@ -4692,7 +4728,7 @@
       "order": 56
     },
     "notes": [],
-    "updatedAt": "2026-11-17"
+    "updatedAt": "2026-12-09"
   },
   {
     "schemaVersion": 1,
@@ -4737,11 +4773,12 @@
       "damping": null,
       "damping_label": "Hấp thụ sốc và rung động",
       "permanent_temperature_min_c": null,
-      "permanent_temperature_max_c": null,
+      "permanent_temperature_max_c": 90,
       "stock_status": "unknown",
       "catalog_key": "JAC CR2035",
       "source_ids": [
-        "jac-official-catalogue"
+        "jac-official-catalogue",
+        "jac-qna-tpu"
       ],
       "data_origin": "manufacturer",
       "source_reference": "JAC Product Catalogue · Jaw Coupling · page 41",
@@ -4754,13 +4791,18 @@
         "đệm hoa mai",
         "giảm chấn",
         "CR2035"
-      ]
+      ],
+      "temperature_note": "Hãng trả lời cho CR3545: đệm TPU, nhiệt độ tối đa 90 °C; không nêu mức thấp nhất, không ghi là nhiệt độ liên tục."
     },
     "applications": [],
     "sources": [
       {
         "title": "JAC Coupling - Product Catalogue - Jaw Coupling, trang 41",
         "url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-95656192-f88e-47f0-9bec-6c4149c64658/73f755fb-540b-4b62-953b-833387ae409e.pdf"
+      },
+      {
+        "title": "JAC · trả lời hỏi đáp trên trang hãng ngày 2020-06-23 (đệm khớp hàm CR: TPU, tối đa 90 °C)",
+        "url": "https://www.jacoup.co.kr/2022/bbs/board.php?bo_table=qwerasdf&wr_id=10813"
       }
     ],
     "legacy": {
@@ -4769,7 +4811,7 @@
       "order": 57
     },
     "notes": [],
-    "updatedAt": "2026-11-17"
+    "updatedAt": "2026-12-09"
   },
   {
     "schemaVersion": 1,
@@ -4814,11 +4856,12 @@
       "damping": null,
       "damping_label": "Hấp thụ sốc và rung động",
       "permanent_temperature_min_c": null,
-      "permanent_temperature_max_c": null,
+      "permanent_temperature_max_c": 90,
       "stock_status": "unknown",
       "catalog_key": "JAC CR3545",
       "source_ids": [
-        "jac-official-catalogue"
+        "jac-official-catalogue",
+        "jac-qna-tpu"
       ],
       "data_origin": "manufacturer",
       "source_reference": "JAC Product Catalogue · Jaw Coupling · page 41",
@@ -4831,13 +4874,18 @@
         "đệm hoa mai",
         "giảm chấn",
         "CR3545"
-      ]
+      ],
+      "temperature_note": "Hãng trả lời cho CR3545: đệm TPU, nhiệt độ tối đa 90 °C; không nêu mức thấp nhất, không ghi là nhiệt độ liên tục."
     },
     "applications": [],
     "sources": [
       {
         "title": "JAC Coupling - Product Catalogue - Jaw Coupling, trang 41",
         "url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-95656192-f88e-47f0-9bec-6c4149c64658/73f755fb-540b-4b62-953b-833387ae409e.pdf"
+      },
+      {
+        "title": "JAC · trả lời hỏi đáp trên trang hãng ngày 2020-06-23 (đệm khớp hàm CR: TPU, tối đa 90 °C)",
+        "url": "https://www.jacoup.co.kr/2022/bbs/board.php?bo_table=qwerasdf&wr_id=10813"
       }
     ],
     "legacy": {
@@ -4846,7 +4894,7 @@
       "order": 58
     },
     "notes": [],
-    "updatedAt": "2026-11-17"
+    "updatedAt": "2026-12-09"
   },
   {
     "schemaVersion": 1,
@@ -4891,11 +4939,12 @@
       "damping": null,
       "damping_label": "Hấp thụ sốc và rung động",
       "permanent_temperature_min_c": null,
-      "permanent_temperature_max_c": null,
+      "permanent_temperature_max_c": 90,
       "stock_status": "unknown",
       "catalog_key": "JAC CR4560",
       "source_ids": [
-        "jac-official-catalogue"
+        "jac-official-catalogue",
+        "jac-qna-tpu"
       ],
       "data_origin": "manufacturer",
       "source_reference": "JAC Product Catalogue · Jaw Coupling · page 41",
@@ -4908,13 +4957,18 @@
         "đệm hoa mai",
         "giảm chấn",
         "CR4560"
-      ]
+      ],
+      "temperature_note": "Hãng trả lời cho CR3545: đệm TPU, nhiệt độ tối đa 90 °C; không nêu mức thấp nhất, không ghi là nhiệt độ liên tục."
     },
     "applications": [],
     "sources": [
       {
         "title": "JAC Coupling - Product Catalogue - Jaw Coupling, trang 41",
         "url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-95656192-f88e-47f0-9bec-6c4149c64658/73f755fb-540b-4b62-953b-833387ae409e.pdf"
+      },
+      {
+        "title": "JAC · trả lời hỏi đáp trên trang hãng ngày 2020-06-23 (đệm khớp hàm CR: TPU, tối đa 90 °C)",
+        "url": "https://www.jacoup.co.kr/2022/bbs/board.php?bo_table=qwerasdf&wr_id=10813"
       }
     ],
     "legacy": {
@@ -4923,7 +4977,7 @@
       "order": 59
     },
     "notes": [],
-    "updatedAt": "2026-11-17"
+    "updatedAt": "2026-12-09"
   },
   {
     "schemaVersion": 1,
@@ -4968,11 +5022,12 @@
       "damping": null,
       "damping_label": "Hấp thụ sốc và rung động",
       "permanent_temperature_min_c": null,
-      "permanent_temperature_max_c": null,
+      "permanent_temperature_max_c": 90,
       "stock_status": "unknown",
       "catalog_key": "JAC CR6070",
       "source_ids": [
-        "jac-official-catalogue"
+        "jac-official-catalogue",
+        "jac-qna-tpu"
       ],
       "data_origin": "manufacturer",
       "source_reference": "JAC Product Catalogue · Jaw Coupling · page 41",
@@ -4985,13 +5040,18 @@
         "đệm hoa mai",
         "giảm chấn",
         "CR6070"
-      ]
+      ],
+      "temperature_note": "Hãng trả lời cho CR3545: đệm TPU, nhiệt độ tối đa 90 °C; không nêu mức thấp nhất, không ghi là nhiệt độ liên tục."
     },
     "applications": [],
     "sources": [
       {
         "title": "JAC Coupling - Product Catalogue - Jaw Coupling, trang 41",
         "url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-95656192-f88e-47f0-9bec-6c4149c64658/73f755fb-540b-4b62-953b-833387ae409e.pdf"
+      },
+      {
+        "title": "JAC · trả lời hỏi đáp trên trang hãng ngày 2020-06-23 (đệm khớp hàm CR: TPU, tối đa 90 °C)",
+        "url": "https://www.jacoup.co.kr/2022/bbs/board.php?bo_table=qwerasdf&wr_id=10813"
       }
     ],
     "legacy": {
@@ -5000,7 +5060,7 @@
       "order": 60
     },
     "notes": [],
-    "updatedAt": "2026-11-17"
+    "updatedAt": "2026-12-09"
   },
   {
     "schemaVersion": 1,
@@ -5045,11 +5105,12 @@
       "damping": null,
       "damping_label": "Hấp thụ sốc và rung động",
       "permanent_temperature_min_c": null,
-      "permanent_temperature_max_c": null,
+      "permanent_temperature_max_c": 90,
       "stock_status": "unknown",
       "catalog_key": "JAC CR7080",
       "source_ids": [
-        "jac-official-catalogue"
+        "jac-official-catalogue",
+        "jac-qna-tpu"
       ],
       "data_origin": "manufacturer",
       "source_reference": "JAC Product Catalogue · Jaw Coupling · page 41",
@@ -5062,13 +5123,18 @@
         "đệm hoa mai",
         "giảm chấn",
         "CR7080"
-      ]
+      ],
+      "temperature_note": "Hãng trả lời cho CR3545: đệm TPU, nhiệt độ tối đa 90 °C; không nêu mức thấp nhất, không ghi là nhiệt độ liên tục."
     },
     "applications": [],
     "sources": [
       {
         "title": "JAC Coupling - Product Catalogue - Jaw Coupling, trang 41",
         "url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-95656192-f88e-47f0-9bec-6c4149c64658/73f755fb-540b-4b62-953b-833387ae409e.pdf"
+      },
+      {
+        "title": "JAC · trả lời hỏi đáp trên trang hãng ngày 2020-06-23 (đệm khớp hàm CR: TPU, tối đa 90 °C)",
+        "url": "https://www.jacoup.co.kr/2022/bbs/board.php?bo_table=qwerasdf&wr_id=10813"
       }
     ],
     "legacy": {
@@ -5077,7 +5143,7 @@
       "order": 61
     },
     "notes": [],
-    "updatedAt": "2026-11-17"
+    "updatedAt": "2026-12-09"
   },
   {
     "schemaVersion": 1,
@@ -5122,11 +5188,12 @@
       "damping": null,
       "damping_label": "Hấp thụ sốc và rung động",
       "permanent_temperature_min_c": null,
-      "permanent_temperature_max_c": null,
+      "permanent_temperature_max_c": 90,
       "stock_status": "unknown",
       "catalog_key": "JAC CR8090",
       "source_ids": [
-        "jac-official-catalogue"
+        "jac-official-catalogue",
+        "jac-qna-tpu"
       ],
       "data_origin": "manufacturer",
       "source_reference": "JAC Product Catalogue · Jaw Coupling · page 41",
@@ -5139,13 +5206,18 @@
         "đệm hoa mai",
         "giảm chấn",
         "CR8090"
-      ]
+      ],
+      "temperature_note": "Hãng trả lời cho CR3545: đệm TPU, nhiệt độ tối đa 90 °C; không nêu mức thấp nhất, không ghi là nhiệt độ liên tục."
     },
     "applications": [],
     "sources": [
       {
         "title": "JAC Coupling - Product Catalogue - Jaw Coupling, trang 41",
         "url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-95656192-f88e-47f0-9bec-6c4149c64658/73f755fb-540b-4b62-953b-833387ae409e.pdf"
+      },
+      {
+        "title": "JAC · trả lời hỏi đáp trên trang hãng ngày 2020-06-23 (đệm khớp hàm CR: TPU, tối đa 90 °C)",
+        "url": "https://www.jacoup.co.kr/2022/bbs/board.php?bo_table=qwerasdf&wr_id=10813"
       }
     ],
     "legacy": {
@@ -5154,7 +5226,7 @@
       "order": 62
     },
     "notes": [],
-    "updatedAt": "2026-11-17"
+    "updatedAt": "2026-12-09"
   },
   {
     "schemaVersion": 1,
@@ -5199,11 +5271,12 @@
       "damping": null,
       "damping_label": "Hấp thụ sốc và rung động",
       "permanent_temperature_min_c": null,
-      "permanent_temperature_max_c": null,
+      "permanent_temperature_max_c": 90,
       "stock_status": "unknown",
       "catalog_key": "JAC CR90100",
       "source_ids": [
-        "jac-official-catalogue"
+        "jac-official-catalogue",
+        "jac-qna-tpu"
       ],
       "data_origin": "manufacturer",
       "source_reference": "JAC Product Catalogue · Jaw Coupling · page 41",
@@ -5216,13 +5289,18 @@
         "đệm hoa mai",
         "giảm chấn",
         "CR90100"
-      ]
+      ],
+      "temperature_note": "Hãng trả lời cho CR3545: đệm TPU, nhiệt độ tối đa 90 °C; không nêu mức thấp nhất, không ghi là nhiệt độ liên tục."
     },
     "applications": [],
     "sources": [
       {
         "title": "JAC Coupling - Product Catalogue - Jaw Coupling, trang 41",
         "url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-95656192-f88e-47f0-9bec-6c4149c64658/73f755fb-540b-4b62-953b-833387ae409e.pdf"
+      },
+      {
+        "title": "JAC · trả lời hỏi đáp trên trang hãng ngày 2020-06-23 (đệm khớp hàm CR: TPU, tối đa 90 °C)",
+        "url": "https://www.jacoup.co.kr/2022/bbs/board.php?bo_table=qwerasdf&wr_id=10813"
       }
     ],
     "legacy": {
@@ -5231,6 +5309,6 @@
       "order": 63
     },
     "notes": [],
-    "updatedAt": "2026-11-17"
+    "updatedAt": "2026-12-09"
   }
 ]

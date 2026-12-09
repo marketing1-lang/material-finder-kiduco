@@ -110,6 +110,12 @@ window.SHAFT_COUPLING_DATA = {
       "url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-95656192-f88e-47f0-9bec-6c4149c64658/73f755fb-540b-4b62-953b-833387ae409e.pdf"
     },
     {
+      "id": "jac-qna-nbr",
+      "brand": "JAC",
+      "title": "JAC · trả lời hỏi đáp trên trang hãng ngày 2014-12-05 (Rubber coupling: NBR, chịu tới −45 °C)",
+      "url": "https://www.jacoup.co.kr/2022/bbs/board.php?bo_table=qwerasdf&wr_id=298"
+    },
+    {
       "id": "ktr-drive-catalogue",
       "brand": "KTR",
       "title": "KTR Drive Technology · catalogue thông số",
@@ -1173,7 +1179,7 @@ window.SHAFT_COUPLING_DATA = {
       "torque_max_nm": 19600,
       "shaft_max_mm": 220,
       "speed_max_rpm": 5000,
-      "temperature": null,
+      "temperature": "Kiểu Rubber (NBR): chịu lạnh tới −45 °C (mức cực hạn); hãng không nêu mức cao nhất, không nêu cho kiểu Tire",
       "stock_status": "unknown",
       "mounting": [
         "Trục ngang"
@@ -1206,7 +1212,8 @@ window.SHAFT_COUPLING_DATA = {
       ],
       "source_ids": [
         "jac-profile",
-        "jac-tire-spec"
+        "jac-tire-spec",
+        "jac-qna-nbr"
       ],
       "visual": "tire",
       "technical_specs": [
