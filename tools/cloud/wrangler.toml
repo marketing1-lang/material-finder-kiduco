@@ -4,7 +4,7 @@
 #   npx wrangler deploy --config tools/cloud/wrangler.toml
 # Hướng dẫn từng bước: docs/huong-dan/trien-khai-cloudflare.md
 
-name = "curly-thunder-23d1"            # tên Worker hiện có trên Cloudflare; đổi nếu đã đổi tên trong Cloudflare
+name = "kiduco-tra-cuu-ky-thuat"       # tên Worker hiện có trên Cloudflare (trước đây là curly-thunder-23d1)
 main = "worker.mjs"
 compatibility_date = "2026-11-01"
 

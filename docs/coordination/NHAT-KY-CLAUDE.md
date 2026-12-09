@@ -13,6 +13,14 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-12-09 · Claude (đưa bản mới lên Cloudflare và GitHub)
+- Đã làm (chủ dự án yêu cầu):
+  - Cloudflare: Worker tên thật là `kiduco-tra-cuu-ky-thuat` (đã đổi từ `curly-thunder-23d1`), https://kiduco-tra-cuu-ky-thuat.marketing1-fbc.workers.dev. Đưa `dist/web` lên bằng `npx wrangler@4 deploy --assets dist/web --name kiduco-tra-cuu-ky-thuat --compatibility-date 2026-11-01` (chỉ file tĩnh, như bản kéo thả cũ; chưa dùng worker.mjs / kho KV vì `wrangler.toml` còn ô DIEN_…). Đã sửa tên trong `tools/cloud/wrangler.toml`.
+  - GitHub: remote `github` = https://github.com/marketing1-lang/material-finder-kiduco (công khai, chủ dự án đồng ý). Gộp lịch sử cũ của kho (chỉ README) bằng một commit gộp, không ghi đè; đẩy `main`.
+- Còn dở: chưa bật Cloudflare Access (trang ai có link cũng xem được); kho phiếu phản hồi chưa chạy trên Cloudflare.
+- Kiểm tra: ba file dữ liệu trên web trùng md5 với `dist/web`; `git ls-remote github main` = HEAD.
+- Yêu cầu cho bên kia: Từ nay commit xong có thể `git push github main`; không push --force.
+
 ### 2026-12-09 · Claude (điền ô trống, đợt 4: Deublin, Yamei, Oiles)
 - Đã làm (chủ dự án: "tiếp tục hoàn thiện các mục còn trống khác"):
   - Khớp xoay Deublin: builder đọc 761 trang mã trong sổ nghiên cứu của Codex (`deublin-research.json`, không sửa sổ). Mỗi họ có bảng `selector-models`; 728 mã tìm được theo mã. Số theo mã chỉ điền ô trống (`from_models: true`), không đè số catalogue: thêm 156 giá trị, 0 giá trị cũ đổi. Giới hạn từ sổ tay vận hành cho 6500–6700, 9000, 6005, 7000; ZAP 1100 bar. Họ còn trống giới hạn: 32 → 12.
