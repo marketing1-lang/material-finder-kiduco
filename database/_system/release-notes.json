@@ -2,10 +2,12 @@
   {
     "date": "2026-12-09",
     "items": [
-      "Khóa trục côn: thêm bảng kích thước và mô-men từng cỡ cho 50 họ (KTR CLAMPEX, MAV, RINGFEDER, REACH, ETP-EXPRESS); nhập trục và mô-men thì app lọc trên cùng một cỡ và chỉ ra cỡ đạt.",
+      "Khóa trục côn: thêm bảng kích thước và mô-men từng cỡ cho toàn bộ 67 họ (KTR CLAMPEX, MAV, RINGFEDER, REACH, ETP); nhập trục và mô-men thì app lọc trên cùng một cỡ và chỉ ra cỡ đạt.",
       "Bạc lót: thêm giới hạn tải, tốc độ, nhiệt độ theo từng cấp vật liệu cho GGB-DB và 12 dòng CNP-JDB.",
       "Phớt Garlock: điền đường kính trục, áp suất, tốc độ, nhiệt độ theo sổ tay kỹ thuật của hãng cho 33 dòng.",
-      "Bơm Yamei: điền áp suất làm việc ≤ 1,6 MPa cho 7 dòng theo xác nhận của KIDUCO."
+      "Bơm Yamei: điền áp suất làm việc ≤ 1,6 MPa cho 7 dòng theo xác nhận của KIDUCO.",
+      "Cáp xích CKS: thêm đường kính lỗ luồn cáp lớn nhất cho 11 mã kiểu -B và kích thước CS180-B.",
+      "Phớt CinchSeal: thêm dải trục cho 7520, 7550, 7850, Poly Split; độ đảo cho 7520 và 7850."
     ]
   },
   {

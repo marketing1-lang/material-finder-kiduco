@@ -23,7 +23,8 @@ assert.ok(products.every((p) => p.sources.length >= 2), 'manufacturer + KIDUCO s
 // Giá trị lấy đúng như hãng công bố; không công bố thì null.
 assert.equal(byId['cks-ck40-a'].inner_height_mm, 40);
 assert.equal(byId['cks-cs30-a'].temp_min_c, null, 'steel temperature not published');
-assert.equal(byId['cks-cs180-b'].inner_width_max_mm, null, 'CS180 B has no table');
+assert.equal(byId['cks-cs180-b'].inner_width_max_mm, 1500, 'CS180 B dimensions from the CKS catalogue');
+assert.equal(byId['cks-cs180-b'].spec.hole_diameter_max_mm, 160, 'B variants: largest cable hole');
 assert.equal(byId['cks-ck45-b'].inner_height_mm, null, 'B variants: no inner height');
 assert.equal(byId['kasin-x678'].pitch_min_mm, 153.2);
 assert.equal(byId['kasin-x678'].tensile_strength_max_kn, 320);

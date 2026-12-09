@@ -70,7 +70,7 @@ for (const product of products) for (const table of product.size_tables) {
   assert.equal(Math.max(...table.values.map(value => value[1])), product.shaft_max_mm, `${product.id}: largest shaft matches its table`);
   assert.equal(Math.max(...table.values.map(value => value[2])), product.torque_max_nm, `${product.id}: largest torque matches its table`);
 }
-assert.equal(products.filter(product => product.size_tables.length).length, 50, '14 KTR, 15 MAV, 15 RINGFEDER, 5 REACH and 1 ETP families carry size tables');
+assert.equal(products.filter(product => product.size_tables.length).length, 67, '14 KTR, 27 MAV, 15 RINGFEDER, 5 REACH and 6 ETP families carry size tables');
 assert.equal(ktr100.stock_status, 'Chưa xác nhận tồn kho');
 assert.ok(ktr100.sources.length >= 1 && ktr100.sources.every(source => /^https:\/\//.test(source.url)), 'sources travel with records');
 assert.ok(Array.isArray(ktr100.features) && Array.isArray(ktr100.applications) && Array.isArray(ktr100.notes));

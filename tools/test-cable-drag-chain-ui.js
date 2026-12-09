@@ -81,6 +81,9 @@ async function scenario() {
     docs: d.querySelectorAll('.detail-sidebar a[href^="https://www.cks.com.tr"]').length
   };
   d.querySelector('[data-cable-close]').click(); await wait(100); out.ck40.closed = !d.open;
+  d = await open(/CS180 B —/);
+  out.cs180bHole = cell(d, /^Đường kính lỗ luồn cáp lớn nhất/);
+  d.querySelector('[data-cable-close]').click(); await wait(100);
   d = await open(/X678/);
   out.x678 = { pitch: cell(d, /^Bước xích$/), note: d.textContent.includes('102,4') };
   d.querySelector('[data-cable-close]').click(); await wait(100);
@@ -144,7 +147,8 @@ async function run() {
   assert.ok(r.height200.length >= 1 && r.height200.every(n => /CS250/.test(n)), `inner height 200 keeps only CS250 (published 250): ${r.height200}`);
   assert.ok(r.speed8.length && r.speed8.every(n => /CK(07|10|15|18|20|24|34|41) /.test(n)), `8 m/s keeps light-series chains only: ${r.speed8}`);
   assert.ok(r.width1200.length && r.width1200.every(n => /CS(180|250)/.test(n)), `1200 mm width keeps only big steel chains: ${r.width1200}`);
-  assert.ok(r.radius1200.length && r.radius1200.every(n => /CS(180|250) [AK]|CS250 B/.test(n)) && r.radius1200.length === 4, `radius 1200 keeps CS180 A/K and CS250 A/B (radii to 1400; CS180 B has no table): ${r.radius1200}`);
+  assert.ok(r.radius1200.length && r.radius1200.every(n => /CS(180|250) [ABK]/.test(n)) && r.radius1200.length === 5, `radius 1200 keeps CS180 A/K/B and CS250 A/B (radii to 1400): ${r.radius1200}`);
+  assert.equal(r.cs180bHole, '160', 'B variants show the largest cable hole');
   assert.ok(r.searchX348.length === 1 && /X348/.test(r.searchX348[0]), `search finds X348: ${r.searchX348}`);
   assert.equal(r.afterReset, 81, 'reset shows everything again');
   assert.equal(r.ck40.open, true, 'detail opens');

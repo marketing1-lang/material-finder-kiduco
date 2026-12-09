@@ -82,7 +82,9 @@ function create({data,filters,results,announce}){
   const statusLabel=p=>p.status==='reviewed'||p.status==='published'?'Đã đối chiếu nguồn hãng':'Cần xác minh thêm';
   const values=key=>[...new Set(data.products.map(p=>p[key]).filter(v=>v!==''&&v!=null))];
   const count=(key,value)=>data.products.filter(p=>p[key]===value).length;
-  const innerLabel=p=>{const h=finite(p.inner_height_mm)?format(p.inner_height_mm):'—';const w=span(p.inner_width_min_mm,p.inner_width_max_mm,'');return !finite(p.inner_height_mm)&&!w?NA:`${h} × ${w.trim()||'—'} mm`;};
+  // Kiểu -B của CKS luồn cáp qua lỗ khoan: hãng ghi đường kính lỗ lớn nhất thay cho chiều cao trong.
+  const holeMax=p=>p.spec.hole_diameter_max_mm;
+  const innerLabel=p=>{const h=finite(p.inner_height_mm)?format(p.inner_height_mm):holeMax(p)?`lỗ ≤ ${format(holeMax(p))}`:'—';const w=span(p.inner_width_min_mm,p.inner_width_max_mm,'');return !finite(p.inner_height_mm)&&!w?NA:`${h} × ${w.trim()||'—'} mm`;};
   const radiusLabel=p=>p.bending_radii_mm.length?`${p.bending_radii_mm.map(format).join(' · ')} mm`:NA;
   const speedLabel=p=>finite(p.speed_max_m_s)?`${format(p.speed_max_m_s)} m/s`:NA;
   const tempLabel=p=>finite(p.temp_min_c)||finite(p.temp_max_c)?`${finite(p.temp_min_c)?format(p.temp_min_c):'—'} … +${finite(p.temp_max_c)?format(p.temp_max_c):'—'} °C`:NA;
@@ -164,10 +166,10 @@ function create({data,filters,results,announce}){
 
   const table=rows=>`<table><tbody>${rows.map(([label,value])=>`<tr><th>${esc(label)}</th><td>${esc(value)}</td></tr>`).join('')}</tbody></table>`;
   const section=(number,title,body,open)=>`<details class="profile-section-card"${open?' open':''}><summary><span class="ps-number">${number}</span>${esc(title)}</summary><div class="ps-body">${body}</div></details>`;
-  const otherSpecs=p=>Object.entries(p.spec).map(([key,value])=>[SPEC_LABELS[key]||key,specValue(key,value)]).filter(([,value])=>value!=='');
+  const otherSpecs=p=>Object.entries(p.spec).filter(([key])=>key!=='hole_diameter_max_mm').map(([key,value])=>[SPEC_LABELS[key]||key,specValue(key,value)]).filter(([,value])=>value!=='');
   function mainSpecs(p){
     const rows=isDrag(p)
-      ?[['Chiều cao trong (mm)',finite(p.inner_height_mm)?format(p.inner_height_mm):NA],['Chiều rộng trong',span(p.inner_width_min_mm,p.inner_width_max_mm,'mm')||NA],['Bán kính uốn',radiusLabel(p)],['Tốc độ tối đa',speedLabel(p)],['Nhiệt độ làm việc',tempLabel(p)]]
+      ?[holeMax(p)?['Đường kính lỗ luồn cáp lớn nhất (mm)',format(holeMax(p))]:['Chiều cao trong (mm)',finite(p.inner_height_mm)?format(p.inner_height_mm):NA],['Chiều rộng trong',span(p.inner_width_min_mm,p.inner_width_max_mm,'mm')||NA],['Bán kính uốn',radiusLabel(p)],['Tốc độ tối đa',speedLabel(p)],['Nhiệt độ làm việc',tempLabel(p)]]
       :[['Bước xích',pitchLabel(p)],['Lực kéo đứt',strengthLabel(p)]];
     rows.push(['Vật liệu',p.material||NA]);
     if(p.material_as_published)rows.push(['Vật liệu (hãng ghi)',p.material_as_published]);

@@ -13,6 +13,19 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-12-09 · Claude (bổ sung tiếp các ô còn trống)
+- Đã làm (chủ dự án: "tiếp tục hoàn thiện các mục còn lại"):
+  - Khóa trục côn: đủ bảng kích thước và mô-men cho 67/67 họ. 12 họ MAV theo catalogue MAV Standard C07 (MAV 2005 sửa thành trục 18–1000 mm, mô-men đến 2.488.000 Nm); ETP TECHNO, POWER, MINI, CLASSIC, EXPRESS R theo trang từng cỡ trên etp.se. ETP-POWER 0…70 °C. ETP-MINI kẹp cơ khí, trước ghi nhầm thủy lực.
+  - Cáp xích CKS: trường mới `hole_diameter_max_mm` (Dmax) cho 11 mã -B, hiện thay "Chiều cao trong"; CS180-B có kích thước theo catalogue trang 204.
+  - CinchSeal: trục 38,1–87,3 mm cho 7520, 7550, 7850, Poly Split; độ đảo 6,35 mm cho 7520, 7850. Tết chèn: K54S và Chesterton 1400R nhiệt độ thấp nhất −240 °C.
+- Còn trống (chưa thấy số trong nguồn đã đọc):
+  - Nhiệt độ: RINGFEDER, REACH, ETP-MINI, xích thép CKS, khớp nối JAC (trừ Gear), Kyushu CBS / BS / FM / HR (HR trang 1, 3 và FM trang 1, 3–6 chưa xem); nhiệt độ thấp nhất Chesterton 1724, 1730, 1760, 2211, 412-W (412-W chưa đọc lại) và VALQUA 7202, 6232 (chỉ xem qua kết quả tìm kiếm).
+  - Áp suất 16 họ bơm Yamei; trục và độ đảo CinchSeal 9700, cartridge, airless, chopper; áp suất MICRO-TEC II; lỗ CK110-B (không thấy trong catalogue); KLINGER K54G (chưa xác minh được mã).
+  - Giảm chấn JAC CR; Marzorati RA / NRA (chỉ có đồ thị); FB-090 / 090F / 092 / 092F; van Reineke; phớt Polytop, Roll Balance, SLUDGE-PAK, 3 phớt khí nén KIDUCO: không tìm thêm được hoặc chưa tra lại đợt này.
+  - Mâu thuẫn nguồn đã ghi chú: CinchSeal 7850 (web: dạng tách, tờ rơi: nguyên khối), CS250-B (hai số Dmax 200 và 20).
+- Kiểm tra: `node tools/run-tests.js` 44/45 bước đạt; bước lỗi `test-cable-drag-chain-ui.js` còn chốt CS180-B không có bảng, đã sửa kỳ vọng và chạy lại riêng: đạt. `tools/tests` 168/168; validator 1.292 sản phẩm.
+- Yêu cầu cho bên kia: Không.
+
 ### 2026-12-09 · Claude (bổ sung thông số còn thiếu)
 - Đã làm (chủ dự án: "bổ sung toàn bộ đi đã"; đồng ý tải từng nhóm tài liệu, PDF ở `database/sources/`, không vào git):
   - Khóa trục côn: bảng kích thước và mô-men từng cỡ (`size_tables`) cho 50/67 họ: 14 KTR, 15 MAV, 15 RINGFEDER, 5 REACH, ETP-EXPRESS. Trục và mô-men phải đạt trên cùng một cỡ; thẻ hiện cỡ phù hợp. REACH chép từ bảng ảnh, từng hàng đối chiếu Mt ≈ Ft · d/2.

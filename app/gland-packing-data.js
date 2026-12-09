@@ -32,6 +32,13 @@ root.GLAND_PACKING_DATA={
       "scope": "Nguồn kỹ thuật chính thức cho KLINGER TopLine K54S"
     },
     {
+      "id": "klinger-topline-k54s-dk",
+      "title": "KLINGER Danmark — TopLine K54S",
+      "url": "https://www.klinger.dk/en/products/gaskets/packings/packings/klinger-topline-k54s/",
+      "page": null,
+      "scope": "Nguồn kỹ thuật chính thức cho KLINGER TopLine K54S"
+    },
+    {
       "id": "klinger-packing-overview",
       "title": "KLINGER compression packing catalogue",
       "url": "https://www.klinger.co.uk/wp-content/uploads/2025/01/klinger-catalogue-2014.pdf",
@@ -63,6 +70,13 @@ root.GLAND_PACKING_DATA={
       "id": "chesterton-1400r-official",
       "title": "Chesterton 1400R official technical data",
       "url": "https://chesterton.com/packing-and-gaskets/valve-packing/1400r",
+      "page": null,
+      "scope": "Nguồn kỹ thuật chính thức cho Chesterton 1400R"
+    },
+    {
+      "id": "chesterton-1400r-eu",
+      "title": "Chesterton EU — 1400R",
+      "url": "https://aw-chesterton.eu/products/general-service-packing/1400r-tresse-en-graphite-renforce-au-carbone/",
       "page": null,
       "scope": "Nguồn kỹ thuật chính thức cho Chesterton 1400R"
     },
@@ -324,7 +338,7 @@ root.GLAND_PACKING_DATA={
       "family": "Pure PTFE Packing",
       "material_structure": "PTFE tinh khiết với chất bôi trơn PTFE",
       "lubricant": "Không công bố",
-      "temp_min_c": null,
+      "temp_min_c": -240,
       "temp_max_c": 280,
       "temp_steam_c": null,
       "pressure_valves_bar": 200,
@@ -368,7 +382,8 @@ root.GLAND_PACKING_DATA={
       ],
       "stock_status": "Chưa xác nhận tồn kho",
       "source_ids": [
-        "klinger-k54s-official"
+        "klinger-k54s-official",
+        "klinger-topline-k54s-dk"
       ],
       "spec_mode": "Cuộn tiêu chuẩn",
       "image_url": "assets/gland-packing/klinger-topline-k54s.webp",
@@ -378,7 +393,7 @@ root.GLAND_PACKING_DATA={
       "notes": [
         "Nguồn công bố áp suất tĩnh; không suy diễn áp suất bơm."
       ],
-      "updated_at": "2026-11-17"
+      "updated_at": "2026-12-09"
     },
     {
       "id": "klinger-topline-k54g",
@@ -636,7 +651,7 @@ root.GLAND_PACKING_DATA={
       "family": "Carbon-reinforced Graphite Packing",
       "material_structure": "Băng graphite gia cường sợi carbon với chất ức chế ăn mòn",
       "lubricant": "Không công bố",
-      "temp_min_c": null,
+      "temp_min_c": -240,
       "temp_max_c": 455,
       "temp_steam_c": 650,
       "pressure_valves_bar": 275,
@@ -683,7 +698,8 @@ root.GLAND_PACKING_DATA={
       "standards": [],
       "stock_status": "Chưa xác nhận tồn kho",
       "source_ids": [
-        "chesterton-1400r-official"
+        "chesterton-1400r-official",
+        "chesterton-1400r-eu"
       ],
       "spec_mode": "Cuộn hoặc bộ vòng",
       "image_url": "https://chesterton.com/Admin/Public/GetImage.ashx?image=%2fFiles%2fImages%2fProducts%2f1400R_1.webp&width=480",
@@ -693,7 +709,7 @@ root.GLAND_PACKING_DATA={
       "notes": [
         "pH 0–14 ngoại trừ oleum, axit nitric bốc khói và nước cường toan."
       ],
-      "updated_at": "2026-11-17"
+      "updated_at": "2026-12-09"
     },
     {
       "id": "chesterton-1730",

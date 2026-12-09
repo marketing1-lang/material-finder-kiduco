@@ -39,8 +39,10 @@ test('CKS values are taken as published', () => {
 
 test('unpublished CKS values stay null and conflicts are noted', () => {
   const cs180b = byId['cks-cs180-b'];
-  assert.deepEqual(cs180b.specifications.configurations, [], 'CS180 B has no table on the manufacturer page');
-  assert.ok(cs180b.notes.some((n) => /không công bố bảng kích thước/.test(n)));
+  assert.deepEqual([cs180b.specifications.inner_width_min_mm, cs180b.specifications.inner_width_max_mm, cs180b.specifications.outer_height_mm], [250, 1500, 220], 'CS180 B dimensions from the CKS catalogue');
+  assert.ok(cs180b.sources.some((s) => /katalog\.pdf#page=204$/.test(s.url)));
+  const holes = Object.fromEntries(cks.filter((p) => p.specifications.hole_diameter_max_mm).map((p) => [p.id, p.specifications.hole_diameter_max_mm]));
+  assert.deepEqual(holes, { 'cks-ck45-b': 40, 'cks-ck62-b': 50, 'cks-ck75-b': 70, 'cks-cs22-b': 20, 'cks-cs30-b': 30, 'cks-cs45-b': 40, 'cks-cs60-b': 50, 'cks-cs75-b': 70, 'cks-cs110-b': 70, 'cks-cs180-b': 160, 'cks-cs250-b': 200 }, 'Dmax from the CKS catalogue; CK110 B is not in it');
   assert.ok(cks.filter((p) => p.specifications.variant_type === 'Special Designed Aluminium').every((p) => p.specifications.inner_height_mm === null));
   const ck45 = byId['cks-ck45-al'];
   assert.ok(ck45.specifications.bending_radii_mm.includes(400));

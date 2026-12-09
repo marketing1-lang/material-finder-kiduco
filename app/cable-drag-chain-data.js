@@ -1,6 +1,6 @@
 (function(root){'use strict';
 root.CABLE_DRAG_CHAIN_DATA={
-  "version": "2026-11-19-database",
+  "version": "2026-12-09-database",
   "generated_from": "database/catalogs/industrial/cable-drag-chain/products.json",
   "products": [
     {
@@ -5917,7 +5917,8 @@ root.CABLE_DRAG_CHAIN_DATA={
       "spec": {
         "outer_height_mm": 65,
         "outer_width_min_mm": 118,
-        "outer_width_max_mm": 638
+        "outer_width_max_mm": 638,
+        "hole_diameter_max_mm": 40
       },
       "image": "assets/cable-drag-chain/cks-ck45-b.webp",
       "sources": [
@@ -5930,14 +5931,19 @@ root.CABLE_DRAG_CHAIN_DATA={
           "title": "KIDUCO — CKS Nhựa siêu nặng (Plastic Ultra Heavy)",
           "url": "https://www.kiduco.com.vn/cks-plastic-ultra-heavy-serie-dong-cap-xich-nhua-sieu-tai-nang-cks",
           "page": null
+        },
+        {
+          "title": "CKS Catalogue — CK45 B (trang 131)",
+          "url": "https://cks.com.tr/katalog.pdf#page=131",
+          "page": null
         }
       ],
       "notes": [
         "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
-        "Hãng không công bố chiều cao trong (ô \"-\").",
-        "Hãng không công bố khối lượng (kg/m)."
+        "Hãng không công bố khối lượng (kg/m).",
+        "Kiểu -B luồn cáp qua lỗ khoan trên thanh nhôm nên hãng không ghi chiều cao trong; dùng đường kính lỗ lớn nhất Dmax để chọn cỡ cáp."
       ],
-      "updated_at": "2026-11-19"
+      "updated_at": "2026-12-09"
     },
     {
       "id": "cks-ck62-al",
@@ -6372,7 +6378,8 @@ root.CABLE_DRAG_CHAIN_DATA={
       "spec": {
         "outer_height_mm": 82,
         "outer_width_min_mm": 123,
-        "outer_width_max_mm": 643
+        "outer_width_max_mm": 643,
+        "hole_diameter_max_mm": 50
       },
       "image": "assets/cable-drag-chain/cks-ck62-b.webp",
       "sources": [
@@ -6385,14 +6392,19 @@ root.CABLE_DRAG_CHAIN_DATA={
           "title": "KIDUCO — CKS Nhựa siêu nặng (Plastic Ultra Heavy)",
           "url": "https://www.kiduco.com.vn/cks-plastic-ultra-heavy-serie-dong-cap-xich-nhua-sieu-tai-nang-cks",
           "page": null
+        },
+        {
+          "title": "CKS Catalogue — CK62 B (trang 141)",
+          "url": "https://cks.com.tr/katalog.pdf#page=141",
+          "page": null
         }
       ],
       "notes": [
         "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
-        "Hãng không công bố chiều cao trong (ô \"-\").",
-        "Hãng không công bố khối lượng (kg/m)."
+        "Hãng không công bố khối lượng (kg/m).",
+        "Kiểu -B luồn cáp qua lỗ khoan trên thanh nhôm nên hãng không ghi chiều cao trong; dùng đường kính lỗ lớn nhất Dmax để chọn cỡ cáp."
       ],
-      "updated_at": "2026-11-19"
+      "updated_at": "2026-12-09"
     },
     {
       "id": "cks-ck75-al",
@@ -6792,7 +6804,8 @@ root.CABLE_DRAG_CHAIN_DATA={
       "spec": {
         "outer_height_mm": 102,
         "outer_width_min_mm": 143,
-        "outer_width_max_mm": 843
+        "outer_width_max_mm": 843,
+        "hole_diameter_max_mm": 70
       },
       "image": "assets/cable-drag-chain/cks-ck75-b.webp",
       "sources": [
@@ -6805,15 +6818,20 @@ root.CABLE_DRAG_CHAIN_DATA={
           "title": "KIDUCO — CKS Nhựa siêu nặng (Plastic Ultra Heavy)",
           "url": "https://www.kiduco.com.vn/cks-plastic-ultra-heavy-serie-dong-cap-xich-nhua-sieu-tai-nang-cks",
           "page": null
+        },
+        {
+          "title": "CKS Catalogue — CK75 B (trang 151)",
+          "url": "https://cks.com.tr/katalog.pdf#page=151",
+          "page": null
         }
       ],
       "notes": [
         "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
-        "Hãng không công bố chiều cao trong (ô \"-\").",
         "Hãng không công bố khối lượng (kg/m).",
-        "Danh sách bán kính uốn trong bảng kích thước (150, 200, 250, 300, 350, 450 mm) khác bảng bán kính uốn/H trên cùng trang (150, 200, 250, 300, 350 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
+        "Danh sách bán kính uốn trong bảng kích thước (150, 200, 250, 300, 350, 450 mm) khác bảng bán kính uốn/H trên cùng trang (150, 200, 250, 300, 350 mm); giữ theo bảng kích thước, cần đối chiếu catalogue.",
+        "Kiểu -B luồn cáp qua lỗ khoan trên thanh nhôm nên hãng không ghi chiều cao trong; dùng đường kính lỗ lớn nhất Dmax để chọn cỡ cáp."
       ],
-      "updated_at": "2026-11-19"
+      "updated_at": "2026-12-09"
     },
     {
       "id": "cks-ck110-al",
@@ -7316,7 +7334,8 @@ root.CABLE_DRAG_CHAIN_DATA={
       "spec": {
         "outer_height_mm": 40,
         "outer_width_min_mm": 65,
-        "outer_width_max_mm": 415
+        "outer_width_max_mm": 415,
+        "hole_diameter_max_mm": 20
       },
       "image": "assets/cable-drag-chain/cks-cs22-b.webp",
       "sources": [
@@ -7329,15 +7348,20 @@ root.CABLE_DRAG_CHAIN_DATA={
           "title": "KIDUCO — CKS Thép (Steel)",
           "url": "https://www.kiduco.com.vn/cks-steel-serie-dong-cap-xich-thep-cks",
           "page": null
+        },
+        {
+          "title": "CKS Catalogue — CS22 B (trang 170)",
+          "url": "https://cks.com.tr/katalog.pdf#page=170",
+          "page": null
         }
       ],
       "notes": [
         "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
-        "Hãng không công bố chiều cao trong (ô \"-\").",
         "Hãng không công bố khối lượng (kg/m).",
-        "Hãng không công bố nhiệt độ làm việc cho dòng thép."
+        "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
+        "Kiểu -B luồn cáp qua lỗ khoan trên thanh nhôm nên hãng không ghi chiều cao trong; dùng đường kính lỗ lớn nhất Dmax để chọn cỡ cáp."
       ],
-      "updated_at": "2026-11-19"
+      "updated_at": "2026-12-09"
     },
     {
       "id": "cks-cs30-a",
@@ -7574,7 +7598,8 @@ root.CABLE_DRAG_CHAIN_DATA={
       "spec": {
         "outer_height_mm": 50,
         "outer_width_min_mm": 66,
-        "outer_width_max_mm": 516
+        "outer_width_max_mm": 516,
+        "hole_diameter_max_mm": 30
       },
       "image": "assets/cable-drag-chain/cks-cs30-b.webp",
       "sources": [
@@ -7587,15 +7612,20 @@ root.CABLE_DRAG_CHAIN_DATA={
           "title": "KIDUCO — CKS Thép (Steel)",
           "url": "https://www.kiduco.com.vn/cks-steel-serie-dong-cap-xich-thep-cks",
           "page": null
+        },
+        {
+          "title": "CKS Catalogue — CS30 B (trang 174)",
+          "url": "https://cks.com.tr/katalog.pdf#page=174",
+          "page": null
         }
       ],
       "notes": [
         "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
-        "Hãng không công bố chiều cao trong (ô \"-\").",
         "Hãng không công bố khối lượng (kg/m).",
-        "Hãng không công bố nhiệt độ làm việc cho dòng thép."
+        "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
+        "Kiểu -B luồn cáp qua lỗ khoan trên thanh nhôm nên hãng không ghi chiều cao trong; dùng đường kính lỗ lớn nhất Dmax để chọn cỡ cáp."
       ],
-      "updated_at": "2026-11-19"
+      "updated_at": "2026-12-09"
     },
     {
       "id": "cks-cs45-a",
@@ -7884,7 +7914,8 @@ root.CABLE_DRAG_CHAIN_DATA={
       "spec": {
         "outer_height_mm": 63,
         "outer_width_min_mm": 102,
-        "outer_width_max_mm": 622
+        "outer_width_max_mm": 622,
+        "hole_diameter_max_mm": 40
       },
       "image": "assets/cable-drag-chain/cks-cs45-b.webp",
       "sources": [
@@ -7897,15 +7928,20 @@ root.CABLE_DRAG_CHAIN_DATA={
           "title": "KIDUCO — CKS Thép (Steel)",
           "url": "https://www.kiduco.com.vn/cks-steel-serie-dong-cap-xich-thep-cks",
           "page": null
+        },
+        {
+          "title": "CKS Catalogue — CS45 B (trang 180)",
+          "url": "https://cks.com.tr/katalog.pdf#page=180",
+          "page": null
         }
       ],
       "notes": [
         "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
-        "Hãng không công bố chiều cao trong (ô \"-\").",
         "Hãng không công bố khối lượng (kg/m).",
-        "Hãng không công bố nhiệt độ làm việc cho dòng thép."
+        "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
+        "Kiểu -B luồn cáp qua lỗ khoan trên thanh nhôm nên hãng không ghi chiều cao trong; dùng đường kính lỗ lớn nhất Dmax để chọn cỡ cáp."
       ],
-      "updated_at": "2026-11-19"
+      "updated_at": "2026-12-09"
     },
     {
       "id": "cks-cs60-a",
@@ -8212,7 +8248,8 @@ root.CABLE_DRAG_CHAIN_DATA={
       "spec": {
         "outer_height_mm": 78,
         "outer_width_min_mm": 102,
-        "outer_width_max_mm": 622
+        "outer_width_max_mm": 622,
+        "hole_diameter_max_mm": 50
       },
       "image": "assets/cable-drag-chain/cks-cs60-b.webp",
       "sources": [
@@ -8225,15 +8262,20 @@ root.CABLE_DRAG_CHAIN_DATA={
           "title": "KIDUCO — CKS Thép (Steel)",
           "url": "https://www.kiduco.com.vn/cks-steel-serie-dong-cap-xich-thep-cks",
           "page": null
+        },
+        {
+          "title": "CKS Catalogue — CS60 B (trang 186)",
+          "url": "https://cks.com.tr/katalog.pdf#page=186",
+          "page": null
         }
       ],
       "notes": [
         "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
-        "Hãng không công bố chiều cao trong (ô \"-\").",
         "Hãng không công bố khối lượng (kg/m).",
-        "Hãng không công bố nhiệt độ làm việc cho dòng thép."
+        "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
+        "Kiểu -B luồn cáp qua lỗ khoan trên thanh nhôm nên hãng không ghi chiều cao trong; dùng đường kính lỗ lớn nhất Dmax để chọn cỡ cáp."
       ],
-      "updated_at": "2026-11-19"
+      "updated_at": "2026-12-09"
     },
     {
       "id": "cks-cs75-a",
@@ -8524,7 +8566,8 @@ root.CABLE_DRAG_CHAIN_DATA={
       "spec": {
         "outer_height_mm": 97,
         "outer_width_min_mm": 132,
-        "outer_width_max_mm": 832
+        "outer_width_max_mm": 832,
+        "hole_diameter_max_mm": 70
       },
       "image": "assets/cable-drag-chain/cks-cs75-b.webp",
       "sources": [
@@ -8537,15 +8580,20 @@ root.CABLE_DRAG_CHAIN_DATA={
           "title": "KIDUCO — CKS Thép (Steel)",
           "url": "https://www.kiduco.com.vn/cks-steel-serie-dong-cap-xich-thep-cks",
           "page": null
+        },
+        {
+          "title": "CKS Catalogue — CS75 B (trang 192)",
+          "url": "https://cks.com.tr/katalog.pdf#page=192",
+          "page": null
         }
       ],
       "notes": [
         "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
-        "Hãng không công bố chiều cao trong (ô \"-\").",
         "Hãng không công bố khối lượng (kg/m).",
-        "Hãng không công bố nhiệt độ làm việc cho dòng thép."
+        "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
+        "Kiểu -B luồn cáp qua lỗ khoan trên thanh nhôm nên hãng không ghi chiều cao trong; dùng đường kính lỗ lớn nhất Dmax để chọn cỡ cáp."
       ],
-      "updated_at": "2026-11-19"
+      "updated_at": "2026-12-09"
     },
     {
       "id": "cks-cs110-a",
@@ -8886,7 +8934,8 @@ root.CABLE_DRAG_CHAIN_DATA={
       "spec": {
         "outer_height_mm": 145,
         "outer_width_min_mm": 232,
-        "outer_width_max_mm": 1032
+        "outer_width_max_mm": 1032,
+        "hole_diameter_max_mm": 70
       },
       "image": "assets/cable-drag-chain/cks-cs110-b.webp",
       "sources": [
@@ -8899,15 +8948,20 @@ root.CABLE_DRAG_CHAIN_DATA={
           "title": "KIDUCO — CKS Thép (Steel)",
           "url": "https://www.kiduco.com.vn/cks-steel-serie-dong-cap-xich-thep-cks",
           "page": null
+        },
+        {
+          "title": "CKS Catalogue — CS110 B (trang 198)",
+          "url": "https://cks.com.tr/katalog.pdf#page=198",
+          "page": null
         }
       ],
       "notes": [
         "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
-        "Hãng không công bố chiều cao trong (ô \"-\").",
         "Hãng không công bố khối lượng (kg/m).",
-        "Hãng không công bố nhiệt độ làm việc cho dòng thép."
+        "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
+        "Kiểu -B luồn cáp qua lỗ khoan trên thanh nhôm nên hãng không ghi chiều cao trong; dùng đường kính lỗ lớn nhất Dmax để chọn cỡ cáp."
       ],
-      "updated_at": "2026-11-19"
+      "updated_at": "2026-12-09"
     },
     {
       "id": "cks-cs180-a",
@@ -9167,16 +9221,52 @@ root.CABLE_DRAG_CHAIN_DATA={
       "material": "Thép mạ kẽm (tùy chọn thép không gỉ)",
       "material_as_published": "Thép mạ kẽm (*có loại thép không gỉ)",
       "inner_height_mm": null,
-      "inner_width_min_mm": null,
-      "inner_width_max_mm": null,
-      "bending_radii_mm": [],
+      "inner_width_min_mm": 250,
+      "inner_width_max_mm": 1500,
+      "bending_radii_mm": [
+        400,
+        500,
+        600,
+        700,
+        800,
+        900,
+        1100,
+        1400
+      ],
       "speed_max_m_s": 2,
       "temp_min_c": null,
       "temp_max_c": null,
       "pitch_min_mm": null,
       "pitch_max_mm": null,
       "tensile_strength_max_kn": null,
-      "configurations": [],
+      "configurations": [
+        {
+          "model": "CS180 B",
+          "inner_height_mm": null,
+          "inner_width_mm": null,
+          "inner_width_range_mm": [
+            250,
+            1500
+          ],
+          "outer_height_mm": 220,
+          "outer_width_mm": null,
+          "outer_width_range_mm": [
+            295,
+            1545
+          ],
+          "bending_radii_mm": [
+            400,
+            500,
+            600,
+            700,
+            800,
+            900,
+            1100,
+            1400
+          ],
+          "weight_kg_m": null
+        }
+      ],
       "radius_table": [
         {
           "bending_radius_mm": 400,
@@ -9213,9 +9303,10 @@ root.CABLE_DRAG_CHAIN_DATA={
       ],
       "applications": [],
       "spec": {
-        "outer_height_mm": null,
-        "outer_width_min_mm": null,
-        "outer_width_max_mm": null
+        "outer_height_mm": 220,
+        "outer_width_min_mm": 295,
+        "outer_width_max_mm": 1545,
+        "hole_diameter_max_mm": 160
       },
       "image": "assets/cable-drag-chain/cks-cs180-b.webp",
       "sources": [
@@ -9228,14 +9319,20 @@ root.CABLE_DRAG_CHAIN_DATA={
           "title": "KIDUCO — CKS Thép (Steel)",
           "url": "https://www.kiduco.com.vn/cks-steel-serie-dong-cap-xich-thep-cks",
           "page": null
+        },
+        {
+          "title": "CKS Catalogue — CS180 B (trang 204)",
+          "url": "https://cks.com.tr/katalog.pdf#page=204",
+          "page": null
         }
       ],
       "notes": [
         "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
-        "Trang hãng không công bố bảng kích thước cho mã này; cần catalogue CKS để bổ sung.",
-        "Hãng không công bố nhiệt độ làm việc cho dòng thép."
+        "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
+        "Kiểu -B luồn cáp qua lỗ khoan trên thanh nhôm nên hãng không ghi chiều cao trong; dùng đường kính lỗ lớn nhất Dmax để chọn cỡ cáp.",
+        "Kích thước lấy từ catalogue CKS; trang sản phẩm của mã này không có bảng kích thước."
       ],
-      "updated_at": "2026-11-19"
+      "updated_at": "2026-12-09"
     },
     {
       "id": "cks-cs250-a",
@@ -9444,7 +9541,8 @@ root.CABLE_DRAG_CHAIN_DATA={
       "spec": {
         "outer_height_mm": 290,
         "outer_width_min_mm": 295,
-        "outer_width_max_mm": 1545
+        "outer_width_max_mm": 1545,
+        "hole_diameter_max_mm": 200
       },
       "image": "assets/cable-drag-chain/cks-cs250-b.webp",
       "sources": [
@@ -9457,16 +9555,22 @@ root.CABLE_DRAG_CHAIN_DATA={
           "title": "KIDUCO — CKS Thép (Steel)",
           "url": "https://www.kiduco.com.vn/cks-steel-serie-dong-cap-xich-thep-cks",
           "page": null
+        },
+        {
+          "title": "CKS Catalogue — CS250 B (trang 210)",
+          "url": "https://cks.com.tr/katalog.pdf#page=210",
+          "page": null
         }
       ],
       "notes": [
         "Thông số lấy theo trang sản phẩm của hãng CKS; ô hãng để \"-\" là hãng không công bố.",
-        "Hãng không công bố chiều cao trong (ô \"-\").",
         "Hãng không công bố khối lượng (kg/m).",
         "Hãng không công bố nhiệt độ làm việc cho dòng thép.",
-        "Danh sách bán kính uốn trong bảng kích thước (500, 600, 700, 900, 1100, 1400 mm) khác bảng bán kính uốn/H trên cùng trang (500, 600, 700, 800, 900, 1100, 1400 mm); giữ theo bảng kích thước, cần đối chiếu catalogue."
+        "Danh sách bán kính uốn trong bảng kích thước (500, 600, 700, 900, 1100, 1400 mm) khác bảng bán kính uốn/H trên cùng trang (500, 600, 700, 800, 900, 1100, 1400 mm); giữ theo bảng kích thước, cần đối chiếu catalogue.",
+        "Kiểu -B luồn cáp qua lỗ khoan trên thanh nhôm nên hãng không ghi chiều cao trong; dùng đường kính lỗ lớn nhất Dmax để chọn cỡ cáp.",
+        "Hình trong catalogue ghi hai số Dmax 200 mm và 20 mm; lấy 200 mm cho cỡ này, hỏi lại hãng khi đặt hàng."
       ],
-      "updated_at": "2026-11-19"
+      "updated_at": "2026-12-09"
     },
     {
       "id": "kasin-x348",

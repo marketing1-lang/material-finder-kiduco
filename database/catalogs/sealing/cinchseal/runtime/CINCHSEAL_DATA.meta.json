@@ -60,6 +60,21 @@
         "id": "chopper",
         "title": "High Speed Chopper Seal",
         "url": "https://cinchseal.com/product/high-speed-chopper-seal/"
+      },
+      {
+        "id": "flyer7500",
+        "title": "7500 Series Flyer — bảng kích thước",
+        "url": "https://cinchseal.com/wp-content/uploads/2022/05/7500-Series-Flyer.pdf"
+      },
+      {
+        "id": "flyer7850",
+        "title": "7850 Flyer — bảng kích thước và độ đảo",
+        "url": "https://cinchseal.com/wp-content/uploads/2022/05/7850-Solid-SS-Flyer.pdf"
+      },
+      {
+        "id": "flyerpoly",
+        "title": "Poly Split Flyer — bảng kích thước",
+        "url": "https://cinchseal.com/wp-content/uploads/2022/05/PolySplit-Seal-Flyer.pdf"
       }
     ],
     "data_rules": [

@@ -235,7 +235,7 @@
     "specifications": {
       "family": "Pure PTFE Packing",
       "materialStructure": "PTFE tinh khiết với chất bôi trơn PTFE",
-      "tempMinC": null,
+      "tempMinC": -240,
       "tempMaxC": 280,
       "pressureValvesBar": 200,
       "speedMaxMs": 5,
@@ -277,12 +277,19 @@
         "title": "KLINGER PTFE packings and pulp & paper guide",
         "url": "https://www.klinger.co.uk/wp-content/uploads/2025/04/pulp-paper_final_202404_web.pdf",
         "page": 16
+      },
+      {
+        "id": "klinger-topline-k54s-dk",
+        "title": "KLINGER Danmark — TopLine K54S",
+        "url": "https://www.klinger.dk/en/products/gaskets/packings/packings/klinger-topline-k54s/",
+        "page": null,
+        "accessedAt": "2026-12-09"
       }
     ],
     "notes": [
       "Nguồn công bố áp suất tĩnh; không suy diễn áp suất bơm."
     ],
-    "updatedAt": "2026-11-17",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/gland-packing/klinger-topline-k54s.webp",
@@ -576,7 +583,7 @@
     "specifications": {
       "family": "Carbon-reinforced Graphite Packing",
       "materialStructure": "Băng graphite gia cường sợi carbon với chất ức chế ăn mòn",
-      "tempMinC": null,
+      "tempMinC": -240,
       "tempMaxC": 455,
       "tempSteamC": 650,
       "pressureValvesBar": 275,
@@ -623,12 +630,19 @@
         "title": "Chesterton 1400R official technical data",
         "url": "https://chesterton.com/packing-and-gaskets/valve-packing/1400r",
         "page": null
+      },
+      {
+        "id": "chesterton-1400r-eu",
+        "title": "Chesterton EU — 1400R",
+        "url": "https://aw-chesterton.eu/products/general-service-packing/1400r-tresse-en-graphite-renforce-au-carbone/",
+        "page": null,
+        "accessedAt": "2026-12-09"
       }
     ],
     "notes": [
       "pH 0–14 ngoại trừ oleum, axit nitric bốc khói và nước cường toan."
     ],
-    "updatedAt": "2026-11-17",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "url": "https://chesterton.com/Admin/Public/GetImage.ashx?image=%2fFiles%2fImages%2fProducts%2f1400R_1.webp&width=480",
