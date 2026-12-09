@@ -13,6 +13,15 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-12-09 · Claude (bảng theo cỡ khớp nối JAC)
+- Đã làm (chủ dự án đồng ý tải catalogue tổng JAC, lưu `database/sources/jac/shaft-coupling/jac-general-catalogue-kr.pdf`, không vào git):
+  - `size_tables` cho JAC Gear (SSM, CCM, GD, GDL: 41 cỡ), Grid (23 cỡ), Rubber RF (10 cỡ), Tire (11 cỡ). Trích từ lớp chữ bản tiếng Anh, xem đối chiếu với bản tiếng Hàn (bản ảnh).
+  - Sai lệch cho phép cho Rubber, Tire, Disc. GD / GDL sửa thành đến GDL140, 92.100 kgf·m (trước ghi đến GDL120).
+- Còn trống: nhiệt độ JAC Grid, Disc, Flex, Composite; độ cứng và mô-men cực đại đệm CR. Đã xem các trang giới thiệu của Disc, Grid, Rubber, Tire, Jaw, Composite trong bản Hàn: không ghi. JAC-Flex không có trong catalogue này, vẫn chưa có bảng theo cỡ.
+- Chỗ in lỗi đã ghi chú trong bảng: GD70 in "1,3776" ở cả hai bản, hiểu là 13.776 kgf·m; JAC-445 đường kính ngoài 455 (Anh) / 445 (Hàn).
+- Kiểm tra: `node tools/run-tests.js --nhanh` 15/15; giao diện: shaft-coupling, all-details, web-folder, product-line-menu đạt. Các bài giao diện khác không chạy lại (đợt trước 45/45).
+- Yêu cầu cho bên kia: Không.
+
 ### 2026-12-09 · Claude (điền ô trống, đợt 3)
 - Đã làm (chủ dự án: "tiếp tục hoàn thiện các thông tin còn trống"):
   - Bạc lót: độ nhám trục cho 35 họ và độ cứng trục cho 20 họ (16 SKF, 5 INA trừ độ cứng E50, 14 igus chỉ độ nhám); dung sai trục / lỗ lắp cho 12 họ SKF dạng ống và có vai. Nguồn là catalogue hãng trong `database/sources`, bảng số nằm trong `tools/build-bushing-catalog.js`.

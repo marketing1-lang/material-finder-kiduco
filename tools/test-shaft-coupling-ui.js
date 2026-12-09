@@ -59,6 +59,8 @@ async function scenario() {
   await set('torque', '400 Nm'); await set('speed', '9000 rpm'); await set('shaft', '45 mm');
   const rotex = await detail('ktr-rotex-standard'); out.rotex = [...rotex.querySelectorAll('tr.is-highlight td:first-child')].map(e => e.textContent); rotex.close();
   await set('torque', ''); await set('speed', ''); await set('shaft', '285 mm'); out.bigBore = ids();
+  await set('shaft', '60 mm'); await set('torque', '900 Nm'); await set('speed', '3000 rpm');
+  const grid = await detail('jac-grid-coupling'); out.grid = [...grid.querySelectorAll('tr.is-highlight td:first-child')].map(e => e.textContent); grid.close();
   document.getElementById('resetBtn').click(); await wait(250);
   return out;
 }
@@ -67,11 +69,12 @@ function check(r) {
   assert.equal(r.all, 17); assert.equal(r.reset, 17);
   assert.doesNotMatch(r.cards, /[Tt]ra bảng|undefined|NaN/);
   assert.deepEqual(r.details.filter(d => d[1]).map(d => d[0]), [], 'details with look-it-up or broken text');
-  assert.ok(r.details.filter(d => d[2] > 0).length >= 10, JSON.stringify(r.details));
+  assert.ok(r.details.filter(d => d[2] > 0).length >= 13, JSON.stringify(r.details));
   assert.ok(r.fit.includes('kyushu-fm'), r.fit.join(','));
   assert.match(r.fitCard, /Cỡ đạt/);
   assert.deepEqual(r.highlight, ['144', '171', '194', '223', '253']); // 785 N·m / 60 mm trở lên
   assert.ok(r.links >= 1);
+  assert.deepEqual(r.grid, ['70S', '80S', '90S']); // 92 kgf·m = 902 N·m, 65 mm, 4.125 v/ph; 100S chỉ 2.440 v/ph
   assert.deepEqual(r.rotex, ['38']); // hub thép 405 N·m, 9.500 v/ph, 48 mm; hub gang cùng cỡ chỉ 8.300 v/ph
   assert.ok(r.bigBore.includes('jac-disc-coupling') && r.bigBore.includes('ktr-rigiflex-n') && !r.bigBore.includes('ktr-poly-norm'), r.bigBore.join(',')); // 289 / 400 / 280 mm
   assert.equal(r.torqueOnly, true); // cỡ 253: 5.099 N·m
