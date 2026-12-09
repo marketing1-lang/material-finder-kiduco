@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Sửa tay giới hạn vận hành sau khi rà soát kết quả bóc tự động (tools/lib/rotary-joint-limits.js). Mỗi mục ghi lý do và hàng nguồn. Dùng bởi tools/build-rotary-joint-catalog.js.",
-  "reviewedBy": "Claude, 2026-11-26",
+  "reviewedBy": "Claude, 2026-11-26; bổ sung 2026-12-09",
   "rejectImages": {
     "assets/rotary-joint/deublin-20609.webp": "Vùng ghi trong ledger là đoạn văn bản, không có ảnh sản phẩm.",
     "assets/rotary-joint/deublin-73xxx.webp": "Ảnh công trường khoan và đoạn văn bản, không phải ảnh khớp xoay.",
@@ -12,10 +12,315 @@
   "families": {
     "deublin-1005": {
       "set": {
-        "air.speed": { "value": 3500, "literal": "Maximum Speed: 3,500 RPM | 3,500 /min", "source_row": "de-8d45e9a3d7cd-p026-b01#de-8d45e9a3d7cd-p026-b01-r009" },
-        "hydraulic-oil.speed": { "value": 3500, "literal": "Maximum Speed: 3,500 RPM | 3,500 /min", "source_row": "de-8d45e9a3d7cd-p026-b01#de-8d45e9a3d7cd-p026-b01-r009" }
+        "air.speed": {
+          "value": 3500,
+          "literal": "Maximum Speed: 3,500 RPM | 3,500 /min",
+          "source_row": "de-8d45e9a3d7cd-p026-b01#de-8d45e9a3d7cd-p026-b01-r009"
+        },
+        "hydraulic-oil.speed": {
+          "value": 3500,
+          "literal": "Maximum Speed: 3,500 RPM | 3,500 /min",
+          "source_row": "de-8d45e9a3d7cd-p026-b01#de-8d45e9a3d7cd-p026-b01-r009"
+        }
       },
       "note": "Hai tài liệu Deublin ghi khác nhau về tốc độ của 1005 dùng khí / dầu thủy lực: catalogue kỹ thuật GI254 (trang 26) ghi 3.500 vòng/phút, brochure Automation (trang 2) ghi 35.000 vòng/phút. Bộ lọc dùng số của catalogue kỹ thuật; cần hỏi hãng trước khi chọn cho tốc độ trên 3.500 vòng/phút."
+    },
+    "deublin-6500-6700-ht": {
+      "media": [
+        "Water",
+        "Hot Oil"
+      ],
+      "set": {
+        "water.pressure": {
+          "value": 12,
+          "literal": "6600 (6601–6610), Water: 12 bar",
+          "source_row": "de-65aa738c318a-p003-b08#de-65aa738c318a-p003-b08-r011"
+        },
+        "water.temp": {
+          "value": 160,
+          "literal": "6600 (6601–6610), Water: 160 °C *",
+          "source_row": "de-65aa738c318a-p003-b08#de-65aa738c318a-p003-b08-r011"
+        },
+        "water.speed": {
+          "value": 1300,
+          "literal": "6600, Water: 1300 rpm (6601–6606); 750 rpm (6607–6610)",
+          "source_row": "de-65aa738c318a-p003-b08#de-65aa738c318a-p003-b08-r011"
+        },
+        "thermal-oil.pressure": {
+          "value": 10,
+          "literal": "6500 và 6700, Thermal oil: 10 bar",
+          "source_row": "de-65aa738c318a-p003-b08#de-65aa738c318a-p003-b08-r013"
+        },
+        "thermal-oil.temp": {
+          "value": 230,
+          "literal": "Thermal oil: 160 °C * (6500); 230 °C * (6700)",
+          "source_row": "de-65aa738c318a-p003-b08#de-65aa738c318a-p003-b08-r013"
+        },
+        "thermal-oil.speed": {
+          "value": 1300,
+          "literal": "Thermal oil: 1300 rpm (6501–6506, 6701–6706); 750 rpm (6507–6510, 6707–6710)",
+          "source_row": "de-65aa738c318a-p003-b08#de-65aa738c318a-p003-b08-r013"
+        }
+      },
+      "note": "Theo bảng trong sổ tay 040-572: 6600 dùng cho nước, 6500 và 6700 dùng cho dầu truyền nhiệt. Nhiệt độ cao hơn phải hỏi Deublin."
+    },
+    "deublin-9000": {
+      "media": [
+        "Steam",
+        "Hot Oil"
+      ],
+      "set": {
+        "steam.pressure": {
+          "value": 10,
+          "literal": "9075-9200, Steam: 10 bar",
+          "source_row": "de-d56b0ea8a2db-p003-b08#de-d56b0ea8a2db-p003-b08-r007"
+        },
+        "steam.temp": {
+          "value": 185,
+          "literal": "9075-9200, Steam: 185 °C *",
+          "source_row": "de-d56b0ea8a2db-p003-b08#de-d56b0ea8a2db-p003-b08-r007"
+        },
+        "steam.speed": {
+          "value": 400,
+          "literal": "9075-9200, Steam: 400 rpm",
+          "source_row": "de-d56b0ea8a2db-p003-b08#de-d56b0ea8a2db-p003-b08-r007"
+        },
+        "thermal-oil.pressure": {
+          "value": 7,
+          "literal": "9075-9200, Thermal oil: 7 bar",
+          "source_row": "de-d56b0ea8a2db-p003-b08#de-d56b0ea8a2db-p003-b08-r008"
+        },
+        "thermal-oil.temp": {
+          "value": 230,
+          "literal": "Thermal oil: 230 °C * (9075-9150); 200 °C * (9200)",
+          "source_row": "de-d56b0ea8a2db-p003-b08#de-d56b0ea8a2db-p003-b08-r008"
+        },
+        "thermal-oil.speed": {
+          "value": 400,
+          "literal": "9075-9200, Thermal oil: 400 rpm",
+          "source_row": "de-d56b0ea8a2db-p003-b08#de-d56b0ea8a2db-p003-b08-r008"
+        }
+      },
+      "note": "Theo bảng trong sổ tay 040-573. Nhiệt độ cao hơn phải hỏi Deublin."
+    },
+    "deublin-6005": {
+      "media": [
+        "Water",
+        "Hot Oil"
+      ],
+      "tables": [
+        {
+          "id": "de-a9c815775b9a-p003-review",
+          "title": "6005 Series — nhiệt độ theo mã",
+          "role": "manual-operating-data",
+          "source": {
+            "sourceId": "de-a9c815775b9a",
+            "pdfPage": 3
+          },
+          "columns": [
+            "Series",
+            "Model",
+            "Temperature range (°C)",
+            "Water",
+            "Thermal oil"
+          ],
+          "rows": [
+            {
+              "rowId": "de-a9c815775b9a-p003-review-r001",
+              "cells": [
+                "6005",
+                "6205",
+                "up to 160°",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "rowId": "de-a9c815775b9a-p003-review-r002",
+              "cells": [
+                "6005",
+                "6255",
+                "up to 160°",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "rowId": "de-a9c815775b9a-p003-review-r003",
+              "cells": [
+                "6005",
+                "6305",
+                "up to 160°",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "rowId": "de-a9c815775b9a-p003-review-r004",
+              "cells": [
+                "6005",
+                "6405",
+                "up to 160°",
+                "✓",
+                "✓"
+              ]
+            }
+          ]
+        }
+      ],
+      "set": {
+        "water.temp": {
+          "value": 160,
+          "literal": "6205, 6255, 6305, 6405: up to 160 °C",
+          "source_row": "de-a9c815775b9a-p003-review#de-a9c815775b9a-p003-review-r001"
+        },
+        "thermal-oil.temp": {
+          "value": 160,
+          "literal": "6205, 6255, 6305, 6405: up to 160 °C",
+          "source_row": "de-a9c815775b9a-p003-review#de-a9c815775b9a-p003-review-r001"
+        }
+      }
+    },
+    "deublin-7000": {
+      "media": [
+        "Air"
+      ],
+      "tables": [
+        {
+          "id": "de-95b946550495-p003-review",
+          "title": "7000 Series — giới hạn trong sổ tay vận hành",
+          "role": "manual-operating-data",
+          "source": {
+            "sourceId": "de-95b946550495",
+            "pdfPage": 3
+          },
+          "columns": [
+            "Thông số",
+            "Giá trị"
+          ],
+          "rows": [
+            {
+              "rowId": "de-95b946550495-p003-review-r001",
+              "cells": [
+                "Media",
+                "Compressed Air"
+              ]
+            },
+            {
+              "rowId": "de-95b946550495-p003-review-r002",
+              "cells": [
+                "pmax. [bar]",
+                "10"
+              ]
+            },
+            {
+              "rowId": "de-95b946550495-p003-review-r003",
+              "cells": [
+                "nmax. [min-1]",
+                "see dimension sheet"
+              ]
+            },
+            {
+              "rowId": "de-95b946550495-p003-review-r004",
+              "cells": [
+                "tmax. [°C]",
+                "see dimension sheet"
+              ]
+            },
+            {
+              "rowId": "de-95b946550495-p003-review-r005",
+              "cells": [
+                "Leakage Rate",
+                "see dimension sheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "set": {
+        "air.pressure": {
+          "value": 10,
+          "literal": "Series 7000, Compressed Air: pmax. 10 bar",
+          "source_row": "de-95b946550495-p003-review#de-95b946550495-p003-review-r002"
+        }
+      }
+    },
+    "deublin-zap": {
+      "media": [
+        "Water"
+      ],
+      "set": {
+        "water.pressure": {
+          "value": 1100,
+          "literal": "ZAP series: pressure rating of up to 1100 bar (nearly 16,000 psi)",
+          "source_row": "deublin-web-water#zap-series"
+        }
+      }
+    },
+    "deublin-157": {
+      "modelPrefix": "157-",
+      "note": "Số liệu lấy từ các trang mã 157-… mà mục \"157 Series\" trên trang Deublin dẫn tới. Các mã này cũng nằm trong họ 57 Series."
+    },
+    "deublin-2200": {
+      "set": {
+        "air.pressure": {
+          "value": 10,
+          "literal": "Air Max. Pressure: 10 bar (2200-000-096)",
+          "source_row": "de-model-2200-000-096#operating-specifications",
+          "from_models": true
+        }
+      },
+      "note": "Hai trang mã của Deublin ghi khác nhau về áp suất khí: 2200-000-096 ghi 10 bar, 2200-000-003 ghi 70 bar. Bộ lọc dùng 10 bar; cần hỏi hãng trước khi dùng khí trên 10 bar."
+    },
+    "deublin-22": {
+      "media": [
+        "Water"
+      ]
+    },
+    "deublin-n": {
+      "media": [
+        "Steam",
+        "Hot Oil"
+      ]
+    },
+    "deublin-fs": {
+      "media": [
+        "Steam"
+      ]
+    },
+    "deublin-dms": {
+      "media": [
+        "Steam"
+      ]
+    },
+    "deublin-bd": {
+      "media": [
+        "Water"
+      ]
+    },
+    "deublin-be": {
+      "media": [
+        "Water",
+        "Steam",
+        "Hot Oil"
+      ]
+    },
+    "deublin-d": {
+      "media": [
+        "Air",
+        "Hydraulic Oil",
+        "Water"
+      ]
+    },
+    "deublin-1600": {
+      "media": [
+        "Hydraulic Oil",
+        "Water",
+        "Coolant",
+        "Air",
+        "Inert gas",
+        "Vacuum"
+      ]
     }
   }
 }

@@ -11,7 +11,10 @@
       "Bạc lót: thêm độ nhám và độ cứng trục yêu cầu cho SKF, INA và igus; thêm dung sai trục và lỗ lắp cho SKF.",
       "Hộp số Marzorati Hygienic: thêm tỉ số truyền và bảng mô-men, tốc độ vào, hiệu suất.",
       "Khớp nối JAC: thêm nhiệt độ tối đa 90 °C cho đệm CR và mức chịu lạnh −45 °C cho kiểu Rubber.",
-      "Khớp nối JAC Gear, Grid, Rubber, Tire: thêm bảng mô-men, tốc độ, lỗ trục cho 85 cỡ; nhập yêu cầu thì app chỉ ra cỡ đạt."
+      "Khớp nối JAC Gear, Grid, Rubber, Tire: thêm bảng mô-men, tốc độ, lỗ trục cho 85 cỡ; nhập yêu cầu thì app chỉ ra cỡ đạt.",
+      "Khớp xoay Deublin: thêm bảng theo mã cho 728 mã trên trang hãng, tìm được theo mã; điền thêm áp suất, tốc độ, nhiệt độ, môi chất và cỡ ren còn trống.",
+      "Bơm Yamei: thêm vật liệu cho 11 dòng, kiểu phớt cho 10 dòng và nhiệt độ tối đa của SJB theo trang KIDUCO (cần hãng xác nhận).",
+      "Bạc lót Oiles: thêm dung sai lỗ lắp cho 8 loại; dung sai và độ nhám trục cho 6 loại."
     ]
   },
   {

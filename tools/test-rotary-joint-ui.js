@@ -114,9 +114,9 @@ async function scenario() {
   d = await open('deublin-1005');
   out.d1005 = { note: /35\.000/.test(d.querySelector('.gland-safety-note')?.textContent || ''), reviewed: /Đã rà soát tay/.test(d.textContent) };
   d.querySelector('[data-rotary-close]').click(); await wait(100);
-  d = await open('deublin-6005');
-  const noSpecsCard = cards().find(c => c.dataset.productId === 'deublin-6005');
-  out.d6005 = {
+  d = await open('deublin-9200');
+  const noSpecsCard = cards().find(c => c.dataset.productId === 'deublin-9200');
+  out.d9200 = {
     cardPlaceholders: /chưa công bố/i.test(noSpecsCard.querySelector('.garlock-limits')?.textContent ?? ''),
     limitsSection: [...d.querySelectorAll('summary')].some(s => s.textContent.includes('Giới hạn vận hành theo môi chất')),
     omissionsSection: [...d.querySelectorAll('summary')].some(s => s.textContent.includes('Chưa công bố')),
@@ -165,7 +165,7 @@ function check(r) {
   assert.ok(r.kiduco.length === 7 && r.kiduco.every(id => id.startsWith('kjc-')), `KIDUCO listed: ${r.kiduco.join(',')}`);
   assert.deepEqual(r.searchKR3011, ['kjc-3000', 'kjc-3200'], 'search reaches catalogue model codes (3000 / 3200 share one catalogue table)');
   assert.equal(r.d57.open, true);
-  assert.deepEqual(r.d57.sections.slice(0, 3), ['Nhận dạng', 'Giới hạn vận hành theo môi chất', 'Bảng model / kích thước catalogue (12 bảng)']);
+  assert.deepEqual(r.d57.sections.slice(0, 3), ['Nhận dạng', 'Giới hạn vận hành theo môi chất', 'Bảng model / kích thước catalogue (13 bảng)']);
   assert.ok(r.d57.sections.includes('Nguồn dữ liệu'));
   assert.deepEqual(r.d57.highlighted, ['Hơi nước']);
   assert.match(r.d57.waterCell, /57-357 527-657|50 bar/, `water cell keeps model groups: ${r.d57.waterCell}`);
@@ -183,7 +183,7 @@ function check(r) {
   assert.equal(r.kjc1000.backToVi, true);
   assert.equal(r.d1005.note, true, 'source conflict note');
   assert.equal(r.d1005.reviewed, true);
-  assert.deepEqual(r.d6005, { cardPlaceholders: false, limitsSection: false, omissionsSection: false, sources: true, warnings: true }, '6005 keeps sources and warnings without empty spec sections');
+  assert.deepEqual(r.d9200, { cardPlaceholders: false, limitsSection: false, omissionsSection: false, sources: true, warnings: true }, '9200 keeps sources and warnings without empty spec sections');
   assert.equal(r.daxuan.storefront, true);
   assert.equal(r.daxuan.basicInfo, true);
   assert.ok(r.compare, 'comparison opens');

@@ -94,3 +94,18 @@ test('Yamei view shows model-code examples, storefront performance point and unc
   assert.equal([...P.values()].filter((p) => p.sections.some((s) => (s.tables || []).some((t) => /ký hiệu/.test(t.title)))).length, 19);
   assert.equal([...P.values()].filter((p) => p.sections.some((s) => (s.list || []).some((x) => /61,6 MPa/.test(x)))).length, 7);
 });
+
+test('Yamei: blank materials, seals and the SJB temperature come from the KIDUCO page and say so', () => {
+  const spec = (id) => byId.get(id).specifications;
+  assert.deepEqual(spec('yamei-cpn').materials, ['SUS304', 'SUS316L', 'Thép song công 2507', 'CD4MCU']);
+  assert.deepEqual(spec('yamei-ytl').materials, ['316L', '2205', '2507', 'CR30A']);
+  assert.equal(spec('yamei-sjb').temperature_c.max, 150);
+  assert.equal(spec('yamei-sjb').temperature_c.source, 'kiduco');
+  assert.deepEqual(spec('yamei-ihw').by_source.kiduco.sealOptions, spec('yamei-ihw').seals);
+  // trang hãng / sổ nghiên cứu đã có thì không bị thay
+  assert.deepEqual(spec('yamei-ycz').materials, ['304', '316L', '904', '2507']);
+  assert.deepEqual(spec('yamei-zw').seals, ['Phớt cơ khí có cặp vòng hợp kim cứng']);
+  // không có trang KIDUCO thì vẫn để trống
+  assert.deepEqual(spec('yamei-bw').materials, []);
+  assert.equal(pumps.filter((p) => !p.specifications.materials.length).length, 5);
+});

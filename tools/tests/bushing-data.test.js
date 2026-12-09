@@ -56,6 +56,10 @@ test('shaft surface requirements come from the maker catalogue, with the page', 
   assert.deepEqual([s('skf-ptfe-straight').shaft_roughness_ra_um, s('skf-ptfe-straight').shaft_hardness_hb, s('skf-ptfe-straight').fit.shaft], ['0 – 0.4', '300 – 600', 'f7 – h8']);
   assert.equal(s('skf-ptfe-washer').fit, null); // vòng đệm không có dung sai trục / lỗ
   assert.equal(s('igus-j-straight').shaft_roughness_ra_um, '0.1 – 0.3 (trục mài)');
+  assert.equal(s('oiles-spb').shaft_roughness_ra_um, '1.6');
+  assert.match(s('oiles-spbl').fit.shaft, /b9 \(tải cao và dưới nước\)/);
+  assert.equal(s('oiles-sgb').fit.shaft, undefined); // bản vẽ chỉ ghi lỗ lắp H7
+  assert.equal(s('oiles-swp').fit, null); // tấm: không có trục
   assert.match(s('ina-elgotex').shaft_hardness_hrc, /55/);
   assert.equal(s('ina-elgotex-wa').shaft_roughness_rz_um, undefined); // hãng không nêu riêng cho WA
   for (const p of products) if (p.specifications.shaft_surface_source) assert.ok(p.sources.some((x) => x.page === p.specifications.shaft_surface_source.page), p.id);

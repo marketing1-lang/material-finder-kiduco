@@ -47,7 +47,7 @@ test('a limit published for one medium is never borrowed by another', () => {
   // khí và MQL chỉ nhận số ghi riêng ("Air up to 10 bar"), không nhận áp suất chung 210 bar của dung dịch làm mát
   assert.equal(limit('deublin-1159', 'air').pressure_max.value, 10);
   assert.equal(limit('deublin-1159', 'coolant').pressure_max.value, 210);
-  assert.equal(limit('deublin-1159', 'mql').pressure_max, null);
+  assert.equal(limit('deublin-1159', 'mql').pressure_max.value, 10); // trang mã 1159 ghi riêng "MQL Max. Pressure 10 bar"
   // nhãn ghép "Max. Air Pressure Max. Hydraulic Pressure" + "10 bar 210 bar" → ghép theo thứ tự
   assert.equal(limit('deublin-1690', 'air').pressure_max.value, 10);
   assert.equal(limit('deublin-1690', 'hydraulic-oil').pressure_max.value, 210);
@@ -121,4 +121,43 @@ test('nominal sizes, images and KIDUCO listings', () => {
     if (im.file) assert.ok(fs.existsSync(path.join(root, 'app', ...im.file.split('/'))), im.file);
     else assert.match(im.url, /^https:\/\//);
   }
+});
+
+test('Deublin model pages fill only blank limits and stay traceable to a model page', () => {
+  const v = (id, medium) => { const l = limit(id, medium); return ['pressure_max', 'temp_max', 'speed_max'].map((q) => l[q] && l[q].value); };
+  assert.deepEqual(v('deublin-type-super-g', 'steam'), [17.2, 205, 400]);
+  assert.deepEqual(v('deublin-type-grx', 'steam'), [10, 185, 400]);
+  assert.deepEqual(v('deublin-type-cxf', 'water'), [20.7, 178, 350]);
+  assert.deepEqual(v('deublin-927', 'water'), [276, 93, 2000]);
+  assert.deepEqual(v('deublin-1139', 'air'), [10, 71, 30000]);
+  assert.deepEqual(v('deublin-1129', 'coolant'), [150, 121, 30000]);
+  assert.match(limit('deublin-1129', 'coolant').pressure_max.literal, /140 bar[\s\S]*150 bar \(1129-927-929\)/);
+  // hai đường khác áp: giữ nguyên chữ của hãng
+  assert.match(limit('deublin-2620', 'hydraulic-oil').pressure_max.literal, /140 & 70 bar \(2620-040-252\)/);
+  // số catalogue không bị trang mã ghi đè: mã 54-… ghi 69 bar, catalogue 54 Series ghi 150 psi
+  assert.equal(limit('deublin-54', 'water').pressure_max.value, 10.34);
+  assert.equal(limit('deublin-1379', 'hydraulic-oil').pressure_max.value, 250);
+  for (const p of products) for (const l of p.specifications.operating_limits) for (const q of ['pressure_max', 'speed_max', 'temp_max']) {
+    if (!l[q] || !l[q].from_models) continue;
+    assert.ok(l[q].value > 0, `${p.id} ${l.medium}`);
+    assert.ok(p.sources.some((s) => s.sourceId === l[q].source_row.split('#')[0]), `${p.id}: ${l[q].source_row} needs its model page`);
+  }
+});
+
+test('Deublin manuals: limits follow the medium column of the printed table', () => {
+  const v = (id, medium) => { const l = limit(id, medium); return ['pressure_max', 'temp_max', 'speed_max'].map((q) => l[q] && l[q].value); };
+  assert.deepEqual(v('deublin-9000', 'steam'), [10, 185, 400]);
+  assert.deepEqual(v('deublin-9000', 'thermal-oil'), [7, 230, 400]);
+  assert.deepEqual(v('deublin-6500-6700-ht', 'water'), [12, 160, 1300]);
+  assert.deepEqual(v('deublin-6500-6700-ht', 'thermal-oil'), [10, 230, 1300]);
+  assert.deepEqual(v('deublin-6005', 'water'), [null, 160, null]);
+  assert.deepEqual(v('deublin-7000', 'air'), [10, null, null]);
+  assert.equal(limit('deublin-zap', 'water').pressure_max.value, 1100);
+  assert.equal(limit('deublin-2200', 'air').pressure_max.value, 10); // một trang mã ghi 70 bar, có ghi chú
+  assert.ok(byId.get('deublin-2200').notes.some((n) => /70 bar/.test(n)));
+});
+
+test('every Deublin model page with a family appears in a model table', () => {
+  const codes = new Set(products.flatMap((p) => p.specifications.catalogue_tables.filter((t) => t.role === 'selector-models').flatMap((t) => t.rows.map((r) => r.cells[0]))));
+  assert.equal(codes.size, 728); // 761 trang mã, trừ 33 mã chưa xác định được họ
 });

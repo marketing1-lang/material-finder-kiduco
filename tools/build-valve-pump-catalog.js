@@ -271,11 +271,41 @@ function klingerKha(images) {
 
 /* ---------------- BƠM ---------------- */
 const rangeOf = (v) => (v && typeof v === 'object' ? (v.operator ? { min: null, max: v.value, literal: `${v.operator} ${v.value}` } : { min: v.min ?? null, max: v.max ?? null, literal: `${v.min ?? ''}–${v.max ?? ''}` }) : null);
+// Đọc lại trang KIDUCO của từng bơm ngày 2026-12-09. Chỉ dùng cho trường mà hãng và sổ nghiên cứu còn trống.
+const ONE_TWO = ['Phớt cơ khí một đầu', 'Phớt cơ khí hai đầu'];
+const KIDUCO_PAGE = {
+  'yamei-cpn': { constructionMaterials: ['SUS304', 'SUS316L', 'Thép song công 2507', 'CD4MCU'] },
+  'yamei-za-ze': { constructionMaterials: ['Thép carbon', '304', '316L', 'Thép song công', 'Titan'], sealOptions: ONE_TWO },
+  'yamei-ymcq-b-w': { wettedMaterials: ['304', '316L', 'TA2'] },
+  'yamei-ymcq-b-l': { constructionMaterials: ['304', '316L', 'TA2'] },
+  'yamei-ymcq-f-z': { wettedMaterials: ['Thân lót nhựa flo'], sealOptions: ['Không dùng phớt cơ khí (dẫn động từ)'] },
+  'yamei-zh': { constructionMaterials: ['A3', '304', '316L', 'Thép song công 2205', 'Titan'] },
+  'yamei-zw': { constructionMaterials: ['A3', '304', '316', '316L'] },
+  'yamei-fy-hy': { constructionMaterials: ['304', '316L', '904', 'Thép song công', 'Thép đúc', 'Gang'], sealOptions: ['Không dùng phớt'] },
+  'yamei-ljya': { constructionMaterials: ['304', '316L', 'CR30A', 'CD4MCU', 'A3'] },
+  'yamei-ytl': { constructionMaterials: ['316L', '2205', '2507', 'CR30A'], sealOptions: ['Không dùng phớt ở phần chìm'] },
+  'yamei-sjb': { wettedMaterials: ['Vật liệu phi kim loại chịu axit, chống mài mòn'], sealOptions: ['Phớt cơ khí cacbua silic thiêu kết không áp suất'], mediumTemperatureLimit_c: { operator: '<=', value: 150 }, temperatureCondition: 'Tùy loại vật liệu' },
+  'yamei-ihw': { sealOptions: [...ONE_TWO, 'Phớt dạng hộp mực'] },
+  'yamei-yl': { sealOptions: ['Phớt lắp sẵn một đầu', 'Phớt dạng hộp mực', 'Mặt phớt cacbua hoặc cacbua silic'] },
+  'yamei-fsb': { sealOptions: ['Phớt cơ khí'] },
+  'yamei-fzb-fzb-l': { sealOptions: ['Vòng phớt động và tĩnh bằng cacbua silic'] },
+  'yamei-tlb': { sealOptions: ['Phớt cơ khí'] }
+};
+const FIELD_GROUPS = [['wettedMaterials', 'constructionMaterials'], ['sealOptions', 'sealType'], ['mediumTemperature_c', 'mediumTemperatureLimit_c', 'temperatureCondition']];
+function withKiducoPage(id, k, ...others) {
+  const out = { ...k };
+  for (const group of FIELD_GROUPS) {
+    if ([k, ...others].some((o) => group.some((f) => o[f] !== undefined))) continue;
+    for (const f of group) if ((KIDUCO_PAGE[id] || {})[f] !== undefined) out[f] = KIDUCO_PAGE[id][f];
+  }
+  return out;
+}
 function yamei() {
   const d = read(path.join(IN, 'chemical-pump', 'yamei-pumps-research.json'));
   return d.products.map((p) => {
     const s = p.specifications;
-    const m = s.manufacturer || {}, k = (s.distributorEvidence || {}).values || {}, sf = (s.storefrontEvidence || {}).values || {};
+    const m = s.manufacturer || {}, sf = (s.storefrontEvidence || {}).values || {};
+    const k = withKiducoPage(p.id, (s.distributorEvidence || {}).values || {}, m, sf);
     const pick = (field, ...alts) => {
       for (const [src, obj] of [['manufacturer', m], ['kiduco', k], ['storefront', sf]]) for (const f of [field, ...alts]) if (obj[f] !== undefined) return { ...rangeOf(obj[f]), source: src, field: f };
       return null;

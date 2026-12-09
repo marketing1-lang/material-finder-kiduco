@@ -162,7 +162,20 @@ const ELGO = { roughness_rz: 'Rz 1 (khuyến nghị); tránh trên Rz 4', hardne
 const SKF_SHAFT = [[/^skf-solid-/, 'e7 – e8', '0 – 1.0', '165 – 400', 5], [/^skf-sintered-/, 'f7 – f8', '0.2 – 0.8', '200 – 300', 7], [/^skf-wrapped-/, 'e7 – f8', '0.4 – 0.8', '150 – 400', 9],
   [/^skf-ptfe-/, 'f7 – h8', '0 – 0.4', '300 – 600', 11], [/^skf-pom-/, 'f7 – h8 (trang 13); h7 – h8 (bảng tổng trang 20)', '0 – 0.8', '150 – 600', 13], [/^skf-polyamide-/, 'h8 – h9', '0 – 0.8', '100 – 300', 15], [/^skf-filament-/, 'h8', '0.2 – 0.4', '> 490', 17]];
 const E40_SHAFT = { roughness_rz: 'Rz 2 – Rz 3 (chạy khô, tuổi thọ tốt nhất)', source: { ...HG1, page: 303 }, hardness_hrc: 'ít nhất 25 – 50 khi tải lớn', hardness_source: { ...HG1, page: 63 } };
+// Oiles: ký hiệu nhám 1.6 ở trục, 6.3 ở lỗ lắp và dung sai in trên bản vẽ từng loại. Tấm, ray, vòng chặn không có trục nên để trống.
+const OILES_PDF = (file, page) => ({ title: `Oiles ${file.toUpperCase().replace('OILES-', '')}`, url: `https://www.oiles.co.jp/en/products/bearing/${/sl4|500sp5/.test(file) ? 'assets' : 'files'}/${file}_en.pdf`, page });
+const OILES_D8 = 'd8 (thông thường, tải cao); e7 (thông thường, tải thấp); f7 (chính xác cao)';
+const OILES_SHAFT = {
+  'oiles-spb': [OILES_D8, 'oiles-500sp1-sl1', 2], 'oiles-spf': [`${OILES_D8}; g6 (chính xác cao, chạy gián đoạn)`, 'oiles-500sp1-sl1', 5], 'oiles-spfg': [`${OILES_D8}; g6 (chính xác cao, chạy gián đoạn)`, 'oiles-500sp1-sl1', 6],
+  'oiles-spbl': ['d8 (thông thường); b9 (tải cao và dưới nước)', 'oiles-500sp1-sl4', 2], 'oiles-sp5b': [OILES_D8, 'oiles-500sp5-sl1', 1], 'oiles-sprb': [OILES_D8, 'oiles-500spr-sl1', 1],
+  'oiles-sgf': [null, 'oiles-500sp1-sl1', 8], 'oiles-sgb': [null, 'oiles-500sp1-sl1', 8] // bản vẽ chỉ ghi lỗ lắp
+};
 function shaftSurface(id) {
+  if (OILES_SHAFT[id]) {
+    const [shaft, file, page] = OILES_SHAFT[id];
+    const source = OILES_PDF(file, page);
+    return { source, fit: { ...(shaft ? { shaft } : {}), housing: 'H7, nhám 6.3 µm', source }, ...(shaft ? { roughness_ra: '1.6' } : {}) };
+  }
   const skf = SKF_SHAFT.find(([re]) => re.test(id));
   if (skf) return { roughness_ra: skf[2], hardness_hb: skf[3], source: { ...SKF_CAT, page: skf[4] }, ...(/-(straight|flanged)$/.test(id) ? { fit: { shaft: skf[1], housing: 'H7', source: { ...SKF_CAT, page: skf[4] } } } : {}) };
   if (id === 'ina-e40' || id === 'ina-e40-b') return E40_SHAFT;

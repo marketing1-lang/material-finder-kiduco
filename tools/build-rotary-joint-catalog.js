@@ -140,14 +140,83 @@ function warningsOf(f, ledger) {
   }).filter(Boolean);
 }
 
+/* ---------- trang từng mã trên deublin.com (selectorModelResearch) ---------- */
+const MODEL_TABLE_SOURCE = 'deublin-product-selector';
+const QUANTITIES = [['pressure_max', 'Pressure', 'bar'], ['temp_max', 'Temperature', '°C'], ['speed_max', null, 'rpm']];
+const LIMIT_MEDIA = new Set(['steam', 'water', 'thermal-oil', 'hydraulic-oil', 'coolant', 'air', 'mql']);
+function modelsOf(f, ledger, fix) {
+  const all = new Map(((ledger.selectorModelResearch || {}).modelRecords || []).map((m) => [m.id, m]));
+  const prefix = fix && fix.modelPrefix;
+  const pick = (ids, confirmed) => (ids || []).map((id) => all.get(id)).filter(Boolean).map((m) => {
+    const ops = (m.specificationSections.find((x) => x.section === 'Operating Specifications') || { rows: [] }).rows.map((r) => [clean(r.cells[0]), clean(r.cells[1])]);
+    const op = (label) => (ops.find(([k]) => k === label) || [])[1] || '';
+    const speed = Number((String((m.selectorLiteral || {}).maximumSpeed || '').match(/^(\d+) RPM$/) || [])[1]) || null;
+    return { code: m.model, sourceId: m.sourceId, title: clean(m.productTitle), features: m.manufacturerFeatures || [], confirmed, ops, speed, media: op('Media'), rotor: op('Rotor Connection'), supply: op('Supply Connection') };
+  });
+  if (prefix) return pick([...all.keys()].filter((id) => all.get(id).model.startsWith(prefix)), true);
+  return [...pick(f.selectorModelIds, true), ...pick(f.selectorCandidateModelIds, false)].sort((a, b) => a.code.localeCompare(b.code, 'en', { numeric: true }));
+}
+function modelTable(f, models) {
+  const list = (m, quantity) => m.ops.filter(([k]) => k.endsWith(` Max. ${quantity}`)).map(([k, v]) => `${k.replace(` Max. ${quantity}`, '')}: ${v}`).join('; ') || '—';
+  const anyPrefix = models.some((m) => !m.confirmed);
+  return {
+    id: `${f.id}-selector-models`, title: `Thông số theo mã trên trang Deublin (${models.length} mã)`, role: 'selector-models', source_id: MODEL_TABLE_SOURCE, page: null, printed_page: null,
+    columns: ['Mã', 'Tên', 'Áp suất tối đa', 'Nhiệt độ tối đa', 'Tốc độ tối đa', 'Nối phía rotor', 'Nối phía cấp'],
+    rows: models.map((m) => ({ id: m.sourceId, cells: [m.code, m.title, list(m, 'Pressure'), list(m, 'Temperature'), m.speed ? `${m.speed} rpm` : '—', m.rotor || '—', m.supply || '—'] })),
+    conditions: ['Mỗi số là giới hạn riêng. Không dùng áp suất, nhiệt độ và tốc độ tối đa cùng lúc; xem đồ thị áp suất – tốc độ trên trang của mã.',
+      ...(anyPrefix ? [`Mã xếp vào họ theo phần đầu của mã, hãng không ghi tên series trên trang: ${models.filter((m) => !m.confirmed).map((m) => m.code).join(', ')}.`] : [])]
+  };
+}
+/* Điền ô giới hạn đang trống từ trang mã. Không đè số đã có từ catalogue. Trả về các trang mã đã dùng làm nguồn. */
+function fillFromModels(limits, models) {
+  const confirmed = models.filter((m) => m.confirmed);
+  const use = confirmed.length ? confirmed : models;
+  const cited = new Set();
+  const found = new Map(); // môi chất → đại lượng → [{ value, code, sourceId, label }]
+  for (const m of use) for (const [label, value] of m.ops) {
+    const hit = label.match(/^(.+) Max\. (Pressure|Temperature)$/);
+    const number = parseFloat(value);
+    if (!hit || !(number > 0)) continue;
+    for (const medium of L.mediaOf(hit[1])) {
+      if (!LIMIT_MEDIA.has(medium)) continue;
+      if (!found.has(medium)) found.set(medium, { pressure_max: [], temp_max: [], speed_max: [] });
+      const slot = found.get(medium);
+      const q = hit[2] === 'Pressure' ? 'pressure_max' : 'temp_max';
+      slot[q].push({ value: number, text: value, code: m.code, sourceId: m.sourceId, label }); // "140 & 70 bar": hai đường khác áp, giữ nguyên chữ
+      if (m.speed && !slot.speed_max.some((x) => x.code === m.code)) slot.speed_max.push({ value: m.speed, text: `${m.speed} rpm`, code: m.code, sourceId: m.sourceId, label: 'Max. Speed' });
+    }
+  }
+  for (const [medium, slot] of found) {
+    let l = limits.find((x) => x.medium === medium);
+    if (!l) { l = { medium, pressure_max: null, speed_max: null, temp_max: null }; limits.push(l); }
+    for (const [q, , unit] of QUANTITIES) {
+      if (l[q] || !slot[q].length) continue;
+      const groups = new Map();
+      for (const x of slot[q]) { if (!groups.has(x.text)) groups.set(x.text, []); if (!groups.get(x.text).includes(x.code)) groups.get(x.text).push(x.code); }
+      const values = [...groups.keys()].sort((a, b) => parseFloat(a) - parseFloat(b));
+      const top = slot[q].find((x) => x.text === values.at(-1));
+      const codes = (list) => (list.length > 3 ? `${list.slice(0, 2).join(', ')} và ${list.length - 2} mã khác` : list.join(', '));
+      l[q] = { value: top.value, unit, literal: `${top.label}: ${values.map((v) => `${v} (${codes(groups.get(v))})`).join('; ')}`, source_row: `${top.sourceId}#operating-specifications`, from_models: true };
+      cited.add(top.sourceId);
+    }
+  }
+  return cited;
+}
+
 /* ---------- một họ ---------- */
 function buildRecord(f, brand, ledger, sources, sharedTables, review, crops) {
   const sourceTitles = new Map((ledger.officialSources || []).map((s) => [s.sourceId, s.title]));
   let limits = brand.kind === 'kjc' ? L.kjcLimits(f) : brand.kind === 'daxuan' ? L.daxuanLimits(f) : L.deublinLimits(f, sharedTables, sourceTitles);
   const fix = review[f.id];
+  const models = brand.kind === 'deublin' ? modelsOf(f, ledger, fix) : [];
+  fillFromModels(limits, models);
   if (fix) limits = applyReview(limits, fix);
+  const citedModels = [...new Set(limits.flatMap((l) => QUANTITIES.map(([q]) => l[q]).filter((v) => v && v.from_models).map((v) => v.source_row.split('#')[0])))];
   limits.sort((a, b) => MEDIUM_LABEL_ORDER.indexOf(a.medium) - MEDIUM_LABEL_ORDER.indexOf(b.medium));
   const mediaLiteral = (f.media || []).map((m) => (typeof m === 'string' ? m : m.value)).filter(Boolean);
+  for (const m of [...((fix && fix.media) || []), ...models.filter((x) => x.confirmed || !models.some((y) => y.confirmed)).flatMap((x) => x.media.split(/,\s*/))]) {
+    if (m && L.mediaOf(m).some((code) => !mediaLiteral.flatMap(L.mediaOf).includes(code))) mediaLiteral.push(m);
+  }
   const media = [...new Set([...mediaLiteral.flatMap(L.mediaOf), ...limits.map((l) => l.medium)])];
   for (const l of limits) {
     const lit = mediaLiteral.find((m) => L.mediaOf(m).includes(l.medium));
@@ -179,6 +248,9 @@ function buildRecord(f, brand, ledger, sources, sharedTables, review, crops) {
     }
   }
 
+  for (const t of (fix && fix.tables) || []) tables.push(literalTable(t));
+  if (models.length) tables.push(modelTable(f, models));
+
   // bảng làm nguồn cho một giới hạn luôn có mặt trong bản ghi (để trích dẫn được)
   if (brand.kind !== 'daxuan') {
     const have = new Set(tables.map((t) => t.id));
@@ -207,7 +279,7 @@ function buildRecord(f, brand, ledger, sources, sharedTables, review, crops) {
     nominal = { dn_min: dn.min, dn_max: dn.max, literal: lit, ...(brand.kind === 'kjc' ? { note: 'Cỡ KJC in theo ký hiệu A (JIS), 15A tương ứng DN15.' } : {}) };
   }
 
-  const sourceRefs = [...(f.sources || []), ...tables.filter((t) => t.source_id).map((t) => ({ sourceId: t.source_id, pdfPage: t.page, printedPage: t.printed_page }))];
+  const sourceRefs = [...(f.sources || []), ...citedModels.map((sourceId) => ({ sourceId, section: 'Operating Specifications' })), ...tables.filter((t) => t.source_id).map((t) => ({ sourceId: t.source_id, pdfPage: t.page, printedPage: t.printed_page }))];
   if (f.canonicalListing) sourceRefs.unshift({ sourceId: f.canonicalListing.sourceId, url: f.canonicalListing.url });
   const kidUrls = (f.commercialListings || []).map((c) => ({ title: clean(c.title), url: c.url }));
   for (const c of f.commercialListings || []) sourceRefs.push({ sourceId: c.sourceId, url: c.url, title: c.title });
@@ -217,6 +289,7 @@ function buildRecord(f, brand, ledger, sources, sharedTables, review, crops) {
   if (fix && fix.note) notes.push(fix.note);
   if (nominal && nominal.note) notes.push(nominal.note);
   const omissions = (f.omissions || []).map((o) => (typeof o === 'string' ? o : clean(o.text || o.reason || o.detail || ''))).filter(Boolean);
+  if (models.length) omissions.splice(0, omissions.length, ...omissions.filter((o) => !/chưa đủ bảng theo mã hoặc cấu hình/.test(o)));
   if (!limits.length) omissions.unshift('Nguồn công khai chưa công bố giới hạn áp suất, tốc độ và nhiệt độ cho họ này; cần bản vẽ IC hoặc catalogue kỹ thuật của hãng.');
   const charts = (f.catalogueChartIds || []).map((id) => ({ id, page: Number((id.match(/-p0*(\d+)-/) || [])[1]) || null, source_id: id.replace(/-p\d+-.*$/, '') }));
 
@@ -235,8 +308,8 @@ function buildRecord(f, brand, ledger, sources, sharedTables, review, crops) {
       kind: f.subtype === 'fluid-swivel' ? 'swivel' : f.subtype === 'hybrid-fluid-section' ? 'hybrid' : 'rotary-union',
       media,
       media_literal: mediaLiteral,
-      passages: passagesOf(text, ranges),
-      connections: connectionsOf(text),
+      passages: orModels(passagesOf(text, ranges), () => passagesOf(models.map((m) => [m.title, ...m.features].join(' | ')).join(' | ').replace(/(mono|duo)-flow/gi, '$1flow'), [])),
+      connections: orModels(connectionsOf(text), () => modelConnections(models)),
       nominal_size: nominal,
       operating_limits: limits,
       configurations_literal: spec.configurationsLiteral || [],
@@ -258,6 +331,11 @@ function buildRecord(f, brand, ledger, sources, sharedTables, review, crops) {
     images: imagesOf(f, brand.brandId, sources, crops)
   };
 }
+const orModels = (list, fallback) => (list.length ? list : fallback());
+function modelConnections(models) {
+  const s = models.map((m) => `${m.rotor} | ${m.supply}`).join(' | ');
+  return [.../\b(NPT|PT|UNF|UNS|UNC|UN)\b|\bG \d|\bM\d+x/.test(s) ? ['thread'] : [], .../flange/i.test(s) ? ['flange'] : []];
+}
 let SOURCES_CACHE = new WeakMap();
 let INDEX = null;
 function sourcesMap(ledger) {
@@ -265,7 +343,7 @@ function sourcesMap(ledger) {
   return SOURCES_CACHE.get(ledger);
 }
 
-/* Sửa tay sau rà soát: { "<familyId>": { "set": { "<medium>.<quantity>": { value, literal, source_row } | null }, "note": "…" } } */
+/* Sửa tay sau rà soát: { "<familyId>": { "set": { "<medium>.<quantity>": { value, literal, source_row } | null }, "media": [tên môi chất hãng ghi], "tables": [bảng bóc tay], "modelPrefix": "157-", "note": "…" } } */
 function applyReview(limits, fix) {
   const byMedium = new Map(limits.map((l) => [l.medium, l]));
   for (const [key, val] of Object.entries(fix.set || {})) {

@@ -40919,9 +40919,22 @@
       ],
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
-      "fit": null,
-      "shaft_roughness_ra_um": null,
+      "fit": {
+        "shaft": "d8 (thông thường, tải cao); e7 (thông thường, tải thấp); f7 (chính xác cao)",
+        "housing": "H7, nhám 6.3 µm",
+        "source": {
+          "title": "Oiles 500SP1-SL1",
+          "url": "https://www.oiles.co.jp/en/products/bearing/files/oiles-500sp1-sl1_en.pdf",
+          "page": 2
+        }
+      },
+      "shaft_roughness_ra_um": "1.6",
       "shaft_hardness_hb": null,
+      "shaft_surface_source": {
+        "title": "Oiles 500SP1-SL1",
+        "url": "https://www.oiles.co.jp/en/products/bearing/files/oiles-500sp1-sl1_en.pdf",
+        "page": 2
+      },
       "research": {
         "incoming": "oiles-500sp-research.json"
       }
@@ -43011,9 +43024,22 @@
       ],
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
-      "fit": null,
-      "shaft_roughness_ra_um": null,
+      "fit": {
+        "shaft": "d8 (thông thường); b9 (tải cao và dưới nước)",
+        "housing": "H7, nhám 6.3 µm",
+        "source": {
+          "title": "Oiles 500SP1-SL4",
+          "url": "https://www.oiles.co.jp/en/products/bearing/assets/oiles-500sp1-sl4_en.pdf",
+          "page": 2
+        }
+      },
+      "shaft_roughness_ra_um": "1.6",
       "shaft_hardness_hb": null,
+      "shaft_surface_source": {
+        "title": "Oiles 500SP1-SL4",
+        "url": "https://www.oiles.co.jp/en/products/bearing/assets/oiles-500sp1-sl4_en.pdf",
+        "page": 2
+      },
       "research": {
         "incoming": "oiles-500sp-research.json"
       }
@@ -46150,9 +46176,22 @@
       ],
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
-      "fit": null,
-      "shaft_roughness_ra_um": null,
+      "fit": {
+        "shaft": "d8 (thông thường, tải cao); e7 (thông thường, tải thấp); f7 (chính xác cao); g6 (chính xác cao, chạy gián đoạn)",
+        "housing": "H7, nhám 6.3 µm",
+        "source": {
+          "title": "Oiles 500SP1-SL1",
+          "url": "https://www.oiles.co.jp/en/products/bearing/files/oiles-500sp1-sl1_en.pdf",
+          "page": 5
+        }
+      },
+      "shaft_roughness_ra_um": "1.6",
       "shaft_hardness_hb": null,
+      "shaft_surface_source": {
+        "title": "Oiles 500SP1-SL1",
+        "url": "https://www.oiles.co.jp/en/products/bearing/files/oiles-500sp1-sl1_en.pdf",
+        "page": 5
+      },
       "research": {
         "incoming": "oiles-500sp-research.json"
       }
@@ -47365,9 +47404,22 @@
       ],
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
-      "fit": null,
-      "shaft_roughness_ra_um": null,
+      "fit": {
+        "shaft": "d8 (thông thường, tải cao); e7 (thông thường, tải thấp); f7 (chính xác cao); g6 (chính xác cao, chạy gián đoạn)",
+        "housing": "H7, nhám 6.3 µm",
+        "source": {
+          "title": "Oiles 500SP1-SL1",
+          "url": "https://www.oiles.co.jp/en/products/bearing/files/oiles-500sp1-sl1_en.pdf",
+          "page": 6
+        }
+      },
+      "shaft_roughness_ra_um": "1.6",
       "shaft_hardness_hb": null,
+      "shaft_surface_source": {
+        "title": "Oiles 500SP1-SL1",
+        "url": "https://www.oiles.co.jp/en/products/bearing/files/oiles-500sp1-sl1_en.pdf",
+        "page": 6
+      },
       "research": {
         "incoming": "oiles-500sp-research.json"
       }
@@ -48524,9 +48576,21 @@
       ],
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
-      "fit": null,
+      "fit": {
+        "housing": "H7, nhám 6.3 µm",
+        "source": {
+          "title": "Oiles 500SP1-SL1",
+          "url": "https://www.oiles.co.jp/en/products/bearing/files/oiles-500sp1-sl1_en.pdf",
+          "page": 8
+        }
+      },
       "shaft_roughness_ra_um": null,
       "shaft_hardness_hb": null,
+      "shaft_surface_source": {
+        "title": "Oiles 500SP1-SL1",
+        "url": "https://www.oiles.co.jp/en/products/bearing/files/oiles-500sp1-sl1_en.pdf",
+        "page": 8
+      },
       "research": {
         "incoming": "oiles-500sp-research.json"
       }
@@ -48860,9 +48924,21 @@
       ],
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
-      "fit": null,
+      "fit": {
+        "housing": "H7, nhám 6.3 µm",
+        "source": {
+          "title": "Oiles 500SP1-SL1",
+          "url": "https://www.oiles.co.jp/en/products/bearing/files/oiles-500sp1-sl1_en.pdf",
+          "page": 8
+        }
+      },
       "shaft_roughness_ra_um": null,
       "shaft_hardness_hb": null,
+      "shaft_surface_source": {
+        "title": "Oiles 500SP1-SL1",
+        "url": "https://www.oiles.co.jp/en/products/bearing/files/oiles-500sp1-sl1_en.pdf",
+        "page": 8
+      },
       "research": {
         "incoming": "oiles-500sp-research.json"
       }
@@ -52316,9 +52392,22 @@
       ],
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
-      "fit": null,
-      "shaft_roughness_ra_um": null,
+      "fit": {
+        "shaft": "d8 (thông thường, tải cao); e7 (thông thường, tải thấp); f7 (chính xác cao)",
+        "housing": "H7, nhám 6.3 µm",
+        "source": {
+          "title": "Oiles 500SP5-SL1",
+          "url": "https://www.oiles.co.jp/en/products/bearing/assets/oiles-500sp5-sl1_en.pdf",
+          "page": 1
+        }
+      },
+      "shaft_roughness_ra_um": "1.6",
       "shaft_hardness_hb": null,
+      "shaft_surface_source": {
+        "title": "Oiles 500SP5-SL1",
+        "url": "https://www.oiles.co.jp/en/products/bearing/assets/oiles-500sp5-sl1_en.pdf",
+        "page": 1
+      },
       "research": {
         "incoming": "oiles-500sp-research.json"
       }
@@ -52697,9 +52786,22 @@
       ],
       "kiduco_discrepancies": [],
       "manufacturer_refs": [],
-      "fit": null,
-      "shaft_roughness_ra_um": null,
+      "fit": {
+        "shaft": "d8 (thông thường, tải cao); e7 (thông thường, tải thấp); f7 (chính xác cao)",
+        "housing": "H7, nhám 6.3 µm",
+        "source": {
+          "title": "Oiles 500SPR-SL1",
+          "url": "https://www.oiles.co.jp/en/products/bearing/files/oiles-500spr-sl1_en.pdf",
+          "page": 1
+        }
+      },
+      "shaft_roughness_ra_um": "1.6",
       "shaft_hardness_hb": null,
+      "shaft_surface_source": {
+        "title": "Oiles 500SPR-SL1",
+        "url": "https://www.oiles.co.jp/en/products/bearing/files/oiles-500spr-sl1_en.pdf",
+        "page": 1
+      },
       "research": {
         "incoming": "oiles-500sp-research.json"
       }

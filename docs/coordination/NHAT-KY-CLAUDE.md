@@ -13,6 +13,16 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-12-09 · Claude (điền ô trống, đợt 4: Deublin, Yamei, Oiles)
+- Đã làm (chủ dự án: "tiếp tục hoàn thiện các mục còn trống khác"):
+  - Khớp xoay Deublin: builder đọc 761 trang mã trong sổ nghiên cứu của Codex (`deublin-research.json`, không sửa sổ). Mỗi họ có bảng `selector-models`; 728 mã tìm được theo mã. Số theo mã chỉ điền ô trống (`from_models: true`), không đè số catalogue: thêm 156 giá trị, 0 giá trị cũ đổi. Giới hạn từ sổ tay vận hành cho 6500–6700, 9000, 6005, 7000; ZAP 1100 bar. Họ còn trống giới hạn: 32 → 12.
+  - Bơm Yamei: vật liệu cho 11 dòng, kiểu phớt cho 10 dòng, nhiệt độ tối đa 150 °C cho SJB, theo trang KIDUCO (bảng `KIDUCO_PAGE` trong `tools/build-valve-pump-catalog.js`, chỉ dùng khi hãng và sổ nghiên cứu trống).
+  - Bạc lót Oiles: dung sai lỗ lắp H7 (nhám 6.3) cho 8 loại; dung sai trục và nhám trục 1.6 cho 6 loại, theo bản vẽ trong PDF hãng. Tấm, ray, vòng chặn không có trục nên để trống.
+- Còn trống: 12 họ Deublin (cm-b-combo, bd, integrated-packages, 1600, 9200, 1800, 1895, 20709, 22, n, fs, dms): không thấy giới hạn môi chất. Yamei IH, YL, YMDF, FJX, BW chưa có vật liệu; 17 dòng chưa có phớt. VALQUA 7202/6232 trang cũ 404, chưa tìm lại PDF.
+- Lệch nguồn: Deublin 2200 khí: catalogue 10 bar, một trang mã ghi 70 bar; giữ 10 bar, có ghi chú.
+- Kiểm tra: validator 1.292 sản phẩm; foundation 10/10; `node tools/run-tests.js` 45/45 bước đạt.
+- Yêu cầu cho bên kia: Không.
+
 ### 2026-12-09 · Claude (bảng theo cỡ khớp nối JAC)
 - Đã làm (chủ dự án đồng ý tải catalogue tổng JAC, lưu `database/sources/jac/shaft-coupling/jac-general-catalogue-kr.pdf`, không vào git):
   - `size_tables` cho JAC Gear (SSM, CCM, GD, GDL: 41 cỡ), Grid (23 cỡ), Rubber RF (10 cỡ), Tire (11 cỡ). Trích từ lớp chữ bản tiếng Anh, xem đối chiếu với bản tiếng Hàn (bản ảnh).

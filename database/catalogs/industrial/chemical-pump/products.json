@@ -403,7 +403,11 @@
         "904",
         "2507"
       ],
-      "seals": [],
+      "seals": [
+        "Phớt cơ khí một đầu",
+        "Phớt cơ khí hai đầu",
+        "Phớt dạng hộp mực"
+      ],
       "by_source": {
         "manufacturer": {
           "alias": "ISW",
@@ -429,6 +433,11 @@
             "316L",
             "904",
             "2507"
+          ],
+          "sealOptions": [
+            "Phớt cơ khí một đầu",
+            "Phớt cơ khí hai đầu",
+            "Phớt dạng hộp mực"
           ]
         },
         "storefront": {}
@@ -829,10 +838,20 @@
         "source": "kiduco",
         "field": "head_m"
       },
-      "temperature_c": null,
+      "temperature_c": {
+        "min": null,
+        "max": 150,
+        "literal": "<= 150",
+        "source": "kiduco",
+        "field": "mediumTemperatureLimit_c"
+      },
       "pressure_max_bar": null,
-      "materials": [],
-      "seals": [],
+      "materials": [
+        "Vật liệu phi kim loại chịu axit, chống mài mòn"
+      ],
+      "seals": [
+        "Phớt cơ khí cacbua silic thiêu kết không áp suất"
+      ],
       "by_source": {
         "manufacturer": {
           "stages": 1,
@@ -849,7 +868,18 @@
           "head_m": {
             "min": 5,
             "max": 80
-          }
+          },
+          "wettedMaterials": [
+            "Vật liệu phi kim loại chịu axit, chống mài mòn"
+          ],
+          "sealOptions": [
+            "Phớt cơ khí cacbua silic thiêu kết không áp suất"
+          ],
+          "mediumTemperatureLimit_c": {
+            "operator": "<=",
+            "value": 150
+          },
+          "temperatureCondition": "Tùy loại vật liệu"
         },
         "storefront": {}
       },
@@ -1002,7 +1032,12 @@
         "converted_from": "MPa",
         "source": "kiduco"
       },
-      "materials": [],
+      "materials": [
+        "SUS304",
+        "SUS316L",
+        "Thép song công 2507",
+        "CD4MCU"
+      ],
       "seals": [
         "Phớt một mặt",
         "Phớt hai mặt"
@@ -1032,7 +1067,13 @@
           "mediumTemperature_c": {
             "min": -20,
             "max": 150
-          }
+          },
+          "constructionMaterials": [
+            "SUS304",
+            "SUS316L",
+            "Thép song công 2507",
+            "CD4MCU"
+          ]
         },
         "storefront": {}
       },
@@ -1168,8 +1209,17 @@
         "converted_from": "MPa",
         "source": "kiduco"
       },
-      "materials": [],
-      "seals": [],
+      "materials": [
+        "Thép carbon",
+        "304",
+        "316L",
+        "Thép song công",
+        "Titan"
+      ],
+      "seals": [
+        "Phớt cơ khí một đầu",
+        "Phớt cơ khí hai đầu"
+      ],
       "by_source": {
         "manufacturer": {
           "orientation": "Ngang",
@@ -1208,7 +1258,18 @@
           "mediumTemperatureLimit_c": {
             "operator": "<=",
             "value": 200
-          }
+          },
+          "constructionMaterials": [
+            "Thép carbon",
+            "304",
+            "316L",
+            "Thép song công",
+            "Titan"
+          ],
+          "sealOptions": [
+            "Phớt cơ khí một đầu",
+            "Phớt cơ khí hai đầu"
+          ]
         },
         "storefront": {}
       },
@@ -1499,7 +1560,11 @@
         "source": "kiduco"
       },
       "materials": [],
-      "seals": [],
+      "seals": [
+        "Phớt lắp sẵn một đầu",
+        "Phớt dạng hộp mực",
+        "Mặt phớt cacbua hoặc cacbua silic"
+      ],
       "by_source": {
         "manufacturer": {
           "orientation": "Ngang",
@@ -1518,7 +1583,12 @@
           "mediumTemperature_c": {
             "min": 0,
             "max": 150
-          }
+          },
+          "sealOptions": [
+            "Phớt lắp sẵn một đầu",
+            "Phớt dạng hộp mực",
+            "Mặt phớt cacbua hoặc cacbua silic"
+          ]
         },
         "storefront": {}
       },
@@ -1839,7 +1909,9 @@
       "materials": [
         "Nhựa flo"
       ],
-      "seals": [],
+      "seals": [
+        "Phớt cơ khí"
+      ],
       "by_source": {
         "manufacturer": {
           "constructionMaterials": [
@@ -1858,7 +1930,10 @@
           "mediumTemperature_c": {
             "min": -5,
             "max": 80
-          }
+          },
+          "sealOptions": [
+            "Phớt cơ khí"
+          ]
         },
         "storefront": {}
       },
@@ -2630,7 +2705,11 @@
         "converted_from": "MPa",
         "source": "kiduco"
       },
-      "materials": [],
+      "materials": [
+        "304",
+        "316L",
+        "TA2"
+      ],
       "seals": [],
       "by_source": {
         "manufacturer": {
@@ -2653,7 +2732,12 @@
           "workingPressure_mpa": {
             "min": 0,
             "max": 1.6
-          }
+          },
+          "wettedMaterials": [
+            "304",
+            "316L",
+            "TA2"
+          ]
         },
         "storefront": {}
       },
@@ -2758,7 +2842,11 @@
       },
       "temperature_c": null,
       "pressure_max_bar": null,
-      "materials": [],
+      "materials": [
+        "304",
+        "316L",
+        "TA2"
+      ],
       "seals": [],
       "by_source": {
         "manufacturer": {
@@ -2773,7 +2861,12 @@
           "head_m": {
             "min": 5,
             "max": 50
-          }
+          },
+          "constructionMaterials": [
+            "304",
+            "316L",
+            "TA2"
+          ]
         },
         "storefront": {}
       },
@@ -2960,8 +3053,12 @@
         "converted_from": "MPa",
         "source": "kiduco"
       },
-      "materials": [],
-      "seals": [],
+      "materials": [
+        "Thân lót nhựa flo"
+      ],
+      "seals": [
+        "Không dùng phớt cơ khí (dẫn động từ)"
+      ],
       "by_source": {
         "manufacturer": {
           "selfPriming": true,
@@ -2984,7 +3081,13 @@
           "selfPrimingLiftLimit_m": {
             "operator": "<=",
             "value": 5
-          }
+          },
+          "wettedMaterials": [
+            "Thân lót nhựa flo"
+          ],
+          "sealOptions": [
+            "Không dùng phớt cơ khí (dẫn động từ)"
+          ]
         },
         "storefront": {}
       },
@@ -3110,7 +3213,13 @@
         "field": "mediumTemperature_c"
       },
       "pressure_max_bar": null,
-      "materials": [],
+      "materials": [
+        "A3",
+        "304",
+        "316L",
+        "Thép song công 2205",
+        "Titan"
+      ],
       "seals": [],
       "by_source": {
         "manufacturer": {
@@ -3131,7 +3240,14 @@
           "head_m": {
             "min": 5,
             "max": 125
-          }
+          },
+          "constructionMaterials": [
+            "A3",
+            "304",
+            "316L",
+            "Thép song công 2205",
+            "Titan"
+          ]
         },
         "storefront": {
           "flow_m3_h": {
@@ -3311,7 +3427,9 @@
         "F46",
         "PE"
       ],
-      "seals": [],
+      "seals": [
+        "Vòng phớt động và tĩnh bằng cacbua silic"
+      ],
       "by_source": {
         "manufacturer": {
           "mediumTemperature_c": {
@@ -3341,7 +3459,10 @@
           "workingPressure_mpa": {
             "operator": "<=",
             "value": 1.6
-          }
+          },
+          "sealOptions": [
+            "Vòng phớt động và tĩnh bằng cacbua silic"
+          ]
         },
         "storefront": {}
       },
@@ -3639,7 +3760,12 @@
         "converted_from": "MPa",
         "source": "kiduco"
       },
-      "materials": [],
+      "materials": [
+        "A3",
+        "304",
+        "316",
+        "316L"
+      ],
       "seals": [
         "Phớt cơ khí có cặp vòng hợp kim cứng"
       ],
@@ -3664,7 +3790,13 @@
           "workingPressure_mpa": {
             "operator": "<=",
             "value": 1.6
-          }
+          },
+          "constructionMaterials": [
+            "A3",
+            "304",
+            "316",
+            "316L"
+          ]
         },
         "storefront": {}
       },
@@ -3788,8 +3920,17 @@
         "field": "mediumTemperature_c"
       },
       "pressure_max_bar": null,
-      "materials": [],
-      "seals": [],
+      "materials": [
+        "304",
+        "316L",
+        "904",
+        "Thép song công",
+        "Thép đúc",
+        "Gang"
+      ],
+      "seals": [
+        "Không dùng phớt"
+      ],
       "by_source": {
         "manufacturer": {
           "orientation": "Đứng",
@@ -3811,7 +3952,18 @@
           "head_m": {
             "min": 5,
             "max": 80
-          }
+          },
+          "constructionMaterials": [
+            "304",
+            "316L",
+            "904",
+            "Thép song công",
+            "Thép đúc",
+            "Gang"
+          ],
+          "sealOptions": [
+            "Không dùng phớt"
+          ]
         },
         "storefront": {}
       },
@@ -4116,7 +4268,13 @@
         "converted_from": "MPa",
         "source": "kiduco"
       },
-      "materials": [],
+      "materials": [
+        "304",
+        "316L",
+        "CR30A",
+        "CD4MCU",
+        "A3"
+      ],
       "seals": [],
       "by_source": {
         "manufacturer": {
@@ -4155,7 +4313,14 @@
           "immersionLength_m": {
             "min": 0.6,
             "max": 1.5
-          }
+          },
+          "constructionMaterials": [
+            "304",
+            "316L",
+            "CR30A",
+            "CD4MCU",
+            "A3"
+          ]
         },
         "storefront": {}
       },
@@ -4548,7 +4713,9 @@
         "SAF2507 (1.4410)",
         "Cr30A"
       ],
-      "seals": [],
+      "seals": [
+        "Phớt cơ khí"
+      ],
       "by_source": {
         "manufacturer": {
           "stages": 1,
@@ -4579,7 +4746,10 @@
           "mediumTemperatureLimit_c": {
             "operator": "<=",
             "value": 150
-          }
+          },
+          "sealOptions": [
+            "Phớt cơ khí"
+          ]
         },
         "storefront": {}
       },
@@ -4709,8 +4879,15 @@
         "converted_from": "MPa",
         "source": "kiduco"
       },
-      "materials": [],
-      "seals": [],
+      "materials": [
+        "316L",
+        "2205",
+        "2507",
+        "CR30A"
+      ],
+      "seals": [
+        "Không dùng phớt ở phần chìm"
+      ],
       "by_source": {
         "manufacturer": {
           "orientation": "Đứng",
@@ -4736,7 +4913,16 @@
           "workingPressure_mpa": {
             "operator": "<=",
             "value": 1.6
-          }
+          },
+          "constructionMaterials": [
+            "316L",
+            "2205",
+            "2507",
+            "CR30A"
+          ],
+          "sealOptions": [
+            "Không dùng phớt ở phần chìm"
+          ]
         },
         "storefront": {}
       },
