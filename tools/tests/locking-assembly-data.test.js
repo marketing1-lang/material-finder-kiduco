@@ -53,6 +53,9 @@ test('locking assembly research inventory covers the 14 selected CLAMPEX familie
   }
 });
 
+// Catalogue KTR đọc bổ sung 2026-12: bảng kích thước và mô-men từng cỡ.
+const KTR_CATALOGUE = 'https://www.ktr.com/fileadmin/ktr/media/Tools_Downloads/Drive_technology_en.pdf';
+
 test('locking assembly catalog promotes every researched family without entering runtime', () => {
   const research = JSON.parse(fs.readFileSync(researchPath, 'utf8'));
   const allProducts = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
@@ -83,17 +86,20 @@ test('locking assembly catalog promotes every researched family without entering
     const researchedUrls = new Set(sourceItem.sourceUrls);
     for (const source of product.sources) {
       assert.match(source.url, /^https:\/\/www\.ktr\.com\//, `${product.id}: official KTR HTTPS source`);
-      assert.ok(researchedUrls.has(source.url), `${product.id}: source captured during research`);
+      assert.ok(researchedUrls.has(source.url) || source.url.split('#')[0] === KTR_CATALOGUE, `${product.id}: source captured during research or the KTR catalogue`);
     }
 
     const torqueMax = product.specifications.torque_max_nm;
     assert.ok(Number.isFinite(torqueMax) && torqueMax > 0, `${product.id}: positive finite torque_max_nm`);
-    assert.equal(torqueMax, sourceItem.torqueMaxNm, `${product.id}: researched maximum torque`);
+    const torques = product.specifications.size_tables.flatMap(table => table.values.map(value => value[2]));
+    assert.equal(torqueMax, Math.max(...torques), `${product.id}: maximum torque comes from the size table`);
+    // KTR 150: trang sản phẩm ghi 215.000 Nm, bảng kích thước chỉ đến 178.138 Nm.
+    if (product.id !== 'ktr-clampex-ktr-150') assert.equal(torqueMax, sourceItem.torqueMaxNm, `${product.id}: researched maximum torque`);
     if (Object.hasOwn(product.specifications, 'torque_min_nm')) {
       const torqueMin = product.specifications.torque_min_nm;
       assert.ok(Number.isFinite(torqueMin) && torqueMin > 0, `${product.id}: positive finite torque_min_nm`);
       assert.ok(torqueMin <= torqueMax, `${product.id}: torque range`);
-      assert.equal(torqueMin, sourceItem.torqueMinNm, `${product.id}: researched minimum torque`);
+      assert.ok(torqueMin === sourceItem.torqueMinNm || torqueMin === Math.min(...torques), `${product.id}: minimum torque from research or the size table`);
     }
     if (Object.hasOwn(product.specifications, 'temp_min_c') && Object.hasOwn(product.specifications, 'temp_max_c')) {
       assert.ok(Number.isFinite(product.specifications.temp_min_c), `${product.id}: finite temp_min_c`);

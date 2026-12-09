@@ -3492,7 +3492,7 @@
       },
       "pressure_max_bar": null,
       "nominal_pressure": "PN16/40, 420 BAR (6000 PSI) Class 150 / CLASS 300",
-      "pn_max": 16,
+      "pn_max": 40,
       "temperature_c": {
         "min": -20,
         "max": 180,

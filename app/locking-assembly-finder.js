@@ -9,6 +9,9 @@ const contains=(value,query)=>!query||norm(value).includes(norm(query));
 const numberFrom=value=>value===''||value==null?null:Number(String(value).replace(',','.'));
 const finite=value=>Number.isFinite(value);
 
+/* values của bảng kích thước: [trục từ, trục đến, mô-men]; trục và mô-men phải đạt trên cùng một cỡ. */
+const sizeMeets=(value,shaft,torque)=>(shaft===null||shaft>=value[0]&&shaft<=value[1])&&(torque===null||torque<=value[2]);
+
 function matchesProduct(product,state){
   const shaft=numberFrom(state.shaft),torque=numberFrom(state.torque),temperature=numberFrom(state.temperature);
   const corpus=[product.name,product.brand,product.model,product.series,product.assembly_type,product.configuration,product.centering,product.connection_type,product.description,...(product.features||[]),...(product.materials||[]),...(product.standards||[]),...(product.applications||[])].join(' ');
@@ -17,6 +20,7 @@ function matchesProduct(product,state){
   if(state.axial&&String(product.axial_hub_shift)!==state.axial)return false;
   if(state.brand&&product.brand!==state.brand)return false;
   if(state.stock&&product.stock_status!==state.stock)return false;
+  if((shaft!==null||torque!==null)&&product.size_tables?.length&&!product.size_tables.some(table=>table.values.some(value=>sizeMeets(value,shaft,torque))))return false;
   if(torque!==null&&(!finite(product.torque_max_nm)||torque>product.torque_max_nm))return false;
   if(shaft!==null&&(!finite(product.shaft_min_mm)||!finite(product.shaft_max_mm)||shaft<product.shaft_min_mm||shaft>product.shaft_max_mm))return false;
   if(temperature!==null&&(!finite(product.temp_min_c)||!finite(product.temp_max_c)||temperature<product.temp_min_c||temperature>product.temp_max_c))return false;
@@ -44,6 +48,11 @@ function create({data,filters,results,announce}){
   const tempLabel=product=>rangeLabel(product.temp_min_c,product.temp_max_c,'°C');
   const axialLabel=product=>product.axial_hub_shift===true?'Có dịch chuyển dọc trục':product.axial_hub_shift===false?'Không dịch chuyển dọc trục':NA;
   const listOr=(items,empty=NA)=>Array.isArray(items)&&items.length?items.join(' · '):empty;
+  const needs=()=>[numberFrom(state.shaft),numberFrom(state.torque)];
+  const fits=value=>{const [shaft,torque]=needs();return (shaft!==null||torque!==null)&&sizeMeets(value,shaft,torque);};
+  const fitSizes=product=>[...new Set((product.size_tables||[]).flatMap(table=>table.rows.filter((_,index)=>fits(table.values[index])).map(row=>row[0])))];
+  const fitLabel=sizes=>sizes.slice(0,3).join(' · ')+(sizes.length>3?` và ${sizes.length-3} cỡ khác`:'');
+  const sizeTables=product=>product.size_tables.map(table=>`<h4>${esc(table.title)}</h4><div class="wide-table-wrap"><table class="cable-config-table"><thead><tr>${table.columns.map(column=>`<th>${esc(column)}</th>`).join('')}</tr></thead><tbody>${table.rows.map((row,index)=>`<tr${fits(table.values[index])?' class="is-highlight"':''}>${row.map(cell=>`<td>${esc(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="detail-note">${table.note?esc(table.note)+' ':''}<a href="${esc(table.source_url)}" target="_blank" rel="noopener noreferrer">Nguồn: bảng của hãng ↗</a></p>`).join('');
   const statusLabel=product=>product.status==='reviewed'||product.status==='published'?'Đã đối chiếu nguồn hãng':'Cần xác minh thêm';
   const photo=product=>product.image?`<img class="seal-photo" src="${esc(product.image)}" alt="Ảnh ${esc(product.name)}" loading="lazy" decoding="async" referrerpolicy="no-referrer">`:'<span class="gland-photo-empty" aria-hidden="true"></span>';
 
@@ -77,6 +86,7 @@ function create({data,filters,results,announce}){
 
   const limit=(label,value)=>`<span class="limit-row"><span class="limit-lbl">${esc(label)}:</span><strong>${esc(value)}</strong></span>`;
   function renderCard(product){
+    const sizes=fitSizes(product);
     const tags=[product.series,product.configuration].filter(Boolean).slice(0,2);
     return `<article class="material-card nozzle-card locking-assembly-card" data-product-id="${esc(product.id)}">
       <button type="button" class="material-image" data-locking-assembly-detail="${esc(product.id)}" aria-label="Xem chi tiết ${esc(product.name)}">${photo(product)}</button>
@@ -84,7 +94,7 @@ function create({data,filters,results,announce}){
         <div class="product-brand-row"><div class="product-brand">${esc(product.brand)} · ${esc(typeLabel(product.assembly_type))}</div><span class="stock-badge stock-unknown">${esc(product.stock_status)}</span></div>
         <h3><button type="button" data-locking-assembly-detail="${esc(product.id)}">${esc(product.name)}</button></h3>
         <div class="structure-tags">${tags.map(value=>`<span class="structure-tag">${esc(value)}</span>`).join('')}</div>
-        <div class="garlock-limits nozzle-limits">${limit('Mô-men',torqueLabel(product))}${limit('Đường kính trục',shaftLabel(product))}${limit('Nhiệt độ',tempLabel(product))}${limit('Dịch chuyển khi lắp',axialLabel(product))}</div>
+        <div class="garlock-limits nozzle-limits">${limit('Mô-men',torqueLabel(product))}${limit('Đường kính trục',shaftLabel(product))}${limit('Nhiệt độ',tempLabel(product))}${limit('Dịch chuyển khi lắp',axialLabel(product))}${sizes.length?limit('Cỡ phù hợp (d x D)',fitLabel(sizes)):''}</div>
       </div>
       <div class="card-actions"></div>
     </article>`;
@@ -92,7 +102,7 @@ function create({data,filters,results,announce}){
   function renderShell(cardsHtml,count){
     results.innerHTML=`<div class="results-header-container nozzle-tools"><div class="catalog-tools"><label for="lockingAssemblySearch">Tìm khóa trục côn</label><div class="search-input-wrap"><svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg><input id="lockingAssemblySearch" type="search" placeholder="Tìm KTR 400, shrink disc, tự định tâm..." value="${esc(state.query)}"></div><div class="matched-criteria-badge"><span class="matched-badge-text">Dòng phù hợp:</span><strong class="matched-badge-count" id="lockingAssemblyResultCount">${count}</strong></div></div></div>
       <div class="materials-scroll-pane">
-        <div class="gland-safety-note"><strong>Lưu ý:</strong> dữ liệu đang ở mức dòng/model. Phải đối chiếu catalogue hoặc configurator của hãng để chọn đúng SKU, kích thước, dung sai và lực siết. Bản ghi thiếu giới hạn không được dùng để vượt qua bộ lọc kỹ thuật.</div>
+        <div class="gland-safety-note"><strong>Lưu ý:</strong> dòng có bảng kích thước được lọc theo đúng cỡ: trục và mô-men phải đạt trên cùng một cỡ. Dòng chưa có bảng chỉ lọc theo dải chung, cần hỏi hãng để chốt cỡ. Bản ghi thiếu giới hạn không được dùng để vượt qua bộ lọc kỹ thuật.</div>
         <div id="lockingAssemblyCards" class="material-grid nozzle-grid">${cardsHtml}</div>
         <div id="lockingAssemblyEmpty" class="empty-state"${count?' hidden':''}><h3>Không có dòng khóa phù hợp</h3><p>Hãy giảm yêu cầu hoặc bỏ bớt điều kiện chưa có đủ dữ liệu công bố.</p><button type="button" class="primary-button" data-locking-assembly-reset>Đặt lại bộ lọc</button></div>
       </div>
@@ -118,8 +128,9 @@ function create({data,filters,results,announce}){
       <section class="detail-main-content">
         ${section(1,'Nhận dạng',table([['Hãng sản xuất',product.brand],['Model',product.model||NA],['Series',product.series||NA],['Kiểu khóa',typeLabel(product.assembly_type)],['Kết cấu',product.configuration||NA],['Kết nối',product.connection_type||NA],['Định tâm',product.centering||NA],['Tình trạng tồn kho',product.stock_status],['Trạng thái dữ liệu',statusLabel(product)]]),true)}
         ${section(2,'Thông số lựa chọn',table([['Mô-men truyền',torqueLabel(product)],['Đường kính trục',shaftLabel(product)],['Nhiệt độ làm việc',tempLabel(product)],['Dịch chuyển dọc trục khi lắp',axialLabel(product)]]),true)}
-        ${section(3,'Đặc điểm và ứng dụng',table([['Mô tả',product.description||NA],['Đặc điểm',listOr(product.features)],['Vật liệu',listOr(product.materials)],['Tiêu chuẩn',listOr(product.standards)],['Ứng dụng',listOr(product.applications)]])+product.notes.map(note=>`<p class="detail-note">${esc(note)}</p>`).join(''),true)}
-        ${section(4,'Nguồn dữ liệu',`<ul class="gland-source-list">${sources.map(source=>`<li><a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${esc(source.title)} ↗</a></li>`).join('')}</ul>`,false)}
+        ${product.size_tables?.length?section(3,'Bảng kích thước và mô-men',sizeTables(product),fitSizes(product).length>0):''}
+        ${section(product.size_tables?.length?4:3,'Đặc điểm và ứng dụng',table([['Mô tả',product.description||NA],['Đặc điểm',listOr(product.features)],['Vật liệu',listOr(product.materials)],['Tiêu chuẩn',listOr(product.standards)],['Ứng dụng',listOr(product.applications)]])+product.notes.map(note=>`<p class="detail-note">${esc(note)}</p>`).join(''),true)}
+        ${section(product.size_tables?.length?5:4,'Nguồn dữ liệu',`<ul class="gland-source-list">${sources.map(source=>`<li><a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${esc(source.title)} ↗</a></li>`).join('')}</ul>`,false)}
       </section></div>`;
   }
   function openDetail(id){

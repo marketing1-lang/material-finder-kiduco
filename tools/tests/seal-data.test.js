@@ -42,6 +42,13 @@ test('seal research inventory covers the four requested seal families with trace
   }
 });
 
+// Sổ tay kỹ thuật Garlock đọc bổ sung 2026-12 (PDF ở database/sources/garlock/seal/), ngoài bản nghiên cứu ban đầu.
+const MANUALS = [
+  'https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Klozure_Technical_Manual_KLZ%202-56_July2010_web_RevF.pdf',
+  'https://www.garlock.com/userfiles/documents/products/Ga/rl/oc/k_/Kl/oz/ur/e_/Me/ch/Garlock_Klozure_Mechanical_Seal_Technical_Manual.pdf',
+  'https://www.garlock.com/userfiles/documents/products/ga/rl/oc/k_/hy/dr/au/li/c_/te/garlock_hydraulic_technicalmanual.pdf'
+];
+
 test('seal catalog promotes every researched model with review state and valid technical values', () => {
   const research = JSON.parse(fs.readFileSync(researchPath, 'utf8'));
   const products = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
@@ -67,7 +74,7 @@ test('seal catalog promotes every researched model with review state and valid t
     const researchedUrls = new Set(sourceItem.sourceUrls);
     for (const source of product.sources) {
       assert.match(source.url, /^https:\/\//, `${product.id}: HTTPS source`);
-      assert.ok(researchedUrls.has(source.url), `${product.id}: source was captured during research`);
+      assert.ok(researchedUrls.has(source.url) || MANUALS.includes(source.url.split('#')[0]), `${product.id}: source was captured during research or is a listed manual`);
     }
 
     for (const field of [

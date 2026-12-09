@@ -100,7 +100,7 @@ function indexRows(p, t, ti, familyMadeToOrder) {
 /* ---------- giới hạn vận hành ---------- */
 const LUB_SKF = { dry: 'khô', 'grease-or-oil': 'mỡ hoặc dầu', 'oil-impregnated': 'ngậm dầu', 'initial-grease': 'mỡ ban đầu' };
 const lubClass = (l) => (/khô|dry/i.test(l || '') ? 'dry' : 'lubricated');
-const cond = (o) => ({ lubrication: o.lubrication, lub_class: lubClass(o.lubrication), p_max_mpa: o.p ?? null, p_static_max_mpa: o.ps ?? null, v_max_m_s: o.v ?? null, pv_max: o.pv ?? null, temp_c: o.t || null, friction: o.f || null, literal: (o.lit || []).filter(Boolean), source: o.source || null });
+const cond = (o) => ({ lubrication: o.lubrication, lub_class: o.cls === undefined ? lubClass(o.lubrication) : o.cls, p_max_mpa: o.p ?? null, p_static_max_mpa: o.ps ?? null, v_max_m_s: o.v ?? null, pv_max: o.pv ?? null, temp_c: o.t || null, friction: o.f || null, literal: (o.lit || []).filter(Boolean), source: o.source || null });
 
 function limitsSkf(s) {
   const ol = s.operating_limits || {};
@@ -109,6 +109,9 @@ function limitsSkf(s) {
     lit: [ol.dynamic_specific_load_condition && `Tải động: ${ol.dynamic_specific_load_condition}`, ol.sliding_speed_condition && `Tốc độ: ${ol.sliding_speed_condition}`, (s.lubrication || {}).conditions], source: s.operating_limits_source })];
 }
 function limitsList(s, src) { // GGB / Schaeffler: danh sách điều kiện + tải / nhiệt độ theo vật liệu
+  // Bảng theo cấp hợp kim (GGB-DB): nguồn không ghi điều kiện bôi trơn của V / PV nên không gán khô hay bôi trơn (cls null).
+  if (s.operating_limits_by_grade) return s.operating_limits_by_grade.map((g) => cond({ lubrication: `${g.grade} (nút ${g.solid_lubricant})`, cls: null, p: g.dynamic_specific_load_max_mpa, ps: g.static_specific_load_max_mpa, v: g.sliding_speed_max_m_s, pv: g.pv_max_mpa_m_s, t: g.temperature_c, f: g.coefficient_of_friction_dry && `${g.coefficient_of_friction_dry} (khô)`,
+    lit: [`Hợp kim ${g.astm_alloy}`], source: src }));
   return (s.operating_limits || []).map((o) => cond({ lubrication: String(o.lubrication || '').toLowerCase(), p: s.dynamic_specific_load_max_mpa, ps: s.static_specific_load_max_mpa, v: o.sliding_speed_max_m_s, pv: o.pv_max_mpa_m_s, t: s.temperature_c, f: o.coefficient_of_friction,
     lit: ['Tải động / tĩnh và nhiệt độ là giới hạn của vật liệu (không riêng điều kiện này).', o.pv_max_short_period_mpa_m_s ? `PV ngắn hạn tối đa ${o.pv_max_short_period_mpa_m_s} MPa·m/s` : ''], source: src }));
 }
@@ -126,6 +129,11 @@ function limitsOiles(grade) {
 function limitsKiduco(g) {
   if (!g || !g.operatingLimits) return [];
   const o = g.operatingLimits, src = g.sources && g.sources[0] ? { title: g.sources[0].title, url: g.sources[0].url } : null;
+  if (o.byMaterial) return o.byMaterial.flatMap((m) => { // CNP-JDB: giới hạn theo cấp vật liệu, chỉ JDB-10 ghi riêng tốc độ khô / dầu
+    const c = { p: m.dynamicLoadPressure_n_mm2, pv: m.pvLimit_n_mm2_m_s, t: { min: null, max: m.temperatureMax_c }, source: src, lit: ['Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận.'] };
+    return m.slidingSpeedUnspecified_m_s != null ? [cond({ ...c, lubrication: m.grade, cls: null, v: m.slidingSpeedUnspecified_m_s })]
+      : [cond({ ...c, lubrication: `${m.grade} · khô`, v: m.slidingSpeedDry_m_s }), cond({ ...c, lubrication: `${m.grade} · dầu`, v: m.slidingSpeedOil_m_s })];
+  });
   const p = o.loadPressureDynamic_n_mm2 ?? o.loadPressureUnspecified_n_mm2 ?? null;
   const base = { p, ps: o.loadPressureStatic_n_mm2, t: o.temperature_c, f: o.frictionCoefficient && `${o.frictionCoefficient.min}–${o.frictionCoefficient.max}`, source: src };
   const out = [];
@@ -203,7 +211,7 @@ function build() {
   for (const p of oi.products) out.push(record('oiles', p, { file: 'oiles-500sp-research.json', material: (x) => (grade[x.series] || {}).material || '', limits: (x) => limitsOiles(grade[x.series]), discrepancies: () => [],
     docSource: (t) => { const d = oDoc[t.documentId] || {}; return { title: d.title || t.documentId, url: d.url || null, document: d.document || d.localPath || null, page: t.page || null }; }, fallbackSources: [] }));
   // SKF / GGB / Schaeffler / igus
-  const simple = [['skf', 'skf-bushings-research.json', (p, s) => limitsSkf(s)], ['ggb', 'ggb-bushing-research.json', (p, s) => limitsList(s, normSource(s.source, p.name) || null)],
+  const simple = [['skf', 'skf-bushings-research.json', (p, s) => limitsSkf(s)], ['ggb', 'ggb-bushing-research.json', (p, s) => limitsList(s, normSource(s.source || (s.operating_limits_by_grade && p.sources[0]), p.name) || null)],
     ['schaeffler', 'schaeffler-bushing-research.json', (p, s) => limitsList(s, (p.sources && normSource(p.sources[0], p.name)) || null)], ['igus', 'igus-iglidur-research.json', (p, s) => limitsIgus(s, (p.sources && normSource(p.sources[0], p.name)) || null)]];
   for (const [brand, file, lim] of simple) {
     const d = read(file);

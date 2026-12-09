@@ -556,7 +556,12 @@
         "source": "kiduco",
         "field": "mediumTemperature_c"
       },
-      "pressure_max_bar": null,
+      "pressure_max_bar": {
+        "value": 16,
+        "literal": "≤ 1,6 MPa",
+        "converted_from": "MPa",
+        "source": "kiduco"
+      },
       "materials": [
         "Thép A3 lót F46"
       ],
@@ -721,7 +726,7 @@
     "notes": [
       "Dải nhiệt và lưu lượng từ KIDUCO khác dữ liệu gian hàng của hãng.",
       "Thông số chỉ có ở KIDUCO cần hãng xác nhận.",
-      "Trang KIDUCO ghi «61,6 MPa». Giá trị này cần hãng xác nhận và chưa được đưa vào trường áp suất làm việc.",
+      "Áp suất làm việc ≤ 1,6 MPa do KIDUCO xác nhận ngày 2026-12-08; trang web KIDUCO đang gõ nhầm thành «61,6 MPa».",
       "Dải nhiệt và lưu lượng từ KIDUCO khác dữ liệu gian hàng của hãng."
     ],
     "updatedAt": "2026-11-27",
@@ -991,7 +996,12 @@
         "source": "manufacturer",
         "field": "mediumTemperatureLimit_c"
       },
-      "pressure_max_bar": null,
+      "pressure_max_bar": {
+        "value": 16,
+        "literal": "≤ 1,6 MPa",
+        "converted_from": "MPa",
+        "source": "kiduco"
+      },
       "materials": [],
       "seals": [
         "Phớt một mặt",
@@ -1106,7 +1116,7 @@
     ],
     "notes": [
       "Thông số chỉ có ở KIDUCO cần hãng xác nhận.",
-      "Trang KIDUCO ghi «61,6 MPa». Giá trị này cần hãng xác nhận và chưa được đưa vào trường áp suất làm việc."
+      "Áp suất làm việc ≤ 1,6 MPa do KIDUCO xác nhận ngày 2026-12-08; trang web KIDUCO đang gõ nhầm thành «61,6 MPa»."
     ],
     "updatedAt": "2026-11-27",
     "images": [
@@ -1482,7 +1492,12 @@
         "source": "kiduco",
         "field": "mediumTemperature_c"
       },
-      "pressure_max_bar": null,
+      "pressure_max_bar": {
+        "value": 16,
+        "literal": "≤ 1,6 MPa",
+        "converted_from": "MPa",
+        "source": "kiduco"
+      },
       "materials": [],
       "seals": [],
       "by_source": {
@@ -1580,7 +1595,7 @@
     ],
     "notes": [
       "Thông số chỉ có ở KIDUCO cần hãng xác nhận.",
-      "Trang KIDUCO ghi «61,6 MPa». Giá trị này cần hãng xác nhận và chưa được đưa vào trường áp suất làm việc."
+      "Áp suất làm việc ≤ 1,6 MPa do KIDUCO xác nhận ngày 2026-12-08; trang web KIDUCO đang gõ nhầm thành «61,6 MPa»."
     ],
     "updatedAt": "2026-11-27",
     "images": [
@@ -1815,7 +1830,12 @@
         "source": "kiduco",
         "field": "mediumTemperature_c"
       },
-      "pressure_max_bar": null,
+      "pressure_max_bar": {
+        "value": 16,
+        "literal": "≤ 1,6 MPa",
+        "converted_from": "MPa",
+        "source": "kiduco"
+      },
       "materials": [
         "Nhựa flo"
       ],
@@ -1904,7 +1924,7 @@
     "notes": [
       "Trang KIDUCO cho họ FSB dùng ví dụ 50FSB-25L. Ví dụ được lưu cùng bản ghi FSB-L.",
       "Thông số chỉ có ở KIDUCO cần hãng xác nhận.",
-      "Trang KIDUCO ghi «61,6 MPa». Giá trị này cần hãng xác nhận và chưa được đưa vào trường áp suất làm việc.",
+      "Áp suất làm việc ≤ 1,6 MPa do KIDUCO xác nhận ngày 2026-12-08; trang web KIDUCO đang gõ nhầm thành «61,6 MPa».",
       "Trang KIDUCO cho họ FSB dùng ví dụ 50FSB-25L. Ví dụ được lưu cùng bản ghi FSB-L."
     ],
     "updatedAt": "2026-11-27",
@@ -2305,7 +2325,12 @@
         "source": "kiduco",
         "field": "mediumTemperature_c"
       },
-      "pressure_max_bar": null,
+      "pressure_max_bar": {
+        "value": 16,
+        "literal": "≤ 1,6 MPa",
+        "converted_from": "MPa",
+        "source": "kiduco"
+      },
       "materials": [
         "Thép không gỉ"
       ],
@@ -2394,7 +2419,7 @@
     ],
     "notes": [
       "Thông số chỉ có ở KIDUCO cần hãng xác nhận.",
-      "Trang KIDUCO ghi «61,6 MPa». Giá trị này cần hãng xác nhận và chưa được đưa vào trường áp suất làm việc."
+      "Áp suất làm việc ≤ 1,6 MPa do KIDUCO xác nhận ngày 2026-12-08; trang web KIDUCO đang gõ nhầm thành «61,6 MPa»."
     ],
     "updatedAt": "2026-11-27",
     "images": [
@@ -2440,7 +2465,12 @@
         "source": "kiduco",
         "field": "mediumTemperature_c"
       },
-      "pressure_max_bar": null,
+      "pressure_max_bar": {
+        "value": 16,
+        "literal": "≤ 1,6 MPa",
+        "converted_from": "MPa",
+        "source": "kiduco"
+      },
       "materials": [
         "304",
         "316L",
@@ -2548,7 +2578,7 @@
     ],
     "notes": [
       "Thông số chỉ có ở KIDUCO cần hãng xác nhận.",
-      "Trang KIDUCO ghi «61,6 MPa». Giá trị này cần hãng xác nhận và chưa được đưa vào trường áp suất làm việc."
+      "Áp suất làm việc ≤ 1,6 MPa do KIDUCO xác nhận ngày 2026-12-08; trang web KIDUCO đang gõ nhầm thành «61,6 MPa»."
     ],
     "updatedAt": "2026-11-27",
     "images": [
@@ -2924,7 +2954,12 @@
         "source": "kiduco",
         "field": "mediumTemperature_c"
       },
-      "pressure_max_bar": null,
+      "pressure_max_bar": {
+        "value": 16,
+        "literal": "≤ 1,6 MPa",
+        "converted_from": "MPa",
+        "source": "kiduco"
+      },
       "materials": [],
       "seals": [],
       "by_source": {
@@ -3028,7 +3063,7 @@
     ],
     "notes": [
       "Thông số chỉ có ở KIDUCO cần hãng xác nhận.",
-      "Trang KIDUCO ghi «61,6 MPa». Giá trị này cần hãng xác nhận và chưa được đưa vào trường áp suất làm việc."
+      "Áp suất làm việc ≤ 1,6 MPa do KIDUCO xác nhận ngày 2026-12-08; trang web KIDUCO đang gõ nhầm thành «61,6 MPa»."
     ],
     "updatedAt": "2026-11-27",
     "images": [

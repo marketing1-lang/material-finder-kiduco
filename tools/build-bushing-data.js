@@ -15,7 +15,7 @@ const OUTPUT = path.join(ROOT, 'app', 'bushing-data.js');
 const read = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 const brands = new Map(read(path.join(ROOT, 'database', '_system', 'brands.json')).map((b) => [b.id, b.label]));
 const fmt = (v) => (v === null || v === undefined || v === '' ? '' : Number(v).toLocaleString('vi-VN', { maximumFractionDigits: 3 }));
-const rng = (r, unit) => (r && (r.min != null || r.max != null) ? `${fmt(r.min)}${r.max != null && r.max !== r.min ? `–${fmt(r.max)}` : ''}${unit ? ` ${unit}` : ''}` : '');
+const rng = (r, unit) => (r && (r.min != null || r.max != null) ? `${r.min == null ? `≤ ${fmt(r.max)}` : `${fmt(r.min)}${r.max != null && r.max !== r.min ? `–${fmt(r.max)}` : ''}`}${unit ? ` ${unit}` : ''}` : '');
 const cite = (s) => (s && s.title ? { title: s.title, url: s.url || null, pdf_page: s.page ?? null, printed_page: null } : null);
 const reviewText = (r) => (r.status === 'reviewed' && r.review ? `Đã kiểm tra · ${r.review.by} · ${String(r.review.at).slice(0, 10)}` : 'Cần xác minh thêm');
 const STOCK = 'Chưa xác nhận tồn kho';
@@ -35,6 +35,13 @@ function fitRows(v) {
   const tol = (x) => (!x ? '' : typeof x === 'string' ? x : x.map((r) => `${r.dW_mm || r.dG_mm || unknown(v)} mm: ${r.tolerance}`).join(' · '));
   return [['Dung sai trục', tol(shaft), ref], ['Dung sai lỗ lắp', tol(housing), ref], ['Dung sai lỗ lắp bằng nhôm', aluminium_housing || '', ref], ['Dung sai lỗ bạc sau lắp', installed_bore || '', ref],
     ['Lắp ghép tham khảo', title ? `${notes || ''} Xem ${title}${revision ? ` (${revision})` : ''}${printedPages ? `, trang ${printedPages}` : ''}.`.trim() : '', ref]];
+}
+
+// Cùng một dải cho mọi điều kiện thì ghi một lần; khác nhau theo cấp vật liệu thì ghi từng cấp.
+function temps(limits) {
+  const each = limits.map((c) => [c.lubrication, rng(c.temp_c, '°C')]).filter(([, t]) => t);
+  if (!each.length) return '—';
+  return new Set(each.map(([, t]) => t)).size === 1 ? each[0][1] : each.map(([label, t]) => `${label}: ${t}`).join(' · ');
 }
 
 function view(r) {
@@ -68,11 +75,11 @@ function view(r) {
   const limitsF = limits.map((c) => ({ lub: c.lub_class, label: c.lubrication, p: c.p_max_mpa, v: c.v_max_m_s, pv: c.pv_max, tmin: c.temp_c ? c.temp_c.min : null, tmax: c.temp_c ? c.temp_c.max : null }));
   return {
     id: r.id, name: r.name, review: r.status === 'reviewed' ? r.review || null : null, brand, model: r.model, kind: s.forms[0], image: r.images[0] ? r.images[0].file : null, status: r.status, stock_status: STOCK,
-    f: { form: s.forms, group: s.material_group_label, brand, lubs: [...new Set(limits.map((c) => c.lub_class))], sizes: s.size_index.map((x) => [x[0], x[1], x[2], x[3], x[5]]), limits: limitsF },
+    f: { form: s.forms, group: s.material_group_label, brand, lubs: [...new Set(limits.map((c) => c.lub_class).filter(Boolean))], sizes: s.size_index.map((x) => [x[0], x[1], x[2], x[3], x[5]]), limits: limitsF },
     tags: [s.forms[0], s.material_group_label, ...(s.kiduco_discrepancies.length ? ['KIDUCO lệch tài liệu hãng'] : [])],
     card: [['Vật liệu', s.material_group_label], ['Lỗ d', rng(s.dimensions_mm.d, 'mm') || '—'], ['Giới hạn', short(first)]],
     sections,
-    compare: [['Dạng', s.forms.join(' · ')], ['Nhóm vật liệu', s.material_group_label], ['Vật liệu', s.material || '—'], ...limits.slice(0, 3).map((c, i) => [`Giới hạn ${i + 1}`, short(c)]), ['Nhiệt độ', limits.length ? rng(limits[0].temp_c, '°C') : '—'], ['Dải lỗ d', rng(s.dimensions_mm.d, 'mm') || '—'], ['Bôi trơn', s.lubrication ? s.lubrication.label : '—']],
+    compare: [['Dạng', s.forms.join(' · ')], ['Nhóm vật liệu', s.material_group_label], ['Vật liệu', s.material || '—'], ...limits.map((c, i) => [`Giới hạn ${i + 1}`, short(c)]), ['Nhiệt độ', temps(limits)], ['Dải lỗ d', rng(s.dimensions_mm.d, 'mm') || '—'], ['Bôi trơn', s.lubrication ? s.lubrication.label : '—']],
     notes: [...r.notes, ...(s.has_inch ? ['Có mã hệ inch: kích thước dùng để tìm đã quy đổi sang mm (× 25,4).'] : [])],
     sources: r.sources.map((x) => ({ title: x.title, url: x.url || null, page: x.page ?? null, notes: x.notes || null }))
   };

@@ -11,7 +11,7 @@
       "torque_max_nm": 3246000,
       "shaft_max_mm": 710,
       "speed_max_rpm": 8000,
-      "temperature": null,
+      "temperature": "−17 đến +70 °C (nhiệt độ mỡ bôi trơn)",
       "stock_status": "unknown",
       "mounting": [
         "Trục ngang"
@@ -93,6 +93,10 @@
       {
         "title": "JAC Gear Coupling · catalogue thông số",
         "url": "https://cdn.komachine.com/media/product-catalog/jacoup_54750_lcdrjx.pdf"
+      },
+      {
+        "title": "JAC Coupling catalogue — hướng dẫn bôi trơn khớp răng (trang 12)",
+        "url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-95656192-f88e-47f0-9bec-6c4149c64658/73f755fb-540b-4b62-953b-833387ae409e.pdf#page=12"
       }
     ],
     "legacy": {
@@ -101,7 +105,7 @@
       "order": 0
     },
     "notes": [],
-    "updatedAt": "2026-11-17"
+    "updatedAt": "2026-12-08"
   },
   {
     "schemaVersion": 1,

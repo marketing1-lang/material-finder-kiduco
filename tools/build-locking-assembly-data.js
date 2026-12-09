@@ -39,6 +39,8 @@ function buildLockingAssemblyData({ write = true } = {}) {
       stock_status: 'Chưa xác nhận tồn kho'
     };
     for (const key of NUMBER_FIELDS) product[key] = Number.isFinite(spec[key]) ? spec[key] : null;
+    // Mỗi dòng của values: [trục từ, trục đến, mô-men] của đúng cỡ đó — bộ lọc xét trục và mô-men trên cùng một cỡ.
+    product.size_tables = Array.isArray(spec.size_tables) ? spec.size_tables : [];
     const image = (record.images || [])[0];
     product.image = image ? (image.file || image.url || null) : null;
     product.image_page_url = image ? (image.pageUrl || null) : null;

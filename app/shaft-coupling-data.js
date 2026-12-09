@@ -146,7 +146,7 @@ window.SHAFT_COUPLING_DATA = {
       "torque_max_nm": 3246000,
       "shaft_max_mm": 710,
       "speed_max_rpm": 8000,
-      "temperature": null,
+      "temperature": "−17 đến +70 °C (nhiệt độ mỡ bôi trơn)",
       "stock_status": "unknown",
       "mounting": [
         "Trục ngang"

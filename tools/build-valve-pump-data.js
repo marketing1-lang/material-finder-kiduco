@@ -113,8 +113,8 @@ function pumpExtras(r, srcCite) {
   }
   if (tables.length) out.push({ title: `Bảng tham khảo (${tables.length})`, open: true, tables });
   const notes = [
-    ...(de.unconfirmedPressureText ? [`Trang KIDUCO ghi áp lực "${de.unconfirmedPressureText}" — giá trị bất thường với bơm ly tâm, không dùng để lọc; cần hãng xác nhận.`] : []),
-    ...(de.notes || []).map((n) => `KIDUCO: ${n}`),
+    ...(de.unconfirmedPressureText ? [de.unconfirmedPressureText === '61,6 MPa' ? 'Áp suất làm việc ≤ 1,6 MPa do KIDUCO xác nhận ngày 2026-12-08; trang web KIDUCO đang gõ nhầm thành "61,6 MPa".' : `Trang KIDUCO ghi áp lực "${de.unconfirmedPressureText}" — giá trị bất thường với bơm ly tâm, không dùng để lọc; cần hãng xác nhận.`] : []),
+    ...(de.notes || []).filter((n) => !/«61,6 MPa»/.test(n)).map((n) => `KIDUCO: ${n}`),
     ...(sf.notes || []).map((n) => `Gian hàng hãng: ${n}`)
   ];
   if (notes.length) out.push({ title: 'Ghi chú nguồn', open: false, list: [...new Set(notes)] });

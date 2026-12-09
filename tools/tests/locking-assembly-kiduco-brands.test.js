@@ -50,6 +50,15 @@ test('KIDUCO brand records match the research inventory and carry sources', () =
     assert.equal(product.categoryId, 'locking-assembly');
     assert.ok(product.sources.some(source => KIDUCO.test(source.url)), `${product.id}: KIDUCO source`);
     assert.ok(product.sources.some(source => !KIDUCO.test(source.url) && /^https:\/\//.test(source.url)), `${product.id}: manufacturer source`);
+    if (spec.size_tables) {
+      // Bảng kích thước của hãng (bổ sung 2026-12) thay cho dải tổng hợp trong bản nghiên cứu ban đầu.
+      const values = spec.size_tables.flatMap(table => table.values);
+      const range = index => [Math.min(...values.map(value => value[index])), Math.max(...values.map(value => value[index]))];
+      assert.deepEqual([spec.shaft_min_mm, spec.shaft_max_mm], range(0), `${product.id}: shaft range comes from the size table`);
+      assert.deepEqual([spec.torque_min_nm, spec.torque_max_nm], range(2), `${product.id}: torque range comes from the size table`);
+      assert.ok(spec.size_tables.every(table => product.sources.some(source => source.url === table.source_url)), `${product.id}: size table source is listed`);
+      continue;
+    }
     if (item.shaftMm) {
       assert.deepEqual([spec.shaft_min_mm, spec.shaft_max_mm], item.shaftMm, `${product.id}: shaft range`);
       assert.ok(spec.shaft_min_mm > 0 && spec.shaft_min_mm < spec.shaft_max_mm, `${product.id}: shaft order`);
@@ -68,11 +77,11 @@ test('KIDUCO brand records match the research inventory and carry sources', () =
   // Spot checks against the source tables.
   const byId = new Map(products.map(product => [product.id, product.specifications]));
   assert.equal(byId.get('mav-1061').torque_max_nm, 378000);
-  assert.equal(byId.get('ringfeder-rfn-7005').torque_max_nm, 1800000);
+  assert.equal(byId.get('ringfeder-rfn-7005').torque_max_nm, 1760000);
   assert.equal(byId.get('ringfeder-rfn-7061').shaft_min_mm, 6);
   assert.equal(byId.get('reach-locking-device-03').torque_min_nm, 4.2);
   assert.equal(byId.get('etp-techno').temp_max_c, 110);
-  assert.equal(byId.get('mav-6061').torque_max_nm, 2354000);
+  assert.equal(byId.get('mav-6061').torque_max_nm, 2726000);
   assert.equal(byId.get('mav-3505').assembly_type, 'internal-non-self-centering');
   assert.equal(byId.get('mav-2005').assembly_type, 'internal-non-self-centering');
   assert.equal(byId.get('mav-1061').assembly_type, 'internal-self-centering');

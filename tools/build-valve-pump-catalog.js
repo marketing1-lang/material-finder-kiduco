@@ -201,7 +201,8 @@ const tempLines = (lines) => (lines || []).map((l) => {
   const seat = (l.match(/with\s+(.+?)\s*seats?$/i) || l.match(/^(.+?)(?:-lined)?:\s/) || l.match(/^(.+?)\s+max/i) || [null, ''])[1];
   return m ? { label: seat, min: Number(m[1]), max: Number(m[2]), literal: l } : mx ? { label: seat, min: null, max: Number(mx[1]), literal: l } : null;
 }).filter(Boolean);
-const pnMax = (lines) => { const v = (lines || []).join(' ').match(/PN\s?\d+(?:[.,]\d+)?/g) || []; const n = v.map((x) => Number(x.replace(/PN\s?/, '').replace(',', '.'))); return n.length ? Math.max(...n) : null; };
+// "PN16/40" là hai cấp PN16 và PN40.
+const pnMax = (lines) => { const v = (lines || []).join(' ').match(/PN\s?\d+(?:[.,]\d+)?(?:\/\d+(?:[.,]\d+)?)*/g) || []; const n = v.flatMap((x) => x.replace(/PN\s?/, '').split('/')).map((x) => Number(x.replace(',', '.'))); return n.length ? Math.max(...n) : null; };
 function dnOf(lines) {
   const t = (lines || []).join(' ');
   const m = t.match(/DN\s?(\d+)\s*[-~–]\s*D?N?\s?(\d+)/i);
@@ -280,7 +281,10 @@ function yamei() {
       return null;
     };
     const temp = pick('mediumTemperature_c', 'mediumTemperatureLimit_c');
-    const press = (() => { for (const [src, obj] of [['manufacturer', m], ['kiduco', k]]) if (obj.workingPressure_mpa) { const r = rangeOf(obj.workingPressure_mpa); return { value: round(r.max * 10), literal: `${r.literal} MPa`, converted_from: 'MPa', source: src }; } return null; })();
+    const press = (() => { for (const [src, obj] of [['manufacturer', m], ['kiduco', k]]) if (obj.workingPressure_mpa) { const r = rangeOf(obj.workingPressure_mpa); return { value: round(r.max * 10), literal: `${r.literal} MPa`, converted_from: 'MPa', source: src }; }
+      // Trang KIDUCO gõ "61,6 MPa"; KIDUCO (chủ dự án) xác nhận ngày 2026-12-08 giá trị đúng là ≤ 1,6 MPa.
+      if ((s.distributorEvidence || {}).unconfirmedPressureText === '61,6 MPa') return { value: 16, literal: '≤ 1,6 MPa', converted_from: 'MPa', source: 'kiduco' };
+      return null; })();
     const mats = [...new Set([...(m.wettedMaterials || []), ...(m.constructionMaterials || []), ...(k.wettedMaterials || []), ...(k.constructionMaterials || []), ...(sf.constructionMaterials || [])])];
     const sources = p.sources.map((x) => ({
       title: x.id === 'manufacturer' ? `Yamei — ${p.manufacturerTitle || p.model} (trang sản phẩm jsyamei.com)` : x.id === 'kiduco' ? `KIDUCO — ${p.kiducoListing ? p.kiducoListing.title : p.name}` : `Yamei — gian hàng chính thức (${p.model})`,
@@ -303,7 +307,7 @@ function yamei() {
       },
       applications: p.applications || [],
       sources,
-      notes: [...(p.notes || []), ...((s.distributorEvidence || {}).notes || [])],
+      notes: [...(p.notes || []), ...((s.distributorEvidence || {}).notes || [])].map((n) => /«61,6 MPa»/.test(n) ? 'Áp suất làm việc ≤ 1,6 MPa do KIDUCO xác nhận ngày 2026-12-08; trang web KIDUCO đang gõ nhầm thành «61,6 MPa».' : n),
       updatedAt: UPDATED,
       images: (p.images || []).map((im) => ({ url: im.url, file: `assets/chemical-pump/${p.id}.webp`, localPath: im.localPath, local: true })),
       kiduco_listing: p.kiducoListing || null

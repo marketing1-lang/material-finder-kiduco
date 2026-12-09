@@ -13,6 +13,20 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-12-09 · Claude (bổ sung thông số còn thiếu)
+- Đã làm (chủ dự án: "bổ sung toàn bộ đi đã"; đồng ý tải từng nhóm tài liệu, PDF ở `database/sources/`, không vào git):
+  - Khóa trục côn: bảng kích thước và mô-men từng cỡ (`size_tables`) cho 50/67 họ: 14 KTR, 15 MAV, 15 RINGFEDER, 5 REACH, ETP-EXPRESS. Trục và mô-men phải đạt trên cùng một cỡ; thẻ hiện cỡ phù hợp. REACH chép từ bảng ảnh, từng hàng đối chiếu Mt ≈ Ft · d/2.
+  - Dải mô-men / trục đổi theo bảng: KTR 150, MAV 1072, MAV 6061, RfN 7003, 7005, 7007, 7012, 7012.2, 7015.0, 7515, REACH 19 (trước chỉ lấy trang đầu, đến 340 mm; nay 600 mm). Số cũ ghi trong ghi chú bản ghi. MAV 3012 / 3022 / 3023 là bộ khóa ngoài, trước ghi nhầm lắp trong.
+  - Bạc lót: giới hạn theo cấp vật liệu cho GGB-DB và 12 dòng CNP-JDB. Van: đọc đúng "PN16/40" (KLINGER KHD-FSB 16 → 40 bar). Khớp nối JAC Gear: nhiệt độ mỡ bôi trơn.
+  - Phớt Garlock: 33 dòng theo ba sổ tay của hãng. Model 88 nhiệt độ tối đa 93 → 204 °C (MILL-RIGHT V), GMP-II trục tối đa 101,6 → 127 mm.
+  - Bơm Yamei: 7 dòng trang KIDUCO ghi "61,6 MPa", chủ dự án xác nhận là 1,6 MPa. Xử lý trong builder, không sửa `_incoming`.
+- Còn dở / bỏ qua (chưa tìm thấy số trong nguồn đã đọc, để trống):
+  - Bảng cỡ của 12 họ MAV (1061, 1062, 2005, 3003, 4061, 1008, 5061, 6901, 6902, 6002, 6903, 1261; đã có dải trục, mô-men và nhiệt độ) và 5 họ ETP; nhiệt độ RINGFEDER, REACH, ETP-MINI, ETP-POWER; mô-men ETP-EXPRESS R.
+  - Áp suất 16 họ bơm Yamei; FB-090 / 090F / 092 / 092F; giảm chấn JAC CR; nhiệt độ Kyushu CBS, BS, FM, HR và xích thép CKS; mô-men Marzorati RA / NRA (chỉ có đồ thị); van Reineke theo dự án; phớt Polytop, Roll Balance, SLUDGE-PAK và 3 phớt khí nén KIDUCO gia công theo bản vẽ.
+  - RfN 7012 cỡ 560 và RfN 7110 trục 42: Fax in không khớp T, giữ nguyên văn và ghi chú.
+- Kiểm tra: `node tools/run-tests.js` 44/45 bước đạt, bước lỗi là `tools/tests`: `seal-data`, `locking-assembly-data`, `bushing-data` còn chốt theo bản nghiên cứu cũ. Đã sửa ba test (chỉ nhận thêm đúng các sổ tay / catalogue mới và giới hạn bạc lót theo cấp vật liệu), chạy lại `tools/tests` đạt 168/168. Sửa kỳ vọng của test khóa trục (dải theo bảng) và test phớt 300 °C (thêm Style 65). Validator 1.292 sản phẩm, foundation 10/10.
+- Yêu cầu cho bên kia: Không.
+
 ### 2026-12-08 · Claude (điền nốt khớp nối trục từ catalogue KTR và JAC Disc)
 - Đã làm (chủ dự án đồng ý tải hai catalogue; PDF ở `database/sources/{ktr,jac}/shaft-coupling/`, không vào git):
   - Bảng theo cỡ cho ROTEX (trang 29, 34, 36), RIGIFLEX-N (176–178), POLY-NORM (61, 63), JAC Disc A3 / E4 / G4 (trang in 23, 24). Cả 17 họ đã có mô-men, tốc độ, lỗ trục.

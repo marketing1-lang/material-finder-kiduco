@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-09",
+    "items": [
+      "Khóa trục côn: thêm bảng kích thước và mô-men từng cỡ cho 50 họ (KTR CLAMPEX, MAV, RINGFEDER, REACH, ETP-EXPRESS); nhập trục và mô-men thì app lọc trên cùng một cỡ và chỉ ra cỡ đạt.",
+      "Bạc lót: thêm giới hạn tải, tốc độ, nhiệt độ theo từng cấp vật liệu cho GGB-DB và 12 dòng CNP-JDB.",
+      "Phớt Garlock: điền đường kính trục, áp suất, tốc độ, nhiệt độ theo sổ tay kỹ thuật của hãng cho 33 dòng.",
+      "Bơm Yamei: điền áp suất làm việc ≤ 1,6 MPa cho 7 dòng theo xác nhận của KIDUCO."
+    ]
+  },
+  {
     "date": "2026-12-08",
     "items": [
       "Danh mục chỉ còn các dòng đã có dữ liệu (27 dòng, 1.292 mục).",

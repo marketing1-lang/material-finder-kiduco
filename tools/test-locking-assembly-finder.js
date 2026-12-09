@@ -64,4 +64,12 @@ assert.equal(matches({ temperature: '160' }), true, 'maximum temperature boundar
 assert.equal(matches({ temperature: '161' }), false, 'temperature above range fails');
 assert.equal(matchesProduct({ ...product, temp_min_c: null }, { ...base, temperature: '20' }), false, 'incomplete temperature range never passes a temperature request');
 
+const sized = { ...product, size_tables: [{ values: [[20, 20, 100], [50, 50, 400], [70, 80, 1000]] }] };
+const fits = state => matchesProduct(sized, { ...base, ...state });
+assert.equal(fits({ shaft: '50', torque: '400' }), true, 'shaft and torque met by one size');
+assert.equal(fits({ shaft: '50', torque: '900' }), false, 'torque of another size does not count for this shaft');
+assert.equal(fits({ shaft: '51' }), false, 'shaft without a published size is rejected');
+assert.equal(fits({ shaft: '75', torque: '1000' }), true, 'shaft inside the published span of a size passes');
+assert.equal(fits({ torque: '900' }), true, 'torque alone is met by any size');
+
 console.log('PASS locking assembly finder rules');

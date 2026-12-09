@@ -113,7 +113,7 @@ async function run() {
   assert.deepEqual(r.outline, ['# Điều kiện làm việc · STAMP + tốc độ', 'Đường kính trục (mm)', 'Nhiệt độ làm việc (°C)', 'Loại phớt', 'Áp suất làm việc (bar)', 'Vận tốc bề mặt (m/s)', '# Yêu cầu bổ sung', 'Vật liệu', '# Hãng và tồn kho', 'Hãng sản xuất', 'Tình trạng tồn kho'], 'criteria panel layout');
   assert.equal(r.deprecatedBadge, 'Ngừng sản xuất', 'discontinued GARTHANE 9220 is flagged');
   assert.equal(r.mechanical, 13, 'seal type filter');
-  assert.ok(r.temp300.length === 1 && /58/.test(r.temp300[0]), `300 °C keeps only Model 58 (THERMO-CERAM, 871 °C): ${r.temp300}`);
+  assert.ok(r.temp300.length === 2 && r.temp300.some(n => /Model 58/.test(n)) && r.temp300.some(n => /Style 65/.test(n)), `300 °C keeps only Model 58 (871 °C) and Style 65 (425 °C): ${r.temp300}`);
   assert.ok(r.pressure100.length === 1 && /9220/.test(r.pressure100[0]), `100 bar keeps only Style 9220 (242 bar): ${r.pressure100}`);
   assert.ok(r.speed30.length === 1 && /64/.test(r.speed30[0]), `30 m/s keeps only Model 64 (35,6 m/s): ${r.speed30}`);
   assert.ok(r.shaft1000.some(n => /Model 26\b/.test(n)) && !r.shaft1000.some(n => /GMP-II|SYNTRON/i.test(n)), `shaft 1000 mm keeps Model 26 (to 1524) and drops GMP-II / SYNTRON (to ~100): ${r.shaft1000}`);

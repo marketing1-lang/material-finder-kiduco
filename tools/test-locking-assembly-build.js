@@ -58,8 +58,19 @@ assert.deepEqual(
   },
   'published KTR values are copied without conversion or guessing'
 );
-assert.equal(ktr100.shaft_min_mm, null, 'unpublished shaft minimum stays null');
-assert.equal(ktr100.shaft_max_mm, null, 'unpublished shaft maximum stays null');
+assert.equal(ktr100.shaft_min_mm, 17, 'shaft range comes from the KTR size table');
+assert.equal(ktr100.shaft_max_mm, 1000, 'shaft range comes from the KTR size table');
+const rfn7012 = products.find(product => product.id === 'ringfeder-rfn-7012');
+assert.equal(rfn7012.temp_min_c, null, 'unpublished temperature stays null');
+for (const product of products) for (const table of product.size_tables) {
+  assert.equal(table.rows.length, table.values.length, `${product.id}: one value triple per row`);
+  assert.ok(table.rows.every(row => row.length === table.columns.length), `${product.id}: rows match columns`);
+  assert.ok(/^https?:/.test(table.source_url), `${product.id}: size table has a source`);
+  assert.equal(Math.min(...table.values.map(value => value[0])), product.shaft_min_mm, `${product.id}: smallest shaft matches its table`);
+  assert.equal(Math.max(...table.values.map(value => value[1])), product.shaft_max_mm, `${product.id}: largest shaft matches its table`);
+  assert.equal(Math.max(...table.values.map(value => value[2])), product.torque_max_nm, `${product.id}: largest torque matches its table`);
+}
+assert.equal(products.filter(product => product.size_tables.length).length, 50, '14 KTR, 15 MAV, 15 RINGFEDER, 5 REACH and 1 ETP families carry size tables');
 assert.equal(ktr100.stock_status, 'Chưa xác nhận tồn kho');
 assert.ok(ktr100.sources.length >= 1 && ktr100.sources.every(source => /^https:\/\//.test(source.url)), 'sources travel with records');
 assert.ok(Array.isArray(ktr100.features) && Array.isArray(ktr100.applications) && Array.isArray(ktr100.notes));

@@ -29,7 +29,9 @@ test('operating limits stay per lubrication condition (never merged)', () => {
   assert.deepEqual([dry.p_max_mpa, dry.v_max_m_s, dry.pv_max], [29, 0.5, 1.65]);
   assert.deepEqual([lub.p_max_mpa, lub.v_max_m_s, lub.pv_max], [29, 1, 3.25]);
   for (const p of products) for (const c of p.specifications.operating_limits || []) {
-    assert.ok(['dry', 'lubricated'].includes(c.lub_class), `${p.id}: ${c.lubrication}`);
+    // Giới hạn theo cấp vật liệu (GGB-DB, CNP-JDB): nguồn không ghi điều kiện bôi trơn nên không gán khô / bôi trơn.
+    const byGrade = p.id === 'ggb-db' || /^CNP-JDB-/.test(c.lubrication);
+    assert.ok(['dry', 'lubricated'].includes(c.lub_class) || (byGrade && c.lub_class === null), `${p.id}: ${c.lubrication}`);
     assert.ok(c.source && c.source.title, `${p.id}: limit without source`);
   }
 });

@@ -20,13 +20,20 @@
       "applications": [
         "Thiết bị quay tốc độ thấp",
         "Bảo trì không tháo trục"
-      ]
+      ],
+      "shaft_min_mm": 76.2,
+      "shaft_max_mm": 1066.8
     },
     "applications": [
       "Thiết bị quay tốc độ thấp",
       "Bảo trì không tháo trục"
     ],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt dầu, giới hạn làm việc 21 (trang PDF 24)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Klozure_Technical_Manual_KLZ%202-56_July2010_web_RevF.pdf#page=24",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Model 21 Split Oil Seal",
         "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
@@ -41,7 +48,7 @@
     "notes": [
       "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
     ],
-    "updatedAt": "2026-11-18"
+    "updatedAt": "2026-12-09"
   },
   {
     "schemaVersion": 1,
@@ -64,13 +71,19 @@
       "applications": [
         "Thiết bị quay",
         "Bảo trì không tháo trục"
-      ]
+      ],
+      "shaft_min_mm": 76.2
     },
     "applications": [
       "Thiết bị quay",
       "Bảo trì không tháo trục"
     ],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt dầu, giới hạn làm việc 23 (trang PDF 24)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Klozure_Technical_Manual_KLZ%202-56_July2010_web_RevF.pdf#page=24",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Model 23 Split Oil Seal",
         "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
@@ -85,7 +98,7 @@
     "notes": [
       "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-model-23.webp",
@@ -112,10 +125,17 @@
       "configuration": "Phớt dầu môi đơn",
       "temp_min_c": -30,
       "temp_max_c": 204,
-      "surface_speed_max_m_s": 5.1
+      "surface_speed_max_m_s": 5.1,
+      "shaft_min_mm": 76.2,
+      "shaft_max_mm": 546.1
     },
     "applications": [],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt dầu, giới hạn làm việc 24 (trang PDF 24)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Klozure_Technical_Manual_KLZ%202-56_July2010_web_RevF.pdf#page=24",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Model 24 Oil Seal",
         "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
@@ -130,7 +150,7 @@
     "notes": [
       "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-model-24.webp",
@@ -164,13 +184,20 @@
       "applications": [
         "Hóa chất",
         "Môi trường yêu cầu PTFE"
-      ]
+      ],
+      "shaft_min_mm": 76.2,
+      "shaft_max_mm": 508
     },
     "applications": [
       "Hóa chất",
       "Môi trường yêu cầu PTFE"
     ],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt dầu, giới hạn làm việc 25 (trang PDF 25)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Klozure_Technical_Manual_KLZ%202-56_July2010_web_RevF.pdf#page=25",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Model 25 PTFE Split Seal",
         "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
@@ -185,7 +212,7 @@
     "notes": [
       "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-model-25.webp",
@@ -319,10 +346,21 @@
       ],
       "features": [
         "Có cấu hình nguyên khối và tách đôi"
-      ]
+      ],
+      "shaft_min_mm": 25.4,
+      "shaft_max_mm": 508,
+      "surface_speed_max_m_s": 5.1,
+      "pressure_max_bar": 0.48,
+      "temp_min_c": -30,
+      "temp_max_c": 204
     },
     "applications": [],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt dầu, giới hạn làm việc 26HR (trang PDF 28)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Klozure_Technical_Manual_KLZ%202-56_July2010_web_RevF.pdf#page=28",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Model 26HR High-Runout Oil Seal",
         "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
@@ -330,9 +368,11 @@
       }
     ],
     "notes": [
-      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố.",
+      "Nhiệt độ theo vật liệu môi phớt: MILL-RIGHT N −40…93 °C, MILL-RIGHT ES −40…150 °C, MILL-RIGHT V −30…204 °C. Dải hiển thị là của MILL-RIGHT V.",
+      "Áp suất tối đa hãng in 7 psi (0,4 bar); 7 psi = 0,48 bar."
     ],
-    "updatedAt": "2026-11-18"
+    "updatedAt": "2026-12-09"
   },
   {
     "schemaVersion": 1,
@@ -354,10 +394,21 @@
         "MILL-RIGHT® ES",
         "MILL-RIGHT® V",
         "Silicone"
-      ]
+      ],
+      "shaft_min_mm": 76.2,
+      "shaft_max_mm": 1524,
+      "surface_speed_max_m_s": 15.2,
+      "pressure_max_bar": 0.48,
+      "temp_min_c": -30,
+      "temp_max_c": 204
     },
     "applications": [],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt dầu, giới hạn làm việc 53 (trang PDF 21)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Klozure_Technical_Manual_KLZ%202-56_July2010_web_RevF.pdf#page=21",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Model 53 General-Purpose Oil Seal",
         "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
@@ -370,9 +421,11 @@
       }
     ],
     "notes": [
-      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố.",
+      "Nhiệt độ theo vật liệu môi phớt: MILL-RIGHT N −40…93 °C, MILL-RIGHT ES −40…150 °C, MILL-RIGHT V −30…204 °C. Dải hiển thị là của MILL-RIGHT V.",
+      "Áp suất tối đa hãng in 7 psi (0,4 bar); 7 psi = 0,48 bar."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-model-53.webp",
@@ -399,10 +452,16 @@
       "configuration": "Phớt dầu môi đơn",
       "temp_max_c": 93,
       "pressure_max_bar": 3.4,
-      "surface_speed_max_m_s": 5.1
+      "surface_speed_max_m_s": 5.1,
+      "temp_min_c": -40
     },
     "applications": [],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt dầu, giới hạn làm việc 54 (trang PDF 28)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Klozure_Technical_Manual_KLZ%202-56_July2010_web_RevF.pdf#page=28",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Model 54 Oil Seal",
         "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
@@ -415,9 +474,10 @@
       }
     ],
     "notes": [
-      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố.",
+      "Model 54 chọn theo bán kính cầu 60,3–341,3 mm, không theo đường kính trục."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-model-54.webp",
@@ -450,10 +510,17 @@
       "temp_min_c": -30,
       "temp_max_c": 204,
       "pressure_max_bar": 0.48,
-      "surface_speed_max_m_s": 2.5
+      "surface_speed_max_m_s": 2.5,
+      "shaft_min_mm": 50.8,
+      "shaft_max_mm": 304.8
     },
     "applications": [],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt dầu, giới hạn làm việc 57 (trang PDF 28)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Klozure_Technical_Manual_KLZ%202-56_July2010_web_RevF.pdf#page=28",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Model 57 Oil Seal",
         "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
@@ -468,7 +535,7 @@
     "notes": [
       "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-model-57.webp",
@@ -501,12 +568,19 @@
       "surface_speed_max_m_s": 2.5,
       "applications": [
         "Nhiệt độ rất cao"
-      ]
+      ],
+      "shaft_min_mm": 50.8,
+      "shaft_max_mm": 304.8
     },
     "applications": [
       "Nhiệt độ rất cao"
     ],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt dầu, giới hạn làm việc 58 (trang PDF 28)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Klozure_Technical_Manual_KLZ%202-56_July2010_web_RevF.pdf#page=28",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Model 58 THERMO-CERAM Oil Seal",
         "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
@@ -521,7 +595,7 @@
     "notes": [
       "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-model-58.webp",
@@ -559,7 +633,9 @@
         "Nhà máy thép",
         "Nhà máy giấy",
         "Khai khoáng"
-      ]
+      ],
+      "shaft_min_mm": 152.4,
+      "shaft_max_mm": 1778
     },
     "applications": [
       "Nhà máy thép",
@@ -567,6 +643,11 @@
       "Khai khoáng"
     ],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt dầu, giới hạn làm việc 59 (trang PDF 20)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Klozure_Technical_Manual_KLZ%202-56_July2010_web_RevF.pdf#page=20",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Model 59 Heavy-Duty Oil Seal",
         "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
@@ -581,7 +662,7 @@
     "notes": [
       "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-model-59.webp",
@@ -615,10 +696,17 @@
       "temp_min_c": -30,
       "temp_max_c": 204,
       "pressure_max_bar": 0.48,
-      "surface_speed_max_m_s": 12.7
+      "surface_speed_max_m_s": 12.7,
+      "shaft_min_mm": 152.4,
+      "shaft_max_mm": 1016
     },
     "applications": [],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt dầu, giới hạn làm việc 59G1 (trang PDF 20)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Klozure_Technical_Manual_KLZ%202-56_July2010_web_RevF.pdf#page=20",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Model 59G1 Heavy-Duty Oil Seal",
         "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
@@ -633,7 +721,7 @@
     "notes": [
       "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
     ],
-    "updatedAt": "2026-11-18"
+    "updatedAt": "2026-12-09"
   },
   {
     "schemaVersion": 1,
@@ -652,10 +740,18 @@
       "configuration": "Vỏ kim loại; có cấu hình môi đơn, môi chắn bụi, tandem hoặc opposed",
       "temp_min_c": -30,
       "temp_max_c": 204,
-      "pressure_max_bar": 0.4
+      "pressure_max_bar": 0.4,
+      "shaft_min_mm": 6.4,
+      "shaft_max_mm": 76.2,
+      "surface_speed_max_m_s": 15.2
     },
     "applications": [],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt dầu, giới hạn làm việc 63 (trang PDF 22)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Klozure_Technical_Manual_KLZ%202-56_July2010_web_RevF.pdf#page=22",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Model 63 Oil Seal",
         "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
@@ -670,7 +766,7 @@
     "notes": [
       "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-model-63.webp",
@@ -707,12 +803,19 @@
       "surface_speed_max_m_s": 35.6,
       "applications": [
         "Dịch vụ tải nặng, lỗ trục lớn"
-      ]
+      ],
+      "shaft_min_mm": 203.2,
+      "shaft_max_mm": 1890
     },
     "applications": [
       "Dịch vụ tải nặng, lỗ trục lớn"
     ],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt dầu, giới hạn làm việc 64 (trang PDF 20)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Klozure_Technical_Manual_KLZ%202-56_July2010_web_RevF.pdf#page=20",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Model 64 Heavy-Duty Oil Seal",
         "url": "https://www.garlock.com/product/model-64",
@@ -727,7 +830,7 @@
     "notes": [
       "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-model-64.webp",
@@ -761,10 +864,17 @@
       "temp_min_c": -30,
       "temp_max_c": 204,
       "pressure_max_bar": 0.48,
-      "surface_speed_max_m_s": 17.9
+      "surface_speed_max_m_s": 17.9,
+      "shaft_min_mm": 203.2,
+      "shaft_max_mm": 1397
     },
     "applications": [],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt dầu, giới hạn làm việc 64G1 (trang PDF 20)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Klozure_Technical_Manual_KLZ%202-56_July2010_web_RevF.pdf#page=20",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Model 64G1 Heavy-Duty Oil Seal",
         "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
@@ -779,7 +889,7 @@
     "notes": [
       "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-model-64g1.webp",
@@ -815,10 +925,17 @@
       "surface_speed_max_m_s": 25.4,
       "features": [
         "Khả năng chịu tốc độ và độ lệch/độ đảo cao"
-      ]
+      ],
+      "shaft_min_mm": 152.4,
+      "shaft_max_mm": 1219.2
     },
     "applications": [],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt dầu, giới hạn làm việc 87 (trang PDF 20)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Klozure_Technical_Manual_KLZ%202-56_July2010_web_RevF.pdf#page=20",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Model 87 Heavy-Duty Oil Seal",
         "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
@@ -833,7 +950,7 @@
     "notes": [
       "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-model-87.webp",
@@ -863,12 +980,20 @@
         "MILL-RIGHT® ES",
         "MILL-RIGHT® V"
       ],
-      "temp_max_c": 93,
+      "temp_max_c": 204,
       "pressure_max_bar": 0.48,
-      "surface_speed_max_m_s": 25.4
+      "surface_speed_max_m_s": 25.4,
+      "shaft_min_mm": 152.4,
+      "shaft_max_mm": 1219.2,
+      "temp_min_c": -30
     },
     "applications": [],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt dầu, giới hạn làm việc 88 (trang PDF 20)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Klozure_Technical_Manual_KLZ%202-56_July2010_web_RevF.pdf#page=20",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Model 88 Heavy-Duty Oil Seal",
         "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
@@ -881,9 +1006,10 @@
       }
     ],
     "notes": [
-      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố.",
+      "Nhiệt độ theo vật liệu môi phớt: MILL-RIGHT N −40…93 °C, MILL-RIGHT ES −40…150 °C, MILL-RIGHT V −30…204 °C. Dải hiển thị là của MILL-RIGHT V."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-model-88.webp",
@@ -913,12 +1039,23 @@
       ],
       "applications": [
         "Làm kín bên ngoài trục"
-      ]
+      ],
+      "shaft_min_mm": 76.2,
+      "shaft_max_mm": 1270,
+      "surface_speed_max_m_s": 5.1,
+      "pressure_max_bar": 0.48,
+      "temp_min_c": -30,
+      "temp_max_c": 204
     },
     "applications": [
       "Làm kín bên ngoài trục"
     ],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt dầu, giới hạn làm việc 111 (trang PDF 27)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Klozure_Technical_Manual_KLZ%202-56_July2010_web_RevF.pdf#page=27",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Model 111 External Lip Oil Seal",
         "url": "https://www.garlock.com/catalog/products/bearing-protection/oil-seals/external-lip",
@@ -931,9 +1068,11 @@
       }
     ],
     "notes": [
-      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố.",
+      "Nhiệt độ theo vật liệu môi phớt: MILL-RIGHT N −40…93 °C, MILL-RIGHT ES −40…150 °C, MILL-RIGHT V −30…204 °C. Dải hiển thị là của MILL-RIGHT V.",
+      "Áp suất tối đa hãng in 7 psi (0,4 bar); 7 psi = 0,48 bar."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-model-111.webp",
@@ -964,12 +1103,23 @@
       ],
       "applications": [
         "Làm kín bên ngoài trục"
-      ]
+      ],
+      "shaft_min_mm": 76.2,
+      "shaft_max_mm": 1270,
+      "surface_speed_max_m_s": 15.2,
+      "pressure_max_bar": 0.48,
+      "temp_min_c": -30,
+      "temp_max_c": 204
     },
     "applications": [
       "Làm kín bên ngoài trục"
     ],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt dầu, giới hạn làm việc 113 (trang PDF 27)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Klozure_Technical_Manual_KLZ%202-56_July2010_web_RevF.pdf#page=27",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Model 113 External Lip Oil Seal",
         "url": "https://www.garlock.com/catalog/products/bearing-protection/oil-seals/external-lip",
@@ -982,9 +1132,11 @@
       }
     ],
     "notes": [
-      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố.",
+      "Nhiệt độ theo vật liệu môi phớt: MILL-RIGHT N −40…93 °C, MILL-RIGHT ES −40…150 °C, MILL-RIGHT V −30…204 °C. Dải hiển thị là của MILL-RIGHT V.",
+      "Áp suất tối đa hãng in 7 psi (0,4 bar); 7 psi = 0,48 bar."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-model-113.webp",
@@ -1014,12 +1166,23 @@
       ],
       "applications": [
         "Làm kín bên ngoài trục"
-      ]
+      ],
+      "shaft_min_mm": 29.4,
+      "shaft_max_mm": 1270,
+      "surface_speed_max_m_s": 15.2,
+      "pressure_max_bar": 0.48,
+      "temp_min_c": -30,
+      "temp_max_c": 204
     },
     "applications": [
       "Làm kín bên ngoài trục"
     ],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt dầu, giới hạn làm việc 123 (trang PDF 27)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Klozure_Technical_Manual_KLZ%202-56_July2010_web_RevF.pdf#page=27",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Model 123 External Lip Oil Seal",
         "url": "https://www.garlock.com/catalog/products/bearing-protection/oil-seals/external-lip",
@@ -1032,9 +1195,11 @@
       }
     ],
     "notes": [
-      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố.",
+      "Nhiệt độ theo vật liệu môi phớt: MILL-RIGHT N −40…93 °C, MILL-RIGHT ES −40…150 °C, MILL-RIGHT V −30…204 °C. Dải hiển thị là của MILL-RIGHT V.",
+      "Áp suất tối đa hãng in 7 psi (0,4 bar); 7 psi = 0,48 bar."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-model-123.webp",
@@ -1063,10 +1228,20 @@
         "NBR",
         "HNBR",
         "FKM"
-      ]
+      ],
+      "shaft_min_mm": 25.4,
+      "surface_speed_max_m_s": 10.2,
+      "pressure_max_bar": 0.48,
+      "temp_min_c": -30,
+      "temp_max_c": 204
     },
     "applications": [],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt dầu, giới hạn làm việc 151 (trang PDF 20)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Klozure_Technical_Manual_KLZ%202-56_July2010_web_RevF.pdf#page=20",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Model 151 General-Purpose Composite Seal",
         "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
@@ -1074,9 +1249,12 @@
       }
     ],
     "notes": [
-      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố.",
+      "Nhiệt độ theo vật liệu môi phớt: MILL-RIGHT N −40…93 °C, MILL-RIGHT ES −40…150 °C, MILL-RIGHT V −30…204 °C. Dải hiển thị là của MILL-RIGHT V.",
+      "Áp suất tối đa hãng in 7 psi (0,4 bar); 7 psi = 0,48 bar.",
+      "Khi dùng bản xẻ (split), hãng không cho phép áp suất."
     ],
-    "updatedAt": "2026-11-18"
+    "updatedAt": "2026-12-09"
   },
   {
     "schemaVersion": 1,
@@ -1100,10 +1278,20 @@
       ],
       "features": [
         "Có biến thể 154M và 154R1 môi chắn bụi"
-      ]
+      ],
+      "shaft_min_mm": 25.4,
+      "surface_speed_max_m_s": 15.2,
+      "pressure_max_bar": 0.48,
+      "temp_min_c": -30,
+      "temp_max_c": 204
     },
     "applications": [],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt dầu, giới hạn làm việc 154 (trang PDF 21)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Klozure_Technical_Manual_KLZ%202-56_July2010_web_RevF.pdf#page=21",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Model 154 General-Purpose Composite Seal",
         "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
@@ -1111,9 +1299,12 @@
       }
     ],
     "notes": [
-      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố.",
+      "Nhiệt độ theo vật liệu môi phớt: MILL-RIGHT N −40…93 °C, MILL-RIGHT ES −40…150 °C, MILL-RIGHT V −30…204 °C. Dải hiển thị là của MILL-RIGHT V.",
+      "Áp suất tối đa hãng in 7 psi (0,4 bar); 7 psi = 0,48 bar.",
+      "Khi dùng bản xẻ (split), hãng không cho phép áp suất."
     ],
-    "updatedAt": "2026-11-18"
+    "updatedAt": "2026-12-09"
   },
   {
     "schemaVersion": 1,
@@ -1146,7 +1337,10 @@
         "Hóa chất",
         "Thực phẩm",
         "Trục quay"
-      ]
+      ],
+      "shaft_min_mm": 11.1,
+      "surface_speed_max_m_s": 10.2,
+      "pressure_max_bar": 10
     },
     "applications": [
       "Hóa chất",
@@ -1154,6 +1348,11 @@
       "Trục quay"
     ],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt dầu, giới hạn làm việc P/S®-I (61) (trang PDF 27)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Klozure_Technical_Manual_KLZ%202-56_July2010_web_RevF.pdf#page=27",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® P/S®-I (Model 61) PTFE Shaft Seal",
         "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
@@ -1166,9 +1365,11 @@
       }
     ],
     "notes": [
-      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố.",
+      "Chạy khô: tốc độ bề mặt tối đa 3,5 m/s.",
+      "Hãng giới hạn theo đường kính ngoài phớt đến 508 mm, không ghi đường kính trục lớn nhất."
     ],
-    "updatedAt": "2026-11-18"
+    "updatedAt": "2026-12-09"
   },
   {
     "schemaVersion": 1,
@@ -1191,7 +1392,12 @@
       "applications": [
         "Hóa chất",
         "Trục quay"
-      ]
+      ],
+      "shaft_min_mm": 11.1,
+      "surface_speed_max_m_s": 10.2,
+      "pressure_max_bar": 0.48,
+      "temp_min_c": -85,
+      "temp_max_c": 204
     },
     "applications": [
       "Hóa chất",
@@ -1199,15 +1405,22 @@
     ],
     "sources": [
       {
+        "title": "Garlock — sổ tay phớt dầu, giới hạn làm việc 62 (trang PDF 28)",
+        "url": "https://legacy.garlock.com/sites/default/files/documents/en/Garlock_Klozure_Technical_Manual_KLZ%202-56_July2010_web_RevF.pdf#page=28",
+        "accessedAt": "2026-12-09"
+      },
+      {
         "title": "Nguồn chính — KLOZURE® Model 62 Machined PTFE Seal",
         "url": "https://legacy.garlock.com/en/downloads/garlock-klozure-technical-manual",
         "accessedAt": "2026-11-18"
       }
     ],
     "notes": [
-      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố.",
+      "Áp suất tối đa hãng in 7 psi (0,4 bar); 7 psi = 0,48 bar.",
+      "Hãng giới hạn theo đường kính ngoài phớt đến 508 mm, không ghi đường kính trục lớn nhất."
     ],
-    "updatedAt": "2026-11-18"
+    "updatedAt": "2026-12-09"
   },
   {
     "schemaVersion": 1,
@@ -1301,7 +1514,13 @@
         "Bơm ly tâm",
         "Dịch vụ sạch",
         "Môi chất mài mòn vừa"
-      ]
+      ],
+      "shaft_min_mm": 25.4,
+      "shaft_max_mm": 127,
+      "pressure_max_bar": 20,
+      "vacuum_max_mm_hg": 711,
+      "temp_max_c": 204,
+      "surface_speed_max_m_s": 25.4
     },
     "applications": [
       "Bơm ly tâm",
@@ -1309,6 +1528,11 @@
       "Môi chất mài mòn vừa"
     ],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt cơ khí, giới hạn làm việc GMP-I (trang PDF 28)",
+        "url": "https://www.garlock.com/userfiles/documents/products/Ga/rl/oc/k_/Kl/oz/ur/e_/Me/ch/Garlock_Klozure_Mechanical_Seal_Technical_Manual.pdf#page=28",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® GMP-I Single Cartridge Seal",
         "url": "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
@@ -1323,7 +1547,7 @@
     "notes": [
       "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-gmp-i.webp",
@@ -1349,7 +1573,7 @@
       "model": "GMP-II",
       "configuration": "Phớt mặt đôi cartridge, tĩnh và cân bằng",
       "shaft_min_mm": 25.4,
-      "shaft_max_mm": 101.6,
+      "shaft_max_mm": 127,
       "temp_max_c": 204,
       "pressure_max_bar": 20,
       "surface_speed_max_m_s": 25.4,
@@ -1368,6 +1592,11 @@
     ],
     "sources": [
       {
+        "title": "Garlock — sổ tay phớt cơ khí, giới hạn làm việc GMP-II (trang PDF 29)",
+        "url": "https://www.garlock.com/userfiles/documents/products/Ga/rl/oc/k_/Kl/oz/ur/e_/Me/ch/Garlock_Klozure_Mechanical_Seal_Technical_Manual.pdf#page=29",
+        "accessedAt": "2026-12-09"
+      },
+      {
         "title": "Nguồn chính — KLOZURE® GMP-II Double Cartridge Seal",
         "url": "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
         "accessedAt": "2026-11-18"
@@ -1379,9 +1608,10 @@
       }
     ],
     "notes": [
-      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố.",
+      "Bảng kích thước trong phụ lục sổ tay đi đến trục 5 in (127 mm)."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-gmp-ii.webp",
@@ -1609,13 +1839,24 @@
       "applications": [
         "Bơm ly tâm",
         "Môi chất loãng"
-      ]
+      ],
+      "shaft_min_mm": 9.5,
+      "shaft_max_mm": 76.2,
+      "pressure_max_bar": 10,
+      "vacuum_max_mm_hg": 711,
+      "temp_max_c": 204,
+      "surface_speed_max_m_s": 12.7
     },
     "applications": [
       "Bơm ly tâm",
       "Môi chất loãng"
     ],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt cơ khí, giới hạn làm việc PK (trang PDF 37)",
+        "url": "https://www.garlock.com/userfiles/documents/products/Ga/rl/oc/k_/Kl/oz/ur/e_/Me/ch/Garlock_Klozure_Mechanical_Seal_Technical_Manual.pdf#page=37",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® PK Component Seal",
         "url": "https://legacy.garlock.com/en/products/klozure-mechanical-seals",
@@ -1630,7 +1871,7 @@
     "notes": [
       "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-pk-seal.webp",
@@ -1658,13 +1899,24 @@
       "applications": [
         "Bơm bùn",
         "Môi chất mài mòn"
-      ]
+      ],
+      "shaft_min_mm": 20,
+      "shaft_max_mm": 180,
+      "pressure_max_bar": 20,
+      "temp_min_c": 0,
+      "temp_max_c": 154,
+      "surface_speed_max_m_s": 25.4
     },
     "applications": [
       "Bơm bùn",
       "Môi chất mài mòn"
     ],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt cơ khí, giới hạn làm việc GPA (trang PDF 35)",
+        "url": "https://www.garlock.com/userfiles/documents/products/Ga/rl/oc/k_/Kl/oz/ur/e_/Me/ch/Garlock_Klozure_Mechanical_Seal_Technical_Manual.pdf#page=35",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® GPA Slurry Seal",
         "url": "https://legacy.garlock.com/en/products/klozure-mechanical-seals",
@@ -1677,9 +1929,10 @@
       }
     ],
     "notes": [
-      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố.",
+      "Sổ tay in \"310°F (160°C)\" nhưng 310 °F = 154 °C; lấy mức thấp hơn."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-gpa-slurry-seal.webp",
@@ -1706,12 +1959,23 @@
       "configuration": "Rotary component seal",
       "applications": [
         "Bơm và thiết bị quay"
-      ]
+      ],
+      "shaft_min_mm": 12.7,
+      "shaft_max_mm": 117.5,
+      "pressure_max_bar": 17,
+      "temp_min_c": -30,
+      "temp_max_c": 204,
+      "surface_speed_max_m_s": 25.4
     },
     "applications": [
       "Bơm và thiết bị quay"
     ],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt cơ khí, giới hạn làm việc Style 10 (trang PDF 39)",
+        "url": "https://www.garlock.com/userfiles/documents/products/Ga/rl/oc/k_/Kl/oz/ur/e_/Me/ch/Garlock_Klozure_Mechanical_Seal_Technical_Manual.pdf#page=39",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Style 10 Rotary Component Seal",
         "url": "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
@@ -1724,9 +1988,10 @@
       }
     ],
     "notes": [
-      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố.",
+      "Áp suất 17 bar khi lắp trong; lắp ngoài tối đa 3 bar."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-style-10.webp",
@@ -1753,12 +2018,22 @@
       "configuration": "Outside-mounted component seal",
       "applications": [
         "Bơm và thiết bị quay"
-      ]
+      ],
+      "shaft_min_mm": 19.05,
+      "shaft_max_mm": 101.6,
+      "pressure_max_bar": 10,
+      "temp_max_c": 204,
+      "surface_speed_max_m_s": 12.7
     },
     "applications": [
       "Bơm và thiết bị quay"
     ],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt cơ khí, giới hạn làm việc Style 16 (trang PDF 40)",
+        "url": "https://www.garlock.com/userfiles/documents/products/Ga/rl/oc/k_/Kl/oz/ur/e_/Me/ch/Garlock_Klozure_Mechanical_Seal_Technical_Manual.pdf#page=40",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Style 16 Outside-Mounted Component Seal",
         "url": "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
@@ -1773,7 +2048,7 @@
     "notes": [
       "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-style-16.webp",
@@ -1800,12 +2075,23 @@
       "configuration": "Rotary component seal",
       "applications": [
         "Bơm và thiết bị quay"
-      ]
+      ],
+      "shaft_min_mm": 19.05,
+      "shaft_max_mm": 101.6,
+      "pressure_max_bar": 20,
+      "vacuum_max_mm_hg": 750,
+      "temp_max_c": 204,
+      "surface_speed_max_m_s": 25.4
     },
     "applications": [
       "Bơm và thiết bị quay"
     ],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt cơ khí, giới hạn làm việc Style 60 (trang PDF 41)",
+        "url": "https://www.garlock.com/userfiles/documents/products/Ga/rl/oc/k_/Kl/oz/ur/e_/Me/ch/Garlock_Klozure_Mechanical_Seal_Technical_Manual.pdf#page=41",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Style 60 Rotary Component Seal",
         "url": "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
@@ -1820,7 +2106,7 @@
     "notes": [
       "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-style-60.webp",
@@ -1848,13 +2134,24 @@
       "applications": [
         "Nhiệt độ cao",
         "Bơm và thiết bị quay"
-      ]
+      ],
+      "shaft_min_mm": 19.05,
+      "shaft_max_mm": 101.6,
+      "pressure_max_bar": 20,
+      "vacuum_max_mm_hg": 750,
+      "temp_max_c": 425,
+      "surface_speed_max_m_s": 25.4
     },
     "applications": [
       "Nhiệt độ cao",
       "Bơm và thiết bị quay"
     ],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt cơ khí, giới hạn làm việc Style 65 (trang PDF 42)",
+        "url": "https://www.garlock.com/userfiles/documents/products/Ga/rl/oc/k_/Kl/oz/ur/e_/Me/ch/Garlock_Klozure_Mechanical_Seal_Technical_Manual.pdf#page=42",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Style 65 High-Temperature Metal Bellows Rotary",
         "url": "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
@@ -1869,7 +2166,7 @@
     "notes": [
       "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-style-65.webp",
@@ -1896,12 +2193,24 @@
       "configuration": "Rotary component seal",
       "applications": [
         "Bơm và thiết bị quay"
-      ]
+      ],
+      "shaft_min_mm": 25.4,
+      "shaft_max_mm": 101.6,
+      "pressure_max_bar": 28,
+      "vacuum_max_mm_hg": 700,
+      "temp_min_c": -30,
+      "temp_max_c": 204,
+      "surface_speed_max_m_s": 25.4
     },
     "applications": [
       "Bơm và thiết bị quay"
     ],
     "sources": [
+      {
+        "title": "Garlock — sổ tay phớt cơ khí, giới hạn làm việc Style 80 (trang PDF 38)",
+        "url": "https://www.garlock.com/userfiles/documents/products/Ga/rl/oc/k_/Kl/oz/ur/e_/Me/ch/Garlock_Klozure_Mechanical_Seal_Technical_Manual.pdf#page=38",
+        "accessedAt": "2026-12-09"
+      },
       {
         "title": "Nguồn chính — KLOZURE® Style 80 Rotary Component Seal",
         "url": "https://www.garlock.com/manuals/garlock-klozure-mechanical-seal-technical-manual",
@@ -1914,9 +2223,10 @@
       }
     ],
     "notes": [
-      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố.",
+      "Nhiệt độ theo O-ring: FKM −30…204 °C (dải hiển thị), EPR −55…150 °C, Kalrez −20…260 °C."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-style-80.webp",
@@ -1958,7 +2268,8 @@
         "Plunger",
         "Máy ép",
         "Bơm chuyển dịch"
-      ]
+      ],
+      "temp_max_c": 260
     },
     "applications": [
       "Xi lanh thủy lực",
@@ -1971,6 +2282,11 @@
     ],
     "sources": [
       {
+        "title": "Garlock — sổ tay phớt thủy lực, giới hạn làm việc CHEVRON® V-Ring (trang PDF 6)",
+        "url": "https://www.garlock.com/userfiles/documents/products/ga/rl/oc/k_/hy/dr/au/li/c_/te/garlock_hydraulic_technicalmanual.pdf#page=6",
+        "accessedAt": "2026-12-09"
+      },
+      {
         "title": "Nguồn chính — Garlock CHEVRON® V-Ring Packing",
         "url": "https://legacy.garlock.com/en/products/chevron-v-ring-packing",
         "accessedAt": "2026-11-18"
@@ -1982,9 +2298,10 @@
       }
     ],
     "notes": [
-      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố."
+      "Dữ liệu mới tổng hợp từ tài liệu hãng; cần kỹ thuật KIDUCO duyệt trước khi công bố.",
+      "260 °C là mức cao nhất của dòng (PTFE 7500 / 7600 và silicone 8455); các style khác thấp hơn, xem bảng chọn theo style trong sổ tay. Sổ tay không cho áp suất bằng số."
     ],
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-09",
     "images": [
       {
         "file": "assets/seal/garlock-chevron-v-ring.webp",

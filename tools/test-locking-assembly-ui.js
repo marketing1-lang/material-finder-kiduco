@@ -88,6 +88,12 @@ async function run() {
       await set('lockingAssemblyBrand', 'KTR'); await set('lockingAssemblyTorque', '2000000'); out.torque2m = names(); await reset();
       await set('lockingAssemblyBrand', 'KTR'); await set('lockingAssemblyTemperature', '161'); out.temp161 = cards().length; await reset();
       await set('lockingAssemblyAxial', 'false'); await set('lockingAssemblyBrand', 'KTR'); out.ktrNoShift = cards().length; await reset();
+      await set('lockingAssemblyBrand', 'MAV'); await set('lockingAssemblyShaft', '50'); await set('lockingAssemblyTorque', '3000');
+      const sizedCard = cards().find(item => item.dataset.productId === 'mav-2500');
+      out.sized = { mav3505: cards().some(item => item.dataset.productId === 'mav-3505'), fit: sizedCard?.querySelector('.nozzle-limits').textContent };
+      sizedCard.querySelector('.material-image').click(); await wait(300);
+      out.sized.highlight = [...host.querySelectorAll('#lockingAssemblyDetailDialog tr.is-highlight')].map(row => row.cells[0].textContent);
+      host.querySelector('[data-locking-assembly-close]').click(); await reset();
       out.afterReset = cards().length;
       const card = cards().find(item => item.dataset.productId === 'ktr-clampex-ktr-100');
       card.querySelector('.material-image').click(); await wait(300);
@@ -132,8 +138,11 @@ async function run() {
   assert.deepEqual(result.torque2m, ['CLAMPEX® KTR 100', 'CLAMPEX® KTR 620'], '2,000,000 Nm keeps only families with sufficient published maximum');
   assert.equal(result.temp161, 0, 'unknown or insufficient temperature limits do not pass');
   assert.equal(result.ktrNoShift, 5, 'KTR axial-shift false filter');
+  assert.equal(result.sized.mav3505, false, 'MAV 3505 has a 50 mm size but only 660 Nm');
+  assert.match(result.sized.fit, /50 x 90/, 'card names the size that meets shaft and torque');
+  assert.deepEqual(result.sized.highlight, ['50 x 90'], 'detail highlights only the fitting size');
   assert.equal(result.afterReset, database.length, 'global reset clears locking assembly criteria');
-  assert.deepEqual(result.detail.sections, ['Nhận dạng', 'Thông số lựa chọn', 'Đặc điểm và ứng dụng', 'Nguồn dữ liệu']);
+  assert.deepEqual(result.detail.sections, ['Nhận dạng', 'Thông số lựa chọn', 'Bảng kích thước và mô-men', 'Đặc điểm và ứng dụng', 'Nguồn dữ liệu']);
   assert.equal(result.detail.open, true);
   assert.equal(result.detail.frame, true);
   assert.match(result.detail.torque, /260.*3[.]017[.]100 Nm/);

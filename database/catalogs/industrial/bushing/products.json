@@ -22889,7 +22889,128 @@
       "material_group": "solid-lubricant-bronze",
       "material_group_label": "Hợp kim đồng chèn chất bôi trơn rắn",
       "lubrication": null,
-      "operating_limits": [],
+      "operating_limits": [
+        {
+          "lubrication": "CNP-JDB-10 · khô",
+          "lub_class": "dry",
+          "p_max_mpa": 100,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.4,
+          "pv_max": 3.8,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-10 · dầu",
+          "lub_class": "lubricated",
+          "p_max_mpa": 100,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.5,
+          "pv_max": 3.8,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-20",
+          "lub_class": null,
+          "p_max_mpa": 60,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 2,
+          "pv_max": 0.5,
+          "temp_c": {
+            "min": null,
+            "max": 350
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-30",
+          "lub_class": null,
+          "p_max_mpa": 70,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 2,
+          "pv_max": 0.6,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-40",
+          "lub_class": null,
+          "p_max_mpa": 250,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.1,
+          "pv_max": 2.5,
+          "temp_c": {
+            "min": null,
+            "max": 350
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-50",
+          "lub_class": null,
+          "p_max_mpa": 60,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.5,
+          "pv_max": 0.8,
+          "temp_c": {
+            "min": null,
+            "max": 400
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        }
+      ],
       "dimensions_mm": {
         "d": null,
         "D": null,
@@ -23121,7 +23242,128 @@
       "material_group": "solid-lubricant-bronze",
       "material_group_label": "Hợp kim đồng chèn chất bôi trơn rắn",
       "lubrication": null,
-      "operating_limits": [],
+      "operating_limits": [
+        {
+          "lubrication": "CNP-JDB-10 · khô",
+          "lub_class": "dry",
+          "p_max_mpa": 100,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.4,
+          "pv_max": 3.8,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-10 · dầu",
+          "lub_class": "lubricated",
+          "p_max_mpa": 100,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.5,
+          "pv_max": 3.8,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-20",
+          "lub_class": null,
+          "p_max_mpa": 60,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 2,
+          "pv_max": 0.5,
+          "temp_c": {
+            "min": null,
+            "max": 350
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-30",
+          "lub_class": null,
+          "p_max_mpa": 70,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 2,
+          "pv_max": 0.6,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-40",
+          "lub_class": null,
+          "p_max_mpa": 250,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.1,
+          "pv_max": 2.5,
+          "temp_c": {
+            "min": null,
+            "max": 350
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-50",
+          "lub_class": null,
+          "p_max_mpa": 60,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.5,
+          "pv_max": 0.8,
+          "temp_c": {
+            "min": null,
+            "max": 400
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        }
+      ],
       "dimensions_mm": {
         "d": null,
         "D": null,
@@ -23652,7 +23894,128 @@
       "material_group": "solid-lubricant-bronze",
       "material_group_label": "Hợp kim đồng chèn chất bôi trơn rắn",
       "lubrication": null,
-      "operating_limits": [],
+      "operating_limits": [
+        {
+          "lubrication": "CNP-JDB-10 · khô",
+          "lub_class": "dry",
+          "p_max_mpa": 100,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.4,
+          "pv_max": 3.8,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-10 · dầu",
+          "lub_class": "lubricated",
+          "p_max_mpa": 100,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.5,
+          "pv_max": 3.8,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-20",
+          "lub_class": null,
+          "p_max_mpa": 60,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 2,
+          "pv_max": 0.5,
+          "temp_c": {
+            "min": null,
+            "max": 350
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-30",
+          "lub_class": null,
+          "p_max_mpa": 70,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 2,
+          "pv_max": 0.6,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-40",
+          "lub_class": null,
+          "p_max_mpa": 250,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.1,
+          "pv_max": 2.5,
+          "temp_c": {
+            "min": null,
+            "max": 350
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-50",
+          "lub_class": null,
+          "p_max_mpa": 60,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.5,
+          "pv_max": 0.8,
+          "temp_c": {
+            "min": null,
+            "max": 400
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        }
+      ],
       "dimensions_mm": {
         "d": null,
         "D": null,
@@ -23944,7 +24307,128 @@
       "material_group": "solid-lubricant-bronze",
       "material_group_label": "Hợp kim đồng chèn chất bôi trơn rắn",
       "lubrication": null,
-      "operating_limits": [],
+      "operating_limits": [
+        {
+          "lubrication": "CNP-JDB-10 · khô",
+          "lub_class": "dry",
+          "p_max_mpa": 100,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.4,
+          "pv_max": 3.8,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-10 · dầu",
+          "lub_class": "lubricated",
+          "p_max_mpa": 100,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.5,
+          "pv_max": 3.8,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-20",
+          "lub_class": null,
+          "p_max_mpa": 60,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 2,
+          "pv_max": 0.5,
+          "temp_c": {
+            "min": null,
+            "max": 350
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-30",
+          "lub_class": null,
+          "p_max_mpa": 70,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 2,
+          "pv_max": 0.6,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-40",
+          "lub_class": null,
+          "p_max_mpa": 250,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.1,
+          "pv_max": 2.5,
+          "temp_c": {
+            "min": null,
+            "max": 350
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-50",
+          "lub_class": null,
+          "p_max_mpa": 60,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.5,
+          "pv_max": 0.8,
+          "temp_c": {
+            "min": null,
+            "max": 400
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        }
+      ],
       "dimensions_mm": {
         "d": null,
         "D": null,
@@ -24335,7 +24819,128 @@
       "material_group": "solid-lubricant-bronze",
       "material_group_label": "Hợp kim đồng chèn chất bôi trơn rắn",
       "lubrication": null,
-      "operating_limits": [],
+      "operating_limits": [
+        {
+          "lubrication": "CNP-JDB-10 · khô",
+          "lub_class": "dry",
+          "p_max_mpa": 100,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.4,
+          "pv_max": 3.8,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-10 · dầu",
+          "lub_class": "lubricated",
+          "p_max_mpa": 100,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.5,
+          "pv_max": 3.8,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-20",
+          "lub_class": null,
+          "p_max_mpa": 60,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 2,
+          "pv_max": 0.5,
+          "temp_c": {
+            "min": null,
+            "max": 350
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-30",
+          "lub_class": null,
+          "p_max_mpa": 70,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 2,
+          "pv_max": 0.6,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-40",
+          "lub_class": null,
+          "p_max_mpa": 250,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.1,
+          "pv_max": 2.5,
+          "temp_c": {
+            "min": null,
+            "max": 350
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-50",
+          "lub_class": null,
+          "p_max_mpa": 60,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.5,
+          "pv_max": 0.8,
+          "temp_c": {
+            "min": null,
+            "max": 400
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        }
+      ],
       "dimensions_mm": {
         "d": {
           "min": 30,
@@ -24574,7 +25179,128 @@
       "material_group": "solid-lubricant-bronze",
       "material_group_label": "Hợp kim đồng chèn chất bôi trơn rắn",
       "lubrication": null,
-      "operating_limits": [],
+      "operating_limits": [
+        {
+          "lubrication": "CNP-JDB-10 · khô",
+          "lub_class": "dry",
+          "p_max_mpa": 100,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.4,
+          "pv_max": 3.8,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-10 · dầu",
+          "lub_class": "lubricated",
+          "p_max_mpa": 100,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.5,
+          "pv_max": 3.8,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-20",
+          "lub_class": null,
+          "p_max_mpa": 60,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 2,
+          "pv_max": 0.5,
+          "temp_c": {
+            "min": null,
+            "max": 350
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-30",
+          "lub_class": null,
+          "p_max_mpa": 70,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 2,
+          "pv_max": 0.6,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-40",
+          "lub_class": null,
+          "p_max_mpa": 250,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.1,
+          "pv_max": 2.5,
+          "temp_c": {
+            "min": null,
+            "max": 350
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-50",
+          "lub_class": null,
+          "p_max_mpa": 60,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.5,
+          "pv_max": 0.8,
+          "temp_c": {
+            "min": null,
+            "max": 400
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        }
+      ],
       "dimensions_mm": {
         "d": {
           "min": 30,
@@ -24937,7 +25663,128 @@
       "material_group": "solid-lubricant-bronze",
       "material_group_label": "Hợp kim đồng chèn chất bôi trơn rắn",
       "lubrication": null,
-      "operating_limits": [],
+      "operating_limits": [
+        {
+          "lubrication": "CNP-JDB-10 · khô",
+          "lub_class": "dry",
+          "p_max_mpa": 100,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.4,
+          "pv_max": 3.8,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-10 · dầu",
+          "lub_class": "lubricated",
+          "p_max_mpa": 100,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.5,
+          "pv_max": 3.8,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-20",
+          "lub_class": null,
+          "p_max_mpa": 60,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 2,
+          "pv_max": 0.5,
+          "temp_c": {
+            "min": null,
+            "max": 350
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-30",
+          "lub_class": null,
+          "p_max_mpa": 70,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 2,
+          "pv_max": 0.6,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-40",
+          "lub_class": null,
+          "p_max_mpa": 250,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.1,
+          "pv_max": 2.5,
+          "temp_c": {
+            "min": null,
+            "max": 350
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-50",
+          "lub_class": null,
+          "p_max_mpa": 60,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.5,
+          "pv_max": 0.8,
+          "temp_c": {
+            "min": null,
+            "max": 400
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        }
+      ],
       "dimensions_mm": {
         "d": {
           "min": 10,
@@ -26667,7 +27514,128 @@
       "material_group": "solid-lubricant-bronze",
       "material_group_label": "Hợp kim đồng chèn chất bôi trơn rắn",
       "lubrication": null,
-      "operating_limits": [],
+      "operating_limits": [
+        {
+          "lubrication": "CNP-JDB-10 · khô",
+          "lub_class": "dry",
+          "p_max_mpa": 100,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.4,
+          "pv_max": 3.8,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-10 · dầu",
+          "lub_class": "lubricated",
+          "p_max_mpa": 100,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.5,
+          "pv_max": 3.8,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-20",
+          "lub_class": null,
+          "p_max_mpa": 60,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 2,
+          "pv_max": 0.5,
+          "temp_c": {
+            "min": null,
+            "max": 350
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-30",
+          "lub_class": null,
+          "p_max_mpa": 70,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 2,
+          "pv_max": 0.6,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-40",
+          "lub_class": null,
+          "p_max_mpa": 250,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.1,
+          "pv_max": 2.5,
+          "temp_c": {
+            "min": null,
+            "max": 350
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-50",
+          "lub_class": null,
+          "p_max_mpa": 60,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.5,
+          "pv_max": 0.8,
+          "temp_c": {
+            "min": null,
+            "max": 400
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        }
+      ],
       "dimensions_mm": {
         "d": {
           "min": 24,
@@ -27233,7 +28201,128 @@
       "material_group": "solid-lubricant-bronze",
       "material_group_label": "Hợp kim đồng chèn chất bôi trơn rắn",
       "lubrication": null,
-      "operating_limits": [],
+      "operating_limits": [
+        {
+          "lubrication": "CNP-JDB-10 · khô",
+          "lub_class": "dry",
+          "p_max_mpa": 100,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.4,
+          "pv_max": 3.8,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-10 · dầu",
+          "lub_class": "lubricated",
+          "p_max_mpa": 100,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.5,
+          "pv_max": 3.8,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-20",
+          "lub_class": null,
+          "p_max_mpa": 60,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 2,
+          "pv_max": 0.5,
+          "temp_c": {
+            "min": null,
+            "max": 350
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-30",
+          "lub_class": null,
+          "p_max_mpa": 70,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 2,
+          "pv_max": 0.6,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-40",
+          "lub_class": null,
+          "p_max_mpa": 250,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.1,
+          "pv_max": 2.5,
+          "temp_c": {
+            "min": null,
+            "max": 350
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-50",
+          "lub_class": null,
+          "p_max_mpa": 60,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.5,
+          "pv_max": 0.8,
+          "temp_c": {
+            "min": null,
+            "max": 400
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        }
+      ],
       "dimensions_mm": {
         "d": {
           "min": 12,
@@ -27464,7 +28553,128 @@
       "material_group": "solid-lubricant-bronze",
       "material_group_label": "Hợp kim đồng chèn chất bôi trơn rắn",
       "lubrication": null,
-      "operating_limits": [],
+      "operating_limits": [
+        {
+          "lubrication": "CNP-JDB-10 · khô",
+          "lub_class": "dry",
+          "p_max_mpa": 100,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.4,
+          "pv_max": 3.8,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-10 · dầu",
+          "lub_class": "lubricated",
+          "p_max_mpa": 100,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.5,
+          "pv_max": 3.8,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-20",
+          "lub_class": null,
+          "p_max_mpa": 60,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 2,
+          "pv_max": 0.5,
+          "temp_c": {
+            "min": null,
+            "max": 350
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-30",
+          "lub_class": null,
+          "p_max_mpa": 70,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 2,
+          "pv_max": 0.6,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-40",
+          "lub_class": null,
+          "p_max_mpa": 250,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.1,
+          "pv_max": 2.5,
+          "temp_c": {
+            "min": null,
+            "max": 350
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-50",
+          "lub_class": null,
+          "p_max_mpa": 60,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.5,
+          "pv_max": 0.8,
+          "temp_c": {
+            "min": null,
+            "max": 400
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        }
+      ],
       "dimensions_mm": {
         "d": {
           "min": 10.2,
@@ -27959,7 +29169,128 @@
       "material_group": "solid-lubricant-bronze",
       "material_group_label": "Hợp kim đồng chèn chất bôi trơn rắn",
       "lubrication": null,
-      "operating_limits": [],
+      "operating_limits": [
+        {
+          "lubrication": "CNP-JDB-10 · khô",
+          "lub_class": "dry",
+          "p_max_mpa": 100,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.4,
+          "pv_max": 3.8,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-10 · dầu",
+          "lub_class": "lubricated",
+          "p_max_mpa": 100,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.5,
+          "pv_max": 3.8,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-20",
+          "lub_class": null,
+          "p_max_mpa": 60,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 2,
+          "pv_max": 0.5,
+          "temp_c": {
+            "min": null,
+            "max": 350
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-30",
+          "lub_class": null,
+          "p_max_mpa": 70,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 2,
+          "pv_max": 0.6,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-40",
+          "lub_class": null,
+          "p_max_mpa": 250,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.1,
+          "pv_max": 2.5,
+          "temp_c": {
+            "min": null,
+            "max": 350
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-50",
+          "lub_class": null,
+          "p_max_mpa": 60,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.5,
+          "pv_max": 0.8,
+          "temp_c": {
+            "min": null,
+            "max": 400
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        }
+      ],
       "dimensions_mm": {
         "d": {
           "min": 10,
@@ -29239,7 +30570,128 @@
       "material_group": "solid-lubricant-bronze",
       "material_group_label": "Hợp kim đồng chèn chất bôi trơn rắn",
       "lubrication": null,
-      "operating_limits": [],
+      "operating_limits": [
+        {
+          "lubrication": "CNP-JDB-10 · khô",
+          "lub_class": "dry",
+          "p_max_mpa": 100,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.4,
+          "pv_max": 3.8,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-10 · dầu",
+          "lub_class": "lubricated",
+          "p_max_mpa": 100,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.5,
+          "pv_max": 3.8,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-20",
+          "lub_class": null,
+          "p_max_mpa": 60,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 2,
+          "pv_max": 0.5,
+          "temp_c": {
+            "min": null,
+            "max": 350
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-30",
+          "lub_class": null,
+          "p_max_mpa": 70,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 2,
+          "pv_max": 0.6,
+          "temp_c": {
+            "min": null,
+            "max": 300
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-40",
+          "lub_class": null,
+          "p_max_mpa": 250,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.1,
+          "pv_max": 2.5,
+          "temp_c": {
+            "min": null,
+            "max": 350
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        },
+        {
+          "lubrication": "CNP-JDB-50",
+          "lub_class": null,
+          "p_max_mpa": 60,
+          "p_static_max_mpa": null,
+          "v_max_m_s": 0.5,
+          "pv_max": 0.8,
+          "temp_c": {
+            "min": null,
+            "max": 400
+          },
+          "friction": null,
+          "literal": [
+            "Chỉ áp dụng khi đã xác nhận đúng cấp vật liệu này. Số trên trang KIDUCO (nhà phân phối) — cần hãng xác nhận."
+          ],
+          "source": {
+            "title": "Bạc đồng tự bôi trơn CNP-JDB (Solid Self Lubricating Bearings)",
+            "url": "https://www.kiduco.com.vn/bac-dong-tu-boi-tron-cnp-jdb-solid-self-lubricating-bearings"
+          }
+        }
+      ],
       "dimensions_mm": {
         "d": {
           "min": 8,
@@ -121595,7 +123047,146 @@
       "material_group": "solid-lubricant-bronze",
       "material_group_label": "Hợp kim đồng chèn chất bôi trơn rắn",
       "lubrication": null,
-      "operating_limits": [],
+      "operating_limits": [
+        {
+          "lubrication": "DB B/11 (nút graphite)",
+          "lub_class": null,
+          "p_max_mpa": 70,
+          "p_static_max_mpa": 140,
+          "v_max_m_s": 0.5,
+          "pv_max": 1,
+          "temp_c": {
+            "min": -50,
+            "max": 250
+          },
+          "friction": "0.05 - 0.18 (khô)",
+          "literal": [
+            "Hợp kim C93200"
+          ],
+          "source": {
+            "title": "GGB-DB Data Sheet",
+            "url": "https://www.ggbearings.com/sites/default/files/2024-10/GGB-DB-Cast-Bronze-Bushings-with-Solid-Lubricant-Inserts-Datasheet.pdf",
+            "page": 2,
+            "notes": "Ấn bản 003 · 2023-01",
+            "accessedAt": "2026-11-30"
+          }
+        },
+        {
+          "lubrication": "DB B/16 (nút PTFE)",
+          "lub_class": null,
+          "p_max_mpa": 70,
+          "p_static_max_mpa": 140,
+          "v_max_m_s": 0.5,
+          "pv_max": 1,
+          "temp_c": {
+            "min": -50,
+            "max": 180
+          },
+          "friction": "0.05 - 0.18 (khô)",
+          "literal": [
+            "Hợp kim C93200"
+          ],
+          "source": {
+            "title": "GGB-DB Data Sheet",
+            "url": "https://www.ggbearings.com/sites/default/files/2024-10/GGB-DB-Cast-Bronze-Bushings-with-Solid-Lubricant-Inserts-Datasheet.pdf",
+            "page": 2,
+            "notes": "Ấn bản 003 · 2023-01",
+            "accessedAt": "2026-11-30"
+          }
+        },
+        {
+          "lubrication": "DB C/11 (nút graphite)",
+          "lub_class": null,
+          "p_max_mpa": 200,
+          "p_static_max_mpa": 350,
+          "v_max_m_s": 0.5,
+          "pv_max": 1,
+          "temp_c": {
+            "min": -50,
+            "max": 320
+          },
+          "friction": "0.05 - 0.18 (khô)",
+          "literal": [
+            "Hợp kim C95500"
+          ],
+          "source": {
+            "title": "GGB-DB Data Sheet",
+            "url": "https://www.ggbearings.com/sites/default/files/2024-10/GGB-DB-Cast-Bronze-Bushings-with-Solid-Lubricant-Inserts-Datasheet.pdf",
+            "page": 2,
+            "notes": "Ấn bản 003 · 2023-01",
+            "accessedAt": "2026-11-30"
+          }
+        },
+        {
+          "lubrication": "DB C/16 (nút PTFE)",
+          "lub_class": null,
+          "p_max_mpa": 200,
+          "p_static_max_mpa": 350,
+          "v_max_m_s": 0.5,
+          "pv_max": 1,
+          "temp_c": {
+            "min": -50,
+            "max": 180
+          },
+          "friction": "0.05 - 0.18 (khô)",
+          "literal": [
+            "Hợp kim C95500"
+          ],
+          "source": {
+            "title": "GGB-DB Data Sheet",
+            "url": "https://www.ggbearings.com/sites/default/files/2024-10/GGB-DB-Cast-Bronze-Bushings-with-Solid-Lubricant-Inserts-Datasheet.pdf",
+            "page": 2,
+            "notes": "Ấn bản 003 · 2023-01",
+            "accessedAt": "2026-11-30"
+          }
+        },
+        {
+          "lubrication": "DB D/11 (nút graphite)",
+          "lub_class": null,
+          "p_max_mpa": 250,
+          "p_static_max_mpa": 400,
+          "v_max_m_s": 0.5,
+          "pv_max": 1.5,
+          "temp_c": {
+            "min": -50,
+            "max": 350
+          },
+          "friction": "0.05 - 0.18 (khô)",
+          "literal": [
+            "Hợp kim C86300"
+          ],
+          "source": {
+            "title": "GGB-DB Data Sheet",
+            "url": "https://www.ggbearings.com/sites/default/files/2024-10/GGB-DB-Cast-Bronze-Bushings-with-Solid-Lubricant-Inserts-Datasheet.pdf",
+            "page": 2,
+            "notes": "Ấn bản 003 · 2023-01",
+            "accessedAt": "2026-11-30"
+          }
+        },
+        {
+          "lubrication": "DB D/16 (nút PTFE)",
+          "lub_class": null,
+          "p_max_mpa": 250,
+          "p_static_max_mpa": 400,
+          "v_max_m_s": 0.5,
+          "pv_max": 1.5,
+          "temp_c": {
+            "min": -50,
+            "max": 180
+          },
+          "friction": "0.05 - 0.18 (khô)",
+          "literal": [
+            "Hợp kim C86300"
+          ],
+          "source": {
+            "title": "GGB-DB Data Sheet",
+            "url": "https://www.ggbearings.com/sites/default/files/2024-10/GGB-DB-Cast-Bronze-Bushings-with-Solid-Lubricant-Inserts-Datasheet.pdf",
+            "page": 2,
+            "notes": "Ấn bản 003 · 2023-01",
+            "accessedAt": "2026-11-30"
+          }
+        }
+      ],
       "dimensions_mm": {
         "d": {
           "min": 10,
