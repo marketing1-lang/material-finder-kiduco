@@ -3,7 +3,7 @@
 /*
  * Dựng catalog Động cơ & hộp số giảm tốc từ hồ sơ đã bóc (database/_incoming/gear-motor/) — một chiều:
  *   node tools/build-gear-motor-catalog.js
- * Vào: samyang-catalogues.json, samyang-outline-tables.json (Hypo Max, Gear Box, CTW, Screw Jack), hyundai-motors.json, marzorati-bevel-gearboxes.json, kiduco-pages.json, gear-motor-images.json (nếu có)
+ * Vào: samyang-catalogues.json, samyang-outline-tables.json (Hypo Max, Gear Box, CTW, Screw Jack), hyundai-motors.json, marzorati-bevel-gearboxes.json, teco-catalogues.json, kiduco-pages.json, gear-motor-images.json (nếu có)
  *      + 6 bản ghi Samyang cũ (giữ ID, giữ dải / ứng dụng cũ khi chưa có bảng chọn mới).
  * Ra:  database/catalogs/industrial/gear-motor/products.json.
  * Thiết kế: docs/superpowers/specs/2026-11-30-gear-motor-design.md. Không suy diễn; HP → kW ghi "quy đổi".
@@ -243,8 +243,70 @@ function marzoratiRecords() {
   return [fam('ra', 'RA', 'RA'), fam('nra', 'NRA', 'NRA'), hyg];
 }
 
+/* ---------- TECO (catalogue Motovario — công ty con của TECO — đăng trên industrialproducts.teco.com.tw) ---------- */
+const TECO_PAGE = 'https://industrialproducts.teco.com.tw/en/Products/Gear+Reducer/';
+function tecoRecords() {
+  const tc = read(path.join(IN, 'teco-catalogues.json'));
+  const src = (s, page, title) => ({ title: `TECO — ${title}`, url: s.url, document: s.document, ...(page ? { page } : {}), accessedAt: tc.retrievedAt, notes: 'Catalogue in tên Motovario (công ty con của TECO), tải từ trang sản phẩm TECO.' });
+  const web = (slug, title) => ({ title: `TECO — ${title} (trang sản phẩm)`, url: TECO_PAGE + slug, accessedAt: tc.retrievedAt });
+  const sizeOf = (t) => t.replace(/^HA31\+|^HW0\d0\+/, '').split('/')[0];
+  const FR = { b: ['Fr2 (a) (N)', 'Fr2 (b) (N)'], h: ['Fr2 (N)'], vsf: ['Fr2 (N)'] };
+  const COND = {
+    b: 'Bảng chọn động cơ giảm tốc của hãng theo công suất động cơ: n2 tốc độ ra, M2 mô-men ra, f.s. hệ số làm việc của tổ hợp (catalogue: luôn kiểm tra f.s. theo tải, giờ chạy, số lần khởi động — trang PDF 10). Fr2 (a) cho kiểu trục ra FD, FS, FP, SD, SS, SP, UC, UD, US, UP; Fr2 (b) cho FC, FL, FM, SC, SL, SM, UL, UM và B083UC Ø45 (trang PDF 101). Điểm gợi ý trong app chỉ lấy tổ hợp f.s. ≥ 1,0.',
+    h: 'Bảng chọn động cơ giảm tốc của hãng theo công suất động cơ: n2 tốc độ ra, M2 mô-men ra, f.s. hệ số làm việc của tổ hợp (catalogue: luôn kiểm tra f.s. theo tải, giờ chạy, số lần khởi động — trang PDF 12), Fr2 tải hướng kính cho phép trên trục ra. Điểm gợi ý trong app chỉ lấy tổ hợp f.s. ≥ 1,0.',
+    vsf: 'Bảng chọn động cơ giảm tốc trục vít của hãng theo công suất động cơ: n2 tốc độ ra, M2 mô-men ra, f.s. hệ số làm việc (kiểm tra theo trang PDF 7), Fr2 tải hướng kính cho phép trên trục ra ("/" là catalogue không ghi). Mã ghép "NMRV025/030" là hai cấp trục vít; "HA31+NMRV…" và "HW0x0+NMRV-P…" có cấp đầu bánh răng. Điểm gợi ý trong app chỉ lấy tổ hợp f.s. ≥ 1,0.'
+  };
+  const fam = ({ id, key, test, name, kind, gear_type, webSlug, webTitle, notes = [] }) => {
+    const s = tc.series[key];
+    const rows = s.rows.filter((r) => test(r.type));
+    const kws = uniqSort(rows.map((r) => r.power_kw));
+    const tables = kws.map((kw) => {
+      const rs = rows.filter((r) => r.power_kw === kw);
+      return { title: `Bảng chọn ${rs[0].power_text}`, page: rs[0].page, document: s.document, columns: ['n2 (v/ph)', 'M2 (N·m)', 'f.s.', 'i', 'Mã hộp số', 'Động cơ', ...FR[key]], rows: rs.map((r) => r.raw) };
+    });
+    const pts = rows.filter((r) => r.service_factor >= 1).map((r) => ({ power_kw: r.power_kw, ratio: r.ratio, frame: r.type, motor: r.motor, output_rpm: r.n2_rpm, torque_nm: r.m2_nm, service_factor: r.service_factor, page: r.page }));
+    const sizes = [...new Set(rows.map((r) => sizeOf(r.type)))].sort((a, b) => a.localeCompare(b, 'en', { numeric: true }));
+    const pages = uniqSort(rows.map((r) => r.page));
+    return { schemaVersion: 1, id, categoryId: 'gear-motor', brandId: 'teco', name, status: 'needs-review',
+      specifications: { product_level: 'family', kind, gear_type, model_range: sizes.join(' · '), power_kw: range(kws), ratio: range(rows.map((r) => r.ratio)),
+        torque_nm: range(rows.map((r) => r.m2_nm)), selection_kind: 'selection', selection_conditions: COND[key], selection_points: pts, tables,
+        literal: null, research: { incoming: `teco-catalogues.json#series.${key}`, rows: rows.length, rows_below_sf1: rows.length - pts.length } },
+      applications: [], sources: [src(s, pages[0], `${s.title}, bảng chọn trang ${pages[0]}–${pages[pages.length - 1]}`), web(webSlug, webTitle)],
+      notes: [`Bảng chọn có ${rows.length} tổ hợp; ${rows.length - pts.length} tổ hợp có f.s. < 1,0 vẫn ghi trong bảng nhưng không dùng để gợi ý cỡ.`, 'Catalogue năm 2016; hỏi TECO / Motovario xác nhận mã còn sản xuất trước khi báo giá.', ...notes],
+      updatedAt: '2026-12-09', images: [] };
+  };
+  const recs = [
+    fam({ id: 'teco-ba-helical-bevel', key: 'b', test: (t) => /^BA\d/.test(t), name: 'Động cơ giảm tốc côn – trụ nghiêng TECO BA (vỏ hợp kim nhôm)', kind: 'Động cơ giảm tốc', gear_type: 'Bánh răng côn – trụ nghiêng (helical bevel), vỏ hợp kim nhôm', webSlug: 'Helical+Bevel+Gear+Reducer', webTitle: 'Helical Bevel Gear Reducer' }),
+    fam({ id: 'teco-b-helical-bevel', key: 'b', test: (t) => /^B\d/.test(t), name: 'Động cơ giảm tốc côn – trụ nghiêng TECO B (vỏ gang)', kind: 'Động cơ giảm tốc', gear_type: 'Bánh răng côn – trụ nghiêng (helical bevel), vỏ gang', webSlug: 'Helical+Bevel+Gear+Reducer', webTitle: 'Helical Bevel Gear Reducer' }),
+    fam({ id: 'teco-ha-helical', key: 'h', test: (t) => /^HA\d/.test(t), name: 'Động cơ giảm tốc đồng trục TECO HA (vỏ hợp kim nhôm)', kind: 'Động cơ giảm tốc', gear_type: 'Bánh răng trụ nghiêng đồng trục (helical coaxial), vỏ hợp kim nhôm', webSlug: 'Helical+Gear+Reducer', webTitle: 'Helical Gear Reducer' }),
+    fam({ id: 'teco-h-helical', key: 'h', test: (t) => /^H\d/.test(t), name: 'Động cơ giảm tốc đồng trục TECO H (vỏ gang)', kind: 'Động cơ giảm tốc', gear_type: 'Bánh răng trụ nghiêng đồng trục (helical coaxial), vỏ gang', webSlug: 'Helical+Gear+Reducer', webTitle: 'Helical Gear Reducer' }),
+    fam({ id: 'teco-nmrv-worm', key: 'vsf', test: (t) => !/NMRV-P/.test(t), name: 'Động cơ giảm tốc trục vít TECO NMRV', kind: 'Hộp số trục vít', gear_type: 'Trục vít – bánh vít NMRV (có kiểu hai cấp NMRV/NMRV và cấp đầu HA31)', webSlug: 'Worm+Gear+Reducer', webTitle: 'Worm Gear Reducer' }),
+    fam({ id: 'teco-nmrv-power-worm', key: 'vsf', test: (t) => /NMRV-P/.test(t), name: 'Động cơ giảm tốc trục vít TECO NMRV-power', kind: 'Hộp số trục vít', gear_type: 'Trục vít – bánh vít NMRV-power (có kiểu hai cấp và cấp đầu HW)', webSlug: 'Worm+Gear+Reducer', webTitle: 'Worm Gear Reducer' })
+  ];
+  // PBH: hộp số công nghiệp cỡ lớn, không kèm động cơ — điểm chọn là công suất đầu vào cho phép Pn1 ở 1400 v/ph
+  const p = tc.pbh;
+  const N1 = 1400;
+  const perf = p.performance.filter((r) => r.n1_rpm === N1);
+  const ARR = { P1H: 'trục song song 1 cấp', P2H: 'trục song song 2 cấp', P3H: 'trục song song 3 cấp', P4H: 'trục song song 4 cấp', B2H: 'trục vuông góc 2 cấp', B3H: 'trục vuông góc 3 cấp', B4H: 'trục vuông góc 4 cấp' };
+  const pbhTables = [{ title: 'Dải mô-men ra và tỉ số theo cỡ (tính ở 1400 v/ph)', page: p.range[0].page, document: p.document, columns: ['Kiểu', 'Cỡ', 'Mn2 tối đa (N·m)', 'i nhỏ nhất', 'i lớn nhất'], rows: p.range.map((r) => [r.type, r.size, ...r.raw.slice(1)]) },
+    ...Object.keys(ARR).map((a) => {
+      const rs = p.performance.filter((r) => r.arrangement === a);
+      return { title: `${a} (${ARR[a]}): Mn2, i, Pn1, n2 theo cỡ và tốc độ vào`, page: rs[0].page, document: p.document, columns: ['Tốc độ vào n1 (v/ph)', 'Cỡ', 'Mn2 (N·m)', 'i', 'Pn1 (kW)', 'n2 (v/ph)'], rows: rs.map((r) => [String(r.n1_rpm), r.size, ...r.raw]) };
+    })];
+  recs.push({ schemaVersion: 1, id: 'teco-pbh', categoryId: 'gear-motor', brandId: 'teco', name: 'Hộp số công nghiệp TECO PBH (trục song song PH / trục vuông góc BH)', status: 'needs-review',
+    specifications: { product_level: 'family', kind: 'Hộp số công nghiệp', gear_type: 'Bánh răng trụ nghiêng trục song song (PH) và côn – trụ nghiêng trục vuông góc (BH), 1–4 cấp',
+      model_range: [...new Set(p.range.map((r) => `${r.type} ${r.size}`))].join(' · '), power_kw: range(perf.map((r) => r.pn1_kw)), ratio: range(p.range.flatMap((r) => [r.ratio_min, r.ratio_max])),
+      torque_nm: range(p.range.map((r) => r.mn2_max_nm)), selection_kind: 'capacity',
+      selection_conditions: `Pn1 là công suất đầu vào danh định của hộp số ở tốc độ vào ${N1} v/ph (bảng hiệu năng chương 7). Bảng đầy đủ có thêm 500, 700, 900, 1140, 1750 v/ph. Hệ số làm việc fs và giới hạn nhiệt Pth phải kiểm tra theo chương 2.4–2.5.`,
+      selection_points: perf.map((r) => ({ power_kw: r.pn1_kw, ratio: r.ratio, frame: `${r.arrangement} ${r.size}`, capacity: true, torque_nm: r.mn2_nm, output_rpm: r.n2_rpm, page: r.page })),
+      tables: pbhTables, literal: null, research: { incoming: 'teco-catalogues.json#pbh' } },
+    applications: [], sources: [src(p, p.range[0].page, `${p.title}, dải cỡ trang ${p.range[0].page}`), src(p, perf[0].page, `${p.title}, bảng hiệu năng ${N1} v/ph`), web('Parallel+Helical+and+Bevel+Helical+Gear+Reducer', 'Parallel Helical and Bevel Helical Gear Reducer')],
+    notes: ['Hộp số trần, lắp động cơ IEC qua mặt bích (bảng cấu hình trang PDF 16); động cơ có phanh khung lớn hơn IEC 180 phải hỏi hãng.'], updatedAt: '2026-12-09', images: [] });
+  return recs;
+}
+
 function build() {
-  const recs = [...samyangRecords(), ...hyundaiRecords(), ...marzoratiRecords()];
+  const recs = [...samyangRecords(), ...hyundaiRecords(), ...marzoratiRecords(), ...tecoRecords()];
   for (const r of recs) {
     const im = images[r.id];
     if (im) r.images = [{ file: im.file, document: im.document, page: im.page, title: `${r.name} — ảnh trong tài liệu hãng (trang PDF ${im.page})`, retrievedAt: UPDATED }];

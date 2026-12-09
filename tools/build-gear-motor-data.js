@@ -71,8 +71,8 @@ function view(r) {
 const KIND_ORDER = ['Động cơ giảm tốc', 'Hộp số trục vít', 'Hộp số góc côn', 'Hộp số hành tinh', 'Hộp số công nghiệp', 'Kích vít (screw jack)', 'Động cơ điện'];
 const config = (products) => ({
   key: 'gear', title: 'động cơ & hộp số', compareTitle: 'So sánh động cơ & hộp số giảm tốc', unit: 'mục',
-  searchPlaceholder: 'Tìm model, loại, mã cỡ: MG153, HB180, MX100, HHI10, RA2020...',
-  safetyNote: 'Gợi ý cỡ lấy đúng ô trong bảng chọn của hãng (không nội suy), ở hệ số làm việc S.F = 1,0 — tải va đập / chạy liên tục phải nhân hệ số theo catalogue. Hộp số trục vít và Marzorati ghi công suất đầu vào cho phép tối đa. Động cơ Hyundai là chuẩn NEMA 60 Hz, kW quy đổi từ HP. Dữ liệu đang chờ kỹ thuật KIDUCO duyệt.',
+  searchPlaceholder: 'Tìm model, loại, mã cỡ: MG153, HB180, MX100, HHI10, RA2020, B103, NMRV050...',
+  safetyNote: 'Gợi ý cỡ lấy đúng ô trong bảng chọn của hãng (không nội suy), ở hệ số làm việc S.F = 1,0 — tải va đập / chạy liên tục phải nhân hệ số theo catalogue. Hộp số trục vít, Marzorati và TECO PBH ghi công suất đầu vào cho phép tối đa. Bảng chọn TECO (catalogue Motovario) chỉ gợi ý tổ hợp có f.s. ≥ 1,0. Động cơ Hyundai là chuẩn NEMA 60 Hz, kW quy đổi từ HP. Dữ liệu đang chờ kỹ thuật KIDUCO duyệt.',
   filters: [
     { group: 'Loại' },
     { id: 'kind', type: 'select', label: 'Loại sản phẩm', options: KIND_ORDER.filter((k) => products.some((p) => p.f.kind === k)) },

@@ -1,7 +1,7 @@
 'use strict';
 
 /*
- * Động cơ & hộp số giảm tốc qua khung finder dùng chung (app/spec-line-finder.js; Chrome headless, cổng 9355): 42 mục,
+ * Động cơ & hộp số giảm tốc qua khung finder dùng chung (app/spec-line-finder.js; Chrome headless, cổng 9355): 49 mục,
  * lọc chọn cỡ theo công suất + tỉ số (gợi ý đúng ô bảng chọn của hãng), chỗ lệch KIDUCO / catalogue, số cực, so sánh, điện thoại không tràn ngang.
  *   node tools/test-gear-motor-ui.js            (thêm --shots <thư mục> để lưu ảnh chụp màn hình)
  */
@@ -82,10 +82,10 @@ async function scenario() {
 }
 
 function check(r) {
-  assert.match(r.menu, /42 mã/);
+  assert.match(r.menu, /49 mã/);
   assert.equal(r.visible, true);
-  assert.equal(r.cards, 42);
-  assert.equal(r.photos, 33);
+  assert.equal(r.cards, 49);
+  assert.equal(r.photos, 40);
   assert.deepEqual(r.outline, ['# Loại', 'Loại sản phẩm', '# Chọn cỡ theo điểm làm việc', 'Công suất cần (kW)', 'Tỉ số truyền 1/i (nhập i)', '# Động cơ điện', 'Số cực', '# Hãng', 'Hãng sản xuất']);
   assert.match(r.p075.max, /Gợi ý cỡ: MG153 · 0,75 kW · 1\/40/);
   assert.ok(r.p075.noMotor, 'motors have no ratio → not matched');
@@ -95,7 +95,7 @@ function check(r) {
   assert.match(r.ctw, /CTW-NMRV\d+ · 0,75 kW · 1\/40 · .* · fB 1/);
   assert.match(r.box, /(2H|3B)-\d+ · [\d.,]+ kW · 1\/(18|20|22,4) · vào \d+ v\/ph · công suất cho phép/);
   assert.doesNotMatch(r.cardText, /Chưa có \(tra|Chưa công bố|undefined|NaN/);
-  assert.equal(r.afterReset, 42); assert.equal(r.pickAfterReset, false);
+  assert.equal(r.afterReset, 49); assert.equal(r.pickAfterReset, false);
   assert.ok(r.poles4.includes('hyundai-hhi30-18-286ts') && r.poles4.includes('nara-samyang-ns-sk-motor'), r.poles4.join(','));
   assert.ok(r.maxDetail.sections.some(s => /Chỗ lệch giữa trang KIDUCO/.test(s)) && r.maxDetail.sections.some(s => /Bảng chọn của hãng/.test(s)), JSON.stringify(r.maxDetail.sections));
   assert.ok(r.maxDetail.mg181 && r.maxDetail.mg153 && r.maxDetail.cites >= 3, JSON.stringify(r.maxDetail));
@@ -148,7 +148,7 @@ async function run() {
   assert.ok(mobile.dOver <= 1, `detail dialog overflows on mobile by ${mobile.dOver}px`);
 
   socket.close();
-  console.log('PASS gear motor line via shared spec finder: 42 records (Samyang 18, Hyundai 21, Marzorati 3), pick filter suggests catalogue frame (0.75 kW · 1/40 → MG153; 5.5 kW · 1/30 → HB180), KIDUCO-vs-catalogue discrepancies shown, poles filter, compare, mobile');
+  console.log('PASS gear motor line via shared spec finder: 49 records (Samyang 18, Hyundai 21, Marzorati 3, TECO 7), pick filter suggests catalogue frame (0.75 kW · 1/40 → MG153; 5.5 kW · 1/30 → HB180), KIDUCO-vs-catalogue discrepancies shown, poles filter, compare, mobile');
 }
 
 run()

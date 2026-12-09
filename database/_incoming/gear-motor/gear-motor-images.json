@@ -184,5 +184,40 @@
     "file": "assets/gear-motor/marzorati-hygienic.webp",
     "document": "database/sources/marzorati/gear-motor/marzorati-wr-italiano.pdf",
     "page": 1
+  },
+  "teco-ba-helical-bevel": {
+    "file": "assets/gear-motor/teco-ba-helical-bevel.webp",
+    "document": "database/sources/teco/gear-motor/teco-b-type-catalog-20161028.pdf",
+    "page": 1
+  },
+  "teco-b-helical-bevel": {
+    "file": "assets/gear-motor/teco-b-helical-bevel.webp",
+    "document": "database/sources/teco/gear-motor/teco-b-type-catalog-20161028.pdf",
+    "page": 1
+  },
+  "teco-ha-helical": {
+    "file": "assets/gear-motor/teco-ha-helical.webp",
+    "document": "database/sources/teco/gear-motor/teco-h-type-catalog-20161028.pdf",
+    "page": 1
+  },
+  "teco-h-helical": {
+    "file": "assets/gear-motor/teco-h-helical.webp",
+    "document": "database/sources/teco/gear-motor/teco-h-type-catalog-20161028.pdf",
+    "page": 1
+  },
+  "teco-nmrv-worm": {
+    "file": "assets/gear-motor/teco-nmrv-worm.webp",
+    "document": "database/sources/teco/gear-motor/teco-vsf-catalogo-20161027.pdf",
+    "page": 1
+  },
+  "teco-nmrv-power-worm": {
+    "file": "assets/gear-motor/teco-nmrv-power-worm.webp",
+    "document": "database/sources/teco/gear-motor/teco-vsf-catalogo-20161027.pdf",
+    "page": 1
+  },
+  "teco-pbh": {
+    "file": "assets/gear-motor/teco-pbh.webp",
+    "document": "database/sources/teco/gear-motor/teco-pbh-technical-catalogue-2018.pdf",
+    "page": 1
   }
 }

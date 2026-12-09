@@ -13,6 +13,24 @@ Mẫu một mục (mới nhất ở trên cùng):
 - Yêu cầu cho bên kia: … (ghi "không" nếu không có)
 ```
 
+### 2026-12-09 · Claude (hộp số TECO)
+- Đã làm (chủ dự án: "sếp tôi bảo bổ sung thêm dữ liệu của hộp số hãng teco"):
+  - Hãng mới `teco` (TECO (Motovario)) trong `database/_system/brands.json`.
+  - Tải 4 catalogue từ industrialproducts.teco.com.tw vào `database/sources/teco/gear-motor/` (không vào git; zip VSF đã giải nén). Catalogue in tên Motovario, là công ty con của TECO.
+  - `tools/import-gear-motor-teco.py` bóc bảng chọn vào `database/_incoming/gear-motor/teco-catalogues.json`. Kết quả: B 3.329 hàng, H 5.356 hàng, VSF 3.227 hàng; PBH gồm 12 cỡ và 3.420 hàng hiệu năng (6 tốc độ vào).
+  - Kiểm tra chéo: M2·n2/9550 khớp công suất động cơ (trừ 4 hàng làm tròn / trục vít hai cấp); PBH: n1/i ≈ n2.
+  - `tecoRecords()` trong `tools/build-gear-motor-catalog.js` tạo 7 bản ghi `needs-review`: teco-ba-helical-bevel, teco-b-helical-bevel, teco-ha-helical, teco-h-helical, teco-nmrv-worm, teco-nmrv-power-worm, teco-pbh.
+  - Bảng chọn ghi đủ mọi hàng. Điểm gợi ý chỉ lấy f.s. ≥ 1,0. PBH dùng Pn1 ở 1400 v/ph; bảng vẫn giữ đủ 6 tốc độ.
+  - Ảnh cắt từ bìa catalogue.
+- Còn dở / bỏ qua:
+  - Bảng kích thước, và bảng hộp số trần IB/IH (B trang 102–104, IH032) chưa bóc.
+  - Dòng S (gắn trục), NMRX, SW không có catalogue trên trang TECO nên chưa đưa vào.
+  - Catalogue năm 2016 (PBH 2018): cần TECO xác nhận mã còn sản xuất.
+  - `app/gear-motor-data.js` tăng lên khoảng 2 MB.
+- Sửa thêm: `tools/tests/workspace-layout.test.js` chấp nhận `README.md` (kho GitHub) và `.wrangler/` (cache deploy, nay có trong `.gitignore`).
+- Kiểm tra: validator 1.299 sản phẩm; foundation 10/10; gear-motor-data 10/10; `test-gear-motor-ui.js` đạt; `run-tests.js --nhanh` 15/15.
+- Yêu cầu cho bên kia: Codex/Antigravity có thể bóc tiếp bảng kích thước TECO nếu chủ dự án cần.
+
 ### 2026-12-09 · Claude (đưa bản mới lên Cloudflare và GitHub)
 - Đã làm (chủ dự án yêu cầu):
   - Cloudflare: Worker tên thật là `kiduco-tra-cuu-ky-thuat` (đã đổi từ `curly-thunder-23d1`), https://kiduco-tra-cuu-ky-thuat.marketing1-fbc.workers.dev. Đưa `dist/web` lên bằng `npx wrangler@4 deploy --assets dist/web --name kiduco-tra-cuu-ky-thuat --compatibility-date 2026-11-01` (chỉ file tĩnh, như bản kéo thả cũ; chưa dùng worker.mjs / kho KV vì `wrangler.toml` còn ô DIEN_…). Đã sửa tên trong `tools/cloud/wrangler.toml`.

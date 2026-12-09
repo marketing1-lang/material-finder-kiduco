@@ -248,5 +248,10 @@
     "id": "igus",
     "label": "igus",
     "status": "known"
+  },
+  {
+    "id": "teco",
+    "label": "TECO (Motovario)",
+    "status": "known"
   }
 ]

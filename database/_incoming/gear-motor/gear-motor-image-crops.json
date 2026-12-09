@@ -131,6 +131,76 @@
         538,
         612
       ]
+    },
+    "teco-ba-helical-bevel": {
+      "document": "database/sources/teco/gear-motor/teco-b-type-catalog-20161028.pdf",
+      "page": 1,
+      "bbox": [
+        317,
+        274,
+        562,
+        432
+      ]
+    },
+    "teco-b-helical-bevel": {
+      "document": "database/sources/teco/gear-motor/teco-b-type-catalog-20161028.pdf",
+      "page": 1,
+      "bbox": [
+        317,
+        274,
+        562,
+        432
+      ]
+    },
+    "teco-ha-helical": {
+      "document": "database/sources/teco/gear-motor/teco-h-type-catalog-20161028.pdf",
+      "page": 1,
+      "bbox": [
+        356,
+        276,
+        562,
+        420
+      ]
+    },
+    "teco-h-helical": {
+      "document": "database/sources/teco/gear-motor/teco-h-type-catalog-20161028.pdf",
+      "page": 1,
+      "bbox": [
+        356,
+        276,
+        562,
+        420
+      ]
+    },
+    "teco-nmrv-worm": {
+      "document": "database/sources/teco/gear-motor/teco-vsf-catalogo-20161027.pdf",
+      "page": 1,
+      "bbox": [
+        404,
+        446,
+        600,
+        616
+      ]
+    },
+    "teco-nmrv-power-worm": {
+      "document": "database/sources/teco/gear-motor/teco-vsf-catalogo-20161027.pdf",
+      "page": 1,
+      "bbox": [
+        396,
+        252,
+        594,
+        414
+      ]
+    },
+    "teco-pbh": {
+      "document": "database/sources/teco/gear-motor/teco-pbh-technical-catalogue-2018.pdf",
+      "page": 1,
+      "bbox": [
+        340,
+        190,
+        560,
+        350
+      ]
     }
   }
 }

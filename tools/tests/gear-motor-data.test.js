@@ -9,8 +9,8 @@ const products = require(path.join(ROOT, 'database', 'catalogs', 'industrial', '
 const byId = new Map(products.map((p) => [p.id, p]));
 const count = (b) => products.filter((p) => p.brandId === b).length;
 
-test('42 gear motor records: 18 Nara Samyang series, 21 Hyundai (20 KIDUCO models + catalogue family), 3 Marzorati — all needs-review with a source', () => {
-  assert.deepEqual([count('nara-samyang'), count('hyundai'), count('marzorati')], [18, 21, 3]);
+test('49 gear motor records: 18 Nara Samyang series, 21 Hyundai (20 KIDUCO models + catalogue family), 3 Marzorati, 7 TECO — all needs-review with a source', () => {
+  assert.deepEqual([count('nara-samyang'), count('hyundai'), count('marzorati'), count('teco')], [18, 21, 3, 7]);
   for (const p of products) {
     assert.equal(p.status, 'needs-review', p.id);
     assert.ok(p.sources.length >= 1, p.id);
@@ -78,4 +78,27 @@ test('Marzorati Hygienic: performance table from page 9, RA2005 has no ratio 4 o
   assert.equal(s.tables[0].rows.length, 30);
   assert.deepEqual(s.tables[0].rows.filter((r) => r[1] === 'RA2005').map((r) => r[0]), ['0.5', '0.66', '1', '1.5', '2', '3']);
   assert.deepEqual(s.tables[0].rows.find((r) => r[0] === '5' && r[1] === 'RA2040'), ['5', 'RA2040', '220', '3000', '0.96']);
+});
+
+test('TECO selection tables keep catalogue rows; points skip f.s. < 1 (B page 75, H page 45, NMRV page 56)', () => {
+  const pt = (id, kw, i, frame, motor) => byId.get(id).specifications.selection_points.find((p) => p.power_kw === kw && p.ratio === i && p.frame === frame && p.motor === motor);
+  assert.deepEqual(pt('teco-b-helical-bevel', 4, 160.23, 'B123', '100LB2'), { power_kw: 4, ratio: 160.23, frame: 'B123', motor: '100LB2', output_rpm: 17.5, torque_nm: 1899, service_factor: 1.4, page: 75 });
+  assert.equal(pt('teco-b-helical-bevel', 4, 50.24, 'B103', '132MA6'), undefined); // f.s. 0,9 (cùng tỉ số với động cơ 2 cực thì f.s. đạt)
+  const t4 = byId.get('teco-b-helical-bevel').specifications.tables.find((t) => t.title === 'Bảng chọn 4,00 kW');
+  assert.ok(t4.rows.some((r) => r.join('|') === '17,9|1938|0,9|50,24|B103|132MA6|22000|8791'));
+  assert.equal(pt('teco-h-helical', 0.18, 194.56, 'H053', '71A6').torque_nm, 353);
+  assert.equal(pt('teco-nmrv-worm', 0.15, 23.8, 'HA31+NMRV050', '63C6').service_factor, 2.6);
+  for (const id of ['teco-ba-helical-bevel', 'teco-b-helical-bevel', 'teco-ha-helical', 'teco-h-helical', 'teco-nmrv-worm', 'teco-nmrv-power-worm']) {
+    const s = byId.get(id).specifications;
+    assert.ok(s.selection_points.every((p) => p.service_factor >= 1), id);
+    assert.ok(s.selection_points.every((p) => { const e = (p.torque_nm * p.output_rpm) / 9550 / p.power_kw; return e > 0.25 && e < 1.08; }), id); // M2·n2 khớp công suất động cơ (trục vít hai cấp hiệu suất thấp)
+  }
+});
+
+test('TECO PBH: range table page 17 and 1400 rpm capacity points', () => {
+  const s = byId.get('teco-pbh').specifications;
+  assert.deepEqual(s.tables[0].rows.find((r) => r[0] === 'PH' && r[1] === '355'), ['PH', '355', '91300', '1,95', '626,60']);
+  assert.ok(s.tables.some((t) => t.rows.some((r) => r.join('|') === '1750|180|7760|2,04|711|858')));
+  assert.equal(s.selection_kind, 'capacity');
+  assert.ok(s.selection_points.length > 0 && s.selection_points.every((p) => p.capacity && p.page));
 });

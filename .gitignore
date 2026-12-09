@@ -5,6 +5,7 @@
 # Tài liệu gốc dạng nhị phân: chỉ lưu trên máy, không đưa vào git
 # (xem docs/superpowers/specs/2026-11-17-web-tra-cuu-online-design.md, mục 6)
 /database/sources/**/*.pdf
+/database/sources/**/*.zip
 /database/sources/**/*.jpg
 /database/sources/**/*.jpeg
 /database/sources/**/*.png
@@ -21,6 +22,7 @@ node_modules/
 *.tmp
 /.superpowers/
 /.worktrees/
+/.wrangler/
 
 # Cài đặt cục bộ của trình biên tập dữ liệu (tên người sửa…)
 /tools/editor/.local.json
